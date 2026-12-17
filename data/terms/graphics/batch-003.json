@@ -1,0 +1,1174 @@
+[
+  {
+    "en": "Acceleration Structure",
+    "zh": "加速结构",
+    "domains": [
+      "graphics-8",
+      "graphics-52"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "acceleration-structure"
+  },
+  {
+    "en": "Ray Payload",
+    "zh": "射线载荷",
+    "domains": [
+      "graphics-8",
+      "graphics-52"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "ray-payload"
+  },
+  {
+    "en": "Shader Binding Table",
+    "zh": "着色器绑定表",
+    "domains": [
+      "graphics-8",
+      "graphics-52"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "shader-binding-table"
+  },
+  {
+    "en": "Bounce Limit",
+    "zh": "反弹次数上限",
+    "domains": [
+      "graphics-8",
+      "graphics-52"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "bounce-limit"
+  },
+  {
+    "en": "Lambertian Reflectance",
+    "zh": "朗伯反射",
+    "domains": [
+      "graphics-9",
+      "graphics-58"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "lambertian-reflectance"
+  },
+  {
+    "en": "Phong Reflection Model",
+    "zh": "冯氏反射模型",
+    "domains": [
+      "graphics-9",
+      "graphics-58"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "phong-reflection-model"
+  },
+  {
+    "en": "Blinn-Phong Model",
+    "zh": "布林–冯氏模型",
+    "domains": [
+      "graphics-9",
+      "graphics-58"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "blinn-phong-model"
+  },
+  {
+    "en": "Half Lambert",
+    "zh": "半兰伯特模型",
+    "domains": [
+      "graphics-9",
+      "graphics-58"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "half-lambert"
+  },
+  {
+    "en": "Oren-Nayar Model",
+    "zh": "奥伦–纳亚尔模型",
+    "domains": [
+      "graphics-9",
+      "graphics-58"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "oren-nayar-model"
+  },
+  {
+    "en": "Cook-Torrance Model",
+    "zh": "库克–托兰斯模型",
+    "domains": [
+      "graphics-9",
+      "graphics-58"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "cook-torrance-model"
+  },
+  {
+    "en": "Minnaert Model",
+    "zh": "明纳尔特模型",
+    "domains": [
+      "graphics-9",
+      "graphics-58"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "minnaert-model"
+  },
+  {
+    "en": "Ward Model",
+    "zh": "沃德模型",
+    "domains": [
+      "graphics-9",
+      "graphics-58"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "ward-model"
+  },
+  {
+    "en": "LTC Lighting",
+    "zh": "线性变换余弦光照",
+    "domains": [
+      "graphics-9",
+      "graphics-58"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "ltc-lighting"
+  },
+  {
+    "en": "Henyey-Greenstein Phase Function",
+    "zh": "亨耶–格林斯坦相函数",
+    "domains": [
+      "graphics-9",
+      "graphics-58"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "henyey-greenstein-phase-function"
+  },
+  {
+    "en": "Rayleigh Scattering",
+    "zh": "瑞利散射",
+    "domains": [
+      "graphics-9",
+      "graphics-58"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "rayleigh-scattering"
+  },
+  {
+    "en": "Mie Scattering",
+    "zh": "米氏散射",
+    "domains": [
+      "graphics-9",
+      "graphics-58"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "mie-scattering"
+  },
+  {
+    "en": "Single Scattering",
+    "zh": "单次散射",
+    "domains": [
+      "graphics-9",
+      "graphics-58"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "single-scattering"
+  },
+  {
+    "en": "Multiple Scattering",
+    "zh": "多次散射",
+    "domains": [
+      "graphics-9",
+      "graphics-58"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "multiple-scattering"
+  },
+  {
+    "en": "Point Light",
+    "zh": "点光源",
+    "domains": [
+      "graphics-9",
+      "graphics-58"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "point-light"
+  },
+  {
+    "en": "Directional Light",
+    "zh": "平行光源",
+    "domains": [
+      "graphics-9",
+      "graphics-58"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "directional-light"
+  },
+  {
+    "en": "Spot Light",
+    "zh": "聚光灯",
+    "domains": [
+      "graphics-9",
+      "graphics-58"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "spot-light"
+  },
+  {
+    "en": "Area Light",
+    "zh": "面光源",
+    "domains": [
+      "graphics-9",
+      "graphics-58"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "area-light"
+  },
+  {
+    "en": "Environment Light",
+    "zh": "环境光源",
+    "domains": [
+      "graphics-9",
+      "graphics-58"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "environment-light"
+  },
+  {
+    "en": "Light Falloff",
+    "zh": "光照衰减",
+    "domains": [
+      "graphics-9",
+      "graphics-58"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "light-falloff"
+  },
+  {
+    "en": "Diffuse Lighting",
+    "zh": "漫反射光照",
+    "domains": [
+      "graphics-9",
+      "graphics-58"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "diffuse-lighting"
+  },
+  {
+    "en": "Specular Highlight",
+    "zh": "镜面高光",
+    "domains": [
+      "graphics-9",
+      "graphics-58"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "specular-highlight"
+  },
+  {
+    "en": "Shadow Mapping",
+    "zh": "阴影映射",
+    "domains": [
+      "graphics-10"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "shadow-mapping"
+  },
+  {
+    "en": "Cascaded Shadow Maps",
+    "zh": "级联阴影映射",
+    "domains": [
+      "graphics-10"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "cascaded-shadow-maps"
+  },
+  {
+    "en": "Perspective Shadow Maps",
+    "zh": "透视阴影映射",
+    "domains": [
+      "graphics-10"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "perspective-shadow-maps"
+  },
+  {
+    "en": "Virtual Shadow Maps",
+    "zh": "虚拟阴影映射",
+    "domains": [
+      "graphics-10"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "virtual-shadow-maps"
+  },
+  {
+    "en": "Variance Shadow Maps",
+    "zh": "方差阴影映射",
+    "domains": [
+      "graphics-10"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "variance-shadow-maps"
+  },
+  {
+    "en": "Exponential Shadow Maps",
+    "zh": "指数阴影映射",
+    "domains": [
+      "graphics-10"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "exponential-shadow-maps"
+  },
+  {
+    "en": "Exponential Variance Shadow Maps",
+    "zh": "指数方差阴影映射",
+    "domains": [
+      "graphics-10"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "exponential-variance-shadow-maps"
+  },
+  {
+    "en": "Moment Shadow Maps",
+    "zh": "矩阴影映射",
+    "domains": [
+      "graphics-10"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "moment-shadow-maps"
+  },
+  {
+    "en": "Deep Shadow Maps",
+    "zh": "深度分布阴影映射",
+    "domains": [
+      "graphics-10"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "deep-shadow-maps"
+  },
+  {
+    "en": "Percentage-Closer Filtering",
+    "zh": "百分比渐近过滤",
+    "domains": [
+      "graphics-10"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "aliases": [
+      "PCF"
+    ],
+    "id": "percentage-closer-filtering"
+  },
+  {
+    "en": "Percentage-Closer Soft Shadows",
+    "zh": "百分比渐近软阴影",
+    "domains": [
+      "graphics-10"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "aliases": [
+      "PCSS"
+    ],
+    "id": "percentage-closer-soft-shadows"
+  },
+  {
+    "en": "Shadow Volumes",
+    "zh": "阴影体",
+    "domains": [
+      "graphics-10"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "shadow-volumes"
+  },
+  {
+    "en": "Blob Shadow",
+    "zh": "团状阴影",
+    "domains": [
+      "graphics-10"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "blob-shadow"
+  },
+  {
+    "en": "Planar Projected Shadows",
+    "zh": "平面投影阴影",
+    "domains": [
+      "graphics-10"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "planar-projected-shadows"
+  },
+  {
+    "en": "Contact Shadows",
+    "zh": "接触阴影",
+    "domains": [
+      "graphics-10"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "contact-shadows"
+  },
+  {
+    "en": "Capsule Shadows",
+    "zh": "胶囊体阴影",
+    "domains": [
+      "graphics-10"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "capsule-shadows"
+  },
+  {
+    "en": "Shadow Atlas",
+    "zh": "阴影图集",
+    "domains": [
+      "graphics-10"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "shadow-atlas"
+  },
+  {
+    "en": "Shadow Mask",
+    "zh": "阴影遮罩",
+    "domains": [
+      "graphics-10"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "shadow-mask"
+  },
+  {
+    "en": "Normal Bias",
+    "zh": "法线偏移",
+    "domains": [
+      "graphics-10"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "normal-bias"
+  },
+  {
+    "en": "Slope-Scaled Depth Bias",
+    "zh": "斜率缩放深度偏移",
+    "domains": [
+      "graphics-10"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "slope-scaled-depth-bias"
+  },
+  {
+    "en": "Shadow Acne",
+    "zh": "阴影痤疮",
+    "domains": [
+      "graphics-10"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "shadow-acne"
+  },
+  {
+    "en": "Peter Panning",
+    "zh": "阴影悬浮",
+    "domains": [
+      "graphics-10"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "peter-panning"
+  },
+  {
+    "en": "Penumbra",
+    "zh": "半影",
+    "domains": [
+      "graphics-10"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "penumbra"
+  },
+  {
+    "en": "Umbra",
+    "zh": "本影",
+    "domains": [
+      "graphics-10"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "umbra"
+  },
+  {
+    "en": "Self-Shadowing",
+    "zh": "自阴影",
+    "domains": [
+      "graphics-10"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "self-shadowing"
+  },
+  {
+    "en": "Contact Hardening",
+    "zh": "接触硬化",
+    "domains": [
+      "graphics-10"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "contact-hardening"
+  },
+  {
+    "en": "Screen-Space Reflections",
+    "zh": "屏幕空间反射",
+    "domains": [
+      "graphics-11"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "aliases": [
+      "SSR"
+    ],
+    "id": "screen-space-reflections"
+  },
+  {
+    "en": "Planar Reflections",
+    "zh": "平面反射",
+    "domains": [
+      "graphics-11"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "planar-reflections"
+  },
+  {
+    "en": "Environment Mapping",
+    "zh": "环境映射",
+    "domains": [
+      "graphics-11"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "environment-mapping"
+  },
+  {
+    "en": "Cube Mapping",
+    "zh": "立方体映射",
+    "domains": [
+      "graphics-11"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "cube-mapping"
+  },
+  {
+    "en": "Sphere Mapping",
+    "zh": "球面映射",
+    "domains": [
+      "graphics-11"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "sphere-mapping"
+  },
+  {
+    "en": "Dual Paraboloid Mapping",
+    "zh": "双抛物面映射",
+    "domains": [
+      "graphics-11"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "dual-paraboloid-mapping"
+  },
+  {
+    "en": "Box Projection",
+    "zh": "盒式投影",
+    "domains": [
+      "graphics-11"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "box-projection"
+  },
+  {
+    "en": "Parallax-Corrected Cubemaps",
+    "zh": "视差校正立方体贴图",
+    "domains": [
+      "graphics-11"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "parallax-corrected-cubemaps"
+  },
+  {
+    "en": "Stochastic Reflections",
+    "zh": "随机采样反射",
+    "domains": [
+      "graphics-11"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "stochastic-reflections"
+  },
+  {
+    "en": "Ray-Traced Reflections",
+    "zh": "光追反射",
+    "domains": [
+      "graphics-11"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "ray-traced-reflections"
+  },
+  {
+    "en": "Octahedral Mapping",
+    "zh": "八面体映射",
+    "domains": [
+      "graphics-11"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "octahedral-mapping"
+  },
+  {
+    "en": "Refraction",
+    "zh": "折射",
+    "domains": [
+      "graphics-12",
+      "graphics-shader-effects",
+      "optics"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept",
+      "visual-effect"
+    ],
+    "id": "refraction"
+  },
+  {
+    "en": "Index of Refraction",
+    "zh": "折射率",
+    "domains": [
+      "graphics-12",
+      "optics"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "IOR"
+    ],
+    "id": "index-of-refraction"
+  },
+  {
+    "en": "Total Internal Reflection",
+    "zh": "全内反射",
+    "domains": [
+      "graphics-12",
+      "optics"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "total-internal-reflection"
+  },
+  {
+    "en": "Critical Angle",
+    "zh": "临界角",
+    "domains": [
+      "graphics-12"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "critical-angle"
+  },
+  {
+    "en": "Dispersion",
+    "zh": "色散",
+    "domains": [
+      "graphics-12",
+      "optics"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "dispersion"
+  },
+  {
+    "en": "Birefringence",
+    "zh": "双折射",
+    "domains": [
+      "graphics-12"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "birefringence"
+  },
+  {
+    "en": "Caustics",
+    "zh": "焦散",
+    "domains": [
+      "graphics-12"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "caustics"
+  },
+  {
+    "en": "Transmittance",
+    "zh": "透射率",
+    "domains": [
+      "graphics-12"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "transmittance"
+  },
+  {
+    "en": "Absorption",
+    "zh": "吸收",
+    "domains": [
+      "graphics-12"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "absorption"
+  },
+  {
+    "en": "Optical Depth",
+    "zh": "光学深度",
+    "domains": [
+      "graphics-12"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "optical-depth"
+  },
+  {
+    "en": "Screen-Space Refraction",
+    "zh": "屏幕空间折射",
+    "domains": [
+      "graphics-12"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "screen-space-refraction"
+  },
+  {
+    "en": "Rough Transmission",
+    "zh": "粗糙透射",
+    "domains": [
+      "graphics-12"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "rough-transmission"
+  },
+  {
+    "en": "Snell's Law",
+    "zh": "斯涅尔定律",
+    "domains": [
+      "graphics-12",
+      "optics"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "law"
+    ],
+    "id": "snell-s-law"
+  },
+  {
+    "en": "Beer-Lambert Law",
+    "zh": "比尔–朗伯定律",
+    "domains": [
+      "graphics-12"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "law"
+    ],
+    "id": "beer-lambert-law"
+  },
+  {
+    "en": "Global Illumination",
+    "zh": "全局光照",
+    "domains": [
+      "graphics-13",
+      "graphics-59"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "aliases": [
+      "GI"
+    ],
+    "id": "global-illumination"
+  },
+  {
+    "en": "Radiosity",
+    "zh": "辐射度法",
+    "domains": [
+      "graphics-13",
+      "graphics-59"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "radiosity"
+  },
+  {
+    "en": "Photon Mapping",
+    "zh": "光子映射",
+    "domains": [
+      "graphics-13",
+      "graphics-59",
+      "graphics-57"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "photon-mapping"
+  }
+]

@@ -1,0 +1,962 @@
+[
+  {
+    "en": "Sink Faucet Analysis",
+    "zh": "消耗产出分析",
+    "domains": [
+      "industry-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sink-faucet-analysis"
+  },
+  {
+    "en": "Basket Analysis",
+    "zh": "篮子分析",
+    "domains": [
+      "industry-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "basket-analysis"
+  },
+  {
+    "en": "Offer Conversion",
+    "zh": "优惠转化",
+    "domains": [
+      "industry-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "offer-conversion"
+  },
+  {
+    "en": "Promotion Lift",
+    "zh": "促销提升",
+    "domains": [
+      "industry-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "promotion-lift"
+  },
+  {
+    "en": "Experiment Analysis",
+    "zh": "实验分析",
+    "domains": [
+      "industry-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "experiment-analysis"
+  },
+  {
+    "en": "Experiment Guardrail",
+    "zh": "实验护栏",
+    "domains": [
+      "industry-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "experiment-guardrail"
+  },
+  {
+    "en": "Feature Experiment",
+    "zh": "功能实验",
+    "domains": [
+      "industry-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "feature-experiment"
+  },
+  {
+    "en": "Pricing Experiment",
+    "zh": "定价实验",
+    "domains": [
+      "industry-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "pricing-experiment"
+  },
+  {
+    "en": "Store Experiment",
+    "zh": "商店实验",
+    "domains": [
+      "industry-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "store-experiment"
+  },
+  {
+    "en": "Liveops Experiment",
+    "zh": "运营实验",
+    "domains": [
+      "industry-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "liveops-experiment"
+  },
+  {
+    "en": "Segment Analysis",
+    "zh": "分群分析",
+    "domains": [
+      "industry-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "segment-analysis"
+  },
+  {
+    "en": "Behavioral Segment",
+    "zh": "行为分群",
+    "domains": [
+      "industry-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "behavioral-segment"
+  },
+  {
+    "en": "Spend Segment",
+    "zh": "消费分群",
+    "domains": [
+      "industry-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "spend-segment"
+  },
+  {
+    "en": "Whale Segment",
+    "zh": "鲸鱼分群",
+    "domains": [
+      "industry-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "whale-segment"
+  },
+  {
+    "en": "Geo Segment",
+    "zh": "地域分群",
+    "domains": [
+      "industry-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "geo-segment"
+  },
+  {
+    "en": "Platform Segment",
+    "zh": "平台分群",
+    "domains": [
+      "industry-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "platform-segment"
+  },
+  {
+    "en": "Device Segment",
+    "zh": "设备分群",
+    "domains": [
+      "industry-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "device-segment"
+  },
+  {
+    "en": "Attribution Analysis",
+    "zh": "归因分析",
+    "domains": [
+      "industry-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "attribution-analysis"
+  },
+  {
+    "en": "Marketing Attribution",
+    "zh": "营销归因",
+    "domains": [
+      "industry-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "marketing-attribution"
+  },
+  {
+    "en": "ROAS Analysis",
+    "zh": "广告回报分析",
+    "domains": [
+      "industry-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "roas-analysis"
+  },
+  {
+    "en": "Media Performance",
+    "zh": "媒体表现",
+    "domains": [
+      "industry-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "media-performance"
+  },
+  {
+    "en": "Campaign Performance",
+    "zh": "活动表现",
+    "domains": [
+      "industry-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "campaign-performance"
+  },
+  {
+    "en": "Creative Performance",
+    "zh": "创意表现",
+    "domains": [
+      "industry-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "creative-performance"
+  },
+  {
+    "en": "Trend Detection",
+    "zh": "趋势检测",
+    "domains": [
+      "industry-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "trend-detection"
+  },
+  {
+    "en": "Data Story",
+    "zh": "数据叙事",
+    "domains": [
+      "industry-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "data-story"
+  },
+  {
+    "en": "Insight Generation",
+    "zh": "洞察生成",
+    "domains": [
+      "industry-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "insight-generation"
+  },
+  {
+    "en": "Decision Science",
+    "zh": "决策科学",
+    "domains": [
+      "industry-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "decision-science"
+  },
+  {
+    "en": "Experiment Readout",
+    "zh": "实验解读",
+    "domains": [
+      "industry-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "experiment-readout"
+  },
+  {
+    "en": "Analytics Review",
+    "zh": "分析复盘",
+    "domains": [
+      "industry-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "analytics-review"
+  },
+  {
+    "en": "Metric Review",
+    "zh": "指标复盘",
+    "domains": [
+      "industry-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "metric-review"
+  },
+  {
+    "en": "Data Literacy",
+    "zh": "数据素养",
+    "domains": [
+      "industry-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "data-literacy"
+  },
+  {
+    "en": "Privacy Analytics",
+    "zh": "隐私分析",
+    "domains": [
+      "industry-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "privacy-analytics"
+  },
+  {
+    "en": "Data Retention",
+    "zh": "数据保留",
+    "domains": [
+      "industry-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "data-retention"
+  },
+  {
+    "en": "Data Access",
+    "zh": "数据访问",
+    "domains": [
+      "industry-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "data-access"
+  },
+  {
+    "en": "User Retention",
+    "zh": "用户留存",
+    "domains": [
+      "industry-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "user-retention"
+  },
+  {
+    "en": "Retention Rate",
+    "zh": "留存率",
+    "domains": [
+      "industry-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "retention-rate"
+  },
+  {
+    "en": "Cohort Retention",
+    "zh": "分群留存",
+    "domains": [
+      "industry-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cohort-retention"
+  },
+  {
+    "en": "Early Churn",
+    "zh": "早期流失",
+    "domains": [
+      "industry-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "early-churn"
+  },
+  {
+    "en": "Late Churn",
+    "zh": "后期流失",
+    "domains": [
+      "industry-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "late-churn"
+  },
+  {
+    "en": "Reactivation",
+    "zh": "再激活",
+    "domains": [
+      "industry-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "reactivation"
+  },
+  {
+    "en": "Winback",
+    "zh": "挽回",
+    "domains": [
+      "industry-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "winback"
+  },
+  {
+    "en": "Comeback Campaign",
+    "zh": "回流活动",
+    "domains": [
+      "industry-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "comeback-campaign"
+  },
+  {
+    "en": "Engagement",
+    "zh": "参与度",
+    "domains": [
+      "industry-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "engagement"
+  },
+  {
+    "en": "Session Depth",
+    "zh": "会话深度",
+    "domains": [
+      "industry-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "session-depth"
+  },
+  {
+    "en": "Playtime",
+    "zh": "游戏时长",
+    "domains": [
+      "industry-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "playtime"
+  },
+  {
+    "en": "Play Frequency",
+    "zh": "游戏频率",
+    "domains": [
+      "industry-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "play-frequency"
+  },
+  {
+    "en": "Login Frequency",
+    "zh": "登录频率",
+    "domains": [
+      "industry-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "login-frequency"
+  },
+  {
+    "en": "Daily Habit",
+    "zh": "日常习惯",
+    "domains": [
+      "industry-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "daily-habit"
+  },
+  {
+    "en": "Weekly Habit",
+    "zh": "每周习惯",
+    "domains": [
+      "industry-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "weekly-habit"
+  },
+  {
+    "en": "Streak Reward",
+    "zh": "连续奖励",
+    "domains": [
+      "industry-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "streak-reward"
+  },
+  {
+    "en": "Notification Reminder",
+    "zh": "通知提醒",
+    "domains": [
+      "industry-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "notification-reminder"
+  },
+  {
+    "en": "Lifecycle Messaging",
+    "zh": "生命周期消息",
+    "domains": [
+      "industry-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "lifecycle-messaging"
+  },
+  {
+    "en": "Lifecycle Campaign",
+    "zh": "生命周期活动",
+    "domains": [
+      "industry-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "lifecycle-campaign"
+  },
+  {
+    "en": "Onboarding",
+    "zh": "新手引导",
+    "domains": [
+      "industry-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "onboarding"
+  },
+  {
+    "en": "Activation Event",
+    "zh": "激活事件",
+    "domains": [
+      "industry-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "activation-event"
+  },
+  {
+    "en": "First Session",
+    "zh": "首次会话",
+    "domains": [
+      "industry-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "first-session"
+  },
+  {
+    "en": "Tutorial Completion",
+    "zh": "教程完成",
+    "domains": [
+      "industry-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tutorial-completion"
+  },
+  {
+    "en": "Tutorial Dropoff",
+    "zh": "教程流失",
+    "domains": [
+      "industry-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tutorial-dropoff"
+  },
+  {
+    "en": "Progression Pacing",
+    "zh": "成长节奏",
+    "domains": [
+      "industry-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "progression-pacing"
+  },
+  {
+    "en": "Content Rotation",
+    "zh": "内容轮换",
+    "domains": [
+      "industry-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "content-rotation"
+  },
+  {
+    "en": "Live Content",
+    "zh": "动态内容",
+    "domains": [
+      "industry-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "live-content"
+  },
+  {
+    "en": "Freshness",
+    "zh": "新鲜度",
+    "domains": [
+      "industry-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "freshness"
+  },
+  {
+    "en": "Recommendation",
+    "zh": "推荐",
+    "domains": [
+      "industry-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "recommendation"
+  },
+  {
+    "en": "Targeted Offer",
+    "zh": "定向优惠",
+    "domains": [
+      "industry-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "targeted-offer"
+  },
+  {
+    "en": "Retention Offer",
+    "zh": "留存优惠",
+    "domains": [
+      "industry-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "retention-offer"
+  },
+  {
+    "en": "Comeback Reward",
+    "zh": "回流奖励",
+    "domains": [
+      "industry-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "comeback-reward"
+  },
+  {
+    "en": "Loyalty Program",
+    "zh": "忠诚计划",
+    "domains": [
+      "industry-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "loyalty-program"
+  },
+  {
+    "en": "Loyalty Point",
+    "zh": "忠诚积分",
+    "domains": [
+      "industry-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "loyalty-point"
+  },
+  {
+    "en": "VIP Program",
+    "zh": "贵宾计划",
+    "domains": [
+      "industry-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "vip-program"
+  },
+  {
+    "en": "Membership",
+    "zh": "会员制",
+    "domains": [
+      "industry-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "membership"
+  },
+  {
+    "en": "Subscription Retention",
+    "zh": "订阅留存",
+    "domains": [
+      "industry-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "subscription-retention"
+  },
+  {
+    "en": "Cancellation Rate",
+    "zh": "取消率",
+    "domains": [
+      "industry-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cancellation-rate"
+  },
+  {
+    "en": "Save Offer",
+    "zh": "挽留优惠",
+    "domains": [
+      "industry-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "save-offer"
+  },
+  {
+    "en": "Exit Survey",
+    "zh": "离开调查",
+    "domains": [
+      "industry-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "exit-survey"
+  },
+  {
+    "en": "Churn Survey",
+    "zh": "流失调查",
+    "domains": [
+      "industry-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "churn-survey"
+  },
+  {
+    "en": "Retention Driver",
+    "zh": "留存驱动因素",
+    "domains": [
+      "industry-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "retention-driver"
+  },
+  {
+    "en": "Churn Driver",
+    "zh": "流失驱动因素",
+    "domains": [
+      "industry-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "churn-driver"
+  },
+  {
+    "en": "Retention Model",
+    "zh": "留存模型",
+    "domains": [
+      "industry-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "retention-model"
+  },
+  {
+    "en": "Churn Model",
+    "zh": "流失模型",
+    "domains": [
+      "industry-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "churn-model"
+  },
+  {
+    "en": "Retention Forecast",
+    "zh": "留存预测",
+    "domains": [
+      "industry-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "retention-forecast"
+  }
+]

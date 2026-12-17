@@ -1,0 +1,20 @@
+[
+{"id": "requirements-engineering", "en": "Requirements Engineering", "zh": "需求工程", "domains": ["18软件工程"], "types": ["concept"], "technologies": ["c"]},
+{"id": "functional-requirement", "en": "Functional Requirement", "zh": "功能需求", "domains": ["18软件工程"], "types": ["concept"], "technologies": ["c"]},
+{"id": "nonfunctional-requirement", "en": "Nonfunctional Requirement", "zh": "非功能需求", "domains": ["18软件工程"], "types": ["concept"], "technologies": ["c"]},
+{"id": "use-case", "en": "Use Case", "zh": "用例", "domains": ["18软件工程"], "types": ["concept"], "technologies": ["c"]},
+{"id": "requirements-traceability", "en": "Requirements Traceability", "zh": "需求可追踪性", "domains": ["18软件工程"], "types": ["concept"], "technologies": ["c"]},
+{"id": "code-smell", "en": "Code Smell", "zh": "代码异味", "domains": ["18软件工程"], "types": ["concept"], "technologies": ["c"]},
+{"id": "behavior-preservation", "en": "Behavior Preservation", "zh": "行为保持", "domains": ["18软件工程"], "types": ["concept"], "technologies": ["c"]},
+{"id": "long-method", "en": "Long Method", "zh": "过长方法", "domains": ["18软件工程"], "types": ["concept"], "technologies": ["c"]},
+{"id": "duplicate-code", "en": "Duplicate Code", "zh": "重复代码", "domains": ["18软件工程"], "types": ["concept"], "technologies": ["c"]},
+{"id": "dead-code", "en": "Dead Code", "zh": "死代码", "domains": ["18软件工程"], "types": ["concept"], "technologies": ["c"]},
+{"id": "speculative-generality", "en": "Speculative Generality", "zh": "推测性泛化", "domains": ["18软件工程"], "types": ["concept"], "technologies": ["c"]},
+{"id": "cyclomatic-complexity", "en": "Cyclomatic Complexity", "zh": "圈复杂度", "domains": ["18软件工程"], "types": ["concept"], "technologies": ["c"]},
+{"id": "single-responsibility", "en": "Single Responsibility", "zh": "单一职责", "domains": ["18软件工程"], "types": ["concept"], "technologies": ["c"]},
+{"id": "liskov-substitution", "en": "Liskov Substitution", "zh": "里氏替换", "domains": ["18软件工程"], "types": ["concept"], "technologies": ["c"]},
+{"id": "interface-segregation", "en": "Interface Segregation", "zh": "接口隔离", "domains": ["18软件工程"], "types": ["concept"], "technologies": ["c"]},
+{"id": "dependency-inversion", "en": "Dependency Inversion", "zh": "依赖倒置", "domains": ["18软件工程"], "types": ["concept"], "technologies": ["c"]},
+{"id": "composition-over-inheritance", "en": "Composition Over Inheritance", "zh": "组合优于继承", "domains": ["18软件工程"], "types": ["concept"], "technologies": ["c"]},
+{"id": "inversion-of-control", "en": "Inversion Of Control", "zh": "控制反转", "domains": ["18软件工程"], "types": ["concept"], "technologies": ["c"]}
+]

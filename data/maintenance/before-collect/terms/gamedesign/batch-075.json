@@ -1,0 +1,964 @@
+[
+  {
+    "en": "Carpentry",
+    "zh": "木工",
+    "domains": [
+      "gamedesign-137"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "carpentry"
+  },
+  {
+    "en": "Weaving",
+    "zh": "织布",
+    "domains": [
+      "gamedesign-137"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "weaving"
+  },
+  {
+    "en": "Spinning",
+    "zh": "纺纱",
+    "domains": [
+      "gamedesign-137"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "spinning"
+  },
+  {
+    "en": "Tanning",
+    "zh": "鞣制",
+    "domains": [
+      "gamedesign-137"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "tanning"
+  },
+  {
+    "en": "Masonry",
+    "zh": "石工",
+    "domains": [
+      "gamedesign-137"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "masonry"
+  },
+  {
+    "en": "Pottery",
+    "zh": "制陶",
+    "domains": [
+      "gamedesign-137"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "pottery"
+  },
+  {
+    "en": "Glassblowing",
+    "zh": "吹制玻璃",
+    "domains": [
+      "gamedesign-137"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "glassblowing"
+  },
+  {
+    "en": "Papermaking",
+    "zh": "造纸",
+    "domains": [
+      "gamedesign-137"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "papermaking"
+  },
+  {
+    "en": "Bookbinding",
+    "zh": "装订",
+    "domains": [
+      "gamedesign-137"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "bookbinding"
+  },
+  {
+    "en": "Distillation",
+    "zh": "蒸馏",
+    "domains": [
+      "gamedesign-137"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "distillation"
+  },
+  {
+    "en": "Fermentation",
+    "zh": "发酵",
+    "domains": [
+      "gamedesign-137"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "fermentation"
+  },
+  {
+    "en": "Composting",
+    "zh": "堆肥",
+    "domains": [
+      "gamedesign-137"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "composting"
+  },
+  {
+    "en": "Seed Saving",
+    "zh": "留种",
+    "domains": [
+      "gamedesign-137"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "seed-saving"
+  },
+  {
+    "en": "Selective Breeding",
+    "zh": "选育",
+    "domains": [
+      "gamedesign-137"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "selective-breeding"
+  },
+  {
+    "en": "Crossbreeding",
+    "zh": "杂交育种",
+    "domains": [
+      "gamedesign-137"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "crossbreeding"
+  },
+  {
+    "en": "Grafting",
+    "zh": "嫁接",
+    "domains": [
+      "gamedesign-137"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "grafting"
+  },
+  {
+    "en": "Crafting Order",
+    "zh": "制造订单",
+    "domains": [
+      "gamedesign-137"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "crafting-order"
+  },
+  {
+    "en": "Crafting License",
+    "zh": "制作许可",
+    "domains": [
+      "gamedesign-137"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "crafting-license"
+  },
+  {
+    "en": "Recipe Book",
+    "zh": "配方书",
+    "domains": [
+      "gamedesign-137"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "recipe-book"
+  },
+  {
+    "en": "Recipe Unlock",
+    "zh": "配方解锁",
+    "domains": [
+      "gamedesign-137"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "recipe-unlock"
+  },
+  {
+    "en": "Recipe Fragment",
+    "zh": "配方碎片",
+    "domains": [
+      "gamedesign-137"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "recipe-fragment"
+  },
+  {
+    "en": "Shapeless Recipe",
+    "zh": "无序配方",
+    "domains": [
+      "gamedesign-137"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "shapeless-recipe"
+  },
+  {
+    "en": "Shaped Recipe",
+    "zh": "有序配方",
+    "domains": [
+      "gamedesign-137"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "shaped-recipe"
+  },
+  {
+    "en": "Ingredient",
+    "zh": "原料",
+    "domains": [
+      "gamedesign-137"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "ingredient"
+  },
+  {
+    "en": "Reagent",
+    "zh": "试剂",
+    "domains": [
+      "gamedesign-137"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "reagent"
+  },
+  {
+    "en": "Catalyst",
+    "zh": "催化剂",
+    "domains": [
+      "gamedesign-137"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "catalyst"
+  },
+  {
+    "en": "Intermediate Product",
+    "zh": "中间产品",
+    "domains": [
+      "gamedesign-137"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "intermediate-product"
+  },
+  {
+    "en": "Raw Material",
+    "zh": "原材料",
+    "domains": [
+      "gamedesign-137"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "raw-material"
+  },
+  {
+    "en": "Rare Material",
+    "zh": "稀有材料",
+    "domains": [
+      "gamedesign-137"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "rare-material"
+  },
+  {
+    "en": "Crafting Tool",
+    "zh": "制作工具",
+    "domains": [
+      "gamedesign-137"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "crafting-tool"
+  },
+  {
+    "en": "Crafting Fee",
+    "zh": "制作费用",
+    "domains": [
+      "gamedesign-137"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "crafting-fee"
+  },
+  {
+    "en": "Crafting Yield",
+    "zh": "制作产量",
+    "domains": [
+      "gamedesign-137"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "crafting-yield"
+  },
+  {
+    "en": "Crafting Speed",
+    "zh": "制作速度",
+    "domains": [
+      "gamedesign-137"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "crafting-speed"
+  },
+  {
+    "en": "Crafting Success Rate",
+    "zh": "制作成功率",
+    "domains": [
+      "gamedesign-137"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "crafting-success-rate"
+  },
+  {
+    "en": "Critical Success",
+    "zh": "大成功",
+    "domains": [
+      "gamedesign-137"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "critical-success"
+  },
+  {
+    "en": "Perfect Craft",
+    "zh": "完美制作",
+    "domains": [
+      "gamedesign-137"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "perfect-craft"
+  },
+  {
+    "en": "Auto-Crafting",
+    "zh": "自动合成",
+    "domains": [
+      "gamedesign-137"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "auto-crafting"
+  },
+  {
+    "en": "Assembly Line",
+    "zh": "流水线",
+    "domains": [
+      "gamedesign-137"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "assembly-line"
+  },
+  {
+    "en": "Assembler",
+    "zh": "装配机",
+    "domains": [
+      "gamedesign-137"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "assembler"
+  },
+  {
+    "en": "Furnace",
+    "zh": "熔炉",
+    "domains": [
+      "gamedesign-137"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "furnace"
+  },
+  {
+    "en": "Kiln",
+    "zh": "窑炉",
+    "domains": [
+      "gamedesign-137"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "kiln"
+  },
+  {
+    "en": "Loom",
+    "zh": "织布机",
+    "domains": [
+      "gamedesign-137"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "loom"
+  },
+  {
+    "en": "Workbench",
+    "zh": "工作台",
+    "domains": [
+      "gamedesign-137"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "workbench"
+  },
+  {
+    "en": "Boss Drop",
+    "zh": "首领掉落",
+    "domains": [
+      "gamedesign-130"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "boss-drop"
+  },
+  {
+    "en": "Round Robin Loot",
+    "zh": "轮流拾取",
+    "domains": [
+      "gamedesign-130"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "round-robin-loot"
+  },
+  {
+    "en": "Free-for-All Loot",
+    "zh": "自由拾取",
+    "domains": [
+      "gamedesign-130"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "free-for-all-loot"
+  },
+  {
+    "en": "Group Loot",
+    "zh": "队伍拾取",
+    "domains": [
+      "gamedesign-130"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "group-loot"
+  },
+  {
+    "en": "Loot Council",
+    "zh": "战利品委员会",
+    "domains": [
+      "gamedesign-130"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "loot-council"
+  },
+  {
+    "en": "Loot Lockout",
+    "zh": "拾取锁定",
+    "domains": [
+      "gamedesign-130"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "loot-lockout"
+  },
+  {
+    "en": "Raid Lockout",
+    "zh": "团队副本进度锁定",
+    "domains": [
+      "gamedesign-130"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "raid-lockout"
+  },
+  {
+    "en": "Speed Bonus",
+    "zh": "速度奖励",
+    "domains": [
+      "gamedesign-130"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "speed-bonus"
+  },
+  {
+    "en": "Combo Bonus",
+    "zh": "连击奖励",
+    "domains": [
+      "gamedesign-130"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "combo-bonus"
+  },
+  {
+    "en": "Streak Bonus",
+    "zh": "连胜加成",
+    "domains": [
+      "gamedesign-130"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "streak-bonus"
+  },
+  {
+    "en": "No-Damage Bonus",
+    "zh": "无伤奖励",
+    "domains": [
+      "gamedesign-130"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "no-damage-bonus"
+  },
+  {
+    "en": "Perfect Clear",
+    "zh": "全清奖励",
+    "domains": [
+      "gamedesign-130"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "perfect-clear"
+  },
+  {
+    "en": "First Kill",
+    "zh": "首杀",
+    "domains": [
+      "gamedesign-130"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "first-kill"
+  },
+  {
+    "en": "Achievement Reward",
+    "zh": "成就奖励",
+    "domains": [
+      "gamedesign-130"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "achievement-reward"
+  },
+  {
+    "en": "Reward Choice",
+    "zh": "奖励选择",
+    "domains": [
+      "gamedesign-130"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "reward-choice"
+  },
+  {
+    "en": "Reward Preview",
+    "zh": "奖励预览",
+    "domains": [
+      "gamedesign-130"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "reward-preview"
+  },
+  {
+    "en": "Reward Claim",
+    "zh": "领取奖励",
+    "domains": [
+      "gamedesign-130"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "reward-claim"
+  },
+  {
+    "en": "Deferred Reward",
+    "zh": "延后发放奖励",
+    "domains": [
+      "gamedesign-130"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "deferred-reward"
+  },
+  {
+    "en": "Random Reward",
+    "zh": "随机奖励",
+    "domains": [
+      "gamedesign-130"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "random-reward"
+  },
+  {
+    "en": "Cumulative Reward",
+    "zh": "累积奖励",
+    "domains": [
+      "gamedesign-130"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "cumulative-reward"
+  },
+  {
+    "en": "Offline Reward",
+    "zh": "离线收益",
+    "domains": [
+      "gamedesign-130"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "offline-reward"
+  },
+  {
+    "en": "Return Bonus",
+    "zh": "回归奖励",
+    "domains": [
+      "gamedesign-130"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "return-bonus"
+  },
+  {
+    "en": "Jackpot",
+    "zh": "头奖",
+    "domains": [
+      "gamedesign-130"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "jackpot"
+  },
+  {
+    "en": "Bounty Board",
+    "zh": "悬赏板",
+    "domains": [
+      "gamedesign-130"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "bounty-board"
+  },
+  {
+    "en": "Treasure Map",
+    "zh": "藏宝图",
+    "domains": [
+      "gamedesign-130",
+      "visual-56",
+      "humanities-34"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "treasure-map"
+  },
+  {
+    "en": "Collection Set",
+    "zh": "收藏套组",
+    "domains": [
+      "gamedesign-135"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "collection-set"
+  },
+  {
+    "en": "Missing Entry",
+    "zh": "未收集条目",
+    "domains": [
+      "gamedesign-135"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "missing-entry"
+  },
+  {
+    "en": "Collection Reward",
+    "zh": "收集奖励",
+    "domains": [
+      "gamedesign-135"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "collection-reward"
+  },
+  {
+    "en": "Duplicate Conversion",
+    "zh": "重复品转换",
+    "domains": [
+      "gamedesign-135"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "duplicate-conversion"
+  },
+  {
+    "en": "Shard Collection",
+    "zh": "碎片收集",
+    "domains": [
+      "gamedesign-135"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "shard-collection"
+  },
+  {
+    "en": "Fragment Exchange",
+    "zh": "碎片兑换",
+    "domains": [
+      "gamedesign-135"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "fragment-exchange"
+  },
+  {
+    "en": "Card Pack",
+    "zh": "卡包",
+    "domains": [
+      "gamedesign-135"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "card-pack"
+  },
+  {
+    "en": "Booster Draft",
+    "zh": "补充包轮抽",
+    "domains": [
+      "gamedesign-135"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "booster-draft"
+  },
+  {
+    "en": "Foil Card",
+    "zh": "闪卡",
+    "domains": [
+      "gamedesign-135"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "foil-card"
+  },
+  {
+    "en": "Alternate Art Card",
+    "zh": "异画卡",
+    "domains": [
+      "gamedesign-135"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "alternate-art-card"
+  },
+  {
+    "en": "Card Rarity",
+    "zh": "卡牌稀有度",
+    "domains": [
+      "gamedesign-135"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "card-rarity"
+  },
+  {
+    "en": "Card Collection",
+    "zh": "卡牌收藏",
+    "domains": [
+      "gamedesign-135"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "card-collection"
+  }
+]

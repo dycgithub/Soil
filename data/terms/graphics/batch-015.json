@@ -1,0 +1,1258 @@
+[
+  {
+    "en": "Adobe RGB",
+    "zh": "Adobe RGB 色彩空间",
+    "domains": [
+      "graphics-3"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "adobe-rgb"
+  },
+  {
+    "en": "Display P3",
+    "zh": "显示器P3色彩空间",
+    "domains": [
+      "graphics-3"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "display-p3"
+  },
+  {
+    "en": "Rec. 709",
+    "zh": "高清电视色彩标准",
+    "domains": [
+      "graphics-3"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "rec-709"
+  },
+  {
+    "en": "Rec. 2020",
+    "zh": "超高清电视色彩标准",
+    "domains": [
+      "graphics-3"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "rec-2020"
+  },
+  {
+    "en": "ACES",
+    "zh": "学院色彩编码系统",
+    "domains": [
+      "graphics-3"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "aces"
+  },
+  {
+    "en": "ACEScg",
+    "zh": "学院计算机图形工作色彩空间",
+    "domains": [
+      "graphics-3"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "acescg"
+  },
+  {
+    "en": "Color Management",
+    "zh": "色彩管理",
+    "domains": [
+      "graphics-3"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "color-management"
+  },
+  {
+    "en": "ICC Profile",
+    "zh": "国际色彩联盟配置文件",
+    "domains": [
+      "graphics-3"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "icc-profile"
+  },
+  {
+    "en": "Rendering Intent",
+    "zh": "渲染意图",
+    "domains": [
+      "graphics-3"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "rendering-intent"
+  },
+  {
+    "en": "Color Calibration",
+    "zh": "色彩校准",
+    "domains": [
+      "graphics-3"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "color-calibration"
+  },
+  {
+    "en": "Color Depth",
+    "zh": "色深",
+    "domains": [
+      "graphics-3"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "color-depth"
+  },
+  {
+    "en": "Indexed Color",
+    "zh": "索引色",
+    "domains": [
+      "graphics-3"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "indexed-color"
+  },
+  {
+    "en": "True Color",
+    "zh": "真彩色",
+    "domains": [
+      "graphics-3"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "true-color"
+  },
+  {
+    "en": "Floating-Point Texture",
+    "zh": "浮点纹理",
+    "domains": [
+      "graphics-3"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "floating-point-texture"
+  },
+  {
+    "en": "Packed Pixel Format",
+    "zh": "打包像素格式",
+    "domains": [
+      "graphics-3"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "packed-pixel-format"
+  },
+  {
+    "en": "Planar Format",
+    "zh": "平面存储格式",
+    "domains": [
+      "graphics-3"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "planar-format"
+  },
+  {
+    "en": "Radiometry",
+    "zh": "辐射度学",
+    "domains": [
+      "graphics-pbr",
+      "graphics-9",
+      "graphics-58"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "radiometry"
+  },
+  {
+    "en": "Photometry",
+    "zh": "光度学",
+    "domains": [
+      "graphics-pbr",
+      "graphics-9",
+      "graphics-58"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "photometry"
+  },
+  {
+    "en": "Radiant Energy",
+    "zh": "辐射能",
+    "domains": [
+      "graphics-pbr",
+      "graphics-9",
+      "graphics-58"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "radiant-energy"
+  },
+  {
+    "en": "Radiant Flux",
+    "zh": "辐射通量",
+    "domains": [
+      "graphics-pbr",
+      "graphics-9",
+      "graphics-58",
+      "graphics-54"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "radiant-flux"
+  },
+  {
+    "en": "Radiant Intensity",
+    "zh": "辐射强度",
+    "domains": [
+      "graphics-pbr",
+      "graphics-9",
+      "graphics-58",
+      "graphics-54"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "radiant-intensity"
+  },
+  {
+    "en": "Radiance",
+    "zh": "辐亮度",
+    "domains": [
+      "graphics-pbr",
+      "graphics-9",
+      "graphics-58",
+      "graphics-54"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "radiance"
+  },
+  {
+    "en": "Irradiance",
+    "zh": "辐照度",
+    "domains": [
+      "graphics-pbr",
+      "graphics-9",
+      "graphics-58",
+      "graphics-54"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "irradiance"
+  },
+  {
+    "en": "Radiant Exitance",
+    "zh": "辐出度",
+    "domains": [
+      "graphics-pbr",
+      "graphics-9",
+      "graphics-58"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "radiant-exitance"
+  },
+  {
+    "en": "Radiant Exposure",
+    "zh": "辐射曝光量",
+    "domains": [
+      "graphics-pbr",
+      "graphics-9",
+      "graphics-58"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "radiant-exposure"
+  },
+  {
+    "en": "Spectral Radiance",
+    "zh": "光谱辐亮度",
+    "domains": [
+      "graphics-pbr",
+      "graphics-9",
+      "graphics-58"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "spectral-radiance"
+  },
+  {
+    "en": "Spectral Irradiance",
+    "zh": "光谱辐照度",
+    "domains": [
+      "graphics-pbr",
+      "graphics-9",
+      "graphics-58"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "spectral-irradiance"
+  },
+  {
+    "en": "Spectral Power Distribution",
+    "zh": "光谱功率分布",
+    "domains": [
+      "graphics-pbr",
+      "graphics-9",
+      "graphics-58"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "spectral-power-distribution"
+  },
+  {
+    "en": "Spectral Reflectance",
+    "zh": "光谱反射率",
+    "domains": [
+      "graphics-pbr",
+      "graphics-9",
+      "graphics-58"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "spectral-reflectance"
+  },
+  {
+    "en": "Luminous Flux",
+    "zh": "光通量",
+    "domains": [
+      "graphics-pbr",
+      "graphics-9",
+      "graphics-58",
+      "graphics-55"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "luminous-flux"
+  },
+  {
+    "en": "Luminous Intensity",
+    "zh": "发光强度",
+    "domains": [
+      "graphics-pbr",
+      "graphics-9",
+      "graphics-58"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "luminous-intensity"
+  },
+  {
+    "en": "Illuminance",
+    "zh": "照度",
+    "domains": [
+      "graphics-pbr",
+      "graphics-9",
+      "graphics-58",
+      "graphics-55"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "illuminance"
+  },
+  {
+    "en": "Luminous Efficacy",
+    "zh": "发光效能",
+    "domains": [
+      "graphics-pbr",
+      "graphics-9",
+      "graphics-58"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "luminous-efficacy"
+  },
+  {
+    "en": "Luminous Efficiency Function",
+    "zh": "视见函数",
+    "domains": [
+      "graphics-pbr",
+      "graphics-9",
+      "graphics-58"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "luminous-efficiency-function"
+  },
+  {
+    "en": "Candela",
+    "zh": "坎德拉",
+    "domains": [
+      "graphics-pbr",
+      "graphics-9",
+      "graphics-58",
+      "graphics-55"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "candela"
+  },
+  {
+    "en": "Lux",
+    "zh": "勒克斯",
+    "domains": [
+      "graphics-pbr",
+      "graphics-9",
+      "graphics-58",
+      "graphics-55"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "lux"
+  },
+  {
+    "en": "Lumen",
+    "zh": "流明",
+    "domains": [
+      "graphics-pbr",
+      "graphics-9",
+      "graphics-58",
+      "graphics-55"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "lumen"
+  },
+  {
+    "en": "Nit",
+    "zh": "尼特",
+    "domains": [
+      "graphics-pbr",
+      "graphics-9",
+      "graphics-58"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "nit"
+  },
+  {
+    "en": "Irradiance Map",
+    "zh": "辐照度贴图",
+    "domains": [
+      "graphics-pbr",
+      "graphics-9",
+      "graphics-58"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "irradiance-map"
+  },
+  {
+    "en": "Incident Radiance",
+    "zh": "入射辐亮度",
+    "domains": [
+      "graphics-pbr",
+      "graphics-9",
+      "graphics-58"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "incident-radiance"
+  },
+  {
+    "en": "Outgoing Radiance",
+    "zh": "出射辐亮度",
+    "domains": [
+      "graphics-pbr",
+      "graphics-9",
+      "graphics-58"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "outgoing-radiance"
+  },
+  {
+    "en": "Emitted Radiance",
+    "zh": "发射辐亮度",
+    "domains": [
+      "graphics-pbr",
+      "graphics-9",
+      "graphics-58"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "emitted-radiance"
+  },
+  {
+    "en": "Projected Solid Angle",
+    "zh": "投影立体角",
+    "domains": [
+      "graphics-pbr",
+      "graphics-9",
+      "graphics-58"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "projected-solid-angle"
+  },
+  {
+    "en": "Differential Area",
+    "zh": "微分面积",
+    "domains": [
+      "graphics-pbr",
+      "graphics-9",
+      "graphics-58"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "differential-area"
+  },
+  {
+    "en": "Surface Normal",
+    "zh": "表面法线",
+    "domains": [
+      "graphics-pbr",
+      "graphics-9",
+      "graphics-58"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "surface-normal"
+  },
+  {
+    "en": "Geometric Normal",
+    "zh": "几何法线",
+    "domains": [
+      "graphics-pbr",
+      "graphics-9",
+      "graphics-58"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "geometric-normal"
+  },
+  {
+    "en": "Shading Normal",
+    "zh": "着色法线",
+    "domains": [
+      "graphics-pbr",
+      "graphics-9",
+      "graphics-58"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "shading-normal"
+  },
+  {
+    "en": "Incident Direction",
+    "zh": "入射方向",
+    "domains": [
+      "graphics-pbr",
+      "graphics-9",
+      "graphics-58"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "incident-direction"
+  },
+  {
+    "en": "Outgoing Direction",
+    "zh": "出射方向",
+    "domains": [
+      "graphics-pbr",
+      "graphics-9",
+      "graphics-58"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "outgoing-direction"
+  },
+  {
+    "en": "Half Vector",
+    "zh": "半程向量",
+    "domains": [
+      "graphics-pbr",
+      "graphics-9",
+      "graphics-58"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "half-vector"
+  },
+  {
+    "en": "Grazing Angle",
+    "zh": "掠射角",
+    "domains": [
+      "graphics-pbr",
+      "graphics-9",
+      "graphics-58"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "grazing-angle"
+  },
+  {
+    "en": "Normal Incidence",
+    "zh": "正入射",
+    "domains": [
+      "graphics-pbr",
+      "graphics-9",
+      "graphics-58"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "normal-incidence"
+  },
+  {
+    "en": "Angle of Incidence",
+    "zh": "入射角",
+    "domains": [
+      "graphics-pbr",
+      "graphics-9",
+      "graphics-58"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "angle-of-incidence"
+  },
+  {
+    "en": "Angle of Reflection",
+    "zh": "反射角",
+    "domains": [
+      "graphics-pbr",
+      "graphics-9",
+      "graphics-58"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "angle-of-reflection"
+  },
+  {
+    "en": "Angle of Refraction",
+    "zh": "折射角",
+    "domains": [
+      "graphics-pbr",
+      "graphics-9",
+      "graphics-58"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "angle-of-refraction"
+  },
+  {
+    "en": "Specular Lobe",
+    "zh": "镜面反射瓣",
+    "domains": [
+      "graphics-pbr",
+      "graphics-9",
+      "graphics-58"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "specular-lobe"
+  },
+  {
+    "en": "Diffuse Lobe",
+    "zh": "漫反射瓣",
+    "domains": [
+      "graphics-pbr",
+      "graphics-9",
+      "graphics-58"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "diffuse-lobe"
+  },
+  {
+    "en": "Fresnel Reflectance",
+    "zh": "菲涅尔反射率",
+    "domains": [
+      "graphics-pbr",
+      "graphics-9",
+      "graphics-58"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "fresnel-reflectance"
+  },
+  {
+    "en": "Diffuse Reflectance",
+    "zh": "漫反射率",
+    "domains": [
+      "graphics-pbr",
+      "graphics-9",
+      "graphics-58"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "diffuse-reflectance"
+  },
+  {
+    "en": "Directional-Hemispherical Reflectance",
+    "zh": "方向半球反射率",
+    "domains": [
+      "graphics-pbr",
+      "graphics-9",
+      "graphics-58"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "directional-hemispherical-reflectance"
+  },
+  {
+    "en": "Bihemispherical Reflectance",
+    "zh": "双半球反射率",
+    "domains": [
+      "graphics-pbr",
+      "graphics-9",
+      "graphics-58"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "bihemispherical-reflectance"
+  },
+  {
+    "en": "Spectral Rendering",
+    "zh": "光谱渲染",
+    "domains": [
+      "graphics-pbr",
+      "graphics-9",
+      "graphics-58"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "spectral-rendering"
+  },
+  {
+    "en": "Wavelength Sampling",
+    "zh": "波长采样",
+    "domains": [
+      "graphics-pbr",
+      "graphics-9",
+      "graphics-58"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "wavelength-sampling"
+  },
+  {
+    "en": "Spectral Upsampling",
+    "zh": "光谱上采样",
+    "domains": [
+      "graphics-pbr",
+      "graphics-9",
+      "graphics-58"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "spectral-upsampling"
+  },
+  {
+    "en": "Planckian Locus",
+    "zh": "黑体轨迹",
+    "domains": [
+      "graphics-pbr",
+      "graphics-9",
+      "graphics-58"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "planckian-locus"
+  },
+  {
+    "en": "Correlated Color Temperature",
+    "zh": "相关色温",
+    "domains": [
+      "graphics-pbr",
+      "graphics-9",
+      "graphics-58"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "correlated-color-temperature"
+  },
+  {
+    "en": "Color Rendering Index",
+    "zh": "显色指数",
+    "domains": [
+      "graphics-pbr",
+      "graphics-9",
+      "graphics-58"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "color-rendering-index"
+  },
+  {
+    "en": "Light Transport",
+    "zh": "光传输",
+    "domains": [
+      "graphics-pbr",
+      "graphics-9",
+      "graphics-58",
+      "graphics-57"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "light-transport"
+  },
+  {
+    "en": "Energy Conservation",
+    "zh": "能量守恒",
+    "domains": [
+      "graphics-pbr",
+      "graphics-9",
+      "graphics-58",
+      "classical-mechanics"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "energy-conservation"
+  },
+  {
+    "en": "Helmholtz Reciprocity",
+    "zh": "亥姆霍兹互易性",
+    "domains": [
+      "graphics-pbr",
+      "graphics-9",
+      "graphics-58"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "helmholtz-reciprocity"
+  },
+  {
+    "en": "Rendering Equation",
+    "zh": "渲染方程",
+    "domains": [
+      "graphics-pbr",
+      "graphics-9",
+      "graphics-58",
+      "graphics-56"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "rendering-equation"
+  },
+  {
+    "en": "Radiative Transfer Equation",
+    "zh": "辐射传输方程",
+    "domains": [
+      "graphics-pbr",
+      "graphics-9",
+      "graphics-58"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "radiative-transfer-equation"
+  },
+  {
+    "en": "Lambert's Cosine Law",
+    "zh": "朗伯余弦定律",
+    "domains": [
+      "graphics-pbr",
+      "graphics-9",
+      "graphics-58"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "law"
+    ],
+    "id": "lambert-s-cosine-law"
+  },
+  {
+    "en": "Planck's Law",
+    "zh": "普朗克定律",
+    "domains": [
+      "graphics-pbr",
+      "graphics-9",
+      "graphics-58"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "law"
+    ],
+    "id": "planck-s-law"
+  },
+  {
+    "en": "Stefan-Boltzmann Law",
+    "zh": "斯特藩–玻尔兹曼定律",
+    "domains": [
+      "graphics-pbr",
+      "graphics-9",
+      "graphics-58"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "law"
+    ],
+    "id": "stefan-boltzmann-law"
+  },
+  {
+    "en": "Wien's Displacement Law",
+    "zh": "维恩位移定律",
+    "domains": [
+      "graphics-pbr",
+      "graphics-9",
+      "graphics-58"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "law"
+    ],
+    "id": "wien-s-displacement-law"
+  },
+  {
+    "en": "Specular Reflection",
+    "zh": "镜面反射",
+    "domains": [
+      "graphics-21",
+      "graphics-11"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "specular-reflection"
+  },
+  {
+    "en": "Diffuse Reflection",
+    "zh": "漫反射",
+    "domains": [
+      "graphics-21",
+      "graphics-11"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "diffuse-reflection"
+  },
+  {
+    "en": "Glossy Reflection",
+    "zh": "光泽反射",
+    "domains": [
+      "graphics-21",
+      "graphics-11"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "glossy-reflection"
+  },
+  {
+    "en": "Retroreflection",
+    "zh": "回归反射",
+    "domains": [
+      "graphics-21",
+      "graphics-11"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "retroreflection"
+  }
+]

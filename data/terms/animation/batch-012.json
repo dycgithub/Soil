@@ -1,0 +1,1140 @@
+[
+  {
+    "en": "Sculpt Deformer",
+    "zh": "雕刻变形器",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "sculpt-deformer"
+  },
+  {
+    "en": "Sine Deformer",
+    "zh": "正弦变形器",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "sine-deformer"
+  },
+  {
+    "en": "Squash Deformer",
+    "zh": "挤压变形器",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "squash-deformer"
+  },
+  {
+    "en": "Flare Deformer",
+    "zh": "扩口变形器",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "flare-deformer"
+  },
+  {
+    "en": "Wave Deformer",
+    "zh": "波浪变形器",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "wave-deformer"
+  },
+  {
+    "en": "Laplacian Deformation",
+    "zh": "拉普拉斯变形",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "laplacian-deformation"
+  },
+  {
+    "en": "Surface Deformation",
+    "zh": "表面变形",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "surface-deformation"
+  },
+  {
+    "en": "Nonlinear Deformation",
+    "zh": "非线性变形",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "nonlinear-deformation"
+  },
+  {
+    "en": "Point Cache",
+    "zh": "点缓存",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "point-cache"
+  },
+  {
+    "en": "Geometry Cache",
+    "zh": "几何缓存",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "geometry-cache"
+  },
+  {
+    "en": "Mesh Sequence",
+    "zh": "网格序列",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "mesh-sequence"
+  },
+  {
+    "en": "Soft Body Simulation",
+    "zh": "软体模拟",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "soft-body-simulation"
+  },
+  {
+    "en": "Cloth Simulation",
+    "zh": "布料模拟",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "cloth-simulation"
+  },
+  {
+    "en": "Hair Simulation",
+    "zh": "毛发模拟",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "hair-simulation"
+  },
+  {
+    "en": "Wrinkle Map",
+    "zh": "皱纹贴图",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "wrinkle-map"
+  },
+  {
+    "en": "Facial Blendshape",
+    "zh": "面部混合形状",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "facial-blendshape"
+  },
+  {
+    "en": "Facial Action Coding System",
+    "zh": "面部动作编码系统",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "facial-action-coding-system"
+  },
+  {
+    "en": "Action Unit",
+    "zh": "面部动作单元",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "action-unit"
+  },
+  {
+    "en": "Viseme",
+    "zh": "视素",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "viseme"
+  },
+  {
+    "en": "Coarticulation",
+    "zh": "协同发音",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "coarticulation"
+  },
+  {
+    "en": "Facial Performance Capture",
+    "zh": "面部表演捕捉",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "facial-performance-capture"
+  },
+  {
+    "en": "Jaw Open",
+    "zh": "下颌张开",
+    "domains": [
+      "animation-25",
+      "animation-26"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "action"
+    ],
+    "id": "jaw-open"
+  },
+  {
+    "en": "Brow Raise",
+    "zh": "抬眉",
+    "domains": [
+      "animation-25",
+      "animation-26"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "action"
+    ],
+    "id": "brow-raise"
+  },
+  {
+    "en": "Brow Lower",
+    "zh": "眉头下压",
+    "domains": [
+      "animation-25",
+      "animation-26"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "action"
+    ],
+    "id": "brow-lower"
+  },
+  {
+    "en": "Cheek Puff",
+    "zh": "鼓腮",
+    "domains": [
+      "animation-25",
+      "animation-26"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "action"
+    ],
+    "id": "cheek-puff"
+  },
+  {
+    "en": "Nose Wrinkle",
+    "zh": "皱鼻",
+    "domains": [
+      "animation-25",
+      "animation-26"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "action"
+    ],
+    "id": "nose-wrinkle"
+  },
+  {
+    "en": "Lip Pucker",
+    "zh": "噘嘴",
+    "domains": [
+      "animation-25",
+      "animation-26"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "action"
+    ],
+    "id": "lip-pucker"
+  },
+  {
+    "en": "Lip Press",
+    "zh": "抿唇",
+    "domains": [
+      "animation-25",
+      "animation-26"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "action"
+    ],
+    "id": "lip-press"
+  },
+  {
+    "en": "Lip Stretch",
+    "zh": "咧嘴",
+    "domains": [
+      "animation-25",
+      "animation-26"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "action"
+    ],
+    "id": "lip-stretch"
+  },
+  {
+    "en": "Eye Squint",
+    "zh": "眯眼",
+    "domains": [
+      "animation-25",
+      "animation-26"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "action"
+    ],
+    "id": "eye-squint"
+  },
+  {
+    "en": "Wink",
+    "zh": "单眼眨眼",
+    "domains": [
+      "animation-25",
+      "animation-26"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "action"
+    ],
+    "id": "wink"
+  },
+  {
+    "en": "Sneer",
+    "zh": "冷笑",
+    "domains": [
+      "animation-25",
+      "animation-26"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "action"
+    ],
+    "id": "sneer"
+  },
+  {
+    "en": "Grimace",
+    "zh": "扮鬼脸",
+    "domains": [
+      "animation-25",
+      "animation-26"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "action"
+    ],
+    "id": "grimace"
+  },
+  {
+    "en": "Frown",
+    "zh": "皱眉",
+    "domains": [
+      "animation-25",
+      "animation-26"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "action"
+    ],
+    "id": "frown"
+  },
+  {
+    "en": "Scowl",
+    "zh": "怒视",
+    "domains": [
+      "animation-25",
+      "animation-26"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "action"
+    ],
+    "id": "scowl"
+  },
+  {
+    "en": "Smirk",
+    "zh": "得意笑",
+    "domains": [
+      "animation-25",
+      "animation-26"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "action"
+    ],
+    "id": "smirk"
+  },
+  {
+    "en": "Grin",
+    "zh": "露齿笑",
+    "domains": [
+      "animation-25",
+      "animation-26"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "action"
+    ],
+    "id": "grin"
+  },
+  {
+    "en": "Eye Roll",
+    "zh": "翻白眼",
+    "domains": [
+      "animation-25",
+      "animation-26"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "action"
+    ],
+    "id": "eye-roll"
+  },
+  {
+    "en": "Optical Motion Capture",
+    "zh": "光学动作捕捉",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "optical-motion-capture"
+  },
+  {
+    "en": "Markerless Motion Capture",
+    "zh": "无标记动作捕捉",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "markerless-motion-capture"
+  },
+  {
+    "en": "Inertial Motion Capture",
+    "zh": "惯性动作捕捉",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "inertial-motion-capture"
+  },
+  {
+    "en": "Performance Capture",
+    "zh": "表演捕捉",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "performance-capture"
+  },
+  {
+    "en": "Motion Capture Suit",
+    "zh": "动作捕捉服",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "motion-capture-suit"
+  },
+  {
+    "en": "Motion Capture Volume",
+    "zh": "动作捕捉空间",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "motion-capture-volume"
+  },
+  {
+    "en": "Marker Set",
+    "zh": "标记点集",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "marker-set"
+  },
+  {
+    "en": "Marker Tracking",
+    "zh": "标记点跟踪",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "marker-tracking"
+  },
+  {
+    "en": "Marker Occlusion",
+    "zh": "标记点遮挡",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "marker-occlusion"
+  },
+  {
+    "en": "Gap Filling",
+    "zh": "缺帧填补",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "gap-filling"
+  },
+  {
+    "en": "Motion Cleanup",
+    "zh": "动作数据清理",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "motion-cleanup"
+  },
+  {
+    "en": "Skeleton Fitting",
+    "zh": "骨架拟合",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "skeleton-fitting"
+  },
+  {
+    "en": "Camera Calibration",
+    "zh": "摄像机标定",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "camera-calibration"
+  },
+  {
+    "en": "Live Retargeting",
+    "zh": "实时重定向",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "live-retargeting"
+  },
+  {
+    "en": "Motion Editing",
+    "zh": "动作编辑",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "motion-editing"
+  },
+  {
+    "en": "Additive Animation",
+    "zh": "叠加动画",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "additive-animation"
+  },
+  {
+    "en": "Layered Animation",
+    "zh": "分层动画",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "layered-animation"
+  },
+  {
+    "en": "Animation Blending",
+    "zh": "动画混合",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "animation-blending"
+  },
+  {
+    "en": "Pose Blending",
+    "zh": "姿势混合",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "pose-blending"
+  },
+  {
+    "en": "Per-Bone Blending",
+    "zh": "逐骨骼混合",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "per-bone-blending"
+  },
+  {
+    "en": "Masked Animation",
+    "zh": "遮罩动画",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "masked-animation"
+  },
+  {
+    "en": "Blend Tree",
+    "zh": "混合树",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "blend-tree"
+  },
+  {
+    "en": "Blend Space",
+    "zh": "混合空间",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "blend-space"
+  },
+  {
+    "en": "Blend Weight",
+    "zh": "混合权重",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "blend-weight"
+  },
+  {
+    "en": "Blend Profile",
+    "zh": "混合配置",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "blend-profile"
+  },
+  {
+    "en": "Animation Montage",
+    "zh": "动画蒙太奇",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "animation-montage"
+  },
+  {
+    "en": "Montage Section",
+    "zh": "蒙太奇片段",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "montage-section"
+  },
+  {
+    "en": "Animation Slot",
+    "zh": "动画插槽",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "animation-slot"
+  },
+  {
+    "en": "Animation Blueprint",
+    "zh": "动画蓝图",
+    "domains": [
+      "animation-22",
+      "engine-animation-blueprint"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "animation-blueprint"
+  },
+  {
+    "en": "State Machine Transition",
+    "zh": "状态机过渡",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "state-machine-transition"
+  },
+  {
+    "en": "Exit Time",
+    "zh": "退出时间",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "exit-time"
+  },
+  {
+    "en": "Animation State",
+    "zh": "动画状态",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "animation-state"
+  },
+  {
+    "en": "Animation Controller",
+    "zh": "动画控制器",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "animation-controller"
+  },
+  {
+    "en": "Avatar Mask",
+    "zh": "化身遮罩",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "avatar-mask"
+  },
+  {
+    "en": "Animation Notify",
+    "zh": "动画通知",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "animation-notify"
+  },
+  {
+    "en": "Notify State",
+    "zh": "通知状态",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "notify-state"
+  },
+  {
+    "en": "Sync Marker",
+    "zh": "同步标记",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "sync-marker"
+  },
+  {
+    "en": "Sync Group",
+    "zh": "同步组",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "sync-group"
+  },
+  {
+    "en": "Blend Mask",
+    "zh": "混合遮罩",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "blend-mask"
+  },
+  {
+    "en": "Pose Cache",
+    "zh": "姿势缓存",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "pose-cache"
+  },
+  {
+    "en": "Pose Snapshot",
+    "zh": "姿势快照",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "pose-snapshot"
+  },
+  {
+    "en": "Linked Animation Graph",
+    "zh": "链接动画图",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "linked-animation-graph"
+  }
+]

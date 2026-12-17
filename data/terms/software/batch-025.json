@@ -1,0 +1,1189 @@
+[
+  {
+    "en": "State Machine Event",
+    "zh": "状态机事件",
+    "domains": [
+      "software-17"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "state-machine-event"
+  },
+  {
+    "en": "State Machine Debugger",
+    "zh": "状态机调试器",
+    "domains": [
+      "software-17"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "state-machine-debugger"
+  },
+  {
+    "en": "Event Channel",
+    "zh": "事件通道",
+    "domains": [
+      "software-16"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "event-channel"
+  },
+  {
+    "en": "Event Subscriber",
+    "zh": "事件订阅者",
+    "domains": [
+      "software-16"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "event-subscriber"
+  },
+  {
+    "en": "Event Publisher",
+    "zh": "事件发布者",
+    "domains": [
+      "software-16"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "event-publisher"
+  },
+  {
+    "en": "Event Priority",
+    "zh": "事件优先级",
+    "domains": [
+      "software-16"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "event-priority"
+  },
+  {
+    "en": "Event Filter",
+    "zh": "事件过滤器",
+    "domains": [
+      "software-16"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "event-filter"
+  },
+  {
+    "en": "Event Consumption",
+    "zh": "事件消费",
+    "domains": [
+      "software-16"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "event-consumption"
+  },
+  {
+    "en": "Event Replay",
+    "zh": "事件重放",
+    "domains": [
+      "software-16"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "event-replay"
+  },
+  {
+    "en": "Gameplay Tag Event",
+    "zh": "游戏标签事件",
+    "domains": [
+      "software-16"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "gameplay-tag-event"
+  },
+  {
+    "en": "Damage Event",
+    "zh": "伤害事件",
+    "domains": [
+      "software-16"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "damage-event"
+  },
+  {
+    "en": "Death Event",
+    "zh": "死亡事件",
+    "domains": [
+      "software-16"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "death-event"
+  },
+  {
+    "en": "Spawn Event",
+    "zh": "生成事件",
+    "domains": [
+      "software-16"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "spawn-event"
+  },
+  {
+    "en": "Level Event",
+    "zh": "关卡事件",
+    "domains": [
+      "software-16"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "level-event"
+  },
+  {
+    "en": "Gameplay Script",
+    "zh": "游戏玩法脚本",
+    "domains": [
+      "software-10"
+    ],
+    "technologies": [
+      "unity",
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "gameplay-script"
+  },
+  {
+    "en": "Actor Script",
+    "zh": "演员脚本",
+    "domains": [
+      "software-10"
+    ],
+    "technologies": [
+      "unity",
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "actor-script"
+  },
+  {
+    "en": "Component Script",
+    "zh": "组件脚本",
+    "domains": [
+      "software-10"
+    ],
+    "technologies": [
+      "unity",
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "component-script"
+  },
+  {
+    "en": "Scriptable Event",
+    "zh": "可编程事件",
+    "domains": [
+      "software-10"
+    ],
+    "technologies": [
+      "unity",
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "scriptable-event"
+  },
+  {
+    "en": "Data Driven Gameplay",
+    "zh": "数据驱动玩法",
+    "domains": [
+      "software-10"
+    ],
+    "technologies": [
+      "unity",
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "data-driven-gameplay"
+  },
+  {
+    "en": "Data Asset",
+    "zh": "数据资产",
+    "domains": [
+      "software-10"
+    ],
+    "technologies": [
+      "unity",
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "data-asset"
+  },
+  {
+    "en": "Runtime Config",
+    "zh": "运行时配置",
+    "domains": [
+      "software-10"
+    ],
+    "technologies": [
+      "unity",
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "runtime-config"
+  },
+  {
+    "en": "Cheat Manager",
+    "zh": "作弊管理器",
+    "domains": [
+      "software-10"
+    ],
+    "technologies": [
+      "unity",
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "cheat-manager"
+  },
+  {
+    "en": "Debug Draw",
+    "zh": "调试绘制",
+    "domains": [
+      "software-10"
+    ],
+    "technologies": [
+      "unity",
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "debug-draw"
+  },
+  {
+    "en": "Gameplay Debugger",
+    "zh": "游戏玩法调试器",
+    "domains": [
+      "software-10"
+    ],
+    "technologies": [
+      "unity",
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "gameplay-debugger"
+  },
+  {
+    "en": "Visual Logger",
+    "zh": "可视化日志器",
+    "domains": [
+      "software-10"
+    ],
+    "technologies": [
+      "unity",
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "visual-logger"
+  },
+  {
+    "en": "Replay System",
+    "zh": "回放系统",
+    "domains": [
+      "software-10"
+    ],
+    "technologies": [
+      "unity",
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "replay-system"
+  },
+  {
+    "en": "Demo Recording",
+    "zh": "演示录制",
+    "domains": [
+      "software-10"
+    ],
+    "technologies": [
+      "unity",
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "demo-recording"
+  },
+  {
+    "en": "OnApplicationFocus",
+    "zh": "应用焦点回调",
+    "domains": [
+      "software-10",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "onapplicationfocus"
+  },
+  {
+    "en": "OnApplicationPause",
+    "zh": "应用暂停回调",
+    "domains": [
+      "software-10",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "onapplicationpause"
+  },
+  {
+    "en": "OnApplicationQuit",
+    "zh": "应用退出回调",
+    "domains": [
+      "software-10",
+      "engine-unity",
+      "engine-monobehaviour"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "onapplicationquit"
+  },
+  {
+    "en": "OnValidate",
+    "zh": "数据校验回调",
+    "domains": [
+      "software-10",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "onvalidate"
+  },
+  {
+    "en": "OnGUI",
+    "zh": "即时界面回调",
+    "domains": [
+      "software-10",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "ongui"
+  },
+  {
+    "en": "OnDrawGizmos",
+    "zh": "辅助图形绘制回调",
+    "domains": [
+      "software-10",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "ondrawgizmos"
+  },
+  {
+    "en": "OnDrawGizmosSelected",
+    "zh": "选中时辅助图形绘制回调",
+    "domains": [
+      "software-10",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "ondrawgizmosselected"
+  },
+  {
+    "en": "OnAnimatorMove",
+    "zh": "动画根运动回调",
+    "domains": [
+      "software-10",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "onanimatormove"
+  },
+  {
+    "en": "OnAnimatorIK",
+    "zh": "动画逆向运动学回调",
+    "domains": [
+      "software-10",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "onanimatorik"
+  },
+  {
+    "en": "OnCollisionEnter",
+    "zh": "碰撞开始回调",
+    "domains": [
+      "software-10",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "oncollisionenter"
+  },
+  {
+    "en": "OnCollisionStay",
+    "zh": "碰撞持续回调",
+    "domains": [
+      "software-10",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "oncollisionstay"
+  },
+  {
+    "en": "OnCollisionExit",
+    "zh": "碰撞结束回调",
+    "domains": [
+      "software-10",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "oncollisionexit"
+  },
+  {
+    "en": "OnTriggerEnter",
+    "zh": "进入触发器回调",
+    "domains": [
+      "software-10",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "ontriggerenter"
+  },
+  {
+    "en": "OnTriggerStay",
+    "zh": "停留触发器回调",
+    "domains": [
+      "software-10",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "ontriggerstay"
+  },
+  {
+    "en": "OnTriggerExit",
+    "zh": "离开触发器回调",
+    "domains": [
+      "software-10",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "ontriggerexit"
+  },
+  {
+    "en": "OnControllerColliderHit",
+    "zh": "角色控制器碰撞回调",
+    "domains": [
+      "software-10",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "oncontrollercolliderhit"
+  },
+  {
+    "en": "OnParticleCollision",
+    "zh": "粒子碰撞回调",
+    "domains": [
+      "software-10",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "onparticlecollision"
+  },
+  {
+    "en": "OnTransformParentChanged",
+    "zh": "父级变换变更回调",
+    "domains": [
+      "software-10",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "ontransformparentchanged"
+  },
+  {
+    "en": "OnTransformChildrenChanged",
+    "zh": "子级变换变更回调",
+    "domains": [
+      "software-10",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "ontransformchildrenchanged"
+  },
+  {
+    "en": "OnRectTransformDimensionsChange",
+    "zh": "矩形变换尺寸变更回调",
+    "domains": [
+      "software-10",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "onrecttransformdimensionschange"
+  },
+  {
+    "en": "OnPointerClick",
+    "zh": "指针点击回调",
+    "domains": [
+      "software-10",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "onpointerclick"
+  },
+  {
+    "en": "OnPointerDown",
+    "zh": "指针按下回调",
+    "domains": [
+      "software-10",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "onpointerdown"
+  },
+  {
+    "en": "OnPointerUp",
+    "zh": "指针抬起回调",
+    "domains": [
+      "software-10",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "onpointerup"
+  },
+  {
+    "en": "OnPointerEnter",
+    "zh": "指针进入回调",
+    "domains": [
+      "software-10",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "onpointerenter"
+  },
+  {
+    "en": "OnPointerExit",
+    "zh": "指针离开回调",
+    "domains": [
+      "software-10",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "onpointerexit"
+  },
+  {
+    "en": "OnBeginDrag",
+    "zh": "拖动开始回调",
+    "domains": [
+      "software-10",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "onbegindrag"
+  },
+  {
+    "en": "OnDrag",
+    "zh": "拖动回调",
+    "domains": [
+      "software-10",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "ondrag"
+  },
+  {
+    "en": "OnEndDrag",
+    "zh": "拖动结束回调",
+    "domains": [
+      "software-10",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "onenddrag"
+  },
+  {
+    "en": "OnDrop",
+    "zh": "放下回调",
+    "domains": [
+      "software-10",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "ondrop"
+  },
+  {
+    "en": "OnScroll",
+    "zh": "滚动回调",
+    "domains": [
+      "software-10",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "onscroll"
+  },
+  {
+    "en": "OnSelect",
+    "zh": "选中回调",
+    "domains": [
+      "software-10",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "onselect"
+  },
+  {
+    "en": "OnDeselect",
+    "zh": "取消选中回调",
+    "domains": [
+      "software-10",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "ondeselect"
+  },
+  {
+    "en": "OnSubmit",
+    "zh": "提交回调",
+    "domains": [
+      "software-10",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "onsubmit"
+  },
+  {
+    "en": "OnCancel",
+    "zh": "取消回调",
+    "domains": [
+      "software-10",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "oncancel"
+  },
+  {
+    "en": "SetActive",
+    "zh": "设置激活状态",
+    "domains": [
+      "software-10",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "setactive"
+  },
+  {
+    "en": "AddComponent",
+    "zh": "添加组件",
+    "domains": [
+      "software-10",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "addcomponent"
+  },
+  {
+    "en": "TryGetComponent",
+    "zh": "尝试获取组件",
+    "domains": [
+      "software-10",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "trygetcomponent"
+  },
+  {
+    "en": "GetComponentsInChildren",
+    "zh": "获取子级组件",
+    "domains": [
+      "software-10",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "getcomponentsinchildren"
+  },
+  {
+    "en": "GetComponentInParent",
+    "zh": "获取父级组件",
+    "domains": [
+      "software-10",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "getcomponentinparent"
+  },
+  {
+    "en": "FindWithTag",
+    "zh": "按标签查找对象",
+    "domains": [
+      "software-10",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "findwithtag"
+  },
+  {
+    "en": "FindObjectsByType",
+    "zh": "按类型查找对象",
+    "domains": [
+      "software-10",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "findobjectsbytype"
+  },
+  {
+    "en": "DontDestroyOnLoad",
+    "zh": "加载场景时保留对象",
+    "domains": [
+      "software-10",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "dontdestroyonload"
+  },
+  {
+    "en": "InvokeRepeating",
+    "zh": "重复调用",
+    "domains": [
+      "software-10",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "invokerepeating"
+  },
+  {
+    "en": "CancelInvoke",
+    "zh": "取消调用",
+    "domains": [
+      "software-10",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "cancelinvoke"
+  },
+  {
+    "en": "StopAllCoroutines",
+    "zh": "停止所有协程",
+    "domains": [
+      "software-10",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "stopallcoroutines"
+  },
+  {
+    "en": "SetParent",
+    "zh": "设置父级",
+    "domains": [
+      "software-10",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "setparent"
+  },
+  {
+    "en": "SetSiblingIndex",
+    "zh": "设置同级索引",
+    "domains": [
+      "software-10",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "setsiblingindex"
+  },
+  {
+    "en": "TransformPoint",
+    "zh": "局部点转世界点",
+    "domains": [
+      "software-10",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "transformpoint"
+  },
+  {
+    "en": "InverseTransformPoint",
+    "zh": "世界点转局部点",
+    "domains": [
+      "software-10",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "inversetransformpoint"
+  },
+  {
+    "en": "TransformDirection",
+    "zh": "局部方向转世界方向",
+    "domains": [
+      "software-10",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "transformdirection"
+  },
+  {
+    "en": "InverseTransformDirection",
+    "zh": "世界方向转局部方向",
+    "domains": [
+      "software-10",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "inversetransformdirection"
+  },
+  {
+    "en": "SetPositionAndRotation",
+    "zh": "设置位置与旋转",
+    "domains": [
+      "software-10",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "setpositionandrotation"
+  },
+  {
+    "en": "RotateAround",
+    "zh": "绕点旋转",
+    "domains": [
+      "software-10",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "rotatearound"
+  }
+]

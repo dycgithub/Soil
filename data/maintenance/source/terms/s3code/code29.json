@@ -1,0 +1,15 @@
+[
+{"id": "trace-span", "en": "Trace Span", "zh": "追踪跨度", "domains": ["18分布式系统"], "types": ["concept"], "technologies": ["c"]},
+{"id": "trace-context", "en": "Trace Context", "zh": "追踪上下文", "domains": ["18分布式系统"], "types": ["concept"], "technologies": ["c"]},
+{"id": "correlation-id", "en": "Correlation ID", "zh": "关联标识", "domains": ["18分布式系统"], "types": ["concept"], "technologies": ["c"]},
+{"id": "distributed-log", "en": "Distributed Log", "zh": "分布式日志", "domains": ["18分布式系统"], "types": ["concept"], "technologies": ["c"]},
+{"id": "command-query-separation", "en": "Command Query Separation", "zh": "命令查询分离", "domains": ["18分布式系统"], "types": ["concept"], "technologies": ["c"]},
+{"id": "cqrs-pattern", "en": "CQRS Pattern", "zh": "CQRS模式", "domains": ["18分布式系统"], "types": ["concept"], "technologies": ["c"]},
+{"id": "eventual-delivery", "en": "Eventual Delivery", "zh": "最终投递", "domains": ["18分布式系统"], "types": ["concept"], "technologies": ["c"]},
+{"id": "delayed-queue", "en": "Delayed Queue", "zh": "延迟队列", "domains": ["18分布式系统"], "types": ["concept"], "technologies": ["c"]},
+{"id": "priority-queue-service", "en": "Priority Queue Service", "zh": "优先级队列服务", "domains": ["18分布式系统"], "types": ["concept"], "technologies": ["c"]},
+{"id": "exactly-once-processing", "en": "Exactly Once Processing", "zh": "恰好一次处理", "domains": ["18分布式系统"], "types": ["concept"], "technologies": ["c"]},
+{"id": "distributed-cron", "en": "Distributed Cron", "zh": "分布式定时任务", "domains": ["18分布式系统"], "types": ["concept"], "technologies": ["c"]},
+{"id": "leader-lease", "en": "Leader Lease", "zh": "领导租约", "domains": ["18分布式系统"], "types": ["concept"], "technologies": ["c"]},
+{"id": "hybrid-logical-clock", "en": "Hybrid Logical Clock", "zh": "混合逻辑时钟", "domains": ["18分布式系统"], "types": ["concept"], "technologies": ["c"]}
+]

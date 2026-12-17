@@ -1,0 +1,15 @@
+[
+{"id": "incremental-sfm", "en": "Incremental SfM", "zh": "增量式运动恢复结构", "domains": ["26三维重建"], "types": ["algorithm"], "technologies": ["computer-vision"]},
+{"id": "global-sfm", "en": "Global SfM", "zh": "全局运动恢复结构", "domains": ["26三维重建"], "types": ["algorithm"], "technologies": ["computer-vision"]},
+{"id": "hierarchical-sfm", "en": "Hierarchical SfM", "zh": "分层运动恢复结构", "domains": ["26三维重建"], "types": ["algorithm"], "technologies": ["computer-vision"]},
+{"id": "pose-graph", "en": "Pose Graph", "zh": "位姿图", "domains": ["26三维重建"], "types": ["algorithm"], "technologies": ["computer-vision"]},
+{"id": "local-bundle-adjustment", "en": "Local Bundle Adjustment", "zh": "局部光束法平差", "domains": ["26三维重建"], "types": ["algorithm"], "technologies": ["computer-vision"]},
+{"id": "global-bundle-adjustment", "en": "Global Bundle Adjustment", "zh": "全局光束法平差", "domains": ["26三维重建"], "types": ["algorithm"], "technologies": ["computer-vision"]},
+{"id": "linear-triangulation", "en": "Linear Triangulation", "zh": "线性三角测量", "domains": ["26三维重建"], "types": ["algorithm"], "technologies": ["computer-vision"]},
+{"id": "optimal-triangulation", "en": "Optimal Triangulation", "zh": "最优三角测量", "domains": ["26三维重建"], "types": ["algorithm"], "technologies": ["computer-vision"]},
+{"id": "point-triangulation", "en": "Point Triangulation", "zh": "点三角测量", "domains": ["26三维重建"], "types": ["algorithm"], "technologies": ["computer-vision"]},
+{"id": "track-triangulation", "en": "Track Triangulation", "zh": "轨迹三角测量", "domains": ["26三维重建"], "types": ["algorithm"], "technologies": ["computer-vision"]},
+{"id": "reconstruction-graph", "en": "Reconstruction Graph", "zh": "重建图", "domains": ["26三维重建"], "types": ["algorithm"], "technologies": ["computer-vision"]},
+{"id": "sparse-reconstruction", "en": "Sparse Reconstruction", "zh": "稀疏重建", "domains": ["26三维重建"], "types": ["algorithm"], "technologies": ["computer-vision"]},
+{"id": "dense-reconstruction", "en": "Dense Reconstruction", "zh": "稠密重建", "domains": ["26三维重建"], "types": ["algorithm"], "technologies": ["computer-vision"]}
+]

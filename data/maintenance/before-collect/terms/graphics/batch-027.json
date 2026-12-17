@@ -1,0 +1,1080 @@
+[
+  {
+    "en": "shadowing function",
+    "zh": "阴影函数",
+    "domains": [
+      "graphics-brdf"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "shadowing-function"
+  },
+  {
+    "en": "microfacet distribution",
+    "zh": "微表面分布",
+    "domains": [
+      "graphics-brdf"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "microfacet-distribution"
+  },
+  {
+    "en": "Trowbridge-Reitz distribution",
+    "zh": "Trowbridge-Reitz分布",
+    "domains": [
+      "graphics-brdf"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "trowbridge-reitz-distribution"
+  },
+  {
+    "en": "Blinn-Phong distribution",
+    "zh": "Blinn-Phong分布",
+    "domains": [
+      "graphics-brdf"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "blinn-phong-distribution"
+  },
+  {
+    "en": "Lambertian reflection",
+    "zh": "Lambert反射",
+    "domains": [
+      "graphics-brdf"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "lambertian-reflection"
+  },
+  {
+    "en": "Ward reflection model",
+    "zh": "Ward反射模型",
+    "domains": [
+      "graphics-brdf"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "ward-reflection-model"
+  },
+  {
+    "en": "aniso Ward model",
+    "zh": "各向异性Ward模型",
+    "domains": [
+      "graphics-brdf"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "aniso-ward-model"
+  },
+  {
+    "en": "off-specular peak",
+    "zh": "偏离镜面峰",
+    "domains": [
+      "graphics-brdf"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "off-specular-peak"
+  },
+  {
+    "en": "squared roughness",
+    "zh": "粗糙度平方",
+    "domains": [
+      "graphics-brdf"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "squared-roughness"
+  },
+  {
+    "en": "smoothness",
+    "zh": "光滑度",
+    "domains": [
+      "graphics-brdf"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "smoothness"
+  },
+  {
+    "en": "metalness",
+    "zh": "金属性",
+    "domains": [
+      "graphics-brdf"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "metalness"
+  },
+  {
+    "en": "index-matched interface",
+    "zh": "折射率匹配界面",
+    "domains": [
+      "graphics-brdf"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "index-matched-interface"
+  },
+  {
+    "en": "metal conductor",
+    "zh": "金属导体",
+    "domains": [
+      "graphics-brdf"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "metal-conductor"
+  },
+  {
+    "en": "nonmetal dielectric",
+    "zh": "非金属电介质",
+    "domains": [
+      "graphics-brdf"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "nonmetal-dielectric"
+  },
+  {
+    "en": "reflectance",
+    "zh": "反射率",
+    "domains": [
+      "graphics-brdf"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "reflectance"
+  },
+  {
+    "en": "emittance",
+    "zh": "发射率",
+    "domains": [
+      "graphics-brdf"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "emittance"
+  },
+  {
+    "en": "exitance",
+    "zh": "出射度",
+    "domains": [
+      "graphics-brdf"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "exitance"
+  },
+  {
+    "en": "cosine-weighted hemisphere",
+    "zh": "余弦加权半球",
+    "domains": [
+      "graphics-brdf"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "cosine-weighted-hemisphere"
+  },
+  {
+    "en": "hemispherical integral",
+    "zh": "半球积分",
+    "domains": [
+      "graphics-brdf"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "hemispherical-integral"
+  },
+  {
+    "en": "hemispherical-directional reflectance",
+    "zh": "半球方向反射率",
+    "domains": [
+      "graphics-brdf"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "hemispherical-directional-reflectance"
+  },
+  {
+    "en": "bidirectional reflectance",
+    "zh": "双向反射率",
+    "domains": [
+      "graphics-brdf"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "bidirectional-reflectance"
+  },
+  {
+    "en": "hemispherical-hemispherical reflectance",
+    "zh": "半球半球反射率",
+    "domains": [
+      "graphics-brdf"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "hemispherical-hemispherical-reflectance"
+  },
+  {
+    "en": "positivity",
+    "zh": "正定性",
+    "domains": [
+      "graphics-brdf"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "positivity"
+  },
+  {
+    "en": "physically based shading",
+    "zh": "基于物理的着色",
+    "domains": [
+      "graphics-brdf"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "physically-based-shading"
+  },
+  {
+    "en": "empirical BRDF",
+    "zh": "经验BRDF",
+    "domains": [
+      "graphics-brdf"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "empirical-brdf"
+  },
+  {
+    "en": "analytic BRDF",
+    "zh": "解析BRDF",
+    "domains": [
+      "graphics-brdf"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "analytic-brdf"
+  },
+  {
+    "en": "tabulated BRDF",
+    "zh": "表格BRDF",
+    "domains": [
+      "graphics-brdf"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "tabulated-brdf"
+  },
+  {
+    "en": "factorized BRDF",
+    "zh": "分解BRDF",
+    "domains": [
+      "graphics-brdf"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "factorized-brdf"
+  },
+  {
+    "en": "low-dimensional BRDF",
+    "zh": "低维BRDF",
+    "domains": [
+      "graphics-brdf"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "low-dimensional-brdf"
+  },
+  {
+    "en": "spatially varying BRDF",
+    "zh": "空间变化BRDF",
+    "domains": [
+      "graphics-brdf"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "spatially-varying-brdf"
+  },
+  {
+    "en": "anisotropic BRDF",
+    "zh": "各向异性BRDF",
+    "domains": [
+      "graphics-brdf"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "anisotropic-brdf"
+  },
+  {
+    "en": "isotropic BRDF",
+    "zh": "各向同性BRDF",
+    "domains": [
+      "graphics-brdf"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "isotropic-brdf"
+  },
+  {
+    "en": "layered BRDF",
+    "zh": "分层BRDF",
+    "domains": [
+      "graphics-brdf"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "layered-brdf"
+  },
+  {
+    "en": "hair BRDF",
+    "zh": "毛发BRDF",
+    "domains": [
+      "graphics-brdf"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "hair-brdf"
+  },
+  {
+    "en": "fabric BRDF",
+    "zh": "织物BRDF",
+    "domains": [
+      "graphics-brdf"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "fabric-brdf"
+  },
+  {
+    "en": "clearcoat BRDF",
+    "zh": "清漆BRDF",
+    "domains": [
+      "graphics-brdf"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "clearcoat-brdf"
+  },
+  {
+    "en": "sheen BRDF",
+    "zh": "光泽BRDF",
+    "domains": [
+      "graphics-brdf"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "sheen-brdf"
+  },
+  {
+    "en": "scattering albedo",
+    "zh": "散射反照率",
+    "domains": [
+      "graphics-bsdf"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "scattering-albedo"
+  },
+  {
+    "en": "visibility term",
+    "zh": "可见性项",
+    "domains": [
+      "graphics-bsdf"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "visibility-term"
+  },
+  {
+    "en": "CIE 1931",
+    "zh": "CIE色度1931",
+    "domains": [
+      "graphics-65"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "theory"
+    ],
+    "id": "cie-1931"
+  },
+  {
+    "en": "CIE xyY",
+    "zh": "CIE xyY空间",
+    "domains": [
+      "graphics-65"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "theory"
+    ],
+    "id": "cie-xyy-cie"
+  },
+  {
+    "en": "CIE LCh",
+    "zh": "CIE LCh空间",
+    "domains": [
+      "graphics-65"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "theory"
+    ],
+    "id": "cie-lch-cie"
+  },
+  {
+    "en": "CIE UVW",
+    "zh": "CIE UVW空间",
+    "domains": [
+      "graphics-65"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "theory"
+    ],
+    "id": "cie-uvw-cie"
+  },
+  {
+    "en": "CIECAM02",
+    "zh": "CIECAM02色貌模型",
+    "domains": [
+      "graphics-65"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "theory"
+    ],
+    "id": "ciecam02"
+  },
+  {
+    "en": "CIECAM16",
+    "zh": "CIECAM16色貌模型",
+    "domains": [
+      "graphics-65"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "theory"
+    ],
+    "id": "ciecam16"
+  },
+  {
+    "en": "CAM16-UCS",
+    "zh": "CAM16-UCS空间",
+    "domains": [
+      "graphics-65"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "theory"
+    ],
+    "id": "cam16-ucs"
+  },
+  {
+    "en": "Ostwald color system",
+    "zh": "奥斯特瓦尔德色彩系统",
+    "domains": [
+      "graphics-65"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "theory"
+    ],
+    "id": "ostwald-color-system"
+  },
+  {
+    "en": "Natural Color System",
+    "zh": "自然色彩系统",
+    "domains": [
+      "graphics-65"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "theory"
+    ],
+    "id": "natural-color-system"
+  },
+  {
+    "en": "color appearance model",
+    "zh": "色貌模型",
+    "domains": [
+      "graphics-65"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "theory"
+    ],
+    "id": "color-appearance-model"
+  },
+  {
+    "en": "von Kries adaptation",
+    "zh": "von Kries适应",
+    "domains": [
+      "graphics-65"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "theory"
+    ],
+    "id": "von-kries-adaptation-von"
+  },
+  {
+    "en": "Bradford adaptation",
+    "zh": "Bradford适应",
+    "domains": [
+      "graphics-65"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "theory"
+    ],
+    "id": "bradford-adaptation"
+  },
+  {
+    "en": "CAT02 adaptation",
+    "zh": "CAT02适应",
+    "domains": [
+      "graphics-65"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "theory"
+    ],
+    "id": "cat02-adaptation"
+  },
+  {
+    "en": "CAT16 adaptation",
+    "zh": "CAT16适应",
+    "domains": [
+      "graphics-65"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "theory"
+    ],
+    "id": "cat16-adaptation"
+  },
+  {
+    "en": "adapting luminance",
+    "zh": "适应亮度",
+    "domains": [
+      "graphics-65"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "theory"
+    ],
+    "id": "adapting-luminance"
+  },
+  {
+    "en": "background luminance",
+    "zh": "背景亮度",
+    "domains": [
+      "graphics-65"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "theory"
+    ],
+    "id": "background-luminance"
+  },
+  {
+    "en": "surround condition",
+    "zh": "环境条件",
+    "domains": [
+      "graphics-65"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "theory"
+    ],
+    "id": "surround-condition"
+  },
+  {
+    "en": "colorfulness",
+    "zh": "彩度感",
+    "domains": [
+      "graphics-65"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "theory"
+    ],
+    "id": "colorfulness"
+  },
+  {
+    "en": "hue angle",
+    "zh": "色相角",
+    "domains": [
+      "graphics-65"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "theory"
+    ],
+    "id": "hue-angle"
+  },
+  {
+    "en": "hue linearity",
+    "zh": "色相线性",
+    "domains": [
+      "graphics-65"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "theory"
+    ],
+    "id": "hue-linearity"
+  },
+  {
+    "en": "dominant wavelength",
+    "zh": "主波长",
+    "domains": [
+      "graphics-65"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "theory"
+    ],
+    "id": "dominant-wavelength"
+  },
+  {
+    "en": "complementary wavelength",
+    "zh": "补色波长",
+    "domains": [
+      "graphics-65"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "theory"
+    ],
+    "id": "complementary-wavelength"
+  },
+  {
+    "en": "excitation purity",
+    "zh": "激发纯度",
+    "domains": [
+      "graphics-65"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "theory"
+    ],
+    "id": "excitation-purity"
+  },
+  {
+    "en": "colorimetric purity",
+    "zh": "色度纯度",
+    "domains": [
+      "graphics-65"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "theory"
+    ],
+    "id": "colorimetric-purity"
+  },
+  {
+    "en": "spectral sensitivity",
+    "zh": "光谱敏感度",
+    "domains": [
+      "graphics-65"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "theory"
+    ],
+    "id": "spectral-sensitivity"
+  },
+  {
+    "en": "color matching experiment",
+    "zh": "配色实验",
+    "domains": [
+      "graphics-65"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "theory"
+    ],
+    "id": "color-matching-experiment"
+  },
+  {
+    "en": "metameric match",
+    "zh": "同色异谱匹配",
+    "domains": [
+      "graphics-65"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "theory"
+    ],
+    "id": "metameric-match"
+  },
+  {
+    "en": "observer metamerism",
+    "zh": "观察者同色异谱",
+    "domains": [
+      "graphics-65"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "theory"
+    ],
+    "id": "observer-metamerism"
+  },
+  {
+    "en": "illuminant metamerism",
+    "zh": "光源同色异谱",
+    "domains": [
+      "graphics-65"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "theory"
+    ],
+    "id": "illuminant-metamerism"
+  },
+  {
+    "en": "instrument metamerism",
+    "zh": "仪器同色异谱",
+    "domains": [
+      "graphics-65"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "theory"
+    ],
+    "id": "instrument-metamerism"
+  },
+  {
+    "en": "extended color rendering index",
+    "zh": "扩展显色指数",
+    "domains": [
+      "graphics-65"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "theory"
+    ],
+    "id": "extended-color-rendering-index"
+  },
+  {
+    "en": "TM-30",
+    "zh": "TM-30显色评价",
+    "domains": [
+      "graphics-65"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "theory"
+    ],
+    "id": "tm-30"
+  },
+  {
+    "en": "fidelity index",
+    "zh": "保真度指数",
+    "domains": [
+      "graphics-65"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "theory"
+    ],
+    "id": "fidelity-index"
+  },
+  {
+    "en": "gamut index",
+    "zh": "色域指数",
+    "domains": [
+      "graphics-65"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "theory"
+    ],
+    "id": "gamut-index"
+  },
+  {
+    "en": "color quality scale",
+    "zh": "色质指数",
+    "domains": [
+      "graphics-65"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "theory"
+    ],
+    "id": "color-quality-scale"
+  },
+  {
+    "en": "Delta E 76",
+    "zh": "Delta E 76色差",
+    "domains": [
+      "graphics-65"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "theory"
+    ],
+    "id": "delta-e-76-delta-e"
+  },
+  {
+    "en": "Delta E 94",
+    "zh": "Delta E 94色差",
+    "domains": [
+      "graphics-65"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "theory"
+    ],
+    "id": "delta-e-94-delta-e"
+  },
+  {
+    "en": "Delta E 2000",
+    "zh": "Delta E 2000色差",
+    "domains": [
+      "graphics-65"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "theory"
+    ],
+    "id": "delta-e-2000-delta-e"
+  }
+]

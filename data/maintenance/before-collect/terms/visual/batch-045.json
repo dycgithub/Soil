@@ -1,0 +1,962 @@
+[
+  {
+    "en": "Vertex Slide",
+    "zh": "滑移点",
+    "domains": [
+      "visual-57"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "vertex-slide"
+  },
+  {
+    "en": "Merge Vertices",
+    "zh": "合并顶点",
+    "domains": [
+      "visual-57"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "merge-vertices"
+  },
+  {
+    "en": "Quad Topology",
+    "zh": "四边面拓扑",
+    "domains": [
+      "visual-59"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "quad-topology"
+  },
+  {
+    "en": "Triangle Topology",
+    "zh": "三角面拓扑",
+    "domains": [
+      "visual-59"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "triangle-topology"
+  },
+  {
+    "en": "Topology Flow",
+    "zh": "拓扑流",
+    "domains": [
+      "visual-59"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "topology-flow"
+  },
+  {
+    "en": "Five-Pole",
+    "zh": "五极点",
+    "domains": [
+      "visual-59"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "five-pole"
+  },
+  {
+    "en": "Three-Pole",
+    "zh": "三极点",
+    "domains": [
+      "visual-59"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "three-pole"
+  },
+  {
+    "en": "Loose Geometry",
+    "zh": "松散几何",
+    "domains": [
+      "visual-59"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "loose-geometry"
+  },
+  {
+    "en": "Overlapping Faces",
+    "zh": "重叠面",
+    "domains": [
+      "visual-59"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "overlapping-faces"
+  },
+  {
+    "en": "Intersecting Geometry",
+    "zh": "相交几何",
+    "domains": [
+      "visual-59"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "intersecting-geometry"
+  },
+  {
+    "en": "Normal Direction",
+    "zh": "法线方向",
+    "domains": [
+      "visual-59"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "normal-direction"
+  },
+  {
+    "en": "Auto Smooth",
+    "zh": "自动平滑",
+    "domains": [
+      "visual-59"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "auto-smooth"
+  },
+  {
+    "en": "Bitangent",
+    "zh": "副切线",
+    "domains": [
+      "visual-59"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bitangent"
+  },
+  {
+    "en": "Mark Seam",
+    "zh": "标记缝",
+    "domains": [
+      "visual-59"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "mark-seam"
+  },
+  {
+    "en": "Straighten UV",
+    "zh": "拉直UV",
+    "domains": [
+      "visual-59"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "straighten-uv"
+  },
+  {
+    "en": "Relax UV",
+    "zh": "松弛UV",
+    "domains": [
+      "visual-59"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "relax-uv"
+  },
+  {
+    "en": "Pack UV",
+    "zh": "打包UV",
+    "domains": [
+      "visual-59"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "pack-uv"
+  },
+  {
+    "en": "Texel Ratio",
+    "zh": "纹素比例",
+    "domains": [
+      "visual-59"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "texel-ratio"
+  },
+  {
+    "en": "Non-Uniform Scale",
+    "zh": "非均匀缩放",
+    "domains": [
+      "visual-59"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "non-uniform-scale"
+  },
+  {
+    "en": "Joint Chain",
+    "zh": "关节链",
+    "domains": [
+      "visual-64"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "joint-chain"
+  },
+  {
+    "en": "Pelvis Bone",
+    "zh": "骨盆骨",
+    "domains": [
+      "visual-64"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "pelvis-bone"
+  },
+  {
+    "en": "Spine Chain",
+    "zh": "脊柱链",
+    "domains": [
+      "visual-64"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "spine-chain"
+  },
+  {
+    "en": "Neck Chain",
+    "zh": "颈部链",
+    "domains": [
+      "visual-64"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "neck-chain"
+  },
+  {
+    "en": "Clavicle Bone",
+    "zh": "锁骨骨骼",
+    "domains": [
+      "visual-64"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "clavicle-bone"
+  },
+  {
+    "en": "Upper Arm Bone",
+    "zh": "上臂骨",
+    "domains": [
+      "visual-64"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "upper-arm-bone"
+  },
+  {
+    "en": "Forearm Bone",
+    "zh": "前臂骨",
+    "domains": [
+      "visual-64"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "forearm-bone"
+  },
+  {
+    "en": "Hand Bone",
+    "zh": "手骨",
+    "domains": [
+      "visual-64"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "hand-bone"
+  },
+  {
+    "en": "Finger Chain",
+    "zh": "手指链",
+    "domains": [
+      "visual-64"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "finger-chain"
+  },
+  {
+    "en": "Thumb Chain",
+    "zh": "拇指链",
+    "domains": [
+      "visual-64"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "thumb-chain"
+  },
+  {
+    "en": "Thigh Bone",
+    "zh": "大腿骨",
+    "domains": [
+      "visual-64"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "thigh-bone"
+  },
+  {
+    "en": "Shin Bone",
+    "zh": "小腿骨",
+    "domains": [
+      "visual-64"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "shin-bone"
+  },
+  {
+    "en": "Foot Bone",
+    "zh": "足部骨",
+    "domains": [
+      "visual-64"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "foot-bone"
+  },
+  {
+    "en": "Toe Bone",
+    "zh": "脚趾骨",
+    "domains": [
+      "visual-64"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "toe-bone"
+  },
+  {
+    "en": "Mechanism Bone",
+    "zh": "机构骨",
+    "domains": [
+      "visual-64"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "mechanism-bone"
+  },
+  {
+    "en": "IK Chain",
+    "zh": "反向动力学链",
+    "domains": [
+      "visual-64"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ik-chain"
+  },
+  {
+    "en": "FK Chain",
+    "zh": "正向动力学链",
+    "domains": [
+      "visual-64"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "fk-chain"
+  },
+  {
+    "en": "IK Target",
+    "zh": "IK目标",
+    "domains": [
+      "visual-64"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ik-target"
+  },
+  {
+    "en": "Local Rotation Axis",
+    "zh": "局部旋转轴",
+    "domains": [
+      "visual-64"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "local-rotation-axis"
+  },
+  {
+    "en": "Influence",
+    "zh": "影响骨",
+    "domains": [
+      "visual-65"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "influence"
+  },
+  {
+    "en": "Maximum Influences",
+    "zh": "最大影响数",
+    "domains": [
+      "visual-65"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "maximum-influences"
+  },
+  {
+    "en": "Normalized Weights",
+    "zh": "归一化权重",
+    "domains": [
+      "visual-65"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "normalized-weights"
+  },
+  {
+    "en": "Heat Map Skinning",
+    "zh": "热图蒙皮",
+    "domains": [
+      "visual-65"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "heat-map-skinning"
+  },
+  {
+    "en": "Geodesic Voxel Skinning",
+    "zh": "测地体素蒙皮",
+    "domains": [
+      "visual-65"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "geodesic-voxel-skinning"
+  },
+  {
+    "en": "Deformation Space",
+    "zh": "变形空间",
+    "domains": [
+      "visual-65"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "deformation-space"
+  },
+  {
+    "en": "Pose Space",
+    "zh": "姿态空间",
+    "domains": [
+      "visual-65"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "pose-space"
+  },
+  {
+    "en": "Corrective Shape",
+    "zh": "校正形状",
+    "domains": [
+      "visual-65"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "corrective-shape"
+  },
+  {
+    "en": "Dual Quaternion Blend",
+    "zh": "双四元数混合",
+    "domains": [
+      "visual-65"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "dual-quaternion-blend"
+  },
+  {
+    "en": "Elbow Collapse",
+    "zh": "肘部塌陷",
+    "domains": [
+      "visual-65"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "elbow-collapse"
+  },
+  {
+    "en": "Shoulder Deformation",
+    "zh": "肩部变形",
+    "domains": [
+      "visual-65"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "shoulder-deformation"
+  },
+  {
+    "en": "Knee Deformation",
+    "zh": "膝部变形",
+    "domains": [
+      "visual-65"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "knee-deformation"
+  },
+  {
+    "en": "Twist Distribution",
+    "zh": "扭转分配",
+    "domains": [
+      "visual-65"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "twist-distribution"
+  },
+  {
+    "en": "Copy Skin Weights",
+    "zh": "复制蒙皮权重",
+    "domains": [
+      "visual-65"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "copy-skin-weights"
+  },
+  {
+    "en": "Skin Wrap",
+    "zh": "蒙皮包裹",
+    "domains": [
+      "visual-65"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "skin-wrap"
+  },
+  {
+    "en": "Pose Reader",
+    "zh": "姿态读取器",
+    "domains": [
+      "visual-65"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "pose-reader"
+  },
+  {
+    "en": "RBF Deformer",
+    "zh": "RBF变形器",
+    "domains": [
+      "visual-65"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "rbf-deformer"
+  },
+  {
+    "en": "Lattice Deformer",
+    "zh": "晶格变形器",
+    "domains": [
+      "visual-65"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "lattice-deformer"
+  },
+  {
+    "en": "Effect Mesh",
+    "zh": "特效网格",
+    "domains": [
+      "visual-66"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "effect-mesh"
+  },
+  {
+    "en": "Effect Card",
+    "zh": "特效卡片",
+    "domains": [
+      "visual-66"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "effect-card"
+  },
+  {
+    "en": "Beam Mesh",
+    "zh": "光束网格",
+    "domains": [
+      "visual-66"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "beam-mesh"
+  },
+  {
+    "en": "Ribbon Mesh",
+    "zh": "带状网格",
+    "domains": [
+      "visual-66"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ribbon-mesh"
+  },
+  {
+    "en": "Distortion Mesh",
+    "zh": "扭曲网格",
+    "domains": [
+      "visual-66"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "distortion-mesh"
+  },
+  {
+    "en": "Particle Billboard",
+    "zh": "粒子广告牌",
+    "domains": [
+      "visual-66"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "particle-billboard"
+  },
+  {
+    "en": "Particle Flipbook",
+    "zh": "粒子翻页图",
+    "domains": [
+      "visual-66"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "particle-flipbook"
+  },
+  {
+    "en": "Effect Mask",
+    "zh": "特效遮罩",
+    "domains": [
+      "visual-66"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "effect-mask"
+  },
+  {
+    "en": "Flow Distortion",
+    "zh": "流动扭曲",
+    "domains": [
+      "visual-66"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "flow-distortion"
+  },
+  {
+    "en": "Screen Distortion",
+    "zh": "屏幕扭曲",
+    "domains": [
+      "visual-66"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "screen-distortion"
+  },
+  {
+    "en": "Refraction Effect",
+    "zh": "折射特效",
+    "domains": [
+      "visual-66"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "refraction-effect"
+  },
+  {
+    "en": "Bloom Effect",
+    "zh": "泛光特效",
+    "domains": [
+      "visual-66"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bloom-effect"
+  },
+  {
+    "en": "Lens Ghosting",
+    "zh": "镜头鬼影",
+    "domains": [
+      "visual-66"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "lens-ghosting"
+  },
+  {
+    "en": "Vignette Effect",
+    "zh": "暗角特效",
+    "domains": [
+      "visual-66"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "vignette-effect"
+  },
+  {
+    "en": "Bokeh Blur",
+    "zh": "散景模糊",
+    "domains": [
+      "visual-66"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bokeh-blur"
+  },
+  {
+    "en": "Motion Vector Blur",
+    "zh": "运动向量模糊",
+    "domains": [
+      "visual-66"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "motion-vector-blur"
+  },
+  {
+    "en": "Contact Refraction",
+    "zh": "接触折射",
+    "domains": [
+      "visual-66"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "contact-refraction"
+  },
+  {
+    "en": "Arroyo",
+    "zh": "季节河道",
+    "domains": [
+      "visual-53"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "arroyo"
+  },
+  {
+    "en": "Sound",
+    "zh": "海湾",
+    "domains": [
+      "visual-53"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sound"
+  },
+  {
+    "en": "Basin",
+    "zh": "盆地",
+    "domains": [
+      "visual-53"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "basin"
+  },
+  {
+    "en": "Karst Landscape",
+    "zh": "喀斯特地貌",
+    "domains": [
+      "visual-53"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "karst-landscape"
+  },
+  {
+    "en": "Uvala",
+    "zh": "夷平洼地",
+    "domains": [
+      "visual-53"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "uvala"
+  },
+  {
+    "en": "Doline",
+    "zh": "溶斗",
+    "domains": [
+      "visual-53"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "doline"
+  },
+  {
+    "en": "Tufa Terrace",
+    "zh": "石灰华阶地",
+    "domains": [
+      "visual-53"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tufa-terrace"
+  }
+]

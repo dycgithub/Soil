@@ -1,0 +1,962 @@
+[
+  {
+    "en": "Entr'acte",
+    "zh": "幕间曲",
+    "domains": [
+      "humanities-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "entr-acte"
+  },
+  {
+    "en": "Finale",
+    "zh": "终曲",
+    "domains": [
+      "humanities-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "finale"
+  },
+  {
+    "en": "Ensemble Finale",
+    "zh": "重唱终曲",
+    "domains": [
+      "humanities-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ensemble-finale"
+  },
+  {
+    "en": "Chorus Line",
+    "zh": "合唱队列",
+    "domains": [
+      "humanities-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "chorus-line"
+  },
+  {
+    "en": "Chorale",
+    "zh": "合唱曲",
+    "domains": [
+      "humanities-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "chorale"
+  },
+  {
+    "en": "Libretto",
+    "zh": "歌剧脚本",
+    "domains": [
+      "humanities-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "libretto"
+  },
+  {
+    "en": "Recitativo Secco",
+    "zh": "干式宣叙调",
+    "domains": [
+      "humanities-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "recitativo-secco"
+  },
+  {
+    "en": "Recitativo Accompagnato",
+    "zh": "伴奏宣叙调",
+    "domains": [
+      "humanities-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "recitativo-accompagnato"
+  },
+  {
+    "en": "Opera Comique",
+    "zh": "喜歌剧院歌剧",
+    "domains": [
+      "humanities-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "opera-comique"
+  },
+  {
+    "en": "Zarzuela",
+    "zh": "萨苏埃拉",
+    "domains": [
+      "humanities-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "zarzuela"
+  },
+  {
+    "en": "Verismo Opera",
+    "zh": "真实主义歌剧",
+    "domains": [
+      "humanities-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "verismo-opera"
+  },
+  {
+    "en": "Quyi",
+    "zh": "曲艺",
+    "domains": [
+      "humanities-12"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "quyi"
+  },
+  {
+    "en": "Shuochang",
+    "zh": "说唱",
+    "domains": [
+      "humanities-12"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "shuochang"
+  },
+  {
+    "en": "Pingshu",
+    "zh": "评书",
+    "domains": [
+      "humanities-12"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "pingshu"
+  },
+  {
+    "en": "Shuochang Literature",
+    "zh": "说唱文学",
+    "domains": [
+      "humanities-12"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "shuochang-literature"
+  },
+  {
+    "en": "Yangzhou Pinghua",
+    "zh": "扬州评话",
+    "domains": [
+      "humanities-12"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "yangzhou-pinghua"
+  },
+  {
+    "en": "Suzhou Pingtan",
+    "zh": "苏州评弹",
+    "domains": [
+      "humanities-12"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "suzhou-pingtan"
+  },
+  {
+    "en": "Xiangsheng",
+    "zh": "相声",
+    "domains": [
+      "humanities-12"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "xiangsheng"
+  },
+  {
+    "en": "Shuanghuang",
+    "zh": "双簧",
+    "domains": [
+      "humanities-12"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "shuanghuang"
+  },
+  {
+    "en": "Zhuizi",
+    "zh": "坠子",
+    "domains": [
+      "humanities-12"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "zhuizi"
+  },
+  {
+    "en": "Tanci",
+    "zh": "弹词",
+    "domains": [
+      "humanities-12"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "tanci"
+  },
+  {
+    "en": "Muyu Shu",
+    "zh": "木鱼书",
+    "domains": [
+      "humanities-12"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "muyu-shu"
+  },
+  {
+    "en": "Bianwen",
+    "zh": "变文",
+    "domains": [
+      "humanities-12"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "bianwen"
+  },
+  {
+    "en": "Baojuan",
+    "zh": "宝卷",
+    "domains": [
+      "humanities-12"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "baojuan"
+  },
+  {
+    "en": "Gesar Epic",
+    "zh": "格萨尔史诗",
+    "domains": [
+      "humanities-12"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "gesar-epic"
+  },
+  {
+    "en": "Manas Epic",
+    "zh": "玛纳斯史诗",
+    "domains": [
+      "humanities-12"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "manas-epic"
+  },
+  {
+    "en": "Jangar Epic",
+    "zh": "江格尔史诗",
+    "domains": [
+      "humanities-12"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "jangar-epic"
+  },
+  {
+    "en": "Dastan",
+    "zh": "达斯坦",
+    "domains": [
+      "humanities-12"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "dastan"
+  },
+  {
+    "en": "Maqama",
+    "zh": "说唱故事",
+    "domains": [
+      "humanities-12"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "maqama"
+  },
+  {
+    "en": "Griot Epic",
+    "zh": "格里奥史诗",
+    "domains": [
+      "humanities-12"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "griot-epic"
+  },
+  {
+    "en": "Sung Narrative",
+    "zh": "唱叙事",
+    "domains": [
+      "humanities-12"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "sung-narrative"
+  },
+  {
+    "en": "Ballad Opera",
+    "zh": "民谣歌剧",
+    "domains": [
+      "humanities-12"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "ballad-opera"
+  },
+  {
+    "en": "Chant Narrative",
+    "zh": "吟唱叙事",
+    "domains": [
+      "humanities-12"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "chant-narrative"
+  },
+  {
+    "en": "Spoken Word",
+    "zh": "口述诗",
+    "domains": [
+      "humanities-12"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "spoken-word"
+  },
+  {
+    "en": "Poetry Slam",
+    "zh": "诗歌朗诵赛",
+    "domains": [
+      "humanities-12"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "poetry-slam"
+  },
+  {
+    "en": "Storytelling Theatre",
+    "zh": "讲故事剧场",
+    "domains": [
+      "humanities-12"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "storytelling-theatre"
+  },
+  {
+    "en": "Oral Epic",
+    "zh": "口述史诗",
+    "domains": [
+      "humanities-12"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "oral-epic"
+  },
+  {
+    "en": "Seven-point Structure",
+    "zh": "七点结构",
+    "domains": [
+      "humanities-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "seven-point-structure"
+  },
+  {
+    "en": "Episodic Narrative",
+    "zh": "章节式叙事",
+    "domains": [
+      "humanities-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "episodic-narrative"
+  },
+  {
+    "en": "Converging Narratives",
+    "zh": "汇聚式叙事",
+    "domains": [
+      "humanities-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "converging-narratives"
+  },
+  {
+    "en": "Modular Narrative",
+    "zh": "模块化叙事",
+    "domains": [
+      "humanities-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "modular-narrative"
+  },
+  {
+    "en": "Hypertext Narrative",
+    "zh": "超文本叙事",
+    "domains": [
+      "humanities-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "hypertext-narrative"
+  },
+  {
+    "en": "Anthology Narrative",
+    "zh": "选集式叙事",
+    "domains": [
+      "humanities-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "anthology-narrative"
+  },
+  {
+    "en": "Story Within a Story",
+    "zh": "故事中的故事",
+    "domains": [
+      "humanities-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "story-within-a-story"
+  },
+  {
+    "en": "Bookend Structure",
+    "zh": "首尾呼应结构",
+    "domains": [
+      "humanities-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bookend-structure"
+  },
+  {
+    "en": "Mirror Structure",
+    "zh": "镜像结构",
+    "domains": [
+      "humanities-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "mirror-structure"
+  },
+  {
+    "en": "Ring Composition",
+    "zh": "环形构成",
+    "domains": [
+      "humanities-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ring-composition"
+  },
+  {
+    "en": "Interlocking Plot",
+    "zh": "交织情节",
+    "domains": [
+      "humanities-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "interlocking-plot"
+  },
+  {
+    "en": "A-plot",
+    "zh": "A情节",
+    "domains": [
+      "humanities-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "a-plot"
+  },
+  {
+    "en": "B-plot",
+    "zh": "B情节",
+    "domains": [
+      "humanities-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "b-plot"
+  },
+  {
+    "en": "C-plot",
+    "zh": "C情节",
+    "domains": [
+      "humanities-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "c-plot"
+  },
+  {
+    "en": "Main Plot",
+    "zh": "主情节",
+    "domains": [
+      "humanities-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "main-plot"
+  },
+  {
+    "en": "Counterplot",
+    "zh": "反情节",
+    "domains": [
+      "humanities-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "counterplot"
+  },
+  {
+    "en": "First Plot Point",
+    "zh": "第一情节点",
+    "domains": [
+      "humanities-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "first-plot-point"
+  },
+  {
+    "en": "Second Plot Point",
+    "zh": "第二情节点",
+    "domains": [
+      "humanities-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "second-plot-point"
+  },
+  {
+    "en": "Canzone",
+    "zh": "坎佐内",
+    "domains": [
+      "humanities-12"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "canzone"
+  },
+  {
+    "en": "Canzonetta",
+    "zh": "小坎佐内",
+    "domains": [
+      "humanities-12"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "canzonetta"
+  },
+  {
+    "en": "Madrigal",
+    "zh": "情诗小曲",
+    "domains": [
+      "humanities-12"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "madrigal"
+  },
+  {
+    "en": "Pastorella",
+    "zh": "牧歌叙事诗",
+    "domains": [
+      "humanities-12"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "pastorella"
+  },
+  {
+    "en": "Doggerel",
+    "zh": "打油诗",
+    "domains": [
+      "humanities-12"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "doggerel"
+  },
+  {
+    "en": "Rubaiyat",
+    "zh": "四行诗",
+    "domains": [
+      "humanities-12"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "rubaiyat"
+  },
+  {
+    "en": "Masnavi",
+    "zh": "马斯纳维诗",
+    "domains": [
+      "humanities-12"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "masnavi"
+  },
+  {
+    "en": "Nazm",
+    "zh": "纳兹姆诗",
+    "domains": [
+      "humanities-12"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "nazm"
+  },
+  {
+    "en": "Muwashshah",
+    "zh": "穆瓦沙赫诗",
+    "domains": [
+      "humanities-12"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "muwashshah"
+  },
+  {
+    "en": "Sijo",
+    "zh": "时调诗",
+    "domains": [
+      "humanities-12"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "sijo"
+  },
+  {
+    "en": "Gasa",
+    "zh": "歌辞诗",
+    "domains": [
+      "humanities-12"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "gasa"
+  },
+  {
+    "en": "Choka",
+    "zh": "长歌",
+    "domains": [
+      "humanities-12"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "choka"
+  },
+  {
+    "en": "Sedoka",
+    "zh": "旋头歌",
+    "domains": [
+      "humanities-12"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "sedoka"
+  },
+  {
+    "en": "Katauta",
+    "zh": "片歌",
+    "domains": [
+      "humanities-12"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "katauta"
+  },
+  {
+    "en": "Kanshi",
+    "zh": "汉诗",
+    "domains": [
+      "humanities-12"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "kanshi"
+  },
+  {
+    "en": "Qu",
+    "zh": "曲",
+    "domains": [
+      "humanities-12"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "qu"
+  },
+  {
+    "en": "Shijing",
+    "zh": "诗经",
+    "domains": [
+      "humanities-12"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "shijing"
+  },
+  {
+    "en": "Chuci",
+    "zh": "楚辞",
+    "domains": [
+      "humanities-12"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "chuci"
+  },
+  {
+    "en": "Kokinshu",
+    "zh": "古今和歌集",
+    "domains": [
+      "humanities-12"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "kokinshu"
+  },
+  {
+    "en": "Man'yoshu",
+    "zh": "万叶集",
+    "domains": [
+      "humanities-12"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "man-yoshu"
+  },
+  {
+    "en": "Kalevala Meter",
+    "zh": "卡勒瓦拉韵律",
+    "domains": [
+      "humanities-12"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "kalevala-meter"
+  },
+  {
+    "en": "Georgian Polyphonic Verse",
+    "zh": "格鲁吉亚复调诗",
+    "domains": [
+      "humanities-12"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "georgian-polyphonic-verse"
+  },
+  {
+    "en": "Collective Focalization",
+    "zh": "集体聚焦",
+    "domains": [
+      "humanities-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "collective-focalization"
+  },
+  {
+    "en": "Retrospective Narration",
+    "zh": "回顾式叙事",
+    "domains": [
+      "humanities-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "retrospective-narration"
+  },
+  {
+    "en": "Prospective Narration",
+    "zh": "前瞻式叙事",
+    "domains": [
+      "humanities-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "prospective-narration"
+  }
+]

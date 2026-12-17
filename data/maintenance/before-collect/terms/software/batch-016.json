@@ -1,0 +1,1122 @@
+[
+  {
+    "en": "Global Variable",
+    "zh": "全局变量",
+    "domains": [
+      "software-lua"
+    ],
+    "technologies": [
+      "lua"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "global-variable"
+  },
+  {
+    "en": "Lexical Scope",
+    "zh": "词法作用域",
+    "domains": [
+      "software-lua"
+    ],
+    "technologies": [
+      "lua"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "lexical-scope"
+  },
+  {
+    "en": "Block Statement",
+    "zh": "块语句",
+    "domains": [
+      "software-lua"
+    ],
+    "technologies": [
+      "lua"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "block-statement"
+  },
+  {
+    "en": "Repeat Statement",
+    "zh": "repeat语句",
+    "domains": [
+      "software-lua"
+    ],
+    "technologies": [
+      "lua"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "repeat-statement"
+  },
+  {
+    "en": "Numeric For",
+    "zh": "数值for循环",
+    "domains": [
+      "software-lua"
+    ],
+    "technologies": [
+      "lua"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "numeric-for"
+  },
+  {
+    "en": "Generic For",
+    "zh": "泛型for循环",
+    "domains": [
+      "software-lua"
+    ],
+    "technologies": [
+      "lua"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "generic-for"
+  },
+  {
+    "en": "Goto Statement",
+    "zh": "goto语句",
+    "domains": [
+      "software-lua"
+    ],
+    "technologies": [
+      "lua"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "goto-statement"
+  },
+  {
+    "en": "Label Statement",
+    "zh": "标签语句",
+    "domains": [
+      "software-lua"
+    ],
+    "technologies": [
+      "lua"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "label-statement"
+  },
+  {
+    "en": "Break Statement",
+    "zh": "break语句",
+    "domains": [
+      "software-lua"
+    ],
+    "technologies": [
+      "lua"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "break-statement"
+  },
+  {
+    "en": "Do Statement",
+    "zh": "do语句",
+    "domains": [
+      "software-lua"
+    ],
+    "technologies": [
+      "lua"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "do-statement"
+  },
+  {
+    "en": "Lua Module",
+    "zh": "Lua模块",
+    "domains": [
+      "software-lua"
+    ],
+    "technologies": [
+      "lua"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "lua-module"
+  },
+  {
+    "en": "Require Function",
+    "zh": "require函数",
+    "domains": [
+      "software-lua"
+    ],
+    "technologies": [
+      "lua"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "require-function"
+  },
+  {
+    "en": "Module Loader",
+    "zh": "模块加载器",
+    "domains": [
+      "software-lua"
+    ],
+    "technologies": [
+      "lua"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "module-loader"
+  },
+  {
+    "en": "Package Path",
+    "zh": "包路径",
+    "domains": [
+      "software-lua"
+    ],
+    "technologies": [
+      "lua"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "package-path"
+  },
+  {
+    "en": "Cpath Path",
+    "zh": "C模块路径",
+    "domains": [
+      "software-lua"
+    ],
+    "technologies": [
+      "lua"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cpath-path"
+  },
+  {
+    "en": "Loaded Modules",
+    "zh": "已加载模块",
+    "domains": [
+      "software-lua"
+    ],
+    "technologies": [
+      "lua"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "loaded-modules"
+  },
+  {
+    "en": "Searcher Function",
+    "zh": "搜索器函数",
+    "domains": [
+      "software-lua"
+    ],
+    "technologies": [
+      "lua"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "searcher-function"
+  },
+  {
+    "en": "Module Return",
+    "zh": "模块返回值",
+    "domains": [
+      "software-lua"
+    ],
+    "technologies": [
+      "lua"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "module-return"
+  },
+  {
+    "en": "C API Lua",
+    "zh": "C接口",
+    "domains": [
+      "software-lua"
+    ],
+    "technologies": [
+      "lua"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "c-api-lua"
+  },
+  {
+    "en": "Lua Stack",
+    "zh": "Lua栈",
+    "domains": [
+      "software-lua"
+    ],
+    "technologies": [
+      "lua"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "lua-stack"
+  },
+  {
+    "en": "Stack Index",
+    "zh": "栈索引",
+    "domains": [
+      "software-lua"
+    ],
+    "technologies": [
+      "lua"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "stack-index"
+  },
+  {
+    "en": "Pseudo Index",
+    "zh": "伪索引",
+    "domains": [
+      "software-lua"
+    ],
+    "technologies": [
+      "lua"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pseudo-index"
+  },
+  {
+    "en": "Registry Reference",
+    "zh": "注册表引用",
+    "domains": [
+      "software-lua"
+    ],
+    "technologies": [
+      "lua"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "registry-reference"
+  },
+  {
+    "en": "Userdata",
+    "zh": "用户数据",
+    "domains": [
+      "software-lua"
+    ],
+    "technologies": [
+      "lua"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "userdata"
+  },
+  {
+    "en": "Full Userdata",
+    "zh": "完整用户数据",
+    "domains": [
+      "software-lua"
+    ],
+    "technologies": [
+      "lua"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "full-userdata"
+  },
+  {
+    "en": "Light Userdata",
+    "zh": "轻量用户数据",
+    "domains": [
+      "software-lua"
+    ],
+    "technologies": [
+      "lua"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "light-userdata"
+  },
+  {
+    "en": "C Closure",
+    "zh": "C闭包",
+    "domains": [
+      "software-lua"
+    ],
+    "technologies": [
+      "lua"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "c-closure"
+  },
+  {
+    "en": "C Function",
+    "zh": "C函数",
+    "domains": [
+      "software-lua"
+    ],
+    "technologies": [
+      "lua"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "c-function"
+  },
+  {
+    "en": "Lua Callback",
+    "zh": "Lua回调",
+    "domains": [
+      "software-lua"
+    ],
+    "technologies": [
+      "lua"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "lua-callback"
+  },
+  {
+    "en": "Stack Balance",
+    "zh": "栈平衡",
+    "domains": [
+      "software-lua"
+    ],
+    "technologies": [
+      "lua"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "stack-balance"
+  },
+  {
+    "en": "Stack Top",
+    "zh": "栈顶",
+    "domains": [
+      "software-lua"
+    ],
+    "technologies": [
+      "lua"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "stack-top"
+  },
+  {
+    "en": "Lua Hook",
+    "zh": "Lua钩子",
+    "domains": [
+      "software-lua"
+    ],
+    "technologies": [
+      "lua"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "lua-hook"
+  },
+  {
+    "en": "Debug Hook",
+    "zh": "调试钩子",
+    "domains": [
+      "software-lua"
+    ],
+    "technologies": [
+      "lua"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "debug-hook"
+  },
+  {
+    "en": "Line Hook",
+    "zh": "行钩子",
+    "domains": [
+      "software-lua"
+    ],
+    "technologies": [
+      "lua"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "line-hook"
+  },
+  {
+    "en": "Call Hook",
+    "zh": "调用钩子",
+    "domains": [
+      "software-lua"
+    ],
+    "technologies": [
+      "lua"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "call-hook"
+  },
+  {
+    "en": "Return Hook",
+    "zh": "返回钩子",
+    "domains": [
+      "software-lua"
+    ],
+    "technologies": [
+      "lua"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "return-hook"
+  },
+  {
+    "en": "Count Hook",
+    "zh": "计数钩子",
+    "domains": [
+      "software-lua"
+    ],
+    "technologies": [
+      "lua"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "count-hook"
+  },
+  {
+    "en": "Debug Library",
+    "zh": "调试库",
+    "domains": [
+      "software-lua"
+    ],
+    "technologies": [
+      "lua"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "debug-library"
+  },
+  {
+    "en": "String Library",
+    "zh": "字符串库",
+    "domains": [
+      "software-lua"
+    ],
+    "technologies": [
+      "lua"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "string-library"
+  },
+  {
+    "en": "Math Library",
+    "zh": "数学库",
+    "domains": [
+      "software-lua"
+    ],
+    "technologies": [
+      "lua"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "math-library"
+  },
+  {
+    "en": "OS Library",
+    "zh": "操作系统库",
+    "domains": [
+      "software-lua"
+    ],
+    "technologies": [
+      "lua"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "os-library"
+  },
+  {
+    "en": "IO Library",
+    "zh": "输入输出库",
+    "domains": [
+      "software-lua"
+    ],
+    "technologies": [
+      "lua"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "io-library"
+  },
+  {
+    "en": "Coroutine Library",
+    "zh": "协程库",
+    "domains": [
+      "software-lua"
+    ],
+    "technologies": [
+      "lua"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "coroutine-library"
+  },
+  {
+    "en": "Strict Mode",
+    "zh": "严格模式",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "strict-mode"
+  },
+  {
+    "en": "Sloppy Mode",
+    "zh": "宽松模式",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "sloppy-mode"
+  },
+  {
+    "en": "Script Goal",
+    "zh": "脚本目标",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "script-goal"
+  },
+  {
+    "en": "Module Goal",
+    "zh": "模块目标",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "module-goal"
+  },
+  {
+    "en": "Realm",
+    "zh": "领域",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "realm"
+  },
+  {
+    "en": "Agent Cluster",
+    "zh": "代理集群",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "agent-cluster"
+  },
+  {
+    "en": "Job Queue",
+    "zh": "作业队列",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "job-queue"
+  },
+  {
+    "en": "Promise Job",
+    "zh": "Promise作业",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "promise-job"
+  },
+  {
+    "en": "Host Hook",
+    "zh": "宿主钩子",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "host-hook"
+  },
+  {
+    "en": "Well Known Symbol",
+    "zh": "已知符号",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "well-known-symbol"
+  },
+  {
+    "en": "Symbol Registry",
+    "zh": "符号注册表",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "symbol-registry"
+  },
+  {
+    "en": "Symbol Iterator",
+    "zh": "符号迭代器",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "symbol-iterator"
+  },
+  {
+    "en": "Symbol Async Iterator",
+    "zh": "符号异步迭代器",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "symbol-async-iterator"
+  },
+  {
+    "en": "Symbol Has Instance",
+    "zh": "符号实例判断",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "symbol-has-instance"
+  },
+  {
+    "en": "Symbol Match",
+    "zh": "符号匹配",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "symbol-match"
+  },
+  {
+    "en": "Symbol Replace",
+    "zh": "符号替换",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "symbol-replace"
+  },
+  {
+    "en": "Symbol Search",
+    "zh": "符号搜索",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "symbol-search"
+  },
+  {
+    "en": "Symbol Split",
+    "zh": "符号分割",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "symbol-split"
+  },
+  {
+    "en": "Symbol Species",
+    "zh": "符号派生",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "symbol-species"
+  },
+  {
+    "en": "Symbol To Primitive",
+    "zh": "符号原始转换",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "symbol-to-primitive"
+  },
+  {
+    "en": "Symbol To String Tag",
+    "zh": "符号字符串标签",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "symbol-to-string-tag"
+  },
+  {
+    "en": "Symbol Unscopables",
+    "zh": "符号不可绑定",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "symbol-unscopables"
+  },
+  {
+    "en": "BigInt",
+    "zh": "BigInt整数",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "bigint"
+  },
+  {
+    "en": "BigInt Literal",
+    "zh": "BigInt字面量",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "bigint-literal"
+  },
+  {
+    "en": "Numeric Separator",
+    "zh": "数字分隔符",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "numeric-separator"
+  },
+  {
+    "en": "Private Name",
+    "zh": "私有名称",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "private-name"
+  },
+  {
+    "en": "Brand Check",
+    "zh": "品牌检查",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "brand-check"
+  },
+  {
+    "en": "Class Heritage",
+    "zh": "类继承",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "class-heritage"
+  },
+  {
+    "en": "Super Call",
+    "zh": "super调用",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "super-call"
+  },
+  {
+    "en": "Super Property",
+    "zh": "super属性",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "super-property"
+  },
+  {
+    "en": "Home Object",
+    "zh": "家对象",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "home-object"
+  },
+  {
+    "en": "This Binding",
+    "zh": "this绑定",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "this-binding"
+  },
+  {
+    "en": "This Mode",
+    "zh": "this模式",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "this-mode"
+  },
+  {
+    "en": "Lexical This",
+    "zh": "词法this",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "lexical-this"
+  },
+  {
+    "en": "Arguments Object",
+    "zh": "参数对象",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "arguments-object"
+  },
+  {
+    "en": "Parameter Environment",
+    "zh": "参数环境",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "parameter-environment"
+  },
+  {
+    "en": "Function Environment",
+    "zh": "函数环境",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "function-environment"
+  }
+]

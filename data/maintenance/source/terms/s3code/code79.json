@@ -1,0 +1,9 @@
+[
+{"id": "once-cell", "en": "Once Cell", "zh": "一次单元", "domains": ["18Rust"], "types": ["concept"], "technologies": ["rust"]},
+{"id": "lazy-lock", "en": "Lazy Lock", "zh": "惰性锁", "domains": ["18Rust"], "types": ["concept"], "technologies": ["rust"]},
+{"id": "atomic-ordering", "en": "Atomic Ordering", "zh": "原子序", "domains": ["18Rust"], "types": ["concept"], "technologies": ["rust"]},
+{"id": "acquire-ordering", "en": "Acquire Ordering", "zh": "获取序", "domains": ["18Rust"], "types": ["concept"], "technologies": ["rust"]},
+{"id": "release-ordering", "en": "Release Ordering", "zh": "释放序", "domains": ["18Rust"], "types": ["concept"], "technologies": ["rust"]},
+{"id": "seqcst-ordering", "en": "SeqCst Ordering", "zh": "顺序一致序", "domains": ["18Rust"], "types": ["concept"], "technologies": ["rust"]},
+{"id": "thread-scope", "en": "Thread Scope", "zh": "线程作用域", "domains": ["18Rust"], "types": ["concept"], "technologies": ["rust"]}
+]

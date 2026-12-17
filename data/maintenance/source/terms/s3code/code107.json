@@ -1,0 +1,11 @@
+[
+{"id": "opentelemetry-collector", "en": "OpenTelemetry Collector", "zh": "OpenTelemetry采集器", "domains": ["18计算机网络"], "types": ["concept"], "technologies": ["networking"]},
+{"id": "trace-exporter", "en": "Trace Exporter", "zh": "追踪导出器", "domains": ["18计算机网络"], "types": ["concept"], "technologies": ["networking"]},
+{"id": "span-processor", "en": "Span Processor", "zh": "跨度处理器", "domains": ["18计算机网络"], "types": ["concept"], "technologies": ["networking"]},
+{"id": "resource-attribute", "en": "Resource Attribute", "zh": "资源属性", "domains": ["18计算机网络"], "types": ["concept"], "technologies": ["networking"]},
+{"id": "baggage-propagation", "en": "Baggage Propagation", "zh": "行李传播", "domains": ["18计算机网络"], "types": ["concept"], "technologies": ["networking"]},
+{"id": "trace-parent", "en": "Trace Parent", "zh": "追踪父级", "domains": ["18计算机网络"], "types": ["concept"], "technologies": ["networking"]},
+{"id": "sampling-decision", "en": "Sampling Decision", "zh": "采样决策", "domains": ["18计算机网络"], "types": ["concept"], "technologies": ["networking"]},
+{"id": "exemplar", "en": "Exemplar", "zh": "示例关联", "domains": ["18计算机网络"], "types": ["concept"], "technologies": ["networking"]},
+{"id": "observability-pipeline", "en": "Observability Pipeline", "zh": "可观测性管线", "domains": ["18计算机网络"], "types": ["concept"], "technologies": ["networking"]}
+]

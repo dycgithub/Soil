@@ -1,0 +1,1113 @@
+[
+  {
+    "en": "Inharmonicity",
+    "zh": "非谐性",
+    "domains": [
+      "audio-37"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "inharmonicity"
+  },
+  {
+    "en": "Formant",
+    "zh": "共振峰",
+    "domains": [
+      "audio-37"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "formant"
+  },
+  {
+    "en": "Spectral Centroid",
+    "zh": "频谱质心",
+    "domains": [
+      "audio-37"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "spectral-centroid"
+  },
+  {
+    "en": "Spectral Envelope",
+    "zh": "频谱包络",
+    "domains": [
+      "audio-37"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "spectral-envelope"
+  },
+  {
+    "en": "Transient",
+    "zh": "瞬态",
+    "domains": [
+      "audio-37"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "transient"
+  },
+  {
+    "en": "Attack",
+    "zh": "起音",
+    "domains": [
+      "audio-37"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "attack"
+  },
+  {
+    "en": "Decay",
+    "zh": "衰减段",
+    "domains": [
+      "audio-37"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "decay"
+  },
+  {
+    "en": "Sustain",
+    "zh": "维持段",
+    "domains": [
+      "audio-37"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sustain"
+  },
+  {
+    "en": "Release",
+    "zh": "释音段",
+    "domains": [
+      "audio-37"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "release"
+  },
+  {
+    "en": "Resonance",
+    "zh": "共振",
+    "domains": [
+      "audio-37"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "resonance"
+  },
+  {
+    "en": "Brightness",
+    "zh": "音色明亮度",
+    "domains": [
+      "audio-37"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "brightness"
+  },
+  {
+    "en": "Foley",
+    "zh": "拟音",
+    "domains": [
+      "audio-38"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "foley"
+  },
+  {
+    "en": "Footstep",
+    "zh": "脚步声",
+    "domains": [
+      "audio-38"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "footstep"
+  },
+  {
+    "en": "Cloth Rustle",
+    "zh": "衣物摩擦声",
+    "domains": [
+      "audio-38"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "cloth-rustle"
+  },
+  {
+    "en": "Prop Handling",
+    "zh": "道具操作声",
+    "domains": [
+      "audio-38"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "prop-handling"
+  },
+  {
+    "en": "Foley Pit",
+    "zh": "拟音地槽",
+    "domains": [
+      "audio-38"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "foley-pit"
+  },
+  {
+    "en": "Foley Stage",
+    "zh": "拟音棚",
+    "domains": [
+      "audio-38"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "foley-stage"
+  },
+  {
+    "en": "Body Fall",
+    "zh": "身体倒地声",
+    "domains": [
+      "audio-38"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "body-fall"
+  },
+  {
+    "en": "Leather Creak",
+    "zh": "皮革吱响",
+    "domains": [
+      "audio-38"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "leather-creak"
+  },
+  {
+    "en": "Gravel Crunch",
+    "zh": "碎石踩踏声",
+    "domains": [
+      "audio-38"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "gravel-crunch"
+  },
+  {
+    "en": "Door Creak",
+    "zh": "门轴吱呀声",
+    "domains": [
+      "audio-38"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "door-creak"
+  },
+  {
+    "en": "Additive Synthesis",
+    "zh": "加法合成",
+    "domains": [
+      "audio-39"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "additive-synthesis"
+  },
+  {
+    "en": "Subtractive Synthesis",
+    "zh": "减法合成",
+    "domains": [
+      "audio-39"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "subtractive-synthesis"
+  },
+  {
+    "en": "Frequency Modulation Synthesis",
+    "zh": "调频合成",
+    "domains": [
+      "audio-39"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "frequency-modulation-synthesis"
+  },
+  {
+    "en": "Wavetable Synthesis",
+    "zh": "波表合成",
+    "domains": [
+      "audio-39"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "wavetable-synthesis"
+  },
+  {
+    "en": "Granular Synthesis",
+    "zh": "粒子合成",
+    "domains": [
+      "audio-39"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "granular-synthesis"
+  },
+  {
+    "en": "Physical Modeling Synthesis",
+    "zh": "物理建模合成",
+    "domains": [
+      "audio-39"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "physical-modeling-synthesis"
+  },
+  {
+    "en": "Ring Modulation",
+    "zh": "环形调制",
+    "domains": [
+      "audio-39"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "ring-modulation"
+  },
+  {
+    "en": "Amplitude Modulation",
+    "zh": "调幅",
+    "domains": [
+      "audio-39"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "amplitude-modulation"
+  },
+  {
+    "en": "Pulse Width Modulation",
+    "zh": "脉宽调制",
+    "domains": [
+      "audio-39"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "pulse-width-modulation"
+  },
+  {
+    "en": "Phase Distortion Synthesis",
+    "zh": "相位失真合成",
+    "domains": [
+      "audio-39"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "phase-distortion-synthesis"
+  },
+  {
+    "en": "Wavefolding",
+    "zh": "波形折叠",
+    "domains": [
+      "audio-39"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "wavefolding"
+  },
+  {
+    "en": "Sample and Hold",
+    "zh": "采样保持",
+    "domains": [
+      "audio-39"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "sample-and-hold"
+  },
+  {
+    "en": "Oscillator Sync",
+    "zh": "振荡器同步",
+    "domains": [
+      "audio-39"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "oscillator-sync"
+  },
+  {
+    "en": "Oscillator",
+    "zh": "振荡器",
+    "domains": [
+      "audio-39"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "oscillator"
+  },
+  {
+    "en": "Low-Frequency Oscillator",
+    "zh": "低频振荡器",
+    "domains": [
+      "audio-39"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "low-frequency-oscillator"
+  },
+  {
+    "en": "Envelope Generator",
+    "zh": "包络发生器",
+    "domains": [
+      "audio-39"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "envelope-generator"
+  },
+  {
+    "en": "Voltage-Controlled Filter",
+    "zh": "压控滤波器",
+    "domains": [
+      "audio-39"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "voltage-controlled-filter"
+  },
+  {
+    "en": "Noise Generator",
+    "zh": "噪声发生器",
+    "domains": [
+      "audio-39"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "noise-generator"
+  },
+  {
+    "en": "Step Sequencer",
+    "zh": "步进音序器",
+    "domains": [
+      "audio-39"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "step-sequencer"
+  },
+  {
+    "en": "Arpeggiator",
+    "zh": "琶音器",
+    "domains": [
+      "audio-39"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "arpeggiator"
+  },
+  {
+    "en": "Sampler",
+    "zh": "采样器",
+    "domains": [
+      "audio-39"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "sampler"
+  },
+  {
+    "en": "Synthesizer",
+    "zh": "合成器",
+    "domains": [
+      "audio-39"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "synthesizer"
+  },
+  {
+    "en": "One-Shot Sound",
+    "zh": "单次音效",
+    "domains": [
+      "audio-40"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "one-shot-sound"
+  },
+  {
+    "en": "Looping Sound",
+    "zh": "循环音效",
+    "domains": [
+      "audio-40"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "looping-sound"
+  },
+  {
+    "en": "UI Sound",
+    "zh": "界面音效",
+    "domains": [
+      "audio-40"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "ui-sound"
+  },
+  {
+    "en": "Pickup Sound",
+    "zh": "拾取音效",
+    "domains": [
+      "audio-40"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "pickup-sound"
+  },
+  {
+    "en": "Notification Sound",
+    "zh": "通知音效",
+    "domains": [
+      "audio-40"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "notification-sound"
+  },
+  {
+    "en": "Error Sound",
+    "zh": "错误提示音",
+    "domains": [
+      "audio-40"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "error-sound"
+  },
+  {
+    "en": "Spawn Sound",
+    "zh": "生成音效",
+    "domains": [
+      "audio-40"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "spawn-sound"
+  },
+  {
+    "en": "Level-Up Sound",
+    "zh": "升级音效",
+    "domains": [
+      "audio-40"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "level-up-sound"
+  },
+  {
+    "en": "Victory Jingle",
+    "zh": "胜利短乐",
+    "domains": [
+      "audio-40"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "victory-jingle"
+  },
+  {
+    "en": "Voice Bark",
+    "zh": "角色短语音",
+    "domains": [
+      "audio-40"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "voice-bark"
+  },
+  {
+    "en": "Warning Tone",
+    "zh": "警示音",
+    "domains": [
+      "audio-40"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "warning-tone"
+  },
+  {
+    "en": "Impact Sound",
+    "zh": "撞击音效",
+    "domains": [
+      "audio-41",
+      "gamedesign-69",
+      "gamedesign-75"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "impact-sound"
+  },
+  {
+    "en": "Whoosh",
+    "zh": "挥动破空声",
+    "domains": [
+      "audio-41"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "whoosh"
+  },
+  {
+    "en": "Hit Marker Sound",
+    "zh": "命中提示音",
+    "domains": [
+      "audio-41",
+      "gamedesign-70",
+      "gamedesign-75"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "hit-marker-sound"
+  },
+  {
+    "en": "Damage Grunt",
+    "zh": "受伤闷哼",
+    "domains": [
+      "audio-41"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "damage-grunt"
+  },
+  {
+    "en": "Battle Cry",
+    "zh": "战吼",
+    "domains": [
+      "audio-41",
+      "humanities-33"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "battle-cry"
+  },
+  {
+    "en": "Explosion Sound",
+    "zh": "爆炸声",
+    "domains": [
+      "audio-41"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "explosion-sound"
+  },
+  {
+    "en": "Metal Clang",
+    "zh": "金属撞响",
+    "domains": [
+      "audio-41"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "metal-clang"
+  },
+  {
+    "en": "Ricochet Sound",
+    "zh": "弹射声",
+    "domains": [
+      "audio-41"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "ricochet-sound"
+  },
+  {
+    "en": "Shield Break Sound",
+    "zh": "护盾破碎声",
+    "domains": [
+      "audio-41",
+      "gamedesign-75"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "shield-break-sound"
+  },
+  {
+    "en": "Charge-Up Sound",
+    "zh": "蓄力音效",
+    "domains": [
+      "audio-41",
+      "gamedesign-94",
+      "gamedesign-75"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "charge-up-sound"
+  },
+  {
+    "en": "Ambience",
+    "zh": "环境底声",
+    "domains": [
+      "audio-42"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "ambience"
+  },
+  {
+    "en": "Room Tone",
+    "zh": "室内底噪",
+    "domains": [
+      "audio-42"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "room-tone"
+  },
+  {
+    "en": "Wild Track",
+    "zh": "现场独立录音",
+    "domains": [
+      "audio-42"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "wild-track"
+  },
+  {
+    "en": "Crowd Walla",
+    "zh": "人群嘈杂声",
+    "domains": [
+      "audio-42"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "crowd-walla"
+  },
+  {
+    "en": "Soundscape",
+    "zh": "声景",
+    "domains": [
+      "audio-42"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "soundscape"
+  },
+  {
+    "en": "Ambience Bed",
+    "zh": "环境铺底声",
+    "domains": [
+      "audio-42"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "ambience-bed"
+  },
+  {
+    "en": "Wind Gust",
+    "zh": "阵风声",
+    "domains": [
+      "audio-42"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "wind-gust"
+  },
+  {
+    "en": "Rain Patter",
+    "zh": "雨点声",
+    "domains": [
+      "audio-42"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "rain-patter"
+  },
+  {
+    "en": "Thunderclap",
+    "zh": "雷鸣",
+    "domains": [
+      "audio-42"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "thunderclap"
+  },
+  {
+    "en": "Birdsong",
+    "zh": "鸟鸣",
+    "domains": [
+      "audio-42"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "birdsong"
+  },
+  {
+    "en": "Distant Traffic",
+    "zh": "远处车流声",
+    "domains": [
+      "audio-42"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "distant-traffic"
+  },
+  {
+    "en": "Binaural Audio",
+    "zh": "双耳音频",
+    "domains": [
+      "audio-43",
+      "gamedesign-38",
+      "engine-42"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "technology",
+      "game-tag"
+    ],
+    "id": "binaural-audio"
+  },
+  {
+    "en": "Ambisonics",
+    "zh": "全景声场技术",
+    "domains": [
+      "audio-43",
+      "engine-42"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "ambisonics"
+  },
+  {
+    "en": "Head-Related Transfer Function",
+    "zh": "头相关传递函数",
+    "domains": [
+      "audio-43",
+      "engine-42"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "head-related-transfer-function"
+  },
+  {
+    "en": "Interaural Time Difference",
+    "zh": "双耳时间差",
+    "domains": [
+      "audio-43"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "interaural-time-difference"
+  },
+  {
+    "en": "Interaural Level Difference",
+    "zh": "双耳声级差",
+    "domains": [
+      "audio-43"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "interaural-level-difference"
+  }
+]

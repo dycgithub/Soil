@@ -1,0 +1,971 @@
+[
+  {
+    "en": "Calendar Spread",
+    "zh": "日历价差",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "calendar-spread"
+  },
+  {
+    "en": "Intercommodity Spread",
+    "zh": "跨品种价差",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "intercommodity-spread"
+  },
+  {
+    "en": "Intermarket Spread",
+    "zh": "跨市场价差",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "intermarket-spread"
+  },
+  {
+    "en": "Butterfly Spread",
+    "zh": "蝶式价差",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "butterfly-spread"
+  },
+  {
+    "en": "Bull Spread",
+    "zh": "牛市价差",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bull-spread"
+  },
+  {
+    "en": "Bear Spread",
+    "zh": "熊市价差",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bear-spread"
+  },
+  {
+    "en": "Straddle",
+    "zh": "跨式组合",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "straddle"
+  },
+  {
+    "en": "Strangle",
+    "zh": "宽跨式组合",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "strangle"
+  },
+  {
+    "en": "Iron Condor",
+    "zh": "铁鹰式组合",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "iron-condor"
+  },
+  {
+    "en": "Butterfly Option",
+    "zh": "蝶式期权组合",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "butterfly-option"
+  },
+  {
+    "en": "Collar",
+    "zh": "领口策略",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "collar"
+  },
+  {
+    "en": "Protective Put",
+    "zh": "保护性看跌期权",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "protective-put"
+  },
+  {
+    "en": "Covered Call",
+    "zh": "备兑看涨期权",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "covered-call"
+  },
+  {
+    "en": "Synthetic Position",
+    "zh": "合成头寸",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "synthetic-position"
+  },
+  {
+    "en": "Gamma",
+    "zh": "Gamma敏感度",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "gamma"
+  },
+  {
+    "en": "Vega",
+    "zh": "Vega敏感度",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "vega"
+  },
+  {
+    "en": "Rho",
+    "zh": "Rho敏感度",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "rho"
+  },
+  {
+    "en": "Greeks",
+    "zh": "希腊字母",
+    "domains": [
+      "econ-18",
+      "quantitative-finance"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "greeks"
+  },
+  {
+    "en": "Delta Hedging",
+    "zh": "Delta对冲",
+    "domains": [
+      "econ-18",
+      "derivatives-math"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "delta-hedging"
+  },
+  {
+    "en": "Gamma Scalping",
+    "zh": "Gamma剥头皮",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "gamma-scalping"
+  },
+  {
+    "en": "Volatility Smile",
+    "zh": "波动率微笑",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "volatility-smile"
+  },
+  {
+    "en": "Volatility Skew",
+    "zh": "波动率偏斜",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "volatility-skew"
+  },
+  {
+    "en": "Term Structure Of Volatility",
+    "zh": "波动率期限结构",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "term-structure-of-volatility"
+  },
+  {
+    "en": "Implied Volatility",
+    "zh": "隐含波动率",
+    "domains": [
+      "econ-18",
+      "quantitative-finance"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "implied-volatility"
+  },
+  {
+    "en": "Historical Volatility",
+    "zh": "历史波动率",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "historical-volatility"
+  },
+  {
+    "en": "Realized Volatility",
+    "zh": "实现波动率",
+    "domains": [
+      "econ-18",
+      "quantitative-finance"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "realized-volatility"
+  },
+  {
+    "en": "Local Volatility",
+    "zh": "局部波动率",
+    "domains": [
+      "econ-18",
+      "financial-mathematics"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "local-volatility"
+  },
+  {
+    "en": "Stochastic Volatility",
+    "zh": "随机波动率",
+    "domains": [
+      "econ-18",
+      "financial-mathematics"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "stochastic-volatility"
+  },
+  {
+    "en": "Volatility Surface",
+    "zh": "波动率曲面",
+    "domains": [
+      "econ-18",
+      "quantitative-finance"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "volatility-surface"
+  },
+  {
+    "en": "Black Scholes Model",
+    "zh": "布莱克舒尔斯模型",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "black-scholes-model"
+  },
+  {
+    "en": "Black Model",
+    "zh": "Black模型",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "black-model"
+  },
+  {
+    "en": "Binomial Tree",
+    "zh": "二叉树模型",
+    "domains": [
+      "econ-18",
+      "derivatives-math"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "binomial-tree"
+  },
+  {
+    "en": "Trinomial Tree",
+    "zh": "三叉树模型",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "trinomial-tree"
+  },
+  {
+    "en": "Monte Carlo Pricing",
+    "zh": "蒙特卡洛定价",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "monte-carlo-pricing"
+  },
+  {
+    "en": "Risk Neutral Pricing",
+    "zh": "风险中性定价",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "risk-neutral-pricing"
+  },
+  {
+    "en": "No Arbitrage",
+    "zh": "无套利",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "no-arbitrage"
+  },
+  {
+    "en": "Put Call Parity",
+    "zh": "看跌看涨平价",
+    "domains": [
+      "econ-18",
+      "derivatives-math"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "put-call-parity"
+  },
+  {
+    "en": "American Early Exercise",
+    "zh": "美式提前行权",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "american-early-exercise"
+  },
+  {
+    "en": "Bachelier Model",
+    "zh": "巴舍利耶模型",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bachelier-model"
+  },
+  {
+    "en": "Heston Model",
+    "zh": "赫斯顿模型",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "heston-model"
+  },
+  {
+    "en": "SABR Model",
+    "zh": "SABR模型",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sabr-model"
+  },
+  {
+    "en": "LIBOR Market Model",
+    "zh": "LIBOR市场模型",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "libor-market-model"
+  },
+  {
+    "en": "Heath Jarrow Morton Model",
+    "zh": "希思贾罗莫顿模型",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "heath-jarrow-morton-model"
+  },
+  {
+    "en": "Hull White Model",
+    "zh": "赫尔怀特模型",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "hull-white-model"
+  },
+  {
+    "en": "Vasicek Model",
+    "zh": "瓦西切克模型",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "vasicek-model"
+  },
+  {
+    "en": "Cox Ingersoll Ross Model",
+    "zh": "考克斯英格索尔罗斯模型",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cox-ingersoll-ross-model"
+  },
+  {
+    "en": "Total Return Swap",
+    "zh": "总收益互换",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "total-return-swap"
+  },
+  {
+    "en": "Currency Swap",
+    "zh": "货币互换",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "currency-swap"
+  },
+  {
+    "en": "Equity Swap",
+    "zh": "股票互换",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "equity-swap"
+  },
+  {
+    "en": "Commodity Swap",
+    "zh": "商品互换",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "commodity-swap"
+  },
+  {
+    "en": "Overnight Index Swap",
+    "zh": "隔夜指数互换",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "overnight-index-swap"
+  },
+  {
+    "en": "Basis Swap",
+    "zh": "基差互换",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "basis-swap"
+  },
+  {
+    "en": "Cross Currency Swap",
+    "zh": "交叉货币互换",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cross-currency-swap"
+  },
+  {
+    "en": "Forward Rate Agreement",
+    "zh": "远期利率协议",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "forward-rate-agreement"
+  },
+  {
+    "en": "Interest Rate Cap",
+    "zh": "利率上限",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "interest-rate-cap"
+  },
+  {
+    "en": "Interest Rate Floor",
+    "zh": "利率下限",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "interest-rate-floor"
+  },
+  {
+    "en": "Interest Rate Collar",
+    "zh": "利率领口",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "interest-rate-collar"
+  },
+  {
+    "en": "Swaption",
+    "zh": "互换期权",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "swaption"
+  },
+  {
+    "en": "Credit Linked Note",
+    "zh": "信用挂钩票据",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "credit-linked-note"
+  },
+  {
+    "en": "Synthetic CDO",
+    "zh": "合成债务抵押债券",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "synthetic-cdo"
+  },
+  {
+    "en": "Tranche",
+    "zh": "分层",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tranche"
+  },
+  {
+    "en": "Senior Tranche",
+    "zh": "优先级分层",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "senior-tranche"
+  },
+  {
+    "en": "Equity Tranche",
+    "zh": "权益层",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "equity-tranche"
+  },
+  {
+    "en": "Credit Enhancement",
+    "zh": "信用增级",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "credit-enhancement"
+  },
+  {
+    "en": "Overcollateralization",
+    "zh": "超额抵押",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "overcollateralization"
+  },
+  {
+    "en": "Securitization",
+    "zh": "证券化",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "securitization"
+  },
+  {
+    "en": "Repackaging",
+    "zh": "重包装",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "repackaging"
+  },
+  {
+    "en": "Structured Product",
+    "zh": "结构性产品",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "structured-product"
+  },
+  {
+    "en": "Structured Note",
+    "zh": "结构性票据",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "structured-note"
+  },
+  {
+    "en": "Delta One",
+    "zh": "Delta一类产品",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "delta-one"
+  },
+  {
+    "en": "Volatility Derivative",
+    "zh": "波动率衍生品",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "volatility-derivative"
+  },
+  {
+    "en": "Weather Derivative",
+    "zh": "天气衍生品",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "weather-derivative"
+  },
+  {
+    "en": "Energy Derivative",
+    "zh": "能源衍生品",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "energy-derivative"
+  },
+  {
+    "en": "Commodity Derivative",
+    "zh": "商品衍生品",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "commodity-derivative"
+  },
+  {
+    "en": "Longevity Derivative",
+    "zh": "长寿衍生品",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "longevity-derivative"
+  },
+  {
+    "en": "Insurance Linked Security",
+    "zh": "保险关联证券",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "insurance-linked-security"
+  },
+  {
+    "en": "Catastrophe Bond",
+    "zh": "巨灾债券",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "catastrophe-bond"
+  },
+  {
+    "en": "Carbon Derivative",
+    "zh": "碳衍生品",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "carbon-derivative"
+  },
+  {
+    "en": "Emission Allowance",
+    "zh": "排放配额",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "emission-allowance"
+  },
+  {
+    "en": "Derivative Clearing",
+    "zh": "衍生品清算",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "derivative-clearing"
+  }
+]

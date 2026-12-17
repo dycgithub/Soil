@@ -1,0 +1,962 @@
+[
+  {
+    "en": "Item Sink",
+    "zh": "物品消耗口",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "item-sink"
+  },
+  {
+    "en": "Item Faucet",
+    "zh": "物品产出源",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "item-faucet"
+  },
+  {
+    "en": "Economy Sink",
+    "zh": "经济消耗口",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "economy-sink"
+  },
+  {
+    "en": "Economy Faucet",
+    "zh": "经济产出源",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "economy-faucet"
+  },
+  {
+    "en": "Currency Velocity",
+    "zh": "货币流速",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "currency-velocity"
+  },
+  {
+    "en": "Currency Supply",
+    "zh": "货币供给",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "currency-supply"
+  },
+  {
+    "en": "Currency Inflation",
+    "zh": "货币通胀",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "currency-inflation"
+  },
+  {
+    "en": "Currency Deflation",
+    "zh": "货币通缩",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "currency-deflation"
+  },
+  {
+    "en": "Virtual Inflation",
+    "zh": "虚拟通胀",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "virtual-inflation"
+  },
+  {
+    "en": "Virtual Deflation",
+    "zh": "虚拟通缩",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "virtual-deflation"
+  },
+  {
+    "en": "Gold Inflation",
+    "zh": "金币通胀",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "gold-inflation"
+  },
+  {
+    "en": "Gold Sink",
+    "zh": "金币消耗口",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "gold-sink"
+  },
+  {
+    "en": "Gold Faucet",
+    "zh": "金币产出源",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "gold-faucet"
+  },
+  {
+    "en": "Price Inflation",
+    "zh": "价格通胀",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "price-inflation"
+  },
+  {
+    "en": "Price Deflation",
+    "zh": "价格通缩",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "price-deflation"
+  },
+  {
+    "en": "Virtual Exchange",
+    "zh": "虚拟交易所",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "virtual-exchange"
+  },
+  {
+    "en": "Player Market",
+    "zh": "玩家市场",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "player-market"
+  },
+  {
+    "en": "Peer To Peer Market",
+    "zh": "点对点市场",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "peer-to-peer-market"
+  },
+  {
+    "en": "Centralized Market",
+    "zh": "中心化市场",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "centralized-market"
+  },
+  {
+    "en": "Decentralized Market",
+    "zh": "去中心化市场",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "decentralized-market"
+  },
+  {
+    "en": "Marketplace",
+    "zh": "市场平台",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "marketplace"
+  },
+  {
+    "en": "Trade Frequency",
+    "zh": "交易频率",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "trade-frequency"
+  },
+  {
+    "en": "Transaction Fee",
+    "zh": "交易手续费",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "transaction-fee"
+  },
+  {
+    "en": "Sales Tax",
+    "zh": "销售税",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sales-tax"
+  },
+  {
+    "en": "Market Tax",
+    "zh": "市场税",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "market-tax"
+  },
+  {
+    "en": "Auction Fee",
+    "zh": "拍卖费",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "auction-fee"
+  },
+  {
+    "en": "Creator Royalty",
+    "zh": "创作者版税",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "creator-royalty"
+  },
+  {
+    "en": "Token Supply",
+    "zh": "代币供给",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "token-supply"
+  },
+  {
+    "en": "Token Cap",
+    "zh": "代币上限",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "token-cap"
+  },
+  {
+    "en": "Token Vesting",
+    "zh": "代币归属",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "token-vesting"
+  },
+  {
+    "en": "Token Unlock",
+    "zh": "代币解锁",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "token-unlock"
+  },
+  {
+    "en": "Token Utility",
+    "zh": "代币效用",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "token-utility"
+  },
+  {
+    "en": "Token Sink",
+    "zh": "代币消耗口",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "token-sink"
+  },
+  {
+    "en": "Token Faucet",
+    "zh": "代币产出源",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "token-faucet"
+  },
+  {
+    "en": "Fungible Token",
+    "zh": "同质化代币",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "fungible-token"
+  },
+  {
+    "en": "Non Fungible Token",
+    "zh": "非同质化代币",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "non-fungible-token"
+  },
+  {
+    "en": "Limited Supply",
+    "zh": "稀缺供给",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "limited-supply"
+  },
+  {
+    "en": "Digital Scarcity",
+    "zh": "数字稀缺",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "digital-scarcity"
+  },
+  {
+    "en": "Virtual Ownership",
+    "zh": "虚拟所有权",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "virtual-ownership"
+  },
+  {
+    "en": "Item Ownership",
+    "zh": "物品所有权",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "item-ownership"
+  },
+  {
+    "en": "Character Bound",
+    "zh": "角色绑定",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "character-bound"
+  },
+  {
+    "en": "Soulbound Item",
+    "zh": "灵魂绑定物品",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "soulbound-item"
+  },
+  {
+    "en": "Nontradable Item",
+    "zh": "不可交易物品",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "nontradable-item"
+  },
+  {
+    "en": "Common Rarity",
+    "zh": "普通稀有度",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "common-rarity"
+  },
+  {
+    "en": "Uncommon Rarity",
+    "zh": "非普通稀有度",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "uncommon-rarity"
+  },
+  {
+    "en": "Rare Rarity",
+    "zh": "稀有稀有度",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "rare-rarity"
+  },
+  {
+    "en": "Epic Rarity",
+    "zh": "史诗稀有度",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "epic-rarity"
+  },
+  {
+    "en": "Legendary Rarity",
+    "zh": "传奇稀有度",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "legendary-rarity"
+  },
+  {
+    "en": "Mythic Rarity",
+    "zh": "神话稀有度",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "mythic-rarity"
+  },
+  {
+    "en": "Loot Table",
+    "zh": "战利品表",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "loot-table"
+  },
+  {
+    "en": "Gacha Probability",
+    "zh": "抽卡概率",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "gacha-probability"
+  },
+  {
+    "en": "Spark System",
+    "zh": "井系统",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "spark-system"
+  },
+  {
+    "en": "Duplicate Item",
+    "zh": "重复物品",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "duplicate-item"
+  },
+  {
+    "en": "Recipe",
+    "zh": "配方",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "recipe"
+  },
+  {
+    "en": "Material Sink",
+    "zh": "材料消耗口",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "material-sink"
+  },
+  {
+    "en": "Material Faucet",
+    "zh": "材料产出源",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "material-faucet"
+  },
+  {
+    "en": "Resource Respawn",
+    "zh": "资源重生",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "resource-respawn"
+  },
+  {
+    "en": "Regeneration Rate",
+    "zh": "再生率",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "regeneration-rate"
+  },
+  {
+    "en": "Resource Competition",
+    "zh": "资源竞争",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "resource-competition"
+  },
+  {
+    "en": "Economic Region",
+    "zh": "经济区域",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "economic-region"
+  },
+  {
+    "en": "Regional Price",
+    "zh": "区域价格",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "regional-price"
+  },
+  {
+    "en": "Price Arbitrage",
+    "zh": "价格套利",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "price-arbitrage"
+  },
+  {
+    "en": "Cross Server Trading",
+    "zh": "跨服务器交易",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cross-server-trading"
+  },
+  {
+    "en": "Server Economy",
+    "zh": "服务器经济",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "server-economy"
+  },
+  {
+    "en": "Shard Economy",
+    "zh": "分区经济",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "shard-economy"
+  },
+  {
+    "en": "Economy Migration",
+    "zh": "经济迁移",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "economy-migration"
+  },
+  {
+    "en": "Economy Reset",
+    "zh": "经济重置",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "economy-reset"
+  },
+  {
+    "en": "Seasonal Economy",
+    "zh": "赛季经济",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "seasonal-economy"
+  },
+  {
+    "en": "Persistent Economy",
+    "zh": "持久经济",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "persistent-economy"
+  },
+  {
+    "en": "Wipe Economy",
+    "zh": "清档经济",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "wipe-economy"
+  },
+  {
+    "en": "Economy Snapshot",
+    "zh": "经济快照",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "economy-snapshot"
+  },
+  {
+    "en": "Agent Based Economy",
+    "zh": "基于代理的经济",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "agent-based-economy"
+  },
+  {
+    "en": "Synthetic Economy",
+    "zh": "合成经济",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "synthetic-economy"
+  },
+  {
+    "en": "Dynamic Economy",
+    "zh": "动态经济",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "dynamic-economy"
+  },
+  {
+    "en": "Emergent Economy",
+    "zh": "涌现经济",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "emergent-economy"
+  },
+  {
+    "en": "Developer Controlled Economy",
+    "zh": "开发者控制经济",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "developer-controlled-economy"
+  },
+  {
+    "en": "Managed Economy",
+    "zh": "管理型经济",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "managed-economy"
+  },
+  {
+    "en": "Hybrid Economy",
+    "zh": "混合经济",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "hybrid-economy"
+  },
+  {
+    "en": "Vertical Economy",
+    "zh": "垂直经济",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "vertical-economy"
+  },
+  {
+    "en": "Horizontal Economy",
+    "zh": "水平经济",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "horizontal-economy"
+  }
+]

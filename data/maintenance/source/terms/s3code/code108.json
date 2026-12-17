@@ -1,0 +1,12 @@
+[
+{"id": "load-balancer-scheduler", "en": "Load Balancer Scheduler", "zh": "负载均衡调度器", "domains": ["18分布式系统"], "types": ["concept"], "technologies": ["c"]},
+{"id": "weighted-round-robin", "en": "Weighted Round Robin", "zh": "加权轮询", "domains": ["18分布式系统"], "types": ["concept"], "technologies": ["c"]},
+{"id": "least-connections", "en": "Least Connections", "zh": "最少连接", "domains": ["18分布式系统"], "types": ["concept"], "technologies": ["c"]},
+{"id": "power-of-two-choices", "en": "Power Of Two Choices", "zh": "二选一负载", "domains": ["18分布式系统"], "types": ["concept"], "technologies": ["c"]},
+{"id": "consistent-hash-routing", "en": "Consistent Hash Routing", "zh": "一致性哈希路由", "domains": ["18分布式系统"], "types": ["concept"], "technologies": ["c"]},
+{"id": "latency-aware-routing", "en": "Latency Aware Routing", "zh": "延迟感知路由", "domains": ["18分布式系统"], "types": ["concept"], "technologies": ["c"]},
+{"id": "capacity-aware-scheduling", "en": "Capacity Aware Scheduling", "zh": "容量感知调度", "domains": ["18分布式系统"], "types": ["concept"], "technologies": ["c"]},
+{"id": "bin-packing-scheduler", "en": "Bin Packing Scheduler", "zh": "装箱调度器", "domains": ["18分布式系统"], "types": ["concept"], "technologies": ["c"]},
+{"id": "gang-scheduling", "en": "Gang Scheduling", "zh": "整体调度", "domains": ["18分布式系统"], "types": ["concept"], "technologies": ["c"]},
+{"id": "fair-share-scheduling", "en": "Fair Share Scheduling", "zh": "公平份额调度", "domains": ["18分布式系统"], "types": ["concept"], "technologies": ["c"]}
+]

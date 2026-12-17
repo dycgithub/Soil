@@ -1,0 +1,1205 @@
+[
+  {
+    "en": "Peripheral Detection",
+    "zh": "周边视野侦测",
+    "domains": [
+      "ai-npc-ai",
+      "ai-npc"
+    ],
+    "technologies": [
+      "npc-ai"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "peripheral-detection"
+  },
+  {
+    "en": "Auditory Sensor",
+    "zh": "听觉传感器",
+    "domains": [
+      "ai-npc-ai",
+      "ai-npc"
+    ],
+    "technologies": [
+      "npc-ai"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "auditory-sensor"
+  },
+  {
+    "en": "Sound Event Detection",
+    "zh": "声音事件检测",
+    "domains": [
+      "ai-npc-ai",
+      "ai-npc"
+    ],
+    "technologies": [
+      "npc-ai"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "sound-event-detection"
+  },
+  {
+    "en": "Stimulus Decay",
+    "zh": "刺激衰减",
+    "domains": [
+      "ai-npc-ai",
+      "ai-npc"
+    ],
+    "technologies": [
+      "npc-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "stimulus-decay"
+  },
+  {
+    "en": "Multimodal Perception",
+    "zh": "多模态感知",
+    "domains": [
+      "ai-npc-ai",
+      "ai-npc"
+    ],
+    "technologies": [
+      "npc-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "multimodal-perception"
+  },
+  {
+    "en": "Sensor Fusion",
+    "zh": "传感器融合",
+    "domains": [
+      "ai-npc-ai",
+      "ai-npc"
+    ],
+    "technologies": [
+      "npc-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "sensor-fusion"
+  },
+  {
+    "en": "Perceptual Memory",
+    "zh": "感知记忆",
+    "domains": [
+      "ai-npc-ai",
+      "ai-npc"
+    ],
+    "technologies": [
+      "npc-ai"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "perceptual-memory"
+  },
+  {
+    "en": "Memory Decay",
+    "zh": "记忆衰减",
+    "domains": [
+      "ai-npc-ai",
+      "ai-npc"
+    ],
+    "technologies": [
+      "npc-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "memory-decay"
+  },
+  {
+    "en": "Belief State",
+    "zh": "信念状态",
+    "domains": [
+      "ai-npc-ai",
+      "ai-npc"
+    ],
+    "technologies": [
+      "npc-ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "belief-state"
+  },
+  {
+    "en": "Belief Update",
+    "zh": "信念更新",
+    "domains": [
+      "ai-npc-ai",
+      "ai-npc"
+    ],
+    "technologies": [
+      "npc-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "belief-update"
+  },
+  {
+    "en": "Uncertainty Modeling",
+    "zh": "不确定性建模",
+    "domains": [
+      "ai-npc-ai",
+      "ai-npc"
+    ],
+    "technologies": [
+      "npc-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "uncertainty-modeling"
+  },
+  {
+    "en": "Partial Observability",
+    "zh": "部分可观测性",
+    "domains": [
+      "ai-npc-ai",
+      "ai-npc"
+    ],
+    "technologies": [
+      "npc-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "partial-observability"
+  },
+  {
+    "en": "Search Pattern",
+    "zh": "搜索模式",
+    "domains": [
+      "ai-npc-ai",
+      "ai-npc"
+    ],
+    "technologies": [
+      "npc-ai"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "search-pattern"
+  },
+  {
+    "en": "Investigation Behavior",
+    "zh": "调查行为",
+    "domains": [
+      "ai-npc-ai",
+      "ai-npc"
+    ],
+    "technologies": [
+      "npc-ai"
+    ],
+    "types": [
+      "action"
+    ],
+    "id": "investigation-behavior"
+  },
+  {
+    "en": "Navigation Area Cost",
+    "zh": "导航区域代价",
+    "domains": [
+      "ai-npc-ai",
+      "ai-npc"
+    ],
+    "technologies": [
+      "npc-ai"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "navigation-area-cost"
+  },
+  {
+    "en": "Dynamic Obstacle Avoidance",
+    "zh": "动态障碍规避",
+    "domains": [
+      "ai-npc-ai",
+      "ai-npc"
+    ],
+    "technologies": [
+      "npc-ai"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "dynamic-obstacle-avoidance"
+  },
+  {
+    "en": "Collision Avoidance Radius",
+    "zh": "碰撞规避半径",
+    "domains": [
+      "ai-npc-ai",
+      "ai-npc"
+    ],
+    "technologies": [
+      "npc-ai"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "collision-avoidance-radius"
+  },
+  {
+    "en": "Steering Force",
+    "zh": "转向力",
+    "domains": [
+      "ai-npc-ai",
+      "ai-npc"
+    ],
+    "technologies": [
+      "npc-ai"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "steering-force"
+  },
+  {
+    "en": "Steering Blending",
+    "zh": "转向混合",
+    "domains": [
+      "ai-npc-ai",
+      "ai-npc"
+    ],
+    "technologies": [
+      "npc-ai"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "steering-blending"
+  },
+  {
+    "en": "Crowd Density",
+    "zh": "人群密度",
+    "domains": [
+      "ai-npc-ai",
+      "ai-npc"
+    ],
+    "technologies": [
+      "npc-ai"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "crowd-density"
+  },
+  {
+    "en": "Crowd Flow",
+    "zh": "人群流动",
+    "domains": [
+      "ai-npc-ai",
+      "ai-npc"
+    ],
+    "technologies": [
+      "npc-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "crowd-flow"
+  },
+  {
+    "en": "Crowd Pressure",
+    "zh": "人群压力",
+    "domains": [
+      "ai-npc-ai",
+      "ai-npc"
+    ],
+    "technologies": [
+      "npc-ai"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "crowd-pressure"
+  },
+  {
+    "en": "Crowd Spawning",
+    "zh": "人群生成",
+    "domains": [
+      "ai-npc-ai",
+      "ai-npc"
+    ],
+    "technologies": [
+      "npc-ai"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "crowd-spawning"
+  },
+  {
+    "en": "Social Force Model",
+    "zh": "社会力模型",
+    "domains": [
+      "ai-npc-ai",
+      "ai-npc"
+    ],
+    "technologies": [
+      "npc-ai"
+    ],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "social-force-model"
+  },
+  {
+    "en": "Group Cohesion",
+    "zh": "群体凝聚",
+    "domains": [
+      "ai-npc-ai",
+      "ai-npc"
+    ],
+    "technologies": [
+      "npc-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "group-cohesion"
+  },
+  {
+    "en": "Group Leadership",
+    "zh": "群体领导机制",
+    "domains": [
+      "ai-npc-ai",
+      "ai-npc"
+    ],
+    "technologies": [
+      "npc-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "group-leadership"
+  },
+  {
+    "en": "Leader-Follower Formation",
+    "zh": "领队跟随编队",
+    "domains": [
+      "ai-npc-ai",
+      "ai-npc"
+    ],
+    "technologies": [
+      "npc-ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "leader-follower-formation"
+  },
+  {
+    "en": "Formation Slot Assignment",
+    "zh": "编队槽位分配",
+    "domains": [
+      "ai-npc-ai",
+      "ai-npc"
+    ],
+    "technologies": [
+      "npc-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "formation-slot-assignment"
+  },
+  {
+    "en": "Group Target Selection",
+    "zh": "群体目标选择",
+    "domains": [
+      "ai-npc-ai",
+      "ai-npc"
+    ],
+    "technologies": [
+      "npc-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "group-target-selection"
+  },
+  {
+    "en": "Distributed Coordination",
+    "zh": "分布式协调",
+    "domains": [
+      "ai-npc-ai",
+      "ai-npc"
+    ],
+    "technologies": [
+      "npc-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "distributed-coordination"
+  },
+  {
+    "en": "Multi-Agent Coordination",
+    "zh": "多代理协调",
+    "domains": [
+      "ai-npc-ai",
+      "ai-npc"
+    ],
+    "technologies": [
+      "npc-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "multi-agent-coordination"
+  },
+  {
+    "en": "Task Allocation",
+    "zh": "任务分配",
+    "domains": [
+      "ai-npc-ai",
+      "ai-npc"
+    ],
+    "technologies": [
+      "npc-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "task-allocation"
+  },
+  {
+    "en": "Auction-Based Task Allocation",
+    "zh": "基于拍卖的任务分配",
+    "domains": [
+      "ai-npc-ai",
+      "cs-2",
+      "ai-npc",
+      "cs-16"
+    ],
+    "technologies": [
+      "npc-ai",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "auction-based-task-allocation"
+  },
+  {
+    "en": "Squad Communication",
+    "zh": "小队通信",
+    "domains": [
+      "ai-npc-ai",
+      "ai-npc"
+    ],
+    "technologies": [
+      "npc-ai"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "squad-communication"
+  },
+  {
+    "en": "Cover Evaluation",
+    "zh": "掩体评估",
+    "domains": [
+      "ai-npc-ai",
+      "ai-npc"
+    ],
+    "technologies": [
+      "npc-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "cover-evaluation"
+  },
+  {
+    "en": "Cover Exposure",
+    "zh": "掩体暴露度",
+    "domains": [
+      "ai-npc-ai",
+      "ai-npc"
+    ],
+    "technologies": [
+      "npc-ai"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "cover-exposure"
+  },
+  {
+    "en": "Suppression Fire",
+    "zh": "压制火力",
+    "domains": [
+      "ai-npc-ai",
+      "ai-npc"
+    ],
+    "technologies": [
+      "npc-ai"
+    ],
+    "types": [
+      "action"
+    ],
+    "id": "suppression-fire"
+  },
+  {
+    "en": "Combat Range Selection",
+    "zh": "交战距离选择",
+    "domains": [
+      "ai-npc-ai",
+      "ai-npc"
+    ],
+    "technologies": [
+      "npc-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "combat-range-selection"
+  },
+  {
+    "en": "Aiming Error Model",
+    "zh": "瞄准误差模型",
+    "domains": [
+      "ai-npc-ai",
+      "ai-npc"
+    ],
+    "technologies": [
+      "npc-ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "aiming-error-model"
+  },
+  {
+    "en": "Reaction Time Model",
+    "zh": "反应时间模型",
+    "domains": [
+      "ai-npc-ai",
+      "ai-npc"
+    ],
+    "technologies": [
+      "npc-ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "reaction-time-model"
+  },
+  {
+    "en": "Telegraphing Window",
+    "zh": "攻击预警时窗",
+    "domains": [
+      "ai-npc-ai",
+      "ai-npc"
+    ],
+    "technologies": [
+      "npc-ai"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "telegraphing-window"
+  },
+  {
+    "en": "Combat Decision-Making",
+    "zh": "战斗决策",
+    "domains": [
+      "ai-npc-ai",
+      "ai-npc"
+    ],
+    "technologies": [
+      "npc-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "combat-decision-making"
+  },
+  {
+    "en": "Tactical Retreat",
+    "zh": "战术撤退",
+    "domains": [
+      "ai-npc-ai",
+      "ai-npc"
+    ],
+    "technologies": [
+      "npc-ai"
+    ],
+    "types": [
+      "action"
+    ],
+    "id": "tactical-retreat"
+  },
+  {
+    "en": "Utility Consideration",
+    "zh": "效用考量项",
+    "domains": [
+      "ai-npc-ai",
+      "ai-npc"
+    ],
+    "technologies": [
+      "npc-ai"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "utility-consideration"
+  },
+  {
+    "en": "Utility Curve",
+    "zh": "效用曲线",
+    "domains": [
+      "ai-npc-ai",
+      "ai-npc"
+    ],
+    "technologies": [
+      "npc-ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "utility-curve"
+  },
+  {
+    "en": "Utility Normalization",
+    "zh": "效用归一化",
+    "domains": [
+      "ai-npc-ai",
+      "ai-npc"
+    ],
+    "technologies": [
+      "npc-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "utility-normalization"
+  },
+  {
+    "en": "Decision Hysteresis",
+    "zh": "决策滞回",
+    "domains": [
+      "ai-npc-ai",
+      "ai-npc"
+    ],
+    "technologies": [
+      "npc-ai"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "decision-hysteresis"
+  },
+  {
+    "en": "Plan Execution Monitor",
+    "zh": "计划执行监视器",
+    "domains": [
+      "ai-npc-ai",
+      "ai-npc"
+    ],
+    "technologies": [
+      "npc-ai"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "plan-execution-monitor"
+  },
+  {
+    "en": "Regression Planning",
+    "zh": "回归规划",
+    "domains": [
+      "ai-npc-ai",
+      "ai-npc"
+    ],
+    "technologies": [
+      "npc-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "regression-planning"
+  },
+  {
+    "en": "Goal Decomposition",
+    "zh": "目标分解",
+    "domains": [
+      "ai-npc-ai",
+      "ai-npc"
+    ],
+    "technologies": [
+      "npc-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "goal-decomposition"
+  },
+  {
+    "en": "Goal Conflict Resolution",
+    "zh": "目标冲突消解",
+    "domains": [
+      "ai-npc-ai",
+      "ai-npc"
+    ],
+    "technologies": [
+      "npc-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "goal-conflict-resolution"
+  },
+  {
+    "en": "Intention Persistence",
+    "zh": "意图持续性",
+    "domains": [
+      "ai-npc-ai",
+      "ai-npc"
+    ],
+    "technologies": [
+      "npc-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "intention-persistence"
+  },
+  {
+    "en": "Reconsideration Threshold",
+    "zh": "重新考量阈值",
+    "domains": [
+      "ai-npc-ai",
+      "ai-npc"
+    ],
+    "technologies": [
+      "npc-ai"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "reconsideration-threshold"
+  },
+  {
+    "en": "Subsumption Architecture",
+    "zh": "包容架构",
+    "domains": [
+      "ai-npc-ai",
+      "ai-npc"
+    ],
+    "technologies": [
+      "npc-ai"
+    ],
+    "types": [
+      "framework"
+    ],
+    "id": "subsumption-architecture"
+  },
+  {
+    "en": "Reactive Planning",
+    "zh": "反应式规划",
+    "domains": [
+      "ai-npc-ai",
+      "ai-npc"
+    ],
+    "technologies": [
+      "npc-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "reactive-planning"
+  },
+  {
+    "en": "Deliberative Planning",
+    "zh": "审慎式规划",
+    "domains": [
+      "ai-npc-ai",
+      "ai-npc"
+    ],
+    "technologies": [
+      "npc-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "deliberative-planning"
+  },
+  {
+    "en": "Hybrid Agent Architecture",
+    "zh": "混合式代理架构",
+    "domains": [
+      "ai-npc-ai",
+      "ai-npc"
+    ],
+    "technologies": [
+      "npc-ai"
+    ],
+    "types": [
+      "framework"
+    ],
+    "id": "hybrid-agent-architecture"
+  },
+  {
+    "en": "State Transition Guard",
+    "zh": "状态转换守卫条件",
+    "domains": [
+      "ai-npc-ai",
+      "ai-npc"
+    ],
+    "technologies": [
+      "npc-ai"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "state-transition-guard"
+  },
+  {
+    "en": "Event-Driven AI",
+    "zh": "事件驱动式人工智能",
+    "domains": [
+      "ai-npc-ai",
+      "ai-npc"
+    ],
+    "technologies": [
+      "npc-ai"
+    ],
+    "types": [
+      "framework"
+    ],
+    "id": "event-driven-ai"
+  },
+  {
+    "en": "Social Role",
+    "zh": "社会角色",
+    "domains": [
+      "ai-npc-ai",
+      "ai-npc"
+    ],
+    "technologies": [
+      "npc-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "social-role"
+  },
+  {
+    "en": "Social Relationship Graph",
+    "zh": "社会关系图",
+    "domains": [
+      "ai-npc-ai",
+      "ai-npc"
+    ],
+    "technologies": [
+      "npc-ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "social-relationship-graph"
+  },
+  {
+    "en": "Affinity Score",
+    "zh": "亲和度分值",
+    "domains": [
+      "ai-npc-ai",
+      "ai-npc"
+    ],
+    "technologies": [
+      "npc-ai"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "affinity-score"
+  },
+  {
+    "en": "Gossip Propagation",
+    "zh": "流言传播",
+    "domains": [
+      "ai-npc-ai",
+      "ai-npc"
+    ],
+    "technologies": [
+      "npc-ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "gossip-propagation"
+  },
+  {
+    "en": "Social Conformity",
+    "zh": "社会从众",
+    "domains": [
+      "ai-npc-ai",
+      "ai-npc"
+    ],
+    "technologies": [
+      "npc-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "social-conformity"
+  },
+  {
+    "en": "Opinion Dynamics",
+    "zh": "意见动力学",
+    "domains": [
+      "ai-npc-ai",
+      "ai-npc"
+    ],
+    "technologies": [
+      "npc-ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "opinion-dynamics"
+  },
+  {
+    "en": "Trust Model",
+    "zh": "信任模型",
+    "domains": [
+      "ai-npc-ai",
+      "ai-npc"
+    ],
+    "technologies": [
+      "npc-ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "trust-model"
+  },
+  {
+    "en": "Reciprocity",
+    "zh": "互惠行为",
+    "domains": [
+      "ai-npc-ai",
+      "ai-npc"
+    ],
+    "technologies": [
+      "npc-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "reciprocity"
+  },
+  {
+    "en": "Cooperation Strategy",
+    "zh": "合作策略",
+    "domains": [
+      "ai-npc-ai",
+      "ai-npc"
+    ],
+    "technologies": [
+      "npc-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "cooperation-strategy"
+  },
+  {
+    "en": "Personal Space",
+    "zh": "人际空间",
+    "domains": [
+      "ai-npc-ai",
+      "ai-npc"
+    ],
+    "technologies": [
+      "npc-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "personal-space"
+  },
+  {
+    "en": "Interpersonal Spacing",
+    "zh": "人际间距",
+    "domains": [
+      "ai-npc-ai",
+      "ai-npc"
+    ],
+    "technologies": [
+      "npc-ai"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "interpersonal-spacing"
+  },
+  {
+    "en": "Social Gaze",
+    "zh": "社交注视",
+    "domains": [
+      "ai-npc-ai",
+      "ai-npc"
+    ],
+    "technologies": [
+      "npc-ai"
+    ],
+    "types": [
+      "action"
+    ],
+    "id": "social-gaze"
+  },
+  {
+    "en": "Conversation Turn-Taking",
+    "zh": "对话轮替",
+    "domains": [
+      "ai-npc-ai",
+      "ai-npc"
+    ],
+    "technologies": [
+      "npc-ai"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "conversation-turn-taking"
+  },
+  {
+    "en": "Conversation State",
+    "zh": "对话状态",
+    "domains": [
+      "ai-npc-ai",
+      "ai-npc"
+    ],
+    "technologies": [
+      "npc-ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "conversation-state"
+  },
+  {
+    "en": "Ambient Conversation",
+    "zh": "环境对话",
+    "domains": [
+      "ai-npc-ai",
+      "ai-npc"
+    ],
+    "technologies": [
+      "npc-ai"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "ambient-conversation"
+  },
+  {
+    "en": "Daily Routine",
+    "zh": "日常作息",
+    "domains": [
+      "ai-npc-ai",
+      "ai-npc"
+    ],
+    "technologies": [
+      "npc-ai"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "daily-routine"
+  },
+  {
+    "en": "Schedule Conflict Resolution",
+    "zh": "日程冲突消解",
+    "domains": [
+      "ai-npc-ai",
+      "ai-npc"
+    ],
+    "technologies": [
+      "npc-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "schedule-conflict-resolution"
+  },
+  {
+    "en": "Need-Based Behavior",
+    "zh": "需求驱动行为",
+    "domains": [
+      "ai-npc-ai",
+      "ai-npc"
+    ],
+    "technologies": [
+      "npc-ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "need-based-behavior"
+  },
+  {
+    "en": "Need Satisfaction",
+    "zh": "需求满足度",
+    "domains": [
+      "ai-npc-ai",
+      "ai-npc"
+    ],
+    "technologies": [
+      "npc-ai"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "need-satisfaction"
+  },
+  {
+    "en": "Emotion Appraisal",
+    "zh": "情绪评估",
+    "domains": [
+      "ai-npc-ai",
+      "ai-npc"
+    ],
+    "technologies": [
+      "npc-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "emotion-appraisal"
+  },
+  {
+    "en": "Emotion State Model",
+    "zh": "情绪状态模型",
+    "domains": [
+      "ai-npc-ai",
+      "ai-npc"
+    ],
+    "technologies": [
+      "npc-ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "emotion-state-model"
+  }
+]

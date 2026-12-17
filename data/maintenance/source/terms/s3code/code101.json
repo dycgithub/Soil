@@ -1,0 +1,11 @@
+[
+{"id": "cache-cluster", "en": "Cache Cluster", "zh": "缓存集群", "domains": ["18分布式系统"], "types": ["concept"], "technologies": ["c"]},
+{"id": "cache-shard", "en": "Cache Shard", "zh": "缓存分片", "domains": ["18分布式系统"], "types": ["concept"], "technologies": ["c"]},
+{"id": "cache-keyspace", "en": "Cache Keyspace", "zh": "缓存键空间", "domains": ["18分布式系统"], "types": ["concept"], "technologies": ["c"]},
+{"id": "cache-eviction", "en": "Cache Eviction", "zh": "缓存驱逐", "domains": ["18分布式系统"], "types": ["concept"], "technologies": ["c"]},
+{"id": "cache-stampede", "en": "Cache Stampede", "zh": "缓存击穿", "domains": ["18分布式系统"], "types": ["concept"], "technologies": ["c"]},
+{"id": "cache-penetration", "en": "Cache Penetration", "zh": "缓存穿透", "domains": ["18分布式系统"], "types": ["concept"], "technologies": ["c"]},
+{"id": "cache-avalanche", "en": "Cache Avalanche", "zh": "缓存雪崩", "domains": ["18分布式系统"], "types": ["concept"], "technologies": ["c"]},
+{"id": "hot-key", "en": "Hot Key", "zh": "热点键", "domains": ["18分布式系统"], "types": ["concept"], "technologies": ["c"]},
+{"id": "consistent-hash-ring", "en": "Consistent Hash Ring", "zh": "一致性哈希环", "domains": ["18分布式系统"], "types": ["concept"], "technologies": ["c"]}
+]

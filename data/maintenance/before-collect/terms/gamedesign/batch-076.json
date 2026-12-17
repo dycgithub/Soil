@@ -1,0 +1,970 @@
+[
+  {
+    "en": "Deck Limit",
+    "zh": "卡组上限",
+    "domains": [
+      "gamedesign-135"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "deck-limit"
+  },
+  {
+    "en": "Copy Limit",
+    "zh": "同卡数量限制",
+    "domains": [
+      "gamedesign-135"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "copy-limit"
+  },
+  {
+    "en": "Sticker",
+    "zh": "贴纸",
+    "domains": [
+      "gamedesign-135"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "sticker"
+  },
+  {
+    "en": "Souvenir",
+    "zh": "纪念品",
+    "domains": [
+      "gamedesign-135"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "souvenir"
+  },
+  {
+    "en": "Keepsake",
+    "zh": "信物",
+    "domains": [
+      "gamedesign-135"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "keepsake"
+  },
+  {
+    "en": "Lore Item",
+    "zh": "背景故事道具",
+    "domains": [
+      "gamedesign-135"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "lore-item"
+  },
+  {
+    "en": "Audio Log",
+    "zh": "录音日志",
+    "domains": [
+      "gamedesign-135",
+      "visual-56",
+      "humanities-34"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "audio-log"
+  },
+  {
+    "en": "Specimen",
+    "zh": "标本",
+    "domains": [
+      "gamedesign-135"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "specimen"
+  },
+  {
+    "en": "Display Case",
+    "zh": "陈列柜",
+    "domains": [
+      "gamedesign-135"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "display-case"
+  },
+  {
+    "en": "Plaque",
+    "zh": "铭牌",
+    "domains": [
+      "gamedesign-135"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "plaque"
+  },
+  {
+    "en": "Medal",
+    "zh": "奖章",
+    "domains": [
+      "gamedesign-135"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "medal"
+  },
+  {
+    "en": "Title",
+    "zh": "称号",
+    "domains": [
+      "gamedesign-135"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "title"
+  },
+  {
+    "en": "Banner",
+    "zh": "旗帜",
+    "domains": [
+      "gamedesign-135"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "banner"
+  },
+  {
+    "en": "Player Icon",
+    "zh": "玩家头像",
+    "domains": [
+      "gamedesign-135"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "player-icon"
+  },
+  {
+    "en": "Profile Frame",
+    "zh": "头像框",
+    "domains": [
+      "gamedesign-135"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "profile-frame"
+  },
+  {
+    "en": "Character Skin",
+    "zh": "角色皮肤",
+    "domains": [
+      "gamedesign-135"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "character-skin"
+  },
+  {
+    "en": "Secret Character",
+    "zh": "隐藏角色",
+    "domains": [
+      "gamedesign-135"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "secret-character"
+  },
+  {
+    "en": "Completionist",
+    "zh": "全收集玩家",
+    "domains": [
+      "gamedesign-135"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "completionist"
+  },
+  {
+    "en": "Collection Milestone",
+    "zh": "收集里程碑",
+    "domains": [
+      "gamedesign-135"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "collection-milestone"
+  },
+  {
+    "en": "Discovery Log",
+    "zh": "发现记录",
+    "domains": [
+      "gamedesign-135"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "discovery-log"
+  },
+  {
+    "en": "Inventory Management",
+    "zh": "背包管理",
+    "domains": [
+      "gamedesign-136",
+      "gamedesign-30"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic",
+      "game-tag"
+    ],
+    "id": "inventory-management"
+  },
+  {
+    "en": "Limited Inventory",
+    "zh": "有限背包",
+    "domains": [
+      "gamedesign-136"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "limited-inventory"
+  },
+  {
+    "en": "Weight-Based Inventory",
+    "zh": "负重制背包",
+    "domains": [
+      "gamedesign-136"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "weight-based-inventory"
+  },
+  {
+    "en": "Nested Inventory",
+    "zh": "嵌套背包",
+    "domains": [
+      "gamedesign-136"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "nested-inventory"
+  },
+  {
+    "en": "Container Item",
+    "zh": "容器物品",
+    "domains": [
+      "gamedesign-136"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "container-item"
+  },
+  {
+    "en": "Bag Expansion",
+    "zh": "背包扩容",
+    "domains": [
+      "gamedesign-136"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "bag-expansion"
+  },
+  {
+    "en": "Bank Slot",
+    "zh": "仓库格位",
+    "domains": [
+      "gamedesign-136"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "bank-slot"
+  },
+  {
+    "en": "Bank Tab",
+    "zh": "仓库分页",
+    "domains": [
+      "gamedesign-136"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "bank-tab"
+  },
+  {
+    "en": "Personal Storage",
+    "zh": "个人仓库",
+    "domains": [
+      "gamedesign-136"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "personal-storage"
+  },
+  {
+    "en": "Secure Container",
+    "zh": "安全箱",
+    "domains": [
+      "gamedesign-136"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "secure-container"
+  },
+  {
+    "en": "Lost and Found",
+    "zh": "失物招领",
+    "domains": [
+      "gamedesign-136"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "lost-and-found"
+  },
+  {
+    "en": "Recovery Chest",
+    "zh": "回收箱",
+    "domains": [
+      "gamedesign-136"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "recovery-chest"
+  },
+  {
+    "en": "Corpse Looting",
+    "zh": "搜刮遗体",
+    "domains": [
+      "gamedesign-136"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "corpse-looting"
+  },
+  {
+    "en": "Item Drop",
+    "zh": "丢弃物品",
+    "domains": [
+      "gamedesign-136"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "item-drop"
+  },
+  {
+    "en": "Item Transfer",
+    "zh": "物品转移",
+    "domains": [
+      "gamedesign-136"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "item-transfer"
+  },
+  {
+    "en": "Quick Move",
+    "zh": "快速移动",
+    "domains": [
+      "gamedesign-136"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "quick-move"
+  },
+  {
+    "en": "Auto-Stack",
+    "zh": "自动堆叠",
+    "domains": [
+      "gamedesign-136"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "auto-stack"
+  },
+  {
+    "en": "Auto-Equip",
+    "zh": "自动装备",
+    "domains": [
+      "gamedesign-136"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "auto-equip"
+  },
+  {
+    "en": "Item Comparison",
+    "zh": "物品对比",
+    "domains": [
+      "gamedesign-136"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "item-comparison"
+  },
+  {
+    "en": "Item Sorting",
+    "zh": "物品排序",
+    "domains": [
+      "gamedesign-136"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "item-sorting"
+  },
+  {
+    "en": "Item Filter",
+    "zh": "物品筛选",
+    "domains": [
+      "gamedesign-136"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "item-filter"
+  },
+  {
+    "en": "Junk Tag",
+    "zh": "垃圾标记",
+    "domains": [
+      "gamedesign-136"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "junk-tag"
+  },
+  {
+    "en": "Sell All Junk",
+    "zh": "出售全部杂物",
+    "domains": [
+      "gamedesign-136"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "sell-all-junk"
+  },
+  {
+    "en": "Bulk Sell",
+    "zh": "批量出售",
+    "domains": [
+      "gamedesign-136"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "bulk-sell"
+  },
+  {
+    "en": "Quick Use",
+    "zh": "快捷使用",
+    "domains": [
+      "gamedesign-136"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "quick-use"
+  },
+  {
+    "en": "Favorite Item",
+    "zh": "收藏物品",
+    "domains": [
+      "gamedesign-136"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "favorite-item"
+  },
+  {
+    "en": "Item Loss",
+    "zh": "物品丢失",
+    "domains": [
+      "gamedesign-136"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "item-loss"
+  },
+  {
+    "en": "Inventory Wipe",
+    "zh": "清空物品进度",
+    "domains": [
+      "gamedesign-136"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "inventory-wipe"
+  },
+  {
+    "en": "Item Insurance",
+    "zh": "物品保险",
+    "domains": [
+      "gamedesign-136"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "item-insurance"
+  },
+  {
+    "en": "Contraband",
+    "zh": "违禁品",
+    "domains": [
+      "gamedesign-136"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "contraband"
+  },
+  {
+    "en": "Unclaimed Item",
+    "zh": "未领取物品",
+    "domains": [
+      "gamedesign-136"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "unclaimed-item"
+  },
+  {
+    "en": "Item Expiration",
+    "zh": "物品过期",
+    "domains": [
+      "gamedesign-136"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "item-expiration"
+  },
+  {
+    "en": "Shelf Life",
+    "zh": "保质期",
+    "domains": [
+      "gamedesign-136"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "shelf-life"
+  },
+  {
+    "en": "Constant Function",
+    "zh": "常数函数",
+    "domains": [
+      "gamedesign-142"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "constant-function"
+  },
+  {
+    "en": "Identity Function",
+    "zh": "恒等函数",
+    "domains": [
+      "gamedesign-142"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "identity-function"
+  },
+  {
+    "en": "Affine Function",
+    "zh": "仿射函数",
+    "domains": [
+      "gamedesign-142"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "affine-function"
+  },
+  {
+    "en": "Piecewise Linear Function",
+    "zh": "分段线性函数",
+    "domains": [
+      "gamedesign-142"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "piecewise-linear-function"
+  },
+  {
+    "en": "Monotonic Function",
+    "zh": "单调函数",
+    "domains": [
+      "gamedesign-142"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "monotonic-function"
+  },
+  {
+    "en": "Periodic Function",
+    "zh": "周期函数",
+    "domains": [
+      "gamedesign-142"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "periodic-function"
+  },
+  {
+    "en": "Inverse Function",
+    "zh": "反函数",
+    "domains": [
+      "gamedesign-142"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "inverse-function"
+  },
+  {
+    "en": "Composite Function",
+    "zh": "复合函数",
+    "domains": [
+      "gamedesign-142"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "composite-function"
+  },
+  {
+    "en": "Implicit Function",
+    "zh": "隐函数",
+    "domains": [
+      "gamedesign-142"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "implicit-function"
+  },
+  {
+    "en": "Multivariate Function",
+    "zh": "多元函数",
+    "domains": [
+      "gamedesign-142"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "multivariate-function"
+  },
+  {
+    "en": "Even Function",
+    "zh": "偶函数",
+    "domains": [
+      "gamedesign-142"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "even-function"
+  },
+  {
+    "en": "Odd Function",
+    "zh": "奇函数",
+    "domains": [
+      "gamedesign-142"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "odd-function"
+  },
+  {
+    "en": "Indicator Function",
+    "zh": "示性函数",
+    "domains": [
+      "gamedesign-142"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "indicator-function"
+  },
+  {
+    "en": "Greatest Common Divisor",
+    "zh": "最大公约数",
+    "domains": [
+      "gamedesign-142"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "greatest-common-divisor"
+  },
+  {
+    "en": "Least Common Multiple",
+    "zh": "最小公倍数",
+    "domains": [
+      "gamedesign-142"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "least-common-multiple"
+  },
+  {
+    "en": "Maximum Function",
+    "zh": "最大值函数",
+    "domains": [
+      "gamedesign-142",
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "maximum-function"
+  },
+  {
+    "en": "Minimum Function",
+    "zh": "最小值函数",
+    "domains": [
+      "gamedesign-142",
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "minimum-function"
+  },
+  {
+    "en": "Root Mean Square",
+    "zh": "均方根",
+    "domains": [
+      "gamedesign-142"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "root-mean-square"
+  },
+  {
+    "en": "Weighted Product",
+    "zh": "加权乘积",
+    "domains": [
+      "gamedesign-142"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "weighted-product"
+  },
+  {
+    "en": "Generalized Mean",
+    "zh": "广义平均数",
+    "domains": [
+      "gamedesign-142"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "generalized-mean"
+  },
+  {
+    "en": "Trimmed Mean",
+    "zh": "截尾均值",
+    "domains": [
+      "gamedesign-142"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "trimmed-mean"
+  },
+  {
+    "en": "Cumulative Sum",
+    "zh": "累积和",
+    "domains": [
+      "gamedesign-142"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "cumulative-sum"
+  },
+  {
+    "en": "Partial Sum",
+    "zh": "部分和",
+    "domains": [
+      "gamedesign-142"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "partial-sum"
+  },
+  {
+    "en": "Geometric Series",
+    "zh": "等比级数",
+    "domains": [
+      "gamedesign-142"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "geometric-series"
+  },
+  {
+    "en": "Harmonic Series",
+    "zh": "调和级数",
+    "domains": [
+      "gamedesign-142"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "harmonic-series"
+  },
+  {
+    "en": "Infinite Series",
+    "zh": "无穷级数",
+    "domains": [
+      "gamedesign-142"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "infinite-series"
+  },
+  {
+    "en": "Convergent Series",
+    "zh": "收敛级数",
+    "domains": [
+      "gamedesign-142"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "convergent-series"
+  }
+]

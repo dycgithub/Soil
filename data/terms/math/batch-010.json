@@ -1,0 +1,854 @@
+[
+  {
+    "en": "Simpson's Paradox",
+    "zh": "辛普森悖论",
+    "domains": [
+      "math-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "simpson-s-paradox"
+  },
+  {
+    "en": "Base Rate",
+    "zh": "基准概率",
+    "domains": [
+      "math-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "base-rate"
+  },
+  {
+    "en": "Odds Ratio",
+    "zh": "优势比",
+    "domains": [
+      "math-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "odds-ratio"
+  },
+  {
+    "en": "Survival Function",
+    "zh": "生存函数",
+    "domains": [
+      "math-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "survival-function"
+  },
+  {
+    "en": "Hazard Rate",
+    "zh": "风险率",
+    "domains": [
+      "math-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "hazard-rate"
+  },
+  {
+    "en": "Mean Time to Failure",
+    "zh": "平均失效时间",
+    "domains": [
+      "math-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "mean-time-to-failure"
+  },
+  {
+    "en": "Reliability",
+    "zh": "可靠性",
+    "domains": [
+      "math-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "reliability"
+  },
+  {
+    "en": "Multivariate Normal Distribution",
+    "zh": "多元正态分布",
+    "domains": [
+      "math-4"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "multivariate-normal-distribution"
+  },
+  {
+    "en": "Bivariate Normal Distribution",
+    "zh": "二元正态分布",
+    "domains": [
+      "math-4"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "bivariate-normal-distribution"
+  },
+  {
+    "en": "Standard Normal Distribution",
+    "zh": "标准正态分布",
+    "domains": [
+      "math-4"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "standard-normal-distribution"
+  },
+  {
+    "en": "Half-Normal Distribution",
+    "zh": "半正态分布",
+    "domains": [
+      "math-4"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "half-normal-distribution"
+  },
+  {
+    "en": "Cauchy Distribution",
+    "zh": "柯西分布",
+    "domains": [
+      "math-4"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "cauchy-distribution"
+  },
+  {
+    "en": "Laplace Distribution",
+    "zh": "拉普拉斯分布",
+    "domains": [
+      "math-4"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "laplace-distribution"
+  },
+  {
+    "en": "Rayleigh Distribution",
+    "zh": "瑞利分布",
+    "domains": [
+      "math-4"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "rayleigh-distribution"
+  },
+  {
+    "en": "Erlang Distribution",
+    "zh": "爱尔朗分布",
+    "domains": [
+      "math-4"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "erlang-distribution"
+  },
+  {
+    "en": "Gumbel Distribution",
+    "zh": "耿贝尔分布",
+    "domains": [
+      "math-4"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "gumbel-distribution"
+  },
+  {
+    "en": "Generalized Extreme Value Distribution",
+    "zh": "广义极值分布",
+    "domains": [
+      "math-4"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "generalized-extreme-value-distribution"
+  },
+  {
+    "en": "Generalized Pareto Distribution",
+    "zh": "广义帕累托分布",
+    "domains": [
+      "math-4"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "generalized-pareto-distribution"
+  },
+  {
+    "en": "Beta-Binomial Distribution",
+    "zh": "贝塔二项分布",
+    "domains": [
+      "math-4"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "beta-binomial-distribution"
+  },
+  {
+    "en": "Poisson Binomial Distribution",
+    "zh": "泊松二项分布",
+    "domains": [
+      "math-4"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "poisson-binomial-distribution"
+  },
+  {
+    "en": "Dirichlet-Multinomial Distribution",
+    "zh": "狄利克雷多项分布",
+    "domains": [
+      "math-4"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "dirichlet-multinomial-distribution"
+  },
+  {
+    "en": "Negative Hypergeometric Distribution",
+    "zh": "负超几何分布",
+    "domains": [
+      "math-4"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "negative-hypergeometric-distribution"
+  },
+  {
+    "en": "Multivariate Hypergeometric Distribution",
+    "zh": "多元超几何分布",
+    "domains": [
+      "math-4"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "multivariate-hypergeometric-distribution"
+  },
+  {
+    "en": "Zero-Inflated Poisson Distribution",
+    "zh": "零膨胀泊松分布",
+    "domains": [
+      "math-4"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "zero-inflated-poisson-distribution"
+  },
+  {
+    "en": "Discrete Triangular Distribution",
+    "zh": "离散三角分布",
+    "domains": [
+      "math-4"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "discrete-triangular-distribution"
+  },
+  {
+    "en": "Log-Uniform Distribution",
+    "zh": "对数均匀分布",
+    "domains": [
+      "math-4"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "log-uniform-distribution"
+  },
+  {
+    "en": "Log-Logistic Distribution",
+    "zh": "对数逻辑斯蒂分布",
+    "domains": [
+      "math-4"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "log-logistic-distribution"
+  },
+  {
+    "en": "Inverse Gamma Distribution",
+    "zh": "逆伽马分布",
+    "domains": [
+      "math-4"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "inverse-gamma-distribution"
+  },
+  {
+    "en": "Inverse Gaussian Distribution",
+    "zh": "逆高斯分布",
+    "domains": [
+      "math-4"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "inverse-gaussian-distribution"
+  },
+  {
+    "en": "Von Mises Distribution",
+    "zh": "冯·米塞斯分布",
+    "domains": [
+      "math-4"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "von-mises-distribution"
+  },
+  {
+    "en": "Bimodal Distribution",
+    "zh": "双峰分布",
+    "domains": [
+      "math-4"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "bimodal-distribution"
+  },
+  {
+    "en": "Multimodal Distribution",
+    "zh": "多峰分布",
+    "domains": [
+      "math-4"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "multimodal-distribution"
+  },
+  {
+    "en": "Heavy-Tailed Distribution",
+    "zh": "重尾分布",
+    "domains": [
+      "math-4"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "heavy-tailed-distribution"
+  },
+  {
+    "en": "Empirical Distribution",
+    "zh": "经验分布",
+    "domains": [
+      "math-4"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "empirical-distribution"
+  },
+  {
+    "en": "Marginal Distribution",
+    "zh": "边际分布",
+    "domains": [
+      "math-4"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "marginal-distribution"
+  },
+  {
+    "en": "Joint Distribution",
+    "zh": "联合分布",
+    "domains": [
+      "math-4"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "joint-distribution"
+  },
+  {
+    "en": "Conditional Distribution",
+    "zh": "条件分布",
+    "domains": [
+      "math-4"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "conditional-distribution"
+  },
+  {
+    "en": "Degenerate Distribution",
+    "zh": "退化分布",
+    "domains": [
+      "math-4"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "degenerate-distribution"
+  },
+  {
+    "en": "Compound Distribution",
+    "zh": "复合分布",
+    "domains": [
+      "math-4"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "compound-distribution"
+  },
+  {
+    "en": "Convolution of Distributions",
+    "zh": "概率分布卷积",
+    "domains": [
+      "math-4"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "convolution-of-distributions"
+  },
+  {
+    "en": "Pseudorandom Number Generator",
+    "zh": "伪随机数生成器",
+    "domains": [
+      "math-5",
+      "cs-8",
+      "cs-26",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "pseudorandom-number-generator"
+  },
+  {
+    "en": "Xorshift",
+    "zh": "异或移位算法",
+    "domains": [
+      "math-5",
+      "cs-8",
+      "cs-26",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "xorshift"
+  },
+  {
+    "en": "Permuted Congruential Generator",
+    "zh": "置换同余生成器",
+    "domains": [
+      "math-5",
+      "math-6",
+      "cs-8",
+      "cs-26",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "aliases": [
+      "PCG Random Number Generator"
+    ],
+    "id": "permuted-congruential-generator"
+  },
+  {
+    "en": "Middle-Square Method",
+    "zh": "平方取中法",
+    "domains": [
+      "math-5",
+      "cs-8",
+      "cs-26",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "middle-square-method"
+  },
+  {
+    "en": "Linear Feedback Shift Register",
+    "zh": "线性反馈移位寄存器",
+    "domains": [
+      "math-5",
+      "cs-8",
+      "cs-26",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "linear-feedback-shift-register"
+  },
+  {
+    "en": "Ziggurat Algorithm",
+    "zh": "阶梯抽样算法",
+    "domains": [
+      "math-5",
+      "cs-8",
+      "cs-26",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "ziggurat-algorithm"
+  },
+  {
+    "en": "Marsaglia Polar Method",
+    "zh": "马萨利亚极坐标法",
+    "domains": [
+      "math-5",
+      "cs-8",
+      "cs-26",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "marsaglia-polar-method"
+  },
+  {
+    "en": "Gumbel-Max Trick",
+    "zh": "耿贝尔最大值采样",
+    "domains": [
+      "math-5",
+      "cs-8",
+      "cs-26",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "gumbel-max-trick"
+  },
+  {
+    "en": "Latin Hypercube Sampling",
+    "zh": "拉丁超立方抽样",
+    "domains": [
+      "math-5",
+      "cs-8",
+      "cs-26",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "latin-hypercube-sampling"
+  },
+  {
+    "en": "Quasi-Monte Carlo Method",
+    "zh": "拟蒙特卡洛法",
+    "domains": [
+      "math-5",
+      "cs-8",
+      "cs-26",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "quasi-monte-carlo-method"
+  },
+  {
+    "en": "Low-Discrepancy Sequence",
+    "zh": "低差异序列",
+    "domains": [
+      "math-5"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "low-discrepancy-sequence"
+  },
+  {
+    "en": "Sobol Sequence",
+    "zh": "索博尔序列",
+    "domains": [
+      "math-5"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sobol-sequence"
+  },
+  {
+    "en": "Halton Sequence",
+    "zh": "哈尔顿序列",
+    "domains": [
+      "math-5"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "halton-sequence"
+  },
+  {
+    "en": "Markov Chain Monte Carlo",
+    "zh": "马尔可夫链蒙特卡洛法",
+    "domains": [
+      "math-5",
+      "bayesian-statistics"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "markov-chain-monte-carlo"
+  },
+  {
+    "en": "Metropolis–Hastings Algorithm",
+    "zh": "梅特罗波利斯–黑斯廷斯算法",
+    "domains": [
+      "math-5",
+      "bayesian-statistics"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "metropolishastings-algorithm"
+  },
+  {
+    "en": "Gibbs Sampling",
+    "zh": "吉布斯采样",
+    "domains": [
+      "math-5",
+      "bayesian-statistics"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "gibbs-sampling"
+  },
+  {
+    "en": "Antithetic Variates",
+    "zh": "对偶变量法",
+    "domains": [
+      "math-5"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "antithetic-variates"
+  },
+  {
+    "en": "Common Random Numbers",
+    "zh": "共同随机数法",
+    "domains": [
+      "math-5"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "common-random-numbers"
+  },
+  {
+    "en": "Random Permutation",
+    "zh": "随机排列",
+    "domains": [
+      "math-5"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "random-permutation"
+  },
+  {
+    "en": "Random Tie-Breaking",
+    "zh": "随机破同分",
+    "domains": [
+      "math-5"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "random-tie-breaking"
+  },
+  {
+    "en": "Tournament Selection",
+    "zh": "锦标赛选择",
+    "domains": [
+      "math-5"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "tournament-selection"
+  },
+  {
+    "en": "Rank Selection",
+    "zh": "排序选择",
+    "domains": [
+      "math-5"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "rank-selection"
+  },
+  {
+    "en": "Stochastic Universal Sampling",
+    "zh": "随机遍历抽样",
+    "domains": [
+      "math-5"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "stochastic-universal-sampling"
+  },
+  {
+    "en": "Ito's Lemma",
+    "zh": "伊藤引理",
+    "domains": [
+      "ito-calculus",
+      "stochastic-differential-equations",
+      "financial-mathematics"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ito-s-lemma"
+  },
+  {
+    "en": "Stationary Time Series",
+    "zh": "平稳时间序列",
+    "domains": [
+      "stochastic-processes",
+      "time-series"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "stationary-time-series"
+  },
+  {
+    "en": "Topology",
+    "zh": "拓扑学",
+    "domains": [
+      "topology-math"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "topology"
+  }
+]

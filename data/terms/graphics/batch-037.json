@@ -1,0 +1,1123 @@
+[
+  {
+    "en": "bitmap rasterization",
+    "zh": "位图光栅化",
+    "domains": [
+      "graphics-48"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "bitmap-rasterization"
+  },
+  {
+    "en": "vector scan conversion",
+    "zh": "矢量扫描转换",
+    "domains": [
+      "graphics-48"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "vector-scan-conversion"
+  },
+  {
+    "en": "scan conversion",
+    "zh": "扫描转换",
+    "domains": [
+      "graphics-48"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "scan-conversion"
+  },
+  {
+    "en": "polygon scan conversion",
+    "zh": "多边形扫描转换",
+    "domains": [
+      "graphics-48"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "polygon-scan-conversion"
+  },
+  {
+    "en": "edge table",
+    "zh": "边表",
+    "domains": [
+      "graphics-48"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "edge-table"
+  },
+  {
+    "en": "active edge table",
+    "zh": "活动边表",
+    "domains": [
+      "graphics-48"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "active-edge-table"
+  },
+  {
+    "en": "active edge list",
+    "zh": "活动边链表",
+    "domains": [
+      "graphics-48"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "active-edge-list"
+  },
+  {
+    "en": "global edge table",
+    "zh": "全局边表",
+    "domains": [
+      "graphics-48"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "global-edge-table"
+  },
+  {
+    "en": "bucket sorted edge table",
+    "zh": "桶排序边表",
+    "domains": [
+      "graphics-48"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "bucket-sorted-edge-table"
+  },
+  {
+    "en": "edge coherence",
+    "zh": "边相干性",
+    "domains": [
+      "graphics-48"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "edge-coherence"
+  },
+  {
+    "en": "span coherence",
+    "zh": "跨度相干性",
+    "domains": [
+      "graphics-48"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "span-coherence"
+  },
+  {
+    "en": "area coherence",
+    "zh": "面积相干性",
+    "domains": [
+      "graphics-48"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "area-coherence"
+  },
+  {
+    "en": "frame coherence",
+    "zh": "帧相干性",
+    "domains": [
+      "graphics-48"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "frame-coherence"
+  },
+  {
+    "en": "object coherence",
+    "zh": "对象相干性",
+    "domains": [
+      "graphics-48"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "object-coherence"
+  },
+  {
+    "en": "image-order rendering",
+    "zh": "图像序渲染",
+    "domains": [
+      "graphics-48"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "image-order-rendering"
+  },
+  {
+    "en": "object-order rendering",
+    "zh": "对象序渲染",
+    "domains": [
+      "graphics-48"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "object-order-rendering"
+  },
+  {
+    "en": "span buffer",
+    "zh": "跨度缓冲区",
+    "domains": [
+      "graphics-48"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "span-buffer"
+  },
+  {
+    "en": "coverage buffer",
+    "zh": "覆盖缓冲区",
+    "domains": [
+      "graphics-48"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "coverage-buffer"
+  },
+  {
+    "en": "visibility buffer",
+    "zh": "可见性缓冲区",
+    "domains": [
+      "graphics-48"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "visibility-buffer"
+  },
+  {
+    "en": "fragment buffer",
+    "zh": "片元缓冲区",
+    "domains": [
+      "graphics-48"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "fragment-buffer"
+  },
+  {
+    "en": "sample buffer",
+    "zh": "采样缓冲区",
+    "domains": [
+      "graphics-48"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "sample-buffer"
+  },
+  {
+    "en": "color buffer",
+    "zh": "颜色缓冲区",
+    "domains": [
+      "graphics-48"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "color-buffer"
+  },
+  {
+    "en": "hierarchical Z buffer",
+    "zh": "层级Z缓冲区",
+    "domains": [
+      "graphics-48",
+      "graphics-51"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "hierarchical-z-buffer"
+  },
+  {
+    "en": "early-Z test",
+    "zh": "早期Z测试",
+    "domains": [
+      "graphics-48"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "early-z-test"
+  },
+  {
+    "en": "late-Z test",
+    "zh": "后期Z测试",
+    "domains": [
+      "graphics-48"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "late-z-test"
+  },
+  {
+    "en": "Z prepass",
+    "zh": "Z预通道",
+    "domains": [
+      "graphics-48"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "z-prepass"
+  },
+  {
+    "en": "slope-scaled bias",
+    "zh": "斜率缩放偏移",
+    "domains": [
+      "graphics-48"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "slope-scaled-bias"
+  },
+  {
+    "en": "depth interpolation",
+    "zh": "深度插值",
+    "domains": [
+      "graphics-48"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "depth-interpolation"
+  },
+  {
+    "en": "noperspective interpolation",
+    "zh": "非透视插值",
+    "domains": [
+      "graphics-48"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "noperspective-interpolation"
+  },
+  {
+    "en": "flat interpolation",
+    "zh": "平面插值",
+    "domains": [
+      "graphics-48"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "flat-interpolation"
+  },
+  {
+    "en": "centroid interpolation",
+    "zh": "质心插值",
+    "domains": [
+      "graphics-48"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "centroid-interpolation"
+  },
+  {
+    "en": "sample interpolation",
+    "zh": "采样插值",
+    "domains": [
+      "graphics-48"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "sample-interpolation"
+  },
+  {
+    "en": "attribute interpolation",
+    "zh": "属性插值",
+    "domains": [
+      "graphics-48"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "attribute-interpolation"
+  },
+  {
+    "en": "varying interpolation",
+    "zh": "易变变量插值",
+    "domains": [
+      "graphics-48"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "varying-interpolation"
+  },
+  {
+    "en": "user clip plane",
+    "zh": "用户裁剪平面",
+    "domains": [
+      "graphics-48"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "user-clip-plane"
+  },
+  {
+    "en": "clip code",
+    "zh": "裁剪编码",
+    "domains": [
+      "graphics-48"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "clip-code"
+  },
+  {
+    "en": "Nicholl-Lee-Nicholl clipping",
+    "zh": "Nicholl-Lee-Nicholl裁剪",
+    "domains": [
+      "graphics-48"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "nicholl-lee-nicholl-clipping"
+  },
+  {
+    "en": "Vatti clipping",
+    "zh": "Vatti裁剪",
+    "domains": [
+      "graphics-48"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "vatti-clipping"
+  },
+  {
+    "en": "polygon clipping",
+    "zh": "多边形裁剪",
+    "domains": [
+      "graphics-48"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "polygon-clipping"
+  },
+  {
+    "en": "triangle clipping",
+    "zh": "三角形裁剪",
+    "domains": [
+      "graphics-48"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "triangle-clipping"
+  },
+  {
+    "en": "frustum clipping",
+    "zh": "视锥裁剪",
+    "domains": [
+      "graphics-48"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "frustum-clipping"
+  },
+  {
+    "en": "viewport array",
+    "zh": "视口数组",
+    "domains": [
+      "graphics-48"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "viewport-array"
+  },
+  {
+    "en": "layered rendering",
+    "zh": "分层渲染",
+    "domains": [
+      "graphics-48"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "layered-rendering"
+  },
+  {
+    "en": "multi-view rasterization",
+    "zh": "多视图光栅化",
+    "domains": [
+      "graphics-48"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "multi-view-rasterization"
+  },
+  {
+    "en": "foveated rasterization",
+    "zh": "注视点光栅化",
+    "domains": [
+      "graphics-48"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "foveated-rasterization"
+  },
+  {
+    "en": "variable rate rasterization",
+    "zh": "可变速率光栅化",
+    "domains": [
+      "graphics-48"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "variable-rate-rasterization"
+  },
+  {
+    "en": "coarse pixel shading",
+    "zh": "粗像素着色",
+    "domains": [
+      "graphics-48"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "coarse-pixel-shading"
+  },
+  {
+    "en": "fragment shading",
+    "zh": "片元着色",
+    "domains": [
+      "graphics-48"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "fragment-shading"
+  },
+  {
+    "en": "quad fragment",
+    "zh": "四元片元",
+    "domains": [
+      "graphics-48"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "quad-fragment"
+  },
+  {
+    "en": "helper lane",
+    "zh": "辅助通道",
+    "domains": [
+      "graphics-48"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "helper-lane"
+  },
+  {
+    "en": "quad derivative",
+    "zh": "四元导数",
+    "domains": [
+      "graphics-48"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "quad-derivative"
+  },
+  {
+    "en": "fine derivative",
+    "zh": "精细导数",
+    "domains": [
+      "graphics-48"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "fine-derivative"
+  },
+  {
+    "en": "coarse derivative",
+    "zh": "粗略导数",
+    "domains": [
+      "graphics-48"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "coarse-derivative"
+  },
+  {
+    "en": "kill instruction",
+    "zh": "丢弃指令",
+    "domains": [
+      "graphics-48"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "kill-instruction"
+  },
+  {
+    "en": "discard operation",
+    "zh": "丢弃操作",
+    "domains": [
+      "graphics-48"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "discard-operation"
+  },
+  {
+    "en": "per-pixel shading",
+    "zh": "逐像素着色",
+    "domains": [
+      "graphics-48"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "per-pixel-shading"
+  },
+  {
+    "en": "per-primitive shading",
+    "zh": "逐原语着色",
+    "domains": [
+      "graphics-48"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "per-primitive-shading"
+  },
+  {
+    "en": "per-vertex shading",
+    "zh": "逐顶点着色",
+    "domains": [
+      "graphics-48"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "per-vertex-shading"
+  },
+  {
+    "en": "radiance transport",
+    "zh": "辐亮度传输",
+    "domains": [
+      "graphics-56"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "theory"
+    ],
+    "id": "radiance-transport"
+  },
+  {
+    "en": "emission term",
+    "zh": "发射项",
+    "domains": [
+      "graphics-56"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "theory"
+    ],
+    "id": "emission-term"
+  },
+  {
+    "en": "absorption term",
+    "zh": "吸收项",
+    "domains": [
+      "graphics-56"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "theory"
+    ],
+    "id": "absorption-term"
+  },
+  {
+    "en": "out-scattering term",
+    "zh": "外散射项",
+    "domains": [
+      "graphics-56"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "theory"
+    ],
+    "id": "out-scattering-term"
+  },
+  {
+    "en": "in-scattering term",
+    "zh": "内散射项",
+    "domains": [
+      "graphics-56"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "theory"
+    ],
+    "id": "in-scattering-term"
+  },
+  {
+    "en": "source term",
+    "zh": "源项",
+    "domains": [
+      "graphics-56"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "theory"
+    ],
+    "id": "source-term"
+  },
+  {
+    "en": "irradiance field",
+    "zh": "辐照度场",
+    "domains": [
+      "graphics-56"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "theory"
+    ],
+    "id": "irradiance-field"
+  },
+  {
+    "en": "transport operator",
+    "zh": "传输算子",
+    "domains": [
+      "graphics-56"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "theory"
+    ],
+    "id": "transport-operator"
+  },
+  {
+    "en": "visibility operator",
+    "zh": "可见性算子",
+    "domains": [
+      "graphics-56"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "theory"
+    ],
+    "id": "visibility-operator"
+  },
+  {
+    "en": "light transport matrix",
+    "zh": "光传输矩阵",
+    "domains": [
+      "graphics-56"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "theory"
+    ],
+    "id": "light-transport-matrix"
+  },
+  {
+    "en": "radiosity equation",
+    "zh": "辐射度方程",
+    "domains": [
+      "graphics-56"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "theory"
+    ],
+    "id": "radiosity-equation"
+  },
+  {
+    "en": "volume rendering equation",
+    "zh": "体渲染方程",
+    "domains": [
+      "graphics-56"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "theory"
+    ],
+    "id": "volume-rendering-equation"
+  },
+  {
+    "en": "correlated sampling",
+    "zh": "相关采样",
+    "domains": [
+      "graphics-61"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "correlated-sampling"
+  },
+  {
+    "en": "uncorrelated sampling",
+    "zh": "不相关采样",
+    "domains": [
+      "graphics-61"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "uncorrelated-sampling"
+  },
+  {
+    "en": "sequential sampling",
+    "zh": "序贯采样",
+    "domains": [
+      "graphics-61"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "sequential-sampling"
+  },
+  {
+    "en": "Markov chain sampling",
+    "zh": "马尔可夫链采样",
+    "domains": [
+      "graphics-61"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "markov-chain-sampling"
+  },
+  {
+    "en": "low-discrepancy sampling",
+    "zh": "低差异采样",
+    "domains": [
+      "graphics-61"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "low-discrepancy-sampling"
+  },
+  {
+    "en": "quasi-random sampling",
+    "zh": "准随机采样",
+    "domains": [
+      "graphics-61"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "quasi-random-sampling"
+  },
+  {
+    "en": "stratified jitter",
+    "zh": "分层抖动",
+    "domains": [
+      "graphics-61"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "stratified-jitter"
+  },
+  {
+    "en": "sample mapping",
+    "zh": "样本映射",
+    "domains": [
+      "graphics-61"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "sample-mapping"
+  },
+  {
+    "en": "upscaling",
+    "zh": "放大重采样",
+    "domains": [
+      "graphics-61"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "upscaling"
+  },
+  {
+    "en": "truncated signed distance field",
+    "zh": "截断有符号距离场",
+    "domains": [
+      "graphics-19"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "truncated-signed-distance-field"
+  }
+]

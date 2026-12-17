@@ -1,0 +1,1094 @@
+[
+  {
+    "en": "Distributed Algorithm",
+    "zh": "分布式算法",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "distributed-algorithm"
+  },
+  {
+    "en": "Distributed Node",
+    "zh": "分布式节点",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "distributed-node"
+  },
+  {
+    "en": "Cluster",
+    "zh": "集群",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cluster"
+  },
+  {
+    "en": "Cluster Membership",
+    "zh": "集群成员关系",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cluster-membership"
+  },
+  {
+    "en": "Consensus",
+    "zh": "共识",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "consensus"
+  },
+  {
+    "en": "Paxos Algorithm",
+    "zh": "Paxos算法",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "paxos-algorithm"
+  },
+  {
+    "en": "Raft Algorithm",
+    "zh": "Raft算法",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "raft-algorithm"
+  },
+  {
+    "en": "Byzantine Fault Tolerance",
+    "zh": "拜占庭容错",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "byzantine-fault-tolerance"
+  },
+  {
+    "en": "Majority Quorum",
+    "zh": "多数仲裁",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "majority-quorum"
+  },
+  {
+    "en": "Read Quorum",
+    "zh": "读仲裁",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "read-quorum"
+  },
+  {
+    "en": "Write Quorum",
+    "zh": "写仲裁",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "write-quorum"
+  },
+  {
+    "en": "Replica",
+    "zh": "副本",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "replica"
+  },
+  {
+    "en": "Replication",
+    "zh": "复制",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "replication"
+  },
+  {
+    "en": "Primary Replica",
+    "zh": "主副本",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "primary-replica"
+  },
+  {
+    "en": "Secondary Replica",
+    "zh": "从副本",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "secondary-replica"
+  },
+  {
+    "en": "Leader Replica",
+    "zh": "领导者副本",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "leader-replica"
+  },
+  {
+    "en": "Follower Replica",
+    "zh": "跟随者副本",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "follower-replica"
+  },
+  {
+    "en": "Read Repair",
+    "zh": "读修复",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "read-repair"
+  },
+  {
+    "en": "Anti Entropy",
+    "zh": "反熵",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "anti-entropy"
+  },
+  {
+    "en": "Gossip Protocol",
+    "zh": "Gossip协议",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gossip-protocol"
+  },
+  {
+    "en": "Failure Detector",
+    "zh": "故障检测器",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "failure-detector"
+  },
+  {
+    "en": "Lease",
+    "zh": "租约",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "lease"
+  },
+  {
+    "en": "Fencing Token",
+    "zh": "栅栏令牌",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "fencing-token"
+  },
+  {
+    "en": "Partition Tolerance",
+    "zh": "分区容错",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "partition-tolerance"
+  },
+  {
+    "en": "PACELC Theorem",
+    "zh": "PACELC定理",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pacelc-theorem"
+  },
+  {
+    "en": "Consistency Level",
+    "zh": "一致性级别",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "consistency-level"
+  },
+  {
+    "en": "Linearizable Read",
+    "zh": "线性化读取",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "linearizable-read"
+  },
+  {
+    "en": "Monotonic Read",
+    "zh": "单调读",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "monotonic-read"
+  },
+  {
+    "en": "Read Your Writes",
+    "zh": "读己之写",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "read-your-writes"
+  },
+  {
+    "en": "Distributed Semaphore",
+    "zh": "分布式信号量",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "distributed-semaphore"
+  },
+  {
+    "en": "Outbox Pattern",
+    "zh": "Outbox模式",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "outbox-pattern"
+  },
+  {
+    "en": "Inbox Pattern",
+    "zh": "Inbox模式",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "inbox-pattern"
+  },
+  {
+    "en": "Transaction Coordinator",
+    "zh": "事务协调器",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "transaction-coordinator"
+  },
+  {
+    "en": "Commit Phase",
+    "zh": "提交阶段",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "commit-phase"
+  },
+  {
+    "en": "Rollback Phase",
+    "zh": "回滚阶段",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "rollback-phase"
+  },
+  {
+    "en": "Idempotent Consumer",
+    "zh": "幂等消费者",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "idempotent-consumer"
+  },
+  {
+    "en": "Exactly Once",
+    "zh": "恰好一次",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "exactly-once"
+  },
+  {
+    "en": "At Least Once",
+    "zh": "至少一次",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "at-least-once"
+  },
+  {
+    "en": "At Most Once",
+    "zh": "至多一次",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "at-most-once"
+  },
+  {
+    "en": "Euclidean Heuristic",
+    "zh": "欧氏启发式",
+    "domains": [
+      "cs-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "euclidean-heuristic"
+  },
+  {
+    "en": "Manhattan Heuristic",
+    "zh": "曼哈顿启发式",
+    "domains": [
+      "cs-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "manhattan-heuristic"
+  },
+  {
+    "en": "Octile Distance",
+    "zh": "八方向距离",
+    "domains": [
+      "cs-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "octile-distance"
+  },
+  {
+    "en": "Chebyshev Heuristic",
+    "zh": "切比雪夫启发式",
+    "domains": [
+      "cs-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "chebyshev-heuristic"
+  },
+  {
+    "en": "Heuristic Error",
+    "zh": "启发式误差",
+    "domains": [
+      "cs-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "heuristic-error"
+  },
+  {
+    "en": "Search Node Expansion",
+    "zh": "搜索节点扩展",
+    "domains": [
+      "cs-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "search-node-expansion"
+  },
+  {
+    "en": "C Obstacle",
+    "zh": "C障碍",
+    "domains": [
+      "cs-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "c-obstacle"
+  },
+  {
+    "en": "Free Space",
+    "zh": "自由空间",
+    "domains": [
+      "cs-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "free-space"
+  },
+  {
+    "en": "RRT Star",
+    "zh": "RRT星",
+    "domains": [
+      "cs-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "rrt-star"
+  },
+  {
+    "en": "Informed RRT",
+    "zh": "有信息RRT",
+    "domains": [
+      "cs-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "informed-rrt"
+  },
+  {
+    "en": "Elastic Band",
+    "zh": "弹性带",
+    "domains": [
+      "cs-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "elastic-band"
+  },
+  {
+    "en": "Leapfrog Integration",
+    "zh": "蛙跳积分",
+    "domains": [
+      "cs-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "leapfrog-integration"
+  },
+  {
+    "en": "Implicit Euler",
+    "zh": "隐式欧拉",
+    "domains": [
+      "cs-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "implicit-euler"
+  },
+  {
+    "en": "Stiff Equation",
+    "zh": "刚性方程",
+    "domains": [
+      "cs-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "stiff-equation"
+  },
+  {
+    "en": "Trace Span",
+    "zh": "追踪跨度",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "trace-span"
+  },
+  {
+    "en": "Trace Context",
+    "zh": "追踪上下文",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "trace-context"
+  },
+  {
+    "en": "Correlation ID",
+    "zh": "关联标识",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "correlation-id"
+  },
+  {
+    "en": "Distributed Log",
+    "zh": "分布式日志",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "distributed-log"
+  },
+  {
+    "en": "Command Query Separation",
+    "zh": "命令查询分离",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "command-query-separation"
+  },
+  {
+    "en": "CQRS Pattern",
+    "zh": "CQRS模式",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cqrs-pattern"
+  },
+  {
+    "en": "Eventual Delivery",
+    "zh": "最终投递",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "eventual-delivery"
+  },
+  {
+    "en": "Delayed Queue",
+    "zh": "延迟队列",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "delayed-queue"
+  },
+  {
+    "en": "Priority Queue Service",
+    "zh": "优先级队列服务",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "priority-queue-service"
+  },
+  {
+    "en": "Exactly Once Processing",
+    "zh": "恰好一次处理",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "exactly-once-processing"
+  },
+  {
+    "en": "Distributed Cron",
+    "zh": "分布式定时任务",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "distributed-cron"
+  },
+  {
+    "en": "Leader Lease",
+    "zh": "领导租约",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "leader-lease"
+  },
+  {
+    "en": "Hybrid Logical Clock",
+    "zh": "混合逻辑时钟",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "hybrid-logical-clock"
+  },
+  {
+    "en": "Database Recovery",
+    "zh": "数据库恢复",
+    "domains": [
+      "cs-34"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "database-recovery"
+  },
+  {
+    "en": "Crash Recovery",
+    "zh": "崩溃恢复",
+    "domains": [
+      "cs-34"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "crash-recovery"
+  },
+  {
+    "en": "Backup Snapshot",
+    "zh": "备份快照",
+    "domains": [
+      "cs-34"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "backup-snapshot"
+  },
+  {
+    "en": "Logical Replication",
+    "zh": "逻辑复制",
+    "domains": [
+      "cs-34"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "logical-replication"
+  },
+  {
+    "en": "Physical Replication",
+    "zh": "物理复制",
+    "domains": [
+      "cs-34"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "physical-replication"
+  },
+  {
+    "en": "Connection Pooling",
+    "zh": "连接池化",
+    "domains": [
+      "cs-34"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "connection-pooling"
+  },
+  {
+    "en": "Parameter Binding",
+    "zh": "参数绑定",
+    "domains": [
+      "cs-34"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "parameter-binding"
+  },
+  {
+    "en": "Plan Cache",
+    "zh": "计划缓存",
+    "domains": [
+      "cs-34"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "plan-cache"
+  },
+  {
+    "en": "Line Sweep",
+    "zh": "线扫描",
+    "domains": [
+      "cs-27"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "line-sweep"
+  },
+  {
+    "en": "Plane Sweep",
+    "zh": "平面扫描",
+    "domains": [
+      "cs-27"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "plane-sweep"
+  },
+  {
+    "en": "Point In Polygon",
+    "zh": "点在多边形内",
+    "domains": [
+      "cs-27"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "point-in-polygon"
+  },
+  {
+    "en": "Half Plane Intersection",
+    "zh": "半平面交",
+    "domains": [
+      "cs-27"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "half-plane-intersection"
+  },
+  {
+    "en": "Closest Pair",
+    "zh": "最近点对",
+    "domains": [
+      "cs-27"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "closest-pair"
+  },
+  {
+    "en": "Farthest Pair",
+    "zh": "最远点对",
+    "domains": [
+      "cs-27"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "farthest-pair"
+  }
+]

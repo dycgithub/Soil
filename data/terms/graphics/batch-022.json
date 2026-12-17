@@ -1,0 +1,1209 @@
+[
+  {
+    "en": "LOD Bias",
+    "zh": "细节层次偏移",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "lod-bias"
+  },
+  {
+    "en": "Billboard Impostor",
+    "zh": "广告牌替身",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "billboard-impostor"
+  },
+  {
+    "en": "Octahedral Impostor",
+    "zh": "八面体替身",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "octahedral-impostor"
+  },
+  {
+    "en": "Texture Residency",
+    "zh": "纹理驻留",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "texture-residency"
+  },
+  {
+    "en": "Sparse Texture",
+    "zh": "稀疏纹理",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "sparse-texture"
+  },
+  {
+    "en": "Sampler Feedback",
+    "zh": "采样器反馈",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "sampler-feedback"
+  },
+  {
+    "en": "Mip Tail",
+    "zh": "末级纹理集合",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "mip-tail"
+  },
+  {
+    "en": "Mip Streaming",
+    "zh": "多级纹理流送",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "mip-streaming"
+  },
+  {
+    "en": "Render Target Pooling",
+    "zh": "渲染目标池化",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "render-target-pooling"
+  },
+  {
+    "en": "Transient Resource",
+    "zh": "瞬态资源",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "transient-resource"
+  },
+  {
+    "en": "Tile Memory",
+    "zh": "分块内存",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "tile-memory"
+  },
+  {
+    "en": "Bandwidth Compression",
+    "zh": "带宽压缩",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "bandwidth-compression"
+  },
+  {
+    "en": "Fast Clear",
+    "zh": "快速清除",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "fast-clear"
+  },
+  {
+    "en": "Depth Compression",
+    "zh": "深度压缩",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "depth-compression"
+  },
+  {
+    "en": "Delta Color Compression",
+    "zh": "差分颜色压缩",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "delta-color-compression"
+  },
+  {
+    "en": "Shader Execution Reordering",
+    "zh": "着色器执行重排",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "shader-execution-reordering"
+  },
+  {
+    "en": "Register Pressure",
+    "zh": "寄存器压力",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "register-pressure"
+  },
+  {
+    "en": "Register Spilling",
+    "zh": "寄存器溢出回写",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "register-spilling"
+  },
+  {
+    "en": "Bank Conflict",
+    "zh": "存储体冲突",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "bank-conflict"
+  },
+  {
+    "en": "Memory Coalescing",
+    "zh": "合并内存访问",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "memory-coalescing"
+  },
+  {
+    "en": "Latency Hiding",
+    "zh": "延迟隐藏",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "latency-hiding"
+  },
+  {
+    "en": "Instruction-Level Parallelism",
+    "zh": "指令级并行",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "instruction-level-parallelism"
+  },
+  {
+    "en": "Thread-Level Parallelism",
+    "zh": "线程级并行",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "thread-level-parallelism"
+  },
+  {
+    "en": "Dead Code Elimination",
+    "zh": "死代码消除",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "dead-code-elimination"
+  },
+  {
+    "en": "Constant Folding",
+    "zh": "常量折叠",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "constant-folding"
+  },
+  {
+    "en": "Common Subexpression Elimination",
+    "zh": "公共子表达式消除",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "common-subexpression-elimination"
+  },
+  {
+    "en": "Loop Invariant Code Motion",
+    "zh": "循环不变量外提",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "loop-invariant-code-motion"
+  },
+  {
+    "en": "Function Inlining",
+    "zh": "函数内联",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "function-inlining"
+  },
+  {
+    "en": "Strength Reduction",
+    "zh": "强度削减",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "strength-reduction"
+  },
+  {
+    "en": "Pipeline Stall",
+    "zh": "管线停顿",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pipeline-stall"
+  },
+  {
+    "en": "GPU Bottleneck",
+    "zh": "GPU瓶颈",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gpu-bottleneck"
+  },
+  {
+    "en": "CPU Bottleneck",
+    "zh": "CPU瓶颈",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cpu-bottleneck"
+  },
+  {
+    "en": "Frame Capture",
+    "zh": "帧捕获",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "frame-capture"
+  },
+  {
+    "en": "GPU Timestamp",
+    "zh": "GPU时间戳",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gpu-timestamp"
+  },
+  {
+    "en": "Radians",
+    "zh": "角度转弧度",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "radians"
+  },
+  {
+    "en": "Degrees",
+    "zh": "弧度转角度",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "degrees"
+  },
+  {
+    "en": "Arcsine",
+    "zh": "反正弦",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "arcsine"
+  },
+  {
+    "en": "Arccosine",
+    "zh": "反余弦",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "arccosine"
+  },
+  {
+    "en": "Atan2",
+    "zh": "双参数反正切",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "atan2"
+  },
+  {
+    "en": "Hyperbolic Sine",
+    "zh": "双曲正弦",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "hyperbolic-sine"
+  },
+  {
+    "en": "Hyperbolic Cosine",
+    "zh": "双曲余弦",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "hyperbolic-cosine"
+  },
+  {
+    "en": "Hyperbolic Tangent",
+    "zh": "双曲正切",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "hyperbolic-tangent"
+  },
+  {
+    "en": "Inverse Hyperbolic Sine",
+    "zh": "反双曲正弦",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "inverse-hyperbolic-sine"
+  },
+  {
+    "en": "Inverse Hyperbolic Cosine",
+    "zh": "反双曲余弦",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "inverse-hyperbolic-cosine"
+  },
+  {
+    "en": "Inverse Hyperbolic Tangent",
+    "zh": "反双曲正切",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "inverse-hyperbolic-tangent"
+  },
+  {
+    "en": "Exp2",
+    "zh": "以二为底的指数",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "exp2"
+  },
+  {
+    "en": "Log2",
+    "zh": "以二为底的对数",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "log2"
+  },
+  {
+    "en": "Log10",
+    "zh": "常用对数",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "log10"
+  },
+  {
+    "en": "RoundEven",
+    "zh": "就近舍入且中点取偶",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "roundeven"
+  },
+  {
+    "en": "Trunc",
+    "zh": "向零截断",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "trunc"
+  },
+  {
+    "en": "Modf",
+    "zh": "分离整数与小数",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "modf"
+  },
+  {
+    "en": "Fmod",
+    "zh": "浮点余数",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "fmod"
+  },
+  {
+    "en": "IsNaN",
+    "zh": "非数检测",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "isnan"
+  },
+  {
+    "en": "IsInf",
+    "zh": "无穷值检测",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "isinf"
+  },
+  {
+    "en": "IsFinite",
+    "zh": "有限值检测",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "isfinite"
+  },
+  {
+    "en": "Fused Multiply-Add",
+    "zh": "融合乘加",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "aliases": [
+      "FMA"
+    ],
+    "id": "fused-multiply-add"
+  },
+  {
+    "en": "Frexp",
+    "zh": "拆分尾数与指数",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "frexp"
+  },
+  {
+    "en": "Ldexp",
+    "zh": "按二的幂缩放",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "ldexp"
+  },
+  {
+    "en": "Faceforward",
+    "zh": "法线朝向校正",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "faceforward"
+  },
+  {
+    "en": "Outer Product",
+    "zh": "外积",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28",
+      "tensors"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "outer-product"
+  },
+  {
+    "en": "Hadamard Product",
+    "zh": "哈达玛积",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28",
+      "matrix-operations"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "hadamard-product"
+  },
+  {
+    "en": "Cross-Correlation",
+    "zh": "互相关",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "cross-correlation"
+  },
+  {
+    "en": "Convolution",
+    "zh": "卷积",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28",
+      "signal-processing"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "convolution"
+  },
+  {
+    "en": "Smooth Minimum",
+    "zh": "平滑最小值",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "smooth-minimum"
+  },
+  {
+    "en": "Smooth Maximum",
+    "zh": "平滑最大值",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "smooth-maximum"
+  },
+  {
+    "en": "Inverse Lerp",
+    "zh": "逆线性插值",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "inverse-lerp"
+  },
+  {
+    "en": "Remap",
+    "zh": "区间重映射",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "remap"
+  },
+  {
+    "en": "Sawtooth Wave",
+    "zh": "锯齿波",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "sawtooth-wave"
+  },
+  {
+    "en": "Triangle Wave",
+    "zh": "三角波",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "triangle-wave"
+  },
+  {
+    "en": "Square Wave",
+    "zh": "方波",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "square-wave"
+  },
+  {
+    "en": "Pulse Train",
+    "zh": "脉冲序列",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "pulse-train"
+  },
+  {
+    "en": "Gaussian Function",
+    "zh": "高斯函数",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "gaussian-function"
+  },
+  {
+    "en": "Sigmoid Function",
+    "zh": "S形函数",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "sigmoid-function"
+  },
+  {
+    "en": "Sinc Function",
+    "zh": "辛格函数",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "sinc-function"
+  },
+  {
+    "en": "Dirac Delta Function",
+    "zh": "狄拉克δ函数",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "dirac-delta-function"
+  },
+  {
+    "en": "Error Function",
+    "zh": "误差函数",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "error-function"
+  },
+  {
+    "en": "Unit Vector",
+    "zh": "单位向量",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "unit-vector"
+  },
+  {
+    "en": "Zero Vector",
+    "zh": "零向量",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "zero-vector"
+  },
+  {
+    "en": "Basis Vector",
+    "zh": "基向量",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "basis-vector"
+  },
+  {
+    "en": "Orthonormal Basis",
+    "zh": "标准正交基",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28",
+      "vector-spaces"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "orthonormal-basis"
+  }
+]

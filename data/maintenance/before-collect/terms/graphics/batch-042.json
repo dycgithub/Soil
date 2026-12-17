@@ -1,0 +1,1122 @@
+[
+  {
+    "en": "local maximum intensity projection",
+    "zh": "局部最大强度投影",
+    "domains": [
+      "graphics-68"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "local-maximum-intensity-projection"
+  },
+  {
+    "en": "X-ray projection",
+    "zh": "X射线投影",
+    "domains": [
+      "graphics-68"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "x-ray-projection"
+  },
+  {
+    "en": "digital reconstruction radiograph",
+    "zh": "数字重建放射图",
+    "domains": [
+      "graphics-68"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "digital-reconstruction-radiograph"
+  },
+  {
+    "en": "shaded volume rendering",
+    "zh": "阴影体渲染",
+    "domains": [
+      "graphics-68"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "shaded-volume-rendering"
+  },
+  {
+    "en": "gradient-based shading",
+    "zh": "基于梯度的着色",
+    "domains": [
+      "graphics-68"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gradient-based-shading"
+  },
+  {
+    "en": "volume gradient",
+    "zh": "体梯度",
+    "domains": [
+      "graphics-68"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "volume-gradient"
+  },
+  {
+    "en": "gradient normal",
+    "zh": "梯度法线",
+    "domains": [
+      "graphics-68"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gradient-normal"
+  },
+  {
+    "en": "six-neighbor gradient",
+    "zh": "六邻域梯度",
+    "domains": [
+      "graphics-68"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "six-neighbor-gradient"
+  },
+  {
+    "en": "lighting volume",
+    "zh": "光照体",
+    "domains": [
+      "graphics-68"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "lighting-volume"
+  },
+  {
+    "en": "precomputed radiance volume",
+    "zh": "预计算辐亮度体",
+    "domains": [
+      "graphics-68"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "precomputed-radiance-volume"
+  },
+  {
+    "en": "cone aperture",
+    "zh": "锥孔径",
+    "domains": [
+      "graphics-68"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cone-aperture"
+  },
+  {
+    "en": "cone footprint",
+    "zh": "锥足迹",
+    "domains": [
+      "graphics-68"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cone-footprint"
+  },
+  {
+    "en": "anisotropic voxel filtering",
+    "zh": "各向异性体素过滤",
+    "domains": [
+      "graphics-68"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "anisotropic-voxel-filtering"
+  },
+  {
+    "en": "trilinear volume interpolation",
+    "zh": "三线性体插值",
+    "domains": [
+      "graphics-68"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "trilinear-volume-interpolation"
+  },
+  {
+    "en": "tricubic interpolation",
+    "zh": "三次体插值",
+    "domains": [
+      "graphics-68"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "tricubic-interpolation"
+  },
+  {
+    "en": "nearest-neighbor volume sampling",
+    "zh": "最近邻体采样",
+    "domains": [
+      "graphics-68"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "nearest-neighbor-volume-sampling"
+  },
+  {
+    "en": "3D texture",
+    "zh": "3D纹理",
+    "domains": [
+      "graphics-68"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "3d-texture"
+  },
+  {
+    "en": "3D texture atlas",
+    "zh": "3D纹理图集",
+    "domains": [
+      "graphics-68"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "3d-texture-atlas"
+  },
+  {
+    "en": "sparse 3D texture",
+    "zh": "稀疏3D纹理",
+    "domains": [
+      "graphics-68"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "sparse-3d-texture"
+  },
+  {
+    "en": "sparse voxel DAG",
+    "zh": "稀疏体素有向无环图",
+    "domains": [
+      "graphics-68"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "sparse-voxel-dag"
+  },
+  {
+    "en": "hashed voxel grid",
+    "zh": "哈希体素网格",
+    "domains": [
+      "graphics-68"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "hashed-voxel-grid"
+  },
+  {
+    "en": "voxel hashing",
+    "zh": "体素哈希",
+    "domains": [
+      "graphics-68"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "voxel-hashing"
+  },
+  {
+    "en": "clipmap volume",
+    "zh": "纹理环带体",
+    "domains": [
+      "graphics-68"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "clipmap-volume"
+  },
+  {
+    "en": "bricked octree",
+    "zh": "砖块八叉树",
+    "domains": [
+      "graphics-68"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "bricked-octree"
+  },
+  {
+    "en": "volume mipmap",
+    "zh": "体多级纹理",
+    "domains": [
+      "graphics-68"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "volume-mipmap"
+  },
+  {
+    "en": "volume min-max mipmap",
+    "zh": "体最小最大多级纹理",
+    "domains": [
+      "graphics-68"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "volume-min-max-mipmap"
+  },
+  {
+    "en": "volume ambient occlusion",
+    "zh": "体环境光遮蔽",
+    "domains": [
+      "graphics-68"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "volume-ambient-occlusion"
+  },
+  {
+    "en": "volumetric light",
+    "zh": "体积光",
+    "domains": [
+      "graphics-68"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "volumetric-light"
+  },
+  {
+    "en": "crepuscular rays",
+    "zh": "暮光射线",
+    "domains": [
+      "graphics-68"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "crepuscular-rays"
+  },
+  {
+    "en": "epipolar sampling",
+    "zh": "极线采样",
+    "domains": [
+      "graphics-68"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "epipolar-sampling"
+  },
+  {
+    "en": "epipolar light scattering",
+    "zh": "极线光散射",
+    "domains": [
+      "graphics-68"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "epipolar-light-scattering"
+  },
+  {
+    "en": "froxel frustum",
+    "zh": "Froxel视锥",
+    "domains": [
+      "graphics-68"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "froxel-frustum"
+  },
+  {
+    "en": "froxel grid",
+    "zh": "Froxel网格",
+    "domains": [
+      "graphics-68"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "froxel-grid"
+  },
+  {
+    "en": "clustered volume lighting",
+    "zh": "集群体积光照",
+    "domains": [
+      "graphics-68"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "clustered-volume-lighting"
+  },
+  {
+    "en": "volumetric shadow map",
+    "zh": "体积阴影贴图",
+    "domains": [
+      "graphics-68"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "volumetric-shadow-map"
+  },
+  {
+    "en": "deep shadow map",
+    "zh": "深度阴影贴图",
+    "domains": [
+      "graphics-68"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "deep-shadow-map"
+  },
+  {
+    "en": "deep opacity map",
+    "zh": "深度不透明度图",
+    "domains": [
+      "graphics-68"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "deep-opacity-map"
+  },
+  {
+    "en": "VkPhysicalDevice",
+    "zh": "Vulkan物理设备",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkphysicaldevice"
+  },
+  {
+    "en": "VkDevice",
+    "zh": "Vulkan逻辑设备",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkdevice"
+  },
+  {
+    "en": "VkQueue",
+    "zh": "Vulkan队列",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkqueue"
+  },
+  {
+    "en": "VkCommandPool",
+    "zh": "Vulkan命令池",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkcommandpool"
+  },
+  {
+    "en": "VkCommandBuffer",
+    "zh": "Vulkan命令缓冲区",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkcommandbuffer"
+  },
+  {
+    "en": "VkFence",
+    "zh": "Vulkan栅栏",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkfence"
+  },
+  {
+    "en": "VkSemaphore",
+    "zh": "Vulkan信号量",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vksemaphore"
+  },
+  {
+    "en": "VkEvent",
+    "zh": "Vulkan事件",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkevent"
+  },
+  {
+    "en": "VkQueryPool",
+    "zh": "Vulkan查询池",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkquerypool"
+  },
+  {
+    "en": "VkBuffer",
+    "zh": "Vulkan缓冲区",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkbuffer"
+  },
+  {
+    "en": "VkImage",
+    "zh": "Vulkan图像",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkimage"
+  },
+  {
+    "en": "VkImageView",
+    "zh": "Vulkan图像视图",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkimageview"
+  },
+  {
+    "en": "VkSampler",
+    "zh": "Vulkan采样器",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vksampler"
+  },
+  {
+    "en": "VkSamplerYcbcrConversion",
+    "zh": "Vulkan采样器YUV转换",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vksamplerycbcrconversion"
+  },
+  {
+    "en": "VkShaderModule",
+    "zh": "Vulkan着色器模块",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkshadermodule"
+  },
+  {
+    "en": "VkPipeline",
+    "zh": "Vulkan管线",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkpipeline"
+  },
+  {
+    "en": "VkPipelineCache",
+    "zh": "Vulkan管线缓存",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkpipelinecache"
+  },
+  {
+    "en": "VkPipelineLayout",
+    "zh": "Vulkan管线布局",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkpipelinelayout"
+  },
+  {
+    "en": "VkDescriptorSet",
+    "zh": "Vulkan描述符集",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkdescriptorset"
+  },
+  {
+    "en": "VkDescriptorSetLayout",
+    "zh": "Vulkan描述符集布局",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkdescriptorsetlayout"
+  },
+  {
+    "en": "VkDescriptorPool",
+    "zh": "Vulkan描述符池",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkdescriptorpool"
+  },
+  {
+    "en": "VkFramebuffer",
+    "zh": "Vulkan帧缓冲区",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkframebuffer"
+  },
+  {
+    "en": "VkRenderPass",
+    "zh": "Vulkan渲染通道",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkrenderpass"
+  },
+  {
+    "en": "VkSubpass",
+    "zh": "Vulkan子通道",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vksubpass"
+  },
+  {
+    "en": "VkSubpassDependency",
+    "zh": "Vulkan子通道依赖",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vksubpassdependency"
+  },
+  {
+    "en": "VkRenderPassBeginInfo",
+    "zh": "Vulkan渲染通道开始信息",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkrenderpassbegininfo"
+  },
+  {
+    "en": "VkSwapchainKHR",
+    "zh": "Vulkan交换链",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkswapchainkhr"
+  },
+  {
+    "en": "VkSurfaceKHR",
+    "zh": "Vulkan表面",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vksurfacekhr"
+  },
+  {
+    "en": "VkSurfaceCapabilitiesKHR",
+    "zh": "Vulkan表面能力",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vksurfacecapabilitieskhr"
+  },
+  {
+    "en": "VkSurfaceFormatKHR",
+    "zh": "Vulkan表面格式",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vksurfaceformatkhr"
+  },
+  {
+    "en": "VkPresentInfoKHR",
+    "zh": "Vulkan呈现信息",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkpresentinfokhr"
+  },
+  {
+    "en": "VkAcquireNextImageInfoKHR",
+    "zh": "Vulkan获取下一图像信息",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkacquirenextimageinfokhr"
+  },
+  {
+    "en": "VkMemoryAllocateInfo",
+    "zh": "Vulkan内存分配信息",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkmemoryallocateinfo"
+  },
+  {
+    "en": "VkMemoryRequirements",
+    "zh": "Vulkan内存需求",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkmemoryrequirements"
+  },
+  {
+    "en": "VkMemoryType",
+    "zh": "Vulkan内存类型",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkmemorytype"
+  },
+  {
+    "en": "VkMemoryHeap",
+    "zh": "Vulkan内存堆",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkmemoryheap"
+  },
+  {
+    "en": "VkDeviceMemory",
+    "zh": "Vulkan设备内存",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkdevicememory"
+  },
+  {
+    "en": "VkMappedMemoryRange",
+    "zh": "Vulkan映射内存范围",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkmappedmemoryrange"
+  },
+  {
+    "en": "VkBufferMemoryBarrier",
+    "zh": "Vulkan缓冲区内存屏障",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkbuffermemorybarrier"
+  },
+  {
+    "en": "VkImageMemoryBarrier",
+    "zh": "Vulkan图像内存屏障",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkimagememorybarrier"
+  },
+  {
+    "en": "VkMemoryBarrier",
+    "zh": "Vulkan内存屏障",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkmemorybarrier"
+  },
+  {
+    "en": "VkDependencyInfo",
+    "zh": "Vulkan依赖信息",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkdependencyinfo"
+  },
+  {
+    "en": "VkImageSubresourceRange",
+    "zh": "Vulkan图像子资源范围",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkimagesubresourcerange"
+  }
+]

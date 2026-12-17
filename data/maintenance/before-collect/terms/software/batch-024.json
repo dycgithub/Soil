@@ -1,0 +1,1123 @@
+[
+  {
+    "en": "ThreadSanitizer",
+    "zh": "线程消毒器",
+    "domains": [
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "threadsanitizer"
+  },
+  {
+    "en": "LeakSanitizer",
+    "zh": "泄漏消毒器",
+    "domains": [
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "leaksanitizer"
+  },
+  {
+    "en": "GDB Pretty Printer",
+    "zh": "GDB美化打印器",
+    "domains": [
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gdb-pretty-printer"
+  },
+  {
+    "en": "CMake Preset",
+    "zh": "CMake预设",
+    "domains": [
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cmake-preset"
+  },
+  {
+    "en": "Ninja Build",
+    "zh": "Ninja构建",
+    "domains": [
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "ninja-build"
+  },
+  {
+    "en": "Linker Script",
+    "zh": "链接器脚本",
+    "domains": [
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "linker-script"
+  },
+  {
+    "en": "Compile Commands",
+    "zh": "编译命令",
+    "domains": [
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "compile-commands"
+  },
+  {
+    "en": "Rust Trait Alias",
+    "zh": "特征别名",
+    "domains": [
+      "software-rust"
+    ],
+    "technologies": [
+      "rust"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "rust-trait-alias"
+  },
+  {
+    "en": "Associated Type Bound",
+    "zh": "关联类型界限",
+    "domains": [
+      "software-rust"
+    ],
+    "technologies": [
+      "rust"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "associated-type-bound"
+  },
+  {
+    "en": "Higher Ranked Trait Bound",
+    "zh": "高阶特征界限",
+    "domains": [
+      "software-rust"
+    ],
+    "technologies": [
+      "rust"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "higher-ranked-trait-bound"
+  },
+  {
+    "en": "Generic Associated Type",
+    "zh": "泛型关联类型",
+    "domains": [
+      "software-rust"
+    ],
+    "technologies": [
+      "rust"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "generic-associated-type"
+  },
+  {
+    "en": "Const Trait",
+    "zh": "特征常量",
+    "domains": [
+      "software-rust"
+    ],
+    "technologies": [
+      "rust"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "const-trait"
+  },
+  {
+    "en": "Unsafe Trait",
+    "zh": "不安全特征",
+    "domains": [
+      "software-rust"
+    ],
+    "technologies": [
+      "rust"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "unsafe-trait"
+  },
+  {
+    "en": "Extern Type",
+    "zh": "外部类型",
+    "domains": [
+      "software-rust"
+    ],
+    "technologies": [
+      "rust"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "extern-type"
+  },
+  {
+    "en": "Dynamically Sized Type",
+    "zh": "动态尺寸类型",
+    "domains": [
+      "software-rust"
+    ],
+    "technologies": [
+      "rust"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "dynamically-sized-type"
+  },
+  {
+    "en": "Python Generic Alias",
+    "zh": "Python泛型别名",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "python-generic-alias"
+  },
+  {
+    "en": "Type Statement",
+    "zh": "类型语句",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "type-statement"
+  },
+  {
+    "en": "Type Narrowing",
+    "zh": "类型收窄",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "type-narrowing"
+  },
+  {
+    "en": "TypedDict Required",
+    "zh": "TypedDict必需键",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "typeddict-required"
+  },
+  {
+    "en": "TypedDict NotRequired",
+    "zh": "TypedDict非必需键",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "typeddict-notrequired"
+  },
+  {
+    "en": "Protocol Runtime Checkable",
+    "zh": "可运行时检查协议",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "protocol-runtime-checkable"
+  },
+  {
+    "en": "Type Checker Plugin",
+    "zh": "类型检查器插件",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "type-checker-plugin"
+  },
+  {
+    "en": "Stub Package",
+    "zh": "存根包",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "stub-package"
+  },
+  {
+    "en": "C# Generic Type Inference",
+    "zh": "泛型类型推断",
+    "domains": [
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "c-generic-type-inference"
+  },
+  {
+    "en": "Static Abstract Interface",
+    "zh": "静态抽象接口",
+    "domains": [
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "static-abstract-interface"
+  },
+  {
+    "en": "Dynamic Binder",
+    "zh": "动态绑定器",
+    "domains": [
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "dynamic-binder"
+  },
+  {
+    "en": "Call Site",
+    "zh": "调用点",
+    "domains": [
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "call-site"
+  },
+  {
+    "en": "Expression Tree Visitor",
+    "zh": "表达式树访问器",
+    "domains": [
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "expression-tree-visitor"
+  },
+  {
+    "en": "Source Generator Incremental",
+    "zh": "增量源生成器",
+    "domains": [
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "source-generator-incremental"
+  },
+  {
+    "en": "C++ CTAD Guide",
+    "zh": "类模板实参推导指引",
+    "domains": [
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "c-ctad-guide"
+  },
+  {
+    "en": "Constraint Normalization",
+    "zh": "约束规范化",
+    "domains": [
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "constraint-normalization"
+  },
+  {
+    "en": "Abbreviated Template",
+    "zh": "简写模板",
+    "domains": [
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "abbreviated-template"
+  },
+  {
+    "en": "Deducing This",
+    "zh": "推导this",
+    "domains": [
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "deducing-this"
+  },
+  {
+    "en": "Lambda Template",
+    "zh": "Lambda模板",
+    "domains": [
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "lambda-template"
+  },
+  {
+    "en": "Pack Indexing",
+    "zh": "参数包索引",
+    "domains": [
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pack-indexing"
+  },
+  {
+    "en": "Message Producer",
+    "zh": "消息生产者",
+    "domains": [
+      "software-4"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "message-producer"
+  },
+  {
+    "en": "Message Consumer",
+    "zh": "消息消费者",
+    "domains": [
+      "software-4"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "message-consumer"
+  },
+  {
+    "en": "Partition Assignment",
+    "zh": "分区分配",
+    "domains": [
+      "software-4"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "partition-assignment"
+  },
+  {
+    "en": "Offset Commit",
+    "zh": "偏移提交",
+    "domains": [
+      "software-4"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "offset-commit"
+  },
+  {
+    "en": "Consumer Lag",
+    "zh": "消费者延迟",
+    "domains": [
+      "software-4"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "consumer-lag"
+  },
+  {
+    "en": "Dead Letter Topic",
+    "zh": "死信主题",
+    "domains": [
+      "software-4"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "dead-letter-topic"
+  },
+  {
+    "en": "Retry Topic",
+    "zh": "重试主题",
+    "domains": [
+      "software-4"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "retry-topic"
+  },
+  {
+    "en": "Compacted Topic",
+    "zh": "压缩主题",
+    "domains": [
+      "software-4"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "compacted-topic"
+  },
+  {
+    "en": "Work Queue Worker",
+    "zh": "工作队列工作者",
+    "domains": [
+      "software-4"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "work-queue-worker"
+  },
+  {
+    "en": "Job Dispatch",
+    "zh": "任务分发",
+    "domains": [
+      "software-4"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "job-dispatch"
+  },
+  {
+    "en": "Job Lease",
+    "zh": "任务租约",
+    "domains": [
+      "software-4"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "job-lease"
+  },
+  {
+    "en": "Job Timeout",
+    "zh": "任务超时",
+    "domains": [
+      "software-4"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "job-timeout"
+  },
+  {
+    "en": "Job Deduplication",
+    "zh": "任务去重",
+    "domains": [
+      "software-4"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "job-deduplication"
+  },
+  {
+    "en": "Priority Job",
+    "zh": "优先级任务",
+    "domains": [
+      "software-4"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "priority-job"
+  },
+  {
+    "en": "Delayed Job",
+    "zh": "延迟任务",
+    "domains": [
+      "software-4"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "delayed-job"
+  },
+  {
+    "en": "Image Layer",
+    "zh": "镜像层",
+    "domains": [
+      "software-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "image-layer"
+  },
+  {
+    "en": "Image Registry",
+    "zh": "镜像仓库",
+    "domains": [
+      "software-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "image-registry"
+  },
+  {
+    "en": "Container Runtime",
+    "zh": "容器运行时",
+    "domains": [
+      "software-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "container-runtime"
+  },
+  {
+    "en": "Container Namespace",
+    "zh": "容器命名空间",
+    "domains": [
+      "software-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "container-namespace"
+  },
+  {
+    "en": "Container Cgroup",
+    "zh": "容器控制组",
+    "domains": [
+      "software-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "container-cgroup"
+  },
+  {
+    "en": "Container Healthcheck",
+    "zh": "容器健康检查",
+    "domains": [
+      "software-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "container-healthcheck"
+  },
+  {
+    "en": "Container Entrypoint",
+    "zh": "容器入口点",
+    "domains": [
+      "software-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "container-entrypoint"
+  },
+  {
+    "en": "Container Sidecar",
+    "zh": "容器边车",
+    "domains": [
+      "software-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "container-sidecar"
+  },
+  {
+    "en": "Init Container",
+    "zh": "初始化容器",
+    "domains": [
+      "software-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "init-container"
+  },
+  {
+    "en": "never type",
+    "zh": "Never 类型",
+    "domains": [
+      "software-24"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "never-type"
+  },
+  {
+    "en": "DWARF",
+    "zh": "DWARF 调试信息格式",
+    "domains": [
+      "software-31"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "dwarf"
+  },
+  {
+    "en": "Borrow Checker",
+    "zh": "借用检查器",
+    "domains": [
+      "software-rust"
+    ],
+    "technologies": [
+      "programming",
+      "rust"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "borrow-checker"
+  },
+  {
+    "en": "Lifetime Elision",
+    "zh": "生命周期省略",
+    "domains": [
+      "software-rust"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "lifetime-elision"
+  },
+  {
+    "en": "Transition Trigger",
+    "zh": "转换触发器",
+    "domains": [
+      "software-17"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "transition-trigger"
+  },
+  {
+    "en": "Do Action",
+    "zh": "持续动作",
+    "domains": [
+      "software-17"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "do-action"
+  },
+  {
+    "en": "State Stack",
+    "zh": "状态栈",
+    "domains": [
+      "software-17"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "state-stack"
+  },
+  {
+    "en": "Parallel State",
+    "zh": "并行状态",
+    "domains": [
+      "software-17"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "parallel-state"
+  },
+  {
+    "en": "Superstate",
+    "zh": "超状态",
+    "domains": [
+      "software-17"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "superstate"
+  },
+  {
+    "en": "Substate",
+    "zh": "子状态",
+    "domains": [
+      "software-17"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "substate"
+  },
+  {
+    "en": "Any State Transition",
+    "zh": "任意状态转换",
+    "domains": [
+      "software-17"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "any-state-transition"
+  },
+  {
+    "en": "Transition Priority",
+    "zh": "转换优先级",
+    "domains": [
+      "software-17"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "transition-priority"
+  },
+  {
+    "en": "Transition Blend",
+    "zh": "转换混合",
+    "domains": [
+      "software-17"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "transition-blend"
+  },
+  {
+    "en": "Locomotion State Machine",
+    "zh": "移动状态机",
+    "domains": [
+      "software-17"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "locomotion-state-machine"
+  },
+  {
+    "en": "Combat State Machine",
+    "zh": "战斗状态机",
+    "domains": [
+      "software-17"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "combat-state-machine"
+  },
+  {
+    "en": "Menu State Machine",
+    "zh": "菜单状态机",
+    "domains": [
+      "software-17"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "menu-state-machine"
+  },
+  {
+    "en": "Game Flow State Machine",
+    "zh": "游戏流程状态机",
+    "domains": [
+      "software-17"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "game-flow-state-machine"
+  },
+  {
+    "en": "State Machine Graph",
+    "zh": "状态机图",
+    "domains": [
+      "software-17"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "state-machine-graph"
+  },
+  {
+    "en": "State Machine Driver",
+    "zh": "状态机驱动器",
+    "domains": [
+      "software-17"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "state-machine-driver"
+  },
+  {
+    "en": "State Machine Context",
+    "zh": "状态机上下文",
+    "domains": [
+      "software-17"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "state-machine-context"
+  },
+  {
+    "en": "State Machine Parameter",
+    "zh": "状态机参数",
+    "domains": [
+      "software-17"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "state-machine-parameter"
+  }
+]

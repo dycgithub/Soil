@@ -1,0 +1,962 @@
+[
+  {
+    "en": "Touch Avoidance",
+    "zh": "触碰回避",
+    "domains": [
+      "psych-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "touch-avoidance"
+  },
+  {
+    "en": "Romantic Gesture",
+    "zh": "浪漫举动",
+    "domains": [
+      "psych-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "romantic-gesture"
+  },
+  {
+    "en": "Intimacy Gesture",
+    "zh": "亲密举动",
+    "domains": [
+      "psych-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "intimacy-gesture"
+  },
+  {
+    "en": "Adult Content Accessibility",
+    "zh": "成人内容无障碍设计",
+    "domains": [
+      "psych-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "adult-content-accessibility"
+  },
+  {
+    "en": "Content Segmentation",
+    "zh": "内容分区",
+    "domains": [
+      "psych-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "content-segmentation"
+  },
+  {
+    "en": "Content Separation",
+    "zh": "内容隔离",
+    "domains": [
+      "psych-32"
+    ],
+    "technologies": [],
+    "types": [
+      "principle"
+    ],
+    "id": "content-separation"
+  },
+  {
+    "en": "Adult Mode Toggle",
+    "zh": "成人模式开关",
+    "domains": [
+      "psych-30"
+    ],
+    "technologies": [],
+    "types": [
+      "component"
+    ],
+    "id": "adult-mode-toggle"
+  },
+  {
+    "en": "Content Rating Metadata",
+    "zh": "内容分级元数据",
+    "domains": [
+      "psych-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "content-rating-metadata"
+  },
+  {
+    "en": "Rating Label",
+    "zh": "分级标签",
+    "domains": [
+      "psych-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "rating-label"
+  },
+  {
+    "en": "Content Warning Label",
+    "zh": "内容警告标签",
+    "domains": [
+      "psych-31"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "content-warning-label"
+  },
+  {
+    "en": "Spoiler-safe Warning",
+    "zh": "避免剧透的内容警告",
+    "domains": [
+      "psych-31"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "spoiler-safe-warning"
+  },
+  {
+    "en": "Sensitive Content Notice",
+    "zh": "敏感内容提示",
+    "domains": [
+      "psych-31"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sensitive-content-notice"
+  },
+  {
+    "en": "Relationship Satisfaction",
+    "zh": "关系满意度",
+    "domains": [
+      "psych-15"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "relationship-satisfaction"
+  },
+  {
+    "en": "Relationship Quality",
+    "zh": "关系质量",
+    "domains": [
+      "psych-15"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "relationship-quality"
+  },
+  {
+    "en": "Dyadic Adjustment",
+    "zh": "伴侣适应",
+    "domains": [
+      "psych-15"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "dyadic-adjustment"
+  },
+  {
+    "en": "Dyadic Coping",
+    "zh": "伴侣共同应对",
+    "domains": [
+      "psych-15"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "dyadic-coping"
+  },
+  {
+    "en": "Perceived Partner Responsiveness",
+    "zh": "感知伴侣回应性",
+    "domains": [
+      "psych-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "perceived-partner-responsiveness"
+  },
+  {
+    "en": "Partner Validation",
+    "zh": "伴侣确认",
+    "domains": [
+      "psych-13"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "partner-validation"
+  },
+  {
+    "en": "Empathic Accuracy",
+    "zh": "共情准确性",
+    "domains": [
+      "psych-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "empathic-accuracy"
+  },
+  {
+    "en": "Relational Vulnerability",
+    "zh": "关系脆弱性",
+    "domains": [
+      "psych-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "relational-vulnerability"
+  },
+  {
+    "en": "Responsive Listening",
+    "zh": "回应式倾听",
+    "domains": [
+      "psych-13"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "responsive-listening"
+  },
+  {
+    "en": "Relational-cultural Theory",
+    "zh": "关系文化理论",
+    "domains": [
+      "psych-13"
+    ],
+    "technologies": [],
+    "types": [
+      "theory"
+    ],
+    "id": "relational-cultural-theory"
+  },
+  {
+    "en": "Communal Strength Model",
+    "zh": "共同关系强度模型",
+    "domains": [
+      "psych-15"
+    ],
+    "technologies": [],
+    "types": [
+      "model"
+    ],
+    "id": "communal-strength-model"
+  },
+  {
+    "en": "Interdependence Theory",
+    "zh": "相互依赖理论",
+    "domains": [
+      "psych-15"
+    ],
+    "technologies": [],
+    "types": [
+      "theory"
+    ],
+    "id": "interdependence-theory"
+  },
+  {
+    "en": "Interdependence Outcome Matrix",
+    "zh": "相互依赖结果矩阵",
+    "domains": [
+      "psych-15"
+    ],
+    "technologies": [],
+    "types": [
+      "model"
+    ],
+    "id": "interdependence-outcome-matrix"
+  },
+  {
+    "en": "Investment Model of Commitment",
+    "zh": "承诺投资模型",
+    "domains": [
+      "psych-15"
+    ],
+    "technologies": [],
+    "types": [
+      "model"
+    ],
+    "id": "investment-model-of-commitment"
+  },
+  {
+    "en": "Commitment Level",
+    "zh": "承诺水平",
+    "domains": [
+      "psych-15"
+    ],
+    "technologies": [],
+    "types": [
+      "parameter"
+    ],
+    "id": "commitment-level"
+  },
+  {
+    "en": "Relationship Contingency",
+    "zh": "关系条件性",
+    "domains": [
+      "psych-15"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "relationship-contingency"
+  },
+  {
+    "en": "Communal Responsiveness",
+    "zh": "共同关系回应性",
+    "domains": [
+      "psych-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "communal-responsiveness"
+  },
+  {
+    "en": "Relationship Capital",
+    "zh": "关系资本",
+    "domains": [
+      "psych-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "relationship-capital"
+  },
+  {
+    "en": "Relational Maintenance Strategy",
+    "zh": "关系维系策略",
+    "domains": [
+      "psych-13"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "relational-maintenance-strategy"
+  },
+  {
+    "en": "Positivity Maintenance Strategy",
+    "zh": "积极性维系策略",
+    "domains": [
+      "psych-13"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "positivity-maintenance-strategy"
+  },
+  {
+    "en": "Assurances Maintenance Strategy",
+    "zh": "承诺性维系策略",
+    "domains": [
+      "psych-13"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "assurances-maintenance-strategy"
+  },
+  {
+    "en": "Shared-task Maintenance",
+    "zh": "共同任务式维系",
+    "domains": [
+      "psych-13"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "shared-task-maintenance"
+  },
+  {
+    "en": "Relationship Self-expansion",
+    "zh": "关系中的自我扩展",
+    "domains": [
+      "psych-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "relationship-self-expansion"
+  },
+  {
+    "en": "Inclusion of Other in the Self",
+    "zh": "自我中他人纳入",
+    "domains": [
+      "psych-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "inclusion-of-other-in-the-self"
+  },
+  {
+    "en": "Relational Identity",
+    "zh": "关系身份",
+    "domains": [
+      "psych-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "relational-identity"
+  },
+  {
+    "en": "Dyadic Identity",
+    "zh": "伴侣共同身份",
+    "domains": [
+      "psych-14"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "dyadic-identity"
+  },
+  {
+    "en": "Relationship Schema",
+    "zh": "关系图式",
+    "domains": [
+      "psych-15"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "relationship-schema"
+  },
+  {
+    "en": "Internal Working Model",
+    "zh": "内在运作模式",
+    "domains": [
+      "psych-17"
+    ],
+    "technologies": [],
+    "types": [
+      "model"
+    ],
+    "id": "internal-working-model"
+  },
+  {
+    "en": "Attachment Anxiety",
+    "zh": "依恋焦虑",
+    "domains": [
+      "psych-17"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "attachment-anxiety"
+  },
+  {
+    "en": "Attachment Avoidance",
+    "zh": "依恋回避",
+    "domains": [
+      "psych-17"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "attachment-avoidance"
+  },
+  {
+    "en": "Attachment Security Priming",
+    "zh": "依恋安全启动",
+    "domains": [
+      "psych-17"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "attachment-security-priming"
+  },
+  {
+    "en": "Attachment Behavioral System",
+    "zh": "依恋行为系统",
+    "domains": [
+      "psych-17"
+    ],
+    "technologies": [],
+    "types": [
+      "system"
+    ],
+    "id": "attachment-behavioral-system"
+  },
+  {
+    "en": "Caregiving System",
+    "zh": "照料系统",
+    "domains": [
+      "psych-17"
+    ],
+    "technologies": [],
+    "types": [
+      "system"
+    ],
+    "id": "caregiving-system"
+  },
+  {
+    "en": "Sexual Communication Self-efficacy",
+    "zh": "性沟通自我效能",
+    "domains": [
+      "psych-17"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sexual-communication-self-efficacy"
+  },
+  {
+    "en": "Sexual Consent Communication",
+    "zh": "性同意沟通",
+    "domains": [
+      "psych-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sexual-consent-communication"
+  },
+  {
+    "en": "Sexual Health Communication",
+    "zh": "性健康沟通",
+    "domains": [
+      "psych-17"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sexual-health-communication"
+  },
+  {
+    "en": "Sexual Satisfaction",
+    "zh": "性满意度",
+    "domains": [
+      "psych-17"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "sexual-satisfaction"
+  },
+  {
+    "en": "Sexual Self-concept",
+    "zh": "性自我概念",
+    "domains": [
+      "psych-17"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sexual-self-concept"
+  },
+  {
+    "en": "Sexual Self-esteem",
+    "zh": "性自尊",
+    "domains": [
+      "psych-17"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sexual-self-esteem"
+  },
+  {
+    "en": "Sexual Agency",
+    "zh": "性主体性",
+    "domains": [
+      "psych-17"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sexual-agency"
+  },
+  {
+    "en": "Sexual Autonomy",
+    "zh": "性自主权",
+    "domains": [
+      "psych-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sexual-autonomy"
+  },
+  {
+    "en": "Sexual Script",
+    "zh": "性脚本",
+    "domains": [
+      "psych-17"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sexual-script"
+  },
+  {
+    "en": "Cultural Sexual Script",
+    "zh": "文化性脚本",
+    "domains": [
+      "psych-17"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cultural-sexual-script"
+  },
+  {
+    "en": "Interpersonal Sexual Script",
+    "zh": "人际性脚本",
+    "domains": [
+      "psych-17"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "interpersonal-sexual-script"
+  },
+  {
+    "en": "Intrapsychic Sexual Script",
+    "zh": "内在性脚本",
+    "domains": [
+      "psych-17"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "intrapsychic-sexual-script"
+  },
+  {
+    "en": "Sexuality Spectrum",
+    "zh": "性谱系",
+    "domains": [
+      "psych-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sexuality-spectrum"
+  },
+  {
+    "en": "Romantic Spectrum",
+    "zh": "浪漫谱系",
+    "domains": [
+      "psych-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "romantic-spectrum"
+  },
+  {
+    "en": "Asexual Spectrum",
+    "zh": "无性恋谱系",
+    "domains": [
+      "psych-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "asexual-spectrum"
+  },
+  {
+    "en": "Aromantic Spectrum",
+    "zh": "无浪漫倾向谱系",
+    "domains": [
+      "psych-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "aromantic-spectrum"
+  },
+  {
+    "en": "Sexual Fluidity",
+    "zh": "性流动性",
+    "domains": [
+      "psych-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sexual-fluidity"
+  },
+  {
+    "en": "Romantic Fluidity",
+    "zh": "浪漫倾向流动性",
+    "domains": [
+      "psych-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "romantic-fluidity"
+  },
+  {
+    "en": "Sexual Minority Stress",
+    "zh": "性少数压力",
+    "domains": [
+      "psych-17"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sexual-minority-stress"
+  },
+  {
+    "en": "Minority Stress Model",
+    "zh": "少数群体压力模型",
+    "domains": [
+      "psych-17"
+    ],
+    "technologies": [],
+    "types": [
+      "model"
+    ],
+    "id": "minority-stress-model"
+  },
+  {
+    "en": "Identity Affirmation",
+    "zh": "身份肯定",
+    "domains": [
+      "psych-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "identity-affirmation"
+  },
+  {
+    "en": "Coming-out Process",
+    "zh": "出柜过程",
+    "domains": [
+      "psych-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "coming-out-process"
+  },
+  {
+    "en": "Chosen Family",
+    "zh": "自选家庭",
+    "domains": [
+      "psych-14"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "chosen-family"
+  },
+  {
+    "en": "Relationship Diversity",
+    "zh": "关系多样性",
+    "domains": [
+      "psych-15"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "relationship-diversity"
+  },
+  {
+    "en": "Consensual Relationship Structure",
+    "zh": "合意关系结构",
+    "domains": [
+      "psych-15"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "consensual-relationship-structure"
+  },
+  {
+    "en": "Polyamorous Agreement",
+    "zh": "多元关系约定",
+    "domains": [
+      "psych-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "polyamorous-agreement"
+  },
+  {
+    "en": "Metamour",
+    "zh": "伴侣的伴侣",
+    "domains": [
+      "psych-15"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "metamour"
+  },
+  {
+    "en": "Relationship Anarchy Smorgasbord",
+    "zh": "关系无政府主义协商清单",
+    "domains": [
+      "psych-15"
+    ],
+    "technologies": [],
+    "types": [
+      "tool"
+    ],
+    "id": "relationship-anarchy-smorgasbord"
+  },
+  {
+    "en": "Relationship Needs Inventory",
+    "zh": "关系需求清单",
+    "domains": [
+      "psych-13"
+    ],
+    "technologies": [],
+    "types": [
+      "tool"
+    ],
+    "id": "relationship-needs-inventory"
+  },
+  {
+    "en": "Boundary Setting",
+    "zh": "设定边界",
+    "domains": [
+      "psych-29"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "boundary-setting"
+  },
+  {
+    "en": "Boundary Violation",
+    "zh": "边界侵犯",
+    "domains": [
+      "psych-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "boundary-violation"
+  },
+  {
+    "en": "Boundary Respect",
+    "zh": "尊重边界",
+    "domains": [
+      "psych-29"
+    ],
+    "technologies": [],
+    "types": [
+      "principle"
+    ],
+    "id": "boundary-respect"
+  },
+  {
+    "en": "Consent Culture",
+    "zh": "同意文化",
+    "domains": [
+      "psych-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "consent-culture"
+  },
+  {
+    "en": "Sexual Ethics",
+    "zh": "性伦理",
+    "domains": [
+      "psych-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sexual-ethics"
+  },
+  {
+    "en": "Ethical Non-monogamy",
+    "zh": "伦理非单偶关系",
+    "domains": [
+      "psych-15"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ethical-non-monogamy"
+  }
+]

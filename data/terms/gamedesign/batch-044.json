@@ -1,0 +1,996 @@
+[
+  {
+    "en": "Flight",
+    "zh": "飞行",
+    "domains": [
+      "gamedesign-30"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "flight"
+  },
+  {
+    "en": "Climbing",
+    "zh": "攀爬",
+    "domains": [
+      "gamedesign-30"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "climbing"
+  },
+  {
+    "en": "Parkour",
+    "zh": "跑酷",
+    "domains": [
+      "gamedesign-30"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "parkour"
+  },
+  {
+    "en": "Platforming",
+    "zh": "平台跳跃",
+    "domains": [
+      "gamedesign-30"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "platforming"
+  },
+  {
+    "en": "Destruction",
+    "zh": "破坏",
+    "domains": [
+      "gamedesign-30"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "destruction"
+  },
+  {
+    "en": "Physics-Based",
+    "zh": "基于物理",
+    "domains": [
+      "gamedesign-30"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "physics-based"
+  },
+  {
+    "en": "Procedural Generation",
+    "zh": "程序化生成",
+    "domains": [
+      "gamedesign-30",
+      "engine-10",
+      "ai-31"
+    ],
+    "technologies": [
+      "procedural-generation"
+    ],
+    "types": [
+      "game-tag",
+      "concept"
+    ],
+    "id": "procedural-generation"
+  },
+  {
+    "en": "Random Generation",
+    "zh": "随机生成",
+    "domains": [
+      "gamedesign-30"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "random-generation"
+  },
+  {
+    "en": "Turn-Based",
+    "zh": "回合制",
+    "domains": [
+      "gamedesign-30"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "turn-based"
+  },
+  {
+    "en": "Turn-Based Combat",
+    "zh": "回合制战斗",
+    "domains": [
+      "gamedesign-30"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "turn-based-combat"
+  },
+  {
+    "en": "Real-Time",
+    "zh": "实时制",
+    "domains": [
+      "gamedesign-30"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "real-time"
+  },
+  {
+    "en": "Real-Time with Pause",
+    "zh": "即时暂停制",
+    "domains": [
+      "gamedesign-30"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "real-time-with-pause"
+  },
+  {
+    "en": "Tile-Based",
+    "zh": "基于图块",
+    "domains": [
+      "gamedesign-30"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "tile-based"
+  },
+  {
+    "en": "Time Manipulation",
+    "zh": "时间操控",
+    "domains": [
+      "gamedesign-30"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "time-manipulation"
+  },
+  {
+    "en": "Dice",
+    "zh": "骰子",
+    "domains": [
+      "gamedesign-30"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "dice"
+  },
+  {
+    "en": "Card Battler",
+    "zh": "卡牌对战",
+    "domains": [
+      "gamedesign-30"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "card-battler"
+  },
+  {
+    "en": "Class-Based",
+    "zh": "职业制",
+    "domains": [
+      "gamedesign-30"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "class-based"
+  },
+  {
+    "en": "Party-Based",
+    "zh": "小队制",
+    "domains": [
+      "gamedesign-30"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "party-based"
+  },
+  {
+    "en": "Party Management",
+    "zh": "队伍管理",
+    "domains": [
+      "gamedesign-30"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "party-management"
+  },
+  {
+    "en": "Character Progression",
+    "zh": "角色成长",
+    "domains": [
+      "gamedesign-30",
+      "gamedesign-129"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag",
+      "concept"
+    ],
+    "id": "character-progression"
+  },
+  {
+    "en": "Dynamic Difficulty",
+    "zh": "动态难度",
+    "domains": [
+      "gamedesign-30"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "dynamic-difficulty"
+  },
+  {
+    "en": "Replayability",
+    "zh": "重玩性",
+    "domains": [
+      "gamedesign-30",
+      "gamedesign-36"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "replayability"
+  },
+  {
+    "en": "Moddable",
+    "zh": "支持模组",
+    "domains": [
+      "gamedesign-30"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "aliases": [
+      "Mod Support"
+    ],
+    "id": "moddable"
+  },
+  {
+    "en": "Workshop Support",
+    "zh": "创意工坊支持",
+    "domains": [
+      "gamedesign-30"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "workshop-support"
+  },
+  {
+    "en": "Puzzle Solving",
+    "zh": "谜题求解",
+    "domains": [
+      "gamedesign-30"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "puzzle-solving"
+  },
+  {
+    "en": "Diplomacy",
+    "zh": "外交",
+    "domains": [
+      "gamedesign-30"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "diplomacy"
+  },
+  {
+    "en": "Open World",
+    "zh": "开放世界",
+    "domains": [
+      "gamedesign-30",
+      "gamedesign-108"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag",
+      "concept"
+    ],
+    "id": "open-world"
+  },
+  {
+    "en": "Linear Gameplay",
+    "zh": "线性玩法",
+    "domains": [
+      "gamedesign-30"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "linear-gameplay"
+  },
+  {
+    "en": "Base Defense",
+    "zh": "基地防守",
+    "domains": [
+      "gamedesign-30"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "base-defense"
+  },
+  {
+    "en": "Colony Management",
+    "zh": "殖民地管理",
+    "domains": [
+      "gamedesign-30"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "colony-management"
+  },
+  {
+    "en": "Transport Management",
+    "zh": "运输管理",
+    "domains": [
+      "gamedesign-30"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "transport-management"
+  },
+  {
+    "en": "Shop Management",
+    "zh": "店铺经营",
+    "domains": [
+      "gamedesign-30"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "shop-management"
+  },
+  {
+    "en": "Martial Arts",
+    "zh": "武术",
+    "domains": [
+      "gamedesign-30"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "martial-arts"
+  },
+  {
+    "en": "Swordplay",
+    "zh": "剑术",
+    "domains": [
+      "gamedesign-30"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "swordplay"
+  },
+  {
+    "en": "Naval Combat",
+    "zh": "海战",
+    "domains": [
+      "gamedesign-30"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "naval-combat"
+  },
+  {
+    "en": "Monster Taming",
+    "zh": "怪物驯养",
+    "domains": [
+      "gamedesign-30"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "monster-taming"
+  },
+  {
+    "en": "Boss Battle",
+    "zh": "首领战",
+    "domains": [
+      "gamedesign-30"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "boss-battle"
+  },
+  {
+    "en": "First-Person",
+    "zh": "第一人称视角",
+    "domains": [
+      "gamedesign-31"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "first-person"
+  },
+  {
+    "en": "Third-Person",
+    "zh": "第三人称视角",
+    "domains": [
+      "gamedesign-31"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "third-person"
+  },
+  {
+    "en": "Top-Down",
+    "zh": "俯视视角",
+    "domains": [
+      "gamedesign-31"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "top-down"
+  },
+  {
+    "en": "Two-Dimensional",
+    "zh": "二维",
+    "domains": [
+      "gamedesign-31"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "aliases": [
+      "2D"
+    ],
+    "id": "two-dimensional"
+  },
+  {
+    "en": "Three-Dimensional",
+    "zh": "三维",
+    "domains": [
+      "gamedesign-31"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "aliases": [
+      "3D"
+    ],
+    "id": "three-dimensional"
+  },
+  {
+    "en": "2.5D",
+    "zh": "二点五维",
+    "domains": [
+      "gamedesign-31"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "2-5d"
+  },
+  {
+    "en": "Six Degrees of Freedom",
+    "zh": "六自由度",
+    "domains": [
+      "gamedesign-31"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "aliases": [
+      "6DOF"
+    ],
+    "id": "six-degrees-of-freedom"
+  },
+  {
+    "en": "360-Degree Video",
+    "zh": "全景视频",
+    "domains": [
+      "gamedesign-31"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "360-degree-video"
+  },
+  {
+    "en": "Room-Scale VR",
+    "zh": "房间规模虚拟现实",
+    "domains": [
+      "gamedesign-31"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "room-scale-vr"
+  },
+  {
+    "en": "Asymmetric VR",
+    "zh": "非对称虚拟现实",
+    "domains": [
+      "gamedesign-31"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "asymmetric-vr"
+  },
+  {
+    "en": "Virtual Reality",
+    "zh": "虚拟现实",
+    "domains": [
+      "gamedesign-31"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "aliases": [
+      "VR"
+    ],
+    "id": "virtual-reality"
+  },
+  {
+    "en": "Augmented Reality",
+    "zh": "增强现实",
+    "domains": [
+      "gamedesign-31",
+      "engine-ar"
+    ],
+    "technologies": [
+      "ar"
+    ],
+    "types": [
+      "game-tag"
+    ],
+    "aliases": [
+      "AR"
+    ],
+    "id": "augmented-reality"
+  },
+  {
+    "en": "Voxel Art",
+    "zh": "体素艺术",
+    "domains": [
+      "gamedesign-32"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "voxel-art"
+  },
+  {
+    "en": "Hand-Painted",
+    "zh": "手绘上色",
+    "domains": [
+      "gamedesign-32"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "hand-painted"
+  },
+  {
+    "en": "Watercolor Art",
+    "zh": "水彩画风",
+    "domains": [
+      "gamedesign-32"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "watercolor-art"
+  },
+  {
+    "en": "Pencil Drawing",
+    "zh": "铅笔画",
+    "domains": [
+      "gamedesign-32"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "pencil-drawing"
+  },
+  {
+    "en": "Anime",
+    "zh": "日式动漫",
+    "domains": [
+      "gamedesign-32"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "anime"
+  },
+  {
+    "en": "Manga",
+    "zh": "日式漫画",
+    "domains": [
+      "gamedesign-32"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "manga"
+  },
+  {
+    "en": "Comic Book",
+    "zh": "美式漫画",
+    "domains": [
+      "gamedesign-32"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "comic-book"
+  },
+  {
+    "en": "Realistic",
+    "zh": "写实",
+    "domains": [
+      "gamedesign-32"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "realistic"
+  },
+  {
+    "en": "Psychedelic",
+    "zh": "迷幻",
+    "domains": [
+      "gamedesign-32"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "psychedelic"
+  },
+  {
+    "en": "Old School",
+    "zh": "老派",
+    "domains": [
+      "gamedesign-32"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "old-school"
+  },
+  {
+    "en": "8-Bit",
+    "zh": "八位机风格",
+    "domains": [
+      "gamedesign-32"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "8-bit"
+  },
+  {
+    "en": "16-Bit",
+    "zh": "十六位机风格",
+    "domains": [
+      "gamedesign-32"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "16-bit"
+  },
+  {
+    "en": "PSX Style",
+    "zh": "初代主机低多边形风格",
+    "domains": [
+      "gamedesign-32"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "psx-style"
+  },
+  {
+    "en": "VHS Style",
+    "zh": "录像带风格",
+    "domains": [
+      "gamedesign-32"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "vhs-style"
+  },
+  {
+    "en": "Black and White",
+    "zh": "黑白",
+    "domains": [
+      "gamedesign-32"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "black-and-white"
+  },
+  {
+    "en": "Monochrome",
+    "zh": "单色",
+    "domains": [
+      "gamedesign-32"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "monochrome"
+  },
+  {
+    "en": "Colorful",
+    "zh": "色彩丰富",
+    "domains": [
+      "gamedesign-32"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "colorful"
+  },
+  {
+    "en": "Neon",
+    "zh": "霓虹",
+    "domains": [
+      "gamedesign-32"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "neon"
+  },
+  {
+    "en": "Cinematic",
+    "zh": "电影感",
+    "domains": [
+      "gamedesign-32"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "cinematic"
+  },
+  {
+    "en": "Beautiful",
+    "zh": "唯美",
+    "domains": [
+      "gamedesign-32"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "beautiful"
+  },
+  {
+    "en": "Sketchbook Style",
+    "zh": "速写本风格",
+    "domains": [
+      "gamedesign-32"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "sketchbook-style"
+  },
+  {
+    "en": "ASCII Art",
+    "zh": "字符画",
+    "domains": [
+      "gamedesign-32"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "ascii-art"
+  },
+  {
+    "en": "Vector Graphics",
+    "zh": "矢量图形",
+    "domains": [
+      "gamedesign-32"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "vector-graphics"
+  },
+  {
+    "en": "Gothic",
+    "zh": "哥特式",
+    "domains": [
+      "gamedesign-32"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "gothic"
+  },
+  {
+    "en": "Noir",
+    "zh": "黑色电影风格",
+    "domains": [
+      "gamedesign-32"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "noir"
+  },
+  {
+    "en": "Cute",
+    "zh": "可爱",
+    "domains": [
+      "gamedesign-32"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "cute"
+  },
+  {
+    "en": "Kawaii",
+    "zh": "日系可爱",
+    "domains": [
+      "gamedesign-32"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "kawaii"
+  },
+  {
+    "en": "Cartoon",
+    "zh": "动画片风格",
+    "domains": [
+      "gamedesign-32"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "cartoon"
+  },
+  {
+    "en": "Fantasy",
+    "zh": "奇幻",
+    "domains": [
+      "gamedesign-33"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "fantasy"
+  },
+  {
+    "en": "Science Fiction",
+    "zh": "科幻",
+    "domains": [
+      "gamedesign-33"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "aliases": [
+      "Sci-Fi"
+    ],
+    "id": "science-fiction"
+  },
+  {
+    "en": "Space",
+    "zh": "太空",
+    "domains": [
+      "gamedesign-33"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "space"
+  }
+]

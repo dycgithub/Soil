@@ -1,0 +1,1125 @@
+[
+  {
+    "en": "Physics2D",
+    "zh": "二维物理接口",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "physics2d"
+  },
+  {
+    "en": "PhysicsScene2D",
+    "zh": "二维物理场景",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "physicsscene2d"
+  },
+  {
+    "en": "Collider2D",
+    "zh": "二维碰撞体基类",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "collider2d"
+  },
+  {
+    "en": "CharacterController",
+    "zh": "角色控制器",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "charactercontroller"
+  },
+  {
+    "en": "ConfigurableJoint",
+    "zh": "可配置关节",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "configurablejoint"
+  },
+  {
+    "en": "OverlapSphere",
+    "zh": "球体范围检测",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "overlapsphere"
+  },
+  {
+    "en": "ComputePenetration",
+    "zh": "穿透检测",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "computepenetration"
+  },
+  {
+    "en": "NavMeshAgent",
+    "zh": "导航网格代理",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "navmeshagent"
+  },
+  {
+    "en": "NavMeshSurface",
+    "zh": "导航网格表面",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "navmeshsurface"
+  },
+  {
+    "en": "NavMeshObstacle",
+    "zh": "导航网格障碍物",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "navmeshobstacle"
+  },
+  {
+    "en": "Animator",
+    "zh": "动画控制器组件",
+    "domains": [
+      "engine-unity",
+      "engine-animator"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "animator"
+  },
+  {
+    "en": "Animation",
+    "zh": "旧版动画组件",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "animation"
+  },
+  {
+    "en": "AnimatorController",
+    "zh": "动画控制器资源",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "animatorcontroller"
+  },
+  {
+    "en": "AnimatorOverrideController",
+    "zh": "动画覆盖控制器",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "animatoroverridecontroller"
+  },
+  {
+    "en": "PlayableGraph",
+    "zh": "可播放图",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "playablegraph"
+  },
+  {
+    "en": "Animation Rigging",
+    "zh": "Animation Rigging 动画约束工具",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "animation-rigging"
+  },
+  {
+    "en": "SkinnedMeshRenderer",
+    "zh": "蒙皮网格渲染器",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "skinnedmeshrenderer"
+  },
+  {
+    "en": "MeshFilter",
+    "zh": "网格筛选器",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "meshfilter"
+  },
+  {
+    "en": "Mesh",
+    "zh": "网格资源",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "mesh"
+  },
+  {
+    "en": "MeshData",
+    "zh": "网格数据接口",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "meshdata"
+  },
+  {
+    "en": "CombineMeshes",
+    "zh": "合并网格方法",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "combinemeshes"
+  },
+  {
+    "en": "ProBuilder",
+    "zh": "ProBuilder 原型建模工具",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "probuilder"
+  },
+  {
+    "en": "Texture2D",
+    "zh": "二维纹理",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "texture2d"
+  },
+  {
+    "en": "Texture2DArray",
+    "zh": "二维纹理数组",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "texture2darray"
+  },
+  {
+    "en": "RenderTexture",
+    "zh": "渲染纹理",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "rendertexture"
+  },
+  {
+    "en": "Material",
+    "zh": "材质对象",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "material"
+  },
+  {
+    "en": "Shader",
+    "zh": "着色器资源",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "shader"
+  },
+  {
+    "en": "ShaderVariantCollection",
+    "zh": "着色器变体集合",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "shadervariantcollection"
+  },
+  {
+    "en": "Shader.Find",
+    "zh": "查找着色器方法",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "shader-find"
+  },
+  {
+    "en": "Shader.PropertyToID",
+    "zh": "着色器属性编号方法",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "shader-propertytoid"
+  },
+  {
+    "en": "Universal Render Pipeline",
+    "zh": "通用渲染管线",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "universal-render-pipeline"
+  },
+  {
+    "en": "High Definition Render Pipeline",
+    "zh": "高清渲染管线",
+    "domains": [
+      "engine-unity",
+      "engine-hdrp"
+    ],
+    "technologies": [
+      "unity",
+      "hdrp"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "high-definition-render-pipeline"
+  },
+  {
+    "en": "Scriptable Render Pipeline",
+    "zh": "可编程渲染管线",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "scriptable-render-pipeline"
+  },
+  {
+    "en": "RenderPipelineAsset",
+    "zh": "渲染管线资产",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "renderpipelineasset"
+  },
+  {
+    "en": "ScriptableRendererFeature",
+    "zh": "可编程渲染器特性",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "scriptablerendererfeature"
+  },
+  {
+    "en": "ScriptableRenderPass",
+    "zh": "可编程渲染通道",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "scriptablerenderpass"
+  },
+  {
+    "en": "Graphics.Blit",
+    "zh": "图形全屏拷贝方法",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "graphics-blit"
+  },
+  {
+    "en": "Graphics.DrawMesh",
+    "zh": "绘制网格方法",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "graphics-drawmesh"
+  },
+  {
+    "en": "GraphicsBuffer",
+    "zh": "图形缓冲区",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "graphicsbuffer"
+  },
+  {
+    "en": "ComputeBuffer",
+    "zh": "计算缓冲区",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "computebuffer"
+  },
+  {
+    "en": "AsyncGPUReadback",
+    "zh": "异步 GPU 读回接口",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "asyncgpureadback"
+  },
+  {
+    "en": "Camera",
+    "zh": "摄像机组件",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "camera"
+  },
+  {
+    "en": "Camera.main",
+    "zh": "主摄像机属性",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "camera-main"
+  },
+  {
+    "en": "Camera.ScreenToWorldPoint",
+    "zh": "屏幕坐标转世界坐标方法",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "camera-screentoworldpoint"
+  },
+  {
+    "en": "Camera.WorldToScreenPoint",
+    "zh": "世界坐标转屏幕坐标方法",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "camera-worldtoscreenpoint"
+  },
+  {
+    "en": "CullingGroup",
+    "zh": "剔除组",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cullinggroup"
+  },
+  {
+    "en": "LODGroup",
+    "zh": "细节层级组",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "lodgroup"
+  },
+  {
+    "en": "Light",
+    "zh": "光源组件",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "light"
+  },
+  {
+    "en": "LightProbeGroup",
+    "zh": "光照探针组",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "lightprobegroup"
+  },
+  {
+    "en": "LightmapSettings",
+    "zh": "光照贴图设置",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "lightmapsettings"
+  },
+  {
+    "en": "LightingSettings",
+    "zh": "光照烘焙设置",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "lightingsettings"
+  },
+  {
+    "en": "Volume",
+    "zh": "后处理体积",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "volume"
+  },
+  {
+    "en": "VolumeProfile",
+    "zh": "后处理体积配置",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "volumeprofile"
+  },
+  {
+    "en": "VolumeComponent",
+    "zh": "后处理效果组件基类",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "volumecomponent"
+  },
+  {
+    "en": "Post Processing Stack",
+    "zh": "后处理栈",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "post-processing-stack"
+  },
+  {
+    "en": "ParticleSystemRenderer",
+    "zh": "粒子系统渲染器",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "particlesystemrenderer"
+  },
+  {
+    "en": "VisualEffect",
+    "zh": "视觉特效组件",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "visualeffect"
+  },
+  {
+    "en": "VFXSpawnerState",
+    "zh": "特效生成器状态",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "vfxspawnerstate"
+  },
+  {
+    "en": "LineRenderer",
+    "zh": "线段渲染器",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "linerenderer"
+  },
+  {
+    "en": "AudioSource",
+    "zh": "音频源组件",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "audiosource"
+  },
+  {
+    "en": "AudioClip",
+    "zh": "音频片段资源",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "audioclip"
+  },
+  {
+    "en": "AudioMixer",
+    "zh": "音频混合器",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "audiomixer"
+  },
+  {
+    "en": "AudioMixerGroup",
+    "zh": "音频混合组",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "audiomixergroup"
+  },
+  {
+    "en": "AudioSettings",
+    "zh": "音频设置接口",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "audiosettings"
+  },
+  {
+    "en": "Microphone",
+    "zh": "麦克风接口",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "microphone"
+  },
+  {
+    "en": "Input",
+    "zh": "旧版输入接口",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "input"
+  },
+  {
+    "en": "InputSystem",
+    "zh": "新输入系统",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "inputsystem"
+  },
+  {
+    "en": "InputActionAsset",
+    "zh": "输入动作资源",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "inputactionasset"
+  },
+  {
+    "en": "PlayerInput",
+    "zh": "玩家输入组件",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "playerinput"
+  },
+  {
+    "en": "OnScreenButton",
+    "zh": "屏幕按钮输入组件",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "onscreenbutton"
+  },
+  {
+    "en": "BaseInputModule",
+    "zh": "输入模块基类",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "baseinputmodule"
+  },
+  {
+    "en": "StandaloneInputModule",
+    "zh": "独立输入模块",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "standaloneinputmodule"
+  },
+  {
+    "en": "InputSystemUIInputModule",
+    "zh": "新输入系统 UI 输入模块",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "inputsystemuiinputmodule"
+  },
+  {
+    "en": "CanvasRenderer",
+    "zh": "画布渲染器",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "canvasrenderer"
+  },
+  {
+    "en": "Image",
+    "zh": "UI 图像组件",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "image"
+  },
+  {
+    "en": "TextMeshPro",
+    "zh": "TextMeshPro 三维文字组件",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "textmeshpro"
+  },
+  {
+    "en": "TextMeshProUGUI",
+    "zh": "TextMeshPro UI 文字组件",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "textmeshprougui"
+  },
+  {
+    "en": "TMP_FontAsset",
+    "zh": "TextMeshPro 字体资源",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "tmp-fontasset"
+  },
+  {
+    "en": "LayoutGroup",
+    "zh": "布局组基类",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "layoutgroup"
+  },
+  {
+    "en": "HorizontalLayoutGroup",
+    "zh": "水平布局组",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "horizontallayoutgroup"
+  }
+]

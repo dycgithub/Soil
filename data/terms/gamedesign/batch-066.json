@@ -1,0 +1,993 @@
+[
+  {
+    "en": "Conversion Efficiency",
+    "zh": "转化效率",
+    "domains": [
+      "gamedesign-149"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "conversion-efficiency"
+  },
+  {
+    "en": "Linear Growth",
+    "zh": "线性增长",
+    "domains": [
+      "gamedesign-150"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "linear-growth"
+  },
+  {
+    "en": "Exponential Growth",
+    "zh": "指数增长",
+    "domains": [
+      "gamedesign-150"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "exponential-growth"
+  },
+  {
+    "en": "Logarithmic Growth",
+    "zh": "对数增长",
+    "domains": [
+      "gamedesign-150"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "logarithmic-growth"
+  },
+  {
+    "en": "Quadratic Growth",
+    "zh": "二次增长",
+    "domains": [
+      "gamedesign-150"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "quadratic-growth"
+  },
+  {
+    "en": "Exponential Decay",
+    "zh": "指数衰减",
+    "domains": [
+      "gamedesign-150"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "exponential-decay"
+  },
+  {
+    "en": "Logistic Growth",
+    "zh": "逻辑斯蒂增长",
+    "domains": [
+      "gamedesign-150"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "logistic-growth"
+  },
+  {
+    "en": "S-Curve",
+    "zh": "S 形曲线",
+    "domains": [
+      "gamedesign-150"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "s-curve"
+  },
+  {
+    "en": "J-Curve",
+    "zh": "J 形曲线",
+    "domains": [
+      "gamedesign-150"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "j-curve"
+  },
+  {
+    "en": "Bell Curve",
+    "zh": "钟形曲线",
+    "domains": [
+      "gamedesign-150"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "bell-curve"
+  },
+  {
+    "en": "Saturation Curve",
+    "zh": "饱和曲线",
+    "domains": [
+      "gamedesign-150"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "saturation-curve"
+  },
+  {
+    "en": "U-Shaped Curve",
+    "zh": "U 形曲线",
+    "domains": [
+      "gamedesign-150"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "u-shaped-curve"
+  },
+  {
+    "en": "Asymptote",
+    "zh": "渐近线",
+    "domains": [
+      "gamedesign-150"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "asymptote"
+  },
+  {
+    "en": "Inflection Point",
+    "zh": "拐点",
+    "domains": [
+      "gamedesign-150"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "inflection-point"
+  },
+  {
+    "en": "Slope",
+    "zh": "斜率",
+    "domains": [
+      "gamedesign-150"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "slope"
+  },
+  {
+    "en": "Curvature",
+    "zh": "曲率",
+    "domains": [
+      "gamedesign-150",
+      "geometry"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "curvature"
+  },
+  {
+    "en": "Local Maximum",
+    "zh": "局部极大值",
+    "domains": [
+      "gamedesign-150"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "local-maximum"
+  },
+  {
+    "en": "Local Minimum",
+    "zh": "局部极小值",
+    "domains": [
+      "gamedesign-150"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "local-minimum"
+  },
+  {
+    "en": "Half-Life",
+    "zh": "半衰期",
+    "domains": [
+      "gamedesign-150"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "half-life"
+  },
+  {
+    "en": "Doubling Time",
+    "zh": "翻倍时间",
+    "domains": [
+      "gamedesign-150"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "doubling-time"
+  },
+  {
+    "en": "Diminishing Returns",
+    "zh": "收益递减",
+    "domains": [
+      "gamedesign-151"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "diminishing-returns"
+  },
+  {
+    "en": "Increasing Returns",
+    "zh": "收益递增",
+    "domains": [
+      "gamedesign-151"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "increasing-returns"
+  },
+  {
+    "en": "Constant Returns",
+    "zh": "收益不变",
+    "domains": [
+      "gamedesign-151"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "constant-returns"
+  },
+  {
+    "en": "Marginal Benefit",
+    "zh": "边际收益",
+    "domains": [
+      "gamedesign-151"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "marginal-benefit"
+  },
+  {
+    "en": "Marginal Utility",
+    "zh": "边际效用",
+    "domains": [
+      "gamedesign-151"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "marginal-utility"
+  },
+  {
+    "en": "Expected Utility",
+    "zh": "期望效用",
+    "domains": [
+      "gamedesign-151"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "expected-utility"
+  },
+  {
+    "en": "Risk–Reward Ratio",
+    "zh": "风险收益比",
+    "domains": [
+      "gamedesign-151"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "riskreward-ratio"
+  },
+  {
+    "en": "Return on Investment",
+    "zh": "投资回报率",
+    "domains": [
+      "gamedesign-151"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "ROI"
+    ],
+    "id": "return-on-investment"
+  },
+  {
+    "en": "Break-Even Point",
+    "zh": "盈亏平衡点",
+    "domains": [
+      "gamedesign-151"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "break-even-point"
+  },
+  {
+    "en": "Payback Period",
+    "zh": "回收期",
+    "domains": [
+      "gamedesign-151"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "payback-period"
+  },
+  {
+    "en": "Net Present Value",
+    "zh": "净现值",
+    "domains": [
+      "gamedesign-151"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "net-present-value"
+  },
+  {
+    "en": "Discount Rate",
+    "zh": "折现率",
+    "domains": [
+      "gamedesign-151"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "discount-rate"
+  },
+  {
+    "en": "Compound Interest",
+    "zh": "复利",
+    "domains": [
+      "gamedesign-151"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "compound-interest"
+  },
+  {
+    "en": "Simple Interest",
+    "zh": "单利",
+    "domains": [
+      "gamedesign-151"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "simple-interest"
+  },
+  {
+    "en": "Expected Return",
+    "zh": "预期收益",
+    "domains": [
+      "gamedesign-151"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "expected-return"
+  },
+  {
+    "en": "Risk Aversion",
+    "zh": "风险厌恶",
+    "domains": [
+      "gamedesign-151",
+      "decision-theory"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "risk-aversion"
+  },
+  {
+    "en": "Utility Function",
+    "zh": "效用函数",
+    "domains": [
+      "gamedesign-151",
+      "decision-theory"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "utility-function"
+  },
+  {
+    "en": "Discounted Cash Flow",
+    "zh": "折现现金流",
+    "domains": [
+      "gamedesign-151",
+      "asset-pricing"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "discounted-cash-flow"
+  },
+  {
+    "en": "Positive Feedback Loop",
+    "zh": "正反馈循环",
+    "domains": [
+      "gamedesign-152"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "positive-feedback-loop"
+  },
+  {
+    "en": "Negative Feedback Loop",
+    "zh": "负反馈循环",
+    "domains": [
+      "gamedesign-152"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "negative-feedback-loop"
+  },
+  {
+    "en": "Snowball Effect",
+    "zh": "滚雪球效应",
+    "domains": [
+      "gamedesign-152",
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "Snowball"
+    ],
+    "id": "snowball-effect"
+  },
+  {
+    "en": "Death Spiral",
+    "zh": "死亡螺旋",
+    "domains": [
+      "gamedesign-152"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "death-spiral"
+  },
+  {
+    "en": "Feedback Delay",
+    "zh": "反馈延迟",
+    "domains": [
+      "gamedesign-152"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "feedback-delay"
+  },
+  {
+    "en": "Loop Gain",
+    "zh": "环路增益",
+    "domains": [
+      "gamedesign-152"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "loop-gain"
+  },
+  {
+    "en": "Oscillation",
+    "zh": "振荡",
+    "domains": [
+      "gamedesign-152"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "oscillation"
+  },
+  {
+    "en": "Overshoot",
+    "zh": "超调",
+    "domains": [
+      "gamedesign-152"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "overshoot-3"
+  },
+  {
+    "en": "Hysteresis",
+    "zh": "滞回",
+    "domains": [
+      "gamedesign-152"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "hysteresis"
+  },
+  {
+    "en": "Self-Regulation",
+    "zh": "自我调节",
+    "domains": [
+      "gamedesign-152"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "self-regulation"
+  },
+  {
+    "en": "Vicious Cycle",
+    "zh": "恶性循环",
+    "domains": [
+      "gamedesign-152"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "vicious-cycle"
+  },
+  {
+    "en": "Virtuous Cycle",
+    "zh": "良性循环",
+    "domains": [
+      "gamedesign-152"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "virtuous-cycle"
+  },
+  {
+    "en": "Causal Loop Diagram",
+    "zh": "因果回路图",
+    "domains": [
+      "gamedesign-152",
+      "humanities-6",
+      "systems-science"
+    ],
+    "technologies": [],
+    "types": [
+      "concept",
+      "model"
+    ],
+    "id": "causal-loop-diagram"
+  },
+  {
+    "en": "Stock and Flow Diagram",
+    "zh": "存量流量图",
+    "domains": [
+      "gamedesign-152",
+      "humanities-6"
+    ],
+    "technologies": [],
+    "types": [
+      "concept",
+      "model"
+    ],
+    "id": "stock-and-flow-diagram"
+  },
+  {
+    "en": "Tipping Point",
+    "zh": "临界转折点",
+    "domains": [
+      "gamedesign-152",
+      "complex-systems"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tipping-point"
+  },
+  {
+    "en": "Balancing Mechanism",
+    "zh": "平衡机制",
+    "domains": [
+      "gamedesign-152"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "balancing-mechanism"
+  },
+  {
+    "en": "Cooperative Game",
+    "zh": "合作博弈",
+    "domains": [
+      "gamedesign-143",
+      "cooperative-games"
+    ],
+    "technologies": [],
+    "types": [
+      "model"
+    ],
+    "id": "cooperative-game"
+  },
+  {
+    "en": "Non-Cooperative Game",
+    "zh": "非合作博弈",
+    "domains": [
+      "gamedesign-143",
+      "noncooperative-games"
+    ],
+    "technologies": [],
+    "types": [
+      "model"
+    ],
+    "id": "non-cooperative-game"
+  },
+  {
+    "en": "Simultaneous Game",
+    "zh": "同时博弈",
+    "domains": [
+      "gamedesign-143"
+    ],
+    "technologies": [],
+    "types": [
+      "model"
+    ],
+    "id": "simultaneous-game"
+  },
+  {
+    "en": "Sequential Game",
+    "zh": "序贯博弈",
+    "domains": [
+      "gamedesign-143"
+    ],
+    "technologies": [],
+    "types": [
+      "model"
+    ],
+    "id": "sequential-game"
+  },
+  {
+    "en": "Repeated Game",
+    "zh": "重复博弈",
+    "domains": [
+      "gamedesign-143",
+      "repeated-games"
+    ],
+    "technologies": [],
+    "types": [
+      "model"
+    ],
+    "id": "repeated-game"
+  },
+  {
+    "en": "Bayesian Game",
+    "zh": "贝叶斯博弈",
+    "domains": [
+      "gamedesign-143",
+      "bayesian-games"
+    ],
+    "technologies": [],
+    "types": [
+      "model"
+    ],
+    "id": "bayesian-game"
+  },
+  {
+    "en": "Stochastic Game",
+    "zh": "随机博弈",
+    "domains": [
+      "gamedesign-143"
+    ],
+    "technologies": [],
+    "types": [
+      "model"
+    ],
+    "id": "stochastic-game"
+  },
+  {
+    "en": "Evolutionary Game",
+    "zh": "演化博弈",
+    "domains": [
+      "gamedesign-143"
+    ],
+    "technologies": [],
+    "types": [
+      "model"
+    ],
+    "id": "evolutionary-game"
+  },
+  {
+    "en": "Normal-Form Game",
+    "zh": "标准式博弈",
+    "domains": [
+      "gamedesign-143"
+    ],
+    "technologies": [],
+    "types": [
+      "model"
+    ],
+    "id": "normal-form-game"
+  },
+  {
+    "en": "Extensive-Form Game",
+    "zh": "扩展式博弈",
+    "domains": [
+      "gamedesign-143"
+    ],
+    "technologies": [],
+    "types": [
+      "model"
+    ],
+    "id": "extensive-form-game"
+  },
+  {
+    "en": "Constant-Sum Game",
+    "zh": "常和博弈",
+    "domains": [
+      "gamedesign-143",
+      "zero-sum-games"
+    ],
+    "technologies": [],
+    "types": [
+      "model"
+    ],
+    "id": "constant-sum-game"
+  },
+  {
+    "en": "General-Sum Game",
+    "zh": "一般和博弈",
+    "domains": [
+      "gamedesign-143"
+    ],
+    "technologies": [],
+    "types": [
+      "model"
+    ],
+    "id": "general-sum-game"
+  },
+  {
+    "en": "Symmetric Game",
+    "zh": "对称博弈",
+    "domains": [
+      "gamedesign-143"
+    ],
+    "technologies": [],
+    "types": [
+      "model"
+    ],
+    "id": "symmetric-game"
+  },
+  {
+    "en": "Asymmetric Game",
+    "zh": "非对称博弈",
+    "domains": [
+      "gamedesign-143"
+    ],
+    "technologies": [],
+    "types": [
+      "model"
+    ],
+    "id": "asymmetric-game"
+  },
+  {
+    "en": "Signaling Game",
+    "zh": "信号博弈",
+    "domains": [
+      "gamedesign-143",
+      "bayesian-games"
+    ],
+    "technologies": [],
+    "types": [
+      "model"
+    ],
+    "id": "signaling-game"
+  },
+  {
+    "en": "Coordination Game",
+    "zh": "协调博弈",
+    "domains": [
+      "gamedesign-143",
+      "classic-game-models"
+    ],
+    "technologies": [],
+    "types": [
+      "model"
+    ],
+    "id": "coordination-game"
+  },
+  {
+    "en": "Anti-Coordination Game",
+    "zh": "反协调博弈",
+    "domains": [
+      "gamedesign-143"
+    ],
+    "technologies": [],
+    "types": [
+      "model"
+    ],
+    "id": "anti-coordination-game"
+  },
+  {
+    "en": "Congestion Game",
+    "zh": "拥堵博弈",
+    "domains": [
+      "gamedesign-143"
+    ],
+    "technologies": [],
+    "types": [
+      "model"
+    ],
+    "id": "congestion-game"
+  },
+  {
+    "en": "Potential Game",
+    "zh": "势博弈",
+    "domains": [
+      "gamedesign-143"
+    ],
+    "technologies": [],
+    "types": [
+      "model"
+    ],
+    "id": "potential-game"
+  },
+  {
+    "en": "Public Goods Game",
+    "zh": "公共品博弈",
+    "domains": [
+      "gamedesign-143",
+      "classic-game-models"
+    ],
+    "technologies": [],
+    "types": [
+      "model"
+    ],
+    "id": "public-goods-game"
+  },
+  {
+    "en": "Dictator Game",
+    "zh": "独裁者博弈",
+    "domains": [
+      "gamedesign-143",
+      "classic-game-models"
+    ],
+    "technologies": [],
+    "types": [
+      "model"
+    ],
+    "id": "dictator-game"
+  },
+  {
+    "en": "Ultimatum Game",
+    "zh": "最后通牒博弈",
+    "domains": [
+      "gamedesign-143",
+      "classic-game-models"
+    ],
+    "technologies": [],
+    "types": [
+      "model"
+    ],
+    "id": "ultimatum-game"
+  },
+  {
+    "en": "Trust Game",
+    "zh": "信任博弈",
+    "domains": [
+      "gamedesign-143",
+      "classic-game-models"
+    ],
+    "technologies": [],
+    "types": [
+      "model"
+    ],
+    "id": "trust-game"
+  },
+  {
+    "en": "Prisoner's Dilemma",
+    "zh": "囚徒困境",
+    "domains": [
+      "gamedesign-143",
+      "classic-game-models"
+    ],
+    "technologies": [],
+    "types": [
+      "model"
+    ],
+    "id": "prisoner-s-dilemma"
+  },
+  {
+    "en": "Stag Hunt",
+    "zh": "猎鹿博弈",
+    "domains": [
+      "gamedesign-143",
+      "classic-game-models"
+    ],
+    "technologies": [],
+    "types": [
+      "model"
+    ],
+    "id": "stag-hunt"
+  },
+  {
+    "en": "Chicken Game",
+    "zh": "胆小鬼博弈",
+    "domains": [
+      "gamedesign-143",
+      "classic-game-models"
+    ],
+    "technologies": [],
+    "types": [
+      "model"
+    ],
+    "id": "chicken-game"
+  }
+]

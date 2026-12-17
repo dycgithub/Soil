@@ -1,0 +1,1278 @@
+[
+  {
+    "en": "Vector Projection",
+    "zh": "向量投影",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "vector-projection"
+  },
+  {
+    "en": "Vector Rejection",
+    "zh": "向量垂直分量",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "vector-rejection"
+  },
+  {
+    "en": "Scalar Triple Product",
+    "zh": "标量三重积",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "scalar-triple-product"
+  },
+  {
+    "en": "Vector Triple Product",
+    "zh": "向量三重积",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "vector-triple-product"
+  },
+  {
+    "en": "Linear Combination",
+    "zh": "线性组合",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "linear-combination"
+  },
+  {
+    "en": "Linear Independence",
+    "zh": "线性无关",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28",
+      "vector-spaces"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "linear-independence"
+  },
+  {
+    "en": "Change of Basis",
+    "zh": "基变换",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "change-of-basis"
+  },
+  {
+    "en": "Rotation Matrix",
+    "zh": "旋转矩阵",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28",
+      "rigid-body-mechanics"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "rotation-matrix"
+  },
+  {
+    "en": "Translation Matrix",
+    "zh": "平移矩阵",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "translation-matrix"
+  },
+  {
+    "en": "Scale Matrix",
+    "zh": "缩放矩阵",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "scale-matrix"
+  },
+  {
+    "en": "Shear Matrix",
+    "zh": "切变矩阵",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "shear-matrix"
+  },
+  {
+    "en": "Identity Matrix",
+    "zh": "单位矩阵",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28",
+      "matrix-operations"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "identity-matrix"
+  },
+  {
+    "en": "Diagonal Matrix",
+    "zh": "对角矩阵",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28",
+      "matrix-operations"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "diagonal-matrix"
+  },
+  {
+    "en": "Orthogonal Matrix",
+    "zh": "正交矩阵",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "orthogonal-matrix"
+  },
+  {
+    "en": "Symmetric Matrix",
+    "zh": "对称矩阵",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28",
+      "matrix-operations"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "symmetric-matrix"
+  },
+  {
+    "en": "Singular Matrix",
+    "zh": "奇异矩阵",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "singular-matrix"
+  },
+  {
+    "en": "Normal Matrix",
+    "zh": "法线矩阵",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "normal-matrix"
+  },
+  {
+    "en": "Inverse Transpose Matrix",
+    "zh": "逆转置矩阵",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "inverse-transpose-matrix"
+  },
+  {
+    "en": "Model Matrix",
+    "zh": "模型矩阵",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "model-matrix"
+  },
+  {
+    "en": "View Matrix",
+    "zh": "观察矩阵",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "view-matrix"
+  },
+  {
+    "en": "Projection Matrix",
+    "zh": "投影矩阵",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28",
+      "graphics-34"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "projection-matrix"
+  },
+  {
+    "en": "Model-View-Projection Matrix",
+    "zh": "模型观察投影矩阵",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "MVP Matrix"
+    ],
+    "id": "model-view-projection-matrix"
+  },
+  {
+    "en": "Tangent Basis Matrix",
+    "zh": "切线基矩阵",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "TBN Matrix"
+    ],
+    "id": "tangent-basis-matrix"
+  },
+  {
+    "en": "Jacobian Matrix",
+    "zh": "雅可比矩阵",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "jacobian-matrix"
+  },
+  {
+    "en": "Hessian Matrix",
+    "zh": "海森矩阵",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28",
+      "calculus"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "hessian-matrix"
+  },
+  {
+    "en": "Eigenvalue",
+    "zh": "特征值",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28",
+      "vector-spaces"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "eigenvalue"
+  },
+  {
+    "en": "Eigenvector",
+    "zh": "特征向量",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28",
+      "vector-spaces"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "eigenvector"
+  },
+  {
+    "en": "Singular Value Decomposition",
+    "zh": "奇异值分解",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28",
+      "matrix-decompositions"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "SVD"
+    ],
+    "id": "singular-value-decomposition"
+  },
+  {
+    "en": "Euler Angles",
+    "zh": "欧拉角",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28",
+      "rigid-body-mechanics"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "euler-angles"
+  },
+  {
+    "en": "Axis-Angle Representation",
+    "zh": "轴角表示",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "axis-angle-representation"
+  },
+  {
+    "en": "Quaternion",
+    "zh": "四元数",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28",
+      "graphics-30"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "quaternion"
+  },
+  {
+    "en": "Unit Quaternion",
+    "zh": "单位四元数",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "unit-quaternion"
+  },
+  {
+    "en": "Quaternion Conjugate",
+    "zh": "四元数共轭",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "quaternion-conjugate"
+  },
+  {
+    "en": "Dual Quaternion",
+    "zh": "对偶四元数",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "dual-quaternion"
+  },
+  {
+    "en": "Hamilton Product",
+    "zh": "哈密顿积",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "hamilton-product"
+  },
+  {
+    "en": "Complex Number",
+    "zh": "复数",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "complex-number"
+  },
+  {
+    "en": "Phase Angle",
+    "zh": "相位角",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "phase-angle"
+  },
+  {
+    "en": "Cartesian Coordinates",
+    "zh": "笛卡尔坐标",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cartesian-coordinates"
+  },
+  {
+    "en": "Cylindrical Coordinates",
+    "zh": "柱坐标",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cylindrical-coordinates"
+  },
+  {
+    "en": "Spherical Coordinates",
+    "zh": "球坐标",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "spherical-coordinates"
+  },
+  {
+    "en": "Great Circle",
+    "zh": "大圆",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "great-circle"
+  },
+  {
+    "en": "Zenith Angle",
+    "zh": "天顶角",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "zenith-angle"
+  },
+  {
+    "en": "Solid Angle",
+    "zh": "立体角",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "solid-angle"
+  },
+  {
+    "en": "Steradian",
+    "zh": "球面度",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "steradian"
+  },
+  {
+    "en": "Signed Angle",
+    "zh": "有符号夹角",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "signed-angle"
+  },
+  {
+    "en": "Direction Cosine",
+    "zh": "方向余弦",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "direction-cosine"
+  },
+  {
+    "en": "Partial Derivative",
+    "zh": "偏导数",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28",
+      "calculus"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "partial-derivative"
+  },
+  {
+    "en": "Directional Derivative",
+    "zh": "方向导数",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "directional-derivative"
+  },
+  {
+    "en": "Gradient",
+    "zh": "梯度",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28",
+      "calculus"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gradient"
+  },
+  {
+    "en": "Divergence",
+    "zh": "散度",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28",
+      "calculus"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "divergence"
+  },
+  {
+    "en": "Curl",
+    "zh": "旋度",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28",
+      "calculus"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "curl"
+  },
+  {
+    "en": "Laplacian",
+    "zh": "拉普拉斯算子",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "laplacian"
+  },
+  {
+    "en": "Chain Rule",
+    "zh": "链式法则",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28",
+      "calculus"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "chain-rule"
+  },
+  {
+    "en": "Central Difference",
+    "zh": "中心差分",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "central-difference"
+  },
+  {
+    "en": "Forward Difference",
+    "zh": "前向差分",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "forward-difference"
+  },
+  {
+    "en": "Backward Difference",
+    "zh": "后向差分",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "backward-difference"
+  },
+  {
+    "en": "Taylor Series",
+    "zh": "泰勒级数",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28",
+      "calculus"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "taylor-series"
+  },
+  {
+    "en": "Fourier Series",
+    "zh": "傅里叶级数",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28",
+      "fourier-analysis"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "fourier-series"
+  },
+  {
+    "en": "Condition Number",
+    "zh": "条件数",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28",
+      "numerical-analysis"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "condition-number"
+  },
+  {
+    "en": "Floating-Point Precision",
+    "zh": "浮点精度",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "floating-point-precision"
+  },
+  {
+    "en": "Machine Epsilon",
+    "zh": "机器精度",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "machine-epsilon"
+  },
+  {
+    "en": "Catastrophic Cancellation",
+    "zh": "灾难性相消",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "catastrophic-cancellation"
+  },
+  {
+    "en": "Denormalized Number",
+    "zh": "非规格化数",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "denormalized-number"
+  },
+  {
+    "en": "Arithmetic Overflow",
+    "zh": "算术溢出",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "arithmetic-overflow"
+  },
+  {
+    "en": "Underflow",
+    "zh": "下溢",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "underflow"
+  },
+  {
+    "en": "Quantization Error",
+    "zh": "量化误差",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "quantization-error"
+  },
+  {
+    "en": "Rounding Error",
+    "zh": "舍入误差",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28",
+      "numerical-analysis"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "rounding-error"
+  },
+  {
+    "en": "Gram-Schmidt Orthogonalization",
+    "zh": "格拉姆–施密特正交化",
+    "domains": [
+      "graphics-shader-mathematics",
+      "cs-2",
+      "graphics-28",
+      "cs-16"
+    ],
+    "technologies": [
+      "shader",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "gram-schmidt-orthogonalization"
+  },
+  {
+    "en": "Rodrigues' Rotation Formula",
+    "zh": "罗德里格斯旋转公式",
+    "domains": [
+      "graphics-shader-mathematics",
+      "cs-2",
+      "graphics-28",
+      "cs-16"
+    ],
+    "technologies": [
+      "shader",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "rodrigues-rotation-formula"
+  },
+  {
+    "en": "Newton-Raphson Method",
+    "zh": "牛顿迭代法",
+    "domains": [
+      "graphics-shader-mathematics",
+      "cs-2",
+      "graphics-28",
+      "cs-16"
+    ],
+    "technologies": [
+      "shader",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "newton-raphson-method"
+  },
+  {
+    "en": "Bisection Method",
+    "zh": "二分求根法",
+    "domains": [
+      "graphics-shader-mathematics",
+      "cs-2",
+      "graphics-28",
+      "cs-16",
+      "numerical-analysis"
+    ],
+    "technologies": [
+      "shader",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "bisection-method"
+  },
+  {
+    "en": "Secant Method",
+    "zh": "割线法",
+    "domains": [
+      "graphics-shader-mathematics",
+      "cs-2",
+      "graphics-28",
+      "cs-16",
+      "numerical-analysis"
+    ],
+    "technologies": [
+      "shader",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "secant-method"
+  },
+  {
+    "en": "Horner's Method",
+    "zh": "霍纳求值法",
+    "domains": [
+      "graphics-shader-mathematics",
+      "cs-2",
+      "graphics-28",
+      "cs-16"
+    ],
+    "technologies": [
+      "shader",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "horner-s-method"
+  },
+  {
+    "en": "Fast Inverse Square Root",
+    "zh": "快速平方根倒数算法",
+    "domains": [
+      "graphics-shader-mathematics",
+      "cs-2",
+      "graphics-28",
+      "cs-16"
+    ],
+    "technologies": [
+      "shader",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "fast-inverse-square-root"
+  },
+  {
+    "en": "Squad",
+    "zh": "球面四边形插值",
+    "domains": [
+      "graphics-shader-mathematics",
+      "cs-2",
+      "graphics-28",
+      "cs-16"
+    ],
+    "technologies": [
+      "shader",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "squad"
+  },
+  {
+    "en": "Gaussian Elimination",
+    "zh": "高斯消元法",
+    "domains": [
+      "graphics-shader-mathematics",
+      "cs-2",
+      "graphics-28",
+      "cs-16",
+      "matrix-operations"
+    ],
+    "technologies": [
+      "shader",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "gaussian-elimination"
+  },
+  {
+    "en": "Cholesky Decomposition",
+    "zh": "乔莱斯基分解",
+    "domains": [
+      "graphics-shader-mathematics",
+      "cs-2",
+      "graphics-28",
+      "cs-16",
+      "matrix-decompositions"
+    ],
+    "technologies": [
+      "shader",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "cholesky-decomposition"
+  },
+  {
+    "en": "QR Decomposition",
+    "zh": "QR分解",
+    "domains": [
+      "graphics-shader-mathematics",
+      "cs-2",
+      "graphics-28",
+      "cs-16",
+      "matrix-decompositions"
+    ],
+    "technologies": [
+      "shader",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "qr-decomposition"
+  },
+  {
+    "en": "Polar Decomposition",
+    "zh": "极分解",
+    "domains": [
+      "graphics-shader-mathematics",
+      "cs-2",
+      "graphics-28",
+      "cs-16",
+      "matrix-decompositions"
+    ],
+    "technologies": [
+      "shader",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "polar-decomposition"
+  },
+  {
+    "en": "Euclidean Algorithm",
+    "zh": "辗转相除法",
+    "domains": [
+      "graphics-shader-mathematics",
+      "cs-2",
+      "graphics-28",
+      "cs-16",
+      "number-theory"
+    ],
+    "technologies": [
+      "shader",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "euclidean-algorithm"
+  }
+]

@@ -1,0 +1,963 @@
+[
+  {
+    "en": "Braking Point",
+    "zh": "制动点",
+    "domains": [
+      "gamedesign-105"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "braking-point"
+  },
+  {
+    "en": "Turn-In Point",
+    "zh": "入弯点",
+    "domains": [
+      "gamedesign-105"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "turn-in-point"
+  },
+  {
+    "en": "Runoff Area",
+    "zh": "缓冲赛道区",
+    "domains": [
+      "gamedesign-105"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "runoff-area"
+  },
+  {
+    "en": "Pit Lane",
+    "zh": "维修区通道",
+    "domains": [
+      "gamedesign-105"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "pit-lane"
+  },
+  {
+    "en": "Starting Grid",
+    "zh": "发车区",
+    "domains": [
+      "gamedesign-105"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "starting-grid"
+  },
+  {
+    "en": "Finish Line",
+    "zh": "终点线",
+    "domains": [
+      "gamedesign-105"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "finish-line"
+  },
+  {
+    "en": "Trailhead",
+    "zh": "步道起点",
+    "domains": [
+      "gamedesign-105"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "trailhead"
+  },
+  {
+    "en": "Boardwalk",
+    "zh": "木栈道",
+    "domains": [
+      "gamedesign-105"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "boardwalk"
+  },
+  {
+    "en": "Causeway",
+    "zh": "堤道",
+    "domains": [
+      "gamedesign-105"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "causeway"
+  },
+  {
+    "en": "Footbridge",
+    "zh": "人行桥",
+    "domains": [
+      "gamedesign-105"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "footbridge"
+  },
+  {
+    "en": "Rope Bridge",
+    "zh": "绳桥",
+    "domains": [
+      "gamedesign-105"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "rope-bridge"
+  },
+  {
+    "en": "Drawbridge",
+    "zh": "吊桥",
+    "domains": [
+      "gamedesign-105"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "drawbridge"
+  },
+  {
+    "en": "Cliffside Path",
+    "zh": "悬崖小径",
+    "domains": [
+      "gamedesign-105"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cliffside-path"
+  },
+  {
+    "en": "Mountain Pass",
+    "zh": "山口",
+    "domains": [
+      "gamedesign-105"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "mountain-pass"
+  },
+  {
+    "en": "Ford",
+    "zh": "浅滩渡口",
+    "domains": [
+      "gamedesign-105"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ford"
+  },
+  {
+    "en": "Tunnel",
+    "zh": "隧道",
+    "domains": [
+      "gamedesign-105"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tunnel"
+  },
+  {
+    "en": "Maintenance Tunnel",
+    "zh": "检修通道",
+    "domains": [
+      "gamedesign-105"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "maintenance-tunnel"
+  },
+  {
+    "en": "Side Passage",
+    "zh": "侧通道",
+    "domains": [
+      "gamedesign-105"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "side-passage"
+  },
+  {
+    "en": "Service Corridor",
+    "zh": "后勤走廊",
+    "domains": [
+      "gamedesign-105"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "service-corridor"
+  },
+  {
+    "en": "Walkway",
+    "zh": "人行步道",
+    "domains": [
+      "gamedesign-105"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "walkway"
+  },
+  {
+    "en": "One-Way Street",
+    "zh": "单行道",
+    "domains": [
+      "gamedesign-105"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "one-way-street"
+  },
+  {
+    "en": "Ring Road",
+    "zh": "环路道路",
+    "domains": [
+      "gamedesign-105"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ring-road"
+  },
+  {
+    "en": "Cul-de-Sac",
+    "zh": "尽端路",
+    "domains": [
+      "gamedesign-105"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cul-de-sac"
+  },
+  {
+    "en": "Bypass",
+    "zh": "绕行通道",
+    "domains": [
+      "gamedesign-105"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bypass"
+  },
+  {
+    "en": "Destructible Wall",
+    "zh": "可破坏墙壁",
+    "domains": [
+      "gamedesign-105",
+      "gamedesign-96"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "destructible-wall"
+  },
+  {
+    "en": "Invisible Wall",
+    "zh": "空气墙",
+    "domains": [
+      "gamedesign-105"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "invisible-wall"
+  },
+  {
+    "en": "Traversal Cost",
+    "zh": "通行代价",
+    "domains": [
+      "gamedesign-105"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "traversal-cost"
+  },
+  {
+    "en": "Terrain Cost",
+    "zh": "地形代价",
+    "domains": [
+      "gamedesign-105"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "terrain-cost"
+  },
+  {
+    "en": "Environmental Signage",
+    "zh": "环境标识系统",
+    "domains": [
+      "gamedesign-114"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "environmental-signage"
+  },
+  {
+    "en": "Wayfinding Sign",
+    "zh": "导向标牌",
+    "domains": [
+      "gamedesign-114"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "wayfinding-sign"
+  },
+  {
+    "en": "Sightline Framing",
+    "zh": "视线框定",
+    "domains": [
+      "gamedesign-114"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "sightline-framing"
+  },
+  {
+    "en": "Landmark Navigation",
+    "zh": "地标导航",
+    "domains": [
+      "gamedesign-114"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "landmark-navigation"
+  },
+  {
+    "en": "Route Knowledge",
+    "zh": "路线知识",
+    "domains": [
+      "gamedesign-114"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "route-knowledge"
+  },
+  {
+    "en": "Survey Knowledge",
+    "zh": "全局空间知识",
+    "domains": [
+      "gamedesign-114"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "survey-knowledge"
+  },
+  {
+    "en": "Cognitive Map",
+    "zh": "认知地图",
+    "domains": [
+      "gamedesign-114"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "cognitive-map"
+  },
+  {
+    "en": "Path Integration",
+    "zh": "路径整合",
+    "domains": [
+      "gamedesign-114"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "path-integration"
+  },
+  {
+    "en": "Spatial Memory",
+    "zh": "空间记忆",
+    "domains": [
+      "gamedesign-114"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "spatial-memory"
+  },
+  {
+    "en": "Egocentric Reference Frame",
+    "zh": "自我中心参照系",
+    "domains": [
+      "gamedesign-114"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "egocentric-reference-frame"
+  },
+  {
+    "en": "Allocentric Reference Frame",
+    "zh": "环境中心参照系",
+    "domains": [
+      "gamedesign-114"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "allocentric-reference-frame"
+  },
+  {
+    "en": "Map Alignment",
+    "zh": "地图朝向对齐",
+    "domains": [
+      "gamedesign-114"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "map-alignment"
+  },
+  {
+    "en": "Directional Lighting",
+    "zh": "定向照明",
+    "domains": [
+      "gamedesign-114"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "directional-lighting"
+  },
+  {
+    "en": "Audio Beacon",
+    "zh": "声音信标",
+    "domains": [
+      "gamedesign-114"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "audio-beacon"
+  },
+  {
+    "en": "Footprint Trail",
+    "zh": "足迹线索",
+    "domains": [
+      "gamedesign-114"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "footprint-trail"
+  },
+  {
+    "en": "Painted Arrow",
+    "zh": "涂绘箭头",
+    "domains": [
+      "gamedesign-114"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "painted-arrow"
+  },
+  {
+    "en": "Trail Blaze",
+    "zh": "树干路标",
+    "domains": [
+      "gamedesign-114"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "trail-blaze"
+  },
+  {
+    "en": "Signposting",
+    "zh": "路标引导",
+    "domains": [
+      "gamedesign-114"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "signposting"
+  },
+  {
+    "en": "Watchtower",
+    "zh": "瞭望塔",
+    "domains": [
+      "gamedesign-115"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "watchtower"
+  },
+  {
+    "en": "Lighthouse",
+    "zh": "灯塔",
+    "domains": [
+      "gamedesign-115"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "lighthouse"
+  },
+  {
+    "en": "Radio Tower",
+    "zh": "无线电塔",
+    "domains": [
+      "gamedesign-115"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "radio-tower"
+  },
+  {
+    "en": "Water Tower",
+    "zh": "水塔",
+    "domains": [
+      "gamedesign-115"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "water-tower"
+  },
+  {
+    "en": "Clock Tower",
+    "zh": "钟楼",
+    "domains": [
+      "gamedesign-115"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "clock-tower"
+  },
+  {
+    "en": "Belfry",
+    "zh": "钟架楼",
+    "domains": [
+      "gamedesign-115"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "belfry"
+  },
+  {
+    "en": "Steeple",
+    "zh": "教堂尖塔",
+    "domains": [
+      "gamedesign-115"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "steeple"
+  },
+  {
+    "en": "Obelisk",
+    "zh": "方尖碑",
+    "domains": [
+      "gamedesign-115"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "obelisk"
+  },
+  {
+    "en": "Monolith",
+    "zh": "独石碑",
+    "domains": [
+      "gamedesign-115"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "monolith"
+  },
+  {
+    "en": "Memorial",
+    "zh": "纪念碑",
+    "domains": [
+      "gamedesign-115"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "memorial"
+  },
+  {
+    "en": "Triumphal Arch",
+    "zh": "凯旋门",
+    "domains": [
+      "gamedesign-115"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "triumphal-arch"
+  },
+  {
+    "en": "City Gate",
+    "zh": "城门",
+    "domains": [
+      "gamedesign-115"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "city-gate"
+  },
+  {
+    "en": "Gatehouse",
+    "zh": "门楼",
+    "domains": [
+      "gamedesign-115"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "gatehouse"
+  },
+  {
+    "en": "Rotunda",
+    "zh": "圆形大厅",
+    "domains": [
+      "gamedesign-115"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "rotunda"
+  },
+  {
+    "en": "Amphitheatre",
+    "zh": "露天圆形剧场",
+    "domains": [
+      "gamedesign-115"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "amphitheatre"
+  },
+  {
+    "en": "Aqueduct",
+    "zh": "高架引水渠",
+    "domains": [
+      "gamedesign-115"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "aqueduct"
+  },
+  {
+    "en": "Viaduct",
+    "zh": "高架桥",
+    "domains": [
+      "gamedesign-115"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "viaduct"
+  },
+  {
+    "en": "Suspension Bridge",
+    "zh": "悬索桥",
+    "domains": [
+      "gamedesign-115"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "suspension-bridge"
+  },
+  {
+    "en": "Watermill",
+    "zh": "水磨坊",
+    "domains": [
+      "gamedesign-115"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "watermill"
+  },
+  {
+    "en": "Smoke Signal",
+    "zh": "烽烟信号",
+    "domains": [
+      "gamedesign-115"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "smoke-signal"
+  },
+  {
+    "en": "Cairn",
+    "zh": "石堆路标",
+    "domains": [
+      "gamedesign-115"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "cairn"
+  },
+  {
+    "en": "Milepost",
+    "zh": "里程碑路标",
+    "domains": [
+      "gamedesign-115"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "milepost"
+  },
+  {
+    "en": "Standing Stone",
+    "zh": "立石",
+    "domains": [
+      "gamedesign-115"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "standing-stone"
+  },
+  {
+    "en": "Stone Circle",
+    "zh": "环状列石",
+    "domains": [
+      "gamedesign-115"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "stone-circle"
+  },
+  {
+    "en": "Map Projection",
+    "zh": "地图投影",
+    "domains": [
+      "gamedesign-106"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "map-projection"
+  },
+  {
+    "en": "Contour Line",
+    "zh": "等高线",
+    "domains": [
+      "gamedesign-106"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "contour-line"
+  },
+  {
+    "en": "Contour Interval",
+    "zh": "等高距",
+    "domains": [
+      "gamedesign-106"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "contour-interval"
+  },
+  {
+    "en": "Spot Height",
+    "zh": "高程点",
+    "domains": [
+      "gamedesign-106"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "spot-height"
+  },
+  {
+    "en": "Relief Shading",
+    "zh": "地形晕渲",
+    "domains": [
+      "gamedesign-106"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "relief-shading"
+  },
+  {
+    "en": "Hypsometric Tinting",
+    "zh": "分层设色",
+    "domains": [
+      "gamedesign-106"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "hypsometric-tinting"
+  },
+  {
+    "en": "Compass Rose",
+    "zh": "罗盘方位图",
+    "domains": [
+      "gamedesign-106"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "compass-rose"
+  },
+  {
+    "en": "North Arrow",
+    "zh": "指北针",
+    "domains": [
+      "gamedesign-106"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "north-arrow"
+  },
+  {
+    "en": "Coordinate Grid",
+    "zh": "坐标网格",
+    "domains": [
+      "gamedesign-106"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "coordinate-grid"
+  },
+  {
+    "en": "Cardinal Direction",
+    "zh": "基本方位",
+    "domains": [
+      "gamedesign-106"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cardinal-direction"
+  }
+]

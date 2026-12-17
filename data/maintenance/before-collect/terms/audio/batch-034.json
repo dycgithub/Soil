@@ -1,0 +1,962 @@
+[
+  {
+    "en": "AB Pair",
+    "zh": "AB制式",
+    "domains": [
+      "audio-36"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ab-pair"
+  },
+  {
+    "en": "Decca Tree",
+    "zh": "德卡树",
+    "domains": [
+      "audio-36"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "decca-tree"
+  },
+  {
+    "en": "Microphone Polar Pattern",
+    "zh": "麦克风指向性",
+    "domains": [
+      "audio-36"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "microphone-polar-pattern"
+  },
+  {
+    "en": "Cardioid",
+    "zh": "心形指向性",
+    "domains": [
+      "audio-36"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cardioid"
+  },
+  {
+    "en": "Supercardioid",
+    "zh": "超心形指向性",
+    "domains": [
+      "audio-36"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "supercardioid"
+  },
+  {
+    "en": "Omnidirectional",
+    "zh": "全指向性",
+    "domains": [
+      "audio-36"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "omnidirectional"
+  },
+  {
+    "en": "Bidirectional",
+    "zh": "双指向性",
+    "domains": [
+      "audio-36"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bidirectional"
+  },
+  {
+    "en": "Figure-Eight Pattern",
+    "zh": "8字指向性",
+    "domains": [
+      "audio-36"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "figure-eight-pattern"
+  },
+  {
+    "en": "Proximity Effect",
+    "zh": "近讲效应",
+    "domains": [
+      "audio-36"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "proximity-effect"
+  },
+  {
+    "en": "Off-Axis Response",
+    "zh": "离轴响应",
+    "domains": [
+      "audio-36"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "off-axis-response"
+  },
+  {
+    "en": "Microphone Sensitivity",
+    "zh": "麦克风灵敏度",
+    "domains": [
+      "audio-36"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "microphone-sensitivity"
+  },
+  {
+    "en": "Self-Noise",
+    "zh": "自噪声",
+    "domains": [
+      "audio-36"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "self-noise"
+  },
+  {
+    "en": "Equivalent Input Noise",
+    "zh": "等效输入噪声",
+    "domains": [
+      "audio-36"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "equivalent-input-noise"
+  },
+  {
+    "en": "Maximum SPL",
+    "zh": "最大声压级",
+    "domains": [
+      "audio-36"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "maximum-spl"
+  },
+  {
+    "en": "Microphone Impedance",
+    "zh": "麦克风阻抗",
+    "domains": [
+      "audio-36"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "microphone-impedance"
+  },
+  {
+    "en": "Microphone Preamplifier",
+    "zh": "麦克风前置放大器",
+    "domains": [
+      "audio-36"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "microphone-preamplifier"
+  },
+  {
+    "en": "Headphone Amplifier",
+    "zh": "耳机放大器",
+    "domains": [
+      "audio-36"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "headphone-amplifier"
+  },
+  {
+    "en": "Power Amplifier",
+    "zh": "功率放大器",
+    "domains": [
+      "audio-36"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "power-amplifier"
+  },
+  {
+    "en": "DI Box",
+    "zh": "DI盒",
+    "domains": [
+      "audio-36"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "di-box"
+  },
+  {
+    "en": "Active DI",
+    "zh": "有源DI盒",
+    "domains": [
+      "audio-36"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "active-di"
+  },
+  {
+    "en": "Passive DI",
+    "zh": "无源DI盒",
+    "domains": [
+      "audio-36"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "passive-di"
+  },
+  {
+    "en": "Reamp Box",
+    "zh": "重放大盒",
+    "domains": [
+      "audio-36"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "reamp-box"
+  },
+  {
+    "en": "Audio Interface",
+    "zh": "音频接口",
+    "domains": [
+      "audio-36"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "audio-interface"
+  },
+  {
+    "en": "AD Converter",
+    "zh": "模数转换器",
+    "domains": [
+      "audio-36"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ad-converter"
+  },
+  {
+    "en": "DA Converter",
+    "zh": "数模转换器",
+    "domains": [
+      "audio-36"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "da-converter"
+  },
+  {
+    "en": "Clock Generator",
+    "zh": "时钟发生器",
+    "domains": [
+      "audio-36"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "clock-generator"
+  },
+  {
+    "en": "Word Clock",
+    "zh": "字时钟",
+    "domains": [
+      "audio-36"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "word-clock"
+  },
+  {
+    "en": "Digital Audio Workstation",
+    "zh": "数字音频工作站",
+    "domains": [
+      "audio-36"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "digital-audio-workstation"
+  },
+  {
+    "en": "Control Surface",
+    "zh": "控制台",
+    "domains": [
+      "audio-36"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "control-surface"
+  },
+  {
+    "en": "Monitor Speaker",
+    "zh": "监听音箱",
+    "domains": [
+      "audio-36"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "monitor-speaker"
+  },
+  {
+    "en": "Nearfield Monitor",
+    "zh": "近场监听音箱",
+    "domains": [
+      "audio-36"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "nearfield-monitor"
+  },
+  {
+    "en": "Farfield Monitor",
+    "zh": "远场监听音箱",
+    "domains": [
+      "audio-36"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "farfield-monitor"
+  },
+  {
+    "en": "Subwoofer",
+    "zh": "低音炮",
+    "domains": [
+      "audio-36"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "subwoofer"
+  },
+  {
+    "en": "Studio Headphones",
+    "zh": "录音室耳机",
+    "domains": [
+      "audio-36"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "studio-headphones"
+  },
+  {
+    "en": "Open-Back Headphones",
+    "zh": "开放式耳机",
+    "domains": [
+      "audio-36"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "open-back-headphones"
+  },
+  {
+    "en": "Closed-Back Headphones",
+    "zh": "封闭式耳机",
+    "domains": [
+      "audio-36"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "closed-back-headphones"
+  },
+  {
+    "en": "In-Ear Monitor",
+    "zh": "入耳式监听",
+    "domains": [
+      "audio-36"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "in-ear-monitor"
+  },
+  {
+    "en": "Cue Mix",
+    "zh": "提示混音",
+    "domains": [
+      "audio-36"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cue-mix"
+  },
+  {
+    "en": "Talkback System",
+    "zh": "对讲系统",
+    "domains": [
+      "audio-36"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "talkback-system"
+  },
+  {
+    "en": "Patchbay",
+    "zh": "配线盘",
+    "domains": [
+      "audio-36"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "patchbay"
+  },
+  {
+    "en": "Patch Cable",
+    "zh": "跳线",
+    "domains": [
+      "audio-36"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "patch-cable"
+  },
+  {
+    "en": "XLR Cable",
+    "zh": "XLR线缆",
+    "domains": [
+      "audio-36"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "xlr-cable"
+  },
+  {
+    "en": "TRS Cable",
+    "zh": "TRS线缆",
+    "domains": [
+      "audio-36"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "trs-cable"
+  },
+  {
+    "en": "TS Cable",
+    "zh": "TS线缆",
+    "domains": [
+      "audio-36"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ts-cable"
+  },
+  {
+    "en": "RCA Cable",
+    "zh": "RCA线缆",
+    "domains": [
+      "audio-36"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "rca-cable"
+  },
+  {
+    "en": "MIDI Cable",
+    "zh": "MIDI线缆",
+    "domains": [
+      "audio-36"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "midi-cable"
+  },
+  {
+    "en": "MIDI Interface",
+    "zh": "MIDI接口",
+    "domains": [
+      "audio-36"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "midi-interface"
+  },
+  {
+    "en": "MIDI Controller",
+    "zh": "MIDI控制器",
+    "domains": [
+      "audio-36"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "midi-controller"
+  },
+  {
+    "en": "MIDI Keyboard",
+    "zh": "MIDI键盘",
+    "domains": [
+      "audio-36"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "midi-keyboard"
+  },
+  {
+    "en": "Drum Pad",
+    "zh": "鼓垫",
+    "domains": [
+      "audio-36"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "drum-pad"
+  },
+  {
+    "en": "Expression Pedal",
+    "zh": "表情踏板",
+    "domains": [
+      "audio-36"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "expression-pedal"
+  },
+  {
+    "en": "Sustain Pedal",
+    "zh": "延音踏板",
+    "domains": [
+      "audio-36"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sustain-pedal"
+  },
+  {
+    "en": "Volume Pedal",
+    "zh": "音量踏板",
+    "domains": [
+      "audio-36"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "volume-pedal"
+  },
+  {
+    "en": "Guitar Pickup",
+    "zh": "吉他拾音器",
+    "domains": [
+      "audio-36"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "guitar-pickup"
+  },
+  {
+    "en": "Single-Coil Pickup",
+    "zh": "单线圈拾音器",
+    "domains": [
+      "audio-36"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "single-coil-pickup"
+  },
+  {
+    "en": "Humbucker",
+    "zh": "双线圈拾音器",
+    "domains": [
+      "audio-36"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "humbucker"
+  },
+  {
+    "en": "Piezo Pickup",
+    "zh": "压电拾音器",
+    "domains": [
+      "audio-36"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "piezo-pickup"
+  },
+  {
+    "en": "Phono Cartridge",
+    "zh": "唱头",
+    "domains": [
+      "audio-36"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "phono-cartridge"
+  },
+  {
+    "en": "Turntable",
+    "zh": "唱盘",
+    "domains": [
+      "audio-36"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "turntable"
+  },
+  {
+    "en": "Direct Drive",
+    "zh": "直接驱动",
+    "domains": [
+      "audio-36"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "direct-drive"
+  },
+  {
+    "en": "Belt Drive",
+    "zh": "皮带驱动",
+    "domains": [
+      "audio-36"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "belt-drive"
+  },
+  {
+    "en": "Preamp",
+    "zh": "前置放大器",
+    "domains": [
+      "audio-36"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "preamp"
+  },
+  {
+    "en": "Compressor Rack",
+    "zh": "压缩器机架",
+    "domains": [
+      "audio-36"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "compressor-rack"
+  },
+  {
+    "en": "Outboard Gear",
+    "zh": "外置设备",
+    "domains": [
+      "audio-36"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "outboard-gear"
+  },
+  {
+    "en": "Rack Unit",
+    "zh": "机架单位",
+    "domains": [
+      "audio-36"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "rack-unit"
+  },
+  {
+    "en": "Signal Flow",
+    "zh": "信号流",
+    "domains": [
+      "audio-36"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "signal-flow"
+  },
+  {
+    "en": "Mix Bus",
+    "zh": "混音总线",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "mix-bus"
+  },
+  {
+    "en": "Master Bus",
+    "zh": "母线",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "master-bus"
+  },
+  {
+    "en": "Auxiliary Bus",
+    "zh": "辅助总线",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "auxiliary-bus"
+  },
+  {
+    "en": "Group Bus",
+    "zh": "分组总线",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "group-bus"
+  },
+  {
+    "en": "Parallel Bus",
+    "zh": "并行总线",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "parallel-bus"
+  },
+  {
+    "en": "Submix",
+    "zh": "子混音",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "submix"
+  },
+  {
+    "en": "Stem Bus",
+    "zh": "分轨总线",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "stem-bus"
+  },
+  {
+    "en": "Insert Effect",
+    "zh": "插入效果",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "insert-effect"
+  },
+  {
+    "en": "Send Effect",
+    "zh": "发送效果",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "send-effect"
+  },
+  {
+    "en": "Return Channel",
+    "zh": "返回通道",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "return-channel"
+  },
+  {
+    "en": "Dry Signal",
+    "zh": "干信号",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "dry-signal"
+  },
+  {
+    "en": "Wet Signal",
+    "zh": "湿信号",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "wet-signal"
+  },
+  {
+    "en": "Wet-Dry Mix",
+    "zh": "干湿比",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "wet-dry-mix"
+  },
+  {
+    "en": "Trim",
+    "zh": "增益微调",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "trim"
+  }
+]

@@ -1,0 +1,962 @@
+[
+  {
+    "en": "Map Streaming",
+    "zh": "地图流式加载",
+    "domains": [
+      "gamedesign-106"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "map-streaming"
+  },
+  {
+    "en": "Waystone",
+    "zh": "传送石",
+    "domains": [
+      "gamedesign-106"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "waystone"
+  },
+  {
+    "en": "Teleport Network",
+    "zh": "传送网络",
+    "domains": [
+      "gamedesign-106"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "teleport-network"
+  },
+  {
+    "en": "Travel Route",
+    "zh": "旅行路线",
+    "domains": [
+      "gamedesign-106"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "travel-route"
+  },
+  {
+    "en": "World Coordinates",
+    "zh": "世界坐标",
+    "domains": [
+      "gamedesign-106"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "world-coordinates"
+  },
+  {
+    "en": "Spawn Region",
+    "zh": "出生区域",
+    "domains": [
+      "gamedesign-106"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "spawn-region"
+  },
+  {
+    "en": "Safe Zone",
+    "zh": "安全区",
+    "domains": [
+      "gamedesign-106"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "safe-zone"
+  },
+  {
+    "en": "Contested Zone",
+    "zh": "争夺区",
+    "domains": [
+      "gamedesign-106"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "contested-zone"
+  },
+  {
+    "en": "No-build Zone",
+    "zh": "禁建区",
+    "domains": [
+      "gamedesign-106"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "no-build-zone"
+  },
+  {
+    "en": "Restricted Area",
+    "zh": "限制区域",
+    "domains": [
+      "gamedesign-106"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "restricted-area"
+  },
+  {
+    "en": "Landmark Marker",
+    "zh": "地标标记",
+    "domains": [
+      "gamedesign-106"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "landmark-marker"
+  },
+  {
+    "en": "Map Elevation",
+    "zh": "地图高程",
+    "domains": [
+      "gamedesign-106"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "map-elevation"
+  },
+  {
+    "en": "Rotation Route",
+    "zh": "轮换路线",
+    "domains": [
+      "gamedesign-106"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "rotation-route"
+  },
+  {
+    "en": "Lane Structure",
+    "zh": "分路结构",
+    "domains": [
+      "gamedesign-106"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "lane-structure"
+  },
+  {
+    "en": "Action Point System",
+    "zh": "行动点系统",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "action-point-system"
+  },
+  {
+    "en": "Aggro Management",
+    "zh": "仇恨管理",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "aggro-management"
+  },
+  {
+    "en": "Auction Mechanic",
+    "zh": "拍卖机制",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "auction-mechanic"
+  },
+  {
+    "en": "Bidding Mechanic",
+    "zh": "竞价机制",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "bidding-mechanic"
+  },
+  {
+    "en": "Bluffing Mechanic",
+    "zh": "诈唬机制",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "bluffing-mechanic"
+  },
+  {
+    "en": "Chaining Mechanic",
+    "zh": "连锁机制",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "chaining-mechanic"
+  },
+  {
+    "en": "Combo System",
+    "zh": "连击系统",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "combo-system"
+  },
+  {
+    "en": "Drafting Mechanic",
+    "zh": "轮抽机制",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "drafting-mechanic"
+  },
+  {
+    "en": "Legacy Mechanic",
+    "zh": "遗产机制",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "legacy-mechanic"
+  },
+  {
+    "en": "Majority Control",
+    "zh": "多数控制",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "majority-control"
+  },
+  {
+    "en": "Negotiation Mechanic",
+    "zh": "谈判机制",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "negotiation-mechanic"
+  },
+  {
+    "en": "Rondel Mechanic",
+    "zh": "转盘机制",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "rondel-mechanic"
+  },
+  {
+    "en": "Storytelling Mechanic",
+    "zh": "讲故事机制",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "storytelling-mechanic"
+  },
+  {
+    "en": "Worker Movement",
+    "zh": "工人移动",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "worker-movement"
+  },
+  {
+    "en": "Cooldown Management",
+    "zh": "冷却管理",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "cooldown-management"
+  },
+  {
+    "en": "Lock-on Targeting",
+    "zh": "锁定瞄准",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "lock-on-targeting"
+  },
+  {
+    "en": "Stamina Management",
+    "zh": "耐力管理",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "stamina-management"
+  },
+  {
+    "en": "Wave Spawning",
+    "zh": "波次生成",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "wave-spawning"
+  },
+  {
+    "en": "Cellular Automaton Generation",
+    "zh": "元胞自动机生成",
+    "domains": [
+      "gamedesign-121"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "cellular-automaton-generation"
+  },
+  {
+    "en": "Grammar-based Generation",
+    "zh": "文法式生成",
+    "domains": [
+      "gamedesign-121"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "grammar-based-generation"
+  },
+  {
+    "en": "Noise-based Generation",
+    "zh": "噪声式生成",
+    "domains": [
+      "gamedesign-121"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "noise-based-generation"
+  },
+  {
+    "en": "Room Graph Generation",
+    "zh": "房间图生成",
+    "domains": [
+      "gamedesign-121"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "room-graph-generation"
+  },
+  {
+    "en": "BSP Dungeon Generation",
+    "zh": "BSP地牢生成",
+    "domains": [
+      "gamedesign-121"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "bsp-dungeon-generation"
+  },
+  {
+    "en": "Drunkard Walk Generation",
+    "zh": "醉汉行走生成",
+    "domains": [
+      "gamedesign-121"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "drunkard-walk-generation"
+  },
+  {
+    "en": "Random Walk Generation",
+    "zh": "随机游走生成",
+    "domains": [
+      "gamedesign-121"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "random-walk-generation"
+  },
+  {
+    "en": "Perlin Noise Generation",
+    "zh": "柏林噪声生成",
+    "domains": [
+      "gamedesign-121"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "perlin-noise-generation"
+  },
+  {
+    "en": "Simplex Noise Generation",
+    "zh": "单纯形噪声生成",
+    "domains": [
+      "gamedesign-121"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "simplex-noise-generation"
+  },
+  {
+    "en": "Voronoi Diagram Generation",
+    "zh": "Voronoi图生成",
+    "domains": [
+      "gamedesign-121"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "voronoi-diagram-generation"
+  },
+  {
+    "en": "Delaunay Triangulation Generation",
+    "zh": "Delaunay三角剖分生成",
+    "domains": [
+      "gamedesign-121"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "delaunay-triangulation-generation"
+  },
+  {
+    "en": "L-system Generation",
+    "zh": "L系统生成",
+    "domains": [
+      "gamedesign-121"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "l-system-generation"
+  },
+  {
+    "en": "Fractal Terrain Generation",
+    "zh": "分形地形生成",
+    "domains": [
+      "gamedesign-121"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "fractal-terrain-generation"
+  },
+  {
+    "en": "Erosion Simulation Generation",
+    "zh": "侵蚀模拟生成",
+    "domains": [
+      "gamedesign-121"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "erosion-simulation-generation"
+  },
+  {
+    "en": "Grammar Dungeon Generation",
+    "zh": "文法地牢生成",
+    "domains": [
+      "gamedesign-121"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "grammar-dungeon-generation"
+  },
+  {
+    "en": "Mission Graph Generation",
+    "zh": "任务图生成",
+    "domains": [
+      "gamedesign-121"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "mission-graph-generation"
+  },
+  {
+    "en": "Encounter Generator",
+    "zh": "遭遇生成器",
+    "domains": [
+      "gamedesign-121"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "encounter-generator"
+  },
+  {
+    "en": "Quest Generator",
+    "zh": "任务生成器",
+    "domains": [
+      "gamedesign-121"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "quest-generator"
+  },
+  {
+    "en": "Loot Table Generation",
+    "zh": "战利品表生成",
+    "domains": [
+      "gamedesign-121"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "loot-table-generation"
+  },
+  {
+    "en": "Procedural Dialogue Generation",
+    "zh": "程序化对话生成",
+    "domains": [
+      "gamedesign-121"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "procedural-dialogue-generation"
+  },
+  {
+    "en": "Procedural Animation Generation",
+    "zh": "程序化动画生成",
+    "domains": [
+      "gamedesign-121"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "procedural-animation-generation"
+  },
+  {
+    "en": "Procedural Texture Generation",
+    "zh": "程序化纹理生成",
+    "domains": [
+      "gamedesign-121"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "procedural-texture-generation"
+  },
+  {
+    "en": "Procedural Audio Generation",
+    "zh": "程序化音频生成",
+    "domains": [
+      "gamedesign-121"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "procedural-audio-generation"
+  },
+  {
+    "en": "Procedural Foliage Generation",
+    "zh": "程序化植被生成",
+    "domains": [
+      "gamedesign-121"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "procedural-foliage-generation"
+  },
+  {
+    "en": "Procedural Settlement Generation",
+    "zh": "程序化聚落生成",
+    "domains": [
+      "gamedesign-121"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "procedural-settlement-generation"
+  },
+  {
+    "en": "Procedural Road Generation",
+    "zh": "程序化道路生成",
+    "domains": [
+      "gamedesign-121"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "procedural-road-generation"
+  },
+  {
+    "en": "Procedural River Generation",
+    "zh": "程序化河流生成",
+    "domains": [
+      "gamedesign-121"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "procedural-river-generation"
+  },
+  {
+    "en": "Procedural Cave Generation",
+    "zh": "程序化洞穴生成",
+    "domains": [
+      "gamedesign-121"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "procedural-cave-generation"
+  },
+  {
+    "en": "Procedural Island Generation",
+    "zh": "程序化岛屿生成",
+    "domains": [
+      "gamedesign-121"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "procedural-island-generation"
+  },
+  {
+    "en": "Procedural Planet Generation",
+    "zh": "程序化行星生成",
+    "domains": [
+      "gamedesign-121"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "procedural-planet-generation"
+  },
+  {
+    "en": "Procedural Dungeon Layout",
+    "zh": "程序化地牢布局",
+    "domains": [
+      "gamedesign-121"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "procedural-dungeon-layout"
+  },
+  {
+    "en": "Seeded Generation",
+    "zh": "种子化生成",
+    "domains": [
+      "gamedesign-121"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "seeded-generation"
+  },
+  {
+    "en": "Deterministic Generation",
+    "zh": "确定性生成",
+    "domains": [
+      "gamedesign-121"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "deterministic-generation"
+  },
+  {
+    "en": "Grammar Graph",
+    "zh": "生成文法图",
+    "domains": [
+      "gamedesign-121"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "grammar-graph"
+  },
+  {
+    "en": "Generator Constraints",
+    "zh": "生成器约束",
+    "domains": [
+      "gamedesign-121"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "generator-constraints"
+  },
+  {
+    "en": "Generation Pass",
+    "zh": "生成通道",
+    "domains": [
+      "gamedesign-121"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "generation-pass"
+  },
+  {
+    "en": "Generation Validation",
+    "zh": "生成结果验证",
+    "domains": [
+      "gamedesign-121"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "generation-validation"
+  },
+  {
+    "en": "Generation Repair",
+    "zh": "生成结果修复",
+    "domains": [
+      "gamedesign-121"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "generation-repair"
+  },
+  {
+    "en": "Generation Reroll",
+    "zh": "生成重掷",
+    "domains": [
+      "gamedesign-121"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "generation-reroll"
+  },
+  {
+    "en": "Generation Preview",
+    "zh": "生成预览",
+    "domains": [
+      "gamedesign-121"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "generation-preview"
+  },
+  {
+    "en": "Generation Pipeline",
+    "zh": "生成管线",
+    "domains": [
+      "gamedesign-121"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "generation-pipeline"
+  },
+  {
+    "en": "Generation Heuristic",
+    "zh": "生成启发式",
+    "domains": [
+      "gamedesign-121"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "generation-heuristic"
+  },
+  {
+    "en": "Minesweeper Puzzle",
+    "zh": "扫雷谜题",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "minesweeper-puzzle"
+  },
+  {
+    "en": "Sokoban Puzzle",
+    "zh": "推箱子谜题",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sokoban-puzzle"
+  },
+  {
+    "en": "Sliding Block Puzzle",
+    "zh": "华容道谜题",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sliding-block-puzzle"
+  },
+  {
+    "en": "Match Three Puzzle",
+    "zh": "三消谜题",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "match-three-puzzle"
+  },
+  {
+    "en": "Nonogram Puzzle",
+    "zh": "数织谜题",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "nonogram-puzzle"
+  },
+  {
+    "en": "Crossword Puzzle",
+    "zh": "填字谜题",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "crossword-puzzle"
+  }
+]

@@ -1,0 +1,978 @@
+[
+  {
+    "en": "Declarer",
+    "zh": "庄家定约人",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "declarer"
+  },
+  {
+    "en": "Contract",
+    "zh": "定约",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "contract"
+  },
+  {
+    "en": "Opening Lead",
+    "zh": "首攻",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "opening-lead"
+  },
+  {
+    "en": "Trick",
+    "zh": "一墩牌",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "trick"
+  },
+  {
+    "en": "Dealer",
+    "zh": "发牌员",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "dealer"
+  },
+  {
+    "en": "Dealer Button",
+    "zh": "庄位标记",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "dealer-button"
+  },
+  {
+    "en": "Small Blind",
+    "zh": "小盲注",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "small-blind"
+  },
+  {
+    "en": "Big Blind",
+    "zh": "大盲注",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "big-blind"
+  },
+  {
+    "en": "Ante",
+    "zh": "底注",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ante"
+  },
+  {
+    "en": "Pot",
+    "zh": "彩池",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "pot"
+  },
+  {
+    "en": "Side Pot",
+    "zh": "边池",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "side-pot"
+  },
+  {
+    "en": "Community Cards",
+    "zh": "公共牌",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "community-cards"
+  },
+  {
+    "en": "Hole Cards",
+    "zh": "底牌",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "hole-cards"
+  },
+  {
+    "en": "Burn Card",
+    "zh": "销牌",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "burn-card"
+  },
+  {
+    "en": "Flop",
+    "zh": "翻牌圈",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "flop"
+  },
+  {
+    "en": "Turn Card",
+    "zh": "转牌",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "turn-card"
+  },
+  {
+    "en": "River Card",
+    "zh": "河牌",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "river-card"
+  },
+  {
+    "en": "Fold",
+    "zh": "弃局",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "fold"
+  },
+  {
+    "en": "Check",
+    "zh": "过牌",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "check"
+  },
+  {
+    "en": "Call",
+    "zh": "跟注",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "call"
+  },
+  {
+    "en": "Raise",
+    "zh": "加注",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "raise"
+  },
+  {
+    "en": "Re-Raise",
+    "zh": "再加注",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "re-raise"
+  },
+  {
+    "en": "All-In",
+    "zh": "全押",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "all-in"
+  },
+  {
+    "en": "Check-Raise",
+    "zh": "过牌加注",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "check-raise"
+  },
+  {
+    "en": "Slow Play",
+    "zh": "慢打",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "slow-play"
+  },
+  {
+    "en": "Semi-Bluff",
+    "zh": "半诈唬",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "semi-bluff"
+  },
+  {
+    "en": "Value Bet",
+    "zh": "价值下注",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "value-bet"
+  },
+  {
+    "en": "Pot Odds",
+    "zh": "底池赔率",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "pot-odds"
+  },
+  {
+    "en": "Implied Odds",
+    "zh": "隐含赔率",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "implied-odds"
+  },
+  {
+    "en": "Outs",
+    "zh": "补牌数",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "outs"
+  },
+  {
+    "en": "Kicker",
+    "zh": "踢脚牌",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "kicker"
+  },
+  {
+    "en": "High Card",
+    "zh": "高牌",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "high-card"
+  },
+  {
+    "en": "One Pair",
+    "zh": "一对",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "one-pair"
+  },
+  {
+    "en": "Two Pair",
+    "zh": "两对",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "two-pair"
+  },
+  {
+    "en": "Three of a Kind",
+    "zh": "三条",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "three-of-a-kind"
+  },
+  {
+    "en": "Straight",
+    "zh": "顺子",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "straight"
+  },
+  {
+    "en": "Flush",
+    "zh": "同花",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "flush"
+  },
+  {
+    "en": "Full House",
+    "zh": "葫芦牌型",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "full-house"
+  },
+  {
+    "en": "Four of a Kind",
+    "zh": "四条",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "four-of-a-kind"
+  },
+  {
+    "en": "Straight Flush",
+    "zh": "同花顺",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "straight-flush"
+  },
+  {
+    "en": "Royal Flush",
+    "zh": "皇家同花顺",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "royal-flush"
+  },
+  {
+    "en": "Five of a Kind",
+    "zh": "五条",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "five-of-a-kind"
+  },
+  {
+    "en": "Split Pot",
+    "zh": "平分彩池",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "split-pot"
+  },
+  {
+    "en": "Bad Beat",
+    "zh": "优势牌爆冷落败",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bad-beat"
+  },
+  {
+    "en": "Pocket Pair",
+    "zh": "口袋对子",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "pocket-pair"
+  },
+  {
+    "en": "Suited Connectors",
+    "zh": "同花连张",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "suited-connectors"
+  },
+  {
+    "en": "Overpair",
+    "zh": "超对",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "overpair"
+  },
+  {
+    "en": "Top Pair",
+    "zh": "顶对",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "top-pair"
+  },
+  {
+    "en": "Open-Ended Straight Draw",
+    "zh": "两头顺听牌",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "open-ended-straight-draw"
+  },
+  {
+    "en": "Gutshot Straight Draw",
+    "zh": "卡顺听牌",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "gutshot-straight-draw"
+  },
+  {
+    "en": "Flush Draw",
+    "zh": "同花听牌",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "flush-draw"
+  },
+  {
+    "en": "The Nuts",
+    "zh": "坚果牌",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "the-nuts"
+  },
+  {
+    "en": "Cut the Deck",
+    "zh": "切牌",
+    "domains": [
+      "gamedesign-47"
+    ],
+    "technologies": [],
+    "types": [
+      "action"
+    ],
+    "id": "cut-the-deck"
+  },
+  {
+    "en": "Deal",
+    "zh": "发牌",
+    "domains": [
+      "gamedesign-47"
+    ],
+    "technologies": [],
+    "types": [
+      "action"
+    ],
+    "id": "deal"
+  },
+  {
+    "en": "Pass a Card",
+    "zh": "传牌",
+    "domains": [
+      "gamedesign-47"
+    ],
+    "technologies": [],
+    "types": [
+      "action"
+    ],
+    "id": "pass-a-card"
+  },
+  {
+    "en": "Turn Face Up",
+    "zh": "正面翻开",
+    "domains": [
+      "gamedesign-47"
+    ],
+    "technologies": [],
+    "types": [
+      "action"
+    ],
+    "id": "turn-face-up"
+  },
+  {
+    "en": "Turn Face Down",
+    "zh": "背面朝上放置",
+    "domains": [
+      "gamedesign-47"
+    ],
+    "technologies": [],
+    "types": [
+      "action"
+    ],
+    "id": "turn-face-down"
+  },
+  {
+    "en": "Play a Card",
+    "zh": "打出卡牌",
+    "domains": [
+      "gamedesign-47"
+    ],
+    "technologies": [],
+    "types": [
+      "action"
+    ],
+    "id": "play-a-card"
+  },
+  {
+    "en": "Swap Hands",
+    "zh": "互换手牌",
+    "domains": [
+      "gamedesign-47"
+    ],
+    "technologies": [],
+    "types": [
+      "action"
+    ],
+    "id": "swap-hands"
+  },
+  {
+    "en": "Place a Bid",
+    "zh": "出价竞标",
+    "domains": [
+      "gamedesign-47"
+    ],
+    "technologies": [],
+    "types": [
+      "action"
+    ],
+    "id": "place-a-bid"
+  },
+  {
+    "en": "Concede",
+    "zh": "认输",
+    "domains": [
+      "gamedesign-47"
+    ],
+    "technologies": [],
+    "types": [
+      "action"
+    ],
+    "id": "concede"
+  },
+  {
+    "en": "Challenge",
+    "zh": "发起挑战",
+    "domains": [
+      "gamedesign-47"
+    ],
+    "technologies": [],
+    "types": [
+      "action"
+    ],
+    "id": "challenge"
+  },
+  {
+    "en": "Reveal",
+    "zh": "揭示",
+    "domains": [
+      "gamedesign-47"
+    ],
+    "technologies": [],
+    "types": [
+      "action"
+    ],
+    "id": "reveal"
+  },
+  {
+    "en": "Guess",
+    "zh": "猜测",
+    "domains": [
+      "gamedesign-47"
+    ],
+    "technologies": [],
+    "types": [
+      "action"
+    ],
+    "id": "guess"
+  },
+  {
+    "en": "Accuse",
+    "zh": "指认",
+    "domains": [
+      "gamedesign-47"
+    ],
+    "technologies": [],
+    "types": [
+      "action"
+    ],
+    "id": "accuse"
+  },
+  {
+    "en": "Nominate",
+    "zh": "提名",
+    "domains": [
+      "gamedesign-47"
+    ],
+    "technologies": [],
+    "types": [
+      "action"
+    ],
+    "id": "nominate"
+  },
+  {
+    "en": "Exile",
+    "zh": "放逐",
+    "domains": [
+      "gamedesign-47"
+    ],
+    "technologies": [],
+    "types": [
+      "action"
+    ],
+    "id": "exile"
+  },
+  {
+    "en": "Banish",
+    "zh": "驱逐",
+    "domains": [
+      "gamedesign-47"
+    ],
+    "technologies": [],
+    "types": [
+      "action"
+    ],
+    "id": "banish"
+  },
+  {
+    "en": "Reshuffle",
+    "zh": "重新洗牌",
+    "domains": [
+      "gamedesign-47"
+    ],
+    "technologies": [],
+    "types": [
+      "action"
+    ],
+    "id": "reshuffle"
+  },
+  {
+    "en": "Draw Lots",
+    "zh": "抽签",
+    "domains": [
+      "gamedesign-47"
+    ],
+    "technologies": [],
+    "types": [
+      "action"
+    ],
+    "id": "draw-lots"
+  },
+  {
+    "en": "Flip a Coin",
+    "zh": "抛硬币",
+    "domains": [
+      "gamedesign-47"
+    ],
+    "technologies": [],
+    "types": [
+      "action"
+    ],
+    "id": "flip-a-coin"
+  },
+  {
+    "en": "Pass the Token",
+    "zh": "传递标记物",
+    "domains": [
+      "gamedesign-47"
+    ],
+    "technologies": [],
+    "types": [
+      "action"
+    ],
+    "id": "pass-the-token"
+  },
+  {
+    "en": "Abstract Strategy Game",
+    "zh": "抽象策略游戏",
+    "domains": [
+      "gamedesign-25",
+      "gamedesign-28"
+    ],
+    "technologies": [],
+    "types": [
+      "genre",
+      "game-tag"
+    ],
+    "id": "abstract-strategy-game"
+  },
+  {
+    "en": "Eurogame",
+    "zh": "欧式桌游",
+    "domains": [
+      "gamedesign-25",
+      "gamedesign-28"
+    ],
+    "technologies": [],
+    "types": [
+      "genre",
+      "game-tag"
+    ],
+    "id": "eurogame"
+  },
+  {
+    "en": "Ameritrash",
+    "zh": "美式重主题桌游",
+    "domains": [
+      "gamedesign-25",
+      "gamedesign-28"
+    ],
+    "technologies": [],
+    "types": [
+      "genre",
+      "game-tag"
+    ],
+    "id": "ameritrash"
+  },
+  {
+    "en": "Family Game",
+    "zh": "家庭游戏",
+    "domains": [
+      "gamedesign-25",
+      "gamedesign-28"
+    ],
+    "technologies": [],
+    "types": [
+      "genre",
+      "game-tag"
+    ],
+    "id": "family-game"
+  },
+  {
+    "en": "Filler Game",
+    "zh": "填充型桌游",
+    "domains": [
+      "gamedesign-25",
+      "gamedesign-28"
+    ],
+    "technologies": [],
+    "types": [
+      "genre",
+      "game-tag"
+    ],
+    "id": "filler-game"
+  },
+  {
+    "en": "Gateway Game",
+    "zh": "入门桌游",
+    "domains": [
+      "gamedesign-25",
+      "gamedesign-28"
+    ],
+    "technologies": [],
+    "types": [
+      "genre",
+      "game-tag"
+    ],
+    "id": "gateway-game"
+  },
+  {
+    "en": "Print-and-Play Game",
+    "zh": "打印自制桌游",
+    "domains": [
+      "gamedesign-25",
+      "gamedesign-28"
+    ],
+    "technologies": [],
+    "types": [
+      "genre",
+      "game-tag"
+    ],
+    "id": "print-and-play-game"
+  },
+  {
+    "en": "Microgame",
+    "zh": "微型游戏",
+    "domains": [
+      "gamedesign-25",
+      "gamedesign-28"
+    ],
+    "technologies": [],
+    "types": [
+      "genre",
+      "game-tag"
+    ],
+    "id": "microgame"
+  }
+]

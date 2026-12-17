@@ -1,0 +1,976 @@
+[
+  {
+    "en": "Player Lifecycle",
+    "zh": "玩家生命周期",
+    "domains": [
+      "industry-10"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "player-lifecycle"
+  },
+  {
+    "en": "Sunsetting",
+    "zh": "逐步停运",
+    "domains": [
+      "industry-10"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sunsetting"
+  },
+  {
+    "en": "End of Service",
+    "zh": "终止服务",
+    "domains": [
+      "industry-10"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "end-of-service"
+  },
+  {
+    "en": "Content Vaulting",
+    "zh": "内容封存",
+    "domains": [
+      "industry-10"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "content-vaulting"
+  },
+  {
+    "en": "Server Merge",
+    "zh": "合服",
+    "domains": [
+      "industry-11"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "server-merge"
+  },
+  {
+    "en": "Server Transfer",
+    "zh": "转服",
+    "domains": [
+      "industry-11"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "server-transfer"
+  },
+  {
+    "en": "Scheduled Maintenance",
+    "zh": "例行维护",
+    "domains": [
+      "industry-11"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "scheduled-maintenance"
+  },
+  {
+    "en": "Emergency Maintenance",
+    "zh": "紧急维护",
+    "domains": [
+      "industry-11"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "emergency-maintenance"
+  },
+  {
+    "en": "Rollback",
+    "zh": "回档",
+    "domains": [
+      "industry-11"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "rollback"
+  },
+  {
+    "en": "Downtime Compensation",
+    "zh": "停服补偿",
+    "domains": [
+      "industry-11"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "downtime-compensation"
+  },
+  {
+    "en": "Account Recovery",
+    "zh": "账号找回",
+    "domains": [
+      "industry-11",
+      "software-5",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "method",
+      "concept"
+    ],
+    "id": "account-recovery"
+  },
+  {
+    "en": "Player Support",
+    "zh": "玩家支持",
+    "domains": [
+      "industry-11"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "player-support"
+  },
+  {
+    "en": "Ban Appeal",
+    "zh": "封禁申诉",
+    "domains": [
+      "industry-11"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "ban-appeal"
+  },
+  {
+    "en": "Incident Response",
+    "zh": "事件响应",
+    "domains": [
+      "industry-11"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "incident-response"
+  },
+  {
+    "en": "Service Restoration",
+    "zh": "服务恢复",
+    "domains": [
+      "industry-11"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "service-restoration"
+  },
+  {
+    "en": "Remote Configuration",
+    "zh": "远程配置",
+    "domains": [
+      "industry-liveops",
+      "software-5",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "technique",
+      "concept"
+    ],
+    "id": "remote-configuration"
+  },
+  {
+    "en": "Feature Flag",
+    "zh": "功能开关",
+    "domains": [
+      "industry-liveops"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "feature-flag"
+  },
+  {
+    "en": "Staged Rollout",
+    "zh": "分阶段发布",
+    "domains": [
+      "industry-liveops"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "staged-rollout"
+  },
+  {
+    "en": "Hotfix",
+    "zh": "热修复",
+    "domains": [
+      "industry-liveops"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "hotfix"
+  },
+  {
+    "en": "Event Calendar",
+    "zh": "活动日历",
+    "domains": [
+      "industry-liveops"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "event-calendar"
+  },
+  {
+    "en": "Audience Segmentation",
+    "zh": "受众分群",
+    "domains": [
+      "industry-liveops"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "audience-segmentation"
+  },
+  {
+    "en": "Push Notification",
+    "zh": "推送通知",
+    "domains": [
+      "industry-liveops"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "push-notification"
+  },
+  {
+    "en": "In-game Mail",
+    "zh": "游戏内邮件",
+    "domains": [
+      "industry-liveops",
+      "gamedesign-139"
+    ],
+    "technologies": [],
+    "types": [
+      "technique",
+      "system"
+    ],
+    "id": "in-game-mail"
+  },
+  {
+    "en": "Message of the Day",
+    "zh": "每日公告",
+    "domains": [
+      "industry-liveops"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "message-of-the-day"
+  },
+  {
+    "en": "Kill Switch",
+    "zh": "紧急停用开关",
+    "domains": [
+      "industry-liveops"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "kill-switch"
+  },
+  {
+    "en": "Server-side Validation",
+    "zh": "服务端校验",
+    "domains": [
+      "industry-liveops"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "server-side-validation"
+  },
+  {
+    "en": "Self-publishing",
+    "zh": "自主发行",
+    "domains": [
+      "industry-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "self-publishing"
+  },
+  {
+    "en": "Co-publishing",
+    "zh": "联合发行",
+    "domains": [
+      "industry-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "co-publishing"
+  },
+  {
+    "en": "Publishing Agreement",
+    "zh": "发行协议",
+    "domains": [
+      "industry-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "publishing-agreement"
+  },
+  {
+    "en": "Minimum Guarantee",
+    "zh": "保底金",
+    "domains": [
+      "industry-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "minimum-guarantee"
+  },
+  {
+    "en": "Recoupment",
+    "zh": "成本回收",
+    "domains": [
+      "industry-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "recoupment"
+  },
+  {
+    "en": "Royalty",
+    "zh": "版权使用费",
+    "domains": [
+      "industry-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "royalty"
+  },
+  {
+    "en": "Publishing Rights",
+    "zh": "发行权",
+    "domains": [
+      "industry-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "publishing-rights"
+  },
+  {
+    "en": "Distribution Agreement",
+    "zh": "分销协议",
+    "domains": [
+      "industry-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "distribution-agreement"
+  },
+  {
+    "en": "Platform Certification",
+    "zh": "平台认证",
+    "domains": [
+      "industry-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "platform-certification"
+  },
+  {
+    "en": "Age Rating",
+    "zh": "年龄分级",
+    "domains": [
+      "industry-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "age-rating"
+  },
+  {
+    "en": "Embargo",
+    "zh": "媒体禁发期",
+    "domains": [
+      "industry-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "embargo"
+  },
+  {
+    "en": "Review Key",
+    "zh": "评测密钥",
+    "domains": [
+      "industry-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "review-key"
+  },
+  {
+    "en": "Gold Master",
+    "zh": "发行母版",
+    "domains": [
+      "industry-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "gold-master"
+  },
+  {
+    "en": "Release Candidate",
+    "zh": "候选发布版",
+    "domains": [
+      "industry-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "release-candidate"
+  },
+  {
+    "en": "Day-One Patch",
+    "zh": "首日补丁",
+    "domains": [
+      "industry-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "day-one-patch"
+  },
+  {
+    "en": "Epic Games Store",
+    "zh": "Epic 游戏商城",
+    "domains": [
+      "industry-13"
+    ],
+    "technologies": [],
+    "types": [
+      "technology"
+    ],
+    "id": "epic-games-store"
+  },
+  {
+    "en": "Google Play",
+    "zh": "谷歌应用商店",
+    "domains": [
+      "industry-13"
+    ],
+    "technologies": [],
+    "types": [
+      "technology"
+    ],
+    "id": "google-play"
+  },
+  {
+    "en": "App Store",
+    "zh": "苹果应用商店",
+    "domains": [
+      "industry-13"
+    ],
+    "technologies": [],
+    "types": [
+      "technology"
+    ],
+    "id": "app-store"
+  },
+  {
+    "en": "Nintendo eShop",
+    "zh": "任天堂电子商店",
+    "domains": [
+      "industry-13"
+    ],
+    "technologies": [],
+    "types": [
+      "technology"
+    ],
+    "id": "nintendo-eshop"
+  },
+  {
+    "en": "PlayStation Store",
+    "zh": "PlayStation 商店",
+    "domains": [
+      "industry-13"
+    ],
+    "technologies": [],
+    "types": [
+      "technology"
+    ],
+    "id": "playstation-store"
+  },
+  {
+    "en": "Microsoft Store",
+    "zh": "微软商店",
+    "domains": [
+      "industry-13"
+    ],
+    "technologies": [],
+    "types": [
+      "technology"
+    ],
+    "id": "microsoft-store"
+  },
+  {
+    "en": "WeChat Mini Games",
+    "zh": "微信小游戏",
+    "domains": [
+      "industry-13"
+    ],
+    "technologies": [],
+    "types": [
+      "technology"
+    ],
+    "id": "wechat-mini-games"
+  },
+  {
+    "en": "Xbox Game Pass",
+    "zh": "Xbox 游戏通行证",
+    "domains": [
+      "industry-13"
+    ],
+    "technologies": [],
+    "types": [
+      "technology"
+    ],
+    "id": "xbox-game-pass"
+  },
+  {
+    "en": "Apple Arcade",
+    "zh": "苹果游戏订阅服务",
+    "domains": [
+      "industry-13"
+    ],
+    "technologies": [],
+    "types": [
+      "technology"
+    ],
+    "id": "apple-arcade"
+  },
+  {
+    "en": "Capsule Image",
+    "zh": "胶囊图",
+    "domains": [
+      "industry-14"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "capsule-image"
+  },
+  {
+    "en": "Header Capsule",
+    "zh": "横幅胶囊图",
+    "domains": [
+      "industry-14"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "header-capsule"
+  },
+  {
+    "en": "Library Hero",
+    "zh": "游戏库主视觉图",
+    "domains": [
+      "industry-14"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "library-hero"
+  },
+  {
+    "en": "Store Trailer",
+    "zh": "商店预告片",
+    "domains": [
+      "industry-14"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "store-trailer"
+  },
+  {
+    "en": "Gameplay Screenshot",
+    "zh": "实机截图",
+    "domains": [
+      "industry-14"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "gameplay-screenshot"
+  },
+  {
+    "en": "Short Description",
+    "zh": "简短介绍",
+    "domains": [
+      "industry-14"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "short-description"
+  },
+  {
+    "en": "System Requirements",
+    "zh": "系统需求",
+    "domains": [
+      "industry-14"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "system-requirements"
+  },
+  {
+    "en": "Store Tag",
+    "zh": "商店标签",
+    "domains": [
+      "industry-14"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "store-tag"
+  },
+  {
+    "en": "Developer Page",
+    "zh": "开发者页面",
+    "domains": [
+      "industry-14"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "developer-page"
+  },
+  {
+    "en": "Publisher Page",
+    "zh": "发行商页面",
+    "domains": [
+      "industry-14"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "publisher-page"
+  },
+  {
+    "en": "Content Warning",
+    "zh": "内容警告",
+    "domains": [
+      "industry-14"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "content-warning"
+  },
+  {
+    "en": "Coming Soon Page",
+    "zh": "即将推出页面",
+    "domains": [
+      "industry-14"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "coming-soon-page"
+  },
+  {
+    "en": "App Preview",
+    "zh": "应用预览视频",
+    "domains": [
+      "industry-14"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "app-preview"
+  },
+  {
+    "en": "Soft Launch",
+    "zh": "小规模试发行",
+    "domains": [
+      "industry-15"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "soft-launch"
+  },
+  {
+    "en": "Global Launch",
+    "zh": "全球上线",
+    "domains": [
+      "industry-15"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "global-launch"
+  },
+  {
+    "en": "Simultaneous Release",
+    "zh": "同步发售",
+    "domains": [
+      "industry-15"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "simultaneous-release"
+  },
+  {
+    "en": "Staggered Release",
+    "zh": "错峰发售",
+    "domains": [
+      "industry-15"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "staggered-release"
+  },
+  {
+    "en": "Timed Exclusivity",
+    "zh": "限时独占",
+    "domains": [
+      "industry-15"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "timed-exclusivity"
+  },
+  {
+    "en": "Early Access",
+    "zh": "抢先体验",
+    "domains": [
+      "industry-15",
+      "gamedesign-39"
+    ],
+    "technologies": [],
+    "types": [
+      "method",
+      "game-tag"
+    ],
+    "id": "early-access"
+  },
+  {
+    "en": "Shadow Drop",
+    "zh": "突袭发售",
+    "domains": [
+      "industry-15"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "shadow-drop"
+  },
+  {
+    "en": "Pre-order",
+    "zh": "预购",
+    "domains": [
+      "industry-15"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "pre-order"
+  },
+  {
+    "en": "Pre-registration",
+    "zh": "预注册",
+    "domains": [
+      "industry-15"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "pre-registration"
+  },
+  {
+    "en": "Preload",
+    "zh": "预载",
+    "domains": [
+      "industry-15"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "preload"
+  },
+  {
+    "en": "Region Lock",
+    "zh": "区域锁定",
+    "domains": [
+      "industry-15"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "region-lock"
+  },
+  {
+    "en": "Cross-platform Release",
+    "zh": "跨平台发行",
+    "domains": [
+      "industry-15"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "cross-platform-release"
+  },
+  {
+    "en": "Physical Release",
+    "zh": "实体发行",
+    "domains": [
+      "industry-15"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "physical-release"
+  },
+  {
+    "en": "Digital Distribution",
+    "zh": "数字发行",
+    "domains": [
+      "industry-15"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "digital-distribution"
+  },
+  {
+    "en": "Market Sizing",
+    "zh": "市场规模估算",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "market-sizing"
+  },
+  {
+    "en": "Market Segmentation",
+    "zh": "市场细分",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "market-segmentation"
+  },
+  {
+    "en": "Demand Forecasting",
+    "zh": "需求预测",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "demand-forecasting"
+  }
+]

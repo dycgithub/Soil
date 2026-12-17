@@ -1,0 +1,979 @@
+[
+  {
+    "en": "Zoo",
+    "zh": "动物园",
+    "domains": [
+      "gamedesign-33"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "zoo"
+  },
+  {
+    "en": "Farm",
+    "zh": "农场",
+    "domains": [
+      "gamedesign-33"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "farm"
+  },
+  {
+    "en": "Trains",
+    "zh": "火车",
+    "domains": [
+      "gamedesign-33"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "trains"
+  },
+  {
+    "en": "Cars",
+    "zh": "汽车",
+    "domains": [
+      "gamedesign-33"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "cars"
+  },
+  {
+    "en": "Motorcycles",
+    "zh": "摩托车",
+    "domains": [
+      "gamedesign-33"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "motorcycles"
+  },
+  {
+    "en": "Spaceships",
+    "zh": "宇宙飞船",
+    "domains": [
+      "gamedesign-33"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "spaceships"
+  },
+  {
+    "en": "Mechs",
+    "zh": "机甲",
+    "domains": [
+      "gamedesign-33"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "mechs"
+  },
+  {
+    "en": "Robots",
+    "zh": "机器人",
+    "domains": [
+      "gamedesign-33"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "robots"
+  },
+  {
+    "en": "Artificial Intelligence",
+    "zh": "人工智能",
+    "domains": [
+      "gamedesign-33",
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "game-tag",
+      "concept"
+    ],
+    "id": "artificial-intelligence"
+  },
+  {
+    "en": "Programming",
+    "zh": "编程",
+    "domains": [
+      "gamedesign-33",
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "game-tag",
+      "concept"
+    ],
+    "id": "programming"
+  },
+  {
+    "en": "Science",
+    "zh": "科学",
+    "domains": [
+      "gamedesign-33"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "science"
+  },
+  {
+    "en": "Agriculture",
+    "zh": "农业",
+    "domains": [
+      "gamedesign-33"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "agriculture"
+  },
+  {
+    "en": "Medical",
+    "zh": "医疗题材",
+    "domains": [
+      "gamedesign-33"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "medical"
+  },
+  {
+    "en": "Wuxia",
+    "zh": "武侠",
+    "domains": [
+      "gamedesign-33"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "wuxia"
+  },
+  {
+    "en": "Xianxia",
+    "zh": "仙侠",
+    "domains": [
+      "gamedesign-33"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "xianxia"
+  },
+  {
+    "en": "Three Kingdoms",
+    "zh": "三国题材",
+    "domains": [
+      "gamedesign-33"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "three-kingdoms"
+  },
+  {
+    "en": "Isekai",
+    "zh": "异世界",
+    "domains": [
+      "gamedesign-33"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "isekai"
+  },
+  {
+    "en": "Magical Girl",
+    "zh": "魔法少女",
+    "domains": [
+      "gamedesign-33"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "magical-girl"
+  },
+  {
+    "en": "Female Protagonist",
+    "zh": "女性主角",
+    "domains": [
+      "gamedesign-34"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "female-protagonist"
+  },
+  {
+    "en": "Male Protagonist",
+    "zh": "男性主角",
+    "domains": [
+      "gamedesign-34"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "male-protagonist"
+  },
+  {
+    "en": "Non-Human Protagonist",
+    "zh": "非人类主角",
+    "domains": [
+      "gamedesign-34"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "non-human-protagonist"
+  },
+  {
+    "en": "Animal Protagonist",
+    "zh": "动物主角",
+    "domains": [
+      "gamedesign-34"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "animal-protagonist"
+  },
+  {
+    "en": "Child Protagonist",
+    "zh": "儿童主角",
+    "domains": [
+      "gamedesign-34"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "child-protagonist"
+  },
+  {
+    "en": "Multiple Protagonists",
+    "zh": "多主角",
+    "domains": [
+      "gamedesign-34"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "multiple-protagonists"
+  },
+  {
+    "en": "Ninja",
+    "zh": "忍者",
+    "domains": [
+      "gamedesign-34"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "ninja"
+  },
+  {
+    "en": "Samurai",
+    "zh": "武士",
+    "domains": [
+      "gamedesign-34"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "samurai"
+  },
+  {
+    "en": "Vikings",
+    "zh": "维京人",
+    "domains": [
+      "gamedesign-34"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "vikings"
+  },
+  {
+    "en": "Pirates",
+    "zh": "海盗",
+    "domains": [
+      "gamedesign-34"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "pirates"
+  },
+  {
+    "en": "Knights",
+    "zh": "骑士",
+    "domains": [
+      "gamedesign-34"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "knights"
+  },
+  {
+    "en": "Assassins",
+    "zh": "刺客",
+    "domains": [
+      "gamedesign-34"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "assassins"
+  },
+  {
+    "en": "Witches",
+    "zh": "女巫",
+    "domains": [
+      "gamedesign-34"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "witches"
+  },
+  {
+    "en": "Wizards",
+    "zh": "巫师",
+    "domains": [
+      "gamedesign-34"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "wizards"
+  },
+  {
+    "en": "Aliens",
+    "zh": "外星人",
+    "domains": [
+      "gamedesign-34"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "aliens"
+  },
+  {
+    "en": "Dragons",
+    "zh": "龙",
+    "domains": [
+      "gamedesign-34"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "dragons"
+  },
+  {
+    "en": "Dinosaurs",
+    "zh": "恐龙",
+    "domains": [
+      "gamedesign-34"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "dinosaurs"
+  },
+  {
+    "en": "Zombies",
+    "zh": "丧尸",
+    "domains": [
+      "gamedesign-34"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "zombies"
+  },
+  {
+    "en": "Vampires",
+    "zh": "吸血鬼",
+    "domains": [
+      "gamedesign-34"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "vampires"
+  },
+  {
+    "en": "Werewolves",
+    "zh": "狼人",
+    "domains": [
+      "gamedesign-34"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "werewolves"
+  },
+  {
+    "en": "Elves",
+    "zh": "精灵族",
+    "domains": [
+      "gamedesign-34"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "elves"
+  },
+  {
+    "en": "Dwarves",
+    "zh": "矮人族",
+    "domains": [
+      "gamedesign-34"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "dwarves"
+  },
+  {
+    "en": "Goblins",
+    "zh": "哥布林",
+    "domains": [
+      "gamedesign-34"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "goblins"
+  },
+  {
+    "en": "Orcs",
+    "zh": "兽人",
+    "domains": [
+      "gamedesign-34"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "orcs"
+  },
+  {
+    "en": "Demons",
+    "zh": "恶魔",
+    "domains": [
+      "gamedesign-34"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "demons"
+  },
+  {
+    "en": "Angels",
+    "zh": "天使",
+    "domains": [
+      "gamedesign-34"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "angels"
+  },
+  {
+    "en": "Ghosts",
+    "zh": "幽灵",
+    "domains": [
+      "gamedesign-34"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "ghosts"
+  },
+  {
+    "en": "Monsters",
+    "zh": "怪物",
+    "domains": [
+      "gamedesign-34"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "monsters"
+  },
+  {
+    "en": "Kaiju",
+    "zh": "怪兽题材",
+    "domains": [
+      "gamedesign-34"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "kaiju"
+  },
+  {
+    "en": "Animals",
+    "zh": "动物",
+    "domains": [
+      "gamedesign-34"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "animals"
+  },
+  {
+    "en": "Cats",
+    "zh": "猫",
+    "domains": [
+      "gamedesign-34"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "cats"
+  },
+  {
+    "en": "Dogs",
+    "zh": "狗",
+    "domains": [
+      "gamedesign-34"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "dogs"
+  },
+  {
+    "en": "Foxes",
+    "zh": "狐狸",
+    "domains": [
+      "gamedesign-34"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "foxes"
+  },
+  {
+    "en": "Birds",
+    "zh": "鸟类",
+    "domains": [
+      "gamedesign-34"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "birds"
+  },
+  {
+    "en": "Horses",
+    "zh": "马匹",
+    "domains": [
+      "gamedesign-34"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "horses"
+  },
+  {
+    "en": "Wolves",
+    "zh": "狼群",
+    "domains": [
+      "gamedesign-34"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "wolves"
+  },
+  {
+    "en": "Capybaras",
+    "zh": "水豚",
+    "domains": [
+      "gamedesign-34"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "capybaras"
+  },
+  {
+    "en": "Insects",
+    "zh": "昆虫",
+    "domains": [
+      "gamedesign-34"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "insects"
+  },
+  {
+    "en": "Furry",
+    "zh": "兽人拟人文化",
+    "domains": [
+      "gamedesign-34"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "furry-2"
+  },
+  {
+    "en": "Story Rich",
+    "zh": "剧情丰富",
+    "domains": [
+      "gamedesign-35"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "story-rich"
+  },
+  {
+    "en": "Lore-Rich",
+    "zh": "设定丰富",
+    "domains": [
+      "gamedesign-35"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "lore-rich"
+  },
+  {
+    "en": "Dialogue Heavy",
+    "zh": "对话密集",
+    "domains": [
+      "gamedesign-35"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "dialogue-heavy"
+  },
+  {
+    "en": "Narrative Driven",
+    "zh": "叙事驱动",
+    "domains": [
+      "gamedesign-35"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "aliases": [
+      "Narrative"
+    ],
+    "id": "narrative-driven"
+  },
+  {
+    "en": "Choices Matter",
+    "zh": "选择影响剧情",
+    "domains": [
+      "gamedesign-35"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "choices-matter"
+  },
+  {
+    "en": "Dynamic Narration",
+    "zh": "动态旁白",
+    "domains": [
+      "gamedesign-35"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "dynamic-narration"
+  },
+  {
+    "en": "Text-Based",
+    "zh": "文字驱动",
+    "domains": [
+      "gamedesign-35"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "text-based"
+  },
+  {
+    "en": "Silent Storytelling",
+    "zh": "无对白叙事",
+    "domains": [
+      "gamedesign-35"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "silent-storytelling"
+  },
+  {
+    "en": "Based on a Novel",
+    "zh": "小说改编",
+    "domains": [
+      "gamedesign-35"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "based-on-a-novel"
+  },
+  {
+    "en": "Romance",
+    "zh": "爱情",
+    "domains": [
+      "gamedesign-35"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "romance"
+  },
+  {
+    "en": "Friendship",
+    "zh": "友谊",
+    "domains": [
+      "gamedesign-35"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "friendship"
+  },
+  {
+    "en": "Family",
+    "zh": "家庭",
+    "domains": [
+      "gamedesign-35"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "family"
+  },
+  {
+    "en": "Coming of Age",
+    "zh": "成长故事",
+    "domains": [
+      "gamedesign-35"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "coming-of-age"
+  },
+  {
+    "en": "Slice of Life",
+    "zh": "日常生活",
+    "domains": [
+      "gamedesign-35"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "slice-of-life"
+  },
+  {
+    "en": "Drama",
+    "zh": "剧情戏剧",
+    "domains": [
+      "gamedesign-35"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "drama"
+  },
+  {
+    "en": "Comedy",
+    "zh": "喜剧",
+    "domains": [
+      "gamedesign-35"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "comedy"
+  },
+  {
+    "en": "Dark Comedy",
+    "zh": "黑色喜剧",
+    "domains": [
+      "gamedesign-35",
+      "gamedesign-33"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "aliases": [
+      "Dark Humor"
+    ],
+    "id": "dark-comedy"
+  },
+  {
+    "en": "Absurd Humor",
+    "zh": "荒诞幽默",
+    "domains": [
+      "gamedesign-35"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "absurd-humor"
+  },
+  {
+    "en": "Memes",
+    "zh": "网络迷因",
+    "domains": [
+      "gamedesign-35"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "memes"
+  },
+  {
+    "en": "Funny",
+    "zh": "搞笑",
+    "domains": [
+      "gamedesign-35"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "funny"
+  },
+  {
+    "en": "Wholesome",
+    "zh": "治愈温馨",
+    "domains": [
+      "gamedesign-35"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "wholesome"
+  },
+  {
+    "en": "Atmospheric",
+    "zh": "氛围感强",
+    "domains": [
+      "gamedesign-35"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "atmospheric"
+  },
+  {
+    "en": "Creepy",
+    "zh": "毛骨悚然",
+    "domains": [
+      "gamedesign-35"
+    ],
+    "technologies": [],
+    "types": [
+      "game-tag"
+    ],
+    "id": "creepy"
+  }
+]

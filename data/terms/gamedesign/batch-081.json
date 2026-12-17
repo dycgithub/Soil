@@ -1,0 +1,1147 @@
+[
+  {
+    "en": "Reading Order",
+    "zh": "阅读顺序",
+    "domains": [
+      "gamedesign-22"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "reading-order"
+  },
+  {
+    "en": "Focus Order",
+    "zh": "焦点顺序",
+    "domains": [
+      "gamedesign-22"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "focus-order"
+  },
+  {
+    "en": "Tab Order",
+    "zh": "制表键顺序",
+    "domains": [
+      "gamedesign-22"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "tab-order"
+  },
+  {
+    "en": "Keyboard Focus",
+    "zh": "键盘焦点",
+    "domains": [
+      "gamedesign-22"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "keyboard-focus"
+  },
+  {
+    "en": "Virtual Cursor",
+    "zh": "虚拟光标",
+    "domains": [
+      "gamedesign-22"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "virtual-cursor"
+  },
+  {
+    "en": "Keyboard Trap",
+    "zh": "键盘陷阱",
+    "domains": [
+      "gamedesign-22"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "keyboard-trap"
+  },
+  {
+    "en": "Input Modality",
+    "zh": "输入模态",
+    "domains": [
+      "gamedesign-22"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "input-modality"
+  },
+  {
+    "en": "Live Region",
+    "zh": "动态播报区域",
+    "domains": [
+      "gamedesign-22"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "live-region"
+  },
+  {
+    "en": "Landmark Role",
+    "zh": "地标角色",
+    "domains": [
+      "gamedesign-22"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "landmark-role"
+  },
+  {
+    "en": "Accessible Object",
+    "zh": "无障碍对象",
+    "domains": [
+      "gamedesign-22"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "accessible-object"
+  },
+  {
+    "en": "Role Mapping",
+    "zh": "角色映射",
+    "domains": [
+      "gamedesign-22"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "role-mapping"
+  },
+  {
+    "en": "Presentational Role",
+    "zh": "纯展示角色",
+    "domains": [
+      "gamedesign-22"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "presentational-role"
+  },
+  {
+    "en": "Focus Indicator",
+    "zh": "焦点指示器",
+    "domains": [
+      "gamedesign-22"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "focus-indicator"
+  },
+  {
+    "en": "Programmatic Focus",
+    "zh": "程序化焦点",
+    "domains": [
+      "gamedesign-22"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "programmatic-focus"
+  },
+  {
+    "en": "Accessible Name Computation",
+    "zh": "无障碍名称计算",
+    "domains": [
+      "gamedesign-22"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "accessible-name-computation"
+  },
+  {
+    "en": "Name From Content",
+    "zh": "由内容生成名称",
+    "domains": [
+      "gamedesign-22"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "name-from-content"
+  },
+  {
+    "en": "Label in Name",
+    "zh": "名称包含标签",
+    "domains": [
+      "gamedesign-22"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "label-in-name"
+  },
+  {
+    "en": "Non-text Content",
+    "zh": "非文本内容",
+    "domains": [
+      "gamedesign-22"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "non-text-content"
+  },
+  {
+    "en": "Time-based Media",
+    "zh": "时基媒体",
+    "domains": [
+      "gamedesign-22"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "time-based-media"
+  },
+  {
+    "en": "Audio-only",
+    "zh": "纯音频",
+    "domains": [
+      "gamedesign-22",
+      "gamedesign-38"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept",
+      "game-tag"
+    ],
+    "id": "audio-only"
+  },
+  {
+    "en": "Video-only",
+    "zh": "纯视频",
+    "domains": [
+      "gamedesign-22"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "video-only"
+  },
+  {
+    "en": "Media Alternative",
+    "zh": "媒体替代内容",
+    "domains": [
+      "gamedesign-22"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "media-alternative"
+  },
+  {
+    "en": "Long Description",
+    "zh": "长描述",
+    "domains": [
+      "gamedesign-22"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "long-description"
+  },
+  {
+    "en": "Decorative Image",
+    "zh": "装饰性图像",
+    "domains": [
+      "gamedesign-22"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "decorative-image"
+  },
+  {
+    "en": "Image of Text",
+    "zh": "文字图像",
+    "domains": [
+      "gamedesign-22"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "image-of-text"
+  },
+  {
+    "en": "Meaningful Sequence",
+    "zh": "有意义的顺序",
+    "domains": [
+      "gamedesign-22"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "meaningful-sequence"
+  },
+  {
+    "en": "Pointer Cancellation",
+    "zh": "指针取消",
+    "domains": [
+      "gamedesign-22"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pointer-cancellation"
+  },
+  {
+    "en": "Pointer Gesture",
+    "zh": "指针手势",
+    "domains": [
+      "gamedesign-22"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pointer-gesture"
+  },
+  {
+    "en": "Motion Actuation",
+    "zh": "动作触发",
+    "domains": [
+      "gamedesign-22"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "motion-actuation"
+  },
+  {
+    "en": "Focus Obscuration",
+    "zh": "焦点遮挡",
+    "domains": [
+      "gamedesign-22"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "focus-obscuration"
+  },
+  {
+    "en": "Keyboard Accessibility",
+    "zh": "键盘可访问性",
+    "domains": [
+      "gamedesign-22"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "keyboard-accessibility"
+  },
+  {
+    "en": "Non-text Contrast",
+    "zh": "非文本对比度",
+    "domains": [
+      "gamedesign-22"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "non-text-contrast"
+  },
+  {
+    "en": "Relative Luminance",
+    "zh": "相对亮度",
+    "domains": [
+      "gamedesign-22"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "relative-luminance"
+  },
+  {
+    "en": "Large Print",
+    "zh": "大字版",
+    "domains": [
+      "gamedesign-22"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "large-print"
+  },
+  {
+    "en": "Cognitive Accessibility",
+    "zh": "认知无障碍",
+    "domains": [
+      "gamedesign-22"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cognitive-accessibility"
+  },
+  {
+    "en": "Situational Disability",
+    "zh": "情境性障碍",
+    "domains": [
+      "gamedesign-22"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "situational-disability"
+  },
+  {
+    "en": "Temporary Disability",
+    "zh": "暂时性障碍",
+    "domains": [
+      "gamedesign-22"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "temporary-disability"
+  },
+  {
+    "en": "Permanent Disability",
+    "zh": "永久性障碍",
+    "domains": [
+      "gamedesign-22"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "permanent-disability"
+  },
+  {
+    "en": "Low Vision",
+    "zh": "低视力",
+    "domains": [
+      "gamedesign-22"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "low-vision"
+  },
+  {
+    "en": "Color Vision Deficiency",
+    "zh": "色觉缺陷",
+    "domains": [
+      "gamedesign-22"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "color-vision-deficiency"
+  },
+  {
+    "en": "Protanopia",
+    "zh": "红色盲",
+    "domains": [
+      "gamedesign-22"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "protanopia"
+  },
+  {
+    "en": "Deuteranopia",
+    "zh": "绿色盲",
+    "domains": [
+      "gamedesign-22"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "deuteranopia"
+  },
+  {
+    "en": "Tritanopia",
+    "zh": "蓝色盲",
+    "domains": [
+      "gamedesign-22"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "tritanopia"
+  },
+  {
+    "en": "Achromatopsia",
+    "zh": "全色盲",
+    "domains": [
+      "gamedesign-22"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "achromatopsia"
+  },
+  {
+    "en": "Protanomaly",
+    "zh": "红色弱",
+    "domains": [
+      "gamedesign-22"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "protanomaly"
+  },
+  {
+    "en": "Deuteranomaly",
+    "zh": "绿色弱",
+    "domains": [
+      "gamedesign-22"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "deuteranomaly"
+  },
+  {
+    "en": "Tritanomaly",
+    "zh": "蓝色弱",
+    "domains": [
+      "gamedesign-22"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "tritanomaly"
+  },
+  {
+    "en": "Visual Acuity",
+    "zh": "视敏度",
+    "domains": [
+      "gamedesign-22"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "visual-acuity"
+  },
+  {
+    "en": "Central Vision",
+    "zh": "中心视觉",
+    "domains": [
+      "gamedesign-22"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "central-vision"
+  },
+  {
+    "en": "Motor Impairment",
+    "zh": "运动功能障碍",
+    "domains": [
+      "gamedesign-22"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "motor-impairment"
+  },
+  {
+    "en": "Photosensitivity",
+    "zh": "光敏感",
+    "domains": [
+      "gamedesign-22"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "photosensitivity"
+  },
+  {
+    "en": "Motion Sickness",
+    "zh": "晕动症",
+    "domains": [
+      "gamedesign-22",
+      "engine-37"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "motion-sickness"
+  },
+  {
+    "en": "Cybersickness",
+    "zh": "虚拟环境晕动症",
+    "domains": [
+      "gamedesign-22",
+      "engine-37"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cybersickness"
+  },
+  {
+    "en": "Dyslexia",
+    "zh": "阅读障碍",
+    "domains": [
+      "gamedesign-22"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "dyslexia"
+  },
+  {
+    "en": "Hard of Hearing",
+    "zh": "听力减退",
+    "domains": [
+      "gamedesign-22"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "hard-of-hearing"
+  },
+  {
+    "en": "Single-sided Deafness",
+    "zh": "单侧耳聋",
+    "domains": [
+      "gamedesign-22"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "single-sided-deafness"
+  },
+  {
+    "en": "Tinnitus",
+    "zh": "耳鸣",
+    "domains": [
+      "gamedesign-22"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "tinnitus"
+  },
+  {
+    "en": "Web Content Accessibility Guidelines",
+    "zh": "网页内容无障碍指南",
+    "domains": [
+      "gamedesign-22"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "framework"
+    ],
+    "aliases": [
+      "WCAG"
+    ],
+    "id": "web-content-accessibility-guidelines"
+  },
+  {
+    "en": "Accessible Rich Internet Applications",
+    "zh": "无障碍富互联网应用规范",
+    "domains": [
+      "gamedesign-22"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "framework"
+    ],
+    "aliases": [
+      "WAI-ARIA"
+    ],
+    "id": "accessible-rich-internet-applications"
+  },
+  {
+    "en": "Authoring Tool Accessibility Guidelines",
+    "zh": "创作工具无障碍指南",
+    "domains": [
+      "gamedesign-22"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "framework"
+    ],
+    "aliases": [
+      "ATAG"
+    ],
+    "id": "authoring-tool-accessibility-guidelines"
+  },
+  {
+    "en": "User Agent Accessibility Guidelines",
+    "zh": "用户代理无障碍指南",
+    "domains": [
+      "gamedesign-22"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "framework"
+    ],
+    "aliases": [
+      "UAAG"
+    ],
+    "id": "user-agent-accessibility-guidelines"
+  },
+  {
+    "en": "Xbox Accessibility Guidelines",
+    "zh": "微软游戏无障碍指南",
+    "domains": [
+      "gamedesign-22"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "framework"
+    ],
+    "aliases": [
+      "XAG"
+    ],
+    "id": "xbox-accessibility-guidelines"
+  },
+  {
+    "en": "Game Accessibility Guidelines",
+    "zh": "游戏无障碍设计指南",
+    "domains": [
+      "gamedesign-22"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "framework"
+    ],
+    "id": "game-accessibility-guidelines"
+  },
+  {
+    "en": "Perceivable",
+    "zh": "可感知",
+    "domains": [
+      "gamedesign-22"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "principle"
+    ],
+    "id": "perceivable"
+  },
+  {
+    "en": "Operable",
+    "zh": "可操作",
+    "domains": [
+      "gamedesign-22"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "principle"
+    ],
+    "id": "operable"
+  },
+  {
+    "en": "Understandable",
+    "zh": "可理解",
+    "domains": [
+      "gamedesign-22"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "principle"
+    ],
+    "id": "understandable"
+  },
+  {
+    "en": "Robust",
+    "zh": "稳健性",
+    "domains": [
+      "gamedesign-22"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "principle"
+    ],
+    "id": "robust"
+  },
+  {
+    "en": "Equitable Use",
+    "zh": "公平使用",
+    "domains": [
+      "gamedesign-22"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "principle"
+    ],
+    "id": "equitable-use"
+  },
+  {
+    "en": "Flexibility in Use",
+    "zh": "灵活使用",
+    "domains": [
+      "gamedesign-22"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "principle"
+    ],
+    "id": "flexibility-in-use"
+  },
+  {
+    "en": "Simple and Intuitive Use",
+    "zh": "简单直观的使用",
+    "domains": [
+      "gamedesign-22"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "principle"
+    ],
+    "id": "simple-and-intuitive-use"
+  },
+  {
+    "en": "Perceptible Information",
+    "zh": "可感知的信息",
+    "domains": [
+      "gamedesign-22"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "principle"
+    ],
+    "id": "perceptible-information"
+  },
+  {
+    "en": "Low Physical Effort",
+    "zh": "低体力负担",
+    "domains": [
+      "gamedesign-22"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "principle"
+    ],
+    "id": "low-physical-effort"
+  },
+  {
+    "en": "Size and Space for Approach and Use",
+    "zh": "便于接近和使用的尺寸与空间",
+    "domains": [
+      "gamedesign-22"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "principle"
+    ],
+    "id": "size-and-space-for-approach-and-use"
+  },
+  {
+    "en": "Screen Magnification",
+    "zh": "屏幕放大",
+    "domains": [
+      "gamedesign-22"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "screen-magnification"
+  },
+  {
+    "en": "Text-to-Speech",
+    "zh": "文本转语音",
+    "domains": [
+      "gamedesign-22"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "technique"
+    ],
+    "aliases": [
+      "TTS"
+    ],
+    "id": "text-to-speech"
+  },
+  {
+    "en": "Speech-to-Text",
+    "zh": "语音转文字",
+    "domains": [
+      "gamedesign-22"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "technique"
+    ],
+    "aliases": [
+      "STT"
+    ],
+    "id": "speech-to-text"
+  },
+  {
+    "en": "Menu Narration",
+    "zh": "菜单朗读",
+    "domains": [
+      "gamedesign-22"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "menu-narration"
+  },
+  {
+    "en": "UI Narration",
+    "zh": "界面朗读",
+    "domains": [
+      "gamedesign-22"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "ui-narration"
+  },
+  {
+    "en": "Descriptive Transcript",
+    "zh": "描述性文字稿",
+    "domains": [
+      "gamedesign-22"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "descriptive-transcript"
+  },
+  {
+    "en": "Open Captions",
+    "zh": "内嵌字幕",
+    "domains": [
+      "gamedesign-22"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "open-captions"
+  }
+]

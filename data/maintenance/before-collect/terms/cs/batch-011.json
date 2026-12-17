@@ -1,0 +1,1122 @@
+[
+  {
+    "en": "Sorting Stability",
+    "zh": "排序稳定性",
+    "domains": [
+      "cs-20"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "sorting-stability"
+  },
+  {
+    "en": "Sort Key",
+    "zh": "排序键",
+    "domains": [
+      "cs-20"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "sort-key"
+  },
+  {
+    "en": "Lexicographic Order",
+    "zh": "字典序",
+    "domains": [
+      "cs-20"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "lexicographic-order"
+  },
+  {
+    "en": "Natural Order",
+    "zh": "自然序",
+    "domains": [
+      "cs-20"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "natural-order"
+  },
+  {
+    "en": "Strict Weak Order",
+    "zh": "严格弱序",
+    "domains": [
+      "cs-20"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "strict-weak-order"
+  },
+  {
+    "en": "Comparator",
+    "zh": "比较器",
+    "domains": [
+      "cs-20"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "comparator"
+  },
+  {
+    "en": "Collation",
+    "zh": "排序规则",
+    "domains": [
+      "cs-20"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "collation"
+  },
+  {
+    "en": "External Run",
+    "zh": "外部归并段",
+    "domains": [
+      "cs-20"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "external-run"
+  },
+  {
+    "en": "Replacement Heap",
+    "zh": "置换堆",
+    "domains": [
+      "cs-20"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "replacement-heap"
+  },
+  {
+    "en": "Polyphase Distribution",
+    "zh": "多相分配",
+    "domains": [
+      "cs-20"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "polyphase-distribution"
+  },
+  {
+    "en": "Sentinel Search",
+    "zh": "哨兵搜索",
+    "domains": [
+      "cs-21"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "sentinel-search"
+  },
+  {
+    "en": "Block Search",
+    "zh": "分块搜索",
+    "domains": [
+      "cs-21"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "block-search"
+  },
+  {
+    "en": "Uniform Binary Search",
+    "zh": "均匀二分搜索",
+    "domains": [
+      "cs-21"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "uniform-binary-search"
+  },
+  {
+    "en": "Doubling Search",
+    "zh": "倍增搜索",
+    "domains": [
+      "cs-21"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "doubling-search"
+  },
+  {
+    "en": "IDA Star Search",
+    "zh": "迭代加深A星搜索",
+    "domains": [
+      "cs-21"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "ida-star-search"
+  },
+  {
+    "en": "Genetic Search",
+    "zh": "遗传搜索",
+    "domains": [
+      "cs-21"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "genetic-search"
+  },
+  {
+    "en": "Randomized Search",
+    "zh": "随机化搜索",
+    "domains": [
+      "cs-21"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "randomized-search"
+  },
+  {
+    "en": "Minimax Search",
+    "zh": "极小极大搜索",
+    "domains": [
+      "cs-21"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "minimax-search"
+  },
+  {
+    "en": "Negamax Search",
+    "zh": "Negamax搜索",
+    "domains": [
+      "cs-21"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "negamax-search"
+  },
+  {
+    "en": "Expectimax Search",
+    "zh": "期望极大搜索",
+    "domains": [
+      "cs-21"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "expectimax-search"
+  },
+  {
+    "en": "NegaScout Search",
+    "zh": "NegaScout搜索",
+    "domains": [
+      "cs-21"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "negascout-search"
+  },
+  {
+    "en": "Proof Number Search",
+    "zh": "证明数搜索",
+    "domains": [
+      "cs-21"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "proof-number-search"
+  },
+  {
+    "en": "Goal Test",
+    "zh": "目标测试",
+    "domains": [
+      "cs-21"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "goal-test"
+  },
+  {
+    "en": "Pattern Database",
+    "zh": "模式数据库",
+    "domains": [
+      "cs-21"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pattern-database"
+  },
+  {
+    "en": "Relaxed Problem",
+    "zh": "松弛问题",
+    "domains": [
+      "cs-21"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "relaxed-problem"
+  },
+  {
+    "en": "Depth Limit",
+    "zh": "深度限制",
+    "domains": [
+      "cs-21"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "depth-limit"
+  },
+  {
+    "en": "Cutoff Test",
+    "zh": "截止测试",
+    "domains": [
+      "cs-21"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cutoff-test"
+  },
+  {
+    "en": "Visited Set",
+    "zh": "已访问集合",
+    "domains": [
+      "cs-21"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "visited-set"
+  },
+  {
+    "en": "Priority Frontier",
+    "zh": "优先前沿",
+    "domains": [
+      "cs-21"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "priority-frontier"
+  },
+  {
+    "en": "Frontier Search",
+    "zh": "前沿搜索",
+    "domains": [
+      "cs-21"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "frontier-search"
+  },
+  {
+    "en": "Meet In The Middle",
+    "zh": "中间相遇",
+    "domains": [
+      "cs-21"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "meet-in-the-middle"
+  },
+  {
+    "en": "Depth Limited Search",
+    "zh": "深度限制搜索",
+    "domains": [
+      "cs-21"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "depth-limited-search"
+  },
+  {
+    "en": "Constraint Search",
+    "zh": "约束搜索",
+    "domains": [
+      "cs-21"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "constraint-search"
+  },
+  {
+    "en": "DPLL Algorithm",
+    "zh": "DPLL算法",
+    "domains": [
+      "cs-21"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "dpll-algorithm"
+  },
+  {
+    "en": "CDCL Solver",
+    "zh": "CDCL求解器",
+    "domains": [
+      "cs-21"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cdcl-solver"
+  },
+  {
+    "en": "Resolution Search",
+    "zh": "归结搜索",
+    "domains": [
+      "cs-21"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "resolution-search"
+  },
+  {
+    "en": "Unification Algorithm",
+    "zh": "合一算法",
+    "domains": [
+      "cs-21"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "unification-algorithm"
+  },
+  {
+    "en": "Term Rewriting",
+    "zh": "项重写",
+    "domains": [
+      "cs-21"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "term-rewriting"
+  },
+  {
+    "en": "Decision Procedure",
+    "zh": "判定过程",
+    "domains": [
+      "cs-21"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "decision-procedure"
+  },
+  {
+    "en": "Symbolic Execution",
+    "zh": "符号执行",
+    "domains": [
+      "cs-21"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "symbolic-execution"
+  },
+  {
+    "en": "Concolic Testing",
+    "zh": "具体符号执行测试",
+    "domains": [
+      "cs-21"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "concolic-testing"
+  },
+  {
+    "en": "Fuzzing Search",
+    "zh": "模糊测试搜索",
+    "domains": [
+      "cs-21"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "fuzzing-search"
+  },
+  {
+    "en": "One Sided Error",
+    "zh": "单侧错误",
+    "domains": [
+      "cs-21"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "one-sided-error"
+  },
+  {
+    "en": "Two Sided Error",
+    "zh": "双侧错误",
+    "domains": [
+      "cs-21"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "two-sided-error"
+  },
+  {
+    "en": "Derandomization",
+    "zh": "去随机化",
+    "domains": [
+      "cs-21"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "derandomization"
+  },
+  {
+    "en": "Sampling Search",
+    "zh": "采样搜索",
+    "domains": [
+      "cs-21"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "sampling-search"
+  },
+  {
+    "en": "Binary Decision Diagram",
+    "zh": "二叉决策图",
+    "domains": [
+      "cs-21"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "binary-decision-diagram"
+  },
+  {
+    "en": "Unweighted Graph",
+    "zh": "无权图",
+    "domains": [
+      "cs-22"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "unweighted-graph"
+  },
+  {
+    "en": "Simple Graph",
+    "zh": "简单图",
+    "domains": [
+      "cs-22"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "simple-graph"
+  },
+  {
+    "en": "Multigraph",
+    "zh": "多重图",
+    "domains": [
+      "cs-22"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "multigraph"
+  },
+  {
+    "en": "Pseudograph",
+    "zh": "伪图",
+    "domains": [
+      "cs-22"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pseudograph"
+  },
+  {
+    "en": "Complete Bipartite Graph",
+    "zh": "完全二分图",
+    "domains": [
+      "cs-22"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "complete-bipartite-graph"
+  },
+  {
+    "en": "Regular Graph",
+    "zh": "正则图",
+    "domains": [
+      "cs-22"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "regular-graph"
+  },
+  {
+    "en": "Sparse Graph",
+    "zh": "稀疏图",
+    "domains": [
+      "cs-22"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "sparse-graph"
+  },
+  {
+    "en": "Dense Graph",
+    "zh": "稠密图",
+    "domains": [
+      "cs-22"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "dense-graph"
+  },
+  {
+    "en": "Graph Order",
+    "zh": "图阶",
+    "domains": [
+      "cs-22"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "graph-order"
+  },
+  {
+    "en": "Graph Size",
+    "zh": "图规模",
+    "domains": [
+      "cs-22"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "graph-size"
+  },
+  {
+    "en": "Vertex",
+    "zh": "顶点",
+    "domains": [
+      "cs-22"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "vertex"
+  },
+  {
+    "en": "Arc",
+    "zh": "弧",
+    "domains": [
+      "cs-22"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "arc"
+  },
+  {
+    "en": "Self Loop",
+    "zh": "自环",
+    "domains": [
+      "cs-22"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "self-loop"
+  },
+  {
+    "en": "Parallel Edge",
+    "zh": "平行边",
+    "domains": [
+      "cs-22"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "parallel-edge"
+  },
+  {
+    "en": "Incident Edge",
+    "zh": "关联边",
+    "domains": [
+      "cs-22"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "incident-edge"
+  },
+  {
+    "en": "Edge List",
+    "zh": "边列表",
+    "domains": [
+      "cs-22"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "edge-list"
+  },
+  {
+    "en": "Incidence Matrix",
+    "zh": "关联矩阵",
+    "domains": [
+      "cs-22"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "incidence-matrix"
+  },
+  {
+    "en": "Degree",
+    "zh": "度",
+    "domains": [
+      "cs-22"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "degree"
+  },
+  {
+    "en": "Walk",
+    "zh": "游走",
+    "domains": [
+      "cs-22"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "walk"
+  },
+  {
+    "en": "Trail",
+    "zh": "迹",
+    "domains": [
+      "cs-22"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "trail"
+  },
+  {
+    "en": "Path",
+    "zh": "路径",
+    "domains": [
+      "cs-22"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "path"
+  },
+  {
+    "en": "Circuit",
+    "zh": "回路",
+    "domains": [
+      "cs-22"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "circuit"
+  },
+  {
+    "en": "Connected Graph",
+    "zh": "连通图",
+    "domains": [
+      "cs-22"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "connected-graph"
+  },
+  {
+    "en": "Strongly Connected",
+    "zh": "强连通",
+    "domains": [
+      "cs-22"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "strongly-connected"
+  },
+  {
+    "en": "Weakly Connected",
+    "zh": "弱连通",
+    "domains": [
+      "cs-22"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "weakly-connected"
+  },
+  {
+    "en": "Biconnected Graph",
+    "zh": "双连通图",
+    "domains": [
+      "cs-22"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "biconnected-graph"
+  },
+  {
+    "en": "Single Source Shortest Path",
+    "zh": "单源最短路径",
+    "domains": [
+      "cs-22"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "single-source-shortest-path"
+  },
+  {
+    "en": "All Pairs Shortest Path",
+    "zh": "全点对最短路径",
+    "domains": [
+      "cs-22"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "all-pairs-shortest-path"
+  },
+  {
+    "en": "Dijkstra Algorithm",
+    "zh": "Dijkstra算法",
+    "domains": [
+      "cs-22"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "dijkstra-algorithm"
+  },
+  {
+    "en": "A Star Algorithm",
+    "zh": "A星算法",
+    "domains": [
+      "cs-22"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "a-star-algorithm"
+  },
+  {
+    "en": "DAG Shortest Path",
+    "zh": "DAG最短路径",
+    "domains": [
+      "cs-22"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "dag-shortest-path"
+  },
+  {
+    "en": "Kruskal Algorithm",
+    "zh": "Kruskal算法",
+    "domains": [
+      "cs-22"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "kruskal-algorithm"
+  },
+  {
+    "en": "Prim Algorithm",
+    "zh": "Prim算法",
+    "domains": [
+      "cs-22"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "prim-algorithm"
+  }
+]

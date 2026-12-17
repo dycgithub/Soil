@@ -1,0 +1,971 @@
+[
+  {
+    "en": "Birch Forest",
+    "zh": "白桦林",
+    "domains": [
+      "visual-54"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "birch-forest"
+  },
+  {
+    "en": "Pine Woodland",
+    "zh": "松林",
+    "domains": [
+      "visual-54"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "pine-woodland"
+  },
+  {
+    "en": "Cypress Swamp",
+    "zh": "柏树沼泽",
+    "domains": [
+      "visual-54"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cypress-swamp"
+  },
+  {
+    "en": "Mudflat",
+    "zh": "泥滩",
+    "domains": [
+      "visual-54"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "mudflat"
+  },
+  {
+    "en": "Dune Vegetation",
+    "zh": "沙丘植被",
+    "domains": [
+      "visual-54"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "dune-vegetation"
+  },
+  {
+    "en": "Oasis Vegetation",
+    "zh": "绿洲植被",
+    "domains": [
+      "visual-54"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "oasis-vegetation"
+  },
+  {
+    "en": "Rock Garden",
+    "zh": "岩石花园",
+    "domains": [
+      "visual-54"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "rock-garden"
+  },
+  {
+    "en": "Alpine Scree",
+    "zh": "高山碎石坡植被",
+    "domains": [
+      "visual-54"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "alpine-scree"
+  },
+  {
+    "en": "Cloud Garden",
+    "zh": "云雾植物群落",
+    "domains": [
+      "visual-54"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cloud-garden"
+  },
+  {
+    "en": "Ecosystem",
+    "zh": "生态系统",
+    "domains": [
+      "visual-55",
+      "ecology"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ecosystem"
+  },
+  {
+    "en": "Habitat",
+    "zh": "栖息地",
+    "domains": [
+      "visual-55",
+      "ecology"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "habitat"
+  },
+  {
+    "en": "Primary Consumer",
+    "zh": "初级消费者",
+    "domains": [
+      "visual-55"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "primary-consumer"
+  },
+  {
+    "en": "Foundation Species",
+    "zh": "基础种",
+    "domains": [
+      "visual-55"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "foundation-species"
+  },
+  {
+    "en": "Umbrella Species",
+    "zh": "伞护种",
+    "domains": [
+      "visual-55"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "umbrella-species"
+  },
+  {
+    "en": "Flagship Species",
+    "zh": "旗舰种",
+    "domains": [
+      "visual-55"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "flagship-species"
+  },
+  {
+    "en": "Native Species",
+    "zh": "本地种",
+    "domains": [
+      "visual-55"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "native-species"
+  },
+  {
+    "en": "Migratory Species",
+    "zh": "迁徙种",
+    "domains": [
+      "visual-55"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "migratory-species"
+  },
+  {
+    "en": "Predation",
+    "zh": "捕食",
+    "domains": [
+      "visual-55",
+      "ecology"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "predation"
+  },
+  {
+    "en": "Competition",
+    "zh": "竞争",
+    "domains": [
+      "visual-55",
+      "ecology"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "competition"
+  },
+  {
+    "en": "Primary Succession",
+    "zh": "初生演替",
+    "domains": [
+      "visual-55"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "primary-succession"
+  },
+  {
+    "en": "Secondary Succession",
+    "zh": "次生演替",
+    "domains": [
+      "visual-55"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "secondary-succession"
+  },
+  {
+    "en": "Biodiversity",
+    "zh": "生物多样性",
+    "domains": [
+      "visual-55",
+      "biology",
+      "ecology"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "biodiversity"
+  },
+  {
+    "en": "Species Richness",
+    "zh": "物种丰富度",
+    "domains": [
+      "visual-55"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "species-richness"
+  },
+  {
+    "en": "Ecological Corridor",
+    "zh": "生态廊道",
+    "domains": [
+      "visual-55"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ecological-corridor"
+  },
+  {
+    "en": "Edge Effect",
+    "zh": "边缘效应",
+    "domains": [
+      "visual-55"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "edge-effect"
+  },
+  {
+    "en": "Carbon Cycle",
+    "zh": "碳循环",
+    "domains": [
+      "visual-55",
+      "ecology"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "carbon-cycle"
+  },
+  {
+    "en": "Nitrogen Cycle",
+    "zh": "氮循环",
+    "domains": [
+      "visual-55",
+      "ecology"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "nitrogen-cycle"
+  },
+  {
+    "en": "Phosphorus Cycle",
+    "zh": "磷循环",
+    "domains": [
+      "visual-55"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "phosphorus-cycle"
+  },
+  {
+    "en": "Water Cycle",
+    "zh": "水循环",
+    "domains": [
+      "visual-55"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "water-cycle"
+  },
+  {
+    "en": "Nutrient Cycling",
+    "zh": "养分循环",
+    "domains": [
+      "visual-55"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "nutrient-cycling"
+  },
+  {
+    "en": "Carbon Sequestration",
+    "zh": "碳封存",
+    "domains": [
+      "visual-55"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "carbon-sequestration"
+  },
+  {
+    "en": "Primary Productivity",
+    "zh": "初级生产力",
+    "domains": [
+      "visual-55",
+      "ecology"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "primary-productivity"
+  },
+  {
+    "en": "Net Primary Productivity",
+    "zh": "净初级生产力",
+    "domains": [
+      "visual-55"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "net-primary-productivity"
+  },
+  {
+    "en": "Respiration",
+    "zh": "呼吸作用",
+    "domains": [
+      "visual-55"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "respiration"
+  },
+  {
+    "en": "Mineralization",
+    "zh": "矿化",
+    "domains": [
+      "visual-55"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "mineralization"
+  },
+  {
+    "en": "Nitrification",
+    "zh": "硝化",
+    "domains": [
+      "visual-55"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "nitrification"
+  },
+  {
+    "en": "Denitrification",
+    "zh": "反硝化",
+    "domains": [
+      "visual-55"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "denitrification"
+  },
+  {
+    "en": "Eutrophication",
+    "zh": "富营养化",
+    "domains": [
+      "visual-55"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "eutrophication"
+  },
+  {
+    "en": "Biomagnification",
+    "zh": "生物放大",
+    "domains": [
+      "visual-55"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "biomagnification"
+  },
+  {
+    "en": "Bioaccumulation",
+    "zh": "生物累积",
+    "domains": [
+      "visual-55"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bioaccumulation"
+  },
+  {
+    "en": "Ecological Restoration",
+    "zh": "生态修复",
+    "domains": [
+      "visual-55"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ecological-restoration"
+  },
+  {
+    "en": "Rewilding",
+    "zh": "再野化",
+    "domains": [
+      "visual-55"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "rewilding"
+  },
+  {
+    "en": "Conservation Biology",
+    "zh": "保护生物学",
+    "domains": [
+      "visual-55"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "conservation-biology"
+  },
+  {
+    "en": "Wildlife Management",
+    "zh": "野生动物管理",
+    "domains": [
+      "visual-55"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "wildlife-management"
+  },
+  {
+    "en": "Protected Area",
+    "zh": "保护区",
+    "domains": [
+      "visual-55"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "protected-area"
+  },
+  {
+    "en": "National Park",
+    "zh": "国家公园",
+    "domains": [
+      "visual-55"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "national-park"
+  },
+  {
+    "en": "Nature Reserve",
+    "zh": "自然保护区",
+    "domains": [
+      "visual-55"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "nature-reserve"
+  },
+  {
+    "en": "Biosphere Reserve",
+    "zh": "生物圈保护区",
+    "domains": [
+      "visual-55"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "biosphere-reserve"
+  },
+  {
+    "en": "Marine Protected Area",
+    "zh": "海洋保护区",
+    "domains": [
+      "visual-55"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "marine-protected-area"
+  },
+  {
+    "en": "Wildlife Sanctuary",
+    "zh": "野生动物庇护所",
+    "domains": [
+      "visual-55"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "wildlife-sanctuary"
+  },
+  {
+    "en": "Ramsar Wetland",
+    "zh": "拉姆萨尔湿地",
+    "domains": [
+      "visual-55"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ramsar-wetland"
+  },
+  {
+    "en": "Habitat Restoration",
+    "zh": "栖息地修复",
+    "domains": [
+      "visual-55"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "habitat-restoration"
+  },
+  {
+    "en": "River Restoration",
+    "zh": "河流修复",
+    "domains": [
+      "visual-55"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "river-restoration"
+  },
+  {
+    "en": "Wetland Restoration",
+    "zh": "湿地修复",
+    "domains": [
+      "visual-55"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "wetland-restoration"
+  },
+  {
+    "en": "Forest Restoration",
+    "zh": "森林修复",
+    "domains": [
+      "visual-55"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "forest-restoration"
+  },
+  {
+    "en": "Reforestation",
+    "zh": "再造林",
+    "domains": [
+      "visual-55"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "reforestation"
+  },
+  {
+    "en": "Afforestation",
+    "zh": "植树造林",
+    "domains": [
+      "visual-55"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "afforestation"
+  },
+  {
+    "en": "Agroforestry",
+    "zh": "农林复合",
+    "domains": [
+      "visual-55"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "agroforestry"
+  },
+  {
+    "en": "Permaculture",
+    "zh": "永续农业",
+    "domains": [
+      "visual-55"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "permaculture"
+  },
+  {
+    "en": "Ecological Design",
+    "zh": "生态设计",
+    "domains": [
+      "visual-55"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ecological-design"
+  },
+  {
+    "en": "Bonding Course",
+    "zh": "拉结层",
+    "domains": [
+      "visual-49"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bonding-course"
+  },
+  {
+    "en": "Belt Course",
+    "zh": "腰带线",
+    "domains": [
+      "visual-49"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "belt-course"
+  },
+  {
+    "en": "Water Table",
+    "zh": "勒脚线",
+    "domains": [
+      "visual-49"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "water-table"
+  },
+  {
+    "en": "Sill Course",
+    "zh": "窗台线脚",
+    "domains": [
+      "visual-49"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sill-course"
+  },
+  {
+    "en": "Impost",
+    "zh": "拱基",
+    "domains": [
+      "visual-49"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "impost"
+  },
+  {
+    "en": "Hood Mould",
+    "zh": "门窗罩线",
+    "domains": [
+      "visual-49"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "hood-mould"
+  },
+  {
+    "en": "Label Mould",
+    "zh": "门窗滴水线",
+    "domains": [
+      "visual-49"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "label-mould"
+  },
+  {
+    "en": "Dripstone",
+    "zh": "滴水石",
+    "domains": [
+      "visual-49"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "dripstone"
+  },
+  {
+    "en": "Boss",
+    "zh": "饰石",
+    "domains": [
+      "visual-49"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "boss"
+  },
+  {
+    "en": "Egg-and-Dart",
+    "zh": "蛋箭饰",
+    "domains": [
+      "visual-49"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "egg-and-dart"
+  },
+  {
+    "en": "Bead-and-Reel",
+    "zh": "珠串饰",
+    "domains": [
+      "visual-49"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bead-and-reel"
+  },
+  {
+    "en": "Acanthus Leaf",
+    "zh": "爵床叶饰",
+    "domains": [
+      "visual-49"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "acanthus-leaf"
+  },
+  {
+    "en": "Rinceau",
+    "zh": "藤蔓饰",
+    "domains": [
+      "visual-49"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "rinceau"
+  },
+  {
+    "en": "Fret Grecian",
+    "zh": "希腊回纹",
+    "domains": [
+      "visual-49"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "fret-grecian"
+  },
+  {
+    "en": "Interlace",
+    "zh": "交织纹",
+    "domains": [
+      "visual-49"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "interlace"
+  },
+  {
+    "en": "Stucco",
+    "zh": "灰泥饰面",
+    "domains": [
+      "visual-49"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "stucco"
+  },
+  {
+    "en": "Terrazzo",
+    "zh": "水磨石",
+    "domains": [
+      "visual-49"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "terrazzo"
+  },
+  {
+    "en": "Quarry Tile",
+    "zh": "缸砖",
+    "domains": [
+      "visual-49"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "quarry-tile"
+  },
+  {
+    "en": "Coffered Ceiling",
+    "zh": "藻井天花",
+    "domains": [
+      "visual-49"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "coffered-ceiling"
+  },
+  {
+    "en": "Barrel Ceiling",
+    "zh": "筒拱天花",
+    "domains": [
+      "visual-49"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "barrel-ceiling"
+  }
+]

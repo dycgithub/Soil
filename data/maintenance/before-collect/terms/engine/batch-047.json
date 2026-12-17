@@ -1,0 +1,1122 @@
+[
+  {
+    "en": "Material Expression Texture Sample ParameterMesh",
+    "zh": "网格纹理采样参数",
+    "domains": [
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "material-expression-texture-sample-parametermesh"
+  },
+  {
+    "en": "Material Expression Texture Sample ParameterVirtual",
+    "zh": "虚拟纹理采样参数",
+    "domains": [
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "material-expression-texture-sample-parametervirtual"
+  },
+  {
+    "en": "Material Expression Texture Sample ParameterExternal",
+    "zh": "外部纹理采样参数",
+    "domains": [
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "material-expression-texture-sample-parameterexternal"
+  },
+  {
+    "en": "Material Expression Runtime Virtual Texture Output",
+    "zh": "运行时虚拟纹理输出表达式",
+    "domains": [
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "material-expression-runtime-virtual-texture-output"
+  },
+  {
+    "en": "Material Expression Landscape Layer Weight",
+    "zh": "地形图层权重表达式",
+    "domains": [
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "material-expression-landscape-layer-weight"
+  },
+  {
+    "en": "Material Expression Landscape Layer Blend",
+    "zh": "地形图层混合表达式",
+    "domains": [
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "material-expression-landscape-layer-blend"
+  },
+  {
+    "en": "Material Expression VertexInterpolator",
+    "zh": "顶点插值表达式",
+    "domains": [
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "material-expression-vertexinterpolator"
+  },
+  {
+    "en": "Material Expression SpeedTree",
+    "zh": "风速树表达式",
+    "domains": [
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "material-expression-speedtree"
+  },
+  {
+    "en": "Material Function Instance",
+    "zh": "材质函数实例",
+    "domains": [
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "material-function-instance"
+  },
+  {
+    "en": "Material Function Call",
+    "zh": "材质函数调用",
+    "domains": [
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "material-function-call"
+  },
+  {
+    "en": "Material Function Input",
+    "zh": "材质函数输入",
+    "domains": [
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "material-function-input"
+  },
+  {
+    "en": "Material Function Output",
+    "zh": "材质函数输出",
+    "domains": [
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "material-function-output"
+  },
+  {
+    "en": "Material Function Category",
+    "zh": "材质函数分类",
+    "domains": [
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "material-function-category"
+  },
+  {
+    "en": "Material Layer Function",
+    "zh": "材质层函数",
+    "domains": [
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "material-layer-function"
+  },
+  {
+    "en": "Material Layer Parameter",
+    "zh": "材质层参数",
+    "domains": [
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "material-layer-parameter"
+  },
+  {
+    "en": "Material Designer",
+    "zh": "材质设计器",
+    "domains": [
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "material-designer"
+  },
+  {
+    "en": "Material Analyzer",
+    "zh": "材质分析器",
+    "domains": [
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "material-analyzer"
+  },
+  {
+    "en": "Material Audit",
+    "zh": "材质审计",
+    "domains": [
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "material-audit"
+  },
+  {
+    "en": "SceneManager.LoadScene",
+    "zh": "加载场景",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "scenemanager-loadscene"
+  },
+  {
+    "en": "SceneManager.CreateScene",
+    "zh": "创建场景",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "scenemanager-createscene"
+  },
+  {
+    "en": "SceneManager.MergeScenes",
+    "zh": "合并场景",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "scenemanager-mergescenes"
+  },
+  {
+    "en": "SceneManager.MoveGameObjectToScene",
+    "zh": "移动对象到场景",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "scenemanager-movegameobjecttoscene"
+  },
+  {
+    "en": "SceneManager.GetSceneByPath",
+    "zh": "按路径获取场景",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "scenemanager-getscenebypath"
+  },
+  {
+    "en": "SceneSetup",
+    "zh": "场景设置",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "scenesetup"
+  },
+  {
+    "en": "SceneTreeDock",
+    "zh": "Godot场景树面板",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "scenetreedock"
+  },
+  {
+    "en": "Scene Dock",
+    "zh": "Godot场景面板",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "scene-dock"
+  },
+  {
+    "en": "Editable Children",
+    "zh": "可编辑子节点",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "editable-children"
+  },
+  {
+    "en": "Inherited Scene",
+    "zh": "继承场景",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "inherited-scene"
+  },
+  {
+    "en": "Scene Inheritance",
+    "zh": "场景继承",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "scene-inheritance"
+  },
+  {
+    "en": "Scene Unique Node",
+    "zh": "场景唯一节点",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "scene-unique-node"
+  },
+  {
+    "en": "Owner Property",
+    "zh": "所有者属性",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "owner-property"
+  },
+  {
+    "en": "Unique Name In Owner",
+    "zh": "所有者内唯一名称",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "unique-name-in-owner"
+  },
+  {
+    "en": "Scene Instantiation",
+    "zh": "场景实例化",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "scene-instantiation"
+  },
+  {
+    "en": "Level Browser",
+    "zh": "关卡浏览器",
+    "domains": [
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "level-browser"
+  },
+  {
+    "en": "Layers Panel",
+    "zh": "图层面板",
+    "domains": [
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "layers-panel"
+  },
+  {
+    "en": "Data Layers Panel",
+    "zh": "数据层面板",
+    "domains": [
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "data-layers-panel"
+  },
+  {
+    "en": "One File Per Actor",
+    "zh": "单演员文件",
+    "domains": [
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "one-file-per-actor"
+  },
+  {
+    "en": "Level Editor Subsystem",
+    "zh": "关卡编辑器子系统",
+    "domains": [
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "level-editor-subsystem"
+  },
+  {
+    "en": "Editor Utility Blueprint",
+    "zh": "编辑器工具蓝图",
+    "domains": [
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "editor-utility-blueprint"
+  },
+  {
+    "en": "Unity Frame Debugger",
+    "zh": "Unity帧调试器",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "unity-frame-debugger"
+  },
+  {
+    "en": "Rendering Debugger",
+    "zh": "渲染调试器",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "rendering-debugger"
+  },
+  {
+    "en": "Render Graph Viewer",
+    "zh": "渲染图查看器",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "render-graph-viewer"
+  },
+  {
+    "en": "GPU Usage Profiler",
+    "zh": "GPU使用分析器",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "gpu-usage-profiler"
+  },
+  {
+    "en": "Memory Profiler Module",
+    "zh": "内存分析器模块",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "memory-profiler-module"
+  },
+  {
+    "en": "Rendering Statistics",
+    "zh": "渲染统计",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "rendering-statistics"
+  },
+  {
+    "en": "Overdraw View",
+    "zh": "过度绘制视图",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "overdraw-view"
+  },
+  {
+    "en": "Mipmaps View",
+    "zh": "Mipmap视图",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "mipmaps-view"
+  },
+  {
+    "en": "Physics Debugger",
+    "zh": "物理调试器",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "physics-debugger"
+  },
+  {
+    "en": "Visual Effect Graph Debugger",
+    "zh": "视觉效果图调试器",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "visual-effect-graph-debugger"
+  },
+  {
+    "en": "Unreal Insights",
+    "zh": "虚幻洞察",
+    "domains": [
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "unreal-insights"
+  },
+  {
+    "en": "GPU Visualizer",
+    "zh": "GPU可视化器",
+    "domains": [
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "gpu-visualizer"
+  },
+  {
+    "en": "Shader Complexity",
+    "zh": "着色器复杂度",
+    "domains": [
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "shader-complexity"
+  },
+  {
+    "en": "Quad Overdraw",
+    "zh": "四边形过度绘制",
+    "domains": [
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "quad-overdraw"
+  },
+  {
+    "en": "Stationary Light Overlap",
+    "zh": "静态灯光重叠",
+    "domains": [
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "stationary-light-overlap"
+  },
+  {
+    "en": "Shader Print",
+    "zh": "着色器打印",
+    "domains": [
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "shader-print"
+  },
+  {
+    "en": "Render Target Viewer",
+    "zh": "渲染目标查看器",
+    "domains": [
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "render-target-viewer"
+  },
+  {
+    "en": "Buffer Visualization",
+    "zh": "缓冲可视化",
+    "domains": [
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "buffer-visualization"
+  },
+  {
+    "en": "Godot Remote Inspector",
+    "zh": "Godot远程检视器",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "godot-remote-inspector"
+  },
+  {
+    "en": "Godot Profiler",
+    "zh": "Godot分析器",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "godot-profiler"
+  },
+  {
+    "en": "Godot Visual Profiler",
+    "zh": "Godot可视分析器",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "godot-visual-profiler"
+  },
+  {
+    "en": "Godot Network Profiler",
+    "zh": "Godot网络分析器",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "godot-network-profiler"
+  },
+  {
+    "en": "Godot Monitors",
+    "zh": "Godot监视器",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "godot-monitors"
+  },
+  {
+    "en": "Godot Frame Time",
+    "zh": "Godot帧时间",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "godot-frame-time"
+  },
+  {
+    "en": "Godot Rendering Method",
+    "zh": "Godot渲染方法",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "godot-rendering-method"
+  },
+  {
+    "en": "Godot Debug Draw",
+    "zh": "Godot调试绘制",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "godot-debug-draw"
+  },
+  {
+    "en": "Godot GPU Particles Debug",
+    "zh": "Godot GPU粒子调试",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "godot-gpu-particles-debug-godot"
+  },
+  {
+    "en": "Godot Scene Debugger",
+    "zh": "Godot场景调试器",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "godot-scene-debugger"
+  },
+  {
+    "en": "Camera Actor",
+    "zh": "摄像机演员",
+    "domains": [
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "camera-actor"
+  },
+  {
+    "en": "Cine Camera Component",
+    "zh": "电影摄像机组件",
+    "domains": [
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "cine-camera-component"
+  },
+  {
+    "en": "Cine Camera Lens",
+    "zh": "电影摄像机镜头",
+    "domains": [
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "cine-camera-lens"
+  },
+  {
+    "en": "Cine Camera Filmback",
+    "zh": "电影摄像机胶片背板",
+    "domains": [
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "cine-camera-filmback"
+  },
+  {
+    "en": "Cine Camera Focus Settings",
+    "zh": "电影摄像机对焦设置",
+    "domains": [
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "cine-camera-focus-settings"
+  },
+  {
+    "en": "Cine Camera Focus Method",
+    "zh": "电影摄像机对焦方式",
+    "domains": [
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "cine-camera-focus-method"
+  },
+  {
+    "en": "Camera Modifier",
+    "zh": "摄像机修改器",
+    "domains": [
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "camera-modifier"
+  },
+  {
+    "en": "Camera Shake Base",
+    "zh": "摄像机震动基类",
+    "domains": [
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "camera-shake-base"
+  },
+  {
+    "en": "Matinee Camera Shake",
+    "zh": "Matinee摄像机震动",
+    "domains": [
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "matinee-camera-shake"
+  },
+  {
+    "en": "Legacy Camera Shake",
+    "zh": "旧版摄像机震动",
+    "domains": [
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "legacy-camera-shake"
+  },
+  {
+    "en": "Camera Animation",
+    "zh": "摄像机动画",
+    "domains": [
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "camera-animation"
+  },
+  {
+    "en": "Camera Cut",
+    "zh": "摄像机切换",
+    "domains": [
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "camera-cut"
+  },
+  {
+    "en": "Camera Rig Rail",
+    "zh": "摄像机轨道装置",
+    "domains": [
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "camera-rig-rail"
+  }
+]

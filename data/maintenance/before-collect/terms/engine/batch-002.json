@@ -1,0 +1,1245 @@
+[
+  {
+    "en": "Speculative CCD",
+    "zh": "推测式连续碰撞检测",
+    "domains": [
+      "engine-3",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics-engine"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "speculative-ccd"
+  },
+  {
+    "en": "Time-of-Impact Solver",
+    "zh": "碰撞时刻求解器",
+    "domains": [
+      "engine-3",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "time-of-impact-solver"
+  },
+  {
+    "en": "Conservative Advancement",
+    "zh": "保守推进法",
+    "domains": [
+      "engine-3",
+      "cs-2",
+      "engine-13",
+      "cs-16"
+    ],
+    "technologies": [
+      "physics-engine",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "conservative-advancement"
+  },
+  {
+    "en": "Shape Cast",
+    "zh": "形状扫掠检测",
+    "domains": [
+      "engine-3",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics-engine"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "shape-cast"
+  },
+  {
+    "en": "Voxel Collider",
+    "zh": "体素碰撞体",
+    "domains": [
+      "engine-3",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "voxel-collider"
+  },
+  {
+    "en": "Heightfield Collider",
+    "zh": "高度场碰撞体",
+    "domains": [
+      "engine-3",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "heightfield-collider"
+  },
+  {
+    "en": "Terrain Collider",
+    "zh": "地形碰撞体",
+    "domains": [
+      "engine-3",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "terrain-collider"
+  },
+  {
+    "en": "Triangle Mesh Collider",
+    "zh": "三角网格碰撞体",
+    "domains": [
+      "engine-3",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "triangle-mesh-collider"
+  },
+  {
+    "en": "Signed Distance Field Collider",
+    "zh": "有符号距离场碰撞体",
+    "domains": [
+      "engine-3",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "signed-distance-field-collider"
+  },
+  {
+    "en": "Distance-Field Collision",
+    "zh": "距离场碰撞检测",
+    "domains": [
+      "engine-3",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics-engine"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "distance-field-collision"
+  },
+  {
+    "en": "Sphere-Tracing Collision",
+    "zh": "球面追踪碰撞检测",
+    "domains": [
+      "engine-3",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics-engine"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "sphere-tracing-collision"
+  },
+  {
+    "en": "Dynamic AABB Tree",
+    "zh": "动态轴对齐包围盒树",
+    "domains": [
+      "engine-3",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics-engine"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "dynamic-aabb-tree"
+  },
+  {
+    "en": "Spatial Partitioning",
+    "zh": "空间划分",
+    "domains": [
+      "engine-3",
+      "engine-13",
+      "graphics-46"
+    ],
+    "technologies": [
+      "physics-engine"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "spatial-partitioning"
+  },
+  {
+    "en": "Uniform Grid Broad Phase",
+    "zh": "均匀网格粗检测",
+    "domains": [
+      "engine-3",
+      "cs-2",
+      "engine-13",
+      "cs-16"
+    ],
+    "technologies": [
+      "physics-engine",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "uniform-grid-broad-phase"
+  },
+  {
+    "en": "Bounding Capsule",
+    "zh": "包围胶囊体",
+    "domains": [
+      "engine-3",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics-engine"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "bounding-capsule"
+  },
+  {
+    "en": "Bounding Cylinder",
+    "zh": "包围圆柱体",
+    "domains": [
+      "engine-3",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics-engine"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "bounding-cylinder"
+  },
+  {
+    "en": "Contact Offset",
+    "zh": "接触偏移量",
+    "domains": [
+      "engine-3",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics-engine"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "contact-offset"
+  },
+  {
+    "en": "Rest Offset",
+    "zh": "静止偏移量",
+    "domains": [
+      "engine-3",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics-engine"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "rest-offset"
+  },
+  {
+    "en": "Collision Skin",
+    "zh": "碰撞外壳厚度",
+    "domains": [
+      "engine-3",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics-engine"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "collision-skin"
+  },
+  {
+    "en": "Position Correction",
+    "zh": "位置修正",
+    "domains": [
+      "engine-3",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics-engine"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "position-correction"
+  },
+  {
+    "en": "Split Impulse",
+    "zh": "分离冲量",
+    "domains": [
+      "engine-3",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics-engine"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "split-impulse"
+  },
+  {
+    "en": "Baumgarte Factor",
+    "zh": "鲍姆加特系数",
+    "domains": [
+      "engine-3",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics-engine"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "baumgarte-factor"
+  },
+  {
+    "en": "Maximum Depenetration Velocity",
+    "zh": "最大脱穿透速度",
+    "domains": [
+      "engine-3",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics-engine"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "maximum-depenetration-velocity"
+  },
+  {
+    "en": "Maximum Penetration Correction",
+    "zh": "最大穿透修正量",
+    "domains": [
+      "engine-3",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics-engine"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "maximum-penetration-correction"
+  },
+  {
+    "en": "Angular Lock",
+    "zh": "角运动锁定",
+    "domains": [
+      "engine-3",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics-engine"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "angular-lock"
+  },
+  {
+    "en": "Linear Lock",
+    "zh": "线性运动锁定",
+    "domains": [
+      "engine-3",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics-engine"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "linear-lock"
+  },
+  {
+    "en": "Force Mode",
+    "zh": "力施加模式",
+    "domains": [
+      "engine-3",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics-engine"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "force-mode"
+  },
+  {
+    "en": "Force Integration",
+    "zh": "力积分",
+    "domains": [
+      "engine-3",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "force-integration"
+  },
+  {
+    "en": "Semi-Implicit Euler Integration",
+    "zh": "半隐式欧拉积分",
+    "domains": [
+      "engine-3",
+      "cs-2",
+      "engine-13",
+      "cs-16"
+    ],
+    "technologies": [
+      "physics-engine",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "semi-implicit-euler-integration"
+  },
+  {
+    "en": "Symplectic Integrator",
+    "zh": "辛积分器",
+    "domains": [
+      "engine-3",
+      "cs-2",
+      "engine-13",
+      "cs-16"
+    ],
+    "technologies": [
+      "physics-engine",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "symplectic-integrator"
+  },
+  {
+    "en": "Implicit Integration",
+    "zh": "隐式积分",
+    "domains": [
+      "engine-3",
+      "cs-2",
+      "engine-13",
+      "cs-16"
+    ],
+    "technologies": [
+      "physics-engine",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "implicit-integration"
+  },
+  {
+    "en": "Explicit Integration",
+    "zh": "显式积分",
+    "domains": [
+      "engine-3",
+      "cs-2",
+      "engine-13",
+      "cs-16"
+    ],
+    "technologies": [
+      "physics-engine",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "explicit-integration"
+  },
+  {
+    "en": "Backward Euler Method",
+    "zh": "后向欧拉法",
+    "domains": [
+      "engine-3",
+      "cs-2",
+      "engine-13",
+      "cs-16"
+    ],
+    "technologies": [
+      "physics-engine",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "backward-euler-method"
+  },
+  {
+    "en": "Midpoint Method",
+    "zh": "中点法",
+    "domains": [
+      "engine-3",
+      "cs-2",
+      "engine-13",
+      "cs-16"
+    ],
+    "technologies": [
+      "physics-engine",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "midpoint-method"
+  },
+  {
+    "en": "Verlet Position-Based Dynamics",
+    "zh": "韦尔莱位置动力学",
+    "domains": [
+      "engine-3",
+      "cs-2",
+      "engine-13",
+      "cs-16"
+    ],
+    "technologies": [
+      "physics-engine",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "verlet-position-based-dynamics"
+  },
+  {
+    "en": "Extended Position-Based Dynamics",
+    "zh": "扩展基于位置的动力学",
+    "domains": [
+      "engine-3",
+      "cs-2",
+      "engine-13",
+      "cs-16"
+    ],
+    "technologies": [
+      "physics-engine",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "aliases": [
+      "XPBD"
+    ],
+    "id": "extended-position-based-dynamics"
+  },
+  {
+    "en": "Projective Dynamics",
+    "zh": "投影动力学",
+    "domains": [
+      "engine-3",
+      "cs-2",
+      "engine-13",
+      "cs-16"
+    ],
+    "technologies": [
+      "physics-engine",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "projective-dynamics"
+  },
+  {
+    "en": "Spring-Damper System",
+    "zh": "弹簧阻尼系统",
+    "domains": [
+      "engine-3",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics-engine"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "spring-damper-system"
+  },
+  {
+    "en": "Shape Matching",
+    "zh": "形状匹配",
+    "domains": [
+      "engine-3",
+      "cs-2",
+      "engine-13",
+      "cs-16"
+    ],
+    "technologies": [
+      "physics-engine",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "shape-matching"
+  },
+  {
+    "en": "Corotational FEM",
+    "zh": "共旋有限元法",
+    "domains": [
+      "engine-3",
+      "cs-2",
+      "engine-13",
+      "cs-16"
+    ],
+    "technologies": [
+      "physics-engine",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "corotational-fem"
+  },
+  {
+    "en": "Cloth Self-Collision",
+    "zh": "布料自碰撞",
+    "domains": [
+      "engine-3",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics-engine"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "cloth-self-collision"
+  },
+  {
+    "en": "Cloth Stretch Constraint",
+    "zh": "布料拉伸约束",
+    "domains": [
+      "engine-3",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cloth-stretch-constraint"
+  },
+  {
+    "en": "Cloth Bend Constraint",
+    "zh": "布料弯曲约束",
+    "domains": [
+      "engine-3",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cloth-bend-constraint"
+  },
+  {
+    "en": "Particle Fluid Simulation",
+    "zh": "粒子流体模拟",
+    "domains": [
+      "engine-3",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics-engine"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "particle-fluid-simulation"
+  },
+  {
+    "en": "Rigid-Fluid Coupling",
+    "zh": "刚体-流体耦合",
+    "domains": [
+      "engine-3",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics-engine"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "rigid-fluid-coupling"
+  },
+  {
+    "en": "Physics Material",
+    "zh": "物理材质",
+    "domains": [
+      "engine-3",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics-engine"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "physics-material"
+  },
+  {
+    "en": "Friction Combine Mode",
+    "zh": "摩擦系数组合模式",
+    "domains": [
+      "engine-3",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics-engine"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "friction-combine-mode"
+  },
+  {
+    "en": "Restitution Combine Mode",
+    "zh": "恢复系数组合模式",
+    "domains": [
+      "engine-3",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics-engine"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "restitution-combine-mode"
+  },
+  {
+    "en": "Anisotropic Friction",
+    "zh": "各向异性摩擦",
+    "domains": [
+      "engine-3",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "anisotropic-friction"
+  },
+  {
+    "en": "Rolling Friction",
+    "zh": "滚动摩擦",
+    "domains": [
+      "engine-3",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "rolling-friction"
+  },
+  {
+    "en": "Tangential Friction",
+    "zh": "切向摩擦",
+    "domains": [
+      "engine-3",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "tangential-friction"
+  },
+  {
+    "en": "Friction Direction",
+    "zh": "摩擦方向",
+    "domains": [
+      "engine-3",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics-engine"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "friction-direction"
+  },
+  {
+    "en": "Mass Ratio",
+    "zh": "质量比",
+    "domains": [
+      "engine-3",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics-engine"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "mass-ratio"
+  },
+  {
+    "en": "Solver Bias",
+    "zh": "求解器偏置",
+    "domains": [
+      "engine-3",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics-engine"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "solver-bias"
+  },
+  {
+    "en": "Solver Tolerance",
+    "zh": "求解器容差",
+    "domains": [
+      "engine-3",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics-engine"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "solver-tolerance"
+  },
+  {
+    "en": "Constraint Conditioning",
+    "zh": "约束条件数调节",
+    "domains": [
+      "engine-3",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics-engine"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "constraint-conditioning"
+  },
+  {
+    "en": "Mass Scaling",
+    "zh": "质量缩放",
+    "domains": [
+      "engine-3",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics-engine"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "mass-scaling"
+  },
+  {
+    "en": "Physics Subsystem",
+    "zh": "物理子系统",
+    "domains": [
+      "engine-3",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "physics-subsystem"
+  },
+  {
+    "en": "Collision Detection Pipeline",
+    "zh": "碰撞检测管线",
+    "domains": [
+      "engine-3",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "collision-detection-pipeline"
+  },
+  {
+    "en": "Rigid-Body Dynamics Solver",
+    "zh": "刚体动力学求解器",
+    "domains": [
+      "engine-3",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "rigid-body-dynamics-solver"
+  },
+  {
+    "en": "Physics Debug Draw",
+    "zh": "物理调试绘制",
+    "domains": [
+      "engine-3",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics-engine"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "physics-debug-draw"
+  },
+  {
+    "en": "Physics Query",
+    "zh": "物理查询",
+    "domains": [
+      "engine-3",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics-engine"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "physics-query"
+  },
+  {
+    "en": "Overlap Query",
+    "zh": "重叠查询",
+    "domains": [
+      "engine-3",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics-engine"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "overlap-query"
+  },
+  {
+    "en": "Sweep Query",
+    "zh": "扫掠查询",
+    "domains": [
+      "engine-3",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics-engine"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "sweep-query"
+  },
+  {
+    "en": "Closest-Point Query",
+    "zh": "最近点查询",
+    "domains": [
+      "engine-3",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics-engine"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "closest-point-query"
+  },
+  {
+    "en": "Penetration Query",
+    "zh": "穿透查询",
+    "domains": [
+      "engine-3",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics-engine"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "penetration-query"
+  },
+  {
+    "en": "Query Filter",
+    "zh": "查询过滤器",
+    "domains": [
+      "engine-3",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "query-filter"
+  },
+  {
+    "en": "Simulation Filter",
+    "zh": "模拟过滤器",
+    "domains": [
+      "engine-3",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "simulation-filter"
+  },
+  {
+    "en": "Physics Broadphase",
+    "zh": "物理粗检测",
+    "domains": [
+      "engine-3",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "physics-broadphase"
+  },
+  {
+    "en": "Physics Narrowphase",
+    "zh": "物理精检测",
+    "domains": [
+      "engine-3",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "physics-narrowphase"
+  },
+  {
+    "en": "Shape Pair Cache",
+    "zh": "形状对缓存",
+    "domains": [
+      "engine-3",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "shape-pair-cache"
+  },
+  {
+    "en": "Contact Cache",
+    "zh": "接触缓存",
+    "domains": [
+      "engine-3",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "contact-cache"
+  },
+  {
+    "en": "Collision Persistence",
+    "zh": "碰撞持久化",
+    "domains": [
+      "engine-3",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "collision-persistence"
+  },
+  {
+    "en": "Physics Proxy",
+    "zh": "物理代理",
+    "domains": [
+      "engine-3",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "physics-proxy"
+  },
+  {
+    "en": "Physics Cooking",
+    "zh": "物理网格烹制",
+    "domains": [
+      "engine-3",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics-engine"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "physics-cooking"
+  },
+  {
+    "en": "Collision Mesh Cooking",
+    "zh": "碰撞网格预处理",
+    "domains": [
+      "engine-3",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics-engine"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "collision-mesh-cooking"
+  },
+  {
+    "en": "Physics Baking",
+    "zh": "物理数据烘焙",
+    "domains": [
+      "engine-3",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics-engine"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "physics-baking"
+  },
+  {
+    "en": "Physics Scene Query",
+    "zh": "物理场景查询",
+    "domains": [
+      "engine-3",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics-engine"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "physics-scene-query"
+  },
+  {
+    "en": "Physics Aggregate",
+    "zh": "物理聚合体",
+    "domains": [
+      "engine-3",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "physics-aggregate"
+  },
+  {
+    "en": "Rigid-Body Interpolation",
+    "zh": "刚体插值",
+    "domains": [
+      "engine-3",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics-engine"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "rigid-body-interpolation"
+  }
+]

@@ -1,0 +1,1191 @@
+[
+  {
+    "en": "Wide Area Network",
+    "zh": "广域网",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "WAN"
+    ],
+    "id": "wide-area-network"
+  },
+  {
+    "en": "User Datagram Protocol",
+    "zh": "用户数据报协议",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "technology"
+    ],
+    "aliases": [
+      "UDP"
+    ],
+    "id": "user-datagram-protocol"
+  },
+  {
+    "en": "Transmission Control Protocol",
+    "zh": "传输控制协议",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "technology"
+    ],
+    "aliases": [
+      "TCP"
+    ],
+    "id": "transmission-control-protocol"
+  },
+  {
+    "en": "WebSocket",
+    "zh": "网络套接字协议",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "websocket"
+  },
+  {
+    "en": "WebRTC",
+    "zh": "网页实时通信",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "webrtc"
+  },
+  {
+    "en": "Data Channel",
+    "zh": "数据通道",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "data-channel"
+  },
+  {
+    "en": "Remote Method Invocation",
+    "zh": "远程方法调用",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "technology"
+    ],
+    "aliases": [
+      "RMI"
+    ],
+    "id": "remote-method-invocation"
+  },
+  {
+    "en": "Peer-to-peer",
+    "zh": "对等网络",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "technology"
+    ],
+    "aliases": [
+      "P2P"
+    ],
+    "id": "peer-to-peer"
+  },
+  {
+    "en": "Client-server Architecture",
+    "zh": "客户端服务器架构",
+    "domains": [
+      "software-19",
+      "software-4",
+      "cs-33",
+      "engine-14"
+    ],
+    "technologies": [
+      "networking",
+      "game-backend"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "client-server-architecture"
+  },
+  {
+    "en": "Distributed Authority",
+    "zh": "分布式权威",
+    "domains": [
+      "software-19",
+      "software-4",
+      "cs-33",
+      "engine-14"
+    ],
+    "technologies": [
+      "networking",
+      "game-backend"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "distributed-authority"
+  },
+  {
+    "en": "Protocol Buffers",
+    "zh": "协议缓冲区",
+    "domains": [
+      "software-19",
+      "software-4",
+      "cs-33",
+      "engine-14"
+    ],
+    "technologies": [
+      "networking",
+      "game-backend"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "protocol-buffers"
+  },
+  {
+    "en": "MessagePack",
+    "zh": "消息打包格式",
+    "domains": [
+      "software-19",
+      "software-4",
+      "cs-33",
+      "engine-14"
+    ],
+    "technologies": [
+      "networking",
+      "game-backend"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "messagepack"
+  },
+  {
+    "en": "FlatBuffers",
+    "zh": "扁平缓冲区格式",
+    "domains": [
+      "software-19",
+      "software-4",
+      "cs-33",
+      "engine-14"
+    ],
+    "technologies": [
+      "networking",
+      "game-backend"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "flatbuffers"
+  },
+  {
+    "en": "Remote Procedure Call Batching",
+    "zh": "远程调用批处理",
+    "domains": [
+      "software-19",
+      "software-4",
+      "cs-33",
+      "engine-14"
+    ],
+    "technologies": [
+      "networking",
+      "game-backend"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "remote-procedure-call-batching"
+  },
+  {
+    "en": "Variable-length Integer",
+    "zh": "变长整数",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "variable-length-integer"
+  },
+  {
+    "en": "Run-length Encoding",
+    "zh": "游程编码",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "technology"
+    ],
+    "aliases": [
+      "RLE"
+    ],
+    "id": "run-length-encoding"
+  },
+  {
+    "en": "Forward Error Correction",
+    "zh": "前向纠错",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "technology"
+    ],
+    "aliases": [
+      "FEC"
+    ],
+    "id": "forward-error-correction"
+  },
+  {
+    "en": "Selective Acknowledgment",
+    "zh": "选择性确认",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "technology"
+    ],
+    "aliases": [
+      "SACK"
+    ],
+    "id": "selective-acknowledgment"
+  },
+  {
+    "en": "Stateful Protocol",
+    "zh": "有状态协议",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "stateful-protocol"
+  },
+  {
+    "en": "Stateless Protocol",
+    "zh": "无状态协议",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "stateless-protocol"
+  },
+  {
+    "en": "One-way Delay",
+    "zh": "单向时延",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "one-way-delay"
+  },
+  {
+    "en": "Send Rate",
+    "zh": "发送速率",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "send-rate"
+  },
+  {
+    "en": "Receive Rate",
+    "zh": "接收速率",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "receive-rate"
+  },
+  {
+    "en": "Packet Rate",
+    "zh": "数据包速率",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "packet-rate"
+  },
+  {
+    "en": "Peak Bandwidth",
+    "zh": "峰值带宽",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "peak-bandwidth"
+  },
+  {
+    "en": "Goodput",
+    "zh": "有效吞吐量",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "goodput"
+  },
+  {
+    "en": "Packet Size",
+    "zh": "数据包大小",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "packet-size"
+  },
+  {
+    "en": "Maximum Transmission Unit",
+    "zh": "最大传输单元",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "metric"
+    ],
+    "aliases": [
+      "MTU"
+    ],
+    "id": "maximum-transmission-unit"
+  },
+  {
+    "en": "Maximum Segment Size",
+    "zh": "最大报文段长度",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "metric"
+    ],
+    "aliases": [
+      "MSS"
+    ],
+    "id": "maximum-segment-size"
+  },
+  {
+    "en": "Concurrent Connections",
+    "zh": "并发连接数",
+    "domains": [
+      "software-19",
+      "software-4",
+      "cs-33",
+      "engine-14"
+    ],
+    "technologies": [
+      "networking",
+      "game-backend"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "concurrent-connections"
+  },
+  {
+    "en": "Connection Time",
+    "zh": "连接耗时",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "connection-time"
+  },
+  {
+    "en": "Timeout Rate",
+    "zh": "超时率",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "timeout-rate"
+  },
+  {
+    "en": "Retransmission Rate",
+    "zh": "重传率",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "retransmission-rate"
+  },
+  {
+    "en": "Packet Delivery Ratio",
+    "zh": "数据包交付率",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "packet-delivery-ratio"
+  },
+  {
+    "en": "Server Frame Time",
+    "zh": "服务器帧耗时",
+    "domains": [
+      "software-19",
+      "software-4",
+      "cs-33",
+      "engine-14"
+    ],
+    "technologies": [
+      "networking",
+      "game-backend"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "server-frame-time"
+  },
+  {
+    "en": "Network Overhead",
+    "zh": "网络开销",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "network-overhead"
+  },
+  {
+    "en": "Scripting Language",
+    "zh": "脚本语言",
+    "domains": [
+      "software-10"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "scripting-language"
+  },
+  {
+    "en": "Script Component",
+    "zh": "脚本组件",
+    "domains": [
+      "software-10"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "script-component"
+  },
+  {
+    "en": "Coroutine",
+    "zh": "协程",
+    "domains": [
+      "software-10",
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "coroutine"
+  },
+  {
+    "en": "Callback",
+    "zh": "回调",
+    "domains": [
+      "software-10"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "callback"
+  },
+  {
+    "en": "Closure",
+    "zh": "闭包",
+    "domains": [
+      "software-10",
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "closure"
+  },
+  {
+    "en": "Anonymous Function",
+    "zh": "匿名函数",
+    "domains": [
+      "software-10",
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "anonymous-function"
+  },
+  {
+    "en": "Delegate",
+    "zh": "委托",
+    "domains": [
+      "software-10"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "delegate"
+  },
+  {
+    "en": "Generator",
+    "zh": "生成器",
+    "domains": [
+      "software-10"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "generator"
+  },
+  {
+    "en": "Runtime",
+    "zh": "运行时",
+    "domains": [
+      "software-10"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "runtime"
+  },
+  {
+    "en": "Bytecode",
+    "zh": "字节码",
+    "domains": [
+      "software-10",
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "bytecode"
+  },
+  {
+    "en": "Virtual Machine",
+    "zh": "虚拟机",
+    "domains": [
+      "software-10"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "virtual-machine"
+  },
+  {
+    "en": "Dynamic Typing",
+    "zh": "动态类型",
+    "domains": [
+      "software-10",
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "dynamic-typing"
+  },
+  {
+    "en": "Script Binding",
+    "zh": "脚本绑定",
+    "domains": [
+      "software-10"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "script-binding"
+  },
+  {
+    "en": "Hot Reload",
+    "zh": "热重载",
+    "domains": [
+      "software-10"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "hot-reload"
+  },
+  {
+    "en": "Garbage Collection",
+    "zh": "垃圾回收",
+    "domains": [
+      "software-10"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "garbage-collection"
+  },
+  {
+    "en": "Serialization",
+    "zh": "序列化",
+    "domains": [
+      "software-10"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "serialization"
+  },
+  {
+    "en": "Reflection",
+    "zh": "反射",
+    "domains": [
+      "software-10"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "reflection"
+  },
+  {
+    "en": "Awake",
+    "zh": "唤醒回调",
+    "domains": [
+      "software-10",
+      "engine-unity",
+      "engine-monobehaviour"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "awake"
+  },
+  {
+    "en": "OnEnable",
+    "zh": "启用回调",
+    "domains": [
+      "software-10",
+      "engine-unity",
+      "engine-monobehaviour"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "onenable"
+  },
+  {
+    "en": "Start",
+    "zh": "启动回调",
+    "domains": [
+      "software-10",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "start"
+  },
+  {
+    "en": "Update",
+    "zh": "逐帧更新",
+    "domains": [
+      "software-10",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "update"
+  },
+  {
+    "en": "FixedUpdate",
+    "zh": "固定步长更新",
+    "domains": [
+      "software-10",
+      "engine-unity",
+      "engine-monobehaviour"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "fixedupdate"
+  },
+  {
+    "en": "LateUpdate",
+    "zh": "后期更新",
+    "domains": [
+      "software-10",
+      "engine-unity",
+      "engine-monobehaviour"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "lateupdate"
+  },
+  {
+    "en": "OnDisable",
+    "zh": "禁用回调",
+    "domains": [
+      "software-10",
+      "engine-unity",
+      "engine-monobehaviour"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "ondisable"
+  },
+  {
+    "en": "OnDestroy",
+    "zh": "销毁回调",
+    "domains": [
+      "software-10",
+      "engine-unity",
+      "engine-monobehaviour"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "ondestroy"
+  },
+  {
+    "en": "Instantiate",
+    "zh": "实例化",
+    "domains": [
+      "software-10",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "instantiate"
+  },
+  {
+    "en": "Destroy",
+    "zh": "销毁",
+    "domains": [
+      "software-10",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "destroy"
+  },
+  {
+    "en": "GetComponent",
+    "zh": "获取组件",
+    "domains": [
+      "software-10",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "getcomponent"
+  },
+  {
+    "en": "StartCoroutine",
+    "zh": "启动协程",
+    "domains": [
+      "software-10",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "startcoroutine"
+  },
+  {
+    "en": "StopCoroutine",
+    "zh": "停止协程",
+    "domains": [
+      "software-10",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "stopcoroutine"
+  },
+  {
+    "en": "Event Trigger",
+    "zh": "事件触发器",
+    "domains": [
+      "software-11"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "event-trigger"
+  },
+  {
+    "en": "Trigger Volume",
+    "zh": "触发区域",
+    "domains": [
+      "software-11"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "trigger-volume"
+  },
+  {
+    "en": "Trigger Action",
+    "zh": "触发动作",
+    "domains": [
+      "software-11"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "trigger-action"
+  },
+  {
+    "en": "One-shot Trigger",
+    "zh": "一次性触发器",
+    "domains": [
+      "software-11"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "one-shot-trigger"
+  },
+  {
+    "en": "Timer Event",
+    "zh": "定时事件",
+    "domains": [
+      "software-11"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "timer-event"
+  },
+  {
+    "en": "Custom Event",
+    "zh": "自定义事件",
+    "domains": [
+      "software-11"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "custom-event"
+  },
+  {
+    "en": "Animation Event",
+    "zh": "动画事件",
+    "domains": [
+      "software-11"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "animation-event"
+  },
+  {
+    "en": "Collision Event",
+    "zh": "碰撞事件",
+    "domains": [
+      "software-11"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "collision-event"
+  },
+  {
+    "en": "Input Event",
+    "zh": "输入事件",
+    "domains": [
+      "software-11"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "input-event"
+  },
+  {
+    "en": "Scripted Event",
+    "zh": "脚本事件",
+    "domains": [
+      "software-11"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "scripted-event"
+  },
+  {
+    "en": "Event Chain",
+    "zh": "事件链",
+    "domains": [
+      "software-11"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "event-chain"
+  },
+  {
+    "en": "Event Flag",
+    "zh": "事件标志",
+    "domains": [
+      "software-11"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "event-flag"
+  },
+  {
+    "en": "Dialogue Tree",
+    "zh": "对话树",
+    "domains": [
+      "software-12",
+      "humanities-31"
+    ],
+    "technologies": [],
+    "types": [
+      "component",
+      "pattern"
+    ],
+    "id": "dialogue-tree"
+  },
+  {
+    "en": "Dialogue Node",
+    "zh": "对话节点",
+    "domains": [
+      "software-12"
+    ],
+    "technologies": [],
+    "types": [
+      "component"
+    ],
+    "id": "dialogue-node"
+  }
+]

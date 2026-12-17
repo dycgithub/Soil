@@ -1,0 +1,994 @@
+[
+  {
+    "en": "Crossfade",
+    "zh": "交叉淡化",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "crossfade"
+  },
+  {
+    "en": "Mono Compatibility",
+    "zh": "单声道兼容性",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "mono-compatibility"
+  },
+  {
+    "en": "Peak Level",
+    "zh": "峰值电平",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "peak-level"
+  },
+  {
+    "en": "True Peak",
+    "zh": "真峰值",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "true-peak"
+  },
+  {
+    "en": "Integrated Loudness",
+    "zh": "综合响度",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "integrated-loudness"
+  },
+  {
+    "en": "Loudness Range",
+    "zh": "响度范围",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "loudness-range"
+  },
+  {
+    "en": "Crest Factor",
+    "zh": "峰值因数",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "crest-factor"
+  },
+  {
+    "en": "Signal-to-Noise Ratio",
+    "zh": "信噪比",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "signal-to-noise-ratio"
+  },
+  {
+    "en": "Noise Floor",
+    "zh": "底噪电平",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "noise-floor"
+  },
+  {
+    "en": "Audio Headroom",
+    "zh": "音频余量",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "audio-headroom"
+  },
+  {
+    "en": "Psychoacoustics",
+    "zh": "心理声学",
+    "domains": [
+      "audio-49"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "psychoacoustics"
+  },
+  {
+    "en": "Auditory Masking",
+    "zh": "听觉掩蔽",
+    "domains": [
+      "audio-49"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "auditory-masking"
+  },
+  {
+    "en": "Temporal Masking",
+    "zh": "时间掩蔽",
+    "domains": [
+      "audio-49"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "temporal-masking"
+  },
+  {
+    "en": "Frequency Masking",
+    "zh": "频率掩蔽",
+    "domains": [
+      "audio-49"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "frequency-masking"
+  },
+  {
+    "en": "Precedence Effect",
+    "zh": "先行效应",
+    "domains": [
+      "audio-49"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "precedence-effect"
+  },
+  {
+    "en": "Missing Fundamental",
+    "zh": "缺失基频",
+    "domains": [
+      "audio-49"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "missing-fundamental"
+  },
+  {
+    "en": "Equal-Loudness Contour",
+    "zh": "等响曲线",
+    "domains": [
+      "audio-49"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "equal-loudness-contour"
+  },
+  {
+    "en": "Critical Band",
+    "zh": "临界频带",
+    "domains": [
+      "audio-49"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "critical-band"
+  },
+  {
+    "en": "Auditory Scene Analysis",
+    "zh": "听觉场景分析",
+    "domains": [
+      "audio-49"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "auditory-scene-analysis"
+  },
+  {
+    "en": "Cocktail Party Effect",
+    "zh": "鸡尾酒会效应",
+    "domains": [
+      "audio-49"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cocktail-party-effect"
+  },
+  {
+    "en": "Shepard Tone",
+    "zh": "谢泼德音",
+    "domains": [
+      "audio-49"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "shepard-tone"
+  },
+  {
+    "en": "Binaural Beats",
+    "zh": "双耳节拍",
+    "domains": [
+      "audio-49"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "binaural-beats"
+  },
+  {
+    "en": "Pitch Perception",
+    "zh": "音高感知",
+    "domains": [
+      "audio-49"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "pitch-perception"
+  },
+  {
+    "en": "Auditory Fatigue",
+    "zh": "听觉疲劳",
+    "domains": [
+      "audio-49"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "auditory-fatigue"
+  },
+  {
+    "en": "Absolute Pitch",
+    "zh": "绝对音高",
+    "domains": [
+      "audio-49"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "absolute-pitch"
+  },
+  {
+    "en": "Relative Pitch",
+    "zh": "相对音高",
+    "domains": [
+      "audio-49"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "relative-pitch"
+  },
+  {
+    "en": "Long Exposure",
+    "zh": "长时间曝光",
+    "domains": [
+      "audio-3"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "long-exposure"
+  },
+  {
+    "en": "Light Painting",
+    "zh": "光绘",
+    "domains": [
+      "audio-3"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "light-painting"
+  },
+  {
+    "en": "Bracketing",
+    "zh": "包围拍摄",
+    "domains": [
+      "audio-3"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "bracketing"
+  },
+  {
+    "en": "Focus Stacking",
+    "zh": "焦点合成",
+    "domains": [
+      "audio-3"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "focus-stacking"
+  },
+  {
+    "en": "Tilt-Shift Photography",
+    "zh": "移轴摄影",
+    "domains": [
+      "audio-3"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "tilt-shift-photography"
+  },
+  {
+    "en": "Macro Photography",
+    "zh": "微距摄影",
+    "domains": [
+      "audio-3"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "macro-photography"
+  },
+  {
+    "en": "Time-Lapse Photography",
+    "zh": "延时摄影",
+    "domains": [
+      "audio-3"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "time-lapse-photography"
+  },
+  {
+    "en": "Street Photography",
+    "zh": "街头摄影",
+    "domains": [
+      "audio-3"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "street-photography"
+  },
+  {
+    "en": "Pinhole Photography",
+    "zh": "针孔摄影",
+    "domains": [
+      "audio-3"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "pinhole-photography"
+  },
+  {
+    "en": "Infrared Photography",
+    "zh": "红外摄影",
+    "domains": [
+      "audio-3"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "infrared-photography"
+  },
+  {
+    "en": "High-Speed Photography",
+    "zh": "高速摄影",
+    "domains": [
+      "audio-3"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "high-speed-photography"
+  },
+  {
+    "en": "Foreground Framing",
+    "zh": "前景构框",
+    "domains": [
+      "audio-4"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "foreground-framing"
+  },
+  {
+    "en": "Headroom",
+    "zh": "头顶留白",
+    "domains": [
+      "audio-4"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "headroom"
+  },
+  {
+    "en": "Lead Room",
+    "zh": "运动方向留白",
+    "domains": [
+      "audio-4"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "lead-room"
+  },
+  {
+    "en": "Look Room",
+    "zh": "视线留白",
+    "domains": [
+      "audio-4"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "look-room"
+  },
+  {
+    "en": "Filling the Frame",
+    "zh": "满框构图",
+    "domains": [
+      "audio-4"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "filling-the-frame"
+  },
+  {
+    "en": "Center Framing",
+    "zh": "居中取景",
+    "domains": [
+      "audio-4"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "center-framing"
+  },
+  {
+    "en": "Natural Framing",
+    "zh": "自然构框",
+    "domains": [
+      "audio-4"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "natural-framing"
+  },
+  {
+    "en": "Shutter Speed",
+    "zh": "快门速度",
+    "domains": [
+      "audio-5"
+    ],
+    "technologies": [],
+    "types": [
+      "parameter"
+    ],
+    "id": "shutter-speed"
+  },
+  {
+    "en": "ISO Speed",
+    "zh": "感光度",
+    "domains": [
+      "audio-5"
+    ],
+    "technologies": [],
+    "types": [
+      "parameter"
+    ],
+    "id": "iso-speed"
+  },
+  {
+    "en": "Exposure Value",
+    "zh": "曝光值",
+    "domains": [
+      "audio-5"
+    ],
+    "technologies": [],
+    "types": [
+      "parameter"
+    ],
+    "id": "exposure-value"
+  },
+  {
+    "en": "Exposure Compensation",
+    "zh": "曝光补偿",
+    "domains": [
+      "audio-5"
+    ],
+    "technologies": [],
+    "types": [
+      "parameter"
+    ],
+    "id": "exposure-compensation"
+  },
+  {
+    "en": "Aperture",
+    "zh": "光圈",
+    "domains": [
+      "audio-5"
+    ],
+    "technologies": [],
+    "types": [
+      "parameter"
+    ],
+    "id": "aperture-2"
+  },
+  {
+    "en": "F-Number",
+    "zh": "光圈系数",
+    "domains": [
+      "audio-5"
+    ],
+    "technologies": [],
+    "types": [
+      "parameter"
+    ],
+    "id": "f-number"
+  },
+  {
+    "en": "Shutter Angle",
+    "zh": "快门角度",
+    "domains": [
+      "audio-5"
+    ],
+    "technologies": [],
+    "types": [
+      "parameter"
+    ],
+    "id": "shutter-angle"
+  },
+  {
+    "en": "Flash Sync Speed",
+    "zh": "闪光同步速度",
+    "domains": [
+      "audio-5"
+    ],
+    "technologies": [],
+    "types": [
+      "parameter"
+    ],
+    "id": "flash-sync-speed"
+  },
+  {
+    "en": "Exposure Latitude",
+    "zh": "曝光宽容度",
+    "domains": [
+      "audio-5"
+    ],
+    "technologies": [],
+    "types": [
+      "parameter"
+    ],
+    "id": "exposure-latitude"
+  },
+  {
+    "en": "T-Stop",
+    "zh": "透光光圈值",
+    "domains": [
+      "audio-5"
+    ],
+    "technologies": [],
+    "types": [
+      "parameter"
+    ],
+    "id": "t-stop"
+  },
+  {
+    "en": "Spot Metering",
+    "zh": "点测光",
+    "domains": [
+      "audio-5"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "spot-metering"
+  },
+  {
+    "en": "Center-Weighted Metering",
+    "zh": "中央重点测光",
+    "domains": [
+      "audio-5"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "center-weighted-metering"
+  },
+  {
+    "en": "Matrix Metering",
+    "zh": "矩阵测光",
+    "domains": [
+      "audio-5"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "matrix-metering"
+  },
+  {
+    "en": "Expose to the Right",
+    "zh": "向右曝光",
+    "domains": [
+      "audio-5"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "expose-to-the-right"
+  },
+  {
+    "en": "Zone System",
+    "zh": "区域曝光法",
+    "domains": [
+      "audio-5"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "zone-system"
+  },
+  {
+    "en": "Exposure Lock",
+    "zh": "曝光锁定",
+    "domains": [
+      "audio-5"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "exposure-lock"
+  },
+  {
+    "en": "Focal Length",
+    "zh": "焦距",
+    "domains": [
+      "audio-6"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "focal-length"
+  },
+  {
+    "en": "Equivalent Focal Length",
+    "zh": "等效焦距",
+    "domains": [
+      "audio-6"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "equivalent-focal-length"
+  },
+  {
+    "en": "Crop Factor",
+    "zh": "裁切系数",
+    "domains": [
+      "audio-6"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "crop-factor"
+  },
+  {
+    "en": "Angle of View",
+    "zh": "视角",
+    "domains": [
+      "audio-6"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "angle-of-view"
+  },
+  {
+    "en": "Hyperfocal Distance",
+    "zh": "超焦距",
+    "domains": [
+      "audio-6"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "hyperfocal-distance"
+  },
+  {
+    "en": "Minimum Focusing Distance",
+    "zh": "最近对焦距离",
+    "domains": [
+      "audio-6"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "minimum-focusing-distance"
+  },
+  {
+    "en": "Working Distance",
+    "zh": "工作距离",
+    "domains": [
+      "audio-6"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "working-distance"
+  },
+  {
+    "en": "Focus Distance",
+    "zh": "对焦距离",
+    "domains": [
+      "audio-6"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "focus-distance"
+  },
+  {
+    "en": "Prime Lens",
+    "zh": "定焦镜头",
+    "domains": [
+      "audio-6"
+    ],
+    "technologies": [],
+    "types": [
+      "tool"
+    ],
+    "id": "prime-lens"
+  },
+  {
+    "en": "Zoom Lens",
+    "zh": "变焦镜头",
+    "domains": [
+      "audio-6"
+    ],
+    "technologies": [],
+    "types": [
+      "tool"
+    ],
+    "id": "zoom-lens"
+  },
+  {
+    "en": "Wide-Angle Lens",
+    "zh": "广角镜头",
+    "domains": [
+      "audio-6"
+    ],
+    "technologies": [],
+    "types": [
+      "tool"
+    ],
+    "id": "wide-angle-lens"
+  },
+  {
+    "en": "Telephoto Lens",
+    "zh": "长焦镜头",
+    "domains": [
+      "audio-6"
+    ],
+    "technologies": [],
+    "types": [
+      "tool"
+    ],
+    "id": "telephoto-lens"
+  },
+  {
+    "en": "Normal Lens",
+    "zh": "标准镜头",
+    "domains": [
+      "audio-6"
+    ],
+    "technologies": [],
+    "types": [
+      "tool"
+    ],
+    "id": "normal-lens"
+  },
+  {
+    "en": "Fisheye Lens",
+    "zh": "鱼眼镜头",
+    "domains": [
+      "audio-6"
+    ],
+    "technologies": [],
+    "types": [
+      "tool"
+    ],
+    "id": "fisheye-lens"
+  },
+  {
+    "en": "Parfocal Lens",
+    "zh": "齐焦镜头",
+    "domains": [
+      "audio-6"
+    ],
+    "technologies": [],
+    "types": [
+      "tool"
+    ],
+    "id": "parfocal-lens"
+  },
+  {
+    "en": "Depth of Field",
+    "zh": "景深",
+    "domains": [
+      "audio-7",
+      "graphics-23",
+      "graphics-shader-effects"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept",
+      "visual-effect"
+    ],
+    "aliases": [
+      "DOF"
+    ],
+    "id": "depth-of-field"
+  },
+  {
+    "en": "Depth of Focus",
+    "zh": "焦深",
+    "domains": [
+      "audio-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "depth-of-focus"
+  },
+  {
+    "en": "Circle of Confusion",
+    "zh": "弥散圆",
+    "domains": [
+      "audio-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "circle-of-confusion"
+  },
+  {
+    "en": "Focus Breathing",
+    "zh": "呼吸效应",
+    "domains": [
+      "audio-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "focus-breathing"
+  },
+  {
+    "en": "Barrel Distortion",
+    "zh": "桶形畸变",
+    "domains": [
+      "audio-7",
+      "graphics-shader-effects"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept",
+      "visual-effect"
+    ],
+    "id": "barrel-distortion"
+  }
+]

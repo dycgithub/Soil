@@ -1,0 +1,21 @@
+[
+{"id": "c99-standard", "en": "C99 Standard", "zh": "C99标准", "domains": ["18C"], "types": ["concept"], "technologies": ["c"]},
+{"id": "c11-standard", "en": "C11 Standard", "zh": "C11标准", "domains": ["18C"], "types": ["concept"], "technologies": ["c"]},
+{"id": "c17-standard", "en": "C17 Standard", "zh": "C17标准", "domains": ["18C"], "types": ["concept"], "technologies": ["c"]},
+{"id": "c23-standard", "en": "C23 Standard", "zh": "C23标准", "domains": ["18C"], "types": ["concept"], "technologies": ["c"]},
+{"id": "hosted-environment", "en": "Hosted Environment", "zh": "托管环境", "domains": ["18C"], "types": ["concept"], "technologies": ["c"]},
+{"id": "freestanding-environment", "en": "Freestanding Environment", "zh": "独立环境", "domains": ["18C"], "types": ["concept"], "technologies": ["c"]},
+{"id": "execution-character-set", "en": "Execution Character Set", "zh": "执行字符集", "domains": ["18C"], "types": ["concept"], "technologies": ["c"]},
+{"id": "source-character-set", "en": "Source Character Set", "zh": "源字符集", "domains": ["18C"], "types": ["concept"], "technologies": ["c"]},
+{"id": "multibyte-character", "en": "Multibyte Character", "zh": "多字节字符", "domains": ["18C"], "types": ["concept"], "technologies": ["c"]},
+{"id": "wide-character", "en": "Wide Character", "zh": "宽字符", "domains": ["18C"], "types": ["concept"], "technologies": ["c"]},
+{"id": "wide-string", "en": "Wide String", "zh": "宽字符串", "domains": ["18C"], "types": ["concept"], "technologies": ["c"]},
+{"id": "multibyte-conversion", "en": "Multibyte Conversion", "zh": "多字节转换", "domains": ["18C"], "types": ["concept"], "technologies": ["c"]},
+{"id": "locale-category", "en": "Locale Category", "zh": "Locale类别", "domains": ["18C"], "types": ["concept"], "technologies": ["c"]},
+{"id": "collation-function", "en": "Collation Function", "zh": "排序函数", "domains": ["18C"], "types": ["concept"], "technologies": ["c"]},
+{"id": "signal-function", "en": "Signal Function", "zh": "信号函数", "domains": ["18C"], "types": ["concept"], "technologies": ["c"]},
+{"id": "signal-set", "en": "Signal Set", "zh": "信号集合", "domains": ["18C"], "types": ["concept"], "technologies": ["c"]},
+{"id": "volatile-object", "en": "Volatile Object", "zh": "易失对象", "domains": ["18C"], "types": ["concept"], "technologies": ["c"]},
+{"id": "atomic-object", "en": "Atomic Object", "zh": "原子对象", "domains": ["18C"], "types": ["concept"], "technologies": ["c"]},
+{"id": "lock-free-atomic", "en": "Lock Free Atomic", "zh": "无锁原子对象", "domains": ["18C"], "types": ["concept"], "technologies": ["c"]}
+]

@@ -1,0 +1,1126 @@
+[
+  {
+    "en": "Guard Counter",
+    "zh": "防御反击",
+    "domains": [
+      "gamedesign-89"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "guard-counter"
+  },
+  {
+    "en": "Deflection Angle",
+    "zh": "偏转角",
+    "domains": [
+      "gamedesign-89"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "deflection-angle"
+  },
+  {
+    "en": "Block Damage",
+    "zh": "格挡伤害",
+    "domains": [
+      "gamedesign-89"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "block-damage"
+  },
+  {
+    "en": "Damage Mitigation",
+    "zh": "伤害缓解",
+    "domains": [
+      "gamedesign-89"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "damage-mitigation"
+  },
+  {
+    "en": "Armor Frames",
+    "zh": "护甲帧",
+    "domains": [
+      "gamedesign-89"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "armor-frames"
+  },
+  {
+    "en": "Evasion Distance",
+    "zh": "闪避距离",
+    "domains": [
+      "gamedesign-91"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "evasion-distance"
+  },
+  {
+    "en": "Evasion Recovery",
+    "zh": "闪避恢复",
+    "domains": [
+      "gamedesign-91"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "evasion-recovery"
+  },
+  {
+    "en": "Ragdoll Death",
+    "zh": "布娃娃死亡",
+    "domains": [
+      "gamedesign-71"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "ragdoll-death"
+  },
+  {
+    "en": "Reaction Window",
+    "zh": "反应窗口",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "reaction-window"
+  },
+  {
+    "en": "Decision Window",
+    "zh": "决策窗口",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "decision-window"
+  },
+  {
+    "en": "Combat Loop",
+    "zh": "战斗循环",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "combat-loop"
+  },
+  {
+    "en": "Burst Window",
+    "zh": "爆发窗口",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "burst-window"
+  },
+  {
+    "en": "Damage Window",
+    "zh": "输出窗口",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "damage-window"
+  },
+  {
+    "en": "Punish Window",
+    "zh": "惩罚窗口",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "punish-window"
+  },
+  {
+    "en": "Neutral Game",
+    "zh": "中立博弈",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "neutral-game"
+  },
+  {
+    "en": "Input Queue",
+    "zh": "输入队列",
+    "domains": [
+      "gamedesign-68"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "input-queue"
+  },
+  {
+    "en": "Input Grace",
+    "zh": "输入宽限",
+    "domains": [
+      "gamedesign-68"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "input-grace"
+  },
+  {
+    "en": "Variable Jump",
+    "zh": "可变跳跃",
+    "domains": [
+      "gamedesign-68"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "variable-jump"
+  },
+  {
+    "en": "Hold Input",
+    "zh": "长按输入",
+    "domains": [
+      "gamedesign-68"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "hold-input"
+  },
+  {
+    "en": "Tap Input",
+    "zh": "点按输入",
+    "domains": [
+      "gamedesign-68"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "tap-input"
+  },
+  {
+    "en": "Input Chord",
+    "zh": "组合输入",
+    "domains": [
+      "gamedesign-68"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "input-chord"
+  },
+  {
+    "en": "Motion Input",
+    "zh": "动作输入",
+    "domains": [
+      "gamedesign-68"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "motion-input"
+  },
+  {
+    "en": "Traction",
+    "zh": "牵引力",
+    "domains": [
+      "gamedesign-76"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "traction"
+  },
+  {
+    "en": "Wall Run",
+    "zh": "跑墙",
+    "domains": [
+      "gamedesign-76"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "wall-run"
+  },
+  {
+    "en": "Ledge Mantle",
+    "zh": "翻越边缘",
+    "domains": [
+      "gamedesign-76"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "ledge-mantle"
+  },
+  {
+    "en": "Slide",
+    "zh": "滑铲",
+    "domains": [
+      "gamedesign-76"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "slide"
+  },
+  {
+    "en": "Crouch Slide",
+    "zh": "蹲滑",
+    "domains": [
+      "gamedesign-76"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "crouch-slide"
+  },
+  {
+    "en": "Grapple Swing",
+    "zh": "摆荡抓钩",
+    "domains": [
+      "gamedesign-76"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "grapple-swing"
+  },
+  {
+    "en": "Fireteam",
+    "zh": "火力小队",
+    "domains": [
+      "gamedesign-139"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "fireteam"
+  },
+  {
+    "en": "Guild Territory",
+    "zh": "公会领地",
+    "domains": [
+      "gamedesign-139"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "guild-territory"
+  },
+  {
+    "en": "Shared Objective",
+    "zh": "共享目标",
+    "domains": [
+      "gamedesign-127"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "shared-objective"
+  },
+  {
+    "en": "Role Synergy",
+    "zh": "角色协同",
+    "domains": [
+      "gamedesign-127"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "role-synergy"
+  },
+  {
+    "en": "Combo Interaction",
+    "zh": "组合交互",
+    "domains": [
+      "gamedesign-127"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "combo-interaction"
+  },
+  {
+    "en": "Assist Action",
+    "zh": "协助动作",
+    "domains": [
+      "gamedesign-127"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "assist-action"
+  },
+  {
+    "en": "Revive Mechanic",
+    "zh": "救援机制",
+    "domains": [
+      "gamedesign-127"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "revive-mechanic"
+  },
+  {
+    "en": "Bleedout",
+    "zh": "流血倒计时",
+    "domains": [
+      "gamedesign-127"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "bleedout"
+  },
+  {
+    "en": "Need Greed Roll",
+    "zh": "需求贪婪投骰",
+    "domains": [
+      "gamedesign-127"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "need-greed-roll"
+  },
+  {
+    "en": "Matchmaking Party",
+    "zh": "组队匹配",
+    "domains": [
+      "gamedesign-127"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "matchmaking-party"
+  },
+  {
+    "en": "Loot Roll",
+    "zh": "掉落投骰",
+    "domains": [
+      "gamedesign-130"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "loot-roll"
+  },
+  {
+    "en": "Weighted Drop",
+    "zh": "加权掉落",
+    "domains": [
+      "gamedesign-130"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "weighted-drop"
+  },
+  {
+    "en": "Reward Chest",
+    "zh": "奖励宝箱",
+    "domains": [
+      "gamedesign-130"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "reward-chest"
+  },
+  {
+    "en": "Map Fragment",
+    "zh": "地图碎片",
+    "domains": [
+      "gamedesign-135"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "map-fragment"
+  },
+  {
+    "en": "Hidden Collectible",
+    "zh": "隐藏收藏品",
+    "domains": [
+      "gamedesign-135"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "hidden-collectible"
+  },
+  {
+    "en": "Secret Area",
+    "zh": "秘密区域",
+    "domains": [
+      "gamedesign-135"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "secret-area"
+  },
+  {
+    "en": "Gem Cutting",
+    "zh": "宝石切割",
+    "domains": [
+      "gamedesign-137"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "gem-cutting"
+  },
+  {
+    "en": "Item Affix",
+    "zh": "物品词缀",
+    "domains": [
+      "gamedesign-137"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "item-affix"
+  },
+  {
+    "en": "Rarity Tier",
+    "zh": "稀有度阶级",
+    "domains": [
+      "gamedesign-131"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "rarity-tier"
+  },
+  {
+    "en": "Set Item",
+    "zh": "套装物品",
+    "domains": [
+      "gamedesign-131"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "set-item"
+  },
+  {
+    "en": "Set Effect",
+    "zh": "套装效果",
+    "domains": [
+      "gamedesign-131"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "set-effect"
+  },
+  {
+    "en": "Transmog",
+    "zh": "外观幻化",
+    "domains": [
+      "gamedesign-131"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "transmog"
+  },
+  {
+    "en": "Sprint Meter",
+    "zh": "冲刺计量",
+    "domains": [
+      "gamedesign-79"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "sprint-meter"
+  },
+  {
+    "en": "Exhaustion",
+    "zh": "疲劳",
+    "domains": [
+      "gamedesign-79"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "exhaustion"
+  },
+  {
+    "en": "Burst Movement",
+    "zh": "爆发移动",
+    "domains": [
+      "gamedesign-79"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "burst-movement"
+  },
+  {
+    "en": "Speed Boost",
+    "zh": "加速增益",
+    "domains": [
+      "gamedesign-79"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "speed-boost"
+  },
+  {
+    "en": "Nitro Boost",
+    "zh": "氮气加速",
+    "domains": [
+      "gamedesign-79"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "nitro-boost"
+  },
+  {
+    "en": "Slipstream",
+    "zh": "尾流",
+    "domains": [
+      "gamedesign-79"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "slipstream"
+  },
+  {
+    "en": "Rewind Buffer",
+    "zh": "回溯缓冲",
+    "domains": [
+      "gamedesign-73"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "rewind-buffer"
+  },
+  {
+    "en": "Real Time Countdown",
+    "zh": "实时倒计时",
+    "domains": [
+      "gamedesign-73"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "real-time-countdown"
+  },
+  {
+    "en": "Projectile Arc",
+    "zh": "投射物弧线",
+    "domains": [
+      "gamedesign-82"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "projectile-arc"
+  },
+  {
+    "en": "Projectile Drop",
+    "zh": "投射物下坠",
+    "domains": [
+      "gamedesign-82"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "projectile-drop"
+  },
+  {
+    "en": "Piercing Shot",
+    "zh": "穿透射击",
+    "domains": [
+      "gamedesign-82"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "piercing-shot"
+  },
+  {
+    "en": "Chain Projectile",
+    "zh": "链式投射物",
+    "domains": [
+      "gamedesign-82"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "chain-projectile"
+  },
+  {
+    "en": "Splash Damage",
+    "zh": "溅射伤害",
+    "domains": [
+      "gamedesign-82"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "splash-damage"
+  },
+  {
+    "en": "Damage Falloff",
+    "zh": "伤害衰减",
+    "domains": [
+      "gamedesign-82"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "damage-falloff"
+  },
+  {
+    "en": "Input Resource",
+    "zh": "输入资源",
+    "domains": [
+      "gamedesign-149"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "input-resource"
+  },
+  {
+    "en": "Output Resource",
+    "zh": "输出资源",
+    "domains": [
+      "gamedesign-149"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "output-resource"
+  },
+  {
+    "en": "Processing Building",
+    "zh": "加工建筑",
+    "domains": [
+      "gamedesign-149"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "processing-building"
+  },
+  {
+    "en": "Logistics Network",
+    "zh": "物流网络",
+    "domains": [
+      "gamedesign-149"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "logistics-network"
+  },
+  {
+    "en": "Transport Route",
+    "zh": "运输路线",
+    "domains": [
+      "gamedesign-149"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "transport-route"
+  },
+  {
+    "en": "Automation Loop",
+    "zh": "自动化循环",
+    "domains": [
+      "gamedesign-149"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "automation-loop"
+  },
+  {
+    "en": "Factory Layout",
+    "zh": "工厂布局",
+    "domains": [
+      "gamedesign-149"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "factory-layout"
+  },
+  {
+    "en": "Positive Feedback",
+    "zh": "正反馈",
+    "domains": [
+      "gamedesign-152",
+      "systems-science",
+      "cybernetics"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "positive-feedback"
+  },
+  {
+    "en": "Negative Feedback",
+    "zh": "负反馈",
+    "domains": [
+      "gamedesign-152",
+      "systems-science",
+      "cybernetics"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "negative-feedback"
+  },
+  {
+    "en": "Escalation Curve",
+    "zh": "升级曲线",
+    "domains": [
+      "gamedesign-152"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "escalation-curve"
+  },
+  {
+    "en": "Risk Of Failure",
+    "zh": "失败风险",
+    "domains": [
+      "gamedesign-152"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "risk-of-failure"
+  },
+  {
+    "en": "Tension Release",
+    "zh": "张力释放",
+    "domains": [
+      "gamedesign-152"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "tension-release"
+  },
+  {
+    "en": "Platform Game",
+    "zh": "平台游戏",
+    "domains": [
+      "gamedesign-25"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "genre"
+    ],
+    "id": "platform-game"
+  },
+  {
+    "en": "Extraction Game",
+    "zh": "撤离游戏",
+    "domains": [
+      "gamedesign-26"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "genre"
+    ],
+    "id": "extraction-game"
+  },
+  {
+    "en": "MMORTS",
+    "zh": "大型多人在线即时战略游戏",
+    "domains": [
+      "gamedesign-26"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "genre"
+    ],
+    "id": "mmorts"
+  },
+  {
+    "en": "Tower Rush",
+    "zh": "塔冲游戏",
+    "domains": [
+      "gamedesign-26"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "genre"
+    ],
+    "id": "tower-rush"
+  }
+]

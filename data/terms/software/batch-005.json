@@ -1,0 +1,1220 @@
+[
+  {
+    "en": "std::byte",
+    "zh": "字节类型",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "std-byte"
+  },
+  {
+    "en": "std::launder",
+    "zh": "对象指针校正函数",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "std-launder"
+  },
+  {
+    "en": "std::start_lifetime_as",
+    "zh": "启动对象生命周期函数",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "std-start-lifetime-as"
+  },
+  {
+    "en": "std::allocator",
+    "zh": "标准分配器",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "std-allocator"
+  },
+  {
+    "en": "allocator-aware container",
+    "zh": "分配器感知容器",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "allocator-aware-container"
+  },
+  {
+    "en": "allocator traits",
+    "zh": "分配器特性",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "allocator-traits"
+  },
+  {
+    "en": "std::allocator_traits",
+    "zh": "标准分配器特性",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "std-allocator-traits"
+  },
+  {
+    "en": "polymorphic memory resource",
+    "zh": "多态内存资源",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "PMR"
+    ],
+    "id": "polymorphic-memory-resource"
+  },
+  {
+    "en": "std::pmr",
+    "zh": "多态内存资源库",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "std-pmr"
+  },
+  {
+    "en": "monotonic buffer resource",
+    "zh": "单调缓冲区资源",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "monotonic-buffer-resource"
+  },
+  {
+    "en": "pool resource",
+    "zh": "池式资源",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "pool-resource"
+  },
+  {
+    "en": "synchronized pool resource",
+    "zh": "同步池资源",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "synchronized-pool-resource"
+  },
+  {
+    "en": "unsynchronized pool resource",
+    "zh": "非同步池资源",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "unsynchronized-pool-resource"
+  },
+  {
+    "en": "std::unique_ptr",
+    "zh": "独占所有权智能指针",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "std-unique-ptr"
+  },
+  {
+    "en": "std::shared_ptr",
+    "zh": "共享所有权智能指针",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "std-shared-ptr"
+  },
+  {
+    "en": "std::weak_ptr",
+    "zh": "弱引用智能指针",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "std-weak-ptr"
+  },
+  {
+    "en": "std::make_unique",
+    "zh": "独占指针工厂函数",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "std-make-unique"
+  },
+  {
+    "en": "std::make_shared",
+    "zh": "共享指针工厂函数",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "std-make-shared"
+  },
+  {
+    "en": "std::enable_shared_from_this",
+    "zh": "共享指针自引用支持",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "std-enable-shared-from-this"
+  },
+  {
+    "en": "shared ownership",
+    "zh": "共享所有权",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "shared-ownership"
+  },
+  {
+    "en": "unique ownership",
+    "zh": "独占所有权",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "unique-ownership"
+  },
+  {
+    "en": "ownership semantics",
+    "zh": "所有权语义",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "ownership-semantics"
+  },
+  {
+    "en": "custom deleter",
+    "zh": "自定义删除器",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "custom-deleter"
+  },
+  {
+    "en": "weak pointer cycle",
+    "zh": "弱指针环",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "weak-pointer-cycle"
+  },
+  {
+    "en": "std::span",
+    "zh": "连续序列视图",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "std-span"
+  },
+  {
+    "en": "std::string_view",
+    "zh": "字符串视图",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "std-string-view"
+  },
+  {
+    "en": "string literal pooling",
+    "zh": "字符串字面量合并",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "string-literal-pooling"
+  },
+  {
+    "en": "std::vector",
+    "zh": "动态数组容器",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "std-vector"
+  },
+  {
+    "en": "std::array",
+    "zh": "定长数组容器",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "std-array"
+  },
+  {
+    "en": "std::deque",
+    "zh": "双端队列容器",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "std-deque"
+  },
+  {
+    "en": "std::list",
+    "zh": "双向链表容器",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "std-list"
+  },
+  {
+    "en": "coroutine handle",
+    "zh": "协程句柄",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "coroutine-handle"
+  },
+  {
+    "en": "co_await",
+    "zh": "协程等待表达式",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "co-await"
+  },
+  {
+    "en": "co_yield",
+    "zh": "协程产出表达式",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "co-yield"
+  },
+  {
+    "en": "co_return",
+    "zh": "协程返回表达式",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "co-return"
+  },
+  {
+    "en": "module import",
+    "zh": "模块导入",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "module-import"
+  },
+  {
+    "en": "module partition",
+    "zh": "模块分区",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "module-partition"
+  },
+  {
+    "en": "global module fragment",
+    "zh": "全局模块片段",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "global-module-fragment"
+  },
+  {
+    "en": "private module fragment",
+    "zh": "私有模块片段",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "private-module-fragment"
+  },
+  {
+    "en": "std::format",
+    "zh": "格式化函数",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "std-format"
+  },
+  {
+    "en": "std::print",
+    "zh": "格式化输出函数",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "std-print"
+  },
+  {
+    "en": "std::source_location",
+    "zh": "源码位置类型",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "std-source-location"
+  },
+  {
+    "en": "std::expected",
+    "zh": "预期结果容器",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "std-expected"
+  },
+  {
+    "en": "std::generator",
+    "zh": "生成器协程类型",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "std-generator"
+  },
+  {
+    "en": "std::mdspan",
+    "zh": "多维数组视图",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "std-mdspan"
+  },
+  {
+    "en": "std::ranges",
+    "zh": "C++范围库",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "technology"
+    ],
+    "aliases": [
+      "C++ Ranges Library"
+    ],
+    "id": "std-ranges"
+  },
+  {
+    "en": "range adaptor",
+    "zh": "范围适配器",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "range-adaptor"
+  },
+  {
+    "en": "range view",
+    "zh": "范围视图",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "range-view"
+  },
+  {
+    "en": "iterator invalidation",
+    "zh": "迭代器失效",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "iterator-invalidation"
+  },
+  {
+    "en": "happens-before relation",
+    "zh": "先行发生关系",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "happens-before-relation"
+  },
+  {
+    "en": "type erasure",
+    "zh": "类型擦除",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "type-erasure"
+  },
+  {
+    "en": "pimpl idiom",
+    "zh": "指向实现惯用法",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "pimpl-idiom"
+  },
+  {
+    "en": "CRTP",
+    "zh": "奇异递归模板模式",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "aliases": [
+      "Curiously Recurring Template Pattern"
+    ],
+    "id": "crtp"
+  },
+  {
+    "en": "small buffer optimization",
+    "zh": "小缓冲区优化",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "small-buffer-optimization"
+  },
+  {
+    "en": "std::variant",
+    "zh": "类型安全联合体",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "std-variant"
+  },
+  {
+    "en": "std::optional",
+    "zh": "可选值容器",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "std-optional"
+  },
+  {
+    "en": "std::unordered_map",
+    "zh": "无序映射容器",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "std-unordered-map"
+  },
+  {
+    "en": "std::map",
+    "zh": "有序映射容器",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "std-map"
+  },
+  {
+    "en": "std::set",
+    "zh": "有序集合容器",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "std-set"
+  },
+  {
+    "en": "std::function",
+    "zh": "多态函数包装器",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "std-function"
+  },
+  {
+    "en": "std::invoke",
+    "zh": "可调用对象调用函数",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "std-invoke"
+  },
+  {
+    "en": "std::execution",
+    "zh": "C++执行策略库",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "technology"
+    ],
+    "aliases": [
+      "C++ Execution Library"
+    ],
+    "id": "std-execution"
+  },
+  {
+    "en": "std::atomic_ref",
+    "zh": "原子引用包装器",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "std-atomic-ref"
+  },
+  {
+    "en": "std::barrier",
+    "zh": "重复同步屏障",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "std-barrier"
+  },
+  {
+    "en": "std::latch",
+    "zh": "一次性同步屏障",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "std-latch"
+  },
+  {
+    "en": "std::counting_semaphore",
+    "zh": "计数信号量",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "std-counting-semaphore"
+  },
+  {
+    "en": "std::stop_token",
+    "zh": "停止令牌",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "std-stop-token"
+  },
+  {
+    "en": "std::chrono::duration",
+    "zh": "时间段类型",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "std-chrono-duration"
+  },
+  {
+    "en": "std::filesystem",
+    "zh": "C++文件系统库",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "technology"
+    ],
+    "aliases": [
+      "C++ Filesystem Library"
+    ],
+    "id": "std-filesystem"
+  },
+  {
+    "en": "std::bit_cast",
+    "zh": "位级类型转换函数",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "std-bit-cast"
+  },
+  {
+    "en": "std::byteswap",
+    "zh": "字节序交换函数",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "std-byteswap"
+  },
+  {
+    "en": "std::endian",
+    "zh": "字节序枚举",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "std-endian"
+  },
+  {
+    "en": "std::flat_map",
+    "zh": "扁平映射容器",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "std-flat-map"
+  },
+  {
+    "en": "std::views::zip",
+    "zh": "并行组合视图工厂",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "std-views-zip"
+  },
+  {
+    "en": "std::ranges::to",
+    "zh": "范围转换函数",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "std-ranges-to"
+  },
+  {
+    "en": "std::ranges::fold_left",
+    "zh": "左折叠函数",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "std-ranges-fold-left"
+  },
+  {
+    "en": "std::views::enumerate",
+    "zh": "枚举视图工厂",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "std-views-enumerate"
+  },
+  {
+    "en": "std::views::chunk",
+    "zh": "分块视图工厂",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "std-views-chunk"
+  },
+  {
+    "en": "std::views::stride",
+    "zh": "步进视图工厂",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "std-views-stride"
+  },
+  {
+    "en": "std::ranges::borrowed_range",
+    "zh": "借用范围约束",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "borrowed_range"
+    ],
+    "id": "std-ranges-borrowed-range"
+  }
+]

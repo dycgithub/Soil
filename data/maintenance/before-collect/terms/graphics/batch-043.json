@@ -1,0 +1,1122 @@
+[
+  {
+    "en": "VkImageSubresourceLayers",
+    "zh": "Vulkan图像子资源层",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkimagesubresourcelayers"
+  },
+  {
+    "en": "VkBufferImageCopy",
+    "zh": "Vulkan缓冲区图像复制",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkbufferimagecopy"
+  },
+  {
+    "en": "VkBufferCopy",
+    "zh": "Vulkan缓冲区复制",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkbuffercopy"
+  },
+  {
+    "en": "VkImageCopy",
+    "zh": "Vulkan图像复制",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkimagecopy"
+  },
+  {
+    "en": "VkClearColorValue",
+    "zh": "Vulkan清除颜色值",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkclearcolorvalue"
+  },
+  {
+    "en": "VkClearDepthStencilValue",
+    "zh": "Vulkan清除深度模板值",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkcleardepthstencilvalue"
+  },
+  {
+    "en": "VkClearAttachment",
+    "zh": "Vulkan清除附件",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkclearattachment"
+  },
+  {
+    "en": "VkClearRect",
+    "zh": "Vulkan清除矩形",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkclearrect"
+  },
+  {
+    "en": "VkViewport",
+    "zh": "Vulkan视口",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkviewport"
+  },
+  {
+    "en": "VkRect2D",
+    "zh": "Vulkan二维矩形",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkrect2d"
+  },
+  {
+    "en": "VkOffset2D",
+    "zh": "Vulkan二维偏移",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkoffset2d"
+  },
+  {
+    "en": "VkExtent2D",
+    "zh": "Vulkan二维范围",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkextent2d"
+  },
+  {
+    "en": "VkExtent3D",
+    "zh": "Vulkan三维范围",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkextent3d"
+  },
+  {
+    "en": "VkComponentMapping",
+    "zh": "Vulkan分量映射",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkcomponentmapping"
+  },
+  {
+    "en": "VkImageFormatProperties",
+    "zh": "Vulkan图像格式属性",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkimageformatproperties"
+  },
+  {
+    "en": "VkFormatProperties",
+    "zh": "Vulkan格式属性",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkformatproperties"
+  },
+  {
+    "en": "VkPhysicalDeviceFeatures",
+    "zh": "Vulkan物理设备特性",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkphysicaldevicefeatures"
+  },
+  {
+    "en": "VkPhysicalDeviceProperties",
+    "zh": "Vulkan物理设备属性",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkphysicaldeviceproperties"
+  },
+  {
+    "en": "VkPhysicalDeviceLimits",
+    "zh": "Vulkan物理设备限制",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkphysicaldevicelimits"
+  },
+  {
+    "en": "VkPhysicalDeviceMemoryProperties",
+    "zh": "Vulkan物理设备内存属性",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkphysicaldevicememoryproperties"
+  },
+  {
+    "en": "VkPhysicalDeviceProperties2",
+    "zh": "Vulkan物理设备属性2",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkphysicaldeviceproperties2"
+  },
+  {
+    "en": "VkPhysicalDeviceFeatures2",
+    "zh": "Vulkan物理设备特性2",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkphysicaldevicefeatures2"
+  },
+  {
+    "en": "VkExtensionProperties",
+    "zh": "Vulkan扩展属性",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkextensionproperties"
+  },
+  {
+    "en": "VkLayerProperties",
+    "zh": "Vulkan层属性",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vklayerproperties"
+  },
+  {
+    "en": "VkApplicationInfo",
+    "zh": "Vulkan应用信息",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkapplicationinfo"
+  },
+  {
+    "en": "VkInstanceCreateInfo",
+    "zh": "Vulkan实例创建信息",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkinstancecreateinfo"
+  },
+  {
+    "en": "VkDeviceCreateInfo",
+    "zh": "Vulkan设备创建信息",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkdevicecreateinfo"
+  },
+  {
+    "en": "VkQueueCreateInfo",
+    "zh": "Vulkan队列创建信息",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkqueuecreateinfo"
+  },
+  {
+    "en": "VkCommandPoolCreateInfo",
+    "zh": "Vulkan命令池创建信息",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkcommandpoolcreateinfo"
+  },
+  {
+    "en": "VkCommandBufferAllocateInfo",
+    "zh": "Vulkan命令缓冲区分配信息",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkcommandbufferallocateinfo"
+  },
+  {
+    "en": "VkCommandBufferBeginInfo",
+    "zh": "Vulkan命令缓冲区开始信息",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkcommandbufferbegininfo"
+  },
+  {
+    "en": "VkSubmitInfo",
+    "zh": "Vulkan提交信息",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vksubmitinfo"
+  },
+  {
+    "en": "VkSubmitInfo2",
+    "zh": "Vulkan提交信息2",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vksubmitinfo2"
+  },
+  {
+    "en": "VkSemaphoreSubmitInfo",
+    "zh": "Vulkan信号量提交信息",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vksemaphoresubmitinfo"
+  },
+  {
+    "en": "VkCommandBufferSubmitInfo",
+    "zh": "Vulkan命令缓冲区提交信息",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkcommandbuffersubmitinfo"
+  },
+  {
+    "en": "VkBufferCreateInfo",
+    "zh": "Vulkan缓冲区创建信息",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkbuffercreateinfo"
+  },
+  {
+    "en": "VkImageCreateInfo",
+    "zh": "Vulkan图像创建信息",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkimagecreateinfo"
+  },
+  {
+    "en": "VkImageViewCreateInfo",
+    "zh": "Vulkan图像视图创建信息",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkimageviewcreateinfo"
+  },
+  {
+    "en": "VkSamplerCreateInfo",
+    "zh": "Vulkan采样器创建信息",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vksamplercreateinfo"
+  },
+  {
+    "en": "VkShaderModuleCreateInfo",
+    "zh": "Vulkan着色器模块创建信息",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkshadermodulecreateinfo"
+  },
+  {
+    "en": "VkPipelineCacheCreateInfo",
+    "zh": "Vulkan管线缓存创建信息",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkpipelinecachecreateinfo"
+  },
+  {
+    "en": "VkGraphicsPipelineCreateInfo",
+    "zh": "Vulkan图形管线创建信息",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkgraphicspipelinecreateinfo"
+  },
+  {
+    "en": "VkComputePipelineCreateInfo",
+    "zh": "Vulkan计算管线创建信息",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkcomputepipelinecreateinfo"
+  },
+  {
+    "en": "VkRayTracingPipelineCreateInfoKHR",
+    "zh": "Vulkan光线追踪管线创建信息",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkraytracingpipelinecreateinfokhr"
+  },
+  {
+    "en": "VkDescriptorSetAllocateInfo",
+    "zh": "Vulkan描述符集分配信息",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkdescriptorsetallocateinfo"
+  },
+  {
+    "en": "VkWriteDescriptorSet",
+    "zh": "Vulkan描述符集写入信息",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkwritedescriptorset"
+  },
+  {
+    "en": "VkCopyDescriptorSet",
+    "zh": "Vulkan描述符集复制信息",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkcopydescriptorset"
+  },
+  {
+    "en": "VkDescriptorImageInfo",
+    "zh": "Vulkan描述符图像信息",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkdescriptorimageinfo"
+  },
+  {
+    "en": "VkDescriptorBufferInfo",
+    "zh": "Vulkan描述符缓冲区信息",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkdescriptorbufferinfo"
+  },
+  {
+    "en": "VkPipelineShaderStageCreateInfo",
+    "zh": "Vulkan管线着色器阶段创建信息",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkpipelineshaderstagecreateinfo"
+  },
+  {
+    "en": "VkPipelineVertexInputStateCreateInfo",
+    "zh": "Vulkan顶点输入状态创建信息",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkpipelinevertexinputstatecreateinfo"
+  },
+  {
+    "en": "VkPipelineInputAssemblyStateCreateInfo",
+    "zh": "Vulkan输入装配状态创建信息",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkpipelineinputassemblystatecreateinfo"
+  },
+  {
+    "en": "VkPipelineTessellationStateCreateInfo",
+    "zh": "Vulkan细分状态创建信息",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkpipelinetessellationstatecreateinfo"
+  },
+  {
+    "en": "VkPipelineViewportStateCreateInfo",
+    "zh": "Vulkan视口状态创建信息",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkpipelineviewportstatecreateinfo"
+  },
+  {
+    "en": "VkPipelineRasterizationStateCreateInfo",
+    "zh": "Vulkan光栅化状态创建信息",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkpipelinerasterizationstatecreateinfo"
+  },
+  {
+    "en": "VkPipelineMultisampleStateCreateInfo",
+    "zh": "Vulkan多重采样状态创建信息",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkpipelinemultisamplestatecreateinfo"
+  },
+  {
+    "en": "VkPipelineDepthStencilStateCreateInfo",
+    "zh": "Vulkan深度模板状态创建信息",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkpipelinedepthstencilstatecreateinfo"
+  },
+  {
+    "en": "VkPipelineColorBlendStateCreateInfo",
+    "zh": "Vulkan颜色混合状态创建信息",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkpipelinecolorblendstatecreateinfo"
+  },
+  {
+    "en": "VkPipelineDynamicStateCreateInfo",
+    "zh": "Vulkan动态状态创建信息",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkpipelinedynamicstatecreateinfo"
+  },
+  {
+    "en": "VkPipelineRenderingCreateInfo",
+    "zh": "Vulkan动态渲染信息",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkpipelinerenderingcreateinfo"
+  },
+  {
+    "en": "VkRenderingInfo",
+    "zh": "Vulkan渲染信息",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkrenderinginfo"
+  },
+  {
+    "en": "VkRenderingAttachmentInfo",
+    "zh": "Vulkan渲染附件信息",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkrenderingattachmentinfo"
+  },
+  {
+    "en": "VkPushConstantRange",
+    "zh": "Vulkan推送常量范围",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkpushconstantrange"
+  },
+  {
+    "en": "VkSpecializationInfo",
+    "zh": "Vulkan特化信息",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkspecializationinfo"
+  },
+  {
+    "en": "VkPipelineDynamicStateCreateInfoEXT",
+    "zh": "Vulkan扩展动态状态创建信息",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkpipelinedynamicstatecreateinfoext"
+  },
+  {
+    "en": "VkDebugUtilsMessengerEXT",
+    "zh": "Vulkan调试消息器",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkdebugutilsmessengerext"
+  },
+  {
+    "en": "VkDebugUtilsLabelEXT",
+    "zh": "Vulkan调试标签",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkdebugutilslabelext"
+  },
+  {
+    "en": "VkDebugUtilsObjectNameInfoEXT",
+    "zh": "Vulkan调试对象名称信息",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkdebugutilsobjectnameinfoext"
+  },
+  {
+    "en": "VkValidationFeaturesEXT",
+    "zh": "Vulkan验证特性",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkvalidationfeaturesext"
+  },
+  {
+    "en": "VkValidationFlagsEXT",
+    "zh": "Vulkan验证标志",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkvalidationflagsext"
+  },
+  {
+    "en": "VkPerformanceQuerySubmitInfoKHR",
+    "zh": "Vulkan性能查询提交信息",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkperformancequerysubmitinfokhr"
+  },
+  {
+    "en": "VkPhysicalDeviceRayTracingPipelinePropertiesKHR",
+    "zh": "Vulkan光线追踪管线属性",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkphysicaldeviceraytracingpipelinepropertieskhr"
+  },
+  {
+    "en": "VkPhysicalDeviceAccelerationStructureFeaturesKHR",
+    "zh": "Vulkan加速结构特性",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkphysicaldeviceaccelerationstructurefeatureskhr"
+  },
+  {
+    "en": "VkAccelerationStructureKHR",
+    "zh": "Vulkan加速结构",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkaccelerationstructurekhr"
+  },
+  {
+    "en": "VkAccelerationStructureGeometryKHR",
+    "zh": "Vulkan加速结构几何体",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkaccelerationstructuregeometrykhr"
+  },
+  {
+    "en": "VkAccelerationStructureBuildGeometryInfoKHR",
+    "zh": "Vulkan加速结构构建几何信息",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkaccelerationstructurebuildgeometryinfokhr"
+  },
+  {
+    "en": "VkAccelerationStructureBuildRangeInfoKHR",
+    "zh": "Vulkan加速结构构建范围信息",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkaccelerationstructurebuildrangeinfokhr"
+  },
+  {
+    "en": "VkRayTracingShaderGroupCreateInfoKHR",
+    "zh": "Vulkan光线追踪着色器组创建信息",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vkraytracingshadergroupcreateinfokhr"
+  },
+  {
+    "en": "WebGL context",
+    "zh": "WebGL上下文",
+    "domains": [
+      "graphics-webgl"
+    ],
+    "technologies": [
+      "webgl"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "webgl-context"
+  },
+  {
+    "en": "WebGL shader",
+    "zh": "WebGL着色器",
+    "domains": [
+      "graphics-webgl"
+    ],
+    "technologies": [
+      "webgl"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "webgl-shader"
+  }
+]

@@ -1,0 +1,1192 @@
+[
+  {
+    "en": "PCG Grid Size",
+    "zh": "PCG 网格尺寸",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "pcg-grid-size"
+  },
+  {
+    "en": "PCG Generation Trigger",
+    "zh": "PCG 生成触发方式",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "pcg-generation-trigger"
+  },
+  {
+    "en": "PCG Generation Source",
+    "zh": "PCG 生成源",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "pcg-generation-source"
+  },
+  {
+    "en": "PCG Component Generation",
+    "zh": "PCG 组件生成方式",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pcg-component-generation"
+  },
+  {
+    "en": "PCG Runtime Generation",
+    "zh": "PCG 运行时生成",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "pcg-runtime-generation"
+  },
+  {
+    "en": "PCG Hierarchical Generation",
+    "zh": "PCG 分层生成",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "pcg-hierarchical-generation"
+  },
+  {
+    "en": "PCG Generation Bounds",
+    "zh": "PCG 生成边界",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "pcg-generation-bounds"
+  },
+  {
+    "en": "PCG Graph Execution",
+    "zh": "PCG 图执行",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pcg-graph-execution"
+  },
+  {
+    "en": "PCG Cache",
+    "zh": "PCG 缓存",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pcg-cache"
+  },
+  {
+    "en": "PCG Graph Compiler",
+    "zh": "PCG 图编译器",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "pcg-graph-compiler"
+  },
+  {
+    "en": "PCG Editor Mode",
+    "zh": "PCG 编辑器模式",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "pcg-editor-mode"
+  },
+  {
+    "en": "PCG Component Details",
+    "zh": "PCG 组件详情面板",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "pcg-component-details"
+  },
+  {
+    "en": "PCG World Partition Integration",
+    "zh": "PCG 与世界分区集成",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "pcg-world-partition-integration"
+  },
+  {
+    "en": "PCG Biome",
+    "zh": "PCG 生物群系",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pcg-biome"
+  },
+  {
+    "en": "PCG Foliage",
+    "zh": "PCG 植被",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pcg-foliage"
+  },
+  {
+    "en": "PCG Dungeon Generation",
+    "zh": "PCG 地牢生成",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "pcg-dungeon-generation"
+  },
+  {
+    "en": "PCG Road Generation",
+    "zh": "PCG 道路生成",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "pcg-road-generation"
+  },
+  {
+    "en": "PCG Rule Graph",
+    "zh": "PCG 规则图",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pcg-rule-graph"
+  },
+  {
+    "en": "PCG Attribute Set",
+    "zh": "PCG 属性集",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pcg-attribute-set"
+  },
+  {
+    "en": "PCG Data Collection",
+    "zh": "PCG 数据集合",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pcg-data-collection"
+  },
+  {
+    "en": "PCG Pin",
+    "zh": "PCG 引脚",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pcg-pin"
+  },
+  {
+    "en": "PCG Execution Pin",
+    "zh": "PCG 执行引脚",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pcg-execution-pin"
+  },
+  {
+    "en": "PCG Data Pin",
+    "zh": "PCG 数据引脚",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pcg-data-pin"
+  },
+  {
+    "en": "PCG Node Settings",
+    "zh": "PCG 节点设置",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "pcg-node-settings"
+  },
+  {
+    "en": "PCG Seed",
+    "zh": "PCG 随机种子",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "pcg-seed"
+  },
+  {
+    "en": "PCG Spatial Query",
+    "zh": "PCG 空间查询",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pcg-spatial-query"
+  },
+  {
+    "en": "PCG Bounds Modifier",
+    "zh": "PCG 边界修改器",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pcg-bounds-modifier"
+  },
+  {
+    "en": "PCG Spatial Partition",
+    "zh": "PCG 空间分区",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pcg-spatial-partition"
+  },
+  {
+    "en": "PCG Metadata Domain",
+    "zh": "PCG 元数据域",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pcg-metadata-domain"
+  },
+  {
+    "en": "PCG Point Extents",
+    "zh": "PCG 点范围",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "pcg-point-extents"
+  },
+  {
+    "en": "PCG Point Density",
+    "zh": "PCG 点密度",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "pcg-point-density"
+  },
+  {
+    "en": "PCG Point Steepness",
+    "zh": "PCG 点陡峭度",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "pcg-point-steepness"
+  },
+  {
+    "en": "PCG Point Seed",
+    "zh": "PCG 点随机种子",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "pcg-point-seed"
+  },
+  {
+    "en": "PCG Point Transform",
+    "zh": "PCG 点变换",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "pcg-point-transform"
+  },
+  {
+    "en": "PCG Point Color",
+    "zh": "PCG 点颜色",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "pcg-point-color"
+  },
+  {
+    "en": "Cybersickness Severity",
+    "zh": "网络晕动症严重度",
+    "domains": [
+      "engine-37"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cybersickness-severity"
+  },
+  {
+    "en": "Controller Pose",
+    "zh": "控制器姿态",
+    "domains": [
+      "engine-34"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "controller-pose"
+  },
+  {
+    "en": "Controller Prediction",
+    "zh": "控制器预测",
+    "domains": [
+      "engine-34"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "controller-prediction"
+  },
+  {
+    "en": "Controller Latency",
+    "zh": "控制器延迟",
+    "domains": [
+      "engine-34"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "controller-latency"
+  },
+  {
+    "en": "Controller Drift",
+    "zh": "控制器漂移",
+    "domains": [
+      "engine-34"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "controller-drift"
+  },
+  {
+    "en": "Trigger Haptics",
+    "zh": "扳机触觉",
+    "domains": [
+      "engine-34"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "trigger-haptics"
+  },
+  {
+    "en": "Grip Haptics",
+    "zh": "握把触觉",
+    "domains": [
+      "engine-34"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "grip-haptics"
+  },
+  {
+    "en": "Force Feedback Trigger",
+    "zh": "力反馈扳机",
+    "domains": [
+      "engine-34"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "force-feedback-trigger"
+  },
+  {
+    "en": "Thumbstick Response",
+    "zh": "摇杆响应",
+    "domains": [
+      "engine-34"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "thumbstick-response"
+  },
+  {
+    "en": "Thumbstick Curve",
+    "zh": "摇杆曲线",
+    "domains": [
+      "engine-34"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "thumbstick-curve"
+  },
+  {
+    "en": "Gesture Confirmation",
+    "zh": "手势确认",
+    "domains": [
+      "engine-34"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gesture-confirmation"
+  },
+  {
+    "en": "Gaze Selection",
+    "zh": "注视选择",
+    "domains": [
+      "engine-34"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gaze-selection"
+  },
+  {
+    "en": "Ray Selection",
+    "zh": "射线选择",
+    "domains": [
+      "engine-34"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "ray-selection"
+  },
+  {
+    "en": "Direct Touch Selection",
+    "zh": "直接触摸选择",
+    "domains": [
+      "engine-34"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "direct-touch-selection"
+  },
+  {
+    "en": "Spatial Cursor",
+    "zh": "空间光标",
+    "domains": [
+      "engine-34"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "spatial-cursor"
+  },
+  {
+    "en": "Motion Sickness Onset",
+    "zh": "晕动起始",
+    "domains": [
+      "engine-37"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "motion-sickness-onset"
+  },
+  {
+    "en": "Motion Sickness Recovery",
+    "zh": "晕动恢复",
+    "domains": [
+      "engine-37"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "motion-sickness-recovery"
+  },
+  {
+    "en": "Vection Threshold",
+    "zh": "视运动感阈值",
+    "domains": [
+      "engine-37"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "vection-threshold"
+  },
+  {
+    "en": "Postural Sway Velocity",
+    "zh": "姿势摇摆速度",
+    "domains": [
+      "engine-37"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "postural-sway-velocity"
+  },
+  {
+    "en": "Postural Sway Frequency",
+    "zh": "姿势摇摆频率",
+    "domains": [
+      "engine-37"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "postural-sway-frequency"
+  },
+  {
+    "en": "Visual-Vestibular Gain",
+    "zh": "视觉前庭增益",
+    "domains": [
+      "engine-37"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "visual-vestibular-gain"
+  },
+  {
+    "en": "Comfort Motion Envelope",
+    "zh": "舒适运动包络",
+    "domains": [
+      "engine-37"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "comfort-motion-envelope"
+  },
+  {
+    "en": "Comfort Acceleration Limit",
+    "zh": "舒适加速度限制",
+    "domains": [
+      "engine-37"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "comfort-acceleration-limit"
+  },
+  {
+    "en": "Comfort Rotation Limit",
+    "zh": "舒适旋转限制",
+    "domains": [
+      "engine-37"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "comfort-rotation-limit"
+  },
+  {
+    "en": "Comfort Latency Limit",
+    "zh": "舒适延迟上限",
+    "domains": [
+      "engine-37"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "comfort-latency-limit"
+  },
+  {
+    "en": "Upper-Body Tracking",
+    "zh": "上半身追踪",
+    "domains": [
+      "engine-30"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "upper-body-tracking"
+  },
+  {
+    "en": "Lower-Body Tracking",
+    "zh": "下半身追踪",
+    "domains": [
+      "engine-30"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "lower-body-tracking"
+  },
+  {
+    "en": "Torso Tracking",
+    "zh": "躯干追踪",
+    "domains": [
+      "engine-30"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "torso-tracking"
+  },
+  {
+    "en": "Pelvis Tracking",
+    "zh": "骨盆追踪",
+    "domains": [
+      "engine-30"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pelvis-tracking"
+  },
+  {
+    "en": "Hip Tracking",
+    "zh": "髋部追踪",
+    "domains": [
+      "engine-30"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "hip-tracking"
+  },
+  {
+    "en": "Foot Tracking",
+    "zh": "足部追踪",
+    "domains": [
+      "engine-30"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "foot-tracking"
+  },
+  {
+    "en": "Ankle Tracking",
+    "zh": "脚踝追踪",
+    "domains": [
+      "engine-30"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "ankle-tracking"
+  },
+  {
+    "en": "Knee Tracking",
+    "zh": "膝部追踪",
+    "domains": [
+      "engine-30"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "knee-tracking"
+  },
+  {
+    "en": "Elbow Tracking",
+    "zh": "肘部追踪",
+    "domains": [
+      "engine-30"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "elbow-tracking"
+  },
+  {
+    "en": "Shoulder Tracking",
+    "zh": "肩部追踪",
+    "domains": [
+      "engine-30"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "shoulder-tracking"
+  },
+  {
+    "en": "Wrist Tracking",
+    "zh": "腕部追踪",
+    "domains": [
+      "engine-30"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "wrist-tracking"
+  },
+  {
+    "en": "Finger Tracking",
+    "zh": "手指追踪",
+    "domains": [
+      "engine-30"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "finger-tracking"
+  },
+  {
+    "en": "Skeletal Tracking",
+    "zh": "骨架追踪",
+    "domains": [
+      "engine-30"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "skeletal-tracking"
+  },
+  {
+    "en": "Body Skeleton",
+    "zh": "身体骨架",
+    "domains": [
+      "engine-30"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "body-skeleton"
+  },
+  {
+    "en": "Joint Tracking",
+    "zh": "关节追踪",
+    "domains": [
+      "engine-30"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "joint-tracking"
+  },
+  {
+    "en": "Tracking Volume",
+    "zh": "追踪体积",
+    "domains": [
+      "engine-30"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "tracking-volume"
+  },
+  {
+    "en": "Marker-Based Capture",
+    "zh": "基于标记点捕捉",
+    "domains": [
+      "engine-30"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "marker-based-capture"
+  },
+  {
+    "en": "Facial Capture",
+    "zh": "面部捕捉",
+    "domains": [
+      "engine-30"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "facial-capture"
+  },
+  {
+    "en": "Finger Motion Capture",
+    "zh": "手指动作捕捉",
+    "domains": [
+      "engine-30"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "finger-motion-capture"
+  },
+  {
+    "en": "Mocap Retargeting",
+    "zh": "动捕重定向",
+    "domains": [
+      "engine-30"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "mocap-retargeting"
+  }
+]

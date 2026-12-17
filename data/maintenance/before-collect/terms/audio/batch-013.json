@@ -1,0 +1,962 @@
+[
+  {
+    "en": "Reverse Motion",
+    "zh": "倒放动作",
+    "domains": [
+      "audio-18"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "reverse-motion"
+  },
+  {
+    "en": "Optical Flow Interpolation",
+    "zh": "光流插帧",
+    "domains": [
+      "audio-18"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "optical-flow-interpolation"
+  },
+  {
+    "en": "Frame Sampling",
+    "zh": "帧采样",
+    "domains": [
+      "audio-18"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "frame-sampling"
+  },
+  {
+    "en": "Pull-Up",
+    "zh": "上拉变速",
+    "domains": [
+      "audio-18"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "pull-up"
+  },
+  {
+    "en": "Telecine",
+    "zh": "胶转磁",
+    "domains": [
+      "audio-18"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "telecine"
+  },
+  {
+    "en": "Inverse Telecine",
+    "zh": "逆胶转磁",
+    "domains": [
+      "audio-18"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "inverse-telecine"
+  },
+  {
+    "en": "Deinterlacing",
+    "zh": "去隔行",
+    "domains": [
+      "audio-18"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "deinterlacing"
+  },
+  {
+    "en": "Conforming",
+    "zh": "套底",
+    "domains": [
+      "audio-18"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "conforming"
+  },
+  {
+    "en": "Reconform",
+    "zh": "重新套底",
+    "domains": [
+      "audio-18"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "reconform"
+  },
+  {
+    "en": "Relinking",
+    "zh": "重新链接素材",
+    "domains": [
+      "audio-18"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "relinking"
+  },
+  {
+    "en": "Transcoding",
+    "zh": "转码",
+    "domains": [
+      "audio-18"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "transcoding"
+  },
+  {
+    "en": "Proxy Editing",
+    "zh": "代理剪辑",
+    "domains": [
+      "audio-18"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "proxy-editing"
+  },
+  {
+    "en": "Scene Detection",
+    "zh": "场景检测",
+    "domains": [
+      "audio-18"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "scene-detection"
+  },
+  {
+    "en": "Audio Sync",
+    "zh": "音画同步",
+    "domains": [
+      "audio-18"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "audio-sync"
+  },
+  {
+    "en": "Color Matching",
+    "zh": "色彩匹配",
+    "domains": [
+      "audio-18"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "color-matching"
+  },
+  {
+    "en": "Shot Matching",
+    "zh": "镜头匹配",
+    "domains": [
+      "audio-18"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "shot-matching"
+  },
+  {
+    "en": "Primary Color Correction",
+    "zh": "一级调色",
+    "domains": [
+      "audio-18"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "primary-color-correction"
+  },
+  {
+    "en": "Secondary Color Correction",
+    "zh": "二级调色",
+    "domains": [
+      "audio-18"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "secondary-color-correction"
+  },
+  {
+    "en": "Editor's Cut",
+    "zh": "剪辑师版",
+    "domains": [
+      "audio-18"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "editor-s-cut"
+  },
+  {
+    "en": "Blooper",
+    "zh": "拍摄失误花絮",
+    "domains": [
+      "audio-18"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "blooper"
+  },
+  {
+    "en": "Assembly Cut",
+    "zh": "初剪拼接版",
+    "domains": [
+      "audio-18"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "assembly-cut"
+  },
+  {
+    "en": "Theatrical Cut",
+    "zh": "院线版",
+    "domains": [
+      "audio-18"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "theatrical-cut"
+  },
+  {
+    "en": "Extended Cut",
+    "zh": "加长版",
+    "domains": [
+      "audio-18"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "extended-cut"
+  },
+  {
+    "en": "Alternate Ending",
+    "zh": "备用结局",
+    "domains": [
+      "audio-18"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "alternate-ending"
+  },
+  {
+    "en": "Deleted Scene",
+    "zh": "删减场景",
+    "domains": [
+      "audio-18"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "deleted-scene"
+  },
+  {
+    "en": "Outtake",
+    "zh": "弃用片段",
+    "domains": [
+      "audio-18"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "outtake"
+  },
+  {
+    "en": "Stringout",
+    "zh": "素材串联序列",
+    "domains": [
+      "audio-18"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "stringout"
+  },
+  {
+    "en": "Selects",
+    "zh": "优选素材集",
+    "domains": [
+      "audio-18"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "selects"
+  },
+  {
+    "en": "Proxy File",
+    "zh": "代理文件",
+    "domains": [
+      "audio-18"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "proxy-file"
+  },
+  {
+    "en": "Source Clip",
+    "zh": "源片段",
+    "domains": [
+      "audio-18"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "source-clip"
+  },
+  {
+    "en": "Subclip",
+    "zh": "子片段",
+    "domains": [
+      "audio-18"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "subclip"
+  },
+  {
+    "en": "Compound Clip",
+    "zh": "复合片段",
+    "domains": [
+      "audio-18"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "compound-clip"
+  },
+  {
+    "en": "Multicam Clip",
+    "zh": "多机位片段",
+    "domains": [
+      "audio-18"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "multicam-clip"
+  },
+  {
+    "en": "Edit Decision List",
+    "zh": "剪辑决策表",
+    "domains": [
+      "audio-18"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "edit-decision-list"
+  },
+  {
+    "en": "Change List",
+    "zh": "剪辑变更表",
+    "domains": [
+      "audio-18"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "change-list"
+  },
+  {
+    "en": "Cut List",
+    "zh": "底片剪接表",
+    "domains": [
+      "audio-18"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "cut-list"
+  },
+  {
+    "en": "Timecode Burn-In",
+    "zh": "画面内嵌时码",
+    "domains": [
+      "audio-18"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "timecode-burn-in"
+  },
+  {
+    "en": "Countdown Leader",
+    "zh": "倒计时片头",
+    "domains": [
+      "audio-18"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "countdown-leader"
+  },
+  {
+    "en": "Two-Pop",
+    "zh": "同步提示帧",
+    "domains": [
+      "audio-18"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "two-pop"
+  },
+  {
+    "en": "Color Bars",
+    "zh": "彩条信号",
+    "domains": [
+      "audio-18"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "color-bars"
+  },
+  {
+    "en": "In Point",
+    "zh": "入点",
+    "domains": [
+      "audio-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "in-point"
+  },
+  {
+    "en": "Out Point",
+    "zh": "出点",
+    "domains": [
+      "audio-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "out-point"
+  },
+  {
+    "en": "Edit Point",
+    "zh": "剪接点",
+    "domains": [
+      "audio-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "edit-point"
+  },
+  {
+    "en": "Clip Handles",
+    "zh": "片段余量",
+    "domains": [
+      "audio-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "clip-handles"
+  },
+  {
+    "en": "Drop-Frame Timecode",
+    "zh": "丢帧时码",
+    "domains": [
+      "audio-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "drop-frame-timecode"
+  },
+  {
+    "en": "Non-Drop-Frame Timecode",
+    "zh": "非丢帧时码",
+    "domains": [
+      "audio-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "non-drop-frame-timecode"
+  },
+  {
+    "en": "Source Timecode",
+    "zh": "素材时码",
+    "domains": [
+      "audio-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "source-timecode"
+  },
+  {
+    "en": "Record Timecode",
+    "zh": "录制时码",
+    "domains": [
+      "audio-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "record-timecode"
+  },
+  {
+    "en": "Timebase",
+    "zh": "时基",
+    "domains": [
+      "audio-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "timebase"
+  },
+  {
+    "en": "Field Order",
+    "zh": "场序",
+    "domains": [
+      "audio-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "field-order"
+  },
+  {
+    "en": "Progressive Scan",
+    "zh": "逐行扫描",
+    "domains": [
+      "audio-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "progressive-scan"
+  },
+  {
+    "en": "Interlaced Scan",
+    "zh": "隔行扫描",
+    "domains": [
+      "audio-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "interlaced-scan"
+  },
+  {
+    "en": "Pixel Aspect Ratio",
+    "zh": "像素宽高比",
+    "domains": [
+      "audio-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "pixel-aspect-ratio"
+  },
+  {
+    "en": "Render Queue",
+    "zh": "渲染队列",
+    "domains": [
+      "audio-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "render-queue"
+  },
+  {
+    "en": "Jog Wheel",
+    "zh": "点动轮",
+    "domains": [
+      "audio-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "jog-wheel"
+  },
+  {
+    "en": "Shuttle Playback",
+    "zh": "变速穿梭播放",
+    "domains": [
+      "audio-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "shuttle-playback"
+  },
+  {
+    "en": "Track Lock",
+    "zh": "轨道锁定",
+    "domains": [
+      "audio-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "track-lock"
+  },
+  {
+    "en": "Sync Lock",
+    "zh": "同步锁定",
+    "domains": [
+      "audio-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sync-lock"
+  },
+  {
+    "en": "Source Patching",
+    "zh": "源轨道映射",
+    "domains": [
+      "audio-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "source-patching"
+  },
+  {
+    "en": "Track Targeting",
+    "zh": "目标轨道指定",
+    "domains": [
+      "audio-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "track-targeting"
+  },
+  {
+    "en": "Edit Bay",
+    "zh": "剪辑室",
+    "domains": [
+      "audio-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "edit-bay"
+  },
+  {
+    "en": "Average Shot Length",
+    "zh": "平均镜头时长",
+    "domains": [
+      "audio-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "average-shot-length"
+  },
+  {
+    "en": "Push Transition",
+    "zh": "推移转场",
+    "domains": [
+      "audio-19"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "push-transition"
+  },
+  {
+    "en": "Slide Transition",
+    "zh": "滑动转场",
+    "domains": [
+      "audio-19"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "slide-transition"
+  },
+  {
+    "en": "Clock Wipe",
+    "zh": "时钟划像",
+    "domains": [
+      "audio-19"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "clock-wipe"
+  },
+  {
+    "en": "Barn Door Wipe",
+    "zh": "开门划像",
+    "domains": [
+      "audio-19"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "barn-door-wipe"
+  },
+  {
+    "en": "Star Wipe",
+    "zh": "星形划像",
+    "domains": [
+      "audio-19"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "star-wipe"
+  },
+  {
+    "en": "Luma Wipe",
+    "zh": "亮度划像",
+    "domains": [
+      "audio-19"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "luma-wipe"
+  },
+  {
+    "en": "Gradient Wipe",
+    "zh": "渐变划像",
+    "domains": [
+      "audio-19"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "gradient-wipe"
+  },
+  {
+    "en": "Page Peel",
+    "zh": "翻页转场",
+    "domains": [
+      "audio-19"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "page-peel"
+  },
+  {
+    "en": "Additive Dissolve",
+    "zh": "叠加溶解",
+    "domains": [
+      "audio-19"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "additive-dissolve"
+  },
+  {
+    "en": "Film Dissolve",
+    "zh": "胶片叠化",
+    "domains": [
+      "audio-19"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "film-dissolve"
+  },
+  {
+    "en": "Defocus Transition",
+    "zh": "虚焦转场",
+    "domains": [
+      "audio-19"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "defocus-transition"
+  },
+  {
+    "en": "Whip Pan Transition",
+    "zh": "甩镜转场",
+    "domains": [
+      "audio-19"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "whip-pan-transition"
+  },
+  {
+    "en": "Match Dissolve",
+    "zh": "匹配叠化",
+    "domains": [
+      "audio-19"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "match-dissolve"
+  },
+  {
+    "en": "Occlusion Transition",
+    "zh": "遮挡转场",
+    "domains": [
+      "audio-19"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "occlusion-transition"
+  },
+  {
+    "en": "Flash Transition",
+    "zh": "闪光转场",
+    "domains": [
+      "audio-19"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "flash-transition"
+  },
+  {
+    "en": "Light Leak Transition",
+    "zh": "漏光转场",
+    "domains": [
+      "audio-19"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "light-leak-transition"
+  },
+  {
+    "en": "Zoom Transition",
+    "zh": "变焦转场",
+    "domains": [
+      "audio-19"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "zoom-transition"
+  },
+  {
+    "en": "Seamless Transition",
+    "zh": "无缝转场",
+    "domains": [
+      "audio-19"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "seamless-transition"
+  }
+]

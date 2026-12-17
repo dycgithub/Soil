@@ -1,0 +1,987 @@
+[
+  {
+    "en": "Hyper Armor",
+    "zh": "无限霸体",
+    "domains": [
+      "gamedesign-88"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "hyper-armor"
+  },
+  {
+    "en": "Guard Point",
+    "zh": "防御判定帧",
+    "domains": [
+      "gamedesign-88",
+      "gamedesign-89"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "guard-point"
+  },
+  {
+    "en": "Guard Cancel",
+    "zh": "防御取消",
+    "domains": [
+      "gamedesign-88",
+      "gamedesign-89"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "guard-cancel"
+  },
+  {
+    "en": "Faultless Defense",
+    "zh": "无瑕防御",
+    "domains": [
+      "gamedesign-88"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "faultless-defense"
+  },
+  {
+    "en": "Push Block",
+    "zh": "推离防御",
+    "domains": [
+      "gamedesign-88",
+      "gamedesign-89"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "push-block"
+  },
+  {
+    "en": "Air Block",
+    "zh": "空中防御",
+    "domains": [
+      "gamedesign-88",
+      "gamedesign-89"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "air-block"
+  },
+  {
+    "en": "Cross-Up Protection",
+    "zh": "逆向防护",
+    "domains": [
+      "gamedesign-88"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "cross-up-protection"
+  },
+  {
+    "en": "Proximity Guard",
+    "zh": "近身自动防御",
+    "domains": [
+      "gamedesign-88",
+      "gamedesign-89"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "proximity-guard"
+  },
+  {
+    "en": "Block Pushback",
+    "zh": "防御推退",
+    "domains": [
+      "gamedesign-88",
+      "gamedesign-89"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "block-pushback"
+  },
+  {
+    "en": "Guard Damage",
+    "zh": "防御槽伤害",
+    "domains": [
+      "gamedesign-88",
+      "gamedesign-89"
+    ],
+    "technologies": [],
+    "types": [
+      "parameter"
+    ],
+    "id": "guard-damage"
+  },
+  {
+    "en": "Shield Stun",
+    "zh": "护盾硬直",
+    "domains": [
+      "gamedesign-88",
+      "gamedesign-89"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "shield-stun"
+  },
+  {
+    "en": "Shield Poke",
+    "zh": "穿盾判定",
+    "domains": [
+      "gamedesign-88"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "shield-poke"
+  },
+  {
+    "en": "Shield Grab",
+    "zh": "盾后抓取",
+    "domains": [
+      "gamedesign-88"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "shield-grab"
+  },
+  {
+    "en": "Shield Drop",
+    "zh": "穿台撤盾",
+    "domains": [
+      "gamedesign-88"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "shield-drop"
+  },
+  {
+    "en": "Out of Shield",
+    "zh": "盾后行动",
+    "domains": [
+      "gamedesign-88"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "out-of-shield"
+  },
+  {
+    "en": "Shield Pressure",
+    "zh": "压盾",
+    "domains": [
+      "gamedesign-88"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "shield-pressure"
+  },
+  {
+    "en": "Shield Tilt",
+    "zh": "护盾倾斜",
+    "domains": [
+      "gamedesign-88"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "shield-tilt"
+  },
+  {
+    "en": "Directional Influence",
+    "zh": "方向影响",
+    "domains": [
+      "gamedesign-88"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "directional-influence"
+  },
+  {
+    "en": "Smash Directional Influence",
+    "zh": "输入位移影响",
+    "domains": [
+      "gamedesign-88"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "smash-directional-influence"
+  },
+  {
+    "en": "Tech Roll",
+    "zh": "受身翻滚",
+    "domains": [
+      "gamedesign-88",
+      "gamedesign-78"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "tech-roll"
+  },
+  {
+    "en": "Quick Rise",
+    "zh": "快速起身",
+    "domains": [
+      "gamedesign-88",
+      "gamedesign-78"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "quick-rise"
+  },
+  {
+    "en": "Delayed Wake-Up",
+    "zh": "延迟起身",
+    "domains": [
+      "gamedesign-88",
+      "gamedesign-78"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "delayed-wake-up"
+  },
+  {
+    "en": "Air Recovery",
+    "zh": "空中受身",
+    "domains": [
+      "gamedesign-88"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "air-recovery"
+  },
+  {
+    "en": "Ground Tech",
+    "zh": "地面受身",
+    "domains": [
+      "gamedesign-88",
+      "gamedesign-78"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "ground-tech"
+  },
+  {
+    "en": "Ukemi",
+    "zh": "受身",
+    "domains": [
+      "gamedesign-88"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "ukemi"
+  },
+  {
+    "en": "Hard Knockdown",
+    "zh": "强制倒地",
+    "domains": [
+      "gamedesign-88",
+      "gamedesign-78"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "hard-knockdown"
+  },
+  {
+    "en": "Soft Knockdown",
+    "zh": "可受身倒地",
+    "domains": [
+      "gamedesign-88",
+      "gamedesign-78"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "soft-knockdown"
+  },
+  {
+    "en": "Face Down",
+    "zh": "俯卧倒地",
+    "domains": [
+      "gamedesign-88"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "face-down"
+  },
+  {
+    "en": "Face Up",
+    "zh": "仰卧倒地",
+    "domains": [
+      "gamedesign-88"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "face-up"
+  },
+  {
+    "en": "Counter Hit Confirm",
+    "zh": "破招确认",
+    "domains": [
+      "gamedesign-92"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "counter-hit-confirm"
+  },
+  {
+    "en": "Punish Counter",
+    "zh": "惩罚反击",
+    "domains": [
+      "gamedesign-92"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "punish-counter"
+  },
+  {
+    "en": "Defensive Throw",
+    "zh": "防守投",
+    "domains": [
+      "gamedesign-92"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "defensive-throw"
+  },
+  {
+    "en": "Invincible Reversal",
+    "zh": "无敌反击",
+    "domains": [
+      "gamedesign-92"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "invincible-reversal"
+  },
+  {
+    "en": "Wake-Up Attack",
+    "zh": "起身攻击",
+    "domains": [
+      "gamedesign-92"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "wake-up-attack"
+  },
+  {
+    "en": "Counter Stance",
+    "zh": "反击架势",
+    "domains": [
+      "gamedesign-92",
+      "gamedesign-90"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "counter-stance"
+  },
+  {
+    "en": "Reversal Timing",
+    "zh": "起身反击时机",
+    "domains": [
+      "gamedesign-92"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "reversal-timing"
+  },
+  {
+    "en": "Parry Stun",
+    "zh": "弹反硬直",
+    "domains": [
+      "gamedesign-92",
+      "gamedesign-90"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "parry-stun"
+  },
+  {
+    "en": "Reflector",
+    "zh": "反射器",
+    "domains": [
+      "gamedesign-92"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "reflector"
+  },
+  {
+    "en": "Absorber",
+    "zh": "吸收器",
+    "domains": [
+      "gamedesign-92"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "absorber"
+  },
+  {
+    "en": "Counter Breaker",
+    "zh": "反破连",
+    "domains": [
+      "gamedesign-92"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "counter-breaker"
+  },
+  {
+    "en": "Dead Angle Attack",
+    "zh": "死角攻击",
+    "domains": [
+      "gamedesign-92"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "dead-angle-attack"
+  },
+  {
+    "en": "Dash Dance",
+    "zh": "冲刺舞",
+    "domains": [
+      "gamedesign-76",
+      "gamedesign-79"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "dash-dance"
+  },
+  {
+    "en": "Foxtrot",
+    "zh": "反复初始冲刺",
+    "domains": [
+      "gamedesign-76"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "foxtrot"
+  },
+  {
+    "en": "Pivot Grab",
+    "zh": "转身抓取",
+    "domains": [
+      "gamedesign-76"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "pivot-grab"
+  },
+  {
+    "en": "Waveland",
+    "zh": "滑行着陆",
+    "domains": [
+      "gamedesign-76"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "waveland"
+  },
+  {
+    "en": "Ledge Dash",
+    "zh": "抓边滑冲",
+    "domains": [
+      "gamedesign-76",
+      "gamedesign-79"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "ledge-dash"
+  },
+  {
+    "en": "Ledge Trump",
+    "zh": "抢占崖边",
+    "domains": [
+      "gamedesign-76",
+      "gamedesign-80"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "ledge-trump"
+  },
+  {
+    "en": "Ledge Stall",
+    "zh": "挂边拖延",
+    "domains": [
+      "gamedesign-76",
+      "gamedesign-80"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "ledge-stall"
+  },
+  {
+    "en": "Ledge Snap",
+    "zh": "吸附崖边",
+    "domains": [
+      "gamedesign-76",
+      "gamedesign-80"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "ledge-snap"
+  },
+  {
+    "en": "Ledge Trap",
+    "zh": "守边压制",
+    "domains": [
+      "gamedesign-76"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "ledge-trap"
+  },
+  {
+    "en": "Edgeguard",
+    "zh": "场外拦截",
+    "domains": [
+      "gamedesign-76"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "edgeguard"
+  },
+  {
+    "en": "Recovery",
+    "zh": "回场",
+    "domains": [
+      "gamedesign-76"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "recovery"
+  },
+  {
+    "en": "Recovery Move",
+    "zh": "回场技",
+    "domains": [
+      "gamedesign-76"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "recovery-move"
+  },
+  {
+    "en": "Tether Recovery",
+    "zh": "牵引回场",
+    "domains": [
+      "gamedesign-76"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "tether-recovery"
+  },
+  {
+    "en": "Stage Spike",
+    "zh": "撞台反弹",
+    "domains": [
+      "gamedesign-76"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "stage-spike"
+  },
+  {
+    "en": "Tech Wall Jump",
+    "zh": "撞墙受身跳",
+    "domains": [
+      "gamedesign-76"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "tech-wall-jump"
+  },
+  {
+    "en": "Wall Cling",
+    "zh": "攀墙悬停",
+    "domains": [
+      "gamedesign-76",
+      "gamedesign-80"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "wall-cling"
+  },
+  {
+    "en": "Short Hop Fast Fall",
+    "zh": "小跳快落",
+    "domains": [
+      "gamedesign-76"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "short-hop-fast-fall"
+  },
+  {
+    "en": "Jump Squat",
+    "zh": "起跳蹲身",
+    "domains": [
+      "gamedesign-76"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "jump-squat"
+  },
+  {
+    "en": "Full Hop",
+    "zh": "大跳",
+    "domains": [
+      "gamedesign-76"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "full-hop"
+  },
+  {
+    "en": "Empty Hop",
+    "zh": "空小跳",
+    "domains": [
+      "gamedesign-76"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "empty-hop"
+  },
+  {
+    "en": "Triple Jump",
+    "zh": "三段跳",
+    "domains": [
+      "gamedesign-76"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "triple-jump"
+  },
+  {
+    "en": "Multi-Jump",
+    "zh": "多段跳",
+    "domains": [
+      "gamedesign-76"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "multi-jump"
+  },
+  {
+    "en": "Aerial Drift",
+    "zh": "空中漂移",
+    "domains": [
+      "gamedesign-76"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "aerial-drift"
+  },
+  {
+    "en": "Air Stall",
+    "zh": "空中滞留",
+    "domains": [
+      "gamedesign-76",
+      "gamedesign-91"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "air-stall"
+  },
+  {
+    "en": "Platform Drop",
+    "zh": "穿台下落",
+    "domains": [
+      "gamedesign-76"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "platform-drop"
+  },
+  {
+    "en": "Platform Cancel",
+    "zh": "平台取消",
+    "domains": [
+      "gamedesign-76"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "platform-cancel"
+  },
+  {
+    "en": "Directional Air Dodge",
+    "zh": "定向空闪",
+    "domains": [
+      "gamedesign-76",
+      "gamedesign-91"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "directional-air-dodge"
+  },
+  {
+    "en": "Spot Dodge",
+    "zh": "原地闪避",
+    "domains": [
+      "gamedesign-76",
+      "gamedesign-91"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "spot-dodge"
+  },
+  {
+    "en": "Boost Grab",
+    "zh": "冲刺延伸抓取",
+    "domains": [
+      "gamedesign-76"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "boost-grab"
+  },
+  {
+    "en": "Glide Toss",
+    "zh": "滑步投掷",
+    "domains": [
+      "gamedesign-76"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "glide-toss"
+  },
+  {
+    "en": "Fastfall Cancel",
+    "zh": "快落取消",
+    "domains": [
+      "gamedesign-76"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "fastfall-cancel"
+  },
+  {
+    "en": "Stale-Move Negation",
+    "zh": "重复招式衰减",
+    "domains": [
+      "gamedesign-76"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "stale-move-negation"
+  },
+  {
+    "en": "Blast Zone",
+    "zh": "击飞出界区",
+    "domains": [
+      "gamedesign-76"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "blast-zone"
+  },
+  {
+    "en": "Stock Tank",
+    "zh": "囤命角色",
+    "domains": [
+      "gamedesign-76"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "stock-tank"
+  },
+  {
+    "en": "Dodge Cancel",
+    "zh": "闪避取消",
+    "domains": [
+      "gamedesign-91"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "dodge-cancel"
+  },
+  {
+    "en": "Dodge Offset",
+    "zh": "闪避保留连段",
+    "domains": [
+      "gamedesign-91"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "dodge-offset"
+  },
+  {
+    "en": "Dodge Attack",
+    "zh": "闪避攻击",
+    "domains": [
+      "gamedesign-91"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "dodge-attack"
+  },
+  {
+    "en": "Evade Extender",
+    "zh": "回避距离提升",
+    "domains": [
+      "gamedesign-91"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "evade-extender"
+  },
+  {
+    "en": "Dodge Cooldown",
+    "zh": "闪避冷却",
+    "domains": [
+      "gamedesign-91"
+    ],
+    "technologies": [],
+    "types": [
+      "parameter"
+    ],
+    "id": "dodge-cooldown"
+  }
+]

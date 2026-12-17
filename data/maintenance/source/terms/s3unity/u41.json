@@ -1,0 +1,21 @@
+[
+{"id": "transition-trigger", "en": "Transition Trigger", "zh": "转换触发器", "domains": ["14状态机"], "types": ["system"], "technologies": ["game-engine"]},
+{"id": "do-action", "en": "Do Action", "zh": "持续动作", "domains": ["14状态机"], "types": ["system"], "technologies": ["game-engine"]},
+{"id": "state-stack", "en": "State Stack", "zh": "状态栈", "domains": ["14状态机"], "types": ["system"], "technologies": ["game-engine"]},
+{"id": "parallel-state", "en": "Parallel State", "zh": "并行状态", "domains": ["14状态机"], "types": ["system"], "technologies": ["game-engine"]},
+{"id": "superstate", "en": "Superstate", "zh": "超状态", "domains": ["14状态机"], "types": ["system"], "technologies": ["game-engine"]},
+{"id": "substate", "en": "Substate", "zh": "子状态", "domains": ["14状态机"], "types": ["system"], "technologies": ["game-engine"]},
+{"id": "any-state-transition", "en": "Any State Transition", "zh": "任意状态转换", "domains": ["14状态机"], "types": ["system"], "technologies": ["game-engine"]},
+{"id": "transition-priority", "en": "Transition Priority", "zh": "转换优先级", "domains": ["14状态机"], "types": ["system"], "technologies": ["game-engine"]},
+{"id": "transition-blend", "en": "Transition Blend", "zh": "转换混合", "domains": ["14状态机"], "types": ["system"], "technologies": ["game-engine"]},
+{"id": "locomotion-state-machine", "en": "Locomotion State Machine", "zh": "移动状态机", "domains": ["14状态机"], "types": ["system"], "technologies": ["game-engine"]},
+{"id": "combat-state-machine", "en": "Combat State Machine", "zh": "战斗状态机", "domains": ["14状态机"], "types": ["system"], "technologies": ["game-engine"]},
+{"id": "menu-state-machine", "en": "Menu State Machine", "zh": "菜单状态机", "domains": ["14状态机"], "types": ["system"], "technologies": ["game-engine"]},
+{"id": "game-flow-state-machine", "en": "Game Flow State Machine", "zh": "游戏流程状态机", "domains": ["14状态机"], "types": ["system"], "technologies": ["game-engine"]},
+{"id": "state-machine-graph", "en": "State Machine Graph", "zh": "状态机图", "domains": ["14状态机"], "types": ["system"], "technologies": ["game-engine"]},
+{"id": "state-machine-driver", "en": "State Machine Driver", "zh": "状态机驱动器", "domains": ["14状态机"], "types": ["system"], "technologies": ["game-engine"]},
+{"id": "state-machine-context", "en": "State Machine Context", "zh": "状态机上下文", "domains": ["14状态机"], "types": ["system"], "technologies": ["game-engine"]},
+{"id": "state-machine-parameter", "en": "State Machine Parameter", "zh": "状态机参数", "domains": ["14状态机"], "types": ["system"], "technologies": ["game-engine"]},
+{"id": "state-machine-event", "en": "State Machine Event", "zh": "状态机事件", "domains": ["14状态机"], "types": ["system"], "technologies": ["game-engine"]},
+{"id": "state-machine-debugger", "en": "State Machine Debugger", "zh": "状态机调试器", "domains": ["14状态机"], "types": ["system"], "technologies": ["game-engine"]}
+]

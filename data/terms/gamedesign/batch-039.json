@@ -1,0 +1,966 @@
+[
+  {
+    "en": "Free Practice",
+    "zh": "自由练习",
+    "domains": [
+      "gamedesign-113"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "free-practice"
+  },
+  {
+    "en": "Move List",
+    "zh": "招式表",
+    "domains": [
+      "gamedesign-113"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "move-list"
+  },
+  {
+    "en": "Combo Trial",
+    "zh": "连招试炼",
+    "domains": [
+      "gamedesign-113"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "combo-trial"
+  },
+  {
+    "en": "Training Mission",
+    "zh": "训练任务",
+    "domains": [
+      "gamedesign-113"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "training-mission"
+  },
+  {
+    "en": "Tutorial Skip",
+    "zh": "跳过教学",
+    "domains": [
+      "gamedesign-113"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "tutorial-skip"
+  },
+  {
+    "en": "First Encounter",
+    "zh": "初次遭遇",
+    "domains": [
+      "gamedesign-113"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "first-encounter"
+  },
+  {
+    "en": "Gentle Introduction",
+    "zh": "循序引入",
+    "domains": [
+      "gamedesign-113"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "gentle-introduction"
+  },
+  {
+    "en": "Pacing Curve",
+    "zh": "节奏曲线",
+    "domains": [
+      "gamedesign-123"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "pacing-curve"
+  },
+  {
+    "en": "Pacing Chart",
+    "zh": "节奏图",
+    "domains": [
+      "gamedesign-123"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "pacing-chart"
+  },
+  {
+    "en": "Gameplay Beat",
+    "zh": "玩法节拍",
+    "domains": [
+      "gamedesign-123"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "gameplay-beat"
+  },
+  {
+    "en": "Story Beat",
+    "zh": "故事节拍",
+    "domains": [
+      "gamedesign-123"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "story-beat"
+  },
+  {
+    "en": "Lull",
+    "zh": "平缓期",
+    "domains": [
+      "gamedesign-123"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "lull"
+  },
+  {
+    "en": "Payoff",
+    "zh": "铺垫兑现",
+    "domains": [
+      "gamedesign-123"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "payoff"
+  },
+  {
+    "en": "Crescendo",
+    "zh": "渐强段",
+    "domains": [
+      "gamedesign-123"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "crescendo"
+  },
+  {
+    "en": "Time to Completion",
+    "zh": "完成耗时",
+    "domains": [
+      "gamedesign-123"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "time-to-completion"
+  },
+  {
+    "en": "Level Duration",
+    "zh": "关卡时长",
+    "domains": [
+      "gamedesign-123"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "level-duration"
+  },
+  {
+    "en": "Checkpoint Spacing",
+    "zh": "检查点间距",
+    "domains": [
+      "gamedesign-123"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "checkpoint-spacing"
+  },
+  {
+    "en": "Encounter Frequency",
+    "zh": "遭遇频次",
+    "domains": [
+      "gamedesign-123"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "encounter-frequency"
+  },
+  {
+    "en": "Encounter Duration",
+    "zh": "遭遇时长",
+    "domains": [
+      "gamedesign-123"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "encounter-duration"
+  },
+  {
+    "en": "Recovery Period",
+    "zh": "恢复期",
+    "domains": [
+      "gamedesign-123"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "recovery-period"
+  },
+  {
+    "en": "Difficulty Plateau",
+    "zh": "难度平台期",
+    "domains": [
+      "gamedesign-123"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "difficulty-plateau"
+  },
+  {
+    "en": "Adaptive Difficulty",
+    "zh": "自适应难度",
+    "domains": [
+      "gamedesign-124"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "adaptive-difficulty"
+  },
+  {
+    "en": "Difficulty Selection",
+    "zh": "难度选择",
+    "domains": [
+      "gamedesign-124"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "difficulty-selection"
+  },
+  {
+    "en": "Difficulty Tiers",
+    "zh": "难度分档",
+    "domains": [
+      "gamedesign-124"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "difficulty-tiers"
+  },
+  {
+    "en": "Difficulty Scaling",
+    "zh": "难度缩放",
+    "domains": [
+      "gamedesign-124"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "difficulty-scaling"
+  },
+  {
+    "en": "Player Scaling",
+    "zh": "按玩家数缩放",
+    "domains": [
+      "gamedesign-124"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "player-scaling"
+  },
+  {
+    "en": "Accessibility Options",
+    "zh": "无障碍选项",
+    "domains": [
+      "gamedesign-124"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "accessibility-options"
+  },
+  {
+    "en": "Hint Progression",
+    "zh": "分级提示",
+    "domains": [
+      "gamedesign-124"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "hint-progression"
+  },
+  {
+    "en": "Gradual Introduction",
+    "zh": "渐进引入",
+    "domains": [
+      "gamedesign-124"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "gradual-introduction"
+  },
+  {
+    "en": "Skill Test",
+    "zh": "技巧测试",
+    "domains": [
+      "gamedesign-124"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "skill-test"
+  },
+  {
+    "en": "Performance-Based Adjustment",
+    "zh": "基于表现的调整",
+    "domains": [
+      "gamedesign-124"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "performance-based-adjustment"
+  },
+  {
+    "en": "World Streaming",
+    "zh": "世界流送",
+    "domains": [
+      "gamedesign-107"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "world-streaming"
+  },
+  {
+    "en": "World Chunk",
+    "zh": "世界区块",
+    "domains": [
+      "gamedesign-107"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "world-chunk"
+  },
+  {
+    "en": "World Seed",
+    "zh": "世界种子",
+    "domains": [
+      "gamedesign-107"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "world-seed"
+  },
+  {
+    "en": "Persistent World",
+    "zh": "持久化世界",
+    "domains": [
+      "gamedesign-107"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "persistent-world"
+  },
+  {
+    "en": "Instance",
+    "zh": "副本实例",
+    "domains": [
+      "gamedesign-107"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "instance"
+  },
+  {
+    "en": "World Layer",
+    "zh": "世界层",
+    "domains": [
+      "gamedesign-107"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "world-layer"
+  },
+  {
+    "en": "Parallel World",
+    "zh": "平行世界",
+    "domains": [
+      "gamedesign-107"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "parallel-world"
+  },
+  {
+    "en": "World Transition",
+    "zh": "世界切换",
+    "domains": [
+      "gamedesign-107"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "world-transition"
+  },
+  {
+    "en": "World Origin",
+    "zh": "世界原点",
+    "domains": [
+      "gamedesign-107"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "world-origin"
+  },
+  {
+    "en": "Floating Origin",
+    "zh": "浮动原点",
+    "domains": [
+      "gamedesign-107"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "floating-origin"
+  },
+  {
+    "en": "Out of Bounds",
+    "zh": "越界区域",
+    "domains": [
+      "gamedesign-107"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "out-of-bounds"
+  },
+  {
+    "en": "Kill Plane",
+    "zh": "越界死亡平面",
+    "domains": [
+      "gamedesign-107"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "kill-plane"
+  },
+  {
+    "en": "World Border",
+    "zh": "世界边界线",
+    "domains": [
+      "gamedesign-107"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "world-border"
+  },
+  {
+    "en": "Distant Terrain",
+    "zh": "远景地形",
+    "domains": [
+      "gamedesign-107"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "distant-terrain"
+  },
+  {
+    "en": "Free Roam",
+    "zh": "自由漫游",
+    "domains": [
+      "gamedesign-108",
+      "gamedesign-30"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic",
+      "game-tag"
+    ],
+    "id": "free-roam"
+  },
+  {
+    "en": "Open-World Exploration",
+    "zh": "开放世界探索",
+    "domains": [
+      "gamedesign-108"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "open-world-exploration"
+  },
+  {
+    "en": "Sandbox Mode",
+    "zh": "沙盒模式",
+    "domains": [
+      "gamedesign-108"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "sandbox-mode"
+  },
+  {
+    "en": "Mount System",
+    "zh": "坐骑系统",
+    "domains": [
+      "gamedesign-108"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "mount-system"
+  },
+  {
+    "en": "Travel Network",
+    "zh": "旅行网络",
+    "domains": [
+      "gamedesign-108"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "travel-network"
+  },
+  {
+    "en": "Waypoint Unlock",
+    "zh": "传送点解锁",
+    "domains": [
+      "gamedesign-108"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "waypoint-unlock"
+  },
+  {
+    "en": "Return Portal",
+    "zh": "回城传送门",
+    "domains": [
+      "gamedesign-108"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "return-portal"
+  },
+  {
+    "en": "Home Base",
+    "zh": "家园基地",
+    "domains": [
+      "gamedesign-108"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "home-base"
+  },
+  {
+    "en": "Base Building",
+    "zh": "基地建设",
+    "domains": [
+      "gamedesign-108",
+      "gamedesign-30"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic",
+      "game-tag"
+    ],
+    "id": "base-building"
+  },
+  {
+    "en": "Camp Setup",
+    "zh": "安营扎寨",
+    "domains": [
+      "gamedesign-108"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "camp-setup"
+  },
+  {
+    "en": "Resting",
+    "zh": "休息",
+    "domains": [
+      "gamedesign-108"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "resting"
+  },
+  {
+    "en": "Wait Command",
+    "zh": "等待指令",
+    "domains": [
+      "gamedesign-108"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "wait-command"
+  },
+  {
+    "en": "Weather Cycle",
+    "zh": "天气循环",
+    "domains": [
+      "gamedesign-108"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "weather-cycle"
+  },
+  {
+    "en": "Seasonal Cycle",
+    "zh": "季节循环",
+    "domains": [
+      "gamedesign-108"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "seasonal-cycle"
+  },
+  {
+    "en": "Wanted Level",
+    "zh": "通缉等级",
+    "domains": [
+      "gamedesign-108"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "wanted-level"
+  },
+  {
+    "en": "Bounty Hunting",
+    "zh": "赏金狩猎",
+    "domains": [
+      "gamedesign-108"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "bounty-hunting"
+  },
+  {
+    "en": "Territory Capture",
+    "zh": "领地占领",
+    "domains": [
+      "gamedesign-108"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "territory-capture"
+  },
+  {
+    "en": "Map Completion",
+    "zh": "地图完成度",
+    "domains": [
+      "gamedesign-108"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "map-completion"
+  },
+  {
+    "en": "Exploration Progress",
+    "zh": "探索进度",
+    "domains": [
+      "gamedesign-108"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "exploration-progress"
+  },
+  {
+    "en": "Fog of Discovery",
+    "zh": "未探索迷雾",
+    "domains": [
+      "gamedesign-108"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "fog-of-discovery"
+  },
+  {
+    "en": "Action Queue",
+    "zh": "行动队列",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "action-queue"
+  },
+  {
+    "en": "Action Retrieval",
+    "zh": "行动回收",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "action-retrieval"
+  },
+  {
+    "en": "Action Selection",
+    "zh": "行动选择",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "action-selection"
+  },
+  {
+    "en": "Action Chaining",
+    "zh": "行动连锁",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "action-chaining"
+  },
+  {
+    "en": "Free Action",
+    "zh": "自由行动",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "free-action"
+  },
+  {
+    "en": "Bonus Action",
+    "zh": "额外行动",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "bonus-action"
+  },
+  {
+    "en": "Interrupt",
+    "zh": "中断行动",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "interrupt"
+  },
+  {
+    "en": "Reaction",
+    "zh": "反应行动",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "reaction"
+  },
+  {
+    "en": "Pass Action",
+    "zh": "跳过行动",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "pass-action"
+  },
+  {
+    "en": "Action Economy",
+    "zh": "行动经济",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "action-economy"
+  },
+  {
+    "en": "Turn Order Track",
+    "zh": "回合顺序轨",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "turn-order-track"
+  },
+  {
+    "en": "Initiative Order",
+    "zh": "先攻顺序",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "initiative-order"
+  },
+  {
+    "en": "Turn Order Bidding",
+    "zh": "出价决定顺序",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "turn-order-bidding"
+  },
+  {
+    "en": "Clockwise Play",
+    "zh": "顺时针轮转",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "clockwise-play"
+  },
+  {
+    "en": "Reverse Turn Order",
+    "zh": "逆转行动顺序",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "reverse-turn-order"
+  }
+]

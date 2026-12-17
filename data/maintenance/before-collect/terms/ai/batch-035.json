@@ -1,0 +1,1108 @@
+[
+  {
+    "en": "RGB-D Odometry",
+    "zh": "RGB-D里程计",
+    "domains": [
+      "ai-109"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "rgb-d-odometry"
+  },
+  {
+    "en": "Direct Visual Odometry",
+    "zh": "直接法视觉里程计",
+    "domains": [
+      "ai-109"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "direct-visual-odometry"
+  },
+  {
+    "en": "Feature-Based Odometry",
+    "zh": "基于特征的视觉里程计",
+    "domains": [
+      "ai-109"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "feature-based-odometry"
+  },
+  {
+    "en": "Semi-Direct Odometry",
+    "zh": "半直接视觉里程计",
+    "domains": [
+      "ai-109"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "semi-direct-odometry"
+  },
+  {
+    "en": "Visual Odometry Drift",
+    "zh": "视觉里程计漂移",
+    "domains": [
+      "ai-109"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "visual-odometry-drift"
+  },
+  {
+    "en": "Pose Estimation",
+    "zh": "位姿估计",
+    "domains": [
+      "ai-109"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "pose-estimation"
+  },
+  {
+    "en": "Relative Pose",
+    "zh": "相对位姿",
+    "domains": [
+      "ai-109"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "relative-pose"
+  },
+  {
+    "en": "Absolute Pose",
+    "zh": "绝对位姿",
+    "domains": [
+      "ai-109"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "absolute-pose"
+  },
+  {
+    "en": "Pose Recovery",
+    "zh": "位姿恢复",
+    "domains": [
+      "ai-109"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "pose-recovery"
+  },
+  {
+    "en": "Motion Recovery",
+    "zh": "运动恢复",
+    "domains": [
+      "ai-109"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "motion-recovery"
+  },
+  {
+    "en": "Rotation Estimation",
+    "zh": "旋转估计",
+    "domains": [
+      "ai-109"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "rotation-estimation"
+  },
+  {
+    "en": "Translation Estimation",
+    "zh": "平移估计",
+    "domains": [
+      "ai-109"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "translation-estimation"
+  },
+  {
+    "en": "Scale Estimation",
+    "zh": "尺度估计",
+    "domains": [
+      "ai-109"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "scale-estimation"
+  },
+  {
+    "en": "Intrinsic Calibration",
+    "zh": "内参标定",
+    "domains": [
+      "ai-106"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "intrinsic-calibration"
+  },
+  {
+    "en": "Extrinsic Calibration",
+    "zh": "外参标定",
+    "domains": [
+      "ai-106"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "extrinsic-calibration"
+  },
+  {
+    "en": "Stereo Camera Calibration",
+    "zh": "双目相机标定",
+    "domains": [
+      "ai-106"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "stereo-camera-calibration"
+  },
+  {
+    "en": "Hand-Eye Calibration",
+    "zh": "手眼标定",
+    "domains": [
+      "ai-106"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "hand-eye-calibration"
+  },
+  {
+    "en": "Online Camera Calibration",
+    "zh": "在线相机标定",
+    "domains": [
+      "ai-106"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "online-camera-calibration"
+  },
+  {
+    "en": "Self-Calibration",
+    "zh": "自标定",
+    "domains": [
+      "ai-106"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "self-calibration"
+  },
+  {
+    "en": "Auto Calibration",
+    "zh": "自动标定",
+    "domains": [
+      "ai-106"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "auto-calibration"
+  },
+  {
+    "en": "Calibration Target",
+    "zh": "标定靶",
+    "domains": [
+      "ai-106"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "calibration-target"
+  },
+  {
+    "en": "Calibration Reprojection Error",
+    "zh": "标定重投影误差",
+    "domains": [
+      "ai-106"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "calibration-reprojection-error"
+  },
+  {
+    "en": "Fourier Spectrum",
+    "zh": "傅里叶谱",
+    "domains": [
+      "ai-73"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "fourier-spectrum"
+  },
+  {
+    "en": "Discrete Hartley Transform",
+    "zh": "离散哈特利变换",
+    "domains": [
+      "ai-73"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "discrete-hartley-transform"
+  },
+  {
+    "en": "Walsh Transform",
+    "zh": "沃尔什变换",
+    "domains": [
+      "ai-73"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "walsh-transform"
+  },
+  {
+    "en": "Kirsch Transform",
+    "zh": "Kirsch变换",
+    "domains": [
+      "ai-73"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "kirsch-transform"
+  },
+  {
+    "en": "Scharr Gradient",
+    "zh": "Scharr梯度",
+    "domains": [
+      "ai-73"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "scharr-gradient"
+  },
+  {
+    "en": "Laplacian Pyramid Transform",
+    "zh": "拉普拉斯金字塔变换",
+    "domains": [
+      "ai-73"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "laplacian-pyramid-transform"
+  },
+  {
+    "en": "Wavelet Packet Transform",
+    "zh": "小波包变换",
+    "domains": [
+      "ai-73"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "wavelet-packet-transform"
+  },
+  {
+    "en": "Gaussian Pyramid Filter",
+    "zh": "高斯金字塔滤波",
+    "domains": [
+      "ai-74"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "gaussian-pyramid-filter"
+  },
+  {
+    "en": "Laplacian Pyramid Filter",
+    "zh": "拉普拉斯金字塔滤波",
+    "domains": [
+      "ai-74"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "laplacian-pyramid-filter"
+  },
+  {
+    "en": "Mean Shift Filter",
+    "zh": "均值漂移滤波",
+    "domains": [
+      "ai-74"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "mean-shift-filter"
+  },
+  {
+    "en": "Cross-Bilateral Filter",
+    "zh": "交叉双边滤波",
+    "domains": [
+      "ai-74"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "cross-bilateral-filter"
+  },
+  {
+    "en": "Domain Transform",
+    "zh": "域变换",
+    "domains": [
+      "ai-74"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "domain-transform"
+  },
+  {
+    "en": "Rolling Guidance",
+    "zh": "滚动引导",
+    "domains": [
+      "ai-74"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "rolling-guidance"
+  },
+  {
+    "en": "Fast Global Smoother",
+    "zh": "快速全局平滑器",
+    "domains": [
+      "ai-74"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "fast-global-smoother"
+  },
+  {
+    "en": "Block-Matching 3D Denoising",
+    "zh": "块匹配三维去噪",
+    "domains": [
+      "ai-76"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "block-matching-3d-denoising"
+  },
+  {
+    "en": "Wavelet Denoising",
+    "zh": "小波去噪",
+    "domains": [
+      "ai-76"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "wavelet-denoising"
+  },
+  {
+    "en": "Dictionary Learning Denoising",
+    "zh": "字典学习去噪",
+    "domains": [
+      "ai-76"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "dictionary-learning-denoising"
+  },
+  {
+    "en": "Sparse Coding Denoising",
+    "zh": "稀疏编码去噪",
+    "domains": [
+      "ai-76"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "sparse-coding-denoising"
+  },
+  {
+    "en": "Deep Image Denoising",
+    "zh": "深度图像去噪",
+    "domains": [
+      "ai-76"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "deep-image-denoising"
+  },
+  {
+    "en": "Blind Spot Denoising",
+    "zh": "盲点去噪",
+    "domains": [
+      "ai-76"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "blind-spot-denoising"
+  },
+  {
+    "en": "Noise2Void",
+    "zh": "Noise2Void去噪",
+    "domains": [
+      "ai-76"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "noise2void"
+  },
+  {
+    "en": "Poisson-Gaussian Noise",
+    "zh": "泊松高斯噪声",
+    "domains": [
+      "ai-76"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "poisson-gaussian-noise"
+  },
+  {
+    "en": "Compression Noise",
+    "zh": "压缩噪声",
+    "domains": [
+      "ai-76"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "compression-noise"
+  },
+  {
+    "en": "Thermal Noise",
+    "zh": "热噪声",
+    "domains": [
+      "ai-76"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "thermal-noise"
+  },
+  {
+    "en": "Pattern Noise",
+    "zh": "模式噪声",
+    "domains": [
+      "ai-76"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pattern-noise"
+  },
+  {
+    "en": "Dark Current Noise",
+    "zh": "暗电流噪声",
+    "domains": [
+      "ai-76"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "dark-current-noise"
+  },
+  {
+    "en": "Noise Power Spectrum",
+    "zh": "噪声功率谱",
+    "domains": [
+      "ai-76"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "noise-power-spectrum"
+  },
+  {
+    "en": "Noise Level Function",
+    "zh": "噪声水平函数",
+    "domains": [
+      "ai-76"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "noise-level-function"
+  },
+  {
+    "en": "Richardson Lucy Algorithm",
+    "zh": "Richardson-Lucy算法",
+    "domains": [
+      "ai-77"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "richardson-lucy-algorithm"
+  },
+  {
+    "en": "Wiener Restoration",
+    "zh": "维纳复原",
+    "domains": [
+      "ai-77"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "wiener-restoration"
+  },
+  {
+    "en": "Constrained Least Squares",
+    "zh": "约束最小二乘",
+    "domains": [
+      "ai-77"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "constrained-least-squares"
+  },
+  {
+    "en": "Maximum A Posteriori Restoration",
+    "zh": "最大后验复原",
+    "domains": [
+      "ai-77"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "maximum-a-posteriori-restoration"
+  },
+  {
+    "en": "Total Variation Restoration",
+    "zh": "总变分复原",
+    "domains": [
+      "ai-77"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "total-variation-restoration"
+  },
+  {
+    "en": "Sparse Image Restoration",
+    "zh": "稀疏图像复原",
+    "domains": [
+      "ai-77"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "sparse-image-restoration"
+  },
+  {
+    "en": "Plug and Play Restoration",
+    "zh": "即插即用复原",
+    "domains": [
+      "ai-77"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "plug-and-play-restoration"
+  },
+  {
+    "en": "Deep Unfolding",
+    "zh": "深度展开",
+    "domains": [
+      "ai-77"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "deep-unfolding"
+  },
+  {
+    "en": "Kernel Estimation",
+    "zh": "核估计",
+    "domains": [
+      "ai-77"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "kernel-estimation"
+  },
+  {
+    "en": "Blur Kernel",
+    "zh": "模糊核",
+    "domains": [
+      "ai-77"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "blur-kernel"
+  },
+  {
+    "en": "OpenCV DNN",
+    "zh": "OpenCV深度网络模块",
+    "domains": [
+      "ai-opencv"
+    ],
+    "technologies": [
+      "opencv"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "opencv-dnn"
+  },
+  {
+    "en": "OpenCV FileStorage",
+    "zh": "OpenCV文件存储",
+    "domains": [
+      "ai-opencv"
+    ],
+    "technologies": [
+      "opencv"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "opencv-filestorage"
+  },
+  {
+    "en": "OpenCV HAL",
+    "zh": "OpenCV硬件抽象层",
+    "domains": [
+      "ai-opencv"
+    ],
+    "technologies": [
+      "opencv"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "opencv-hal"
+  },
+  {
+    "en": "Geodesic Dilation",
+    "zh": "测地膨胀",
+    "domains": [
+      "ai-78"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "geodesic-dilation"
+  },
+  {
+    "en": "Geodesic Erosion",
+    "zh": "测地腐蚀",
+    "domains": [
+      "ai-78"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "geodesic-erosion"
+  },
+  {
+    "en": "Morphological Reconstruction by Dilation",
+    "zh": "膨胀形态学重建",
+    "domains": [
+      "ai-78"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "morphological-reconstruction-by-dilation"
+  },
+  {
+    "en": "Morphological Reconstruction by Erosion",
+    "zh": "腐蚀形态学重建",
+    "domains": [
+      "ai-78"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "morphological-reconstruction-by-erosion"
+  },
+  {
+    "en": "Attribute Opening",
+    "zh": "属性开运算",
+    "domains": [
+      "ai-78"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "attribute-opening"
+  },
+  {
+    "en": "Attribute Closing",
+    "zh": "属性闭运算",
+    "domains": [
+      "ai-78"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "attribute-closing"
+  },
+  {
+    "en": "Connected Opening",
+    "zh": "连通开运算",
+    "domains": [
+      "ai-78"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "connected-opening"
+  },
+  {
+    "en": "Ultimate Erosion",
+    "zh": "极限腐蚀",
+    "domains": [
+      "ai-78"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "ultimate-erosion"
+  },
+  {
+    "en": "Morphological Scale Space",
+    "zh": "形态学尺度空间",
+    "domains": [
+      "ai-78"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "morphological-scale-space"
+  },
+  {
+    "en": "Pairwise Registration",
+    "zh": "成对配准",
+    "domains": [
+      "ai-110"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "pairwise-registration"
+  },
+  {
+    "en": "Global Registration",
+    "zh": "全局配准",
+    "domains": [
+      "ai-110"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "global-registration"
+  },
+  {
+    "en": "Local Registration",
+    "zh": "局部配准",
+    "domains": [
+      "ai-110"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "local-registration"
+  },
+  {
+    "en": "Rigid Registration",
+    "zh": "刚性配准",
+    "domains": [
+      "ai-110"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "rigid-registration"
+  },
+  {
+    "en": "Nonrigid Registration",
+    "zh": "非刚性配准",
+    "domains": [
+      "ai-110"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "nonrigid-registration"
+  },
+  {
+    "en": "Coarse Registration",
+    "zh": "粗配准",
+    "domains": [
+      "ai-110"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "coarse-registration"
+  },
+  {
+    "en": "Fine Registration",
+    "zh": "精配准",
+    "domains": [
+      "ai-110"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "fine-registration"
+  }
+]

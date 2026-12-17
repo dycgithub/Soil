@@ -1,0 +1,1122 @@
+[
+  {
+    "en": "Ability Charge",
+    "zh": "技能充能",
+    "domains": [
+      "gamedesign-93"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "ability-charge"
+  },
+  {
+    "en": "Daze",
+    "zh": "晕眩",
+    "domains": [
+      "gamedesign-95"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "daze"
+  },
+  {
+    "en": "Invulnerability",
+    "zh": "无敌",
+    "domains": [
+      "gamedesign-95"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "invulnerability"
+  },
+  {
+    "en": "Jump Arc",
+    "zh": "跳跃弧线",
+    "domains": [
+      "gamedesign-77"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "jump-arc"
+  },
+  {
+    "en": "Long Jump",
+    "zh": "远跳",
+    "domains": [
+      "gamedesign-77"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "long-jump"
+  },
+  {
+    "en": "Bunny Hop",
+    "zh": "连跳",
+    "domains": [
+      "gamedesign-77"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "bunny-hop"
+  },
+  {
+    "en": "Jump Coyote",
+    "zh": "土狼跳跃",
+    "domains": [
+      "gamedesign-77"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "jump-coyote"
+  },
+  {
+    "en": "Counter State",
+    "zh": "反击状态",
+    "domains": [
+      "gamedesign-92"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "counter-state"
+  },
+  {
+    "en": "Armor Piercing",
+    "zh": "穿甲效果",
+    "domains": [
+      "gamedesign-92"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "armor-piercing"
+  },
+  {
+    "en": "Projectile Spread",
+    "zh": "投射物散布",
+    "domains": [
+      "gamedesign-82"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "projectile-spread"
+  },
+  {
+    "en": "Projectile Gravity",
+    "zh": "投射物重力",
+    "domains": [
+      "gamedesign-82"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "projectile-gravity"
+  },
+  {
+    "en": "Projectile Deflection",
+    "zh": "投射物偏转",
+    "domains": [
+      "gamedesign-82"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "projectile-deflection"
+  },
+  {
+    "en": "Attack Whoosh",
+    "zh": "攻击挥动音",
+    "domains": [
+      "gamedesign-75"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "audio-effect"
+    ],
+    "id": "attack-whoosh"
+  },
+  {
+    "en": "Hit Confirm Sound",
+    "zh": "命中确认音",
+    "domains": [
+      "gamedesign-75"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "audio-effect"
+    ],
+    "id": "hit-confirm-sound"
+  },
+  {
+    "en": "Critical Hit Sound",
+    "zh": "暴击音",
+    "domains": [
+      "gamedesign-75"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "audio-effect"
+    ],
+    "id": "critical-hit-sound"
+  },
+  {
+    "en": "Parry Sound",
+    "zh": "弹反音",
+    "domains": [
+      "gamedesign-75"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "audio-effect"
+    ],
+    "id": "parry-sound"
+  },
+  {
+    "en": "Guard Break Sound",
+    "zh": "破防音",
+    "domains": [
+      "gamedesign-75"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "audio-effect"
+    ],
+    "id": "guard-break-sound"
+  },
+  {
+    "en": "Damage Sound",
+    "zh": "受伤音",
+    "domains": [
+      "gamedesign-75"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "audio-effect"
+    ],
+    "id": "damage-sound"
+  },
+  {
+    "en": "Footstep Feedback",
+    "zh": "脚步反馈",
+    "domains": [
+      "gamedesign-75"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "audio-effect"
+    ],
+    "id": "footstep-feedback"
+  },
+  {
+    "en": "Jump Sound",
+    "zh": "跳跃音",
+    "domains": [
+      "gamedesign-75"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "audio-effect"
+    ],
+    "id": "jump-sound"
+  },
+  {
+    "en": "Dash Sound",
+    "zh": "冲刺音",
+    "domains": [
+      "gamedesign-75"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "audio-effect"
+    ],
+    "id": "dash-sound"
+  },
+  {
+    "en": "Momentum Based",
+    "zh": "动量驱动",
+    "domains": [
+      "gamedesign-66"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "descriptor"
+    ],
+    "id": "momentum-based"
+  },
+  {
+    "en": "Drunkard Walk",
+    "zh": "醉汉漫步",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "procedural-generation"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "drunkard-walk"
+  },
+  {
+    "en": "Dungeon Grammar",
+    "zh": "地牢语法",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "procedural-generation"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "dungeon-grammar"
+  },
+  {
+    "en": "Noise Map",
+    "zh": "噪声地图",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "procedural-generation"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "noise-map"
+  },
+  {
+    "en": "Biome Map",
+    "zh": "生物群系图",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "procedural-generation"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "biome-map"
+  },
+  {
+    "en": "Mask Map",
+    "zh": "遮罩地图",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "procedural-generation"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "mask-map"
+  },
+  {
+    "en": "Chunk Generation",
+    "zh": "区块生成",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "procedural-generation"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "chunk-generation"
+  },
+  {
+    "en": "Chunk Streaming",
+    "zh": "区块流式加载",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "procedural-generation"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "chunk-streaming"
+  },
+  {
+    "en": "Infinite Terrain",
+    "zh": "无限地形",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "procedural-generation"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "infinite-terrain"
+  },
+  {
+    "en": "Tilemap Generation",
+    "zh": "瓦片地图生成",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "procedural-generation"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "tilemap-generation"
+  },
+  {
+    "en": "Corridor Generation",
+    "zh": "走廊生成",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "procedural-generation"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "corridor-generation"
+  },
+  {
+    "en": "Room Placement",
+    "zh": "房间布置",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "procedural-generation"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "room-placement"
+  },
+  {
+    "en": "Connectivity Repair",
+    "zh": "连通性修复",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "procedural-generation"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "connectivity-repair"
+  },
+  {
+    "en": "Reachability Analysis",
+    "zh": "可达性分析",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "procedural-generation"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "reachability-analysis"
+  },
+  {
+    "en": "Spawn Point Generation",
+    "zh": "出生点生成",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "procedural-generation"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "spawn-point-generation"
+  },
+  {
+    "en": "Whiteboxing",
+    "zh": "白盒制作",
+    "domains": [
+      "gamedesign-101"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "whiteboxing"
+  },
+  {
+    "en": "Modular Level",
+    "zh": "模块化关卡",
+    "domains": [
+      "gamedesign-101"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "modular-level"
+  },
+  {
+    "en": "Metrics Grid",
+    "zh": "尺寸网格",
+    "domains": [
+      "gamedesign-101"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "metrics-grid"
+  },
+  {
+    "en": "Player Path",
+    "zh": "玩家路径",
+    "domains": [
+      "gamedesign-101"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "player-path"
+  },
+  {
+    "en": "Composition Node",
+    "zh": "构图节点",
+    "domains": [
+      "gamedesign-101"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "composition-node"
+  },
+  {
+    "en": "Traversal Space",
+    "zh": "穿越空间",
+    "domains": [
+      "gamedesign-101"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "traversal-space"
+  },
+  {
+    "en": "Lock And Key",
+    "zh": "锁钥结构",
+    "domains": [
+      "gamedesign-101"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "lock-and-key"
+  },
+  {
+    "en": "Gating",
+    "zh": "进度门控",
+    "domains": [
+      "gamedesign-101"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "gating"
+  },
+  {
+    "en": "Keycard Gate",
+    "zh": "钥匙卡门控",
+    "domains": [
+      "gamedesign-101"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "keycard-gate"
+  },
+  {
+    "en": "Loopback Path",
+    "zh": "回环路径",
+    "domains": [
+      "gamedesign-101"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "loopback-path"
+  },
+  {
+    "en": "Critical Junction",
+    "zh": "关键交汇点",
+    "domains": [
+      "gamedesign-101"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "critical-junction"
+  },
+  {
+    "en": "Funnel Space",
+    "zh": "漏斗空间",
+    "domains": [
+      "gamedesign-101"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "funnel-space"
+  },
+  {
+    "en": "Combat Readability",
+    "zh": "战斗可读性",
+    "domains": [
+      "gamedesign-101"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "combat-readability"
+  },
+  {
+    "en": "Navigation Landmark",
+    "zh": "导航地标",
+    "domains": [
+      "gamedesign-101"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "navigation-landmark"
+  },
+  {
+    "en": "Player Guidance",
+    "zh": "玩家引导",
+    "domains": [
+      "gamedesign-101"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "player-guidance"
+  },
+  {
+    "en": "World Partition Grid",
+    "zh": "世界分区网格",
+    "domains": [
+      "gamedesign-121"
+    ],
+    "technologies": [
+      "procedural-generation"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "world-partition-grid"
+  },
+  {
+    "en": "Runtime Data Layer",
+    "zh": "运行时数据层",
+    "domains": [
+      "gamedesign-121"
+    ],
+    "technologies": [
+      "procedural-generation"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "runtime-data-layer"
+  },
+  {
+    "en": "Procedural Foliage Volume",
+    "zh": "程序化植被体积",
+    "domains": [
+      "gamedesign-121"
+    ],
+    "technologies": [
+      "procedural-generation"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "procedural-foliage-volume"
+  },
+  {
+    "en": "Procedural Foliage Spawner",
+    "zh": "程序化植被生成器",
+    "domains": [
+      "gamedesign-121"
+    ],
+    "technologies": [
+      "procedural-generation"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "procedural-foliage-spawner"
+  },
+  {
+    "en": "Procedural Foliage Blocking Volume",
+    "zh": "程序化植被阻挡体积",
+    "domains": [
+      "gamedesign-121"
+    ],
+    "technologies": [
+      "procedural-generation"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "procedural-foliage-blocking-volume"
+  },
+  {
+    "en": "Procedural Foliage Instance",
+    "zh": "程序化植被实例",
+    "domains": [
+      "gamedesign-121"
+    ],
+    "technologies": [
+      "procedural-generation"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "procedural-foliage-instance"
+  },
+  {
+    "en": "Landscape Grass Type",
+    "zh": "地形草类型",
+    "domains": [
+      "gamedesign-121"
+    ],
+    "technologies": [
+      "procedural-generation"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "landscape-grass-type"
+  },
+  {
+    "en": "Landscape Spline",
+    "zh": "地形样条",
+    "domains": [
+      "gamedesign-121"
+    ],
+    "technologies": [
+      "procedural-generation"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "landscape-spline"
+  },
+  {
+    "en": "Landscape Layer Info",
+    "zh": "地形图层信息",
+    "domains": [
+      "gamedesign-121"
+    ],
+    "technologies": [
+      "procedural-generation"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "landscape-layer-info"
+  },
+  {
+    "en": "Landscape Weightmap",
+    "zh": "地形权重图",
+    "domains": [
+      "gamedesign-121"
+    ],
+    "technologies": [
+      "procedural-generation"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "landscape-weightmap"
+  },
+  {
+    "en": "Landscape Visibility Layer",
+    "zh": "地形可见性图层",
+    "domains": [
+      "gamedesign-121"
+    ],
+    "technologies": [
+      "procedural-generation"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "landscape-visibility-layer"
+  },
+  {
+    "en": "Terrain Erosion",
+    "zh": "地形侵蚀",
+    "domains": [
+      "gamedesign-121"
+    ],
+    "technologies": [
+      "procedural-generation"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "terrain-erosion"
+  },
+  {
+    "en": "Sediment Map",
+    "zh": "沉积图",
+    "domains": [
+      "gamedesign-121"
+    ],
+    "technologies": [
+      "procedural-generation"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "sediment-map"
+  },
+  {
+    "en": "Triplanar Projection",
+    "zh": "三平面投影",
+    "domains": [
+      "gamedesign-121"
+    ],
+    "technologies": [
+      "procedural-generation"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "triplanar-projection"
+  },
+  {
+    "en": "Object Space Projection",
+    "zh": "对象空间投影",
+    "domains": [
+      "gamedesign-121"
+    ],
+    "technologies": [
+      "procedural-generation"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "object-space-projection"
+  },
+  {
+    "en": "Procedural Foliage Seed",
+    "zh": "程序化植被种子",
+    "domains": [
+      "gamedesign-121"
+    ],
+    "technologies": [
+      "procedural-generation"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "procedural-foliage-seed"
+  },
+  {
+    "en": "Foliage Density",
+    "zh": "植被密度",
+    "domains": [
+      "gamedesign-121"
+    ],
+    "technologies": [
+      "procedural-generation"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "foliage-density"
+  },
+  {
+    "en": "Foliage Cull Distance",
+    "zh": "植被剔除距离",
+    "domains": [
+      "gamedesign-121"
+    ],
+    "technologies": [
+      "procedural-generation"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "foliage-cull-distance"
+  },
+  {
+    "en": "Foliage Type",
+    "zh": "植被类型",
+    "domains": [
+      "gamedesign-121"
+    ],
+    "technologies": [
+      "procedural-generation"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "foliage-type"
+  },
+  {
+    "en": "Foliage Scaling",
+    "zh": "植被缩放",
+    "domains": [
+      "gamedesign-121"
+    ],
+    "technologies": [
+      "procedural-generation"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "foliage-scaling"
+  },
+  {
+    "en": "Foliage LOD",
+    "zh": "植被LOD",
+    "domains": [
+      "gamedesign-121"
+    ],
+    "technologies": [
+      "procedural-generation"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "foliage-lod"
+  },
+  {
+    "en": "Procedural River",
+    "zh": "程序化河流",
+    "domains": [
+      "gamedesign-121"
+    ],
+    "technologies": [
+      "procedural-generation"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "procedural-river"
+  },
+  {
+    "en": "Procedural Road",
+    "zh": "程序化道路",
+    "domains": [
+      "gamedesign-121"
+    ],
+    "technologies": [
+      "procedural-generation"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "procedural-road"
+  },
+  {
+    "en": "Road Spline",
+    "zh": "道路样条",
+    "domains": [
+      "gamedesign-121"
+    ],
+    "technologies": [
+      "procedural-generation"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "road-spline"
+  },
+  {
+    "en": "River Spline",
+    "zh": "河流样条",
+    "domains": [
+      "gamedesign-121"
+    ],
+    "technologies": [
+      "procedural-generation"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "river-spline"
+  },
+  {
+    "en": "Quest Node",
+    "zh": "任务节点",
+    "domains": [
+      "gamedesign-138"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "quest-node"
+  },
+  {
+    "en": "Objective Condition",
+    "zh": "目标条件",
+    "domains": [
+      "gamedesign-138"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "objective-condition"
+  },
+  {
+    "en": "Objective Progress",
+    "zh": "目标进度",
+    "domains": [
+      "gamedesign-138"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "objective-progress"
+  },
+  {
+    "en": "Quest Event",
+    "zh": "任务事件",
+    "domains": [
+      "gamedesign-138"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "quest-event"
+  }
+]

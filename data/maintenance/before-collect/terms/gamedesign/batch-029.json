@@ -1,0 +1,968 @@
+[
+  {
+    "en": "Sensitivity to Initial Conditions",
+    "zh": "初值敏感性",
+    "domains": [
+      "gamedesign-60"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sensitivity-to-initial-conditions"
+  },
+  {
+    "en": "Butterfly Effect",
+    "zh": "蝴蝶效应",
+    "domains": [
+      "gamedesign-60"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "butterfly-effect"
+  },
+  {
+    "en": "Second-Order Effect",
+    "zh": "二阶效应",
+    "domains": [
+      "gamedesign-60"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "second-order-effect"
+  },
+  {
+    "en": "Systemic Interaction",
+    "zh": "系统性交互",
+    "domains": [
+      "gamedesign-60"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "systemic-interaction"
+  },
+  {
+    "en": "Systemic Gameplay",
+    "zh": "系统性玩法",
+    "domains": [
+      "gamedesign-60"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "systemic-gameplay"
+  },
+  {
+    "en": "Simulation Sandbox",
+    "zh": "模拟沙盒",
+    "domains": [
+      "gamedesign-60"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "simulation-sandbox"
+  },
+  {
+    "en": "Emergent Behavior",
+    "zh": "涌现行为",
+    "domains": [
+      "gamedesign-60"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "emergent-behavior"
+  },
+  {
+    "en": "Player-Driven Narrative",
+    "zh": "玩家驱动叙事",
+    "domains": [
+      "gamedesign-60"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "player-driven-narrative"
+  },
+  {
+    "en": "Player-Defined Goal",
+    "zh": "玩家自定目标",
+    "domains": [
+      "gamedesign-60"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "player-defined-goal"
+  },
+  {
+    "en": "House Rule Creation",
+    "zh": "玩家自订规则行为",
+    "domains": [
+      "gamedesign-60"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "house-rule-creation"
+  },
+  {
+    "en": "Self-Imposed Challenge",
+    "zh": "自限挑战",
+    "domains": [
+      "gamedesign-60"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "self-imposed-challenge"
+  },
+  {
+    "en": "Game Breaking",
+    "zh": "破坏游戏平衡的玩法",
+    "domains": [
+      "gamedesign-60"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "game-breaking"
+  },
+  {
+    "en": "Exploit",
+    "zh": "机制漏洞利用",
+    "domains": [
+      "gamedesign-60"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "exploit"
+  },
+  {
+    "en": "Glitchless Run",
+    "zh": "无漏洞速通",
+    "domains": [
+      "gamedesign-60"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "glitchless-run"
+  },
+  {
+    "en": "Glitch Hunting",
+    "zh": "漏洞玩法发掘",
+    "domains": [
+      "gamedesign-60"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "glitch-hunting"
+  },
+  {
+    "en": "Unintended Shortcut",
+    "zh": "非预设捷径",
+    "domains": [
+      "gamedesign-60"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "unintended-shortcut"
+  },
+  {
+    "en": "Social Norm",
+    "zh": "社会规范",
+    "domains": [
+      "gamedesign-60"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "social-norm"
+  },
+  {
+    "en": "Spontaneous Cooperation",
+    "zh": "自发合作",
+    "domains": [
+      "gamedesign-60"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "spontaneous-cooperation"
+  },
+  {
+    "en": "Player Diplomacy",
+    "zh": "玩家外交",
+    "domains": [
+      "gamedesign-60"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "player-diplomacy"
+  },
+  {
+    "en": "Player Governance",
+    "zh": "玩家自治",
+    "domains": [
+      "gamedesign-60"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "player-governance"
+  },
+  {
+    "en": "Informal Alliance",
+    "zh": "非正式联盟",
+    "domains": [
+      "gamedesign-60"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "informal-alliance"
+  },
+  {
+    "en": "Object Persistence",
+    "zh": "物体持久存在",
+    "domains": [
+      "gamedesign-61"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "object-persistence"
+  },
+  {
+    "en": "Object Manipulation",
+    "zh": "物体操纵",
+    "domains": [
+      "gamedesign-61"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "object-manipulation"
+  },
+  {
+    "en": "Environmental Interaction",
+    "zh": "环境交互",
+    "domains": [
+      "gamedesign-61"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "environmental-interaction"
+  },
+  {
+    "en": "Environmental Destruction",
+    "zh": "环境破坏",
+    "domains": [
+      "gamedesign-61"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "environmental-destruction"
+  },
+  {
+    "en": "Terrain Deformation",
+    "zh": "地形变形",
+    "domains": [
+      "gamedesign-61"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "terrain-deformation"
+  },
+  {
+    "en": "Fluid Simulation",
+    "zh": "流体模拟",
+    "domains": [
+      "gamedesign-61"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "fluid-simulation"
+  },
+  {
+    "en": "Water Flow",
+    "zh": "水流",
+    "domains": [
+      "gamedesign-61"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "water-flow"
+  },
+  {
+    "en": "Electrical Conductivity",
+    "zh": "导电性",
+    "domains": [
+      "gamedesign-61"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "electrical-conductivity"
+  },
+  {
+    "en": "Heat Transfer",
+    "zh": "热传递",
+    "domains": [
+      "gamedesign-61"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "heat-transfer"
+  },
+  {
+    "en": "Flammability",
+    "zh": "易燃性",
+    "domains": [
+      "gamedesign-61"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "flammability"
+  },
+  {
+    "en": "Temperature System",
+    "zh": "温度系统",
+    "domains": [
+      "gamedesign-61"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "temperature-system"
+  },
+  {
+    "en": "Exposure",
+    "zh": "暴露度",
+    "domains": [
+      "gamedesign-61"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "exposure"
+  },
+  {
+    "en": "Body Temperature",
+    "zh": "体温",
+    "domains": [
+      "gamedesign-61"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "body-temperature"
+  },
+  {
+    "en": "Oxygen Meter",
+    "zh": "氧气计量条",
+    "domains": [
+      "gamedesign-61"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "oxygen-meter"
+  },
+  {
+    "en": "Noise Propagation",
+    "zh": "噪声传播",
+    "domains": [
+      "gamedesign-61"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "noise-propagation"
+  },
+  {
+    "en": "Scent Trail",
+    "zh": "气味踪迹",
+    "domains": [
+      "gamedesign-61"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "scent-trail"
+  },
+  {
+    "en": "Footprint Tracking",
+    "zh": "足迹追踪",
+    "domains": [
+      "gamedesign-61"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "footprint-tracking"
+  },
+  {
+    "en": "Wildlife Simulation",
+    "zh": "野生动物模拟",
+    "domains": [
+      "gamedesign-61"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "wildlife-simulation"
+  },
+  {
+    "en": "Population Dynamics",
+    "zh": "种群动态",
+    "domains": [
+      "gamedesign-61"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "population-dynamics"
+  },
+  {
+    "en": "Ecosystem Simulation",
+    "zh": "生态模拟",
+    "domains": [
+      "gamedesign-61",
+      "gamedesign-25",
+      "gamedesign-28"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic",
+      "genre",
+      "game-tag"
+    ],
+    "id": "ecosystem-simulation"
+  },
+  {
+    "en": "Traffic Simulation",
+    "zh": "交通模拟",
+    "domains": [
+      "gamedesign-61"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "traffic-simulation"
+  },
+  {
+    "en": "Power Grid",
+    "zh": "电网",
+    "domains": [
+      "gamedesign-61"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "power-grid"
+  },
+  {
+    "en": "Power Supply",
+    "zh": "电力供应",
+    "domains": [
+      "gamedesign-61"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "power-supply"
+  },
+  {
+    "en": "Automation",
+    "zh": "自动化",
+    "domains": [
+      "gamedesign-61",
+      "gamedesign-30"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic",
+      "game-tag"
+    ],
+    "id": "automation"
+  },
+  {
+    "en": "Logic Gate",
+    "zh": "逻辑门",
+    "domains": [
+      "gamedesign-61"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "logic-gate"
+  },
+  {
+    "en": "Signal Propagation",
+    "zh": "信号传播",
+    "domains": [
+      "gamedesign-61"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "signal-propagation"
+  },
+  {
+    "en": "Circuit Simulation",
+    "zh": "电路模拟",
+    "domains": [
+      "gamedesign-61"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "circuit-simulation"
+  },
+  {
+    "en": "Conveyor System",
+    "zh": "输送带系统",
+    "domains": [
+      "gamedesign-61"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "conveyor-system"
+  },
+  {
+    "en": "NPC Routine",
+    "zh": "非玩家角色作息",
+    "domains": [
+      "gamedesign-61"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "npc-routine"
+  },
+  {
+    "en": "NPC Memory",
+    "zh": "非玩家角色记忆",
+    "domains": [
+      "gamedesign-61"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "npc-memory"
+  },
+  {
+    "en": "Faction Relations",
+    "zh": "阵营关系",
+    "domains": [
+      "gamedesign-61"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "faction-relations"
+  },
+  {
+    "en": "Crime System",
+    "zh": "犯罪系统",
+    "domains": [
+      "gamedesign-61"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "crime-system"
+  },
+  {
+    "en": "Line of Succession",
+    "zh": "继承顺序",
+    "domains": [
+      "gamedesign-61"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "line-of-succession"
+  },
+  {
+    "en": "Dynamic World",
+    "zh": "动态世界",
+    "domains": [
+      "gamedesign-61"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "dynamic-world"
+  },
+  {
+    "en": "Metagame Shift",
+    "zh": "主流打法变迁",
+    "domains": [
+      "gamedesign-52"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "metagame-shift"
+  },
+  {
+    "en": "Optimal Play",
+    "zh": "最优打法",
+    "domains": [
+      "gamedesign-52"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "optimal-play"
+  },
+  {
+    "en": "Stalling",
+    "zh": "拖延战术",
+    "domains": [
+      "gamedesign-52"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "stalling"
+  },
+  {
+    "en": "Sandbagging",
+    "zh": "故意隐藏实力",
+    "domains": [
+      "gamedesign-52"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sandbagging"
+  },
+  {
+    "en": "Coordination Failure",
+    "zh": "协调失败",
+    "domains": [
+      "gamedesign-52"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "coordination-failure"
+  },
+  {
+    "en": "Commons Dilemma",
+    "zh": "公共资源困境",
+    "domains": [
+      "gamedesign-52"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "commons-dilemma"
+  },
+  {
+    "en": "Non-Zero-Sum Game",
+    "zh": "非零和博弈",
+    "domains": [
+      "gamedesign-52"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "non-zero-sum-game"
+  },
+  {
+    "en": "Combinatorial Game",
+    "zh": "组合博弈",
+    "domains": [
+      "gamedesign-52"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "combinatorial-game"
+  },
+  {
+    "en": "Cooperative Game Theory",
+    "zh": "合作博弈论",
+    "domains": [
+      "gamedesign-52"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cooperative-game-theory"
+  },
+  {
+    "en": "Evolutionary Game Theory",
+    "zh": "演化博弈论",
+    "domains": [
+      "gamedesign-52"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "evolutionary-game-theory"
+  },
+  {
+    "en": "Strategy Profile",
+    "zh": "策略组合",
+    "domains": [
+      "gamedesign-54"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "strategy-profile"
+  },
+  {
+    "en": "Outcome Matrix",
+    "zh": "结果矩阵",
+    "domains": [
+      "gamedesign-54"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "outcome-matrix"
+  },
+  {
+    "en": "Dominant Strategy Equilibrium",
+    "zh": "占优策略均衡",
+    "domains": [
+      "gamedesign-54"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "dominant-strategy-equilibrium"
+  },
+  {
+    "en": "Credible Commitment",
+    "zh": "可信承诺",
+    "domains": [
+      "gamedesign-54"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "credible-commitment"
+  },
+  {
+    "en": "Incomplete Information",
+    "zh": "不完全信息",
+    "domains": [
+      "gamedesign-54"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "incomplete-information"
+  },
+  {
+    "en": "Imperfect Recall",
+    "zh": "不完美记忆",
+    "domains": [
+      "gamedesign-54"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "imperfect-recall"
+  },
+  {
+    "en": "Grand Coalition",
+    "zh": "大联盟",
+    "domains": [
+      "gamedesign-54"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "grand-coalition"
+  },
+  {
+    "en": "Bargaining Power",
+    "zh": "议价能力",
+    "domains": [
+      "gamedesign-54"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bargaining-power"
+  },
+  {
+    "en": "Commitment Device",
+    "zh": "承诺装置",
+    "domains": [
+      "gamedesign-54"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "commitment-device"
+  },
+  {
+    "en": "Strategic Substitutes",
+    "zh": "策略替代",
+    "domains": [
+      "gamedesign-54"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "strategic-substitutes"
+  },
+  {
+    "en": "Strategic Complements",
+    "zh": "策略互补",
+    "domains": [
+      "gamedesign-54"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "strategic-complements"
+  },
+  {
+    "en": "Choice Architecture",
+    "zh": "选择架构",
+    "domains": [
+      "gamedesign-57"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "choice-architecture"
+  },
+  {
+    "en": "Decision Under Uncertainty",
+    "zh": "不确定性决策",
+    "domains": [
+      "gamedesign-57"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "decision-under-uncertainty"
+  },
+  {
+    "en": "Heuristic",
+    "zh": "启发式法则",
+    "domains": [
+      "gamedesign-57"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "heuristic"
+  },
+  {
+    "en": "Decision Heuristic",
+    "zh": "决策启发法",
+    "domains": [
+      "gamedesign-57"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "decision-heuristic"
+  }
+]

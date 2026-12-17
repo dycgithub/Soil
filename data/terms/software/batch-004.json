@@ -1,0 +1,1229 @@
+[
+  {
+    "en": "function template",
+    "zh": "函数模板",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "function-template"
+  },
+  {
+    "en": "variable template",
+    "zh": "变量模板",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "variable-template"
+  },
+  {
+    "en": "alias template",
+    "zh": "别名模板",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "alias-template"
+  },
+  {
+    "en": "template parameter",
+    "zh": "模板形参",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "template-parameter"
+  },
+  {
+    "en": "template argument",
+    "zh": "模板实参",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "template-argument"
+  },
+  {
+    "en": "template argument deduction",
+    "zh": "模板实参推导",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "template-argument-deduction"
+  },
+  {
+    "en": "class template argument deduction",
+    "zh": "类模板实参推导",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "CTAD"
+    ],
+    "id": "class-template-argument-deduction"
+  },
+  {
+    "en": "deduction guide",
+    "zh": "推导指引",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "deduction-guide"
+  },
+  {
+    "en": "partial specialization",
+    "zh": "偏特化",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "partial-specialization"
+  },
+  {
+    "en": "explicit specialization",
+    "zh": "显式特化",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "explicit-specialization"
+  },
+  {
+    "en": "template specialization",
+    "zh": "模板特化",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "template-specialization"
+  },
+  {
+    "en": "full specialization",
+    "zh": "全特化",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "full-specialization"
+  },
+  {
+    "en": "variadic template",
+    "zh": "可变参数模板",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "variadic-template"
+  },
+  {
+    "en": "parameter pack",
+    "zh": "参数包",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "parameter-pack"
+  },
+  {
+    "en": "pack expansion",
+    "zh": "包展开",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pack-expansion"
+  },
+  {
+    "en": "fold expression",
+    "zh": "折叠表达式",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "fold-expression"
+  },
+  {
+    "en": "SFINAE",
+    "zh": "替换失败不是错误",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "Substitution Failure Is Not An Error"
+    ],
+    "id": "sfinae"
+  },
+  {
+    "en": "enable_if",
+    "zh": "条件启用模板",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "component"
+    ],
+    "aliases": [
+      "std::enable_if"
+    ],
+    "id": "enable-if"
+  },
+  {
+    "en": "traits class",
+    "zh": "特性类",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "traits-class"
+  },
+  {
+    "en": "type trait",
+    "zh": "类型特性",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "type-trait"
+  },
+  {
+    "en": "metafunction",
+    "zh": "元函数",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "metafunction"
+  },
+  {
+    "en": "template metaprogramming",
+    "zh": "模板元编程",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "template-metaprogramming"
+  },
+  {
+    "en": "constexpr function",
+    "zh": "constexpr函数",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "constexpr-function"
+  },
+  {
+    "en": "consteval function",
+    "zh": "consteval函数",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "consteval-function"
+  },
+  {
+    "en": "constinit",
+    "zh": "静态初始化约束说明符",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "constinit"
+  },
+  {
+    "en": "constexpr if",
+    "zh": "编译期if语句",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "if constexpr"
+    ],
+    "id": "constexpr-if"
+  },
+  {
+    "en": "if consteval",
+    "zh": "编译期求值分支",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "if-consteval"
+  },
+  {
+    "en": "constant expression",
+    "zh": "常量表达式",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "constant-expression"
+  },
+  {
+    "en": "constant evaluation",
+    "zh": "常量求值",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "constant-evaluation"
+  },
+  {
+    "en": "immediate function",
+    "zh": "立即函数",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "immediate-function"
+  },
+  {
+    "en": "consteval",
+    "zh": "立即求值说明符",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "consteval"
+  },
+  {
+    "en": "constexpr",
+    "zh": "常量求值说明符",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "constexpr"
+  },
+  {
+    "en": "concepts",
+    "zh": "C++约束概念",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "C++ Concepts"
+    ],
+    "id": "concepts"
+  },
+  {
+    "en": "constraint expression",
+    "zh": "约束表达式",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "constraint-expression"
+  },
+  {
+    "en": "requires-clause",
+    "zh": "requires子句",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "requires-clause"
+  },
+  {
+    "en": "requires-expression",
+    "zh": "requires表达式",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "requires-expression"
+  },
+  {
+    "en": "concept normalization",
+    "zh": "概念规范化",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "concept-normalization"
+  },
+  {
+    "en": "constrained template",
+    "zh": "受约束模板",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "constrained-template"
+  },
+  {
+    "en": "structural type",
+    "zh": "结构化类型",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "structural-type"
+  },
+  {
+    "en": "class template parameter",
+    "zh": "类模板形参",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "class-template-parameter"
+  },
+  {
+    "en": "rvalue reference",
+    "zh": "右值引用",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "rvalue-reference"
+  },
+  {
+    "en": "forwarding reference",
+    "zh": "转发引用",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "universal reference"
+    ],
+    "id": "forwarding-reference"
+  },
+  {
+    "en": "reference collapsing",
+    "zh": "引用折叠",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "reference-collapsing"
+  },
+  {
+    "en": "perfect forwarding",
+    "zh": "完美转发",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "perfect-forwarding"
+  },
+  {
+    "en": "std::forward",
+    "zh": "完美转发函数",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "std-forward"
+  },
+  {
+    "en": "std::move",
+    "zh": "移动转换函数",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "std-move"
+  },
+  {
+    "en": "move assignment",
+    "zh": "移动赋值",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "move-assignment"
+  },
+  {
+    "en": "copy-and-swap",
+    "zh": "拷贝交换惯用法",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "aliases": [
+      "Copy-and-swap Idiom"
+    ],
+    "id": "copy-and-swap"
+  },
+  {
+    "en": "exception safety guarantee",
+    "zh": "异常安全保证",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "principle"
+    ],
+    "id": "exception-safety-guarantee"
+  },
+  {
+    "en": "no-throw guarantee",
+    "zh": "不抛异常保证",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "principle"
+    ],
+    "id": "no-throw-guarantee"
+  },
+  {
+    "en": "noexcept operator",
+    "zh": "noexcept运算符",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "noexcept-operator"
+  },
+  {
+    "en": "noexcept specifier",
+    "zh": "noexcept说明符",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "noexcept-specifier"
+  },
+  {
+    "en": "exception specification",
+    "zh": "异常说明",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "exception-specification"
+  },
+  {
+    "en": "stack unwinding",
+    "zh": "栈展开",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "stack-unwinding"
+  },
+  {
+    "en": "function-try-block",
+    "zh": "函数try块",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "function-try-block"
+  },
+  {
+    "en": "std::exception_ptr",
+    "zh": "异常指针",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "std-exception-ptr"
+  },
+  {
+    "en": "placement new",
+    "zh": "定位new表达式",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "placement-new"
+  },
+  {
+    "en": "new-expression",
+    "zh": "new表达式",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "new-expression"
+  },
+  {
+    "en": "delete-expression",
+    "zh": "delete表达式",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "delete-expression"
+  },
+  {
+    "en": "operator new",
+    "zh": "分配函数",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "operator-new"
+  },
+  {
+    "en": "operator delete",
+    "zh": "释放函数",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "operator-delete"
+  },
+  {
+    "en": "aligned allocation",
+    "zh": "对齐分配",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "aligned-allocation"
+  },
+  {
+    "en": "std::align_val_t",
+    "zh": "对齐值类型",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "std-align-val-t"
+  },
+  {
+    "en": "object lifetime",
+    "zh": "对象生命周期",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "object-lifetime"
+  },
+  {
+    "en": "storage duration",
+    "zh": "存储期",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "storage-duration"
+  },
+  {
+    "en": "static storage duration",
+    "zh": "静态存储期",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "static-storage-duration"
+  },
+  {
+    "en": "automatic storage duration",
+    "zh": "自动存储期",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "automatic-storage-duration"
+  },
+  {
+    "en": "thread storage duration",
+    "zh": "线程存储期",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "thread-storage-duration"
+  },
+  {
+    "en": "dynamic storage duration",
+    "zh": "动态存储期",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "dynamic-storage-duration"
+  },
+  {
+    "en": "storage class specifier",
+    "zh": "存储类说明符",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "storage-class-specifier"
+  },
+  {
+    "en": "strict aliasing",
+    "zh": "严格别名规则",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "law"
+    ],
+    "id": "strict-aliasing"
+  },
+  {
+    "en": "aliasing constructor",
+    "zh": "别名构造函数",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "aliasing-constructor"
+  },
+  {
+    "en": "object representation",
+    "zh": "对象表示",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "object-representation"
+  },
+  {
+    "en": "trivially copyable",
+    "zh": "可平凡复制",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "trivially-copyable"
+  },
+  {
+    "en": "standard-layout type",
+    "zh": "标准布局类型",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "standard-layout-type"
+  },
+  {
+    "en": "POD type",
+    "zh": "POD类型",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pod-type"
+  },
+  {
+    "en": "empty base optimization",
+    "zh": "空基类优化",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "technique"
+    ],
+    "aliases": [
+      "EBO"
+    ],
+    "id": "empty-base-optimization"
+  },
+  {
+    "en": "[[no_unique_address]]",
+    "zh": "无唯一地址属性",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "no_unique_address attribute"
+    ],
+    "id": "no-unique-address"
+  },
+  {
+    "en": "alignment requirement",
+    "zh": "对齐要求",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "alignment-requirement"
+  },
+  {
+    "en": "alignof operator",
+    "zh": "alignof运算符",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "alignof-operator"
+  }
+]

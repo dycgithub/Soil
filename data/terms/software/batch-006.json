@@ -1,0 +1,1217 @@
+[
+  {
+    "en": "viewable range",
+    "zh": "可视范围",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "viewable-range"
+  },
+  {
+    "en": "std::ranges::contains",
+    "zh": "包含性检查函数",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "std-ranges-contains"
+  },
+  {
+    "en": "std::ranges::find_last",
+    "zh": "末次查找函数",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "std-ranges-find-last"
+  },
+  {
+    "en": "structured binding",
+    "zh": "结构化绑定",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "structured-binding"
+  },
+  {
+    "en": "generic lambda",
+    "zh": "泛型Lambda",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "generic-lambda"
+  },
+  {
+    "en": "init-capture",
+    "zh": "初始化捕获",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "init-capture"
+  },
+  {
+    "en": "std::to_underlying",
+    "zh": "枚举底层值转换函数",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "std-to-underlying"
+  },
+  {
+    "en": "std::in_range",
+    "zh": "整数范围检查函数",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "std-in-range"
+  },
+  {
+    "en": "std::stacktrace",
+    "zh": "C++堆栈追踪库",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "technology"
+    ],
+    "aliases": [
+      "C++ Stacktrace Library"
+    ],
+    "id": "std-stacktrace"
+  },
+  {
+    "en": "std::numbers",
+    "zh": "C++数学常量库",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "technology"
+    ],
+    "aliases": [
+      "C++ Mathematical Constants"
+    ],
+    "id": "std-numbers"
+  },
+  {
+    "en": "std::expected::unexpected",
+    "zh": "错误结果包装器",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "component"
+    ],
+    "aliases": [
+      "std::unexpected"
+    ],
+    "id": "std-expected-unexpected"
+  },
+  {
+    "en": "std::inplace_vector",
+    "zh": "内嵌存储向量",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "std-inplace-vector"
+  },
+  {
+    "en": "most vexing parse",
+    "zh": "最令人困惑解析",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "most-vexing-parse"
+  },
+  {
+    "en": "two-phase name lookup",
+    "zh": "两阶段名称查找",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "two-phase-name-lookup"
+  },
+  {
+    "en": "name mangling",
+    "zh": "名称修饰",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "name-mangling"
+  },
+  {
+    "en": "C linkage",
+    "zh": "C语言链接",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "C Language Linkage"
+    ],
+    "id": "c-linkage"
+  },
+  {
+    "en": "thread_local variable",
+    "zh": "线程局部变量",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "Thread-local Variable"
+    ],
+    "id": "thread-local-variable"
+  },
+  {
+    "en": "static initialization order fiasco",
+    "zh": "静态初始化顺序灾难",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "static-initialization-order-fiasco"
+  },
+  {
+    "en": "thread-safe static initialization",
+    "zh": "线程安全静态初始化",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "thread-safe-static-initialization"
+  },
+  {
+    "en": "std::ranges::filter_view",
+    "zh": "过滤视图",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "std-ranges-filter-view"
+  },
+  {
+    "en": "std::ranges::transform_view",
+    "zh": "变换视图",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "std-ranges-transform-view"
+  },
+  {
+    "en": "std::ranges::subrange",
+    "zh": "子范围类型",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "std-ranges-subrange"
+  },
+  {
+    "en": "std::views::as_rvalue",
+    "zh": "右值引用视图工厂",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "std-views-as-rvalue"
+  },
+  {
+    "en": "std::views::as_const",
+    "zh": "常量视图工厂",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "std-views-as-const"
+  },
+  {
+    "en": "C#",
+    "zh": "C# 编程语言",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "c-2"
+  },
+  {
+    "en": "Common Language Runtime",
+    "zh": "公共语言运行时",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "common-language-runtime"
+  },
+  {
+    "en": "Common Language Specification",
+    "zh": "公共语言规范",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "common-language-specification"
+  },
+  {
+    "en": "Common Type System",
+    "zh": "通用类型系统",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "common-type-system"
+  },
+  {
+    "en": "Common Intermediate Language",
+    "zh": "公共中间语言",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "common-intermediate-language"
+  },
+  {
+    "en": "Managed Code",
+    "zh": "托管代码",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "managed-code"
+  },
+  {
+    "en": "Unmanaged Code",
+    "zh": "非托管代码",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "unmanaged-code"
+  },
+  {
+    "en": ".NET Assembly",
+    "zh": ".NET 程序集",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "net-assembly"
+  },
+  {
+    "en": "Metadata Token",
+    "zh": "元数据令牌",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "metadata-token"
+  },
+  {
+    "en": "Assembly Manifest",
+    "zh": "程序集清单",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "assembly-manifest"
+  },
+  {
+    "en": "Strong-Named Assembly",
+    "zh": "强名称程序集",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "strong-named-assembly"
+  },
+  {
+    "en": "Global Assembly Cache",
+    "zh": "全局程序集缓存",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "global-assembly-cache"
+  },
+  {
+    "en": "AssemblyLoadContext",
+    "zh": "程序集加载上下文",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "assemblyloadcontext"
+  },
+  {
+    "en": "Reflection.Emit",
+    "zh": "反射发出",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "reflection-emit"
+  },
+  {
+    "en": "Type Forwarding",
+    "zh": "类型转发",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "type-forwarding"
+  },
+  {
+    "en": "Binding Redirect",
+    "zh": "绑定重定向",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "binding-redirect"
+  },
+  {
+    "en": "Target Framework Moniker",
+    "zh": "目标框架名称",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "target-framework-moniker"
+  },
+  {
+    "en": "Framework-Dependent Deployment",
+    "zh": "依赖框架部署",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "framework-dependent-deployment"
+  },
+  {
+    "en": "Self-Contained Deployment",
+    "zh": "独立部署",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "self-contained-deployment"
+  },
+  {
+    "en": "Single-File Deployment",
+    "zh": "单文件部署",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "single-file-deployment"
+  },
+  {
+    "en": "Assembly Trimming",
+    "zh": "程序集裁剪",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "assembly-trimming"
+  },
+  {
+    "en": "ReadyToRun",
+    "zh": "预编译运行映像",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "readytorun"
+  },
+  {
+    "en": "Native AOT",
+    "zh": "原生提前编译",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "native-aot"
+  },
+  {
+    "en": "Garbage Collector",
+    "zh": "垃圾收集器",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "garbage-collector"
+  },
+  {
+    "en": "Managed Heap",
+    "zh": "托管堆",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "managed-heap"
+  },
+  {
+    "en": "Generation 0",
+    "zh": "第零代",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "generation-0"
+  },
+  {
+    "en": "Generation 1",
+    "zh": "第一代",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "generation-1"
+  },
+  {
+    "en": "Generation 2",
+    "zh": "第二代",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "generation-2"
+  },
+  {
+    "en": "Large Object Heap",
+    "zh": "大对象堆",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "large-object-heap"
+  },
+  {
+    "en": "Pinned Object Heap",
+    "zh": "固定对象堆",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pinned-object-heap"
+  },
+  {
+    "en": "Workstation Garbage Collection",
+    "zh": "工作站垃圾回收",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "workstation-garbage-collection"
+  },
+  {
+    "en": "Server Garbage Collection",
+    "zh": "服务器垃圾回收",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "server-garbage-collection"
+  },
+  {
+    "en": "Background Garbage Collection",
+    "zh": "后台垃圾回收",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "background-garbage-collection"
+  },
+  {
+    "en": "Concurrent Garbage Collection",
+    "zh": "并发垃圾回收",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "concurrent-garbage-collection"
+  },
+  {
+    "en": "Garbage Collection Root",
+    "zh": "垃圾回收根",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "garbage-collection-root"
+  },
+  {
+    "en": "Object Pinning",
+    "zh": "对象固定",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "object-pinning"
+  },
+  {
+    "en": "Pinned Handle",
+    "zh": "固定句柄",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pinned-handle"
+  },
+  {
+    "en": "Dependent Handle",
+    "zh": "依赖句柄",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "dependent-handle"
+  },
+  {
+    "en": "Finalizer",
+    "zh": "终结器",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "finalizer"
+  },
+  {
+    "en": "Finalization Queue",
+    "zh": "终结队列",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "finalization-queue"
+  },
+  {
+    "en": "Object Resurrection",
+    "zh": "对象复活",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "object-resurrection"
+  },
+  {
+    "en": "IDisposable",
+    "zh": "可释放接口",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "idisposable"
+  },
+  {
+    "en": "Dispose Pattern",
+    "zh": "释放模式",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "dispose-pattern"
+  },
+  {
+    "en": "SafeHandle",
+    "zh": "安全句柄",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "safehandle"
+  },
+  {
+    "en": "Using Declaration",
+    "zh": "using 声明",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "using-declaration"
+  },
+  {
+    "en": "Using Statement",
+    "zh": "using 语句",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "using-statement"
+  },
+  {
+    "en": "Await Using",
+    "zh": "异步 using",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "await-using"
+  },
+  {
+    "en": "Value Type",
+    "zh": "值类型",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "value-type"
+  },
+  {
+    "en": "Reference Type",
+    "zh": "引用类型",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "reference-type"
+  },
+  {
+    "en": "Nullable Value Type",
+    "zh": "可空值类型",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "nullable-value-type"
+  },
+  {
+    "en": "Nullable Reference Type",
+    "zh": "可空引用类型",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "nullable-reference-type"
+  },
+  {
+    "en": "Boxing",
+    "zh": "装箱",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "boxing"
+  },
+  {
+    "en": "Unboxing",
+    "zh": "拆箱",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "unboxing-2"
+  },
+  {
+    "en": "Span<T>",
+    "zh": "Span 类型",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "span-t"
+  },
+  {
+    "en": "ReadOnlySpan<T>",
+    "zh": "只读 Span 类型",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "readonlyspan-t"
+  },
+  {
+    "en": "Memory<T>",
+    "zh": "Memory 类型",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "memory-t"
+  }
+]

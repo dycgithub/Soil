@@ -1,0 +1,1310 @@
+[
+  {
+    "en": "Vector Noise",
+    "zh": "向量噪声表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "vector-noise"
+  },
+  {
+    "en": "Vector Parameter",
+    "zh": "向量参数表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "vector-parameter"
+  },
+  {
+    "en": "VertexInterpolator",
+    "zh": "顶点插值器表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "vertexinterpolator"
+  },
+  {
+    "en": "VertexNormalWS",
+    "zh": "顶点世界法线表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "vertexnormalws"
+  },
+  {
+    "en": "VertexTangentWS",
+    "zh": "顶点世界切线表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "vertextangentws"
+  },
+  {
+    "en": "View Property",
+    "zh": "视图属性表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "view-property"
+  },
+  {
+    "en": "View Size",
+    "zh": "视图尺寸表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "view-size"
+  },
+  {
+    "en": "Virtual Texture Feature Switch",
+    "zh": "虚拟纹理功能切换表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "virtual-texture-feature-switch"
+  },
+  {
+    "en": "Volumetric Advanced Material Output",
+    "zh": "体积高级材质输出表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "volumetric-advanced-material-output"
+  },
+  {
+    "en": "World Position",
+    "zh": "世界位置表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "world-position"
+  },
+  {
+    "en": "World Position Offset",
+    "zh": "世界位置偏移表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "world-position-offset"
+  },
+  {
+    "en": "World Position Behind Translucency",
+    "zh": "半透明后世界位置表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "world-position-behind-translucency"
+  },
+  {
+    "en": "World Position Excluding Material Shader Offsets",
+    "zh": "排除材质着色偏移的世界位置表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "world-position-excluding-material-shader-offsets"
+  },
+  {
+    "en": "WorldAlignedNormal",
+    "zh": "世界对齐法线表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "worldalignednormal"
+  },
+  {
+    "en": "Niagara Simulation Stage",
+    "zh": "Niagara 模拟阶段",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "niagara-simulation-stage"
+  },
+  {
+    "en": "Niagara Data Interface",
+    "zh": "Niagara 数据接口",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "niagara-data-interface"
+  },
+  {
+    "en": "Niagara Parameter Map",
+    "zh": "Niagara 参数映射",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "niagara-parameter-map"
+  },
+  {
+    "en": "Niagara Parameter Collection",
+    "zh": "Niagara 参数集合",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "niagara-parameter-collection"
+  },
+  {
+    "en": "Niagara Scratch Pad",
+    "zh": "Niagara Scratch Pad 自定义脚本",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "niagara-scratch-pad"
+  },
+  {
+    "en": "Niagara Module Script",
+    "zh": "Niagara 模块脚本",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "niagara-module-script"
+  },
+  {
+    "en": "Niagara Dynamic Input Script",
+    "zh": "Niagara 动态输入脚本",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "niagara-dynamic-input-script"
+  },
+  {
+    "en": "Niagara Function Script",
+    "zh": "Niagara 函数脚本",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "niagara-function-script"
+  },
+  {
+    "en": "Niagara System Spawn",
+    "zh": "系统生成模块",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "niagara-system-spawn"
+  },
+  {
+    "en": "Niagara System Update",
+    "zh": "系统更新模块",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "niagara-system-update"
+  },
+  {
+    "en": "Emitter Spawn",
+    "zh": "发射器生成阶段",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "emitter-spawn"
+  },
+  {
+    "en": "Particle Event",
+    "zh": "粒子事件阶段",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "particle-event"
+  },
+  {
+    "en": "Particle Simulation Stage",
+    "zh": "粒子模拟阶段",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "particle-simulation-stage"
+  },
+  {
+    "en": "Initialize Particle",
+    "zh": "初始化粒子模块",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "initialize-particle"
+  },
+  {
+    "en": "Spawn Burst Instantaneous",
+    "zh": "瞬时爆发生成模块",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "spawn-burst-instantaneous"
+  },
+  {
+    "en": "Spawn Burst Advanced",
+    "zh": "高级爆发生成模块",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "spawn-burst-advanced"
+  },
+  {
+    "en": "Spawn Per Unit",
+    "zh": "按距离生成模块",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "spawn-per-unit"
+  },
+  {
+    "en": "Spawn Particles from Other Emitter",
+    "zh": "从其他发射器生成粒子模块",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "spawn-particles-from-other-emitter"
+  },
+  {
+    "en": "Spawn Particles from Event",
+    "zh": "从事件生成粒子模块",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "spawn-particles-from-event"
+  },
+  {
+    "en": "Spawn Particles from Tile",
+    "zh": "从瓦片生成粒子模块",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "spawn-particles-from-tile"
+  },
+  {
+    "en": "Set Variables",
+    "zh": "设置变量模块",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "set-variables"
+  },
+  {
+    "en": "Set Color",
+    "zh": "设置颜色模块",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "set-color"
+  },
+  {
+    "en": "Scale Color",
+    "zh": "缩放颜色模块",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "scale-color"
+  },
+  {
+    "en": "Set Alpha",
+    "zh": "设置透明度模块",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "set-alpha"
+  },
+  {
+    "en": "Scale Alpha",
+    "zh": "缩放透明度模块",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "scale-alpha"
+  },
+  {
+    "en": "Set Sprite Size",
+    "zh": "设置精灵尺寸模块",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "set-sprite-size"
+  },
+  {
+    "en": "Scale Sprite Size",
+    "zh": "缩放精灵尺寸模块",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "scale-sprite-size"
+  },
+  {
+    "en": "Set Mesh Scale",
+    "zh": "设置网格缩放模块",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "set-mesh-scale"
+  },
+  {
+    "en": "Set Ribbon Width",
+    "zh": "设置带状体宽度模块",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "set-ribbon-width"
+  },
+  {
+    "en": "Set Lifetime",
+    "zh": "设置生命周期模块",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "set-lifetime"
+  },
+  {
+    "en": "Scale Lifetime",
+    "zh": "缩放生命周期模块",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "scale-lifetime"
+  },
+  {
+    "en": "Set Age",
+    "zh": "设置粒子年龄模块",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "set-age"
+  },
+  {
+    "en": "Set Position",
+    "zh": "设置位置模块",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "set-position"
+  },
+  {
+    "en": "Set Velocity",
+    "zh": "设置速度模块",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "set-velocity"
+  },
+  {
+    "en": "Add Velocity",
+    "zh": "添加速度模块",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "add-velocity"
+  },
+  {
+    "en": "Add Velocity in Cone",
+    "zh": "添加锥形速度模块",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "add-velocity-in-cone"
+  },
+  {
+    "en": "Add Velocity from Point",
+    "zh": "添加点向速度模块",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "add-velocity-from-point"
+  },
+  {
+    "en": "Add Velocity from Camera",
+    "zh": "添加摄像机方向速度模块",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "add-velocity-from-camera"
+  },
+  {
+    "en": "Set Velocity from Point",
+    "zh": "设置点向速度模块",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "set-velocity-from-point"
+  },
+  {
+    "en": "Scale Velocity",
+    "zh": "缩放速度模块",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "scale-velocity"
+  },
+  {
+    "en": "Solve Forces and Velocity",
+    "zh": "求解力与速度模块",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "solve-forces-and-velocity"
+  },
+  {
+    "en": "Gravity Force",
+    "zh": "重力作用力模块",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "gravity-force"
+  },
+  {
+    "en": "Point Attraction Force",
+    "zh": "点吸引力模块",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "point-attraction-force"
+  },
+  {
+    "en": "Wind Force",
+    "zh": "风力模块",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "wind-force"
+  },
+  {
+    "en": "Vector Noise Force",
+    "zh": "向量噪声力模块",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "vector-noise-force"
+  },
+  {
+    "en": "Point Force",
+    "zh": "点力模块",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "point-force"
+  },
+  {
+    "en": "Cylinder Force",
+    "zh": "圆柱力模块",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "cylinder-force"
+  },
+  {
+    "en": "Spring Force",
+    "zh": "弹簧力模块",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "spring-force"
+  },
+  {
+    "en": "Scene Depth Collision",
+    "zh": "场景深度碰撞模块",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "scene-depth-collision"
+  },
+  {
+    "en": "Kill Particles",
+    "zh": "终止粒子模块",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "kill-particles"
+  },
+  {
+    "en": "Kill Particles in Volume",
+    "zh": "体积内终止粒子模块",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "kill-particles-in-volume"
+  },
+  {
+    "en": "Kill Particles by Age",
+    "zh": "按年龄终止粒子模块",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "kill-particles-by-age"
+  },
+  {
+    "en": "Scale Sprite Size by Speed",
+    "zh": "按速度缩放精灵尺寸模块",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "scale-sprite-size-by-speed"
+  },
+  {
+    "en": "Scale Mesh Size by Speed",
+    "zh": "按速度缩放网格尺寸模块",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "scale-mesh-size-by-speed"
+  },
+  {
+    "en": "Orient Sprite to Camera",
+    "zh": "精灵朝向摄像机模块",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "orient-sprite-to-camera"
+  },
+  {
+    "en": "Orient Sprite Along Velocity",
+    "zh": "精灵沿速度朝向模块",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "orient-sprite-along-velocity"
+  },
+  {
+    "en": "Solve Rotations and Collision",
+    "zh": "求解旋转与碰撞模块",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "solve-rotations-and-collision"
+  },
+  {
+    "en": "Set Rotational Velocity",
+    "zh": "设置旋转速度模块",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "set-rotational-velocity"
+  },
+  {
+    "en": "Add Rotational Velocity",
+    "zh": "添加旋转速度模块",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "add-rotational-velocity"
+  },
+  {
+    "en": "Set Sprite Rotation",
+    "zh": "设置精灵旋转模块",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "set-sprite-rotation"
+  },
+  {
+    "en": "Mesh Orientation",
+    "zh": "网格朝向模块",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "mesh-orientation"
+  },
+  {
+    "en": "Decal Renderer",
+    "zh": "贴花渲染器",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "decal-renderer"
+  },
+  {
+    "en": "Component Renderer",
+    "zh": "组件渲染器",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "component-renderer"
+  },
+  {
+    "en": "Render Module",
+    "zh": "渲染模块",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "render-module"
+  },
+  {
+    "en": "Renderer Visibility",
+    "zh": "渲染器可见性",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "renderer-visibility"
+  },
+  {
+    "en": "Renderer Binding",
+    "zh": "渲染器绑定",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "renderer-binding"
+  }
+]

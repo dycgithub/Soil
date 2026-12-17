@@ -1,0 +1,1235 @@
+[
+  {
+    "en": "Binary Log",
+    "zh": "二进制日志",
+    "domains": [
+      "cs-12",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "Binlog"
+    ],
+    "id": "binary-log"
+  },
+  {
+    "en": "Database Checkpoint",
+    "zh": "数据库检查点",
+    "domains": [
+      "cs-12",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "database-checkpoint"
+  },
+  {
+    "en": "Point-in-Time Recovery",
+    "zh": "时间点恢复",
+    "domains": [
+      "cs-12",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "PITR"
+    ],
+    "id": "point-in-time-recovery"
+  },
+  {
+    "en": "Incremental Backup",
+    "zh": "增量备份",
+    "domains": [
+      "cs-12",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "incremental-backup"
+  },
+  {
+    "en": "Differential Backup",
+    "zh": "差异备份",
+    "domains": [
+      "cs-12",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "differential-backup"
+  },
+  {
+    "en": "Full Backup",
+    "zh": "全量备份",
+    "domains": [
+      "cs-12",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "full-backup"
+  },
+  {
+    "en": "Database Transaction",
+    "zh": "数据库事务",
+    "domains": [
+      "cs-13",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "database-transaction"
+  },
+  {
+    "en": "ACID Properties",
+    "zh": "事务四大特性",
+    "domains": [
+      "cs-13",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "ACID"
+    ],
+    "id": "acid-properties"
+  },
+  {
+    "en": "Transaction Atomicity",
+    "zh": "事务原子性",
+    "domains": [
+      "cs-13",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "transaction-atomicity"
+  },
+  {
+    "en": "Transaction Consistency",
+    "zh": "事务一致性",
+    "domains": [
+      "cs-13",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "transaction-consistency"
+  },
+  {
+    "en": "Transaction Isolation",
+    "zh": "事务隔离性",
+    "domains": [
+      "cs-13",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "transaction-isolation"
+  },
+  {
+    "en": "Transaction Durability",
+    "zh": "事务持久性",
+    "domains": [
+      "cs-13",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "transaction-durability"
+  },
+  {
+    "en": "Transaction Commit",
+    "zh": "事务提交",
+    "domains": [
+      "cs-13",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "transaction-commit"
+  },
+  {
+    "en": "Transaction Rollback",
+    "zh": "事务回滚",
+    "domains": [
+      "cs-13",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "transaction-rollback"
+  },
+  {
+    "en": "Savepoint",
+    "zh": "保存点",
+    "domains": [
+      "cs-13",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "savepoint"
+  },
+  {
+    "en": "Autocommit",
+    "zh": "自动提交",
+    "domains": [
+      "cs-13",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "autocommit"
+  },
+  {
+    "en": "Isolation Level",
+    "zh": "隔离级别",
+    "domains": [
+      "cs-13",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "isolation-level"
+  },
+  {
+    "en": "Read Uncommitted",
+    "zh": "读未提交",
+    "domains": [
+      "cs-13",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "read-uncommitted"
+  },
+  {
+    "en": "Read Committed",
+    "zh": "读已提交",
+    "domains": [
+      "cs-13",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "read-committed"
+  },
+  {
+    "en": "Repeatable Read",
+    "zh": "可重复读",
+    "domains": [
+      "cs-13",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "repeatable-read"
+  },
+  {
+    "en": "Serializable Isolation",
+    "zh": "可串行化隔离",
+    "domains": [
+      "cs-13",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "serializable-isolation"
+  },
+  {
+    "en": "Snapshot Isolation",
+    "zh": "快照隔离",
+    "domains": [
+      "cs-13",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "snapshot-isolation"
+  },
+  {
+    "en": "Dirty Read",
+    "zh": "脏读",
+    "domains": [
+      "cs-13",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "dirty-read"
+  },
+  {
+    "en": "Non-Repeatable Read",
+    "zh": "不可重复读",
+    "domains": [
+      "cs-13",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "non-repeatable-read"
+  },
+  {
+    "en": "Phantom Read",
+    "zh": "幻读",
+    "domains": [
+      "cs-13",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "phantom-read"
+  },
+  {
+    "en": "Lost Update",
+    "zh": "丢失更新",
+    "domains": [
+      "cs-13",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "lost-update"
+  },
+  {
+    "en": "Write Skew",
+    "zh": "写偏斜",
+    "domains": [
+      "cs-13",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "write-skew"
+  },
+  {
+    "en": "Read Skew",
+    "zh": "读偏斜",
+    "domains": [
+      "cs-13",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "read-skew"
+  },
+  {
+    "en": "Optimistic Concurrency Control",
+    "zh": "乐观并发控制",
+    "domains": [
+      "cs-13",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "OCC"
+    ],
+    "id": "optimistic-concurrency-control"
+  },
+  {
+    "en": "Pessimistic Locking",
+    "zh": "悲观锁",
+    "domains": [
+      "cs-13",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pessimistic-locking"
+  },
+  {
+    "en": "Multiversion Concurrency Control",
+    "zh": "多版本并发控制",
+    "domains": [
+      "cs-13",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "MVCC"
+    ],
+    "id": "multiversion-concurrency-control"
+  },
+  {
+    "en": "Two-Phase Locking",
+    "zh": "两阶段锁协议",
+    "domains": [
+      "cs-13",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "2PL"
+    ],
+    "id": "two-phase-locking"
+  },
+  {
+    "en": "Row-Level Lock",
+    "zh": "行级锁",
+    "domains": [
+      "cs-13",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "row-level-lock"
+  },
+  {
+    "en": "Table-Level Lock",
+    "zh": "表级锁",
+    "domains": [
+      "cs-13",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "table-level-lock"
+  },
+  {
+    "en": "Gap Lock",
+    "zh": "间隙锁",
+    "domains": [
+      "cs-13",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gap-lock"
+  },
+  {
+    "en": "Next-Key Lock",
+    "zh": "临键锁",
+    "domains": [
+      "cs-13",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "next-key-lock"
+  },
+  {
+    "en": "Intention Lock",
+    "zh": "意向锁",
+    "domains": [
+      "cs-13",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "intention-lock"
+  },
+  {
+    "en": "Lock Escalation",
+    "zh": "锁升级",
+    "domains": [
+      "cs-13",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "lock-escalation"
+  },
+  {
+    "en": "Lock Wait Timeout",
+    "zh": "锁等待超时",
+    "domains": [
+      "cs-13",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "lock-wait-timeout"
+  },
+  {
+    "en": "Serialization Failure",
+    "zh": "序列化失败",
+    "domains": [
+      "cs-13",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "serialization-failure"
+  },
+  {
+    "en": "Database Sharding",
+    "zh": "数据库分片",
+    "domains": [
+      "cs-14",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "database-sharding"
+  },
+  {
+    "en": "Shard Key",
+    "zh": "分片键",
+    "domains": [
+      "cs-14",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "shard-key"
+  },
+  {
+    "en": "Database Replication",
+    "zh": "数据库复制",
+    "domains": [
+      "cs-14",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "database-replication"
+  },
+  {
+    "en": "Read Replica",
+    "zh": "只读副本",
+    "domains": [
+      "cs-14",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "read-replica"
+  },
+  {
+    "en": "Synchronous Replication",
+    "zh": "同步复制",
+    "domains": [
+      "cs-14",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "synchronous-replication"
+  },
+  {
+    "en": "Asynchronous Replication",
+    "zh": "异步复制",
+    "domains": [
+      "cs-14",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "asynchronous-replication"
+  },
+  {
+    "en": "Replication Lag",
+    "zh": "复制延迟",
+    "domains": [
+      "cs-14",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "replication-lag"
+  },
+  {
+    "en": "Primary-Replica Replication",
+    "zh": "主从复制",
+    "domains": [
+      "cs-14",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "primary-replica-replication"
+  },
+  {
+    "en": "Multi-Leader Replication",
+    "zh": "多主复制",
+    "domains": [
+      "cs-14",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "multi-leader-replication"
+  },
+  {
+    "en": "Leaderless Replication",
+    "zh": "无主复制",
+    "domains": [
+      "cs-14",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "leaderless-replication"
+  },
+  {
+    "en": "Quorum",
+    "zh": "法定人数",
+    "domains": [
+      "cs-14",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "quorum"
+  },
+  {
+    "en": "Strong Consistency",
+    "zh": "强一致性",
+    "domains": [
+      "cs-14",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "strong-consistency"
+  },
+  {
+    "en": "Eventual Consistency",
+    "zh": "最终一致性",
+    "domains": [
+      "cs-14",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "eventual-consistency"
+  },
+  {
+    "en": "Causal Consistency",
+    "zh": "因果一致性",
+    "domains": [
+      "cs-14",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "causal-consistency"
+  },
+  {
+    "en": "Read-Your-Writes Consistency",
+    "zh": "读己之写一致性",
+    "domains": [
+      "cs-14",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "read-your-writes-consistency"
+  },
+  {
+    "en": "Linearizability",
+    "zh": "线性一致性",
+    "domains": [
+      "cs-14",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "linearizability"
+  },
+  {
+    "en": "CAP Theorem",
+    "zh": "分布式CAP定理",
+    "domains": [
+      "cs-14",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cap-theorem"
+  },
+  {
+    "en": "Distributed Transaction",
+    "zh": "分布式事务",
+    "domains": [
+      "cs-14",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "distributed-transaction"
+  },
+  {
+    "en": "Two-Phase Commit",
+    "zh": "两阶段提交",
+    "domains": [
+      "cs-14",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "2PC"
+    ],
+    "id": "two-phase-commit"
+  },
+  {
+    "en": "Three-Phase Commit",
+    "zh": "三阶段提交",
+    "domains": [
+      "cs-14",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "3PC"
+    ],
+    "id": "three-phase-commit"
+  },
+  {
+    "en": "Change Data Capture",
+    "zh": "变更数据捕获",
+    "domains": [
+      "cs-14",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "CDC"
+    ],
+    "id": "change-data-capture"
+  },
+  {
+    "en": "Conflict Resolution",
+    "zh": "冲突解决",
+    "domains": [
+      "cs-14",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "conflict-resolution"
+  },
+  {
+    "en": "Last Write Wins",
+    "zh": "最后写入胜出",
+    "domains": [
+      "cs-14",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "LWW"
+    ],
+    "id": "last-write-wins"
+  },
+  {
+    "en": "Vector Clock",
+    "zh": "向量时钟",
+    "domains": [
+      "cs-14",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "vector-clock"
+  },
+  {
+    "en": "Logical Clock",
+    "zh": "逻辑时钟",
+    "domains": [
+      "cs-14",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "logical-clock"
+  },
+  {
+    "en": "Conflict-Free Replicated Data Type",
+    "zh": "无冲突复制数据类型",
+    "domains": [
+      "cs-14",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "CRDT"
+    ],
+    "id": "conflict-free-replicated-data-type"
+  },
+  {
+    "en": "Split Brain",
+    "zh": "脑裂",
+    "domains": [
+      "cs-14",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "split-brain"
+  },
+  {
+    "en": "Hot Partition",
+    "zh": "热分区",
+    "domains": [
+      "cs-14",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "hot-partition"
+  },
+  {
+    "en": "Replica Set",
+    "zh": "副本集",
+    "domains": [
+      "cs-14",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "replica-set"
+  },
+  {
+    "en": "Failover",
+    "zh": "故障转移",
+    "domains": [
+      "cs-14",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "failover"
+  },
+  {
+    "en": "Kernel Thread",
+    "zh": "内核线程",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "kernel-thread"
+  },
+  {
+    "en": "User Thread",
+    "zh": "用户线程",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "user-thread"
+  },
+  {
+    "en": "Process Control Block",
+    "zh": "进程控制块",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "process-control-block"
+  },
+  {
+    "en": "Thread Control Block",
+    "zh": "线程控制块",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "thread-control-block"
+  },
+  {
+    "en": "Process Identifier",
+    "zh": "进程标识符",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "process-identifier"
+  },
+  {
+    "en": "Parent Process",
+    "zh": "父进程",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "parent-process"
+  },
+  {
+    "en": "Child Process",
+    "zh": "子进程",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "child-process"
+  },
+  {
+    "en": "Orphan Process",
+    "zh": "孤儿进程",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "orphan-process"
+  },
+  {
+    "en": "Zombie Process",
+    "zh": "僵尸进程",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "zombie-process"
+  },
+  {
+    "en": "Daemon Process",
+    "zh": "守护进程",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "daemon-process"
+  }
+]

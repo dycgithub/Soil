@@ -1,0 +1,1122 @@
+[
+  {
+    "en": "Median imputation",
+    "zh": "中位数填补",
+    "domains": [
+      "ai-42"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "median-imputation"
+  },
+  {
+    "en": "KNN imputation",
+    "zh": "K近邻填补",
+    "domains": [
+      "ai-42"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "knn-imputation"
+  },
+  {
+    "en": "Feature hashing",
+    "zh": "特征哈希",
+    "domains": [
+      "ai-42"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "feature-hashing"
+  },
+  {
+    "en": "Feature store",
+    "zh": "特征库",
+    "domains": [
+      "ai-42"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "feature-store"
+  },
+  {
+    "en": "Feature drift",
+    "zh": "特征漂移",
+    "domains": [
+      "ai-42"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "feature-drift"
+  },
+  {
+    "en": "Feature importance",
+    "zh": "特征重要性",
+    "domains": [
+      "ai-42"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "feature-importance"
+  },
+  {
+    "en": "Permutation importance",
+    "zh": "置换重要性",
+    "domains": [
+      "ai-42"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "permutation-importance"
+  },
+  {
+    "en": "Collaborative filtering",
+    "zh": "协同过滤",
+    "domains": [
+      "ai-50"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "collaborative-filtering"
+  },
+  {
+    "en": "User based collaborative filtering",
+    "zh": "基于用户的协同过滤",
+    "domains": [
+      "ai-50"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "user-based-collaborative-filtering"
+  },
+  {
+    "en": "Item based collaborative filtering",
+    "zh": "基于物品的协同过滤",
+    "domains": [
+      "ai-50"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "item-based-collaborative-filtering"
+  },
+  {
+    "en": "Content based recommendation",
+    "zh": "基于内容的推荐",
+    "domains": [
+      "ai-50"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "content-based-recommendation"
+  },
+  {
+    "en": "Hybrid recommender",
+    "zh": "混合推荐器",
+    "domains": [
+      "ai-50"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "hybrid-recommender"
+  },
+  {
+    "en": "Matrix factorization recommendation",
+    "zh": "矩阵分解推荐",
+    "domains": [
+      "ai-50"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "matrix-factorization-recommendation"
+  },
+  {
+    "en": "Implicit feedback",
+    "zh": "隐式反馈",
+    "domains": [
+      "ai-50"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "implicit-feedback"
+  },
+  {
+    "en": "Explicit feedback",
+    "zh": "显式反馈",
+    "domains": [
+      "ai-50"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "explicit-feedback"
+  },
+  {
+    "en": "Rating prediction",
+    "zh": "评分预测",
+    "domains": [
+      "ai-50"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "rating-prediction"
+  },
+  {
+    "en": "Top N recommendation",
+    "zh": "TopN推荐",
+    "domains": [
+      "ai-50"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "top-n-recommendation"
+  },
+  {
+    "en": "Candidate generation",
+    "zh": "候选生成",
+    "domains": [
+      "ai-50"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "candidate-generation"
+  },
+  {
+    "en": "Candidate ranking",
+    "zh": "候选排序",
+    "domains": [
+      "ai-50"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "candidate-ranking"
+  },
+  {
+    "en": "Learning to rank",
+    "zh": "学习排序",
+    "domains": [
+      "ai-50"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "learning-to-rank"
+  },
+  {
+    "en": "Pairwise ranking",
+    "zh": "成对排序",
+    "domains": [
+      "ai-50"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pairwise-ranking"
+  },
+  {
+    "en": "Pointwise ranking",
+    "zh": "点式排序",
+    "domains": [
+      "ai-50"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pointwise-ranking"
+  },
+  {
+    "en": "Listwise ranking",
+    "zh": "列表式排序",
+    "domains": [
+      "ai-50"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "listwise-ranking"
+  },
+  {
+    "en": "Bayesian personalized ranking",
+    "zh": "贝叶斯个性化排序",
+    "domains": [
+      "ai-50"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "bayesian-personalized-ranking"
+  },
+  {
+    "en": "Wide and deep model",
+    "zh": "Wide and Deep模型",
+    "domains": [
+      "ai-50"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "wide-and-deep-model-wide-and"
+  },
+  {
+    "en": "DeepFM",
+    "zh": "深度因子分解机",
+    "domains": [
+      "ai-50"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "deepfm"
+  },
+  {
+    "en": "Factorization machine",
+    "zh": "因子分解机",
+    "domains": [
+      "ai-50"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "factorization-machine"
+  },
+  {
+    "en": "Neural collaborative filtering",
+    "zh": "神经协同过滤",
+    "domains": [
+      "ai-50"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "neural-collaborative-filtering"
+  },
+  {
+    "en": "Two tower model",
+    "zh": "双塔模型",
+    "domains": [
+      "ai-50"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "two-tower-model"
+  },
+  {
+    "en": "Recommender cold start",
+    "zh": "推荐冷启动",
+    "domains": [
+      "ai-50"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "recommender-cold-start"
+  },
+  {
+    "en": "User cold start",
+    "zh": "用户冷启动",
+    "domains": [
+      "ai-50"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "user-cold-start"
+  },
+  {
+    "en": "Item cold start",
+    "zh": "物品冷启动",
+    "domains": [
+      "ai-50"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "item-cold-start"
+  },
+  {
+    "en": "Popularity bias",
+    "zh": "流行度偏差",
+    "domains": [
+      "ai-50"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "popularity-bias"
+  },
+  {
+    "en": "Recommendation diversity",
+    "zh": "推荐多样性",
+    "domains": [
+      "ai-50"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "recommendation-diversity"
+  },
+  {
+    "en": "Recommendation novelty",
+    "zh": "推荐新颖性",
+    "domains": [
+      "ai-50"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "recommendation-novelty"
+  },
+  {
+    "en": "Trend",
+    "zh": "趋势",
+    "domains": [
+      "ai-51"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "trend"
+  },
+  {
+    "en": "Cyclicity",
+    "zh": "周期性",
+    "domains": [
+      "ai-51"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cyclicity"
+  },
+  {
+    "en": "Stationarity",
+    "zh": "平稳性",
+    "domains": [
+      "ai-51"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "stationarity"
+  },
+  {
+    "en": "Differencing",
+    "zh": "差分",
+    "domains": [
+      "ai-51"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "differencing"
+  },
+  {
+    "en": "ARMA model",
+    "zh": "ARMA模型",
+    "domains": [
+      "ai-51"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "arma-model"
+  },
+  {
+    "en": "ARIMA model",
+    "zh": "ARIMA模型",
+    "domains": [
+      "ai-51"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "arima-model"
+  },
+  {
+    "en": "SARIMA model",
+    "zh": "SARIMA模型",
+    "domains": [
+      "ai-51"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "sarima-model"
+  },
+  {
+    "en": "VAR model",
+    "zh": "VAR模型",
+    "domains": [
+      "ai-51"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "var-model"
+  },
+  {
+    "en": "Holt method",
+    "zh": "Holt方法",
+    "domains": [
+      "ai-51"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "holt-method"
+  },
+  {
+    "en": "Holt Winters method",
+    "zh": "Holt-Winters方法",
+    "domains": [
+      "ai-51"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "holt-winters-method"
+  },
+  {
+    "en": "Prophet model",
+    "zh": "Prophet模型",
+    "domains": [
+      "ai-51"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "prophet-model"
+  },
+  {
+    "en": "GARCH model",
+    "zh": "GARCH模型",
+    "domains": [
+      "ai-51"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "garch-model"
+  },
+  {
+    "en": "Forecast horizon",
+    "zh": "预测时域",
+    "domains": [
+      "ai-51"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "forecast-horizon"
+  },
+  {
+    "en": "Rolling forecast",
+    "zh": "滚动预测",
+    "domains": [
+      "ai-51"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "rolling-forecast"
+  },
+  {
+    "en": "Walk forward validation",
+    "zh": "滚动前向验证",
+    "domains": [
+      "ai-51"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "walk-forward-validation"
+  },
+  {
+    "en": "Lag feature",
+    "zh": "滞后特征",
+    "domains": [
+      "ai-51"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "lag-feature"
+  },
+  {
+    "en": "Autocorrelation function",
+    "zh": "自相关函数",
+    "domains": [
+      "ai-51"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "autocorrelation-function"
+  },
+  {
+    "en": "Partial autocorrelation",
+    "zh": "偏自相关函数",
+    "domains": [
+      "ai-51"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "partial-autocorrelation"
+  },
+  {
+    "en": "Granger causality",
+    "zh": "格兰杰因果",
+    "domains": [
+      "ai-51"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "granger-causality"
+  },
+  {
+    "en": "Time series decomposition",
+    "zh": "时间序列分解",
+    "domains": [
+      "ai-51"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "time-series-decomposition"
+  },
+  {
+    "en": "Structural break",
+    "zh": "结构突变",
+    "domains": [
+      "ai-51"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "structural-break"
+  },
+  {
+    "en": "Concept drift in time series",
+    "zh": "时间序列概念漂移",
+    "domains": [
+      "ai-51"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "concept-drift-in-time-series"
+  },
+  {
+    "en": "Huber loss",
+    "zh": "Huber损失",
+    "domains": [
+      "ai-59"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "huber-loss"
+  },
+  {
+    "en": "Log loss",
+    "zh": "对数损失",
+    "domains": [
+      "ai-59"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "log-loss"
+  },
+  {
+    "en": "Hinge loss",
+    "zh": "合页损失",
+    "domains": [
+      "ai-59"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "hinge-loss"
+  },
+  {
+    "en": "Squared hinge loss",
+    "zh": "平方合页损失",
+    "domains": [
+      "ai-59"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "squared-hinge-loss"
+  },
+  {
+    "en": "Dice loss",
+    "zh": "Dice损失",
+    "domains": [
+      "ai-59"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "dice-loss"
+  },
+  {
+    "en": "Jaccard loss",
+    "zh": "Jaccard损失",
+    "domains": [
+      "ai-59"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "jaccard-loss"
+  },
+  {
+    "en": "Contrastive loss",
+    "zh": "对比损失",
+    "domains": [
+      "ai-59"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "contrastive-loss"
+  },
+  {
+    "en": "Center loss",
+    "zh": "中心损失",
+    "domains": [
+      "ai-59"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "center-loss"
+  },
+  {
+    "en": "Cosine embedding loss",
+    "zh": "余弦嵌入损失",
+    "domains": [
+      "ai-59"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cosine-embedding-loss"
+  },
+  {
+    "en": "Connectionist temporal classification",
+    "zh": "连接时序分类损失",
+    "domains": [
+      "ai-59"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "connectionist-temporal-classification"
+  },
+  {
+    "en": "CTC loss",
+    "zh": "CTC损失",
+    "domains": [
+      "ai-59"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "ctc-loss"
+  },
+  {
+    "en": "Negative log likelihood",
+    "zh": "负对数似然损失",
+    "domains": [
+      "ai-59"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "negative-log-likelihood"
+  },
+  {
+    "en": "Poisson negative log likelihood",
+    "zh": "泊松负对数似然",
+    "domains": [
+      "ai-59"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "poisson-negative-log-likelihood"
+  },
+  {
+    "en": "Kullback Leibler loss",
+    "zh": "Kullback-Leibler损失",
+    "domains": [
+      "ai-59"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "kullback-leibler-loss"
+  },
+  {
+    "en": "Smooth L1 loss",
+    "zh": "平滑L1损失",
+    "domains": [
+      "ai-59"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "smooth-l1-loss"
+  },
+  {
+    "en": "Epoch",
+    "zh": "训练轮次",
+    "domains": [
+      "ai-64"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "epoch"
+  },
+  {
+    "en": "Iteration",
+    "zh": "迭代次数",
+    "domains": [
+      "ai-64"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "iteration"
+  },
+  {
+    "en": "Batch size",
+    "zh": "批大小",
+    "domains": [
+      "ai-64"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "batch-size"
+  },
+  {
+    "en": "Learning rate",
+    "zh": "学习率",
+    "domains": [
+      "ai-64"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "learning-rate"
+  },
+  {
+    "en": "Learning rate schedule",
+    "zh": "学习率调度",
+    "domains": [
+      "ai-64"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "learning-rate-schedule"
+  },
+  {
+    "en": "Warmup",
+    "zh": "预热策略",
+    "domains": [
+      "ai-64"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "warmup"
+  },
+  {
+    "en": "Early stopping",
+    "zh": "提前停止",
+    "domains": [
+      "ai-64"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "early-stopping"
+  },
+  {
+    "en": "Gradient clipping",
+    "zh": "梯度裁剪",
+    "domains": [
+      "ai-64"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gradient-clipping"
+  }
+]

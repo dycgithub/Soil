@@ -1,0 +1,1124 @@
+[
+  {
+    "en": "Trigger Threshold",
+    "zh": "扳机阈值",
+    "domains": [
+      "gamedesign-17"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "trigger-threshold"
+  },
+  {
+    "en": "Gesture Duration",
+    "zh": "手势持续时间",
+    "domains": [
+      "gamedesign-17"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "gesture-duration"
+  },
+  {
+    "en": "Swipe Velocity",
+    "zh": "滑动速度",
+    "domains": [
+      "gamedesign-17"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "swipe-velocity"
+  },
+  {
+    "en": "Global Navigation",
+    "zh": "全局导航",
+    "domains": [
+      "gamedesign-13"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "global-navigation"
+  },
+  {
+    "en": "Local Navigation",
+    "zh": "局部导航",
+    "domains": [
+      "gamedesign-13"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "local-navigation"
+  },
+  {
+    "en": "Contextual Navigation",
+    "zh": "情境导航",
+    "domains": [
+      "gamedesign-13"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "contextual-navigation"
+  },
+  {
+    "en": "Utility Navigation",
+    "zh": "辅助导航",
+    "domains": [
+      "gamedesign-13"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "utility-navigation"
+  },
+  {
+    "en": "Secondary Navigation",
+    "zh": "次级导航",
+    "domains": [
+      "gamedesign-13"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "secondary-navigation"
+  },
+  {
+    "en": "Primary Navigation",
+    "zh": "主导航",
+    "domains": [
+      "gamedesign-13"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "primary-navigation"
+  },
+  {
+    "en": "Vertical Navigation",
+    "zh": "垂直导航",
+    "domains": [
+      "gamedesign-13"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "vertical-navigation"
+  },
+  {
+    "en": "Horizontal Navigation",
+    "zh": "水平导航",
+    "domains": [
+      "gamedesign-13"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "horizontal-navigation"
+  },
+  {
+    "en": "Drawer Navigation",
+    "zh": "抽屉导航",
+    "domains": [
+      "gamedesign-13"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "drawer-navigation"
+  },
+  {
+    "en": "Off-canvas Navigation",
+    "zh": "画布外导航",
+    "domains": [
+      "gamedesign-13"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "off-canvas-navigation"
+  },
+  {
+    "en": "Page-based Navigation",
+    "zh": "分页导航",
+    "domains": [
+      "gamedesign-13"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "page-based-navigation"
+  },
+  {
+    "en": "Stack Navigation",
+    "zh": "堆栈导航",
+    "domains": [
+      "gamedesign-13"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "stack-navigation"
+  },
+  {
+    "en": "Flat Navigation",
+    "zh": "扁平导航",
+    "domains": [
+      "gamedesign-13"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "flat-navigation"
+  },
+  {
+    "en": "Matrix Navigation",
+    "zh": "矩阵导航",
+    "domains": [
+      "gamedesign-13"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "matrix-navigation"
+  },
+  {
+    "en": "Spatial Navigation",
+    "zh": "空间导航",
+    "domains": [
+      "gamedesign-13"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "spatial-navigation"
+  },
+  {
+    "en": "Anchor Navigation",
+    "zh": "锚点导航",
+    "domains": [
+      "gamedesign-13"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "anchor-navigation"
+  },
+  {
+    "en": "Jump Navigation",
+    "zh": "跳转导航",
+    "domains": [
+      "gamedesign-13"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "jump-navigation"
+  },
+  {
+    "en": "Cross-linking",
+    "zh": "交叉链接",
+    "domains": [
+      "gamedesign-13"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "cross-linking"
+  },
+  {
+    "en": "Back Navigation",
+    "zh": "后退导航",
+    "domains": [
+      "gamedesign-13"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "back-navigation"
+  },
+  {
+    "en": "Up Navigation",
+    "zh": "向上导航",
+    "domains": [
+      "gamedesign-13"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "up-navigation"
+  },
+  {
+    "en": "Forward Navigation",
+    "zh": "前进导航",
+    "domains": [
+      "gamedesign-13"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "forward-navigation"
+  },
+  {
+    "en": "Navigation History",
+    "zh": "导航历史",
+    "domains": [
+      "gamedesign-13"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "navigation-history"
+  },
+  {
+    "en": "Back Stack",
+    "zh": "返回栈",
+    "domains": [
+      "gamedesign-13"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "back-stack"
+  },
+  {
+    "en": "Navigation Destination",
+    "zh": "导航目的地",
+    "domains": [
+      "gamedesign-13"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "navigation-destination"
+  },
+  {
+    "en": "Navigation Graph",
+    "zh": "导航图",
+    "domains": [
+      "gamedesign-13"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "navigation-graph"
+  },
+  {
+    "en": "Navigation Path",
+    "zh": "导航路径",
+    "domains": [
+      "gamedesign-13"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "navigation-path"
+  },
+  {
+    "en": "Mega Menu",
+    "zh": "巨型菜单",
+    "domains": [
+      "gamedesign-9"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "mega-menu"
+  },
+  {
+    "en": "Marking Menu",
+    "zh": "标记菜单",
+    "domains": [
+      "gamedesign-9"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "marking-menu"
+  },
+  {
+    "en": "Pop-up Menu",
+    "zh": "弹出菜单",
+    "domains": [
+      "gamedesign-9"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "pop-up-menu"
+  },
+  {
+    "en": "Submenu",
+    "zh": "子菜单",
+    "domains": [
+      "gamedesign-9"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "submenu"
+  },
+  {
+    "en": "Menu Separator",
+    "zh": "菜单分隔线",
+    "domains": [
+      "gamedesign-9"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "menu-separator"
+  },
+  {
+    "en": "Checkable Menu Item",
+    "zh": "可勾选菜单项",
+    "domains": [
+      "gamedesign-9"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "checkable-menu-item"
+  },
+  {
+    "en": "Menu Shortcut",
+    "zh": "菜单快捷键",
+    "domains": [
+      "gamedesign-9"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "menu-shortcut"
+  },
+  {
+    "en": "Menu Accelerator",
+    "zh": "菜单加速键",
+    "domains": [
+      "gamedesign-9"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "menu-accelerator"
+  },
+  {
+    "en": "Recent Items",
+    "zh": "最近使用项",
+    "domains": [
+      "gamedesign-9"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "recent-items"
+  },
+  {
+    "en": "Quick Settings",
+    "zh": "快捷设置",
+    "domains": [
+      "gamedesign-9"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "quick-settings"
+  },
+  {
+    "en": "System Menu",
+    "zh": "系统菜单",
+    "domains": [
+      "gamedesign-9"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "system-menu"
+  },
+  {
+    "en": "Save Menu",
+    "zh": "存档菜单",
+    "domains": [
+      "gamedesign-9"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "save-menu"
+  },
+  {
+    "en": "Load Menu",
+    "zh": "读档菜单",
+    "domains": [
+      "gamedesign-9"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "load-menu"
+  },
+  {
+    "en": "Accessibility Menu",
+    "zh": "无障碍菜单",
+    "domains": [
+      "gamedesign-9"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "accessibility-menu"
+  },
+  {
+    "en": "Character Menu",
+    "zh": "角色菜单",
+    "domains": [
+      "gamedesign-9"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "character-menu"
+  },
+  {
+    "en": "Equipment Menu",
+    "zh": "装备菜单",
+    "domains": [
+      "gamedesign-9"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "equipment-menu"
+  },
+  {
+    "en": "Dialogue Menu",
+    "zh": "对话菜单",
+    "domains": [
+      "gamedesign-9"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "dialogue-menu"
+  },
+  {
+    "en": "Debug Menu",
+    "zh": "调试菜单",
+    "domains": [
+      "gamedesign-9"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "debug-menu"
+  },
+  {
+    "en": "Cheat Menu",
+    "zh": "作弊菜单",
+    "domains": [
+      "gamedesign-9"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "cheat-menu"
+  },
+  {
+    "en": "Content Strategy",
+    "zh": "内容策略",
+    "domains": [
+      "gamedesign-ux-3"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "content-strategy"
+  },
+  {
+    "en": "Content Design",
+    "zh": "内容设计",
+    "domains": [
+      "gamedesign-ux-3"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "content-design"
+  },
+  {
+    "en": "Content Model",
+    "zh": "内容模型",
+    "domains": [
+      "gamedesign-ux-3"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "content-model"
+  },
+  {
+    "en": "Voice Chart",
+    "zh": "语态规范表",
+    "domains": [
+      "gamedesign-ux-3"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "voice-chart"
+  },
+  {
+    "en": "Tone Spectrum",
+    "zh": "语气谱系",
+    "domains": [
+      "gamedesign-ux-3"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "tone-spectrum"
+  },
+  {
+    "en": "Conversational Copy",
+    "zh": "对话式文案",
+    "domains": [
+      "gamedesign-ux-3"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "conversational-copy"
+  },
+  {
+    "en": "Action-oriented Copy",
+    "zh": "行动导向文案",
+    "domains": [
+      "gamedesign-ux-3"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "action-oriented-copy"
+  },
+  {
+    "en": "Link Text",
+    "zh": "链接文本",
+    "domains": [
+      "gamedesign-ux-3"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "link-text"
+  },
+  {
+    "en": "Form Label",
+    "zh": "表单标签",
+    "domains": [
+      "gamedesign-ux-3"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "form-label"
+  },
+  {
+    "en": "Field Hint",
+    "zh": "字段提示",
+    "domains": [
+      "gamedesign-ux-3"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "field-hint"
+  },
+  {
+    "en": "Required Field Indicator",
+    "zh": "必填标记",
+    "domains": [
+      "gamedesign-ux-3"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "required-field-indicator"
+  },
+  {
+    "en": "Validation Message",
+    "zh": "校验消息",
+    "domains": [
+      "gamedesign-ux-3"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "validation-message"
+  },
+  {
+    "en": "Success Message",
+    "zh": "成功提示",
+    "domains": [
+      "gamedesign-ux-3"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "success-message"
+  },
+  {
+    "en": "Warning Message",
+    "zh": "警告消息",
+    "domains": [
+      "gamedesign-ux-3"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "warning-message"
+  },
+  {
+    "en": "Status Message",
+    "zh": "状态消息",
+    "domains": [
+      "gamedesign-ux-3"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "status-message"
+  },
+  {
+    "en": "Permission Prompt",
+    "zh": "权限提示",
+    "domains": [
+      "gamedesign-ux-3"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "permission-prompt"
+  },
+  {
+    "en": "Consent Notice",
+    "zh": "同意声明",
+    "domains": [
+      "gamedesign-ux-3"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "consent-notice"
+  },
+  {
+    "en": "Onboarding Copy",
+    "zh": "引导文案",
+    "domains": [
+      "gamedesign-ux-3"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "onboarding-copy"
+  },
+  {
+    "en": "Screen Reader Announcement",
+    "zh": "屏幕阅读器播报",
+    "domains": [
+      "gamedesign-ux-3"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "screen-reader-announcement"
+  },
+  {
+    "en": "Pluralization",
+    "zh": "复数处理",
+    "domains": [
+      "gamedesign-ux-3"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pluralization"
+  },
+  {
+    "en": "Character Limit",
+    "zh": "字符限制",
+    "domains": [
+      "gamedesign-ux-3"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "character-limit"
+  },
+  {
+    "en": "Reading Level",
+    "zh": "阅读难度",
+    "domains": [
+      "gamedesign-ux-3"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "reading-level"
+  },
+  {
+    "en": "Readability Score",
+    "zh": "可读性评分",
+    "domains": [
+      "gamedesign-ux-3"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "readability-score"
+  },
+  {
+    "en": "Active Voice",
+    "zh": "主动语态",
+    "domains": [
+      "gamedesign-ux-3"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "active-voice"
+  },
+  {
+    "en": "Passive Voice",
+    "zh": "被动语态",
+    "domains": [
+      "gamedesign-ux-3"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "passive-voice"
+  },
+  {
+    "en": "Parallel Structure",
+    "zh": "平行结构",
+    "domains": [
+      "gamedesign-ux-3"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "parallel-structure"
+  },
+  {
+    "en": "Consistent Terminology",
+    "zh": "术语一致性",
+    "domains": [
+      "gamedesign-ux-3"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "consistent-terminology"
+  },
+  {
+    "en": "Parallax Scrolling",
+    "zh": "视差滚动",
+    "domains": [
+      "gamedesign-2"
+    ],
+    "technologies": [
+      "2d"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "parallax-scrolling"
+  },
+  {
+    "en": "Side Scrolling",
+    "zh": "横向卷轴",
+    "domains": [
+      "gamedesign-2",
+      "gamedesign-31"
+    ],
+    "technologies": [
+      "2d"
+    ],
+    "types": [
+      "technique",
+      "game-tag"
+    ],
+    "id": "side-scrolling"
+  },
+  {
+    "en": "Vertical Scrolling",
+    "zh": "纵向卷轴",
+    "domains": [
+      "gamedesign-2"
+    ],
+    "technologies": [
+      "2d"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "vertical-scrolling"
+  },
+  {
+    "en": "Visual Balance",
+    "zh": "视觉平衡",
+    "domains": [
+      "gamedesign-ui"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "visual-balance"
+  },
+  {
+    "en": "Content Density",
+    "zh": "内容密度",
+    "domains": [
+      "gamedesign-ui"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "content-density"
+  }
+]

@@ -1,0 +1,1122 @@
+[
+  {
+    "en": "Niagara Stack Editor",
+    "zh": "Niagara堆栈编辑器",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-stack-editor"
+  },
+  {
+    "en": "Niagara Overview Node",
+    "zh": "Niagara概览节点",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-overview-node"
+  },
+  {
+    "en": "Niagara Comment Node",
+    "zh": "Niagara注释节点",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-comment-node"
+  },
+  {
+    "en": "Niagara Reroute Node",
+    "zh": "Niagara重路由节点",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-reroute-node"
+  },
+  {
+    "en": "Niagara Script Scratch Pad",
+    "zh": "Niagara脚本草稿板",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-script-scratch-pad"
+  },
+  {
+    "en": "Niagara System Editor",
+    "zh": "Niagara系统编辑器",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-system-editor"
+  },
+  {
+    "en": "Niagara Emitter Editor",
+    "zh": "Niagara发射器编辑器",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-emitter-editor"
+  },
+  {
+    "en": "Niagara Debug HUD",
+    "zh": "Niagara调试HUD",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-debug-hud"
+  },
+  {
+    "en": "Niagara Visualizer",
+    "zh": "Niagara可视化器",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-visualizer"
+  },
+  {
+    "en": "Niagara Preview Scene",
+    "zh": "Niagara预览场景",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-preview-scene"
+  },
+  {
+    "en": "Niagara Renderer Properties",
+    "zh": "Niagara渲染器属性",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-renderer-properties"
+  },
+  {
+    "en": "Niagara GPU Compute Sim",
+    "zh": "Niagara GPU计算模拟",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-gpu-compute-sim-niagara"
+  },
+  {
+    "en": "Niagara Sim Target",
+    "zh": "Niagara模拟目标",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-sim-target"
+  },
+  {
+    "en": "Niagara Tick Behavior",
+    "zh": "Niagara更新行为",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-tick-behavior"
+  },
+  {
+    "en": "Niagara Execution State",
+    "zh": "Niagara执行状态",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-execution-state"
+  },
+  {
+    "en": "Niagara Execution State Enum",
+    "zh": "Niagara执行状态枚举",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-execution-state-enum"
+  },
+  {
+    "en": "Niagara Message Store",
+    "zh": "Niagara消息存储",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-message-store"
+  },
+  {
+    "en": "Niagara Compile Result",
+    "zh": "Niagara编译结果",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-compile-result"
+  },
+  {
+    "en": "Niagara Compile Hash",
+    "zh": "Niagara编译哈希",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-compile-hash"
+  },
+  {
+    "en": "Niagara Versioned Object",
+    "zh": "Niagara版本对象",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-versioned-object"
+  },
+  {
+    "en": "Gameplay Ability Spec",
+    "zh": "游戏能力规格",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "gameplay-ability-spec"
+  },
+  {
+    "en": "Gameplay Ability Spec Handle",
+    "zh": "游戏能力规格句柄",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "gameplay-ability-spec-handle"
+  },
+  {
+    "en": "Gameplay Ability Instance",
+    "zh": "游戏能力实例",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "gameplay-ability-instance"
+  },
+  {
+    "en": "Ability Task Wait Gameplay Event",
+    "zh": "等待游戏事件任务",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "ability-task-wait-gameplay-event"
+  },
+  {
+    "en": "Ability Task Wait Target Data",
+    "zh": "等待目标数据任务",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "ability-task-wait-target-data"
+  },
+  {
+    "en": "Ability Task Play Montage",
+    "zh": "播放蒙太奇任务",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "ability-task-play-montage"
+  },
+  {
+    "en": "Ability Task Move To Location",
+    "zh": "移动到位置任务",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "ability-task-move-to-location"
+  },
+  {
+    "en": "Ability Task Wait Delay",
+    "zh": "等待延迟任务",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "ability-task-wait-delay"
+  },
+  {
+    "en": "Gameplay Effect Spec",
+    "zh": "游戏效果规格",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "gameplay-effect-spec"
+  },
+  {
+    "en": "Gameplay Effect Handle",
+    "zh": "游戏效果句柄",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "gameplay-effect-handle"
+  },
+  {
+    "en": "Gameplay Effect Mod Magnitude",
+    "zh": "游戏效果修改幅度",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "gameplay-effect-mod-magnitude"
+  },
+  {
+    "en": "Gameplay Effect Execution Calculation",
+    "zh": "游戏效果执行计算",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "gameplay-effect-execution-calculation"
+  },
+  {
+    "en": "Gameplay Effect Calculation",
+    "zh": "游戏效果计算",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "gameplay-effect-calculation"
+  },
+  {
+    "en": "Gameplay Effect Application",
+    "zh": "游戏效果应用",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "gameplay-effect-application"
+  },
+  {
+    "en": "Gameplay Effect Removal",
+    "zh": "游戏效果移除",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "gameplay-effect-removal"
+  },
+  {
+    "en": "Gameplay Effect Duration",
+    "zh": "游戏效果持续时间",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "gameplay-effect-duration"
+  },
+  {
+    "en": "Gameplay Effect Period",
+    "zh": "游戏效果周期",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "gameplay-effect-period"
+  },
+  {
+    "en": "Instant Gameplay Effect",
+    "zh": "瞬时游戏效果",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "instant-gameplay-effect"
+  },
+  {
+    "en": "Infinite Gameplay Effect",
+    "zh": "无限游戏效果",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "infinite-gameplay-effect"
+  },
+  {
+    "en": "Has Duration Gameplay Effect",
+    "zh": "有持续时间游戏效果",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "has-duration-gameplay-effect"
+  },
+  {
+    "en": "Gameplay Tag Requirement",
+    "zh": "游戏标签要求",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "gameplay-tag-requirement"
+  },
+  {
+    "en": "Gameplay Tag Relationship",
+    "zh": "游戏标签关系",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "gameplay-tag-relationship"
+  },
+  {
+    "en": "Gameplay Tag Manager",
+    "zh": "游戏标签管理器",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "gameplay-tag-manager"
+  },
+  {
+    "en": "Gameplay Tag Table",
+    "zh": "游戏标签表",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "gameplay-tag-table"
+  },
+  {
+    "en": "Gameplay Cue Manager",
+    "zh": "游戏提示效果管理器",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "gameplay-cue-manager"
+  },
+  {
+    "en": "Gameplay Cue Notify",
+    "zh": "游戏提示通知",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "gameplay-cue-notify"
+  },
+  {
+    "en": "Gameplay Cue Notify Actor",
+    "zh": "游戏提示演员通知",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "gameplay-cue-notify-actor"
+  },
+  {
+    "en": "Gameplay Cue Notify Static",
+    "zh": "游戏提示静态通知",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "gameplay-cue-notify-static"
+  },
+  {
+    "en": "Gameplay Cue Parameter",
+    "zh": "游戏提示参数",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "gameplay-cue-parameter"
+  },
+  {
+    "en": "Attribute Aggregator",
+    "zh": "属性聚合器",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "attribute-aggregator"
+  },
+  {
+    "en": "Attribute Capture",
+    "zh": "属性捕获",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "attribute-capture"
+  },
+  {
+    "en": "Attribute Capture Definition",
+    "zh": "属性捕获定义",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "attribute-capture-definition"
+  },
+  {
+    "en": "Modifier Magnitude Calculation",
+    "zh": "修改器幅度计算",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "modifier-magnitude-calculation"
+  },
+  {
+    "en": "Execution Calculation",
+    "zh": "执行计算",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "execution-calculation"
+  },
+  {
+    "en": "Target Data",
+    "zh": "目标数据",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "target-data"
+  },
+  {
+    "en": "Target Data Handle",
+    "zh": "目标数据句柄",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "target-data-handle"
+  },
+  {
+    "en": "Targeting System",
+    "zh": "瞄准系统",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "targeting-system"
+  },
+  {
+    "en": "Targeting Preset",
+    "zh": "瞄准预设",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "targeting-preset"
+  },
+  {
+    "en": "Targeting Request",
+    "zh": "瞄准请求",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "targeting-request"
+  },
+  {
+    "en": "Targeting Task",
+    "zh": "瞄准任务",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "targeting-task"
+  },
+  {
+    "en": "Ability Input ID",
+    "zh": "能力输入标识",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "ability-input-id"
+  },
+  {
+    "en": "Ability Activation",
+    "zh": "能力激活",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "ability-activation"
+  },
+  {
+    "en": "Ability Commit",
+    "zh": "能力提交",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "ability-commit"
+  },
+  {
+    "en": "Ability Cancel",
+    "zh": "能力取消",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "ability-cancel"
+  },
+  {
+    "en": "Ability End",
+    "zh": "能力结束",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "ability-end"
+  },
+  {
+    "en": "Ability Block",
+    "zh": "能力阻止",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "ability-block"
+  },
+  {
+    "en": "Ability Tag Requirements",
+    "zh": "能力标签要求",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "ability-tag-requirements"
+  },
+  {
+    "en": "Ability Cooldown",
+    "zh": "能力冷却",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "ability-cooldown"
+  },
+  {
+    "en": "Ability Cost",
+    "zh": "能力消耗",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "ability-cost"
+  },
+  {
+    "en": "Ability Prediction",
+    "zh": "能力预测",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "ability-prediction"
+  },
+  {
+    "en": "Prediction Key",
+    "zh": "预测键",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "prediction-key"
+  },
+  {
+    "en": "Gameplay Event Data",
+    "zh": "游戏事件数据",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "gameplay-event-data"
+  },
+  {
+    "en": "Gameplay Effect Event",
+    "zh": "游戏效果事件",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "gameplay-effect-event"
+  },
+  {
+    "en": "Gameplay Message",
+    "zh": "游戏消息",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "gameplay-message"
+  },
+  {
+    "en": "Gameplay Message Router",
+    "zh": "游戏消息路由器",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "gameplay-message-router"
+  },
+  {
+    "en": "Gameplay Message Subsystem",
+    "zh": "游戏消息子系统",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "gameplay-message-subsystem"
+  },
+  {
+    "en": "Anim Graph",
+    "zh": "动画图",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "anim-graph"
+  },
+  {
+    "en": "Anim Instance",
+    "zh": "动画实例",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "anim-instance"
+  },
+  {
+    "en": "Anim Instance Proxy",
+    "zh": "动画实例代理",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "anim-instance-proxy"
+  },
+  {
+    "en": "Anim Node",
+    "zh": "动画节点",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "anim-node"
+  }
+]

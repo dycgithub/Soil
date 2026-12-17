@@ -1,0 +1,1206 @@
+[
+  {
+    "en": "History Buffer",
+    "zh": "历史缓冲",
+    "domains": [
+      "graphics-15"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "history-buffer"
+  },
+  {
+    "en": "History Rejection",
+    "zh": "历史样本剔除",
+    "domains": [
+      "graphics-15"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "history-rejection"
+  },
+  {
+    "en": "History Clipping",
+    "zh": "历史样本裁剪",
+    "domains": [
+      "graphics-15"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "history-clipping"
+  },
+  {
+    "en": "Reactive Mask",
+    "zh": "响应遮罩",
+    "domains": [
+      "graphics-15"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "reactive-mask"
+  },
+  {
+    "en": "Velocity Dilation",
+    "zh": "速度扩张",
+    "domains": [
+      "graphics-15"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "velocity-dilation"
+  },
+  {
+    "en": "Reprojection Error",
+    "zh": "重投影误差",
+    "domains": [
+      "graphics-15"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "reprojection-error"
+  },
+  {
+    "en": "Camera Cut Detection",
+    "zh": "镜头切换检测",
+    "domains": [
+      "graphics-15"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "camera-cut-detection"
+  },
+  {
+    "en": "Temporal Stability",
+    "zh": "时间稳定性",
+    "domains": [
+      "graphics-15"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "temporal-stability"
+  },
+  {
+    "en": "Subpixel Shimmering",
+    "zh": "亚像素闪烁",
+    "domains": [
+      "graphics-15"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "subpixel-shimmering"
+  },
+  {
+    "en": "Jaggies",
+    "zh": "锯齿边缘",
+    "domains": [
+      "graphics-15"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "jaggies"
+  },
+  {
+    "en": "Specular Shimmer",
+    "zh": "高光闪烁",
+    "domains": [
+      "graphics-15"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "specular-shimmer"
+  },
+  {
+    "en": "Toksvig Filtering",
+    "zh": "托克斯维格过滤",
+    "domains": [
+      "graphics-15"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "toksvig-filtering"
+  },
+  {
+    "en": "LEAN Mapping",
+    "zh": "线性高效抗锯齿法线映射",
+    "domains": [
+      "graphics-15"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "lean-mapping"
+  },
+  {
+    "en": "Alpha Coverage Preservation",
+    "zh": "透明覆盖率保持",
+    "domains": [
+      "graphics-15"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "alpha-coverage-preservation"
+  },
+  {
+    "en": "Graphics Pipeline",
+    "zh": "图形管线",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "graphics-pipeline"
+  },
+  {
+    "en": "Compute Pipeline",
+    "zh": "计算管线",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "compute-pipeline"
+  },
+  {
+    "en": "Pipeline Cache",
+    "zh": "管线缓存",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "pipeline-cache"
+  },
+  {
+    "en": "Pipeline Library",
+    "zh": "管线库",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "pipeline-library"
+  },
+  {
+    "en": "Graphics Queue",
+    "zh": "图形队列",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "graphics-queue"
+  },
+  {
+    "en": "Compute Queue",
+    "zh": "计算队列",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "compute-queue"
+  },
+  {
+    "en": "Transfer Queue",
+    "zh": "传输队列",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "transfer-queue"
+  },
+  {
+    "en": "Queue Family",
+    "zh": "队列族",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "queue-family"
+  },
+  {
+    "en": "Command Pool",
+    "zh": "命令池",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "command-pool"
+  },
+  {
+    "en": "Primary Command Buffer",
+    "zh": "主命令缓冲",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "primary-command-buffer"
+  },
+  {
+    "en": "Secondary Command Buffer",
+    "zh": "次级命令缓冲",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "secondary-command-buffer"
+  },
+  {
+    "en": "Descriptor Pool",
+    "zh": "描述符池",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "descriptor-pool"
+  },
+  {
+    "en": "Descriptor Set Layout",
+    "zh": "描述符集布局",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "descriptor-set-layout"
+  },
+  {
+    "en": "Descriptor Heap",
+    "zh": "描述符堆",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "descriptor-heap"
+  },
+  {
+    "en": "Descriptor Table",
+    "zh": "描述符表",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "descriptor-table"
+  },
+  {
+    "en": "Root Signature",
+    "zh": "根签名",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "root-signature"
+  },
+  {
+    "en": "Root Constant",
+    "zh": "根常量",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "root-constant"
+  },
+  {
+    "en": "Root Descriptor",
+    "zh": "根描述符",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "root-descriptor"
+  },
+  {
+    "en": "Shader Resource View",
+    "zh": "着色器资源视图",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "component"
+    ],
+    "aliases": [
+      "SRV"
+    ],
+    "id": "shader-resource-view"
+  },
+  {
+    "en": "Unordered Access View",
+    "zh": "无序访问视图",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "component"
+    ],
+    "aliases": [
+      "UAV"
+    ],
+    "id": "unordered-access-view"
+  },
+  {
+    "en": "Render Target View",
+    "zh": "渲染目标视图",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "component"
+    ],
+    "aliases": [
+      "RTV"
+    ],
+    "id": "render-target-view"
+  },
+  {
+    "en": "Depth Stencil View",
+    "zh": "深度模板视图",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "component"
+    ],
+    "aliases": [
+      "DSV"
+    ],
+    "id": "depth-stencil-view"
+  },
+  {
+    "en": "Constant Buffer View",
+    "zh": "常量缓冲视图",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "component"
+    ],
+    "aliases": [
+      "CBV"
+    ],
+    "id": "constant-buffer-view"
+  },
+  {
+    "en": "Image View",
+    "zh": "图像视图",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "image-view"
+  },
+  {
+    "en": "Buffer View",
+    "zh": "缓冲视图",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "buffer-view"
+  },
+  {
+    "en": "Uniform Buffer Object",
+    "zh": "统一缓冲对象",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "component"
+    ],
+    "aliases": [
+      "UBO"
+    ],
+    "id": "uniform-buffer-object"
+  },
+  {
+    "en": "Storage Image",
+    "zh": "存储图像",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "storage-image"
+  },
+  {
+    "en": "Sampled Image",
+    "zh": "采样图像",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "sampled-image"
+  },
+  {
+    "en": "Input Attachment",
+    "zh": "输入附件",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "input-attachment"
+  },
+  {
+    "en": "Color Attachment",
+    "zh": "颜色附件",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "color-attachment"
+  },
+  {
+    "en": "Depth Attachment",
+    "zh": "深度附件",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "depth-attachment"
+  },
+  {
+    "en": "Resolve Attachment",
+    "zh": "解析附件",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "resolve-attachment"
+  },
+  {
+    "en": "Transient Attachment",
+    "zh": "瞬态附件",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "transient-attachment"
+  },
+  {
+    "en": "Attachment Description",
+    "zh": "附件描述",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "attachment-description"
+  },
+  {
+    "en": "Subpass Dependency",
+    "zh": "子通道依赖",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "subpass-dependency"
+  },
+  {
+    "en": "Image Layout",
+    "zh": "图像布局",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "image-layout"
+  },
+  {
+    "en": "Layout Transition",
+    "zh": "布局转换",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "layout-transition"
+  },
+  {
+    "en": "Queue Ownership Transfer",
+    "zh": "队列所有权转移",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "queue-ownership-transfer"
+  },
+  {
+    "en": "Timeline Semaphore",
+    "zh": "时间线信号量",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "timeline-semaphore"
+  },
+  {
+    "en": "Binary Semaphore",
+    "zh": "二值信号量",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "binary-semaphore"
+  },
+  {
+    "en": "Pipeline Barrier",
+    "zh": "管线屏障",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "pipeline-barrier"
+  },
+  {
+    "en": "Execution Dependency",
+    "zh": "执行依赖",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "execution-dependency"
+  },
+  {
+    "en": "Memory Dependency",
+    "zh": "内存依赖",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "memory-dependency"
+  },
+  {
+    "en": "Access Mask",
+    "zh": "访问掩码",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "access-mask"
+  },
+  {
+    "en": "Pipeline Stage Mask",
+    "zh": "管线阶段掩码",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "pipeline-stage-mask"
+  },
+  {
+    "en": "Dynamic State",
+    "zh": "动态状态",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "dynamic-state"
+  },
+  {
+    "en": "Blend State",
+    "zh": "混合状态",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "blend-state"
+  },
+  {
+    "en": "Depth Stencil State",
+    "zh": "深度模板状态",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "depth-stencil-state"
+  },
+  {
+    "en": "Rasterizer State",
+    "zh": "光栅化状态",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "rasterizer-state"
+  },
+  {
+    "en": "Vertex Input Layout",
+    "zh": "顶点输入布局",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "vertex-input-layout"
+  },
+  {
+    "en": "Vertex Attribute",
+    "zh": "顶点属性",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "vertex-attribute"
+  },
+  {
+    "en": "Vertex Stream",
+    "zh": "顶点流",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "vertex-stream"
+  },
+  {
+    "en": "Indirect Argument Buffer",
+    "zh": "间接参数缓冲",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "indirect-argument-buffer"
+  },
+  {
+    "en": "Staging Buffer",
+    "zh": "暂存缓冲",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "staging-buffer"
+  },
+  {
+    "en": "Upload Heap",
+    "zh": "上传堆",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "upload-heap"
+  },
+  {
+    "en": "Readback Heap",
+    "zh": "回读堆",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "readback-heap"
+  },
+  {
+    "en": "Query Pool",
+    "zh": "查询池",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "query-pool"
+  },
+  {
+    "en": "Timestamp Query",
+    "zh": "时间戳查询",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "timestamp-query"
+  },
+  {
+    "en": "Pipeline Statistics Query",
+    "zh": "管线统计查询",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "pipeline-statistics-query"
+  },
+  {
+    "en": "Presentation Engine",
+    "zh": "呈现引擎",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "presentation-engine"
+  },
+  {
+    "en": "Swap Interval",
+    "zh": "交换间隔",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "swap-interval"
+  },
+  {
+    "en": "Present Mode",
+    "zh": "呈现模式",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "present-mode"
+  },
+  {
+    "en": "Back Buffer",
+    "zh": "后缓冲",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "back-buffer"
+  },
+  {
+    "en": "Front Buffer",
+    "zh": "前缓冲",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "front-buffer"
+  },
+  {
+    "en": "Surface Format",
+    "zh": "表面格式",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "surface-format"
+  },
+  {
+    "en": "Display List",
+    "zh": "显示列表",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "display-list"
+  }
+]

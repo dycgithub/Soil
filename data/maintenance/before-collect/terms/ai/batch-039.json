@@ -1,0 +1,1122 @@
+[
+  {
+    "en": "MicMac",
+    "zh": "MicMac摄影测量系统",
+    "domains": [
+      "ai-107"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "micmac"
+  },
+  {
+    "en": "TSDF Fusion",
+    "zh": "TSDF融合",
+    "domains": [
+      "ai-107"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "tsdf-fusion"
+  },
+  {
+    "en": "Truncated Signed Distance Function",
+    "zh": "截断有符号距离函数",
+    "domains": [
+      "ai-107"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "truncated-signed-distance-function"
+  },
+  {
+    "en": "Volumetric Fusion",
+    "zh": "体积融合",
+    "domains": [
+      "ai-107"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "volumetric-fusion"
+  },
+  {
+    "en": "Surfel Reconstruction",
+    "zh": "曲面元重建",
+    "domains": [
+      "ai-107"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "surfel-reconstruction"
+  },
+  {
+    "en": "Point-Based Surface Reconstruction",
+    "zh": "基于点的表面重建",
+    "domains": [
+      "ai-107"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "point-based-surface-reconstruction"
+  },
+  {
+    "en": "ORB-SLAM",
+    "zh": "ORB-SLAM系统",
+    "domains": [
+      "ai-109"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "orb-slam"
+  },
+  {
+    "en": "ORB-SLAM2",
+    "zh": "ORB-SLAM2系统",
+    "domains": [
+      "ai-109"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "orb-slam2"
+  },
+  {
+    "en": "ORB-SLAM3",
+    "zh": "ORB-SLAM3系统",
+    "domains": [
+      "ai-109"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "orb-slam3"
+  },
+  {
+    "en": "LSD-SLAM",
+    "zh": "LSD-SLAM系统",
+    "domains": [
+      "ai-109"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "lsd-slam"
+  },
+  {
+    "en": "DSO Direct Sparse Odometry",
+    "zh": "DSO直接稀疏里程计",
+    "domains": [
+      "ai-109"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "dso-direct-sparse-odometry"
+  },
+  {
+    "en": "SVO Semi-Direct Visual Odometry",
+    "zh": "SVO半直接视觉里程计",
+    "domains": [
+      "ai-109"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "svo-semi-direct-visual-odometry"
+  },
+  {
+    "en": "VINS-Mono",
+    "zh": "VINS-Mono视觉惯性里程计",
+    "domains": [
+      "ai-109"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "vins-mono"
+  },
+  {
+    "en": "VINS-Fusion",
+    "zh": "VINS-Fusion视觉惯性系统",
+    "domains": [
+      "ai-109"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "vins-fusion"
+  },
+  {
+    "en": "OKVIS",
+    "zh": "OKVIS视觉惯性系统",
+    "domains": [
+      "ai-109"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "okvis"
+  },
+  {
+    "en": "OpenVINS",
+    "zh": "OpenVINS视觉惯性系统",
+    "domains": [
+      "ai-109"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "openvins"
+  },
+  {
+    "en": "Cylindrical Panorama",
+    "zh": "圆柱全景图",
+    "domains": [
+      "ai-104"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "cylindrical-panorama"
+  },
+  {
+    "en": "Spherical Panorama",
+    "zh": "球面全景图",
+    "domains": [
+      "ai-104"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "spherical-panorama"
+  },
+  {
+    "en": "Equirectangular Panorama",
+    "zh": "等距柱状全景图",
+    "domains": [
+      "ai-104"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "equirectangular-panorama"
+  },
+  {
+    "en": "Image Mosaic",
+    "zh": "图像镶嵌",
+    "domains": [
+      "ai-104"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "image-mosaic"
+  },
+  {
+    "en": "Seam Finding",
+    "zh": "接缝寻找",
+    "domains": [
+      "ai-104"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "seam-finding"
+  },
+  {
+    "en": "Graph-Cut Seam",
+    "zh": "图割接缝",
+    "domains": [
+      "ai-104"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "graph-cut-seam"
+  },
+  {
+    "en": "Multi-Band Blending",
+    "zh": "多频带融合",
+    "domains": [
+      "ai-104"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "multi-band-blending"
+  },
+  {
+    "en": "Periscope Lens",
+    "zh": "潜望式镜头",
+    "domains": [
+      "ai-105"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "periscope-lens"
+  },
+  {
+    "en": "Panorama Projection",
+    "zh": "全景投影",
+    "domains": [
+      "ai-104"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "panorama-projection"
+  },
+  {
+    "en": "Mercator Projection",
+    "zh": "墨卡托投影",
+    "domains": [
+      "ai-104"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "mercator-projection"
+  },
+  {
+    "en": "Perspective Panorama",
+    "zh": "透视全景",
+    "domains": [
+      "ai-104"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "perspective-panorama"
+  },
+  {
+    "en": "Panorama Warping",
+    "zh": "全景变形",
+    "domains": [
+      "ai-104"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "panorama-warping"
+  },
+  {
+    "en": "Panorama Registration",
+    "zh": "全景配准",
+    "domains": [
+      "ai-104"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "panorama-registration"
+  },
+  {
+    "en": "Panorama Alignment",
+    "zh": "全景对齐",
+    "domains": [
+      "ai-104"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "panorama-alignment"
+  },
+  {
+    "en": "Panorama Cropping",
+    "zh": "全景裁剪",
+    "domains": [
+      "ai-104"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "panorama-cropping"
+  },
+  {
+    "en": "Panorama Ghosting",
+    "zh": "全景鬼影",
+    "domains": [
+      "ai-104"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "panorama-ghosting"
+  },
+  {
+    "en": "Photodiode",
+    "zh": "光电二极管",
+    "domains": [
+      "ai-71"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "photodiode"
+  },
+  {
+    "en": "CMOS Sensor",
+    "zh": "CMOS传感器",
+    "domains": [
+      "ai-71"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cmos-sensor"
+  },
+  {
+    "en": "CCD Sensor",
+    "zh": "CCD传感器",
+    "domains": [
+      "ai-71"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "ccd-sensor"
+  },
+  {
+    "en": "Back-Illuminated Sensor",
+    "zh": "背照式传感器",
+    "domains": [
+      "ai-71"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "back-illuminated-sensor"
+  },
+  {
+    "en": "Pixel Pitch",
+    "zh": "像素间距",
+    "domains": [
+      "ai-71"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pixel-pitch"
+  },
+  {
+    "en": "Quantum Efficiency",
+    "zh": "量子效率",
+    "domains": [
+      "ai-71"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "quantum-efficiency"
+  },
+  {
+    "en": "Global Tone Mapping",
+    "zh": "全局色调映射",
+    "domains": [
+      "ai-75"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "global-tone-mapping"
+  },
+  {
+    "en": "High Dynamic Range Imaging",
+    "zh": "高动态范围成像",
+    "domains": [
+      "ai-75"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "high-dynamic-range-imaging"
+  },
+  {
+    "en": "Shadow Enhancement",
+    "zh": "阴影增强",
+    "domains": [
+      "ai-75"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "shadow-enhancement"
+  },
+  {
+    "en": "Highlight Compression",
+    "zh": "高光压缩",
+    "domains": [
+      "ai-75"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "highlight-compression"
+  },
+  {
+    "en": "Detail Enhancement",
+    "zh": "细节增强",
+    "domains": [
+      "ai-75"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "detail-enhancement"
+  },
+  {
+    "en": "Edge-Preserving Enhancement",
+    "zh": "保边增强",
+    "domains": [
+      "ai-75"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "edge-preserving-enhancement"
+  },
+  {
+    "en": "Color Enhancement",
+    "zh": "色彩增强",
+    "domains": [
+      "ai-75"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "color-enhancement"
+  },
+  {
+    "en": "Landweber Iteration",
+    "zh": "Landweber迭代",
+    "domains": [
+      "ai-77"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "landweber-iteration"
+  },
+  {
+    "en": "Plug-and-Play Prior",
+    "zh": "即插即用先验",
+    "domains": [
+      "ai-77"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "plug-and-play-prior"
+  },
+  {
+    "en": "Deep Image Prior",
+    "zh": "深度图像先验",
+    "domains": [
+      "ai-77"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "deep-image-prior"
+  },
+  {
+    "en": "Low-Rank Recovery",
+    "zh": "低秩恢复",
+    "domains": [
+      "ai-77"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "low-rank-recovery"
+  },
+  {
+    "en": "Robust PCA",
+    "zh": "鲁棒主成分分析",
+    "domains": [
+      "ai-77"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "robust-pca"
+  },
+  {
+    "en": "Matrix Completion",
+    "zh": "矩阵补全",
+    "domains": [
+      "ai-77"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "matrix-completion"
+  },
+  {
+    "en": "Video Codec",
+    "zh": "视频编解码器",
+    "domains": [
+      "ai-112"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "video-codec"
+  },
+  {
+    "en": "Intra Prediction",
+    "zh": "帧内预测",
+    "domains": [
+      "ai-112"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "intra-prediction"
+  },
+  {
+    "en": "Inter Prediction",
+    "zh": "帧间预测",
+    "domains": [
+      "ai-112"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "inter-prediction"
+  },
+  {
+    "en": "Reference Frame",
+    "zh": "参考帧",
+    "domains": [
+      "ai-112"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "reference-frame"
+  },
+  {
+    "en": "I-Frame",
+    "zh": "I帧",
+    "domains": [
+      "ai-112"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "i-frame"
+  },
+  {
+    "en": "P-Frame",
+    "zh": "P帧",
+    "domains": [
+      "ai-112"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "p-frame"
+  },
+  {
+    "en": "B-Frame",
+    "zh": "B帧",
+    "domains": [
+      "ai-112"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "b-frame"
+  },
+  {
+    "en": "GOP Structure",
+    "zh": "GOP结构",
+    "domains": [
+      "ai-112"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gop-structure"
+  },
+  {
+    "en": "Decoded Picture Buffer",
+    "zh": "解码图像缓冲区",
+    "domains": [
+      "ai-112"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "decoded-picture-buffer"
+  },
+  {
+    "en": "Bitstream",
+    "zh": "比特流",
+    "domains": [
+      "ai-112"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "bitstream"
+  },
+  {
+    "en": "Quantization Parameter",
+    "zh": "量化参数",
+    "domains": [
+      "ai-112"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "quantization-parameter"
+  },
+  {
+    "en": "Coding Tree Unit",
+    "zh": "编码树单元",
+    "domains": [
+      "ai-112"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "coding-tree-unit"
+  },
+  {
+    "en": "Coding Unit",
+    "zh": "编码单元",
+    "domains": [
+      "ai-112"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "coding-unit"
+  },
+  {
+    "en": "Prediction Unit",
+    "zh": "预测单元",
+    "domains": [
+      "ai-112"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "prediction-unit"
+  },
+  {
+    "en": "H.264",
+    "zh": "H.264编码标准",
+    "domains": [
+      "ai-112"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "h-264"
+  },
+  {
+    "en": "H.265",
+    "zh": "H.265编码标准",
+    "domains": [
+      "ai-112"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "h-265"
+  },
+  {
+    "en": "AV1",
+    "zh": "AV1编码标准",
+    "domains": [
+      "ai-112"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "av1"
+  },
+  {
+    "en": "VP9",
+    "zh": "VP9编码标准",
+    "domains": [
+      "ai-112"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "vp9"
+  },
+  {
+    "en": "MPEG-2",
+    "zh": "MPEG-2编码标准",
+    "domains": [
+      "ai-112"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "mpeg-2"
+  },
+  {
+    "en": "MPEG-4",
+    "zh": "MPEG-4编码标准",
+    "domains": [
+      "ai-112"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "mpeg-4"
+  },
+  {
+    "en": "JPEG 2000",
+    "zh": "JPEG 2000编码标准",
+    "domains": [
+      "ai-112"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "jpeg-2000-jpeg"
+  },
+  {
+    "en": "WebP",
+    "zh": "WebP图像格式",
+    "domains": [
+      "ai-112"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "webp"
+  },
+  {
+    "en": "HEIF",
+    "zh": "HEIF图像格式",
+    "domains": [
+      "ai-112"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "heif"
+  },
+  {
+    "en": "VVC",
+    "zh": "VVC编码标准",
+    "domains": [
+      "ai-112"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "vvc"
+  },
+  {
+    "en": "Bundle Block Adjustment",
+    "zh": "区域网平差",
+    "domains": [
+      "ai-108"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "bundle-block-adjustment"
+  },
+  {
+    "en": "Orthophoto",
+    "zh": "正射影像",
+    "domains": [
+      "ai-108"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "orthophoto"
+  },
+  {
+    "en": "Digital Elevation Model",
+    "zh": "数字高程模型",
+    "domains": [
+      "ai-108"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "digital-elevation-model"
+  },
+  {
+    "en": "Digital Surface Model",
+    "zh": "数字表面模型",
+    "domains": [
+      "ai-108"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "digital-surface-model"
+  },
+  {
+    "en": "Digital Terrain Model",
+    "zh": "数字地形模型",
+    "domains": [
+      "ai-108"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "digital-terrain-model"
+  }
+]

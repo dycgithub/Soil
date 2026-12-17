@@ -1,0 +1,1209 @@
+[
+  {
+    "en": "Thrashing",
+    "zh": "抖动",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "thrashing"
+  },
+  {
+    "en": "Internal Fragmentation",
+    "zh": "内部碎片",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "internal-fragmentation"
+  },
+  {
+    "en": "External Fragmentation",
+    "zh": "外部碎片",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "external-fragmentation"
+  },
+  {
+    "en": "Memory Allocation",
+    "zh": "内存分配",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "memory-allocation"
+  },
+  {
+    "en": "Contiguous Memory Allocation",
+    "zh": "连续内存分配",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "contiguous-memory-allocation"
+  },
+  {
+    "en": "Buddy Memory Allocation",
+    "zh": "伙伴内存分配",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "buddy-memory-allocation"
+  },
+  {
+    "en": "Slab Allocator",
+    "zh": "Slab分配器",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "slab-allocator"
+  },
+  {
+    "en": "Kernel Slab Cache",
+    "zh": "内核Slab缓存",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "kernel-slab-cache"
+  },
+  {
+    "en": "Heap",
+    "zh": "堆",
+    "domains": [
+      "cs-9",
+      "cs-30",
+      "cs-18"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "heap"
+  },
+  {
+    "en": "Guard Page",
+    "zh": "保护页",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "guard-page"
+  },
+  {
+    "en": "Out-of-Memory Killer",
+    "zh": "内存不足终止器",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "out-of-memory-killer"
+  },
+  {
+    "en": "Overcommit Memory",
+    "zh": "内存超量分配",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "overcommit-memory"
+  },
+  {
+    "en": "NUMA",
+    "zh": "非统一内存访问",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "numa"
+  },
+  {
+    "en": "NUMA Node",
+    "zh": "NUMA节点",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "numa-node"
+  },
+  {
+    "en": "Cache Coherence",
+    "zh": "缓存一致性",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cache-coherence"
+  },
+  {
+    "en": "Page Cache",
+    "zh": "页缓存",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "page-cache"
+  },
+  {
+    "en": "Buffer Cache",
+    "zh": "缓冲区缓存",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "buffer-cache"
+  },
+  {
+    "en": "File System",
+    "zh": "文件系统",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "file-system"
+  },
+  {
+    "en": "Virtual File System",
+    "zh": "虚拟文件系统",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "virtual-file-system"
+  },
+  {
+    "en": "Directory",
+    "zh": "目录",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "directory"
+  },
+  {
+    "en": "Pathname",
+    "zh": "路径名",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pathname"
+  },
+  {
+    "en": "File Descriptor",
+    "zh": "文件描述符",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "file-descriptor"
+  },
+  {
+    "en": "Inode",
+    "zh": "索引节点",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "inode"
+  },
+  {
+    "en": "Superblock",
+    "zh": "超级块",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "superblock"
+  },
+  {
+    "en": "File Allocation Table",
+    "zh": "文件分配表",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "file-allocation-table"
+  },
+  {
+    "en": "File System Metadata",
+    "zh": "文件系统元数据",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "file-system-metadata"
+  },
+  {
+    "en": "Mount",
+    "zh": "挂载",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "action"
+    ],
+    "id": "mount"
+  },
+  {
+    "en": "Mount Point",
+    "zh": "挂载点",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "mount-point"
+  },
+  {
+    "en": "File System Journal",
+    "zh": "文件系统日志",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "file-system-journal"
+  },
+  {
+    "en": "Journaling File System",
+    "zh": "日志文件系统",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "journaling-file-system"
+  },
+  {
+    "en": "Copy-on-Write File System",
+    "zh": "写时复制文件系统",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "copy-on-write-file-system"
+  },
+  {
+    "en": "Extent",
+    "zh": "磁盘区段",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "extent"
+  },
+  {
+    "en": "Block Allocation",
+    "zh": "块分配",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "block-allocation"
+  },
+  {
+    "en": "File Allocation",
+    "zh": "文件分配",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "file-allocation"
+  },
+  {
+    "en": "Hard Link",
+    "zh": "硬链接",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "hard-link"
+  },
+  {
+    "en": "Symbolic Link",
+    "zh": "符号链接",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "symbolic-link"
+  },
+  {
+    "en": "File Lock",
+    "zh": "文件锁",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "file-lock"
+  },
+  {
+    "en": "File Permission",
+    "zh": "文件权限",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "file-permission"
+  },
+  {
+    "en": "Access Control List",
+    "zh": "访问控制列表",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "access-control-list"
+  },
+  {
+    "en": "File-System Namespace",
+    "zh": "文件系统命名空间",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "file-system-namespace"
+  },
+  {
+    "en": "File System Check",
+    "zh": "文件系统检查",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "file-system-check"
+  },
+  {
+    "en": "Disk Quota",
+    "zh": "磁盘配额",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "disk-quota"
+  },
+  {
+    "en": "Inode Number",
+    "zh": "索引节点号",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "inode-number"
+  },
+  {
+    "en": "File System Cache",
+    "zh": "文件系统缓存",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "file-system-cache"
+  },
+  {
+    "en": "Input/Output",
+    "zh": "输入输出",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "input-output"
+  },
+  {
+    "en": "I/O Scheduler",
+    "zh": "输入输出调度器",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "i-o-scheduler"
+  },
+  {
+    "en": "Block Device",
+    "zh": "块设备",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "block-device"
+  },
+  {
+    "en": "Character Device",
+    "zh": "字符设备",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "character-device"
+  },
+  {
+    "en": "Device Driver",
+    "zh": "设备驱动程序",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "device-driver"
+  },
+  {
+    "en": "Device Controller",
+    "zh": "设备控制器",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "device-controller"
+  },
+  {
+    "en": "Device File",
+    "zh": "设备文件",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "device-file"
+  },
+  {
+    "en": "Device Abstraction",
+    "zh": "设备抽象",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "device-abstraction"
+  },
+  {
+    "en": "I/O Request",
+    "zh": "输入输出请求",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "i-o-request"
+  },
+  {
+    "en": "I/O Queue",
+    "zh": "输入输出队列",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "i-o-queue"
+  },
+  {
+    "en": "I/O Completion",
+    "zh": "输入输出完成",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "i-o-completion"
+  },
+  {
+    "en": "Polling",
+    "zh": "轮询",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "polling"
+  },
+  {
+    "en": "Interrupt-Driven I/O",
+    "zh": "中断驱动输入输出",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "interrupt-driven-i-o"
+  },
+  {
+    "en": "Programmed I/O",
+    "zh": "程序控制输入输出",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "programmed-i-o"
+  },
+  {
+    "en": "Spooling",
+    "zh": "假脱机",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "spooling"
+  },
+  {
+    "en": "Buffering",
+    "zh": "缓冲",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "buffering"
+  },
+  {
+    "en": "I/O Multiplexing",
+    "zh": "输入输出多路复用",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "i-o-multiplexing"
+  },
+  {
+    "en": "Select System Call",
+    "zh": "select系统调用",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "select-system-call"
+  },
+  {
+    "en": "Poll System Call",
+    "zh": "poll系统调用",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "poll-system-call"
+  },
+  {
+    "en": "Epoll",
+    "zh": "多路事件通知机制",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "epoll"
+  },
+  {
+    "en": "Kernel Bypass",
+    "zh": "内核旁路",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "kernel-bypass"
+  },
+  {
+    "en": "Zero-Copy",
+    "zh": "零拷贝",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "zero-copy"
+  },
+  {
+    "en": "Asynchronous I/O Interface",
+    "zh": "异步输入输出接口",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "asynchronous-i-o-interface"
+  },
+  {
+    "en": "Block I/O Layer",
+    "zh": "块输入输出层",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "block-i-o-layer"
+  },
+  {
+    "en": "Elevator Algorithm",
+    "zh": "电梯算法",
+    "domains": [
+      "cs-9",
+      "cs-2",
+      "cs-30",
+      "cs-16"
+    ],
+    "technologies": [
+      "operating-system",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "elevator-algorithm"
+  },
+  {
+    "en": "Deadline I/O Scheduler",
+    "zh": "期限输入输出调度器",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "deadline-i-o-scheduler"
+  },
+  {
+    "en": "Completely Fair Queuing",
+    "zh": "完全公平排队",
+    "domains": [
+      "cs-9",
+      "cs-2",
+      "cs-30",
+      "cs-16"
+    ],
+    "technologies": [
+      "operating-system",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "completely-fair-queuing"
+  },
+  {
+    "en": "System Call",
+    "zh": "系统调用",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "system-call"
+  },
+  {
+    "en": "System Call Interface",
+    "zh": "系统调用接口",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "system-call-interface"
+  },
+  {
+    "en": "System Call Table",
+    "zh": "系统调用表",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "system-call-table"
+  },
+  {
+    "en": "System Call Number",
+    "zh": "系统调用号",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "system-call-number"
+  },
+  {
+    "en": "User Mode",
+    "zh": "用户模式",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "user-mode"
+  },
+  {
+    "en": "Kernel Mode",
+    "zh": "内核模式",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "kernel-mode"
+  },
+  {
+    "en": "Privileged Instruction",
+    "zh": "特权指令",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "privileged-instruction"
+  },
+  {
+    "en": "Kernel",
+    "zh": "内核",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "kernel"
+  },
+  {
+    "en": "Monolithic Kernel",
+    "zh": "单体内核",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "monolithic-kernel"
+  }
+]

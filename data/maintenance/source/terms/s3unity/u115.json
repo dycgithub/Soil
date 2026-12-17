@@ -1,0 +1,10 @@
+[
+{"id": "job-worker", "en": "Job Worker", "zh": "作业工作线程", "domains": ["19Job System"], "types": ["component"], "technologies": ["unity"]},
+{"id": "job-producer", "en": "Job Producer", "zh": "作业生产者", "domains": ["19Job System"], "types": ["component"], "technologies": ["unity"]},
+{"id": "job-consumer", "en": "Job Consumer", "zh": "作业消费者", "domains": ["19Job System"], "types": ["component"], "technologies": ["unity"]},
+{"id": "job-dependency", "en": "Job Dependency", "zh": "作业依赖", "domains": ["19Job System"], "types": ["component"], "technologies": ["unity"]},
+{"id": "job-dependency-chain", "en": "Job Dependency Chain", "zh": "作业依赖链", "domains": ["19Job System"], "types": ["component"], "technologies": ["unity"]},
+{"id": "job-parallel-for", "en": "Job Parallel For", "zh": "作业并行循环", "domains": ["19Job System"], "types": ["component"], "technologies": ["unity"]},
+{"id": "job-batch-count", "en": "Job Batch Count", "zh": "作业批次数", "domains": ["19Job System"], "types": ["component"], "technologies": ["unity"]},
+{"id": "job-native-container", "en": "Job Native Container", "zh": "作业原生容器", "domains": ["19Job System"], "types": ["component"], "technologies": ["unity"]}
+]

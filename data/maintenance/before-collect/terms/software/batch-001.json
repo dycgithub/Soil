@@ -1,0 +1,1214 @@
+[
+  {
+    "en": "Game Backend",
+    "zh": "游戏后端",
+    "domains": [
+      "software-5",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "game-backend"
+  },
+  {
+    "en": "Backend as a Service",
+    "zh": "后端即服务",
+    "domains": [
+      "software-5",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "BaaS"
+    ],
+    "id": "backend-as-a-service"
+  },
+  {
+    "en": "Player Account",
+    "zh": "玩家账户",
+    "domains": [
+      "software-5",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "player-account"
+  },
+  {
+    "en": "Account Linking",
+    "zh": "账户关联",
+    "domains": [
+      "software-5",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "account-linking"
+  },
+  {
+    "en": "Account Merge",
+    "zh": "账号合并",
+    "domains": [
+      "software-5",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "account-merge"
+  },
+  {
+    "en": "Player Profile",
+    "zh": "玩家档案",
+    "domains": [
+      "software-5",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "player-profile"
+  },
+  {
+    "en": "Player Data",
+    "zh": "玩家数据",
+    "domains": [
+      "software-5",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "player-data"
+  },
+  {
+    "en": "Player Inventory",
+    "zh": "玩家库存",
+    "domains": [
+      "software-5",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "player-inventory"
+  },
+  {
+    "en": "Inventory Service",
+    "zh": "库存服务",
+    "domains": [
+      "software-5",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "inventory-service"
+  },
+  {
+    "en": "Account Service",
+    "zh": "账号服务",
+    "domains": [
+      "software-5",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "account-service"
+  },
+  {
+    "en": "Session Token",
+    "zh": "会话令牌",
+    "domains": [
+      "software-5",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "session-token"
+  },
+  {
+    "en": "Access Token",
+    "zh": "访问令牌",
+    "domains": [
+      "software-5",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "access-token"
+  },
+  {
+    "en": "Refresh Token",
+    "zh": "刷新令牌",
+    "domains": [
+      "software-5",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "refresh-token"
+  },
+  {
+    "en": "Single Sign-On",
+    "zh": "单点登录",
+    "domains": [
+      "software-5",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "SSO"
+    ],
+    "id": "single-sign-on"
+  },
+  {
+    "en": "Federated Identity",
+    "zh": "联合身份",
+    "domains": [
+      "software-5",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "federated-identity"
+  },
+  {
+    "en": "Player Entitlement",
+    "zh": "玩家权益",
+    "domains": [
+      "software-5",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "player-entitlement"
+  },
+  {
+    "en": "Entitlement Service",
+    "zh": "权益服务",
+    "domains": [
+      "software-5",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "entitlement-service"
+  },
+  {
+    "en": "Virtual Wallet",
+    "zh": "虚拟钱包",
+    "domains": [
+      "software-5",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "virtual-wallet"
+  },
+  {
+    "en": "Currency Ledger",
+    "zh": "货币台账",
+    "domains": [
+      "software-5",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "currency-ledger"
+  },
+  {
+    "en": "Transaction Log",
+    "zh": "事务日志",
+    "domains": [
+      "software-5",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "transaction-log"
+  },
+  {
+    "en": "Idempotency Key",
+    "zh": "幂等键",
+    "domains": [
+      "software-5",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "idempotency-key"
+  },
+  {
+    "en": "Player Progression",
+    "zh": "玩家进度成长",
+    "domains": [
+      "software-5",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "player-progression"
+  },
+  {
+    "en": "Save File",
+    "zh": "存档文件",
+    "domains": [
+      "software-5",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "save-file"
+  },
+  {
+    "en": "Save Data Migration",
+    "zh": "存档迁移",
+    "domains": [
+      "software-5",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "save-data-migration"
+  },
+  {
+    "en": "Save Version",
+    "zh": "存档版本",
+    "domains": [
+      "software-5",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "save-version"
+  },
+  {
+    "en": "Save Conflict",
+    "zh": "存档冲突",
+    "domains": [
+      "software-5",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "save-conflict"
+  },
+  {
+    "en": "Cloud Synchronization",
+    "zh": "云端同步",
+    "domains": [
+      "software-5",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cloud-synchronization"
+  },
+  {
+    "en": "Presence Service",
+    "zh": "在线状态服务",
+    "domains": [
+      "software-5",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "presence-service"
+  },
+  {
+    "en": "Social Graph",
+    "zh": "社交图谱",
+    "domains": [
+      "software-5",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "social-graph"
+  },
+  {
+    "en": "Guild Service",
+    "zh": "公会服务",
+    "domains": [
+      "software-5",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "guild-service"
+  },
+  {
+    "en": "Chat Service",
+    "zh": "聊天服务",
+    "domains": [
+      "software-5",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "chat-service"
+  },
+  {
+    "en": "Leaderboard Service",
+    "zh": "排行榜服务",
+    "domains": [
+      "software-5",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "leaderboard-service"
+  },
+  {
+    "en": "Global Leaderboard",
+    "zh": "全球排行榜",
+    "domains": [
+      "software-5",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "global-leaderboard"
+  },
+  {
+    "en": "Seasonal Leaderboard",
+    "zh": "赛季排行榜",
+    "domains": [
+      "software-5",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "seasonal-leaderboard"
+  },
+  {
+    "en": "Score Submission",
+    "zh": "分数提交",
+    "domains": [
+      "software-5",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "score-submission"
+  },
+  {
+    "en": "Achievement Service",
+    "zh": "成就服务",
+    "domains": [
+      "software-5",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "achievement-service"
+  },
+  {
+    "en": "Mail Service",
+    "zh": "邮件服务",
+    "domains": [
+      "software-5",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "mail-service"
+  },
+  {
+    "en": "Reward Grant",
+    "zh": "奖励发放",
+    "domains": [
+      "software-5",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "reward-grant"
+  },
+  {
+    "en": "Gift Code",
+    "zh": "礼包码",
+    "domains": [
+      "software-5",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gift-code"
+  },
+  {
+    "en": "Matchmaking Ticket",
+    "zh": "匹配票据",
+    "domains": [
+      "software-6",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "matchmaking-ticket"
+  },
+  {
+    "en": "Matchmaking Queue",
+    "zh": "匹配队列",
+    "domains": [
+      "software-6",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "matchmaking-queue"
+  },
+  {
+    "en": "Matchmaking Pool",
+    "zh": "匹配池",
+    "domains": [
+      "software-6",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "matchmaking-pool"
+  },
+  {
+    "en": "Latency-Based Matchmaking",
+    "zh": "基于延迟的匹配",
+    "domains": [
+      "software-6",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "latency-based-matchmaking"
+  },
+  {
+    "en": "Match Quality",
+    "zh": "匹配质量",
+    "domains": [
+      "software-6",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "match-quality"
+  },
+  {
+    "en": "Matchmaking Rule",
+    "zh": "匹配规则",
+    "domains": [
+      "software-6",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "matchmaking-rule"
+  },
+  {
+    "en": "Rule Relaxation",
+    "zh": "匹配条件放宽",
+    "domains": [
+      "software-6",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "rule-relaxation"
+  },
+  {
+    "en": "Party Leader",
+    "zh": "小队队长",
+    "domains": [
+      "software-6",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "party-leader"
+  },
+  {
+    "en": "Lobby Owner",
+    "zh": "大厅所有者",
+    "domains": [
+      "software-6",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "lobby-owner"
+  },
+  {
+    "en": "Lobby Code",
+    "zh": "大厅代码",
+    "domains": [
+      "software-6",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "lobby-code"
+  },
+  {
+    "en": "Lobby Browser",
+    "zh": "大厅浏览器",
+    "domains": [
+      "software-6",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "lobby-browser"
+  },
+  {
+    "en": "Private Match",
+    "zh": "私人对局",
+    "domains": [
+      "software-6",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "private-match"
+  },
+  {
+    "en": "Quick Match",
+    "zh": "快速匹配",
+    "domains": [
+      "software-6",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "quick-match"
+  },
+  {
+    "en": "Player Session",
+    "zh": "玩家会话",
+    "domains": [
+      "software-6",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "player-session"
+  },
+  {
+    "en": "Session Discovery",
+    "zh": "会话发现",
+    "domains": [
+      "software-6",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "session-discovery"
+  },
+  {
+    "en": "Session Reservation",
+    "zh": "会话席位预留",
+    "domains": [
+      "software-6",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "session-reservation"
+  },
+  {
+    "en": "Match Backfill",
+    "zh": "对局补位",
+    "domains": [
+      "software-6",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "match-backfill"
+  },
+  {
+    "en": "Reconnect Window",
+    "zh": "重连窗口",
+    "domains": [
+      "software-6",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "reconnect-window"
+  },
+  {
+    "en": "Server Allocation",
+    "zh": "服务器分配",
+    "domains": [
+      "software-6",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "server-allocation"
+  },
+  {
+    "en": "Server Browser",
+    "zh": "服务器浏览器",
+    "domains": [
+      "software-6",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "server-browser"
+  },
+  {
+    "en": "Region Selection",
+    "zh": "区域选择",
+    "domains": [
+      "software-6",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "region-selection"
+  },
+  {
+    "en": "Ping Site",
+    "zh": "延迟测量站点",
+    "domains": [
+      "software-6",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "ping-site"
+  },
+  {
+    "en": "Match Result",
+    "zh": "对局结果",
+    "domains": [
+      "software-6",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "match-result"
+  },
+  {
+    "en": "Match History",
+    "zh": "对局历史",
+    "domains": [
+      "software-6",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "match-history"
+  },
+  {
+    "en": "Replay Service",
+    "zh": "回放服务",
+    "domains": [
+      "software-6",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "replay-service"
+  },
+  {
+    "en": "Spectator Server",
+    "zh": "观战服务器",
+    "domains": [
+      "software-6",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "spectator-server"
+  },
+  {
+    "en": "Instance Server",
+    "zh": "副本服务器",
+    "domains": [
+      "software-6",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "instance-server"
+  },
+  {
+    "en": "World Server",
+    "zh": "世界服务器",
+    "domains": [
+      "software-6",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "world-server"
+  },
+  {
+    "en": "Zone Server",
+    "zh": "区域场景服",
+    "domains": [
+      "software-6",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "zone-server"
+  },
+  {
+    "en": "Login Server",
+    "zh": "登录服务器",
+    "domains": [
+      "software-6",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "login-server"
+  },
+  {
+    "en": "Gateway Server",
+    "zh": "网关服务器",
+    "domains": [
+      "software-6",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gateway-server"
+  },
+  {
+    "en": "Chat Server",
+    "zh": "聊天服务器",
+    "domains": [
+      "software-6",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "chat-server"
+  },
+  {
+    "en": "Cross-Server Matchmaking",
+    "zh": "跨服匹配",
+    "domains": [
+      "software-6",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cross-server-matchmaking"
+  },
+  {
+    "en": "Microservices Architecture",
+    "zh": "微服务架构",
+    "domains": [
+      "software-7",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "microservices-architecture"
+  },
+  {
+    "en": "Monolithic Architecture",
+    "zh": "单体架构",
+    "domains": [
+      "software-7",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "monolithic-architecture"
+  },
+  {
+    "en": "Service-Oriented Architecture",
+    "zh": "面向服务架构",
+    "domains": [
+      "software-7",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "aliases": [
+      "SOA"
+    ],
+    "id": "service-oriented-architecture"
+  },
+  {
+    "en": "Event-Driven Architecture",
+    "zh": "事件驱动架构",
+    "domains": [
+      "software-7",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "event-driven-architecture"
+  },
+  {
+    "en": "Actor Model",
+    "zh": "参与者模型",
+    "domains": [
+      "software-7",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "actor-model"
+  },
+  {
+    "en": "Request-Reply",
+    "zh": "请求应答模式",
+    "domains": [
+      "software-7",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "request-reply"
+  },
+  {
+    "en": "Command Query Responsibility Segregation",
+    "zh": "命令查询职责分离",
+    "domains": [
+      "software-7",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "aliases": [
+      "CQRS"
+    ],
+    "id": "command-query-responsibility-segregation"
+  },
+  {
+    "en": "Saga Pattern",
+    "zh": "长事务协调模式",
+    "domains": [
+      "software-7",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "saga-pattern"
+  }
+]

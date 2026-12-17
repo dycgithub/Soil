@@ -1,0 +1,1283 @@
+[
+  {
+    "en": "Array",
+    "zh": "数组",
+    "domains": [
+      "cs-3",
+      "cs-16",
+      "cs-17"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "array"
+  },
+  {
+    "en": "Dynamic Array",
+    "zh": "动态数组",
+    "domains": [
+      "cs-3",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "Resizable Array"
+    ],
+    "id": "dynamic-array"
+  },
+  {
+    "en": "Linked List",
+    "zh": "链表",
+    "domains": [
+      "cs-3",
+      "cs-16",
+      "cs-17"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "linked-list"
+  },
+  {
+    "en": "Singly Linked List",
+    "zh": "单向链表",
+    "domains": [
+      "cs-3",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "singly-linked-list"
+  },
+  {
+    "en": "Doubly Linked List",
+    "zh": "双向链表",
+    "domains": [
+      "cs-3",
+      "cs-16",
+      "cs-17"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "doubly-linked-list"
+  },
+  {
+    "en": "Circular Linked List",
+    "zh": "循环链表",
+    "domains": [
+      "cs-3",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "circular-linked-list"
+  },
+  {
+    "en": "Queue",
+    "zh": "队列",
+    "domains": [
+      "cs-3",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "queue"
+  },
+  {
+    "en": "Deque",
+    "zh": "双端队列",
+    "domains": [
+      "cs-3",
+      "cs-16",
+      "cs-17"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "Double-Ended Queue"
+    ],
+    "id": "deque"
+  },
+  {
+    "en": "Priority Queue",
+    "zh": "优先队列",
+    "domains": [
+      "cs-3",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "priority-queue"
+  },
+  {
+    "en": "Binary Heap",
+    "zh": "二叉堆",
+    "domains": [
+      "cs-3",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "binary-heap"
+  },
+  {
+    "en": "Min-Heap",
+    "zh": "最小堆",
+    "domains": [
+      "cs-3",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "min-heap"
+  },
+  {
+    "en": "Max-Heap",
+    "zh": "最大堆",
+    "domains": [
+      "cs-3",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "max-heap"
+  },
+  {
+    "en": "Binary Search Tree",
+    "zh": "二叉搜索树",
+    "domains": [
+      "cs-3",
+      "cs-16",
+      "cs-18"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "BST"
+    ],
+    "id": "binary-search-tree"
+  },
+  {
+    "en": "AVL Tree",
+    "zh": "AVL 树",
+    "domains": [
+      "cs-3",
+      "cs-16",
+      "cs-18"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "avl-tree"
+  },
+  {
+    "en": "Red-Black Tree",
+    "zh": "红黑树",
+    "domains": [
+      "cs-3",
+      "cs-16",
+      "cs-18"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "red-black-tree"
+  },
+  {
+    "en": "B-Tree",
+    "zh": "B 树",
+    "domains": [
+      "cs-3",
+      "cs-16",
+      "cs-18"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "b-tree"
+  },
+  {
+    "en": "B+ Tree",
+    "zh": "B+ 树",
+    "domains": [
+      "cs-3",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "b-tree-2"
+  },
+  {
+    "en": "Trie",
+    "zh": "字典树",
+    "domains": [
+      "cs-3",
+      "cs-16",
+      "cs-18"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "Prefix Tree"
+    ],
+    "id": "trie"
+  },
+  {
+    "en": "Radix Tree",
+    "zh": "基数树",
+    "domains": [
+      "cs-3",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "Patricia Trie"
+    ],
+    "id": "radix-tree"
+  },
+  {
+    "en": "Hash Table",
+    "zh": "哈希表",
+    "domains": [
+      "cs-3",
+      "cs-16",
+      "cs-19"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "Hash Map"
+    ],
+    "id": "hash-table"
+  },
+  {
+    "en": "Hash Set",
+    "zh": "哈希集合",
+    "domains": [
+      "cs-3",
+      "cs-16",
+      "cs-19"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "hash-set"
+  },
+  {
+    "en": "Sparse Set",
+    "zh": "稀疏集合",
+    "domains": [
+      "cs-3",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "sparse-set"
+  },
+  {
+    "en": "Disjoint-Set Union",
+    "zh": "并查集",
+    "domains": [
+      "cs-3",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "Union-Find",
+      "DSU"
+    ],
+    "id": "disjoint-set-union"
+  },
+  {
+    "en": "Segment Tree",
+    "zh": "线段树",
+    "domains": [
+      "cs-3",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "segment-tree"
+  },
+  {
+    "en": "Fenwick Tree",
+    "zh": "树状数组",
+    "domains": [
+      "cs-3",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "Binary Indexed Tree",
+      "BIT"
+    ],
+    "id": "fenwick-tree"
+  },
+  {
+    "en": "Interval Tree",
+    "zh": "区间树",
+    "domains": [
+      "cs-3",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "interval-tree"
+  },
+  {
+    "en": "Spatial Tree",
+    "zh": "空间树",
+    "domains": [
+      "cs-3",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "spatial-tree"
+  },
+  {
+    "en": "k-d Tree",
+    "zh": "k-d 树",
+    "domains": [
+      "cs-3",
+      "cs-16",
+      "cs-29"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "K-D Tree"
+    ],
+    "id": "k-d-tree"
+  },
+  {
+    "en": "Quadtree",
+    "zh": "四叉树",
+    "domains": [
+      "cs-3",
+      "cs-16",
+      "cs-29",
+      "graphics-46"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "quadtree"
+  },
+  {
+    "en": "Octree",
+    "zh": "八叉树",
+    "domains": [
+      "cs-3",
+      "cs-16",
+      "cs-29",
+      "graphics-46",
+      "graphics-47"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "octree"
+  },
+  {
+    "en": "Graph",
+    "zh": "图",
+    "domains": [
+      "cs-3",
+      "cs-6",
+      "cs-22",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "graph"
+  },
+  {
+    "en": "Adjacency List",
+    "zh": "邻接表",
+    "domains": [
+      "cs-3",
+      "cs-16",
+      "cs-18"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "adjacency-list"
+  },
+  {
+    "en": "Sparse Matrix",
+    "zh": "稀疏矩阵",
+    "domains": [
+      "cs-3",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "sparse-matrix"
+  },
+  {
+    "en": "Bloom Filter",
+    "zh": "布隆过滤器",
+    "domains": [
+      "cs-3",
+      "cs-16",
+      "cs-19"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "bloom-filter"
+  },
+  {
+    "en": "LRU Cache",
+    "zh": "LRU 缓存",
+    "domains": [
+      "cs-3",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "Least Recently Used Cache"
+    ],
+    "id": "lru-cache"
+  },
+  {
+    "en": "Rope",
+    "zh": "绳索数据结构",
+    "domains": [
+      "cs-3",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "rope"
+  },
+  {
+    "en": "Skip List",
+    "zh": "跳表",
+    "domains": [
+      "cs-3",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "skip-list"
+  },
+  {
+    "en": "Suffix Array",
+    "zh": "后缀数组",
+    "domains": [
+      "cs-3",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "suffix-array"
+  },
+  {
+    "en": "Suffix Tree",
+    "zh": "后缀树",
+    "domains": [
+      "cs-3",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "suffix-tree"
+  },
+  {
+    "en": "Rolling Hash",
+    "zh": "滚动哈希",
+    "domains": [
+      "cs-7",
+      "cs-23",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "rolling-hash"
+  },
+  {
+    "en": "Comparison Sort",
+    "zh": "比较排序",
+    "domains": [
+      "cs-5",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "comparison-sort"
+  },
+  {
+    "en": "Bubble Sort",
+    "zh": "冒泡排序",
+    "domains": [
+      "cs-5",
+      "cs-16",
+      "cs-20"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "bubble-sort"
+  },
+  {
+    "en": "Selection Sort",
+    "zh": "选择排序",
+    "domains": [
+      "cs-5",
+      "cs-16",
+      "cs-20"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "selection-sort"
+  },
+  {
+    "en": "Insertion Sort",
+    "zh": "插入排序",
+    "domains": [
+      "cs-5",
+      "cs-16",
+      "cs-20"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "insertion-sort"
+  },
+  {
+    "en": "Shell Sort",
+    "zh": "希尔排序",
+    "domains": [
+      "cs-5",
+      "cs-16",
+      "cs-20"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "shell-sort"
+  },
+  {
+    "en": "Merge Sort",
+    "zh": "归并排序",
+    "domains": [
+      "cs-5",
+      "cs-16",
+      "cs-20"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "merge-sort"
+  },
+  {
+    "en": "Quicksort",
+    "zh": "快速排序",
+    "domains": [
+      "cs-5",
+      "cs-16",
+      "cs-20"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "aliases": [
+      "Quick Sort"
+    ],
+    "id": "quicksort"
+  },
+  {
+    "en": "Heapsort",
+    "zh": "堆排序",
+    "domains": [
+      "cs-5",
+      "cs-16",
+      "cs-20"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "aliases": [
+      "Heap Sort"
+    ],
+    "id": "heapsort"
+  },
+  {
+    "en": "Counting Sort",
+    "zh": "计数排序",
+    "domains": [
+      "cs-5",
+      "cs-16",
+      "cs-20"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "counting-sort"
+  },
+  {
+    "en": "Radix Sort",
+    "zh": "基数排序",
+    "domains": [
+      "cs-5",
+      "cs-16",
+      "cs-20"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "radix-sort"
+  },
+  {
+    "en": "Bucket Sort",
+    "zh": "桶排序",
+    "domains": [
+      "cs-5",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "bucket-sort"
+  },
+  {
+    "en": "Pigeonhole Sort",
+    "zh": "鸽巢排序",
+    "domains": [
+      "cs-5",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "pigeonhole-sort"
+  },
+  {
+    "en": "Flashsort",
+    "zh": "闪电排序",
+    "domains": [
+      "cs-5",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "flashsort"
+  },
+  {
+    "en": "Timsort",
+    "zh": "Timsort 排序",
+    "domains": [
+      "cs-5",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "timsort"
+  },
+  {
+    "en": "Introsort",
+    "zh": "内省排序",
+    "domains": [
+      "cs-5",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "introsort"
+  },
+  {
+    "en": "Smoothsort",
+    "zh": "平滑排序",
+    "domains": [
+      "cs-5",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "smoothsort"
+  },
+  {
+    "en": "Stooge Sort",
+    "zh": "Stooge 排序",
+    "domains": [
+      "cs-5",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "stooge-sort"
+  },
+  {
+    "en": "Bitonic Sort",
+    "zh": "双调排序",
+    "domains": [
+      "cs-5",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "bitonic-sort"
+  },
+  {
+    "en": "Sorting Network",
+    "zh": "排序网络",
+    "domains": [
+      "cs-5",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "sorting-network"
+  },
+  {
+    "en": "Stable Sort",
+    "zh": "稳定排序",
+    "domains": [
+      "cs-5",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "stable-sort"
+  },
+  {
+    "en": "In-Place Algorithm",
+    "zh": "原地算法",
+    "domains": [
+      "cs-5",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "in-place-algorithm"
+  },
+  {
+    "en": "Binary Search",
+    "zh": "二分查找",
+    "domains": [
+      "cs-5",
+      "cs-16",
+      "cs-21"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "binary-search"
+  },
+  {
+    "en": "Linear Search",
+    "zh": "线性查找",
+    "domains": [
+      "cs-5",
+      "cs-16",
+      "cs-21"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "linear-search"
+  },
+  {
+    "en": "Interpolation Search",
+    "zh": "插值查找",
+    "domains": [
+      "cs-5",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "interpolation-search"
+  },
+  {
+    "en": "Exponential Search",
+    "zh": "指数查找",
+    "domains": [
+      "cs-5",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "exponential-search"
+  },
+  {
+    "en": "Ternary Search",
+    "zh": "三分查找",
+    "domains": [
+      "cs-5",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "ternary-search"
+  },
+  {
+    "en": "Jump Search",
+    "zh": "跳跃查找",
+    "domains": [
+      "cs-5",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "jump-search"
+  },
+  {
+    "en": "Fibonacci Search",
+    "zh": "斐波那契查找",
+    "domains": [
+      "cs-5",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "fibonacci-search"
+  },
+  {
+    "en": "Hash-Based Search",
+    "zh": "哈希查找",
+    "domains": [
+      "cs-5",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "hash-based-search"
+  },
+  {
+    "en": "Nearest Neighbor Search",
+    "zh": "最近邻搜索",
+    "domains": [
+      "cs-5",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "nearest-neighbor-search"
+  },
+  {
+    "en": "Borůvka's Algorithm",
+    "zh": "Borůvka 算法",
+    "domains": [
+      "cs-6",
+      "cs-22",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "boruvka-s-algorithm"
+  },
+  {
+    "en": "Tarjan's Strongly Connected Components Algorithm",
+    "zh": "Tarjan 强连通分量算法",
+    "domains": [
+      "cs-6",
+      "cs-22",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "tarjan-s-strongly-connected-components-algorithm"
+  },
+  {
+    "en": "Kosaraju's Algorithm",
+    "zh": "Kosaraju 算法",
+    "domains": [
+      "cs-6",
+      "cs-22",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "kosaraju-s-algorithm"
+  },
+  {
+    "en": "Gabow's Algorithm",
+    "zh": "Gabow 算法",
+    "domains": [
+      "cs-6",
+      "cs-22",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "gabow-s-algorithm"
+  },
+  {
+    "en": "Bridge-Finding Algorithm",
+    "zh": "桥查找算法",
+    "domains": [
+      "cs-6",
+      "cs-22",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "bridge-finding-algorithm"
+  },
+  {
+    "en": "Johnson's Algorithm",
+    "zh": "Johnson 算法",
+    "domains": [
+      "cs-6",
+      "cs-22",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "johnson-s-algorithm"
+  },
+  {
+    "en": "Edmonds–Karp Algorithm",
+    "zh": "Edmonds–Karp 算法",
+    "domains": [
+      "cs-6",
+      "cs-22",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "edmondskarp-algorithm"
+  },
+  {
+    "en": "Dinic's Algorithm",
+    "zh": "Dinic 算法",
+    "domains": [
+      "cs-6",
+      "cs-22",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "dinic-s-algorithm"
+  },
+  {
+    "en": "Push–Relabel Algorithm",
+    "zh": "推送–重标记算法",
+    "domains": [
+      "cs-6",
+      "cs-22",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "pushrelabel-algorithm"
+  },
+  {
+    "en": "Hopcroft–Karp Algorithm",
+    "zh": "Hopcroft–Karp 算法",
+    "domains": [
+      "cs-6",
+      "cs-22",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "hopcroftkarp-algorithm"
+  }
+]

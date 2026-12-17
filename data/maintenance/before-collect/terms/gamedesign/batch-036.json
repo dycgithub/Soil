@@ -1,0 +1,965 @@
+[
+  {
+    "en": "Portcullis",
+    "zh": "升降栅门",
+    "domains": [
+      "gamedesign-118"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "portcullis"
+  },
+  {
+    "en": "Revolving Door",
+    "zh": "旋转门",
+    "domains": [
+      "gamedesign-118"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "revolving-door"
+  },
+  {
+    "en": "Sliding Door",
+    "zh": "滑动门",
+    "domains": [
+      "gamedesign-118"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "sliding-door"
+  },
+  {
+    "en": "One-Way Door",
+    "zh": "单向门",
+    "domains": [
+      "gamedesign-118"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "one-way-door"
+  },
+  {
+    "en": "False Wall",
+    "zh": "假墙",
+    "domains": [
+      "gamedesign-118"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "false-wall"
+  },
+  {
+    "en": "Secret Door",
+    "zh": "暗门",
+    "domains": [
+      "gamedesign-118",
+      "gamedesign-109"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "secret-door"
+  },
+  {
+    "en": "Breakable Floor",
+    "zh": "可碎地板",
+    "domains": [
+      "gamedesign-118",
+      "gamedesign-96"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "breakable-floor"
+  },
+  {
+    "en": "Springboard",
+    "zh": "弹板",
+    "domains": [
+      "gamedesign-118"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "springboard"
+  },
+  {
+    "en": "Seesaw",
+    "zh": "跷跷板",
+    "domains": [
+      "gamedesign-118"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "seesaw"
+  },
+  {
+    "en": "Swinging Platform",
+    "zh": "摆动平台",
+    "domains": [
+      "gamedesign-118",
+      "gamedesign-96"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "swinging-platform"
+  },
+  {
+    "en": "Floating Platform",
+    "zh": "悬浮平台",
+    "domains": [
+      "gamedesign-118"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "floating-platform"
+  },
+  {
+    "en": "Disappearing Platform",
+    "zh": "消失平台",
+    "domains": [
+      "gamedesign-118"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "disappearing-platform"
+  },
+  {
+    "en": "Tilting Platform",
+    "zh": "倾斜平台",
+    "domains": [
+      "gamedesign-118"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "tilting-platform"
+  },
+  {
+    "en": "One-Way Platform",
+    "zh": "单向平台",
+    "domains": [
+      "gamedesign-118"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "one-way-platform"
+  },
+  {
+    "en": "Falling Platform",
+    "zh": "下坠平台",
+    "domains": [
+      "gamedesign-118"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "falling-platform"
+  },
+  {
+    "en": "Water Level Control",
+    "zh": "水位控制",
+    "domains": [
+      "gamedesign-118"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "water-level-control"
+  },
+  {
+    "en": "Gravity Switch",
+    "zh": "重力切换",
+    "domains": [
+      "gamedesign-118"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "gravity-switch"
+  },
+  {
+    "en": "Color Switch",
+    "zh": "颜色切换开关",
+    "domains": [
+      "gamedesign-118"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "color-switch"
+  },
+  {
+    "en": "Mirror Rotation",
+    "zh": "镜面旋转",
+    "domains": [
+      "gamedesign-118"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "mirror-rotation"
+  },
+  {
+    "en": "Beam Splitter",
+    "zh": "分光器",
+    "domains": [
+      "gamedesign-118"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "beam-splitter"
+  },
+  {
+    "en": "Prism",
+    "zh": "棱镜",
+    "domains": [
+      "gamedesign-118"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "prism"
+  },
+  {
+    "en": "Pushable Crate",
+    "zh": "可推动木箱",
+    "domains": [
+      "gamedesign-118"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "pushable-crate"
+  },
+  {
+    "en": "Movable Statue",
+    "zh": "可移动雕像",
+    "domains": [
+      "gamedesign-118"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "movable-statue"
+  },
+  {
+    "en": "Rotating Room",
+    "zh": "旋转房间",
+    "domains": [
+      "gamedesign-118"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "rotating-room"
+  },
+  {
+    "en": "Time Lock",
+    "zh": "定时锁",
+    "domains": [
+      "gamedesign-118"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "time-lock"
+  },
+  {
+    "en": "Combination Dial",
+    "zh": "密码刻度盘",
+    "domains": [
+      "gamedesign-118"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "combination-dial"
+  },
+  {
+    "en": "Collapsing Bridge",
+    "zh": "坍塌桥梁",
+    "domains": [
+      "gamedesign-118"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "collapsing-bridge"
+  },
+  {
+    "en": "Wind Tunnel",
+    "zh": "风道",
+    "domains": [
+      "gamedesign-118"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "wind-tunnel"
+  },
+  {
+    "en": "Ice Floor",
+    "zh": "冰面地板",
+    "domains": [
+      "gamedesign-118"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "ice-floor"
+  },
+  {
+    "en": "Quicksand",
+    "zh": "流沙",
+    "domains": [
+      "gamedesign-118"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "quicksand"
+  },
+  {
+    "en": "Bounce Surface",
+    "zh": "反弹表面",
+    "domains": [
+      "gamedesign-118"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "bounce-surface"
+  },
+  {
+    "en": "Quest Board",
+    "zh": "任务公告板",
+    "domains": [
+      "gamedesign-119"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "quest-board"
+  },
+  {
+    "en": "Quest Dialogue",
+    "zh": "任务对话",
+    "domains": [
+      "gamedesign-119"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "quest-dialogue"
+  },
+  {
+    "en": "Quest Acceptance",
+    "zh": "接受任务",
+    "domains": [
+      "gamedesign-119"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "quest-acceptance"
+  },
+  {
+    "en": "Quest Completion",
+    "zh": "任务完成",
+    "domains": [
+      "gamedesign-119"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "quest-completion"
+  },
+  {
+    "en": "Quest Failure",
+    "zh": "任务失败",
+    "domains": [
+      "gamedesign-119"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "quest-failure"
+  },
+  {
+    "en": "Quest Reset",
+    "zh": "任务重置",
+    "domains": [
+      "gamedesign-119"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "quest-reset"
+  },
+  {
+    "en": "Quest Scaling",
+    "zh": "任务缩放",
+    "domains": [
+      "gamedesign-119"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "quest-scaling"
+  },
+  {
+    "en": "Time-Limited Quest",
+    "zh": "限时任务",
+    "domains": [
+      "gamedesign-119"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "time-limited-quest"
+  },
+  {
+    "en": "World Quest",
+    "zh": "世界任务",
+    "domains": [
+      "gamedesign-119"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "world-quest"
+  },
+  {
+    "en": "Faction Quest",
+    "zh": "阵营任务",
+    "domains": [
+      "gamedesign-119"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "faction-quest"
+  },
+  {
+    "en": "Class Quest",
+    "zh": "职业任务",
+    "domains": [
+      "gamedesign-119"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "class-quest"
+  },
+  {
+    "en": "Story Quest",
+    "zh": "剧情任务",
+    "domains": [
+      "gamedesign-119"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "story-quest"
+  },
+  {
+    "en": "Personal Quest",
+    "zh": "个人任务",
+    "domains": [
+      "gamedesign-119"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "personal-quest"
+  },
+  {
+    "en": "Loyalty Mission",
+    "zh": "忠诚任务",
+    "domains": [
+      "gamedesign-119"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "loyalty-mission"
+  },
+  {
+    "en": "Tutorial Quest",
+    "zh": "教学任务",
+    "domains": [
+      "gamedesign-119"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "tutorial-quest"
+  },
+  {
+    "en": "Crafting Quest",
+    "zh": "制作任务",
+    "domains": [
+      "gamedesign-119"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "crafting-quest"
+  },
+  {
+    "en": "Exploration Quest",
+    "zh": "探索任务",
+    "domains": [
+      "gamedesign-119"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "exploration-quest"
+  },
+  {
+    "en": "Investigation Mission",
+    "zh": "调查任务",
+    "domains": [
+      "gamedesign-119"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "investigation-mission"
+  },
+  {
+    "en": "Infiltration Mission",
+    "zh": "潜入任务",
+    "domains": [
+      "gamedesign-119"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "infiltration-mission"
+  },
+  {
+    "en": "Defense Mission",
+    "zh": "防守任务",
+    "domains": [
+      "gamedesign-119"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "defense-mission"
+  },
+  {
+    "en": "Retrieval Mission",
+    "zh": "物品取回任务",
+    "domains": [
+      "gamedesign-119"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "retrieval-mission"
+  },
+  {
+    "en": "Search and Rescue",
+    "zh": "搜救任务",
+    "domains": [
+      "gamedesign-119"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "search-and-rescue"
+  },
+  {
+    "en": "Extraction Mission",
+    "zh": "撤离任务",
+    "domains": [
+      "gamedesign-119"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "extraction-mission"
+  },
+  {
+    "en": "Sabotage Mission",
+    "zh": "破坏任务",
+    "domains": [
+      "gamedesign-119"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "sabotage-mission"
+  },
+  {
+    "en": "Surveillance Mission",
+    "zh": "监视任务",
+    "domains": [
+      "gamedesign-119"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "surveillance-mission"
+  },
+  {
+    "en": "Tailing Mission",
+    "zh": "跟踪任务",
+    "domains": [
+      "gamedesign-119"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "tailing-mission"
+  },
+  {
+    "en": "Patrol Mission",
+    "zh": "巡逻任务",
+    "domains": [
+      "gamedesign-119"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "patrol-mission"
+  },
+  {
+    "en": "Intercept Mission",
+    "zh": "拦截任务",
+    "domains": [
+      "gamedesign-119"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "intercept-mission"
+  },
+  {
+    "en": "Courier Mission",
+    "zh": "信使任务",
+    "domains": [
+      "gamedesign-119"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "courier-mission"
+  },
+  {
+    "en": "Photo Challenge",
+    "zh": "拍照挑战",
+    "domains": [
+      "gamedesign-119"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "photo-challenge"
+  },
+  {
+    "en": "Collection Challenge",
+    "zh": "收集挑战",
+    "domains": [
+      "gamedesign-119"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "collection-challenge"
+  },
+  {
+    "en": "Delivery Route",
+    "zh": "送货路线",
+    "domains": [
+      "gamedesign-119"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "delivery-route"
+  },
+  {
+    "en": "Race against the Clock",
+    "zh": "与时间赛跑",
+    "domains": [
+      "gamedesign-119"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "race-against-the-clock"
+  },
+  {
+    "en": "Primary Objective",
+    "zh": "主要目标",
+    "domains": [
+      "gamedesign-120"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "primary-objective"
+  },
+  {
+    "en": "Secondary Objective",
+    "zh": "次要目标",
+    "domains": [
+      "gamedesign-120"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "secondary-objective"
+  },
+  {
+    "en": "Mission Briefing",
+    "zh": "任务简报",
+    "domains": [
+      "gamedesign-120"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "mission-briefing"
+  },
+  {
+    "en": "Mission Select",
+    "zh": "任务选择",
+    "domains": [
+      "gamedesign-120"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "mission-select"
+  },
+  {
+    "en": "Mission Area",
+    "zh": "任务区域",
+    "domains": [
+      "gamedesign-120"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "mission-area"
+  },
+  {
+    "en": "Search Area",
+    "zh": "搜索区域",
+    "domains": [
+      "gamedesign-120"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "search-area"
+  },
+  {
+    "en": "Extraction Point",
+    "zh": "撤离点",
+    "domains": [
+      "gamedesign-120"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "extraction-point"
+  },
+  {
+    "en": "Rendezvous Point",
+    "zh": "会合点",
+    "domains": [
+      "gamedesign-120"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "rendezvous-point"
+  },
+  {
+    "en": "Destination",
+    "zh": "目的地",
+    "domains": [
+      "gamedesign-120"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "destination"
+  },
+  {
+    "en": "Task List",
+    "zh": "任务清单",
+    "domains": [
+      "gamedesign-120"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "task-list"
+  },
+  {
+    "en": "Subtask",
+    "zh": "子任务",
+    "domains": [
+      "gamedesign-120"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "subtask"
+  },
+  {
+    "en": "Quest Dependency",
+    "zh": "任务依赖关系",
+    "domains": [
+      "gamedesign-120"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "quest-dependency"
+  },
+  {
+    "en": "Questline",
+    "zh": "任务线",
+    "domains": [
+      "gamedesign-120"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "questline"
+  },
+  {
+    "en": "Quest Outcome",
+    "zh": "任务结局",
+    "domains": [
+      "gamedesign-120"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "quest-outcome"
+  },
+  {
+    "en": "Quest Progress",
+    "zh": "任务进度",
+    "domains": [
+      "gamedesign-120"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "quest-progress"
+  },
+  {
+    "en": "Completion Criteria",
+    "zh": "完成判据",
+    "domains": [
+      "gamedesign-120"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "completion-criteria"
+  }
+]

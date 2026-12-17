@@ -1,0 +1,1122 @@
+[
+  {
+    "en": "PyObject",
+    "zh": "PyObject对象",
+    "domains": [
+      "software-23"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pyobject"
+  },
+  {
+    "en": "Reference Borrowing",
+    "zh": "引用借用",
+    "domains": [
+      "software-23"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "reference-borrowing"
+  },
+  {
+    "en": "Reference Stealing",
+    "zh": "引用窃取",
+    "domains": [
+      "software-23"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "reference-stealing"
+  },
+  {
+    "en": "JavaScript FFI",
+    "zh": "JavaScript外部接口",
+    "domains": [
+      "software-23"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "javascript-ffi"
+  },
+  {
+    "en": "WebAssembly Binding",
+    "zh": "WebAssembly绑定",
+    "domains": [
+      "software-23"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "webassembly-binding"
+  },
+  {
+    "en": "Native Handle",
+    "zh": "原生句柄",
+    "domains": [
+      "software-23"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "native-handle"
+  },
+  {
+    "en": "Event Loop Integration",
+    "zh": "事件循环集成",
+    "domains": [
+      "software-23"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "event-loop-integration"
+  },
+  {
+    "en": "Promise Bridge",
+    "zh": "Promise桥接",
+    "domains": [
+      "software-23"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "promise-bridge"
+  },
+  {
+    "en": "Async Callback",
+    "zh": "异步回调",
+    "domains": [
+      "software-23"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "async-callback"
+  },
+  {
+    "en": "Message Bridge",
+    "zh": "消息桥",
+    "domains": [
+      "software-23"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "message-bridge"
+  },
+  {
+    "en": "Worker Bridge",
+    "zh": "工作者桥",
+    "domains": [
+      "software-23"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "worker-bridge"
+  },
+  {
+    "en": "Serialization Boundary",
+    "zh": "序列化边界",
+    "domains": [
+      "software-23"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "serialization-boundary"
+  },
+  {
+    "en": "JSON Binding",
+    "zh": "JSON绑定",
+    "domains": [
+      "software-23"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "json-binding"
+  },
+  {
+    "en": "Binary Protocol Binding",
+    "zh": "二进制协议绑定",
+    "domains": [
+      "software-23"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "binary-protocol-binding"
+  },
+  {
+    "en": "Script Reload",
+    "zh": "脚本重载",
+    "domains": [
+      "software-23"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "script-reload"
+  },
+  {
+    "en": "Module Hot Swap",
+    "zh": "模块热替换",
+    "domains": [
+      "software-23"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "module-hot-swap"
+  },
+  {
+    "en": "Requirements Engineering",
+    "zh": "需求工程",
+    "domains": [
+      "software-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "requirements-engineering"
+  },
+  {
+    "en": "Functional Requirement",
+    "zh": "功能需求",
+    "domains": [
+      "software-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "functional-requirement"
+  },
+  {
+    "en": "Nonfunctional Requirement",
+    "zh": "非功能需求",
+    "domains": [
+      "software-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "nonfunctional-requirement"
+  },
+  {
+    "en": "Use Case",
+    "zh": "用例",
+    "domains": [
+      "software-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "use-case"
+  },
+  {
+    "en": "Requirements Traceability",
+    "zh": "需求可追踪性",
+    "domains": [
+      "software-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "requirements-traceability"
+  },
+  {
+    "en": "Code Smell",
+    "zh": "代码异味",
+    "domains": [
+      "software-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "code-smell"
+  },
+  {
+    "en": "Behavior Preservation",
+    "zh": "行为保持",
+    "domains": [
+      "software-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "behavior-preservation"
+  },
+  {
+    "en": "Long Method",
+    "zh": "过长方法",
+    "domains": [
+      "software-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "long-method"
+  },
+  {
+    "en": "Duplicate Code",
+    "zh": "重复代码",
+    "domains": [
+      "software-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "duplicate-code"
+  },
+  {
+    "en": "Dead Code",
+    "zh": "死代码",
+    "domains": [
+      "software-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "dead-code"
+  },
+  {
+    "en": "Speculative Generality",
+    "zh": "推测性泛化",
+    "domains": [
+      "software-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "speculative-generality"
+  },
+  {
+    "en": "Cyclomatic Complexity",
+    "zh": "圈复杂度",
+    "domains": [
+      "software-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cyclomatic-complexity"
+  },
+  {
+    "en": "Single Responsibility",
+    "zh": "单一职责",
+    "domains": [
+      "software-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "single-responsibility"
+  },
+  {
+    "en": "Liskov Substitution",
+    "zh": "里氏替换",
+    "domains": [
+      "software-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "liskov-substitution"
+  },
+  {
+    "en": "Interface Segregation",
+    "zh": "接口隔离",
+    "domains": [
+      "software-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "interface-segregation"
+  },
+  {
+    "en": "Dependency Inversion",
+    "zh": "依赖倒置",
+    "domains": [
+      "software-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "dependency-inversion"
+  },
+  {
+    "en": "Composition Over Inheritance",
+    "zh": "组合优于继承",
+    "domains": [
+      "software-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "composition-over-inheritance"
+  },
+  {
+    "en": "Inversion Of Control",
+    "zh": "控制反转",
+    "domains": [
+      "software-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "inversion-of-control"
+  },
+  {
+    "en": "Architecture Decision Record",
+    "zh": "架构决策记录",
+    "domains": [
+      "software-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "architecture-decision-record"
+  },
+  {
+    "en": "Release Pipeline",
+    "zh": "发布流水线",
+    "domains": [
+      "software-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "release-pipeline"
+  },
+  {
+    "en": "Artifact Repository",
+    "zh": "构件仓库",
+    "domains": [
+      "software-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "artifact-repository"
+  },
+  {
+    "en": "Git Flow",
+    "zh": "Git流",
+    "domains": [
+      "software-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "git-flow"
+  },
+  {
+    "en": "Hotfix Branch",
+    "zh": "热修复分支",
+    "domains": [
+      "software-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "hotfix-branch"
+  },
+  {
+    "en": "Cherry Pick",
+    "zh": "摘樱桃",
+    "domains": [
+      "software-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cherry-pick"
+  },
+  {
+    "en": "Rebase",
+    "zh": "变基",
+    "domains": [
+      "software-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "rebase"
+  },
+  {
+    "en": "Conditional Breakpoint",
+    "zh": "条件断点",
+    "domains": [
+      "software-31"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "conditional-breakpoint"
+  },
+  {
+    "en": "Watchpoint",
+    "zh": "观察点",
+    "domains": [
+      "software-31"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "watchpoint"
+  },
+  {
+    "en": "Data Breakpoint",
+    "zh": "数据断点",
+    "domains": [
+      "software-31"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "data-breakpoint"
+  },
+  {
+    "en": "Step Into",
+    "zh": "单步进入",
+    "domains": [
+      "software-31"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "step-into"
+  },
+  {
+    "en": "Step Out",
+    "zh": "单步跳出",
+    "domains": [
+      "software-31"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "step-out"
+  },
+  {
+    "en": "Continue Execution",
+    "zh": "继续执行",
+    "domains": [
+      "software-31"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "continue-execution"
+  },
+  {
+    "en": "Minidump",
+    "zh": "小型转储",
+    "domains": [
+      "software-31"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "minidump"
+  },
+  {
+    "en": "Postmortem Debugging",
+    "zh": "事后调试",
+    "domains": [
+      "software-31"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "postmortem-debugging"
+  },
+  {
+    "en": "Live Debugging",
+    "zh": "在线调试",
+    "domains": [
+      "software-31"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "live-debugging"
+  },
+  {
+    "en": "Remote Debugging",
+    "zh": "远程调试",
+    "domains": [
+      "software-31"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "remote-debugging"
+  },
+  {
+    "en": "Symbol Server",
+    "zh": "符号服务器",
+    "domains": [
+      "software-31"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "symbol-server"
+  },
+  {
+    "en": "Debug Symbols",
+    "zh": "调试符号",
+    "domains": [
+      "software-31"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "debug-symbols"
+  },
+  {
+    "en": "Source Level Debugging",
+    "zh": "源码级调试",
+    "domains": [
+      "software-31"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "source-level-debugging"
+  },
+  {
+    "en": "Performance Profiling",
+    "zh": "性能剖析",
+    "domains": [
+      "software-32"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "performance-profiling"
+  },
+  {
+    "en": "CPU Profiler",
+    "zh": "CPU剖析器",
+    "domains": [
+      "software-32"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cpu-profiler"
+  },
+  {
+    "en": "Sampling Profiler",
+    "zh": "采样剖析器",
+    "domains": [
+      "software-32"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "sampling-profiler"
+  },
+  {
+    "en": "Instrumentation Profiler",
+    "zh": "插桩剖析器",
+    "domains": [
+      "software-32"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "instrumentation-profiler"
+  },
+  {
+    "en": "Flame Graph",
+    "zh": "火焰图",
+    "domains": [
+      "software-32"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "flame-graph"
+  },
+  {
+    "en": "Hot Path",
+    "zh": "热路径",
+    "domains": [
+      "software-32"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "hot-path"
+  },
+  {
+    "en": "Throughput Benchmark",
+    "zh": "吞吐基准",
+    "domains": [
+      "software-32"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "throughput-benchmark"
+  },
+  {
+    "en": "Latency Benchmark",
+    "zh": "延迟基准",
+    "domains": [
+      "software-32"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "latency-benchmark"
+  },
+  {
+    "en": "Microbenchmark",
+    "zh": "微基准",
+    "domains": [
+      "software-32"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "microbenchmark"
+  },
+  {
+    "en": "Soak Test",
+    "zh": "浸泡测试",
+    "domains": [
+      "software-32"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "soak-test"
+  },
+  {
+    "en": "Regression Benchmark",
+    "zh": "回归基准",
+    "domains": [
+      "software-32"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "regression-benchmark"
+  },
+  {
+    "en": "Performance Counter",
+    "zh": "性能计数器",
+    "domains": [
+      "software-32"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "performance-counter"
+  },
+  {
+    "en": "Hardware Counter",
+    "zh": "硬件计数器",
+    "domains": [
+      "software-32"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "hardware-counter"
+  },
+  {
+    "en": "Cache Miss Rate",
+    "zh": "缓存失效率",
+    "domains": [
+      "software-32"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cache-miss-rate"
+  },
+  {
+    "en": "Branch Miss Rate",
+    "zh": "分支失效率",
+    "domains": [
+      "software-32"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "branch-miss-rate"
+  },
+  {
+    "en": "Type Equivalence",
+    "zh": "类型等价",
+    "domains": [
+      "software-24"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "type-equivalence"
+  },
+  {
+    "en": "Definitional Equality",
+    "zh": "定义等价",
+    "domains": [
+      "software-24"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "definitional-equality"
+  },
+  {
+    "en": "Type Normalization",
+    "zh": "类型规范化",
+    "domains": [
+      "software-24"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "type-normalization"
+  },
+  {
+    "en": "Type Unification",
+    "zh": "类型合一",
+    "domains": [
+      "software-24"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "type-unification"
+  },
+  {
+    "en": "Occurs Check",
+    "zh": "出现检查",
+    "domains": [
+      "software-24"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "occurs-check"
+  },
+  {
+    "en": "Bidirectional Inference",
+    "zh": "双向推断",
+    "domains": [
+      "software-24"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "bidirectional-inference"
+  },
+  {
+    "en": "Constraint Solving",
+    "zh": "约束求解",
+    "domains": [
+      "software-24"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "constraint-solving"
+  },
+  {
+    "en": "Principal Type",
+    "zh": "主类型",
+    "domains": [
+      "software-24"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "principal-type"
+  },
+  {
+    "en": "Type Scheme",
+    "zh": "类型方案",
+    "domains": [
+      "software-24"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "type-scheme"
+  },
+  {
+    "en": "Let Polymorphism",
+    "zh": "Let多态",
+    "domains": [
+      "software-24"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "let-polymorphism"
+  },
+  {
+    "en": "Data Oriented Programming",
+    "zh": "面向数据编程",
+    "domains": [
+      "software-25"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "data-oriented-programming"
+  }
+]

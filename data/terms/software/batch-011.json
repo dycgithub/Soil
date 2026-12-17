@@ -1,0 +1,1122 @@
+[
+  {
+    "en": "Annotated Type",
+    "zh": "注解类型",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "annotated-type"
+  },
+  {
+    "en": "NoReturn Type",
+    "zh": "无返回类型",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "noreturn-type"
+  },
+  {
+    "en": "Async Generator",
+    "zh": "异步生成器",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "async-generator"
+  },
+  {
+    "en": "Async Iterator",
+    "zh": "异步迭代器",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "async-iterator"
+  },
+  {
+    "en": "Event Loop",
+    "zh": "事件循环",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "event-loop"
+  },
+  {
+    "en": "Task Group",
+    "zh": "任务组",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "task-group"
+  },
+  {
+    "en": "Asyncio Task",
+    "zh": "asyncio任务",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "asyncio-task"
+  },
+  {
+    "en": "Future Object",
+    "zh": "Future对象",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "future-object"
+  },
+  {
+    "en": "Process Pool",
+    "zh": "进程池",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "process-pool"
+  },
+  {
+    "en": "Global Interpreter Lock",
+    "zh": "全局解释器锁",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "global-interpreter-lock"
+  },
+  {
+    "en": "Descriptor Protocol",
+    "zh": "描述符协议",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "descriptor-protocol"
+  },
+  {
+    "en": "Method Resolution Order",
+    "zh": "方法解析顺序",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "method-resolution-order"
+  },
+  {
+    "en": "Mixin Class",
+    "zh": "混入类",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "mixin-class"
+  },
+  {
+    "en": "Abstract Base Class",
+    "zh": "抽象基类",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "abstract-base-class"
+  },
+  {
+    "en": "Metaclass",
+    "zh": "元类",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "metaclass"
+  },
+  {
+    "en": "Monkey Patching",
+    "zh": "猴子补丁",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "monkey-patching"
+  },
+  {
+    "en": "Duck Typing",
+    "zh": "鸭子类型",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "duck-typing"
+  },
+  {
+    "en": "Structural Subtyping",
+    "zh": "结构化子类型",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "structural-subtyping"
+  },
+  {
+    "en": "EAFP Programming",
+    "zh": "EAFP编程",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "eafp-programming"
+  },
+  {
+    "en": "LBYL Programming",
+    "zh": "LBYL编程",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "lbyl-programming"
+  },
+  {
+    "en": "Walrus Operator",
+    "zh": "海象运算符",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "walrus-operator"
+  },
+  {
+    "en": "Unpacking Operator",
+    "zh": "解包运算符",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "unpacking-operator"
+  },
+  {
+    "en": "Starred Expression",
+    "zh": "星号表达式",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "starred-expression"
+  },
+  {
+    "en": "Slicing",
+    "zh": "切片",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "slicing"
+  },
+  {
+    "en": "Extended Slicing",
+    "zh": "扩展切片",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "extended-slicing"
+  },
+  {
+    "en": "F String",
+    "zh": "f字符串",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "f-string"
+  },
+  {
+    "en": "Raw String",
+    "zh": "原始字符串",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "raw-string"
+  },
+  {
+    "en": "Bytes Object",
+    "zh": "字节对象",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "bytes-object"
+  },
+  {
+    "en": "Bytearray Object",
+    "zh": "字节数组对象",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "bytearray-object"
+  },
+  {
+    "en": "Memoryview Object",
+    "zh": "内存视图对象",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "memoryview-object"
+  },
+  {
+    "en": "Slice Object",
+    "zh": "切片对象",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "slice-object"
+  },
+  {
+    "en": "Ellipsis Object",
+    "zh": "省略号对象",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "ellipsis-object"
+  },
+  {
+    "en": "Sentinel Object",
+    "zh": "哨兵对象",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "sentinel-object"
+  },
+  {
+    "en": "Namespace Package",
+    "zh": "命名空间包",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "namespace-package"
+  },
+  {
+    "en": "Import Hook",
+    "zh": "导入钩子",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "import-hook"
+  },
+  {
+    "en": "Module Spec",
+    "zh": "模块规格",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "module-spec"
+  },
+  {
+    "en": "Package Metadata",
+    "zh": "包元数据",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "package-metadata"
+  },
+  {
+    "en": "Virtual Environment",
+    "zh": "虚拟环境",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "virtual-environment"
+  },
+  {
+    "en": "Wheel Package",
+    "zh": "Wheel包",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "wheel-package"
+  },
+  {
+    "en": "Source Distribution",
+    "zh": "源码分发包",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "source-distribution"
+  },
+  {
+    "en": "Editable Install",
+    "zh": "可编辑安装",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "editable-install"
+  },
+  {
+    "en": "Dependency Resolver",
+    "zh": "依赖解析器",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "dependency-resolver"
+  },
+  {
+    "en": "Requirements File",
+    "zh": "依赖文件",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "requirements-file"
+  },
+  {
+    "en": "Pyproject Configuration",
+    "zh": "pyproject配置",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pyproject-configuration"
+  },
+  {
+    "en": "Pip Constraint",
+    "zh": "pip约束文件",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pip-constraint"
+  },
+  {
+    "en": "Stub File",
+    "zh": "存根文件",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "stub-file"
+  },
+  {
+    "en": "Type Checker",
+    "zh": "类型检查器",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "type-checker"
+  },
+  {
+    "en": "Static Type Checking",
+    "zh": "静态类型检查",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "static-type-checking"
+  },
+  {
+    "en": "Mypy Plugin",
+    "zh": "mypy插件",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "mypy-plugin"
+  },
+  {
+    "en": "Pytest Fixture",
+    "zh": "pytest夹具",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pytest-fixture"
+  },
+  {
+    "en": "Parametrized Test",
+    "zh": "参数化测试",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "parametrized-test"
+  },
+  {
+    "en": "Monkeypatch Fixture",
+    "zh": "monkeypatch夹具",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "monkeypatch-fixture"
+  },
+  {
+    "en": "Doctest",
+    "zh": "文档测试",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "doctest"
+  },
+  {
+    "en": "Traceback Stack",
+    "zh": "回溯栈",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "traceback-stack"
+  },
+  {
+    "en": "Exception Chaining",
+    "zh": "异常链",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "exception-chaining"
+  },
+  {
+    "en": "Exception Group",
+    "zh": "异常组",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "exception-group"
+  },
+  {
+    "en": "Structural Pattern Matching",
+    "zh": "结构化模式匹配",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "structural-pattern-matching"
+  },
+  {
+    "en": "Match Guard",
+    "zh": "匹配守卫",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "match-guard"
+  },
+  {
+    "en": "Pattern Capture",
+    "zh": "模式捕获",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pattern-capture"
+  },
+  {
+    "en": "Keyword Pattern",
+    "zh": "关键字模式",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "keyword-pattern"
+  },
+  {
+    "en": "Futures API",
+    "zh": "Futures接口",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "futures-api"
+  },
+  {
+    "en": "Queue Module",
+    "zh": "队列模块",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "queue-module"
+  },
+  {
+    "en": "Multiprocessing Pool",
+    "zh": "多进程池",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "multiprocessing-pool"
+  },
+  {
+    "en": "Pickle Protocol",
+    "zh": "pickle协议",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pickle-protocol"
+  },
+  {
+    "en": "Serialization Hook",
+    "zh": "序列化钩子",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "serialization-hook"
+  },
+  {
+    "en": "Importlib Loader",
+    "zh": "importlib加载器",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "importlib-loader"
+  },
+  {
+    "en": "AST Module",
+    "zh": "抽象语法树模块",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "ast-module"
+  },
+  {
+    "en": "Disassembler",
+    "zh": "反汇编器",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "disassembler"
+  },
+  {
+    "en": "CProfile",
+    "zh": "cProfile分析器",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cprofile"
+  },
+  {
+    "en": "Tracemalloc Memory Profiler",
+    "zh": "tracemalloc内存分析器",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "tracemalloc-memory-profiler"
+  },
+  {
+    "en": "Weak Typing",
+    "zh": "弱类型",
+    "domains": [
+      "software-24"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "weak-typing"
+  },
+  {
+    "en": "Gradual Typing",
+    "zh": "渐进式类型",
+    "domains": [
+      "software-24"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gradual-typing"
+  },
+  {
+    "en": "Nominal Typing",
+    "zh": "名义类型",
+    "domains": [
+      "software-24"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "nominal-typing"
+  },
+  {
+    "en": "Structural Typing",
+    "zh": "结构类型",
+    "domains": [
+      "software-24"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "structural-typing"
+  },
+  {
+    "en": "Manifest Typing",
+    "zh": "显式类型",
+    "domains": [
+      "software-24"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "manifest-typing"
+  },
+  {
+    "en": "Bidirectional Typing",
+    "zh": "双向类型检查",
+    "domains": [
+      "software-24"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "bidirectional-typing"
+  },
+  {
+    "en": "Type Checking",
+    "zh": "类型检查",
+    "domains": [
+      "software-24"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "type-checking"
+  },
+  {
+    "en": "Type Soundness",
+    "zh": "类型健全性",
+    "domains": [
+      "software-24"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "type-soundness"
+  },
+  {
+    "en": "Type Safety",
+    "zh": "类型安全",
+    "domains": [
+      "software-24"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "type-safety"
+  },
+  {
+    "en": "Type Error",
+    "zh": "类型错误",
+    "domains": [
+      "software-24"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "type-error"
+  }
+]

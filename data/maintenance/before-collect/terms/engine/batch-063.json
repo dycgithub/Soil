@@ -1,0 +1,1211 @@
+[
+  {
+    "en": "Distance Joint",
+    "zh": "距离关节",
+    "domains": [
+      "engine-4",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics",
+      "physics-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "distance-joint"
+  },
+  {
+    "en": "Verlet Integration",
+    "zh": "韦尔莱积分",
+    "domains": [
+      "engine-4",
+      "math-6",
+      "engine-13",
+      "cs-16"
+    ],
+    "technologies": [
+      "physics",
+      "physics-engine",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "verlet-integration"
+  },
+  {
+    "en": "Semi-implicit Euler Method",
+    "zh": "半隐式欧拉法",
+    "domains": [
+      "engine-4",
+      "math-6",
+      "engine-13",
+      "cs-16"
+    ],
+    "technologies": [
+      "physics",
+      "physics-engine",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "semi-implicit-euler-method"
+  },
+  {
+    "en": "Runge-Kutta Method",
+    "zh": "龙格库塔法",
+    "domains": [
+      "engine-4",
+      "math-6",
+      "engine-13",
+      "cs-16"
+    ],
+    "technologies": [
+      "physics",
+      "physics-engine",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "runge-kutta-method"
+  },
+  {
+    "en": "Position Based Dynamics",
+    "zh": "基于位置的动力学",
+    "domains": [
+      "engine-4",
+      "math-6",
+      "engine-13",
+      "cs-16"
+    ],
+    "technologies": [
+      "physics",
+      "physics-engine",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "aliases": [
+      "PBD"
+    ],
+    "id": "position-based-dynamics"
+  },
+  {
+    "en": "Sequential Impulses",
+    "zh": "顺序冲量法",
+    "domains": [
+      "engine-4",
+      "math-6",
+      "engine-13",
+      "cs-16"
+    ],
+    "technologies": [
+      "physics",
+      "physics-engine",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "sequential-impulses"
+  },
+  {
+    "en": "Collider",
+    "zh": "碰撞体",
+    "domains": [
+      "engine-5",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics",
+      "physics-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "collider"
+  },
+  {
+    "en": "Box Collider",
+    "zh": "盒形碰撞体",
+    "domains": [
+      "engine-5",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics",
+      "physics-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "box-collider"
+  },
+  {
+    "en": "Sphere Collider",
+    "zh": "球形碰撞体",
+    "domains": [
+      "engine-5",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics",
+      "physics-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "sphere-collider"
+  },
+  {
+    "en": "Capsule Collider",
+    "zh": "胶囊碰撞体",
+    "domains": [
+      "engine-5",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics",
+      "physics-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "capsule-collider"
+  },
+  {
+    "en": "Mesh Collider",
+    "zh": "网格碰撞体",
+    "domains": [
+      "engine-5",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics",
+      "physics-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "mesh-collider"
+  },
+  {
+    "en": "Compound Collider",
+    "zh": "复合碰撞体",
+    "domains": [
+      "engine-5",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics",
+      "physics-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "compound-collider"
+  },
+  {
+    "en": "Convex Hull",
+    "zh": "凸包",
+    "domains": [
+      "engine-5",
+      "engine-13",
+      "graphics-35"
+    ],
+    "technologies": [
+      "physics",
+      "physics-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "convex-hull"
+  },
+  {
+    "en": "Axis-aligned Bounding Box",
+    "zh": "轴对齐包围盒",
+    "domains": [
+      "engine-5",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics",
+      "physics-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "AABB"
+    ],
+    "id": "axis-aligned-bounding-box"
+  },
+  {
+    "en": "Oriented Bounding Box",
+    "zh": "有向包围盒",
+    "domains": [
+      "engine-5",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics",
+      "physics-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "OBB"
+    ],
+    "id": "oriented-bounding-box"
+  },
+  {
+    "en": "Bounding Sphere",
+    "zh": "包围球",
+    "domains": [
+      "engine-5",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics",
+      "physics-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "bounding-sphere"
+  },
+  {
+    "en": "Contact Point",
+    "zh": "接触点",
+    "domains": [
+      "engine-5",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics",
+      "physics-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "contact-point"
+  },
+  {
+    "en": "Contact Normal",
+    "zh": "接触法线",
+    "domains": [
+      "engine-5",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics",
+      "physics-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "contact-normal"
+  },
+  {
+    "en": "Contact Manifold",
+    "zh": "接触流形",
+    "domains": [
+      "engine-5",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics",
+      "physics-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "contact-manifold"
+  },
+  {
+    "en": "Penetration Depth",
+    "zh": "穿透深度",
+    "domains": [
+      "engine-5",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics",
+      "physics-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "penetration-depth"
+  },
+  {
+    "en": "Time of Impact",
+    "zh": "碰撞时刻",
+    "domains": [
+      "engine-5",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics",
+      "physics-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "time-of-impact"
+  },
+  {
+    "en": "Collision Layer",
+    "zh": "碰撞层",
+    "domains": [
+      "engine-5",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics",
+      "physics-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "collision-layer"
+  },
+  {
+    "en": "Collision Mask",
+    "zh": "碰撞掩码",
+    "domains": [
+      "engine-5",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics",
+      "physics-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "collision-mask"
+  },
+  {
+    "en": "Tunneling",
+    "zh": "穿隧现象",
+    "domains": [
+      "engine-5",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics",
+      "physics-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "tunneling"
+  },
+  {
+    "en": "Broad Phase",
+    "zh": "粗检测阶段",
+    "domains": [
+      "engine-5",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics",
+      "physics-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "broad-phase"
+  },
+  {
+    "en": "Narrow Phase",
+    "zh": "精检测阶段",
+    "domains": [
+      "engine-5",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics",
+      "physics-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "narrow-phase"
+  },
+  {
+    "en": "Raycast",
+    "zh": "射线检测",
+    "domains": [
+      "engine-5",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics",
+      "physics-engine"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "raycast"
+  },
+  {
+    "en": "Sphere Cast",
+    "zh": "球形扫掠检测",
+    "domains": [
+      "engine-5",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics",
+      "physics-engine"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "sphere-cast"
+  },
+  {
+    "en": "Capsule Cast",
+    "zh": "胶囊体扫掠检测",
+    "domains": [
+      "engine-5",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics",
+      "physics-engine"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "capsule-cast"
+  },
+  {
+    "en": "Box Cast",
+    "zh": "盒形扫掠检测",
+    "domains": [
+      "engine-5",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics",
+      "physics-engine"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "box-cast"
+  },
+  {
+    "en": "Overlap Test",
+    "zh": "重叠检测",
+    "domains": [
+      "engine-5",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics",
+      "physics-engine"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "overlap-test"
+  },
+  {
+    "en": "Continuous Collision Detection",
+    "zh": "连续碰撞检测",
+    "domains": [
+      "engine-5",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics",
+      "physics-engine"
+    ],
+    "types": [
+      "technique"
+    ],
+    "aliases": [
+      "CCD"
+    ],
+    "id": "continuous-collision-detection"
+  },
+  {
+    "en": "Discrete Collision Detection",
+    "zh": "离散碰撞检测",
+    "domains": [
+      "engine-5",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics",
+      "physics-engine"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "discrete-collision-detection"
+  },
+  {
+    "en": "Sweep and Prune",
+    "zh": "扫描剪枝法",
+    "domains": [
+      "engine-5",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics",
+      "physics-engine"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "sweep-and-prune"
+  },
+  {
+    "en": "Separating Axis Test",
+    "zh": "分离轴检测",
+    "domains": [
+      "engine-5",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics",
+      "physics-engine"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "separating-axis-test"
+  },
+  {
+    "en": "GJK Algorithm",
+    "zh": "吉尔伯特–约翰逊–基尔蒂算法",
+    "domains": [
+      "engine-5",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics",
+      "physics-engine"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "gjk-algorithm"
+  },
+  {
+    "en": "Expanding Polytope Algorithm",
+    "zh": "扩展多面体算法",
+    "domains": [
+      "engine-5",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics",
+      "physics-engine"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "expanding-polytope-algorithm"
+  },
+  {
+    "en": "Spatial Hashing",
+    "zh": "空间哈希",
+    "domains": [
+      "engine-5",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics",
+      "physics-engine"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "spatial-hashing"
+  },
+  {
+    "en": "Scene Graph",
+    "zh": "场景图",
+    "domains": [
+      "engine-7"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "scene-graph"
+  },
+  {
+    "en": "Scene Tree",
+    "zh": "场景树",
+    "domains": [
+      "engine-7",
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "scene-tree"
+  },
+  {
+    "en": "Game Object",
+    "zh": "游戏对象",
+    "domains": [
+      "engine-7",
+      "engine-gameobject"
+    ],
+    "technologies": [
+      "game-engine",
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "game-object"
+  },
+  {
+    "en": "Transform",
+    "zh": "变换组件",
+    "domains": [
+      "engine-7"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "transform"
+  },
+  {
+    "en": "Prefab",
+    "zh": "预制体",
+    "domains": [
+      "engine-7"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "prefab"
+  },
+  {
+    "en": "Actor",
+    "zh": "场景实体",
+    "domains": [
+      "engine-7"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "actor"
+  },
+  {
+    "en": "Resource Manager",
+    "zh": "资源管理器",
+    "domains": [
+      "engine-7"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "resource-manager"
+  },
+  {
+    "en": "Render Thread",
+    "zh": "渲染线程",
+    "domains": [
+      "engine-7"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "render-thread"
+  },
+  {
+    "en": "Main Thread",
+    "zh": "主线程",
+    "domains": [
+      "engine-7"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "main-thread"
+  },
+  {
+    "en": "Job System",
+    "zh": "作业系统",
+    "domains": [
+      "engine-7",
+      "engine-job-system"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "job-system"
+  },
+  {
+    "en": "Editor Plugin",
+    "zh": "编辑器插件",
+    "domains": [
+      "engine-7"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "editor-plugin"
+  },
+  {
+    "en": "Asset Bundle",
+    "zh": "资源包",
+    "domains": [
+      "engine-8"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "asset-bundle"
+  },
+  {
+    "en": "Asset Reference",
+    "zh": "资源引用",
+    "domains": [
+      "engine-8"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "asset-reference"
+  },
+  {
+    "en": "Asset Dependency",
+    "zh": "资源依赖",
+    "domains": [
+      "engine-8"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "asset-dependency"
+  },
+  {
+    "en": "Reference Counting",
+    "zh": "引用计数",
+    "domains": [
+      "engine-8"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "reference-counting"
+  },
+  {
+    "en": "Resource Handle",
+    "zh": "资源句柄",
+    "domains": [
+      "engine-8"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "resource-handle"
+  },
+  {
+    "en": "Resource Cache",
+    "zh": "资源缓存",
+    "domains": [
+      "engine-8"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "resource-cache"
+  },
+  {
+    "en": "Memory Budget",
+    "zh": "内存预算",
+    "domains": [
+      "engine-8"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "memory-budget"
+  },
+  {
+    "en": "Asset Catalog",
+    "zh": "资源目录",
+    "domains": [
+      "engine-8"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "asset-catalog"
+  },
+  {
+    "en": "Dependency Graph",
+    "zh": "依赖图",
+    "domains": [
+      "engine-8"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "dependency-graph"
+  },
+  {
+    "en": "Resource Unloading",
+    "zh": "资源卸载",
+    "domains": [
+      "engine-8"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "resource-unloading"
+  },
+  {
+    "en": "Memory Fragmentation",
+    "zh": "内存碎片",
+    "domains": [
+      "engine-8",
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "memory-fragmentation"
+  },
+  {
+    "en": "Weak Reference",
+    "zh": "弱引用",
+    "domains": [
+      "engine-8"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "weak-reference"
+  },
+  {
+    "en": "Asynchronous Loading",
+    "zh": "异步加载",
+    "domains": [
+      "engine-9"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "asynchronous-loading"
+  },
+  {
+    "en": "Synchronous Loading",
+    "zh": "同步加载",
+    "domains": [
+      "engine-9"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "synchronous-loading"
+  },
+  {
+    "en": "Lazy Loading",
+    "zh": "懒加载",
+    "domains": [
+      "engine-9"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "lazy-loading"
+  },
+  {
+    "en": "Eager Loading",
+    "zh": "立即加载",
+    "domains": [
+      "engine-9"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "eager-loading"
+  },
+  {
+    "en": "Preloading",
+    "zh": "预加载",
+    "domains": [
+      "engine-9"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "preloading"
+  },
+  {
+    "en": "Prefetching",
+    "zh": "预取",
+    "domains": [
+      "engine-9"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "prefetching"
+  },
+  {
+    "en": "Asset Streaming",
+    "zh": "资源流送",
+    "domains": [
+      "engine-9"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "asset-streaming"
+  },
+  {
+    "en": "Level Streaming",
+    "zh": "关卡流送",
+    "domains": [
+      "engine-9"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "level-streaming"
+  },
+  {
+    "en": "Additive Scene Loading",
+    "zh": "叠加式场景加载",
+    "domains": [
+      "engine-9"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "additive-scene-loading"
+  },
+  {
+    "en": "Background Loading",
+    "zh": "后台加载",
+    "domains": [
+      "engine-9"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "background-loading"
+  },
+  {
+    "en": "Progressive Loading",
+    "zh": "渐进式加载",
+    "domains": [
+      "engine-9"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "progressive-loading"
+  },
+  {
+    "en": "Constraint Propagation",
+    "zh": "约束传播",
+    "domains": [
+      "engine-10",
+      "gamedesign-122",
+      "cs-2",
+      "ai-31",
+      "cs-16"
+    ],
+    "technologies": [
+      "procedural-generation",
+      "map-generation",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "constraint-propagation"
+  },
+  {
+    "en": "Backtracking",
+    "zh": "回溯法",
+    "domains": [
+      "engine-10",
+      "cs-2",
+      "ai-31",
+      "cs-16"
+    ],
+    "technologies": [
+      "procedural-generation",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "backtracking-2"
+  },
+  {
+    "en": "PackedScene",
+    "zh": "打包场景",
+    "domains": [
+      "engine-7",
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "packedscene"
+  },
+  {
+    "en": "Node2D",
+    "zh": "二维节点",
+    "domains": [
+      "engine-7",
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "node2d"
+  },
+  {
+    "en": "Node3D",
+    "zh": "三维节点",
+    "domains": [
+      "engine-7",
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "node3d"
+  },
+  {
+    "en": "CharacterBody2D",
+    "zh": "二维角色体",
+    "domains": [
+      "engine-7",
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "characterbody2d"
+  },
+  {
+    "en": "AnimationTree",
+    "zh": "动画树资源节点",
+    "domains": [
+      "engine-7",
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "animationtree"
+  },
+  {
+    "en": "CanvasItem",
+    "zh": "画布项",
+    "domains": [
+      "engine-7",
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "canvasitem"
+  }
+]

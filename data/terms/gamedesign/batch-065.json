@@ -1,0 +1,974 @@
+[
+  {
+    "en": "Economies of Scale",
+    "zh": "规模经济",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "economies-of-scale"
+  },
+  {
+    "en": "Resource Depletion",
+    "zh": "资源耗竭",
+    "domains": [
+      "gamedesign-146"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "resource-depletion"
+  },
+  {
+    "en": "Resource Regeneration",
+    "zh": "资源再生",
+    "domains": [
+      "gamedesign-146"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "resource-regeneration"
+  },
+  {
+    "en": "Renewable Resource",
+    "zh": "可再生资源",
+    "domains": [
+      "gamedesign-146"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "renewable-resource"
+  },
+  {
+    "en": "Nonrenewable Resource",
+    "zh": "不可再生资源",
+    "domains": [
+      "gamedesign-146"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "nonrenewable-resource"
+  },
+  {
+    "en": "Resource Node",
+    "zh": "资源节点",
+    "domains": [
+      "gamedesign-146"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "resource-node"
+  },
+  {
+    "en": "Resource Cap",
+    "zh": "资源上限",
+    "domains": [
+      "gamedesign-146"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "resource-cap"
+  },
+  {
+    "en": "Storage Capacity",
+    "zh": "存储容量",
+    "domains": [
+      "gamedesign-146"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "storage-capacity"
+  },
+  {
+    "en": "Upkeep Cost",
+    "zh": "维持费用",
+    "domains": [
+      "gamedesign-146"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "upkeep-cost"
+  },
+  {
+    "en": "Production Rate",
+    "zh": "生产速率",
+    "domains": [
+      "gamedesign-146"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "production-rate"
+  },
+  {
+    "en": "Consumption Rate",
+    "zh": "消耗速率",
+    "domains": [
+      "gamedesign-146"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "consumption-rate"
+  },
+  {
+    "en": "Stockpile",
+    "zh": "资源储备",
+    "domains": [
+      "gamedesign-146"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "stockpile"
+  },
+  {
+    "en": "Supply Chain",
+    "zh": "供应链",
+    "domains": [
+      "gamedesign-146"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "supply-chain"
+  },
+  {
+    "en": "Production Chain",
+    "zh": "生产链",
+    "domains": [
+      "gamedesign-146"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "production-chain"
+  },
+  {
+    "en": "Inventory Turnover",
+    "zh": "库存周转率",
+    "domains": [
+      "gamedesign-146"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "inventory-turnover"
+  },
+  {
+    "en": "Safety Stock",
+    "zh": "安全库存",
+    "domains": [
+      "gamedesign-146"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "safety-stock"
+  },
+  {
+    "en": "Lead Time",
+    "zh": "提前期",
+    "domains": [
+      "gamedesign-146"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "lead-time"
+  },
+  {
+    "en": "Resource Hoarding",
+    "zh": "资源囤积",
+    "domains": [
+      "gamedesign-146"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "resource-hoarding"
+  },
+  {
+    "en": "Carrying Capacity",
+    "zh": "环境承载力",
+    "domains": [
+      "gamedesign-146",
+      "ecology"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "carrying-capacity"
+  },
+  {
+    "en": "Soft Currency",
+    "zh": "软货币",
+    "domains": [
+      "gamedesign-147"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "Common Currency"
+    ],
+    "id": "soft-currency"
+  },
+  {
+    "en": "Hard Currency",
+    "zh": "硬货币",
+    "domains": [
+      "gamedesign-147",
+      "industry-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "Premium Currency"
+    ],
+    "id": "hard-currency"
+  },
+  {
+    "en": "Secondary Currency",
+    "zh": "次级货币",
+    "domains": [
+      "gamedesign-147"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "secondary-currency"
+  },
+  {
+    "en": "Seasonal Currency",
+    "zh": "赛季货币",
+    "domains": [
+      "gamedesign-147"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "seasonal-currency"
+  },
+  {
+    "en": "Guild Currency",
+    "zh": "公会货币",
+    "domains": [
+      "gamedesign-147"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "guild-currency"
+  },
+  {
+    "en": "Token",
+    "zh": "代币",
+    "domains": [
+      "gamedesign-147"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "token"
+  },
+  {
+    "en": "Gold Piece",
+    "zh": "金币",
+    "domains": [
+      "gamedesign-147"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "gold-piece"
+  },
+  {
+    "en": "Silver Piece",
+    "zh": "银币",
+    "domains": [
+      "gamedesign-147"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "silver-piece"
+  },
+  {
+    "en": "Copper Piece",
+    "zh": "铜币",
+    "domains": [
+      "gamedesign-147"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "copper-piece"
+  },
+  {
+    "en": "Exchange Rate",
+    "zh": "汇率",
+    "domains": [
+      "gamedesign-147"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "exchange-rate"
+  },
+  {
+    "en": "Currency Conversion",
+    "zh": "货币兑换",
+    "domains": [
+      "gamedesign-147"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "currency-conversion"
+  },
+  {
+    "en": "Currency Cap",
+    "zh": "持币上限",
+    "domains": [
+      "gamedesign-147"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "currency-cap"
+  },
+  {
+    "en": "Currency Sink",
+    "zh": "货币回收渠道",
+    "domains": [
+      "gamedesign-147"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "currency-sink"
+  },
+  {
+    "en": "Currency Faucet",
+    "zh": "货币产出渠道",
+    "domains": [
+      "gamedesign-147"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "currency-faucet"
+  },
+  {
+    "en": "Barter",
+    "zh": "以物易物",
+    "domains": [
+      "gamedesign-148"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "barter"
+  },
+  {
+    "en": "Direct Trade",
+    "zh": "面对面交易",
+    "domains": [
+      "gamedesign-148"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "direct-trade"
+  },
+  {
+    "en": "Auction House",
+    "zh": "拍卖行",
+    "domains": [
+      "gamedesign-148"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "auction-house"
+  },
+  {
+    "en": "Trading Post",
+    "zh": "交易所",
+    "domains": [
+      "gamedesign-148"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "trading-post"
+  },
+  {
+    "en": "Buy Order",
+    "zh": "买单",
+    "domains": [
+      "gamedesign-148"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "buy-order"
+  },
+  {
+    "en": "Sell Order",
+    "zh": "卖单",
+    "domains": [
+      "gamedesign-148"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "sell-order"
+  },
+  {
+    "en": "Buyout",
+    "zh": "一口价买断",
+    "domains": [
+      "gamedesign-148"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "buyout"
+  },
+  {
+    "en": "Minimum Bid",
+    "zh": "最低出价",
+    "domains": [
+      "gamedesign-148"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "minimum-bid"
+  },
+  {
+    "en": "Listing Fee",
+    "zh": "上架费",
+    "domains": [
+      "gamedesign-148"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "listing-fee"
+  },
+  {
+    "en": "Transaction Tax",
+    "zh": "交易税",
+    "domains": [
+      "gamedesign-148"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "transaction-tax"
+  },
+  {
+    "en": "Trade Restriction",
+    "zh": "交易限制",
+    "domains": [
+      "gamedesign-148"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "trade-restriction"
+  },
+  {
+    "en": "Trade Cooldown",
+    "zh": "交易冷却",
+    "domains": [
+      "gamedesign-148"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "trade-cooldown"
+  },
+  {
+    "en": "Buyback",
+    "zh": "回购",
+    "domains": [
+      "gamedesign-148"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "buyback"
+  },
+  {
+    "en": "Vendor Trash",
+    "zh": "商店杂物",
+    "domains": [
+      "gamedesign-148"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "vendor-trash"
+  },
+  {
+    "en": "Player Shop",
+    "zh": "玩家商店",
+    "domains": [
+      "gamedesign-148"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "player-shop"
+  },
+  {
+    "en": "Consignment",
+    "zh": "寄售",
+    "domains": [
+      "gamedesign-148"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "consignment"
+  },
+  {
+    "en": "Escrow",
+    "zh": "交易托管",
+    "domains": [
+      "gamedesign-148"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "escrow"
+  },
+  {
+    "en": "Bulk Discount",
+    "zh": "批量折扣",
+    "domains": [
+      "gamedesign-148"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "bulk-discount"
+  },
+  {
+    "en": "Bid–Ask Spread",
+    "zh": "买卖价差",
+    "domains": [
+      "gamedesign-148"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bidask-spread"
+  },
+  {
+    "en": "Arbitrage",
+    "zh": "套利",
+    "domains": [
+      "gamedesign-148"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "arbitrage"
+  },
+  {
+    "en": "Market Manipulation",
+    "zh": "市场操纵",
+    "domains": [
+      "gamedesign-148"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "market-manipulation"
+  },
+  {
+    "en": "Price Fixing",
+    "zh": "价格操纵协议",
+    "domains": [
+      "gamedesign-148"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "price-fixing"
+  },
+  {
+    "en": "Order Book",
+    "zh": "订单簿",
+    "domains": [
+      "gamedesign-148",
+      "quantitative-trading"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "order-book"
+  },
+  {
+    "en": "Market Depth",
+    "zh": "市场深度",
+    "domains": [
+      "gamedesign-148"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "market-depth"
+  },
+  {
+    "en": "Transaction Cost",
+    "zh": "交易成本",
+    "domains": [
+      "gamedesign-148"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "transaction-cost"
+  },
+  {
+    "en": "Double Auction",
+    "zh": "双向拍卖",
+    "domains": [
+      "gamedesign-148"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "double-auction"
+  },
+  {
+    "en": "Dutch Auction",
+    "zh": "荷兰式拍卖",
+    "domains": [
+      "gamedesign-148"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "dutch-auction"
+  },
+  {
+    "en": "English Auction",
+    "zh": "英式拍卖",
+    "domains": [
+      "gamedesign-148"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "english-auction"
+  },
+  {
+    "en": "Sealed-Bid Auction",
+    "zh": "密封投标拍卖",
+    "domains": [
+      "gamedesign-148"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sealed-bid-auction"
+  },
+  {
+    "en": "Vickrey Auction",
+    "zh": "维克里拍卖",
+    "domains": [
+      "gamedesign-148"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "vickrey-auction"
+  },
+  {
+    "en": "Resource Source",
+    "zh": "资源源头",
+    "domains": [
+      "gamedesign-149"
+    ],
+    "technologies": [],
+    "types": [
+      "component"
+    ],
+    "id": "resource-source"
+  },
+  {
+    "en": "Drain",
+    "zh": "资源消耗端",
+    "domains": [
+      "gamedesign-149"
+    ],
+    "technologies": [],
+    "types": [
+      "component"
+    ],
+    "aliases": [
+      "Resource Sink"
+    ],
+    "id": "drain"
+  },
+  {
+    "en": "Pool",
+    "zh": "资源池",
+    "domains": [
+      "gamedesign-149"
+    ],
+    "technologies": [],
+    "types": [
+      "component"
+    ],
+    "id": "pool"
+  },
+  {
+    "en": "Converter",
+    "zh": "资源转换器",
+    "domains": [
+      "gamedesign-149"
+    ],
+    "technologies": [],
+    "types": [
+      "component"
+    ],
+    "id": "converter"
+  },
+  {
+    "en": "Trader",
+    "zh": "交易器",
+    "domains": [
+      "gamedesign-149"
+    ],
+    "technologies": [],
+    "types": [
+      "component"
+    ],
+    "id": "trader"
+  },
+  {
+    "en": "Distribution Gate",
+    "zh": "分流门",
+    "domains": [
+      "gamedesign-149"
+    ],
+    "technologies": [],
+    "types": [
+      "component"
+    ],
+    "id": "distribution-gate"
+  },
+  {
+    "en": "Resource Connection",
+    "zh": "资源连接",
+    "domains": [
+      "gamedesign-149"
+    ],
+    "technologies": [],
+    "types": [
+      "component"
+    ],
+    "id": "resource-connection"
+  },
+  {
+    "en": "State Connection",
+    "zh": "状态连接",
+    "domains": [
+      "gamedesign-149"
+    ],
+    "technologies": [],
+    "types": [
+      "component"
+    ],
+    "id": "state-connection"
+  },
+  {
+    "en": "Resource Flow",
+    "zh": "资源流",
+    "domains": [
+      "gamedesign-149"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "resource-flow"
+  },
+  {
+    "en": "Resource Loop",
+    "zh": "资源循环",
+    "domains": [
+      "gamedesign-149"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "resource-loop"
+  },
+  {
+    "en": "Input–Output Ratio",
+    "zh": "投入产出比",
+    "domains": [
+      "gamedesign-149"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "inputoutput-ratio"
+  },
+  {
+    "en": "Net Flow",
+    "zh": "净流量",
+    "domains": [
+      "gamedesign-149"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "net-flow"
+  },
+  {
+    "en": "Recycling",
+    "zh": "回收再利用",
+    "domains": [
+      "gamedesign-149"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "recycling"
+  },
+  {
+    "en": "Waste",
+    "zh": "废料",
+    "domains": [
+      "gamedesign-149"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "waste"
+  },
+  {
+    "en": "By-product",
+    "zh": "副产品",
+    "domains": [
+      "gamedesign-149"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "by-product"
+  },
+  {
+    "en": "Resource Decay",
+    "zh": "资源衰减",
+    "domains": [
+      "gamedesign-149"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "resource-decay"
+  },
+  {
+    "en": "Spoilage",
+    "zh": "腐坏",
+    "domains": [
+      "gamedesign-149"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "spoilage"
+  }
+]

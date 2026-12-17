@@ -1,0 +1,1122 @@
+[
+  {
+    "en": "Noise-Based Terrain",
+    "zh": "噪声地形",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "procedural-generation"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "noise-based-terrain"
+  },
+  {
+    "en": "Cellular Automaton Map",
+    "zh": "元胞自动机地图",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "procedural-generation"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "cellular-automaton-map"
+  },
+  {
+    "en": "Dungeon Generator",
+    "zh": "地牢生成器",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "procedural-generation"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "dungeon-generator"
+  },
+  {
+    "en": "Level Graph",
+    "zh": "关卡图",
+    "domains": [
+      "gamedesign-103"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "level-graph"
+  },
+  {
+    "en": "Room Connectivity",
+    "zh": "房间连通性",
+    "domains": [
+      "gamedesign-103"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "room-connectivity"
+  },
+  {
+    "en": "Zone Graph",
+    "zh": "区域图",
+    "domains": [
+      "gamedesign-103"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "zone-graph"
+  },
+  {
+    "en": "Adjacency Graph",
+    "zh": "邻接图",
+    "domains": [
+      "gamedesign-103"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "adjacency-graph"
+  },
+  {
+    "en": "Topological Region",
+    "zh": "拓扑区域",
+    "domains": [
+      "gamedesign-103"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "topological-region"
+  },
+  {
+    "en": "Spatial Layout",
+    "zh": "空间布局",
+    "domains": [
+      "gamedesign-104"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "spatial-layout"
+  },
+  {
+    "en": "Composition Layout",
+    "zh": "构图布局",
+    "domains": [
+      "gamedesign-104"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "composition-layout"
+  },
+  {
+    "en": "Radial Layout",
+    "zh": "径向布局",
+    "domains": [
+      "gamedesign-104"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "radial-layout"
+  },
+  {
+    "en": "Linear Layout",
+    "zh": "线性布局",
+    "domains": [
+      "gamedesign-104"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "linear-layout"
+  },
+  {
+    "en": "Ring Layout",
+    "zh": "环形布局",
+    "domains": [
+      "gamedesign-104"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "ring-layout"
+  },
+  {
+    "en": "Layered Layout",
+    "zh": "分层布局",
+    "domains": [
+      "gamedesign-104"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "layered-layout"
+  },
+  {
+    "en": "Modular Layout",
+    "zh": "模块化布局",
+    "domains": [
+      "gamedesign-104"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "modular-layout"
+  },
+  {
+    "en": "Path Planning",
+    "zh": "路径规划",
+    "domains": [
+      "gamedesign-105"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "path-planning"
+  },
+  {
+    "en": "Dijkstra Search",
+    "zh": "Dijkstra搜索",
+    "domains": [
+      "gamedesign-105"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "dijkstra-search"
+  },
+  {
+    "en": "Waypoint Pathfinding",
+    "zh": "路点寻路",
+    "domains": [
+      "gamedesign-105"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "waypoint-pathfinding"
+  },
+  {
+    "en": "Movement Cost",
+    "zh": "移动代价",
+    "domains": [
+      "gamedesign-105"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "movement-cost"
+  },
+  {
+    "en": "Path Simplification",
+    "zh": "路径简化",
+    "domains": [
+      "gamedesign-105"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "path-simplification"
+  },
+  {
+    "en": "Path Clearance",
+    "zh": "路径间隙",
+    "domains": [
+      "gamedesign-105"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "path-clearance"
+  },
+  {
+    "en": "Dynamic Obstacle",
+    "zh": "动态障碍物",
+    "domains": [
+      "gamedesign-105"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "dynamic-obstacle"
+  },
+  {
+    "en": "Natural Landmark",
+    "zh": "自然地标",
+    "domains": [
+      "gamedesign-115"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "natural-landmark"
+  },
+  {
+    "en": "Cultural Landmark",
+    "zh": "文化地标",
+    "domains": [
+      "gamedesign-115"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cultural-landmark"
+  },
+  {
+    "en": "Visual Landmark",
+    "zh": "视觉地标",
+    "domains": [
+      "gamedesign-115"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "visual-landmark"
+  },
+  {
+    "en": "Landmark Salience",
+    "zh": "地标显著性",
+    "domains": [
+      "gamedesign-115"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "landmark-salience"
+  },
+  {
+    "en": "Landmark Visibility",
+    "zh": "地标可见性",
+    "domains": [
+      "gamedesign-115"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "landmark-visibility"
+  },
+  {
+    "en": "Landmark Hierarchy",
+    "zh": "地标层级",
+    "domains": [
+      "gamedesign-115"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "landmark-hierarchy"
+  },
+  {
+    "en": "Landmark Recognition",
+    "zh": "地标识别",
+    "domains": [
+      "gamedesign-115"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "landmark-recognition"
+  },
+  {
+    "en": "Landmark Placement",
+    "zh": "地标布置",
+    "domains": [
+      "gamedesign-115"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "landmark-placement"
+  },
+  {
+    "en": "Resource Cluster",
+    "zh": "资源簇",
+    "domains": [
+      "gamedesign-116"
+    ],
+    "technologies": [
+      "procedural-generation"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "resource-cluster"
+  },
+  {
+    "en": "Resource Economy",
+    "zh": "资源经济",
+    "domains": [
+      "gamedesign-116"
+    ],
+    "technologies": [
+      "procedural-generation"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "resource-economy"
+  },
+  {
+    "en": "Resource Gradient",
+    "zh": "资源梯度",
+    "domains": [
+      "gamedesign-116"
+    ],
+    "technologies": [
+      "procedural-generation"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "resource-gradient"
+  },
+  {
+    "en": "Resource Hotspot",
+    "zh": "资源热点",
+    "domains": [
+      "gamedesign-116"
+    ],
+    "technologies": [
+      "procedural-generation"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "resource-hotspot"
+  },
+  {
+    "en": "Enemy Placement",
+    "zh": "敌人布置",
+    "domains": [
+      "gamedesign-117"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "enemy-placement"
+  },
+  {
+    "en": "Spawn Rule",
+    "zh": "出生规则",
+    "domains": [
+      "gamedesign-117"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "spawn-rule"
+  },
+  {
+    "en": "Wave Composition",
+    "zh": "波次组成",
+    "domains": [
+      "gamedesign-117"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "wave-composition"
+  },
+  {
+    "en": "Ambush Point",
+    "zh": "埋伏点",
+    "domains": [
+      "gamedesign-117"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "ambush-point"
+  },
+  {
+    "en": "Encounter Design",
+    "zh": "遭遇设计",
+    "domains": [
+      "gamedesign-110"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "encounter-design"
+  },
+  {
+    "en": "Enemy Escalation",
+    "zh": "敌人升级",
+    "domains": [
+      "gamedesign-110"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "enemy-escalation"
+  },
+  {
+    "en": "Combat Cover",
+    "zh": "战斗掩体",
+    "domains": [
+      "gamedesign-110"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "combat-cover"
+  },
+  {
+    "en": "Combat Lane",
+    "zh": "战斗通道",
+    "domains": [
+      "gamedesign-110"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "combat-lane"
+  },
+  {
+    "en": "Reinforcement Route",
+    "zh": "增援路线",
+    "domains": [
+      "gamedesign-110"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "reinforcement-route"
+  },
+  {
+    "en": "Dungeon Layout",
+    "zh": "地牢布局",
+    "domains": [
+      "gamedesign-109"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "dungeon-layout"
+  },
+  {
+    "en": "Dungeon Loop",
+    "zh": "地牢环路",
+    "domains": [
+      "gamedesign-109"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "dungeon-loop"
+  },
+  {
+    "en": "Dungeon Key Room",
+    "zh": "地牢关键房间",
+    "domains": [
+      "gamedesign-109"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "dungeon-key-room"
+  },
+  {
+    "en": "Dungeon Entrance",
+    "zh": "地牢入口",
+    "domains": [
+      "gamedesign-109"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "dungeon-entrance"
+  },
+  {
+    "en": "Dungeon Exit",
+    "zh": "地牢出口",
+    "domains": [
+      "gamedesign-109"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "dungeon-exit"
+  },
+  {
+    "en": "Dungeon Gate",
+    "zh": "地牢闸门",
+    "domains": [
+      "gamedesign-109"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "dungeon-gate"
+  },
+  {
+    "en": "Dungeon Shortcut",
+    "zh": "地牢捷径",
+    "domains": [
+      "gamedesign-109"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "dungeon-shortcut"
+  },
+  {
+    "en": "Dungeon Secret",
+    "zh": "地牢秘密区域",
+    "domains": [
+      "gamedesign-109"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "dungeon-secret"
+  },
+  {
+    "en": "Dungeon Lock-and-Key",
+    "zh": "地牢锁钥结构",
+    "domains": [
+      "gamedesign-109"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "dungeon-lock-and-key"
+  },
+  {
+    "en": "Level Segment",
+    "zh": "关卡段",
+    "domains": [
+      "gamedesign-102"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "level-segment"
+  },
+  {
+    "en": "Level Chunk",
+    "zh": "关卡块",
+    "domains": [
+      "gamedesign-102"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "level-chunk"
+  },
+  {
+    "en": "Level Module",
+    "zh": "关卡模块",
+    "domains": [
+      "gamedesign-102"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "level-module"
+  },
+  {
+    "en": "Level Template",
+    "zh": "关卡模板",
+    "domains": [
+      "gamedesign-102"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "level-template"
+  },
+  {
+    "en": "Level Archetype",
+    "zh": "关卡原型",
+    "domains": [
+      "gamedesign-102"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "level-archetype"
+  },
+  {
+    "en": "Level Spine",
+    "zh": "关卡主轴",
+    "domains": [
+      "gamedesign-102"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "level-spine"
+  },
+  {
+    "en": "Level Branch",
+    "zh": "关卡分支",
+    "domains": [
+      "gamedesign-102"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "level-branch"
+  },
+  {
+    "en": "Level Loop",
+    "zh": "关卡环路",
+    "domains": [
+      "gamedesign-102"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "level-loop"
+  },
+  {
+    "en": "Level Gate",
+    "zh": "关卡门槛",
+    "domains": [
+      "gamedesign-102"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "level-gate"
+  },
+  {
+    "en": "Level Transition",
+    "zh": "关卡过渡",
+    "domains": [
+      "gamedesign-102"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "level-transition"
+  },
+  {
+    "en": "Reward Placement",
+    "zh": "奖励布置",
+    "domains": [
+      "gamedesign-116"
+    ],
+    "technologies": [
+      "procedural-generation"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "reward-placement"
+  },
+  {
+    "en": "Treasure Density",
+    "zh": "宝藏密度",
+    "domains": [
+      "gamedesign-116"
+    ],
+    "technologies": [
+      "procedural-generation"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "treasure-density"
+  },
+  {
+    "en": "Collectible Route",
+    "zh": "收集品路线",
+    "domains": [
+      "gamedesign-116"
+    ],
+    "technologies": [
+      "procedural-generation"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "collectible-route"
+  },
+  {
+    "en": "Collectible Cluster",
+    "zh": "收集品簇",
+    "domains": [
+      "gamedesign-116"
+    ],
+    "technologies": [
+      "procedural-generation"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "collectible-cluster"
+  },
+  {
+    "en": "Rest Beat",
+    "zh": "休息节拍",
+    "domains": [
+      "gamedesign-123"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "rest-beat"
+  },
+  {
+    "en": "Pacing Ramp",
+    "zh": "节奏递进",
+    "domains": [
+      "gamedesign-123"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pacing-ramp"
+  },
+  {
+    "en": "Difficulty Valley",
+    "zh": "难度低谷",
+    "domains": [
+      "gamedesign-123"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "difficulty-valley"
+  },
+  {
+    "en": "Pacing Gate",
+    "zh": "节奏门槛",
+    "domains": [
+      "gamedesign-123"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pacing-gate"
+  },
+  {
+    "en": "Visual Guidance",
+    "zh": "视觉引导",
+    "domains": [
+      "gamedesign-114"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "visual-guidance"
+  },
+  {
+    "en": "Light Guidance",
+    "zh": "灯光引导",
+    "domains": [
+      "gamedesign-114"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "light-guidance"
+  },
+  {
+    "en": "Color Guidance",
+    "zh": "色彩引导",
+    "domains": [
+      "gamedesign-114"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "color-guidance"
+  },
+  {
+    "en": "Audio Guidance",
+    "zh": "音频引导",
+    "domains": [
+      "gamedesign-114"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "audio-guidance"
+  },
+  {
+    "en": "Architectural Guidance",
+    "zh": "建筑引导",
+    "domains": [
+      "gamedesign-114"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "architectural-guidance"
+  },
+  {
+    "en": "Framing Guidance",
+    "zh": "构图引导",
+    "domains": [
+      "gamedesign-114"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "framing-guidance"
+  },
+  {
+    "en": "Gating Landmark",
+    "zh": "门控地标",
+    "domains": [
+      "gamedesign-114"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "gating-landmark"
+  },
+  {
+    "en": "Destination Cue",
+    "zh": "目的地提示",
+    "domains": [
+      "gamedesign-114"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "destination-cue"
+  },
+  {
+    "en": "World Region",
+    "zh": "世界区域",
+    "domains": [
+      "gamedesign-107"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "world-region"
+  },
+  {
+    "en": "World Seam",
+    "zh": "世界接缝",
+    "domains": [
+      "gamedesign-107"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "world-seam"
+  }
+]

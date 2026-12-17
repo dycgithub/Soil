@@ -1,0 +1,13 @@
+[
+{"id": "binary-quantization", "en": "Binary quantization", "zh": "二值量化", "domains": ["24模型量化"], "types": ["concept"], "technologies": ["machine-learning"]},
+{"id": "ternary-quantization", "en": "Ternary quantization", "zh": "三值量化", "domains": ["24模型量化"], "types": ["concept"], "technologies": ["machine-learning"]},
+{"id": "uniform-quantization", "en": "Uniform quantization", "zh": "均匀量化", "domains": ["24模型量化"], "types": ["concept"], "technologies": ["machine-learning"]},
+{"id": "nonuniform-quantization", "en": "Nonuniform quantization", "zh": "非均匀量化", "domains": ["24模型量化"], "types": ["concept"], "technologies": ["machine-learning"]},
+{"id": "symmetric-quantization", "en": "Symmetric quantization", "zh": "对称量化", "domains": ["24模型量化"], "types": ["concept"], "technologies": ["machine-learning"]},
+{"id": "asymmetric-quantization", "en": "Asymmetric quantization", "zh": "非对称量化", "domains": ["24模型量化"], "types": ["concept"], "technologies": ["machine-learning"]},
+{"id": "per-tensor-quantization", "en": "Per tensor quantization", "zh": "逐张量量化", "domains": ["24模型量化"], "types": ["concept"], "technologies": ["machine-learning"]},
+{"id": "per-channel-quantization", "en": "Per channel quantization", "zh": "逐通道量化", "domains": ["24模型量化"], "types": ["concept"], "technologies": ["machine-learning"]},
+{"id": "per-group-quantization", "en": "Per group quantization", "zh": "逐组量化", "domains": ["24模型量化"], "types": ["concept"], "technologies": ["machine-learning"]},
+{"id": "weight-only-quantization", "en": "Weight only quantization", "zh": "仅权重量化", "domains": ["24模型量化"], "types": ["concept"], "technologies": ["machine-learning"]},
+{"id": "smoothquant", "en": "SmoothQuant", "zh": "平滑量化", "domains": ["24模型量化"], "types": ["concept"], "technologies": ["machine-learning"]}
+]

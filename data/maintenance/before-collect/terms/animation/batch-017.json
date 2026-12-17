@@ -1,0 +1,962 @@
+[
+  {
+    "en": "Sub-Particle",
+    "zh": "子粒子",
+    "domains": [
+      "animation-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sub-particle"
+  },
+  {
+    "en": "Trail Module",
+    "zh": "拖尾模块",
+    "domains": [
+      "animation-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "trail-module"
+  },
+  {
+    "en": "Noise Module",
+    "zh": "噪声模块",
+    "domains": [
+      "animation-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "noise-module"
+  },
+  {
+    "en": "Force Module",
+    "zh": "力模块",
+    "domains": [
+      "animation-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "force-module"
+  },
+  {
+    "en": "Shape Module",
+    "zh": "形状模块",
+    "domains": [
+      "animation-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "shape-module"
+  },
+  {
+    "en": "Flipbook",
+    "zh": "翻页动画",
+    "domains": [
+      "animation-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "flipbook"
+  },
+  {
+    "en": "Ribbon Particle",
+    "zh": "带状粒子",
+    "domains": [
+      "animation-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ribbon-particle"
+  },
+  {
+    "en": "Lit Particle",
+    "zh": "受光粒子",
+    "domains": [
+      "animation-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "lit-particle"
+  },
+  {
+    "en": "Unlit Particle",
+    "zh": "不受光粒子",
+    "domains": [
+      "animation-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "unlit-particle"
+  },
+  {
+    "en": "Additive Particle",
+    "zh": "加法粒子",
+    "domains": [
+      "animation-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "additive-particle"
+  },
+  {
+    "en": "Alpha Blended Particle",
+    "zh": "Alpha混合粒子",
+    "domains": [
+      "animation-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "alpha-blended-particle"
+  },
+  {
+    "en": "Distortion Particle",
+    "zh": "扭曲粒子",
+    "domains": [
+      "animation-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "distortion-particle"
+  },
+  {
+    "en": "Volumetric Particle",
+    "zh": "体积粒子",
+    "domains": [
+      "animation-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "volumetric-particle"
+  },
+  {
+    "en": "Fluid Particle",
+    "zh": "流体粒子",
+    "domains": [
+      "animation-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "fluid-particle"
+  },
+  {
+    "en": "Foam Particle",
+    "zh": "泡沫粒子",
+    "domains": [
+      "animation-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "foam-particle"
+  },
+  {
+    "en": "Droplet Particle",
+    "zh": "液滴粒子",
+    "domains": [
+      "animation-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "droplet-particle"
+  },
+  {
+    "en": "Ash",
+    "zh": "灰烬",
+    "domains": [
+      "animation-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ash"
+  },
+  {
+    "en": "Rain",
+    "zh": "雨滴",
+    "domains": [
+      "animation-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "rain"
+  },
+  {
+    "en": "Petals",
+    "zh": "花瓣",
+    "domains": [
+      "animation-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "petals"
+  },
+  {
+    "en": "Motes",
+    "zh": "微尘",
+    "domains": [
+      "animation-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "motes"
+  },
+  {
+    "en": "Confetti",
+    "zh": "彩纸",
+    "domains": [
+      "animation-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "confetti"
+  },
+  {
+    "en": "Jump Cycle",
+    "zh": "跳跃循环",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "jump-cycle"
+  },
+  {
+    "en": "Climb Cycle",
+    "zh": "攀爬循环",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "climb-cycle"
+  },
+  {
+    "en": "Swim Cycle",
+    "zh": "游泳循环",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "swim-cycle"
+  },
+  {
+    "en": "Fly Cycle",
+    "zh": "飞行动画",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "fly-cycle"
+  },
+  {
+    "en": "Attack Cycle",
+    "zh": "攻击循环",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "attack-cycle"
+  },
+  {
+    "en": "Death Animation",
+    "zh": "死亡动画",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "death-animation"
+  },
+  {
+    "en": "Get Up",
+    "zh": "起身动作",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "get-up"
+  },
+  {
+    "en": "Dodge",
+    "zh": "闪避动作",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "dodge"
+  },
+  {
+    "en": "Mantle",
+    "zh": "攀上动作",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "mantle"
+  },
+  {
+    "en": "Climb Up",
+    "zh": "攀爬上升",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "climb-up"
+  },
+  {
+    "en": "Land",
+    "zh": "落地动作",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "land"
+  },
+  {
+    "en": "Foot Plant",
+    "zh": "脚部着地",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "foot-plant"
+  },
+  {
+    "en": "Foot Lock",
+    "zh": "脚部锁定",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "foot-lock"
+  },
+  {
+    "en": "Gait",
+    "zh": "步态",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "gait"
+  },
+  {
+    "en": "Animation Mask",
+    "zh": "动画遮罩",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "animation-mask"
+  },
+  {
+    "en": "Override Animation",
+    "zh": "覆盖动画",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "override-animation"
+  },
+  {
+    "en": "Upper Body Layer",
+    "zh": "上身层",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "upper-body-layer"
+  },
+  {
+    "en": "Lower Body Layer",
+    "zh": "下身层",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "lower-body-layer"
+  },
+  {
+    "en": "Facial Pose",
+    "zh": "面部姿态",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "facial-pose"
+  },
+  {
+    "en": "Jaw Motion",
+    "zh": "下颌运动",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "jaw-motion"
+  },
+  {
+    "en": "Shoulder Roll",
+    "zh": "肩部滚动",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "shoulder-roll"
+  },
+  {
+    "en": "Hand Gesture",
+    "zh": "手势动作",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "hand-gesture"
+  },
+  {
+    "en": "Finger Curl",
+    "zh": "手指弯曲",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "finger-curl"
+  },
+  {
+    "en": "Grip Pose",
+    "zh": "握持姿态",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "grip-pose"
+  },
+  {
+    "en": "Weapon Handling",
+    "zh": "武器操控",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "weapon-handling"
+  },
+  {
+    "en": "Shape Key",
+    "zh": "形状键",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "shape-key"
+  },
+  {
+    "en": "Vertex Cache",
+    "zh": "顶点缓存",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "vertex-cache"
+  },
+  {
+    "en": "Spline Deformation",
+    "zh": "样条形变",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "spline-deformation"
+  },
+  {
+    "en": "Bend",
+    "zh": "弯曲",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bend"
+  },
+  {
+    "en": "Taper",
+    "zh": "锥化",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "taper"
+  },
+  {
+    "en": "Shear",
+    "zh": "切变",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "shear"
+  },
+  {
+    "en": "Displace",
+    "zh": "位移形变",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "displace"
+  },
+  {
+    "en": "Bulge",
+    "zh": "鼓胀",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bulge"
+  },
+  {
+    "en": "Lattice Modifier",
+    "zh": "晶格修改器",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "lattice-modifier"
+  },
+  {
+    "en": "Deform Modifier",
+    "zh": "形变修改器",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "deform-modifier"
+  },
+  {
+    "en": "Surface Deform",
+    "zh": "表面形变",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "surface-deform"
+  },
+  {
+    "en": "Smooth Deformation",
+    "zh": "平滑形变",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "smooth-deformation"
+  },
+  {
+    "en": "Tendon Motion",
+    "zh": "肌腱运动",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tendon-motion"
+  },
+  {
+    "en": "Soft Tissue",
+    "zh": "软组织",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "soft-tissue"
+  },
+  {
+    "en": "Jiggle",
+    "zh": "摇晃",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "jiggle"
+  },
+  {
+    "en": "Secondary Deformation",
+    "zh": "次级形变",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "secondary-deformation"
+  },
+  {
+    "en": "Dynamic Deformation",
+    "zh": "动态形变",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "dynamic-deformation"
+  },
+  {
+    "en": "Procedural Deformation",
+    "zh": "程序化形变",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "procedural-deformation"
+  },
+  {
+    "en": "Cloth Deformation",
+    "zh": "布料形变",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cloth-deformation"
+  },
+  {
+    "en": "Garment Simulation",
+    "zh": "服装模拟",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "garment-simulation"
+  },
+  {
+    "en": "Hair Dynamics",
+    "zh": "毛发动力学",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "hair-dynamics"
+  },
+  {
+    "en": "Fur Dynamics",
+    "zh": "毛皮动力学",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "fur-dynamics"
+  },
+  {
+    "en": "Feather Dynamics",
+    "zh": "羽毛动力学",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "feather-dynamics"
+  },
+  {
+    "en": "Rope Simulation",
+    "zh": "绳索模拟",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "rope-simulation"
+  },
+  {
+    "en": "Chain Dynamics",
+    "zh": "链条动力学",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "chain-dynamics"
+  },
+  {
+    "en": "Tail Dynamics",
+    "zh": "尾巴动力学",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tail-dynamics"
+  },
+  {
+    "en": "Ear Flop",
+    "zh": "耳朵摆动",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ear-flop"
+  },
+  {
+    "en": "Cheek Deformation",
+    "zh": "脸颊形变",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cheek-deformation"
+  },
+  {
+    "en": "Belly Jiggle",
+    "zh": "腹部摇晃",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "belly-jiggle"
+  },
+  {
+    "en": "Breast Deformation",
+    "zh": "胸部形变",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "breast-deformation"
+  },
+  {
+    "en": "Facial Deformation",
+    "zh": "面部形变",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "facial-deformation"
+  },
+  {
+    "en": "Jaw Deformation",
+    "zh": "下颌形变",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "jaw-deformation"
+  },
+  {
+    "en": "Eye Deformation",
+    "zh": "眼部形变",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "eye-deformation"
+  },
+  {
+    "en": "Mouth Deformation",
+    "zh": "嘴部形变",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "mouth-deformation"
+  }
+]

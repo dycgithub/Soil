@@ -1,0 +1,971 @@
+[
+  {
+    "en": "Vote to Surrender",
+    "zh": "投票投降",
+    "domains": [
+      "gamedesign-139"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "vote-to-surrender"
+  },
+  {
+    "en": "Team Balancing",
+    "zh": "队伍平衡",
+    "domains": [
+      "gamedesign-139",
+      "software-6",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "mechanic",
+      "concept"
+    ],
+    "id": "team-balancing"
+  },
+  {
+    "en": "Premade Group",
+    "zh": "预组队",
+    "domains": [
+      "gamedesign-139"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "premade-group"
+  },
+  {
+    "en": "Solo Queue",
+    "zh": "单人排队",
+    "domains": [
+      "gamedesign-139"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "solo-queue"
+  },
+  {
+    "en": "Duo Queue",
+    "zh": "双人排队",
+    "domains": [
+      "gamedesign-139"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "duo-queue"
+  },
+  {
+    "en": "Backfill",
+    "zh": "空位补入",
+    "domains": [
+      "gamedesign-139"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "backfill"
+  },
+  {
+    "en": "Queue Dodge",
+    "zh": "选角退出避赛",
+    "domains": [
+      "gamedesign-139"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "queue-dodge"
+  },
+  {
+    "en": "Leaver Penalty",
+    "zh": "中途退出惩罚",
+    "domains": [
+      "gamedesign-139"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "leaver-penalty"
+  },
+  {
+    "en": "Rejoin Match",
+    "zh": "重返对局",
+    "domains": [
+      "gamedesign-139"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "rejoin-match"
+  },
+  {
+    "en": "Commendation",
+    "zh": "玩家表彰",
+    "domains": [
+      "gamedesign-139"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "commendation"
+  },
+  {
+    "en": "Honor System",
+    "zh": "荣誉系统",
+    "domains": [
+      "gamedesign-139"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "honor-system"
+  },
+  {
+    "en": "Mute Player",
+    "zh": "屏蔽玩家发言",
+    "domains": [
+      "gamedesign-139"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "mute-player"
+  },
+  {
+    "en": "Guild Recruitment",
+    "zh": "公会招募",
+    "domains": [
+      "gamedesign-139"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "guild-recruitment"
+  },
+  {
+    "en": "Guild Charter",
+    "zh": "公会章程",
+    "domains": [
+      "gamedesign-139"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "guild-charter"
+  },
+  {
+    "en": "Guild Contribution",
+    "zh": "公会贡献",
+    "domains": [
+      "gamedesign-139"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "guild-contribution"
+  },
+  {
+    "en": "Guild Level",
+    "zh": "公会等级",
+    "domains": [
+      "gamedesign-139"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "guild-level"
+  },
+  {
+    "en": "Guild Quest",
+    "zh": "公会任务",
+    "domains": [
+      "gamedesign-139"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "guild-quest"
+  },
+  {
+    "en": "Guild Skill",
+    "zh": "公会技能",
+    "domains": [
+      "gamedesign-139"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "guild-skill"
+  },
+  {
+    "en": "Guild Tax",
+    "zh": "公会税",
+    "domains": [
+      "gamedesign-139"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "guild-tax"
+  },
+  {
+    "en": "Guild Leader",
+    "zh": "公会会长",
+    "domains": [
+      "gamedesign-139"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "guild-leader"
+  },
+  {
+    "en": "Officer",
+    "zh": "公会官员",
+    "domains": [
+      "gamedesign-139"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "officer"
+  },
+  {
+    "en": "Guild Invitation",
+    "zh": "公会邀请",
+    "domains": [
+      "gamedesign-139"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "guild-invitation"
+  },
+  {
+    "en": "Guild Emblem",
+    "zh": "公会徽记",
+    "domains": [
+      "gamedesign-139"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "guild-emblem"
+  },
+  {
+    "en": "Guild Roster",
+    "zh": "公会成员名册",
+    "domains": [
+      "gamedesign-139"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "guild-roster"
+  },
+  {
+    "en": "Diplomatic Relation",
+    "zh": "外交关系",
+    "domains": [
+      "gamedesign-139"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "diplomatic-relation"
+  },
+  {
+    "en": "Non-Aggression Pact",
+    "zh": "互不侵犯条约",
+    "domains": [
+      "gamedesign-139"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "non-aggression-pact"
+  },
+  {
+    "en": "Mutual Defense Pact",
+    "zh": "共同防御条约",
+    "domains": [
+      "gamedesign-139"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "mutual-defense-pact"
+  },
+  {
+    "en": "Ceasefire",
+    "zh": "停火",
+    "domains": [
+      "gamedesign-139"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "ceasefire"
+  },
+  {
+    "en": "Peace Treaty",
+    "zh": "和平条约",
+    "domains": [
+      "gamedesign-139"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "peace-treaty"
+  },
+  {
+    "en": "Declaration of War",
+    "zh": "宣战",
+    "domains": [
+      "gamedesign-139"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "declaration-of-war"
+  },
+  {
+    "en": "Vassalage",
+    "zh": "附庸关系",
+    "domains": [
+      "gamedesign-139"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "vassalage"
+  },
+  {
+    "en": "Tribute",
+    "zh": "朝贡",
+    "domains": [
+      "gamedesign-139"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "tribute"
+  },
+  {
+    "en": "Player Contract",
+    "zh": "玩家契约",
+    "domains": [
+      "gamedesign-139"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "player-contract"
+  },
+  {
+    "en": "Companion Approval",
+    "zh": "同伴认可度",
+    "domains": [
+      "gamedesign-139"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "companion-approval"
+  },
+  {
+    "en": "Romance Option",
+    "zh": "恋爱选项",
+    "domains": [
+      "gamedesign-139"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "romance-option"
+  },
+  {
+    "en": "Gift Preference",
+    "zh": "礼物偏好",
+    "domains": [
+      "gamedesign-139"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "gift-preference"
+  },
+  {
+    "en": "Relationship Decay",
+    "zh": "关系衰减",
+    "domains": [
+      "gamedesign-139"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "relationship-decay"
+  },
+  {
+    "en": "Rivalry",
+    "zh": "竞争关系",
+    "domains": [
+      "gamedesign-139"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "rivalry"
+  },
+  {
+    "en": "Social Hub",
+    "zh": "社交中心",
+    "domains": [
+      "gamedesign-139"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "social-hub"
+  },
+  {
+    "en": "Party Chat",
+    "zh": "队伍聊天",
+    "domains": [
+      "gamedesign-139"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "party-chat"
+  },
+  {
+    "en": "Guild Chat",
+    "zh": "公会聊天",
+    "domains": [
+      "gamedesign-139"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "guild-chat"
+  },
+  {
+    "en": "Trade Chat",
+    "zh": "交易频道",
+    "domains": [
+      "gamedesign-139"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "trade-chat"
+  },
+  {
+    "en": "Quick Chat",
+    "zh": "快捷聊天",
+    "domains": [
+      "gamedesign-139"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "quick-chat"
+  },
+  {
+    "en": "Chat Wheel",
+    "zh": "聊天轮盘",
+    "domains": [
+      "gamedesign-139"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "chat-wheel"
+  },
+  {
+    "en": "Quest Expiration",
+    "zh": "任务过期",
+    "domains": [
+      "gamedesign-138"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "quest-expiration"
+  },
+  {
+    "en": "Quest Step",
+    "zh": "任务步骤",
+    "domains": [
+      "gamedesign-138"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "quest-step"
+  },
+  {
+    "en": "Quest Item Drop",
+    "zh": "任务物品掉落",
+    "domains": [
+      "gamedesign-138"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "quest-item-drop"
+  },
+  {
+    "en": "Quest Location",
+    "zh": "任务地点",
+    "domains": [
+      "gamedesign-138"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "quest-location"
+  },
+  {
+    "en": "Quest Limit",
+    "zh": "任务数量上限",
+    "domains": [
+      "gamedesign-138"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "quest-limit"
+  },
+  {
+    "en": "Quest Pinning",
+    "zh": "置顶任务",
+    "domains": [
+      "gamedesign-138"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "quest-pinning"
+  },
+  {
+    "en": "Quest Cooldown",
+    "zh": "任务冷却",
+    "domains": [
+      "gamedesign-138"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "quest-cooldown"
+  },
+  {
+    "en": "Shared Progress",
+    "zh": "共享进度",
+    "domains": [
+      "gamedesign-138"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "shared-progress"
+  },
+  {
+    "en": "Kill Credit",
+    "zh": "击杀归属",
+    "domains": [
+      "gamedesign-138"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "kill-credit"
+  },
+  {
+    "en": "Objective Update",
+    "zh": "目标更新",
+    "domains": [
+      "gamedesign-138"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "objective-update"
+  },
+  {
+    "en": "Hidden Objective",
+    "zh": "隐藏目标",
+    "domains": [
+      "gamedesign-138"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "hidden-objective"
+  },
+  {
+    "en": "Collection Quest",
+    "zh": "收集任务",
+    "domains": [
+      "gamedesign-138",
+      "gamedesign-119"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "aliases": [
+      "Gathering Quest"
+    ],
+    "id": "collection-quest"
+  },
+  {
+    "en": "Mission Debriefing",
+    "zh": "任务复盘",
+    "domains": [
+      "gamedesign-138"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "mission-debriefing"
+  },
+  {
+    "en": "Auto-Pathing",
+    "zh": "自动寻路",
+    "domains": [
+      "gamedesign-138"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "auto-pathing"
+  },
+  {
+    "en": "Build Archetype",
+    "zh": "构筑原型",
+    "domains": [
+      "gamedesign-134"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "build-archetype"
+  },
+  {
+    "en": "Build-Around Card",
+    "zh": "构筑核心卡",
+    "domains": [
+      "gamedesign-134"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "build-around-card"
+  },
+  {
+    "en": "Combo Piece",
+    "zh": "组合技组件",
+    "domains": [
+      "gamedesign-134"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "combo-piece"
+  },
+  {
+    "en": "Engine Card",
+    "zh": "引擎卡",
+    "domains": [
+      "gamedesign-134"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "engine-card"
+  },
+  {
+    "en": "Tech Card",
+    "zh": "针对卡",
+    "domains": [
+      "gamedesign-134"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tech-card"
+  },
+  {
+    "en": "Key Card",
+    "zh": "关键卡",
+    "domains": [
+      "gamedesign-134"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "key-card"
+  },
+  {
+    "en": "Card Generation",
+    "zh": "生成卡牌",
+    "domains": [
+      "gamedesign-134"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "card-generation"
+  },
+  {
+    "en": "Card Duplication",
+    "zh": "复制卡牌",
+    "domains": [
+      "gamedesign-134"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "card-duplication"
+  },
+  {
+    "en": "Deck Size",
+    "zh": "牌库大小",
+    "domains": [
+      "gamedesign-134"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "deck-size"
+  },
+  {
+    "en": "Main Deck",
+    "zh": "主牌组",
+    "domains": [
+      "gamedesign-134"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "main-deck"
+  },
+  {
+    "en": "Extra Deck",
+    "zh": "额外牌组",
+    "domains": [
+      "gamedesign-134"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "extra-deck"
+  },
+  {
+    "en": "Singleton Deck",
+    "zh": "单例卡组",
+    "domains": [
+      "gamedesign-134"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "singleton-deck"
+  },
+  {
+    "en": "Mill Deck",
+    "zh": "磨牌卡组",
+    "domains": [
+      "gamedesign-134"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "mill-deck"
+  },
+  {
+    "en": "Burn Deck",
+    "zh": "直伤卡组",
+    "domains": [
+      "gamedesign-134"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "burn-deck"
+  },
+  {
+    "en": "Ramp Deck",
+    "zh": "跳费卡组",
+    "domains": [
+      "gamedesign-134"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ramp-deck"
+  },
+  {
+    "en": "Tempo Deck",
+    "zh": "节奏卡组",
+    "domains": [
+      "gamedesign-134"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tempo-deck"
+  },
+  {
+    "en": "Token Deck",
+    "zh": "衍生物卡组",
+    "domains": [
+      "gamedesign-134"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "token-deck"
+  },
+  {
+    "en": "Discard Deck",
+    "zh": "弃牌卡组",
+    "domains": [
+      "gamedesign-134"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "discard-deck"
+  },
+  {
+    "en": "Tribal Deck",
+    "zh": "部族卡组",
+    "domains": [
+      "gamedesign-134"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tribal-deck"
+  },
+  {
+    "en": "Toolbox Deck",
+    "zh": "工具箱卡组",
+    "domains": [
+      "gamedesign-134"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "toolbox-deck"
+  },
+  {
+    "en": "One-Turn Kill",
+    "zh": "一回合击杀",
+    "domains": [
+      "gamedesign-134"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "one-turn-kill"
+  },
+  {
+    "en": "Mana Screw",
+    "zh": "缺费卡手",
+    "domains": [
+      "gamedesign-134"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "mana-screw"
+  }
+]

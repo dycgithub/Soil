@@ -1,0 +1,1122 @@
+[
+  {
+    "en": "Feature perturbation",
+    "zh": "特征扰动",
+    "domains": [
+      "ai-44"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "feature-perturbation"
+  },
+  {
+    "en": "Label preserving transform",
+    "zh": "标签保持变换",
+    "domains": [
+      "ai-44"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "label-preserving-transform"
+  },
+  {
+    "en": "Adversarial augmentation",
+    "zh": "对抗增强",
+    "domains": [
+      "ai-44"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "adversarial-augmentation"
+  },
+  {
+    "en": "Hyperparameter",
+    "zh": "超参数",
+    "domains": [
+      "ai-63"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "hyperparameter"
+  },
+  {
+    "en": "Hyperparameter optimization",
+    "zh": "超参数优化",
+    "domains": [
+      "ai-63"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "hyperparameter-optimization"
+  },
+  {
+    "en": "Grid search",
+    "zh": "网格搜索",
+    "domains": [
+      "ai-63"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "grid-search"
+  },
+  {
+    "en": "Random search",
+    "zh": "随机搜索",
+    "domains": [
+      "ai-63"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "random-search"
+  },
+  {
+    "en": "Sequential model based optimization",
+    "zh": "序贯模型优化",
+    "domains": [
+      "ai-63"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "sequential-model-based-optimization"
+  },
+  {
+    "en": "Tree Parzen estimator",
+    "zh": "树结构Parzen估计器",
+    "domains": [
+      "ai-63"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "tree-parzen-estimator"
+  },
+  {
+    "en": "Gaussian process optimization",
+    "zh": "高斯过程优化",
+    "domains": [
+      "ai-63"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gaussian-process-optimization"
+  },
+  {
+    "en": "Hyperband",
+    "zh": "超参数带宽搜索",
+    "domains": [
+      "ai-63"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "hyperband"
+  },
+  {
+    "en": "Successive halving",
+    "zh": "逐次减半",
+    "domains": [
+      "ai-63"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "successive-halving"
+  },
+  {
+    "en": "Population based training",
+    "zh": "基于种群训练",
+    "domains": [
+      "ai-63"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "population-based-training"
+  },
+  {
+    "en": "Learning rate tuning",
+    "zh": "学习率调优",
+    "domains": [
+      "ai-63"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "learning-rate-tuning"
+  },
+  {
+    "en": "Batch size tuning",
+    "zh": "批大小调优",
+    "domains": [
+      "ai-63"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "batch-size-tuning"
+  },
+  {
+    "en": "Architecture search",
+    "zh": "架构搜索",
+    "domains": [
+      "ai-63"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "architecture-search"
+  },
+  {
+    "en": "Configuration space",
+    "zh": "配置空间",
+    "domains": [
+      "ai-63"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "configuration-space"
+  },
+  {
+    "en": "Trial",
+    "zh": "试验",
+    "domains": [
+      "ai-63"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "trial"
+  },
+  {
+    "en": "Study",
+    "zh": "实验研究",
+    "domains": [
+      "ai-63"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "study"
+  },
+  {
+    "en": "Pruner",
+    "zh": "剪枝器",
+    "domains": [
+      "ai-63"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pruner"
+  },
+  {
+    "en": "Early stopping callback",
+    "zh": "提前停止回调",
+    "domains": [
+      "ai-63"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "early-stopping-callback"
+  },
+  {
+    "en": "Hyperparameter importance",
+    "zh": "超参数重要性",
+    "domains": [
+      "ai-63"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "hyperparameter-importance"
+  },
+  {
+    "en": "Nested cross validation",
+    "zh": "嵌套交叉验证",
+    "domains": [
+      "ai-63"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "nested-cross-validation"
+  },
+  {
+    "en": "Binary classifier",
+    "zh": "二分类器",
+    "domains": [
+      "ai-45"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "binary-classifier"
+  },
+  {
+    "en": "Multiclass classifier",
+    "zh": "多类分类器",
+    "domains": [
+      "ai-45"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "multiclass-classifier"
+  },
+  {
+    "en": "Multilabel classifier",
+    "zh": "多标签分类器",
+    "domains": [
+      "ai-45"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "multilabel-classifier"
+  },
+  {
+    "en": "Probabilistic classifier",
+    "zh": "概率分类器",
+    "domains": [
+      "ai-45"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "probabilistic-classifier"
+  },
+  {
+    "en": "Generative classifier",
+    "zh": "生成式分类器",
+    "domains": [
+      "ai-45"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "generative-classifier"
+  },
+  {
+    "en": "Discriminative classifier",
+    "zh": "判别式分类器",
+    "domains": [
+      "ai-45"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "discriminative-classifier"
+  },
+  {
+    "en": "Calibrated classifier",
+    "zh": "校准分类器",
+    "domains": [
+      "ai-45"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "calibrated-classifier"
+  },
+  {
+    "en": "Classifier calibration",
+    "zh": "分类器校准",
+    "domains": [
+      "ai-45"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "classifier-calibration"
+  },
+  {
+    "en": "Platt scaling",
+    "zh": "Platt缩放",
+    "domains": [
+      "ai-45"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "platt-scaling"
+  },
+  {
+    "en": "Isotonic calibration",
+    "zh": "保序校准",
+    "domains": [
+      "ai-45"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "isotonic-calibration"
+  },
+  {
+    "en": "Margin classifier",
+    "zh": "间隔分类器",
+    "domains": [
+      "ai-45"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "margin-classifier"
+  },
+  {
+    "en": "Reject option",
+    "zh": "拒识选项",
+    "domains": [
+      "ai-45"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "reject-option"
+  },
+  {
+    "en": "Cost sensitive classification",
+    "zh": "代价敏感分类",
+    "domains": [
+      "ai-45"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cost-sensitive-classification"
+  },
+  {
+    "en": "Ordinal classification",
+    "zh": "序数分类",
+    "domains": [
+      "ai-45"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "ordinal-classification"
+  },
+  {
+    "en": "Few shot classifier",
+    "zh": "少样本分类器",
+    "domains": [
+      "ai-45"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "few-shot-classifier"
+  },
+  {
+    "en": "Imbalanced classification",
+    "zh": "不平衡分类",
+    "domains": [
+      "ai-45"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "imbalanced-classification"
+  },
+  {
+    "en": "Regression estimator",
+    "zh": "回归估计器",
+    "domains": [
+      "ai-46"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "regression-estimator"
+  },
+  {
+    "en": "Regularized regression",
+    "zh": "正则化回归",
+    "domains": [
+      "ai-46"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "regularized-regression"
+  },
+  {
+    "en": "Generalized linear model",
+    "zh": "广义线性模型",
+    "domains": [
+      "ai-46"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "generalized-linear-model"
+  },
+  {
+    "en": "Generalized additive model",
+    "zh": "广义加性模型",
+    "domains": [
+      "ai-46"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "generalized-additive-model"
+  },
+  {
+    "en": "Robust regression model",
+    "zh": "稳健回归模型",
+    "domains": [
+      "ai-46"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "robust-regression-model"
+  },
+  {
+    "en": "Spline regression",
+    "zh": "样条回归",
+    "domains": [
+      "ai-46"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "spline-regression"
+  },
+  {
+    "en": "Kernel regression",
+    "zh": "核回归",
+    "domains": [
+      "ai-46"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "kernel-regression"
+  },
+  {
+    "en": "Local regression",
+    "zh": "局部回归",
+    "domains": [
+      "ai-46"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "local-regression"
+  },
+  {
+    "en": "Isotonic regression model",
+    "zh": "保序回归模型",
+    "domains": [
+      "ai-46"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "isotonic-regression-model"
+  },
+  {
+    "en": "Tobit regression",
+    "zh": "Tobit回归",
+    "domains": [
+      "ai-46"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "tobit-regression"
+  },
+  {
+    "en": "Hard clustering",
+    "zh": "硬聚类",
+    "domains": [
+      "ai-47"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "hard-clustering"
+  },
+  {
+    "en": "Soft clustering",
+    "zh": "软聚类",
+    "domains": [
+      "ai-47"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "soft-clustering"
+  },
+  {
+    "en": "Centroid based clustering",
+    "zh": "基于中心聚类",
+    "domains": [
+      "ai-47"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "centroid-based-clustering"
+  },
+  {
+    "en": "Density based clustering",
+    "zh": "基于密度聚类",
+    "domains": [
+      "ai-47"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "density-based-clustering"
+  },
+  {
+    "en": "Graph clustering",
+    "zh": "图聚类",
+    "domains": [
+      "ai-47"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "graph-clustering"
+  },
+  {
+    "en": "Consensus clustering",
+    "zh": "共识聚类",
+    "domains": [
+      "ai-47"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "consensus-clustering"
+  },
+  {
+    "en": "Cluster validity",
+    "zh": "聚类有效性",
+    "domains": [
+      "ai-47"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cluster-validity"
+  },
+  {
+    "en": "Cluster stability",
+    "zh": "聚类稳定性",
+    "domains": [
+      "ai-47"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cluster-stability"
+  },
+  {
+    "en": "Linear discriminant embedding",
+    "zh": "线性判别嵌入",
+    "domains": [
+      "ai-48"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "linear-discriminant-embedding"
+  },
+  {
+    "en": "Canonical correlation analysis",
+    "zh": "典型相关分析",
+    "domains": [
+      "ai-48"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "canonical-correlation-analysis"
+  },
+  {
+    "en": "Random projection",
+    "zh": "随机投影",
+    "domains": [
+      "ai-48"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "random-projection"
+  },
+  {
+    "en": "Sparse random projection",
+    "zh": "稀疏随机投影",
+    "domains": [
+      "ai-48"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "sparse-random-projection"
+  },
+  {
+    "en": "Johnson Lindenstrauss lemma",
+    "zh": "Johnson-Lindenstrauss引理",
+    "domains": [
+      "ai-48"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "johnson-lindenstrauss-lemma"
+  },
+  {
+    "en": "Feature agglomeration",
+    "zh": "特征凝聚",
+    "domains": [
+      "ai-48"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "feature-agglomeration"
+  },
+  {
+    "en": "Truncated SVD",
+    "zh": "截断奇异值分解",
+    "domains": [
+      "ai-48"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "truncated-svd"
+  },
+  {
+    "en": "Kernel multidimensional scaling",
+    "zh": "核多维尺度分析",
+    "domains": [
+      "ai-48"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "kernel-multidimensional-scaling"
+  },
+  {
+    "en": "Hessian LLE",
+    "zh": "Hessian局部线性嵌入",
+    "domains": [
+      "ai-48"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "hessian-lle"
+  },
+  {
+    "en": "Modified LLE",
+    "zh": "修正局部线性嵌入",
+    "domains": [
+      "ai-48"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "modified-lle"
+  },
+  {
+    "en": "Spectral embedding",
+    "zh": "谱嵌入",
+    "domains": [
+      "ai-48"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "spectral-embedding"
+  },
+  {
+    "en": "Diffusion maps",
+    "zh": "扩散映射",
+    "domains": [
+      "ai-48"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "diffusion-maps"
+  },
+  {
+    "en": "Laplacian eigenmaps",
+    "zh": "拉普拉斯特征映射",
+    "domains": [
+      "ai-48"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "laplacian-eigenmaps"
+  },
+  {
+    "en": "Neighborhood components analysis",
+    "zh": "邻域成分分析",
+    "domains": [
+      "ai-48"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "neighborhood-components-analysis"
+  },
+  {
+    "en": "Training objective",
+    "zh": "训练目标",
+    "domains": [
+      "ai-64"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "training-objective"
+  },
+  {
+    "en": "Training loop",
+    "zh": "训练循环",
+    "domains": [
+      "ai-64"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "training-loop"
+  },
+  {
+    "en": "Gradient update",
+    "zh": "梯度更新",
+    "domains": [
+      "ai-64"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gradient-update"
+  },
+  {
+    "en": "Forward pass",
+    "zh": "前向传播",
+    "domains": [
+      "ai-64"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "forward-pass"
+  },
+  {
+    "en": "Gradient checkpointing",
+    "zh": "梯度检查点",
+    "domains": [
+      "ai-64"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gradient-checkpointing"
+  },
+  {
+    "en": "Mixed precision training",
+    "zh": "混合精度训练",
+    "domains": [
+      "ai-64"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "mixed-precision-training"
+  },
+  {
+    "en": "Distributed training",
+    "zh": "分布式训练",
+    "domains": [
+      "ai-64"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "distributed-training"
+  },
+  {
+    "en": "Transfer learning",
+    "zh": "迁移学习",
+    "domains": [
+      "ai-64"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "transfer-learning"
+  },
+  {
+    "en": "Sequence model",
+    "zh": "序列模型",
+    "domains": [
+      "ai-55"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "sequence-model"
+  }
+]

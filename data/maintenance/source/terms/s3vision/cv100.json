@@ -1,0 +1,11 @@
+[
+{"id": "intrinsic-calibration", "en": "Intrinsic Calibration", "zh": "内参标定", "domains": ["26相机标定"], "types": ["method"], "technologies": ["computer-vision"]},
+{"id": "extrinsic-calibration", "en": "Extrinsic Calibration", "zh": "外参标定", "domains": ["26相机标定"], "types": ["method"], "technologies": ["computer-vision"]},
+{"id": "stereo-camera-calibration", "en": "Stereo Camera Calibration", "zh": "双目相机标定", "domains": ["26相机标定"], "types": ["method"], "technologies": ["computer-vision"]},
+{"id": "hand-eye-calibration", "en": "Hand-Eye Calibration", "zh": "手眼标定", "domains": ["26相机标定"], "types": ["method"], "technologies": ["computer-vision"]},
+{"id": "online-camera-calibration", "en": "Online Camera Calibration", "zh": "在线相机标定", "domains": ["26相机标定"], "types": ["method"], "technologies": ["computer-vision"]},
+{"id": "self-calibration", "en": "Self-Calibration", "zh": "自标定", "domains": ["26相机标定"], "types": ["method"], "technologies": ["computer-vision"]},
+{"id": "auto-calibration", "en": "Auto Calibration", "zh": "自动标定", "domains": ["26相机标定"], "types": ["method"], "technologies": ["computer-vision"]},
+{"id": "calibration-target", "en": "Calibration Target", "zh": "标定靶", "domains": ["26相机标定"], "types": ["method"], "technologies": ["computer-vision"]},
+{"id": "calibration-reprojection-error", "en": "Calibration Reprojection Error", "zh": "标定重投影误差", "domains": ["26相机标定"], "types": ["method"], "technologies": ["computer-vision"]}
+]

@@ -1,0 +1,1122 @@
+[
+  {
+    "en": "MTL4CommandQueue",
+    "zh": "Metal4命令队列",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtl4commandqueue"
+  },
+  {
+    "en": "MTL4CommandBuffer",
+    "zh": "Metal4命令缓冲区",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtl4commandbuffer"
+  },
+  {
+    "en": "MTL4CommandAllocator",
+    "zh": "Metal4命令分配器",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtl4commandallocator"
+  },
+  {
+    "en": "MTL4RenderCommandEncoder",
+    "zh": "Metal4渲染命令编码器",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtl4rendercommandencoder"
+  },
+  {
+    "en": "MTL4ComputeCommandEncoder",
+    "zh": "Metal4计算命令编码器",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtl4computecommandencoder"
+  },
+  {
+    "en": "MTL4MachineLearningCommandEncoder",
+    "zh": "Metal4机器学习命令编码器",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtl4machinelearningcommandencoder"
+  },
+  {
+    "en": "MTLDynamicLibrary",
+    "zh": "Metal动态库",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtldynamiclibrary"
+  },
+  {
+    "en": "MTLBinaryArchive",
+    "zh": "Metal二进制归档",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtlbinaryarchive"
+  },
+  {
+    "en": "MTLIOCommandQueue Metal",
+    "zh": "IO命令队列",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtliocommandqueue-metal"
+  },
+  {
+    "en": "MTLIOCommandBuffer Metal",
+    "zh": "IO命令缓冲区",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtliocommandbuffer-metal"
+  },
+  {
+    "en": "MTLIOFileHandle Metal",
+    "zh": "IO文件句柄",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtliofilehandle-metal"
+  },
+  {
+    "en": "MTLIOFileHandleDescriptor Metal",
+    "zh": "IO文件句柄描述符",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtliofilehandledescriptor-metal"
+  },
+  {
+    "en": "MTLIOFileHandleQueue Metal",
+    "zh": "IO文件句柄队列",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtliofilehandlequeue-metal"
+  },
+  {
+    "en": "MTLIOCompressionContext Metal",
+    "zh": "IO压缩上下文",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtliocompressioncontext-metal"
+  },
+  {
+    "en": "MTLIOPriority Metal",
+    "zh": "IO优先级",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtliopriority-metal"
+  },
+  {
+    "en": "MTLIOStatus Metal",
+    "zh": "IO状态",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtliostatus-metal"
+  },
+  {
+    "en": "MTLSharedTextureHandle",
+    "zh": "Metal共享纹理句柄",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtlsharedtexturehandle"
+  },
+  {
+    "en": "MTLSharedEventHandle",
+    "zh": "Metal共享事件句柄",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtlsharedeventhandle"
+  },
+  {
+    "en": "MTLArgument",
+    "zh": "Metal参数",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtlargument"
+  },
+  {
+    "en": "MTLStructType",
+    "zh": "Metal结构类型",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtlstructtype"
+  },
+  {
+    "en": "MTLArrayType",
+    "zh": "Metal数组类型",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtlarraytype"
+  },
+  {
+    "en": "MTLTextureReferenceType",
+    "zh": "Metal纹理引用类型",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtltexturereferencetype"
+  },
+  {
+    "en": "MTLSamplerStateType",
+    "zh": "Metal采样器状态类型",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtlsamplerstatetype"
+  },
+  {
+    "en": "MTLPointerType",
+    "zh": "Metal指针类型",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtlpointertype"
+  },
+  {
+    "en": "MTLRenderPipelineColorAttachmentDescriptor",
+    "zh": "Metal颜色附件管线描述符",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtlrenderpipelinecolorattachmentdescriptor"
+  },
+  {
+    "en": "MTLShaderValidation",
+    "zh": "Metal着色器验证",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtlshadervalidation"
+  },
+  {
+    "en": "MTLLanguageVersion",
+    "zh": "Metal语言版本",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtllanguageversion"
+  },
+  {
+    "en": "MSL function",
+    "zh": "MSL函数",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "msl-function"
+  },
+  {
+    "en": "MSL address space",
+    "zh": "MSL地址空间",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "msl-address-space"
+  },
+  {
+    "en": "MSL attribute",
+    "zh": "MSL属性",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "msl-attribute"
+  },
+  {
+    "en": "MSL template",
+    "zh": "MSL模板",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "msl-template"
+  },
+  {
+    "en": "MSL threadgroup",
+    "zh": "MSL线程组",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "msl-threadgroup"
+  },
+  {
+    "en": "MSL simdgroup",
+    "zh": "MSL SIMD组",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "msl-simdgroup-msl"
+  },
+  {
+    "en": "MSL texture access",
+    "zh": "MSL纹理访问",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "msl-texture-access"
+  },
+  {
+    "en": "MSL raster order group",
+    "zh": "MSL光栅顺序组",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "msl-raster-order-group"
+  },
+  {
+    "en": "MSL function constant",
+    "zh": "MSL函数常量",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "msl-function-constant"
+  },
+  {
+    "en": "cellular noise",
+    "zh": "细胞噪声",
+    "domains": [
+      "graphics-18"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "cellular-noise"
+  },
+  {
+    "en": "wavelet noise",
+    "zh": "小波噪声",
+    "domains": [
+      "graphics-18"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "wavelet-noise"
+  },
+  {
+    "en": "fractal noise",
+    "zh": "分形噪声",
+    "domains": [
+      "graphics-18"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "fractal-noise"
+  },
+  {
+    "en": "fractional Brownian motion",
+    "zh": "分数布朗运动",
+    "domains": [
+      "graphics-18"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "fractional-brownian-motion"
+  },
+  {
+    "en": "hybrid multifractal",
+    "zh": "混合分形",
+    "domains": [
+      "graphics-18"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "hybrid-multifractal"
+  },
+  {
+    "en": "heterogeneous multifractal",
+    "zh": "异质分形",
+    "domains": [
+      "graphics-18"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "heterogeneous-multifractal"
+  },
+  {
+    "en": "turbulence noise",
+    "zh": "湍流噪声",
+    "domains": [
+      "graphics-18"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "turbulence-noise"
+  },
+  {
+    "en": "flow noise",
+    "zh": "流动噪声",
+    "domains": [
+      "graphics-18"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "flow-noise"
+  },
+  {
+    "en": "periodic noise",
+    "zh": "周期噪声",
+    "domains": [
+      "graphics-18"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "periodic-noise"
+  },
+  {
+    "en": "noise derivative",
+    "zh": "噪声导数",
+    "domains": [
+      "graphics-18"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "noise-derivative"
+  },
+  {
+    "en": "noise octave",
+    "zh": "噪声倍频",
+    "domains": [
+      "graphics-18"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "noise-octave"
+  },
+  {
+    "en": "noise persistence",
+    "zh": "噪声持续度",
+    "domains": [
+      "graphics-18"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "noise-persistence"
+  },
+  {
+    "en": "noise lacunarity",
+    "zh": "噪声间隙度",
+    "domains": [
+      "graphics-18"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "noise-lacunarity"
+  },
+  {
+    "en": "noise domain warp",
+    "zh": "噪声域扭曲",
+    "domains": [
+      "graphics-18"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "noise-domain-warp"
+  },
+  {
+    "en": "offline renderer",
+    "zh": "离线渲染器",
+    "domains": [
+      "graphics-71"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "offline-renderer"
+  },
+  {
+    "en": "production renderer",
+    "zh": "生产级渲染器",
+    "domains": [
+      "graphics-71"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "production-renderer"
+  },
+  {
+    "en": "REYES rendering",
+    "zh": "REYES渲染",
+    "domains": [
+      "graphics-71"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "reyes-rendering"
+  },
+  {
+    "en": "micropolygon renderer",
+    "zh": "微多边形渲染器",
+    "domains": [
+      "graphics-71"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "micropolygon-renderer"
+  },
+  {
+    "en": "bucket rendering",
+    "zh": "桶式渲染",
+    "domains": [
+      "graphics-71"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "bucket-rendering"
+  },
+  {
+    "en": "scanline renderer",
+    "zh": "扫描线渲染器",
+    "domains": [
+      "graphics-71"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "scanline-renderer"
+  },
+  {
+    "en": "raster image renderer",
+    "zh": "光栅图像渲染器",
+    "domains": [
+      "graphics-71"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "raster-image-renderer"
+  },
+  {
+    "en": "spectral renderer",
+    "zh": "光谱渲染器",
+    "domains": [
+      "graphics-71"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "spectral-renderer"
+  },
+  {
+    "en": "physically based renderer",
+    "zh": "基于物理渲染器",
+    "domains": [
+      "graphics-71"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "physically-based-renderer"
+  },
+  {
+    "en": "CPU renderer",
+    "zh": "CPU渲染器",
+    "domains": [
+      "graphics-71"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "cpu-renderer"
+  },
+  {
+    "en": "GPU renderer",
+    "zh": "GPU渲染器",
+    "domains": [
+      "graphics-71"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "gpu-renderer"
+  },
+  {
+    "en": "render farm",
+    "zh": "渲染农场",
+    "domains": [
+      "graphics-71"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "render-farm"
+  },
+  {
+    "en": "frame chunk",
+    "zh": "帧分块",
+    "domains": [
+      "graphics-71"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "frame-chunk"
+  },
+  {
+    "en": "AOV output",
+    "zh": "AOV输出",
+    "domains": [
+      "graphics-71"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "aov-output"
+  },
+  {
+    "en": "cryptomatte",
+    "zh": "Cryptomatte通道",
+    "domains": [
+      "graphics-71"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "cryptomatte"
+  },
+  {
+    "en": "deep image",
+    "zh": "深度图像",
+    "domains": [
+      "graphics-71"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "deep-image"
+  },
+  {
+    "en": "multi-part EXR",
+    "zh": "多部分EXR",
+    "domains": [
+      "graphics-71"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "multi-part-exr"
+  },
+  {
+    "en": "OpenGL core profile",
+    "zh": "OpenGL核心配置",
+    "domains": [
+      "graphics-opengl"
+    ],
+    "technologies": [
+      "opengl"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "opengl-core-profile"
+  },
+  {
+    "en": "OpenGL compatibility profile",
+    "zh": "OpenGL兼容配置",
+    "domains": [
+      "graphics-opengl"
+    ],
+    "technologies": [
+      "opengl"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "opengl-compatibility-profile"
+  },
+  {
+    "en": "GLX context",
+    "zh": "GLX上下文",
+    "domains": [
+      "graphics-opengl"
+    ],
+    "technologies": [
+      "opengl"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "glx-context"
+  },
+  {
+    "en": "WGL context",
+    "zh": "WGL上下文",
+    "domains": [
+      "graphics-opengl"
+    ],
+    "technologies": [
+      "opengl"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "wgl-context"
+  },
+  {
+    "en": "EGL context",
+    "zh": "EGL上下文",
+    "domains": [
+      "graphics-opengl"
+    ],
+    "technologies": [
+      "opengl"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "egl-context"
+  },
+  {
+    "en": "EGL display",
+    "zh": "EGL显示",
+    "domains": [
+      "graphics-opengl"
+    ],
+    "technologies": [
+      "opengl"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "egl-display"
+  },
+  {
+    "en": "EGL surface",
+    "zh": "EGL表面",
+    "domains": [
+      "graphics-opengl"
+    ],
+    "technologies": [
+      "opengl"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "egl-surface"
+  },
+  {
+    "en": "EGL config",
+    "zh": "EGL配置",
+    "domains": [
+      "graphics-opengl"
+    ],
+    "technologies": [
+      "opengl"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "egl-config"
+  },
+  {
+    "en": "EGL image",
+    "zh": "EGL图像",
+    "domains": [
+      "graphics-opengl"
+    ],
+    "technologies": [
+      "opengl"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "egl-image"
+  },
+  {
+    "en": "EGL sync",
+    "zh": "EGL同步",
+    "domains": [
+      "graphics-opengl"
+    ],
+    "technologies": [
+      "opengl"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "egl-sync"
+  },
+  {
+    "en": "GLSL version",
+    "zh": "GLSL版本",
+    "domains": [
+      "graphics-opengl"
+    ],
+    "technologies": [
+      "opengl"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "glsl-version"
+  },
+  {
+    "en": "GLSL preprocessor",
+    "zh": "GLSL预处理器",
+    "domains": [
+      "graphics-opengl"
+    ],
+    "technologies": [
+      "opengl"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "glsl-preprocessor"
+  },
+  {
+    "en": "GLSL qualifier",
+    "zh": "GLSL限定符",
+    "domains": [
+      "graphics-opengl"
+    ],
+    "technologies": [
+      "opengl"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "glsl-qualifier"
+  }
+]

@@ -1,0 +1,1442 @@
+[
+  {
+    "en": "Lightmass Replace",
+    "zh": "Lightmass 替换表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "lightmass-replace"
+  },
+  {
+    "en": "Linear Interpolate",
+    "zh": "线性插值表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "linear-interpolate"
+  },
+  {
+    "en": "Make Material Attributes",
+    "zh": "构造材质属性表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "make-material-attributes"
+  },
+  {
+    "en": "Material Attribute Layers",
+    "zh": "材质属性图层表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "material-attribute-layers"
+  },
+  {
+    "en": "Material Layer Blend",
+    "zh": "材质图层混合表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "material-layer-blend"
+  },
+  {
+    "en": "Material Layer Switch",
+    "zh": "材质图层切换表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "material-layer-switch"
+  },
+  {
+    "en": "Material Proxy Replace",
+    "zh": "材质代理替换表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "material-proxy-replace"
+  },
+  {
+    "en": "Material Quality Switch",
+    "zh": "材质质量切换表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "material-quality-switch"
+  },
+  {
+    "en": "Max",
+    "zh": "最大值表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "max"
+  },
+  {
+    "en": "Min",
+    "zh": "最小值表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "min"
+  },
+  {
+    "en": "Mirror",
+    "zh": "镜像表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "mirror"
+  },
+  {
+    "en": "Multiply",
+    "zh": "乘法表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "multiply"
+  },
+  {
+    "en": "Noise",
+    "zh": "噪声表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "noise"
+  },
+  {
+    "en": "Object Bounds",
+    "zh": "对象边界表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "object-bounds"
+  },
+  {
+    "en": "Object Orientation",
+    "zh": "对象朝向表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "object-orientation"
+  },
+  {
+    "en": "Object Position WS",
+    "zh": "对象世界位置表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "object-position-ws"
+  },
+  {
+    "en": "Object Radius",
+    "zh": "对象半径表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "object-radius"
+  },
+  {
+    "en": "Object Scale",
+    "zh": "对象缩放表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "object-scale"
+  },
+  {
+    "en": "ObjectSize",
+    "zh": "对象尺寸表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "objectsize"
+  },
+  {
+    "en": "OneMinus",
+    "zh": "一减表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "oneminus"
+  },
+  {
+    "en": "Panner",
+    "zh": "纹理平移表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "panner"
+  },
+  {
+    "en": "Particle Color",
+    "zh": "粒子颜色表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "particle-color"
+  },
+  {
+    "en": "Particle Direction",
+    "zh": "粒子方向表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "particle-direction"
+  },
+  {
+    "en": "Particle Macro UV",
+    "zh": "粒子宏 UV 表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "particle-macro-uv"
+  },
+  {
+    "en": "Particle Motion Blur Fade",
+    "zh": "粒子运动模糊渐隐表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "particle-motion-blur-fade"
+  },
+  {
+    "en": "Particle Position WS",
+    "zh": "粒子世界位置表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "particle-position-ws"
+  },
+  {
+    "en": "Particle Radius",
+    "zh": "粒子半径表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "particle-radius"
+  },
+  {
+    "en": "Particle Relative Time",
+    "zh": "粒子相对时间表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "particle-relative-time"
+  },
+  {
+    "en": "Particle Size",
+    "zh": "粒子尺寸表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "particle-size"
+  },
+  {
+    "en": "Particle Speed",
+    "zh": "粒子速度表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "particle-speed"
+  },
+  {
+    "en": "Particle SubUV",
+    "zh": "粒子子 UV 表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "particle-subuv"
+  },
+  {
+    "en": "Particle SubUV Properties",
+    "zh": "粒子子 UV 属性表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "particle-subuv-properties"
+  },
+  {
+    "en": "Particle Tangent",
+    "zh": "粒子切线表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "particle-tangent"
+  },
+  {
+    "en": "Path Tracing Quality Switch",
+    "zh": "路径追踪质量切换表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "path-tracing-quality-switch"
+  },
+  {
+    "en": "Pixel Depth",
+    "zh": "像素深度表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "pixel-depth"
+  },
+  {
+    "en": "PixelNormalWS",
+    "zh": "像素世界法线表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "pixelnormalws"
+  },
+  {
+    "en": "Power",
+    "zh": "幂运算表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "power"
+  },
+  {
+    "en": "PreSkinned Local Position",
+    "zh": "蒙皮前局部位置表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "preskinned-local-position"
+  },
+  {
+    "en": "PreSkinned Normal",
+    "zh": "蒙皮前法线表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "preskinned-normal"
+  },
+  {
+    "en": "PreSkinned Position",
+    "zh": "蒙皮前位置表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "preskinned-position"
+  },
+  {
+    "en": "PreSkinned Tangent",
+    "zh": "蒙皮前切线表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "preskinned-tangent"
+  },
+  {
+    "en": "Quality Switch",
+    "zh": "质量切换表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "quality-switch"
+  },
+  {
+    "en": "Reflection Vector WS",
+    "zh": "世界反射向量表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "reflection-vector-ws"
+  },
+  {
+    "en": "Reroute",
+    "zh": "重路由表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "reroute"
+  },
+  {
+    "en": "RotateAboutAxis",
+    "zh": "绕轴旋转表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "rotateaboutaxis"
+  },
+  {
+    "en": "Round",
+    "zh": "四舍五入表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "round"
+  },
+  {
+    "en": "Scalar Parameter",
+    "zh": "标量参数表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "scalar-parameter"
+  },
+  {
+    "en": "Scene Color",
+    "zh": "场景颜色表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "scene-color"
+  },
+  {
+    "en": "Scene Depth",
+    "zh": "场景深度表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "scene-depth"
+  },
+  {
+    "en": "Scene Texture",
+    "zh": "场景纹理表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "scene-texture"
+  },
+  {
+    "en": "Set Material Attributes",
+    "zh": "设置材质属性表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "set-material-attributes"
+  },
+  {
+    "en": "Shading Model",
+    "zh": "着色模型表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "shading-model"
+  },
+  {
+    "en": "Shading Path Switch",
+    "zh": "着色路径切换表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "shading-path-switch"
+  },
+  {
+    "en": "Sign",
+    "zh": "符号表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "sign"
+  },
+  {
+    "en": "Sky Atmosphere",
+    "zh": "天空大气表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "sky-atmosphere"
+  },
+  {
+    "en": "SphereMask",
+    "zh": "球形遮罩表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "spheremask"
+  },
+  {
+    "en": "Spherical ParticleOpacity",
+    "zh": "球形粒子不透明度表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "spherical-particleopacity"
+  },
+  {
+    "en": "SquareRoot",
+    "zh": "平方根表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "squareroot"
+  },
+  {
+    "en": "Static Bool",
+    "zh": "静态布尔表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "static-bool"
+  },
+  {
+    "en": "Static Bool Parameter",
+    "zh": "静态布尔参数表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "static-bool-parameter"
+  },
+  {
+    "en": "Static Component Mask Parameter",
+    "zh": "静态分量遮罩参数表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "static-component-mask-parameter"
+  },
+  {
+    "en": "Static Switch Parameter",
+    "zh": "静态切换参数表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "static-switch-parameter"
+  },
+  {
+    "en": "Step",
+    "zh": "阶跃表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "step"
+  },
+  {
+    "en": "Subtract",
+    "zh": "减法表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "subtract"
+  },
+  {
+    "en": "Tangent Space Normal",
+    "zh": "切线空间法线表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "tangent-space-normal"
+  },
+  {
+    "en": "Temporal Sobol",
+    "zh": "时域 Sobol 表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "temporal-sobol"
+  },
+  {
+    "en": "Texture Coordinate",
+    "zh": "纹理坐标表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "texture-coordinate"
+  },
+  {
+    "en": "Texture Object",
+    "zh": "纹理对象表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "texture-object"
+  },
+  {
+    "en": "Texture Object Parameter",
+    "zh": "纹理对象参数表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "texture-object-parameter"
+  },
+  {
+    "en": "Texture Sample",
+    "zh": "纹理采样表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "texture-sample"
+  },
+  {
+    "en": "Texture Sample Parameter",
+    "zh": "纹理采样参数表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "texture-sample-parameter"
+  },
+  {
+    "en": "Texture Sample Parameter 2D",
+    "zh": "二维纹理采样参数表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "texture-sample-parameter-2d"
+  },
+  {
+    "en": "Texture Sample Parameter Cube",
+    "zh": "立方体纹理采样参数表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "texture-sample-parameter-cube"
+  },
+  {
+    "en": "Texture Sample Parameter SubUV",
+    "zh": "子 UV 纹理采样参数表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "texture-sample-parameter-subuv"
+  },
+  {
+    "en": "Texture Sample Parameter Volume",
+    "zh": "体积纹理采样参数表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "texture-sample-parameter-volume"
+  },
+  {
+    "en": "TextureProperty",
+    "zh": "纹理属性表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "textureproperty"
+  },
+  {
+    "en": "TransformPosition",
+    "zh": "位置变换表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "transformposition"
+  },
+  {
+    "en": "TransformVector",
+    "zh": "向量变换表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "transformvector"
+  },
+  {
+    "en": "Truncate",
+    "zh": "截断表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "truncate"
+  },
+  {
+    "en": "TwoSidedSign",
+    "zh": "双面符号表达式",
+    "domains": [
+      "engine-material-expressions",
+      "engine-16",
+      "engine-unreal-engine",
+      "engine-material-editor"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "twosidedsign"
+  }
+]

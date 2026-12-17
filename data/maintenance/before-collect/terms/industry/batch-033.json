@@ -1,0 +1,962 @@
+[
+  {
+    "en": "Player Compensation",
+    "zh": "玩家补偿",
+    "domains": [
+      "industry-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "player-compensation"
+  },
+  {
+    "en": "Launch Retrospective",
+    "zh": "上线复盘",
+    "domains": [
+      "industry-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "launch-retrospective"
+  },
+  {
+    "en": "Release Metrics",
+    "zh": "发布指标",
+    "domains": [
+      "industry-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "release-metrics"
+  },
+  {
+    "en": "Launch Dashboard",
+    "zh": "上线仪表板",
+    "domains": [
+      "industry-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "launch-dashboard"
+  },
+  {
+    "en": "User Acquisition",
+    "zh": "用户获取",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "user-acquisition"
+  },
+  {
+    "en": "Bid Strategy",
+    "zh": "出价策略",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bid-strategy"
+  },
+  {
+    "en": "Install Rate",
+    "zh": "安装率",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "install-rate"
+  },
+  {
+    "en": "Attribution",
+    "zh": "归因",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "attribution"
+  },
+  {
+    "en": "View Attribution",
+    "zh": "曝光归因",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "view-attribution"
+  },
+  {
+    "en": "Incrementality",
+    "zh": "增量性",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "incrementality"
+  },
+  {
+    "en": "Holdout Group",
+    "zh": "留出组",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "holdout-group"
+  },
+  {
+    "en": "Tracking Link",
+    "zh": "追踪链接",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tracking-link"
+  },
+  {
+    "en": "Creative Refresh",
+    "zh": "创意刷新",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "creative-refresh"
+  },
+  {
+    "en": "Ad Variant",
+    "zh": "广告变体",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ad-variant"
+  },
+  {
+    "en": "Frequency Cap",
+    "zh": "频次上限",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "frequency-cap"
+  },
+  {
+    "en": "Waterfall Mediation",
+    "zh": "瀑布聚合",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "waterfall-mediation"
+  },
+  {
+    "en": "Bidding Mediation",
+    "zh": "竞价聚合",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bidding-mediation"
+  },
+  {
+    "en": "eCPM",
+    "zh": "有效千次展示收入",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ecpm"
+  },
+  {
+    "en": "Ad LTV",
+    "zh": "广告生命周期价值",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ad-ltv"
+  },
+  {
+    "en": "ROAS",
+    "zh": "广告回报率",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "roas"
+  },
+  {
+    "en": "Blended ROAS",
+    "zh": "混合广告回报",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "blended-roas"
+  },
+  {
+    "en": "Payback Window",
+    "zh": "回本窗口",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "payback-window"
+  },
+  {
+    "en": "Cohort ROAS",
+    "zh": "分群广告回报",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cohort-roas"
+  },
+  {
+    "en": "Campaign ROAS",
+    "zh": "活动广告回报",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "campaign-roas"
+  },
+  {
+    "en": "Marketing Efficiency",
+    "zh": "营销效率",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "marketing-efficiency"
+  },
+  {
+    "en": "Acquisition Funnel",
+    "zh": "获取漏斗",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "acquisition-funnel"
+  },
+  {
+    "en": "Install Funnel",
+    "zh": "安装漏斗",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "install-funnel"
+  },
+  {
+    "en": "Paid Conversion",
+    "zh": "付费转化",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "paid-conversion"
+  },
+  {
+    "en": "Campaign Scaling",
+    "zh": "活动扩量",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "campaign-scaling"
+  },
+  {
+    "en": "Bid Optimization",
+    "zh": "出价优化",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bid-optimization"
+  },
+  {
+    "en": "Campaign Optimization",
+    "zh": "活动优化",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "campaign-optimization"
+  },
+  {
+    "en": "Audience Exclusion",
+    "zh": "受众排除",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "audience-exclusion"
+  },
+  {
+    "en": "Privacy Sandbox",
+    "zh": "隐私沙盒",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "privacy-sandbox"
+  },
+  {
+    "en": "SKAdNetwork",
+    "zh": "苹果归因网络",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "skadnetwork"
+  },
+  {
+    "en": "Device ID",
+    "zh": "设备标识",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "device-id"
+  },
+  {
+    "en": "Advertising ID",
+    "zh": "广告标识",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "advertising-id"
+  },
+  {
+    "en": "Click Spam",
+    "zh": "点击垃圾流量",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "click-spam"
+  },
+  {
+    "en": "Click Injection",
+    "zh": "点击注入",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "click-injection"
+  },
+  {
+    "en": "Install Hijacking",
+    "zh": "安装劫持",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "install-hijacking"
+  },
+  {
+    "en": "Ad Verification",
+    "zh": "广告验证",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ad-verification"
+  },
+  {
+    "en": "Brand Lift",
+    "zh": "品牌提升",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "brand-lift"
+  },
+  {
+    "en": "Market Research",
+    "zh": "市场研究",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "market-research"
+  },
+  {
+    "en": "Market Trend",
+    "zh": "市场趋势",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "market-trend"
+  },
+  {
+    "en": "Market Forecast",
+    "zh": "市场预测",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "market-forecast"
+  },
+  {
+    "en": "Competitor Mapping",
+    "zh": "竞争者映射",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "competitor-mapping"
+  },
+  {
+    "en": "Competitor Benchmarking",
+    "zh": "竞争者标杆",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "competitor-benchmarking"
+  },
+  {
+    "en": "Audience Research",
+    "zh": "受众研究",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "audience-research"
+  },
+  {
+    "en": "Player Research",
+    "zh": "玩家研究",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "player-research"
+  },
+  {
+    "en": "Consumer Research",
+    "zh": "消费者研究",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "consumer-research"
+  },
+  {
+    "en": "User Interview",
+    "zh": "用户访谈",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "user-interview"
+  },
+  {
+    "en": "Positioning Test",
+    "zh": "定位测试",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "positioning-test"
+  },
+  {
+    "en": "Name Test",
+    "zh": "名称测试",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "name-test"
+  },
+  {
+    "en": "Packaging Test",
+    "zh": "包装测试",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "packaging-test"
+  },
+  {
+    "en": "Ad Testing",
+    "zh": "广告测试",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ad-testing"
+  },
+  {
+    "en": "Awareness Study",
+    "zh": "知名度研究",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "awareness-study"
+  },
+  {
+    "en": "Consideration Study",
+    "zh": "考虑度研究",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "consideration-study"
+  },
+  {
+    "en": "Usage And Attitude",
+    "zh": "使用态度研究",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "usage-and-attitude"
+  },
+  {
+    "en": "Segmentation Research",
+    "zh": "市场细分研究",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "segmentation-research"
+  },
+  {
+    "en": "Persona Research",
+    "zh": "用户画像研究",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "persona-research"
+  },
+  {
+    "en": "Needs Assessment",
+    "zh": "需求评估",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "needs-assessment"
+  },
+  {
+    "en": "Decision Journey",
+    "zh": "决策旅程",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "decision-journey"
+  },
+  {
+    "en": "Purchase Journey",
+    "zh": "购买旅程",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "purchase-journey"
+  },
+  {
+    "en": "Churn Research",
+    "zh": "流失研究",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "churn-research"
+  },
+  {
+    "en": "Switching Research",
+    "zh": "转换研究",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "switching-research"
+  },
+  {
+    "en": "Satisfaction Survey",
+    "zh": "满意度调查",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "satisfaction-survey"
+  },
+  {
+    "en": "Ethnographic Research",
+    "zh": "人种志研究",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ethnographic-research"
+  },
+  {
+    "en": "Usability Study",
+    "zh": "可用性研究",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "usability-study"
+  },
+  {
+    "en": "Remote Research",
+    "zh": "远程研究",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "remote-research"
+  },
+  {
+    "en": "In Person Research",
+    "zh": "线下研究",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "in-person-research"
+  },
+  {
+    "en": "Online Survey",
+    "zh": "在线调查",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "online-survey"
+  },
+  {
+    "en": "Survey Bias",
+    "zh": "调查偏差",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "survey-bias"
+  },
+  {
+    "en": "Causality",
+    "zh": "因果性",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "causality"
+  },
+  {
+    "en": "Regression Analysis",
+    "zh": "回归分析",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "regression-analysis"
+  },
+  {
+    "en": "Discrete Choice Model",
+    "zh": "离散选择模型",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "discrete-choice-model"
+  },
+  {
+    "en": "Van Westendorp Analysis",
+    "zh": "范韦斯特多普分析",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "van-westendorp-analysis"
+  },
+  {
+    "en": "Brand Perception",
+    "zh": "品牌认知",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "brand-perception"
+  },
+  {
+    "en": "Category Entry Point",
+    "zh": "品类进入点",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "category-entry-point"
+  },
+  {
+    "en": "Share Of Search",
+    "zh": "搜索份额",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "share-of-search"
+  },
+  {
+    "en": "Search Trend",
+    "zh": "搜索趋势",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "search-trend"
+  },
+  {
+    "en": "App Store Intelligence",
+    "zh": "应用商店情报",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "app-store-intelligence"
+  }
+]

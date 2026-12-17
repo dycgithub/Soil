@@ -1,0 +1,971 @@
+[
+  {
+    "en": "Alternate Path",
+    "zh": "替代路径",
+    "domains": [
+      "gamedesign-63"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "alternate-path"
+  },
+  {
+    "en": "Nonlinear Progression",
+    "zh": "非线性推进",
+    "domains": [
+      "gamedesign-63"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "nonlinear-progression"
+  },
+  {
+    "en": "Nonlinear Gameplay",
+    "zh": "非线性玩法",
+    "domains": [
+      "gamedesign-63",
+      "gamedesign-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept",
+      "game-tag"
+    ],
+    "id": "nonlinear-gameplay"
+  },
+  {
+    "en": "Noncombat Solution",
+    "zh": "非战斗解法",
+    "domains": [
+      "gamedesign-63"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "noncombat-solution"
+  },
+  {
+    "en": "Optional Content",
+    "zh": "可选内容",
+    "domains": [
+      "gamedesign-63"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "optional-content"
+  },
+  {
+    "en": "Side Activity",
+    "zh": "支线活动",
+    "domains": [
+      "gamedesign-63"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "side-activity"
+  },
+  {
+    "en": "Minigame",
+    "zh": "小游戏",
+    "domains": [
+      "gamedesign-63",
+      "gamedesign-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept",
+      "game-tag"
+    ],
+    "aliases": [
+      "Minigames"
+    ],
+    "id": "minigame"
+  },
+  {
+    "en": "Rule Variant",
+    "zh": "规则变体玩法",
+    "domains": [
+      "gamedesign-63"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "rule-variant"
+  },
+  {
+    "en": "Content Variety",
+    "zh": "内容多样性",
+    "domains": [
+      "gamedesign-63"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "content-variety"
+  },
+  {
+    "en": "Multiple Routes",
+    "zh": "多路线选择",
+    "domains": [
+      "gamedesign-63",
+      "gamedesign-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept",
+      "game-tag"
+    ],
+    "id": "multiple-routes"
+  },
+  {
+    "en": "Route Selection",
+    "zh": "路线选择",
+    "domains": [
+      "gamedesign-63"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "route-selection"
+  },
+  {
+    "en": "Player-Created Content",
+    "zh": "玩家创作内容",
+    "domains": [
+      "gamedesign-63"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "player-created-content"
+  },
+  {
+    "en": "Custom Map",
+    "zh": "自定义地图",
+    "domains": [
+      "gamedesign-63"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "custom-map"
+  },
+  {
+    "en": "Custom Scenario",
+    "zh": "自定义剧本",
+    "domains": [
+      "gamedesign-63"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "custom-scenario"
+  },
+  {
+    "en": "Custom Game",
+    "zh": "自定义对局",
+    "domains": [
+      "gamedesign-63"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "custom-game"
+  },
+  {
+    "en": "Classless System",
+    "zh": "无职业系统",
+    "domains": [
+      "gamedesign-63"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "classless-system"
+  },
+  {
+    "en": "Freeform Building",
+    "zh": "自由建造",
+    "domains": [
+      "gamedesign-63"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "freeform-building"
+  },
+  {
+    "en": "Open-Ended Gameplay",
+    "zh": "开放式玩法",
+    "domains": [
+      "gamedesign-63"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "open-ended-gameplay"
+  },
+  {
+    "en": "Action-Feedback Loop",
+    "zh": "行动反馈循环",
+    "domains": [
+      "gamedesign-50"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "action-feedback-loop"
+  },
+  {
+    "en": "Decision Cycle",
+    "zh": "决策周期",
+    "domains": [
+      "gamedesign-50"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "decision-cycle"
+  },
+  {
+    "en": "Turn Cycle",
+    "zh": "回合周期",
+    "domains": [
+      "gamedesign-50"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "turn-cycle"
+  },
+  {
+    "en": "Planning Phase",
+    "zh": "规划阶段",
+    "domains": [
+      "gamedesign-50"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "planning-phase"
+  },
+  {
+    "en": "Action Phase",
+    "zh": "行动阶段",
+    "domains": [
+      "gamedesign-50"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "action-phase"
+  },
+  {
+    "en": "Resolution Phase",
+    "zh": "结算阶段",
+    "domains": [
+      "gamedesign-50"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "resolution-phase"
+  },
+  {
+    "en": "Cleanup Phase",
+    "zh": "清理阶段",
+    "domains": [
+      "gamedesign-50"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cleanup-phase"
+  },
+  {
+    "en": "Preparation Phase",
+    "zh": "准备阶段",
+    "domains": [
+      "gamedesign-50"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "preparation-phase"
+  },
+  {
+    "en": "Exploration Phase",
+    "zh": "探索阶段",
+    "domains": [
+      "gamedesign-50"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "exploration-phase"
+  },
+  {
+    "en": "Combat Phase",
+    "zh": "战斗阶段",
+    "domains": [
+      "gamedesign-50"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "combat-phase"
+  },
+  {
+    "en": "Recovery Phase",
+    "zh": "恢复阶段",
+    "domains": [
+      "gamedesign-50"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "recovery-phase"
+  },
+  {
+    "en": "Build Phase",
+    "zh": "建造阶段",
+    "domains": [
+      "gamedesign-50"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "build-phase"
+  },
+  {
+    "en": "Buy Phase",
+    "zh": "购买阶段",
+    "domains": [
+      "gamedesign-50"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "buy-phase"
+  },
+  {
+    "en": "Deployment Phase",
+    "zh": "部署阶段",
+    "domains": [
+      "gamedesign-50"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "deployment-phase"
+  },
+  {
+    "en": "Post-Game Screen",
+    "zh": "赛后界面",
+    "domains": [
+      "gamedesign-50"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "post-game-screen"
+  },
+  {
+    "en": "Run Summary",
+    "zh": "单局总结",
+    "domains": [
+      "gamedesign-50"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "run-summary"
+  },
+  {
+    "en": "Replay Loop",
+    "zh": "重玩循环",
+    "domains": [
+      "gamedesign-50"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "replay-loop"
+  },
+  {
+    "en": "Try Again",
+    "zh": "再次尝试",
+    "domains": [
+      "gamedesign-50"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "try-again"
+  },
+  {
+    "en": "Failure Recovery",
+    "zh": "失败恢复",
+    "domains": [
+      "gamedesign-50"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "failure-recovery"
+  },
+  {
+    "en": "Restart Time",
+    "zh": "重开耗时",
+    "domains": [
+      "gamedesign-50"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "restart-time"
+  },
+  {
+    "en": "Retry Penalty",
+    "zh": "重试代价",
+    "domains": [
+      "gamedesign-50"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "retry-penalty"
+  },
+  {
+    "en": "Loss of Progress",
+    "zh": "进度损失",
+    "domains": [
+      "gamedesign-50"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "loss-of-progress"
+  },
+  {
+    "en": "Risk and Reward",
+    "zh": "风险与回报",
+    "domains": [
+      "gamedesign-50"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "risk-and-reward"
+  },
+  {
+    "en": "Account Progression",
+    "zh": "账号成长",
+    "domains": [
+      "gamedesign-51"
+    ],
+    "technologies": [],
+    "types": [
+      "system"
+    ],
+    "id": "account-progression"
+  },
+  {
+    "en": "Profile Level",
+    "zh": "档案等级",
+    "domains": [
+      "gamedesign-51"
+    ],
+    "technologies": [],
+    "types": [
+      "system"
+    ],
+    "id": "profile-level"
+  },
+  {
+    "en": "Account-Wide Unlock",
+    "zh": "账号共享解锁",
+    "domains": [
+      "gamedesign-51"
+    ],
+    "technologies": [],
+    "types": [
+      "system"
+    ],
+    "id": "account-wide-unlock"
+  },
+  {
+    "en": "Cross-Character Progression",
+    "zh": "跨角色成长",
+    "domains": [
+      "gamedesign-51"
+    ],
+    "technologies": [],
+    "types": [
+      "system"
+    ],
+    "id": "cross-character-progression"
+  },
+  {
+    "en": "Persistent Progression",
+    "zh": "持久成长",
+    "domains": [
+      "gamedesign-51"
+    ],
+    "technologies": [],
+    "types": [
+      "system"
+    ],
+    "id": "persistent-progression"
+  },
+  {
+    "en": "Seasonal Progression",
+    "zh": "赛季成长",
+    "domains": [
+      "gamedesign-51"
+    ],
+    "technologies": [],
+    "types": [
+      "system"
+    ],
+    "id": "seasonal-progression"
+  },
+  {
+    "en": "Rank Reset",
+    "zh": "段位重置",
+    "domains": [
+      "gamedesign-51"
+    ],
+    "technologies": [],
+    "types": [
+      "system"
+    ],
+    "id": "rank-reset"
+  },
+  {
+    "en": "Full Reset",
+    "zh": "完全重置",
+    "domains": [
+      "gamedesign-51"
+    ],
+    "technologies": [],
+    "types": [
+      "system"
+    ],
+    "id": "full-reset"
+  },
+  {
+    "en": "Rebirth",
+    "zh": "重生转生",
+    "domains": [
+      "gamedesign-51"
+    ],
+    "technologies": [],
+    "types": [
+      "system"
+    ],
+    "id": "rebirth"
+  },
+  {
+    "en": "Prestige Currency",
+    "zh": "转生货币",
+    "domains": [
+      "gamedesign-51"
+    ],
+    "technologies": [],
+    "types": [
+      "system"
+    ],
+    "id": "prestige-currency"
+  },
+  {
+    "en": "Meta Currency",
+    "zh": "局外货币",
+    "domains": [
+      "gamedesign-51"
+    ],
+    "technologies": [],
+    "types": [
+      "system"
+    ],
+    "id": "meta-currency"
+  },
+  {
+    "en": "Permanent Upgrade",
+    "zh": "永久升级",
+    "domains": [
+      "gamedesign-51"
+    ],
+    "technologies": [],
+    "types": [
+      "system"
+    ],
+    "id": "permanent-upgrade"
+  },
+  {
+    "en": "Run-Based Progression",
+    "zh": "单局成长",
+    "domains": [
+      "gamedesign-51"
+    ],
+    "technologies": [],
+    "types": [
+      "system"
+    ],
+    "id": "run-based-progression"
+  },
+  {
+    "en": "Starting Bonus",
+    "zh": "开局增益",
+    "domains": [
+      "gamedesign-51"
+    ],
+    "technologies": [],
+    "types": [
+      "system"
+    ],
+    "id": "starting-bonus"
+  },
+  {
+    "en": "Starting Loadout",
+    "zh": "初始出战配置",
+    "domains": [
+      "gamedesign-51"
+    ],
+    "technologies": [],
+    "types": [
+      "system"
+    ],
+    "id": "starting-loadout"
+  },
+  {
+    "en": "Legacy Bonus",
+    "zh": "传承加成",
+    "domains": [
+      "gamedesign-51"
+    ],
+    "technologies": [],
+    "types": [
+      "system"
+    ],
+    "id": "legacy-bonus"
+  },
+  {
+    "en": "Permanent Stat Increase",
+    "zh": "永久属性提升",
+    "domains": [
+      "gamedesign-51"
+    ],
+    "technologies": [],
+    "types": [
+      "system"
+    ],
+    "id": "permanent-stat-increase"
+  },
+  {
+    "en": "Unlock Tree",
+    "zh": "解锁树",
+    "domains": [
+      "gamedesign-51"
+    ],
+    "technologies": [],
+    "types": [
+      "system"
+    ],
+    "id": "unlock-tree"
+  },
+  {
+    "en": "Achievement Unlock",
+    "zh": "成就解锁",
+    "domains": [
+      "gamedesign-51"
+    ],
+    "technologies": [],
+    "types": [
+      "system"
+    ],
+    "id": "achievement-unlock"
+  },
+  {
+    "en": "Collection Completion",
+    "zh": "图鉴集齐",
+    "domains": [
+      "gamedesign-51"
+    ],
+    "technologies": [],
+    "types": [
+      "system"
+    ],
+    "id": "collection-completion"
+  },
+  {
+    "en": "Collection Bonus",
+    "zh": "收集加成",
+    "domains": [
+      "gamedesign-51"
+    ],
+    "technologies": [],
+    "types": [
+      "system"
+    ],
+    "id": "collection-bonus"
+  },
+  {
+    "en": "Compendium",
+    "zh": "收集图鉴",
+    "domains": [
+      "gamedesign-51"
+    ],
+    "technologies": [],
+    "types": [
+      "system"
+    ],
+    "id": "compendium"
+  },
+  {
+    "en": "Hub Progression",
+    "zh": "据点发展",
+    "domains": [
+      "gamedesign-51"
+    ],
+    "technologies": [],
+    "types": [
+      "system"
+    ],
+    "id": "hub-progression"
+  },
+  {
+    "en": "Town Building",
+    "zh": "城镇建设",
+    "domains": [
+      "gamedesign-51"
+    ],
+    "technologies": [],
+    "types": [
+      "system"
+    ],
+    "id": "town-building"
+  },
+  {
+    "en": "Facility Upgrade",
+    "zh": "设施升级",
+    "domains": [
+      "gamedesign-51"
+    ],
+    "technologies": [],
+    "types": [
+      "system"
+    ],
+    "id": "facility-upgrade"
+  },
+  {
+    "en": "Base Expansion",
+    "zh": "基地扩建",
+    "domains": [
+      "gamedesign-51"
+    ],
+    "technologies": [],
+    "types": [
+      "system"
+    ],
+    "id": "base-expansion"
+  },
+  {
+    "en": "Retirement",
+    "zh": "角色退役",
+    "domains": [
+      "gamedesign-51"
+    ],
+    "technologies": [],
+    "types": [
+      "system"
+    ],
+    "id": "retirement"
+  },
+  {
+    "en": "Generational Succession",
+    "zh": "世代继承",
+    "domains": [
+      "gamedesign-51"
+    ],
+    "technologies": [],
+    "types": [
+      "system"
+    ],
+    "id": "generational-succession"
+  },
+  {
+    "en": "Save Transfer",
+    "zh": "存档转移",
+    "domains": [
+      "gamedesign-51"
+    ],
+    "technologies": [],
+    "types": [
+      "system"
+    ],
+    "id": "save-transfer"
+  },
+  {
+    "en": "New Game",
+    "zh": "新建游戏",
+    "domains": [
+      "gamedesign-51"
+    ],
+    "technologies": [],
+    "types": [
+      "system"
+    ],
+    "id": "new-game"
+  },
+  {
+    "en": "Weak Emergence",
+    "zh": "弱涌现",
+    "domains": [
+      "gamedesign-60"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "weak-emergence"
+  },
+  {
+    "en": "Strong Emergence",
+    "zh": "强涌现",
+    "domains": [
+      "gamedesign-60"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "strong-emergence"
+  },
+  {
+    "en": "Local Interaction",
+    "zh": "局部交互",
+    "domains": [
+      "gamedesign-60"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "local-interaction"
+  },
+  {
+    "en": "Global Behavior",
+    "zh": "整体行为",
+    "domains": [
+      "gamedesign-60"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "global-behavior"
+  },
+  {
+    "en": "Collective Behavior",
+    "zh": "集体行为",
+    "domains": [
+      "gamedesign-60"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "collective-behavior"
+  },
+  {
+    "en": "Swarm Behavior",
+    "zh": "群集行为",
+    "domains": [
+      "gamedesign-60"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "swarm-behavior"
+  },
+  {
+    "en": "Stigmergy",
+    "zh": "间接协同",
+    "domains": [
+      "gamedesign-60"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "stigmergy"
+  },
+  {
+    "en": "Self-Organized Criticality",
+    "zh": "自组织临界性",
+    "domains": [
+      "gamedesign-60"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "self-organized-criticality"
+  },
+  {
+    "en": "Nonlinear Dynamics",
+    "zh": "非线性动力学",
+    "domains": [
+      "gamedesign-60"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "nonlinear-dynamics"
+  }
+]

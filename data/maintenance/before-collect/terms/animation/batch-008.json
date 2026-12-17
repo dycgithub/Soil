@@ -1,0 +1,1124 @@
+[
+  {
+    "en": "Ribbon Width",
+    "zh": "飘带宽度",
+    "domains": [
+      "animation-14"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "ribbon-width"
+  },
+  {
+    "en": "Ribbon ID",
+    "zh": "飘带标识",
+    "domains": [
+      "animation-14"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "ribbon-id"
+  },
+  {
+    "en": "Ribbon Link Order",
+    "zh": "飘带连接顺序",
+    "domains": [
+      "animation-14"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "ribbon-link-order"
+  },
+  {
+    "en": "Ribbon Twist",
+    "zh": "飘带扭转",
+    "domains": [
+      "animation-14"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "ribbon-twist"
+  },
+  {
+    "en": "Ribbon Facing",
+    "zh": "飘带朝向",
+    "domains": [
+      "animation-14"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "ribbon-facing"
+  },
+  {
+    "en": "Trail Ratio",
+    "zh": "拖尾比例",
+    "domains": [
+      "animation-14"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "trail-ratio"
+  },
+  {
+    "en": "Ribbon Count",
+    "zh": "飘带数量",
+    "domains": [
+      "animation-14"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "ribbon-count"
+  },
+  {
+    "en": "Die With Particles",
+    "zh": "随粒子消亡",
+    "domains": [
+      "animation-14"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "die-with-particles"
+  },
+  {
+    "en": "Inherit Particle Color",
+    "zh": "继承粒子颜色",
+    "domains": [
+      "animation-14"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "inherit-particle-color"
+  },
+  {
+    "en": "Color over Trail",
+    "zh": "拖尾颜色渐变",
+    "domains": [
+      "animation-14"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "color-over-trail"
+  },
+  {
+    "en": "Size Affects Width",
+    "zh": "尺寸影响宽度",
+    "domains": [
+      "animation-14"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "size-affects-width"
+  },
+  {
+    "en": "Size Affects Lifetime",
+    "zh": "尺寸影响寿命",
+    "domains": [
+      "animation-14"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "size-affects-lifetime"
+  },
+  {
+    "en": "Generate Lighting Data",
+    "zh": "生成光照数据",
+    "domains": [
+      "animation-14"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "generate-lighting-data"
+  },
+  {
+    "en": "Shadow Bias",
+    "zh": "阴影偏移",
+    "domains": [
+      "animation-14"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "shadow-bias"
+  },
+  {
+    "en": "Lightning Branching",
+    "zh": "闪电分叉",
+    "domains": [
+      "animation-4"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "lightning-branching"
+  },
+  {
+    "en": "Fractal Lightning",
+    "zh": "分形闪电",
+    "domains": [
+      "animation-4"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "fractal-lightning"
+  },
+  {
+    "en": "Electrical Discharge",
+    "zh": "放电",
+    "domains": [
+      "animation-4"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "electrical-discharge"
+  },
+  {
+    "en": "Static Electricity",
+    "zh": "静电",
+    "domains": [
+      "animation-4"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "static-electricity"
+  },
+  {
+    "en": "Spark Gap",
+    "zh": "火花间隙",
+    "domains": [
+      "animation-4"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "spark-gap"
+  },
+  {
+    "en": "Plasma Filament",
+    "zh": "等离子体细丝",
+    "domains": [
+      "animation-4"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "plasma-filament"
+  },
+  {
+    "en": "Plasma Globe",
+    "zh": "等离子球灯",
+    "domains": [
+      "animation-4"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "plasma-globe"
+  },
+  {
+    "en": "Tesla Coil",
+    "zh": "特斯拉线圈",
+    "domains": [
+      "animation-4"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "tesla-coil"
+  },
+  {
+    "en": "Arc Flash",
+    "zh": "电弧闪光",
+    "domains": [
+      "animation-4"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "arc-flash"
+  },
+  {
+    "en": "Jacob's Ladder",
+    "zh": "雅各布天梯放电",
+    "domains": [
+      "animation-4"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "jacob-s-ladder"
+  },
+  {
+    "en": "Energy Orb",
+    "zh": "能量光球",
+    "domains": [
+      "animation-4"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "energy-orb"
+  },
+  {
+    "en": "Energy Pulse",
+    "zh": "能量脉冲",
+    "domains": [
+      "animation-4"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "energy-pulse"
+  },
+  {
+    "en": "Charge-Up Effect",
+    "zh": "蓄能特效",
+    "domains": [
+      "animation-4",
+      "gamedesign-94",
+      "animation-11"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "charge-up-effect"
+  },
+  {
+    "en": "Beam Endpoint",
+    "zh": "光束端点",
+    "domains": [
+      "animation-4"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "beam-endpoint"
+  },
+  {
+    "en": "Beam Noise",
+    "zh": "光束噪声",
+    "domains": [
+      "animation-4"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "beam-noise"
+  },
+  {
+    "en": "Beam Tangent",
+    "zh": "光束切线",
+    "domains": [
+      "animation-4"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "beam-tangent"
+  },
+  {
+    "en": "Beam Width",
+    "zh": "光束宽度",
+    "domains": [
+      "animation-4"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "beam-width"
+  },
+  {
+    "en": "Beam Target",
+    "zh": "光束目标",
+    "domains": [
+      "animation-4"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "beam-target"
+  },
+  {
+    "en": "Lightning Leader",
+    "zh": "闪电先导",
+    "domains": [
+      "animation-4"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "lightning-leader"
+  },
+  {
+    "en": "Return Stroke",
+    "zh": "回击闪电",
+    "domains": [
+      "animation-4"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "return-stroke"
+  },
+  {
+    "en": "Spell Sigil",
+    "zh": "法术印记",
+    "domains": [
+      "animation-5"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "spell-sigil"
+  },
+  {
+    "en": "Runic Circle",
+    "zh": "符文环",
+    "domains": [
+      "animation-5"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "runic-circle"
+  },
+  {
+    "en": "Teleportation Beam",
+    "zh": "传送光柱",
+    "domains": [
+      "animation-5"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "teleportation-beam"
+  },
+  {
+    "en": "Healing Ray",
+    "zh": "治疗射线",
+    "domains": [
+      "animation-5"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "healing-ray"
+  },
+  {
+    "en": "Soul Flame",
+    "zh": "灵魂火焰",
+    "domains": [
+      "animation-5"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "soul-flame"
+  },
+  {
+    "en": "Astral Projection",
+    "zh": "灵魂投射",
+    "domains": [
+      "animation-5"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "astral-projection"
+  },
+  {
+    "en": "Shadow Clone",
+    "zh": "影分身",
+    "domains": [
+      "animation-5"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "shadow-clone"
+  },
+  {
+    "en": "Mirror Image",
+    "zh": "镜像分身",
+    "domains": [
+      "animation-5"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "mirror-image"
+  },
+  {
+    "en": "Fairy Light",
+    "zh": "精灵之光",
+    "domains": [
+      "animation-5"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "fairy-light"
+  },
+  {
+    "en": "Magic Barrier",
+    "zh": "魔法屏障",
+    "domains": [
+      "animation-5"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "magic-barrier"
+  },
+  {
+    "en": "Holy Light",
+    "zh": "圣光",
+    "domains": [
+      "animation-5"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "holy-light"
+  },
+  {
+    "en": "Curse Mark",
+    "zh": "诅咒印记",
+    "domains": [
+      "animation-5"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "curse-mark"
+  },
+  {
+    "en": "Spirit Orb",
+    "zh": "灵魂光球",
+    "domains": [
+      "animation-5"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "spirit-orb"
+  },
+  {
+    "en": "Ice Spike",
+    "zh": "冰刺",
+    "domains": [
+      "animation-5"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "ice-spike"
+  },
+  {
+    "en": "Frost Nova",
+    "zh": "冰霜新星",
+    "domains": [
+      "animation-5"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "frost-nova"
+  },
+  {
+    "en": "Ice Wall",
+    "zh": "冰墙",
+    "domains": [
+      "animation-5"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "ice-wall"
+  },
+  {
+    "en": "Thorn Wall",
+    "zh": "荆棘墙",
+    "domains": [
+      "animation-5"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "thorn-wall"
+  },
+  {
+    "en": "Vine Growth",
+    "zh": "藤蔓生长",
+    "domains": [
+      "animation-5"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "vine-growth"
+  },
+  {
+    "en": "Petrification",
+    "zh": "石化",
+    "domains": [
+      "animation-5"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "petrification"
+  },
+  {
+    "en": "Crystal Growth",
+    "zh": "晶体生长",
+    "domains": [
+      "animation-5"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "crystal-growth"
+  },
+  {
+    "en": "Polymorph",
+    "zh": "变形术",
+    "domains": [
+      "animation-5"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "polymorph"
+  },
+  {
+    "en": "Levitation",
+    "zh": "悬浮术",
+    "domains": [
+      "animation-5"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "levitation"
+  },
+  {
+    "en": "Transmutation",
+    "zh": "物质转化",
+    "domains": [
+      "animation-5"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "transmutation"
+  },
+  {
+    "en": "Invisibility",
+    "zh": "隐身术",
+    "domains": [
+      "animation-5"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "invisibility"
+  },
+  {
+    "en": "Phase Shift",
+    "zh": "相位转移",
+    "domains": [
+      "animation-5"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "phase-shift"
+  },
+  {
+    "en": "Banishing",
+    "zh": "放逐术",
+    "domains": [
+      "animation-5"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "banishing"
+  },
+  {
+    "en": "Resurrection",
+    "zh": "复活术",
+    "domains": [
+      "animation-5"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "resurrection"
+  },
+  {
+    "en": "Magic Seal",
+    "zh": "魔法封印",
+    "domains": [
+      "animation-5"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "magic-seal"
+  },
+  {
+    "en": "Soul Link",
+    "zh": "灵魂链接",
+    "domains": [
+      "animation-5"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "soul-link"
+  },
+  {
+    "en": "Corpse Explosion",
+    "zh": "尸爆",
+    "domains": [
+      "animation-5"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "corpse-explosion"
+  },
+  {
+    "en": "Gravity Well",
+    "zh": "引力井",
+    "domains": [
+      "animation-5"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "gravity-well"
+  },
+  {
+    "en": "Time Bubble",
+    "zh": "时间气泡",
+    "domains": [
+      "animation-5"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "time-bubble"
+  },
+  {
+    "en": "Diffraction Spike",
+    "zh": "衍射星芒",
+    "domains": [
+      "animation-17"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "diffraction-spike"
+  },
+  {
+    "en": "Light Sweep",
+    "zh": "扫光",
+    "domains": [
+      "animation-17"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "light-sweep"
+  },
+  {
+    "en": "Light Beam",
+    "zh": "光束",
+    "domains": [
+      "animation-17"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "light-beam"
+  },
+  {
+    "en": "Caustic Pattern",
+    "zh": "焦散图案",
+    "domains": [
+      "animation-17"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "caustic-pattern"
+  },
+  {
+    "en": "Sun Glare",
+    "zh": "日光眩光",
+    "domains": [
+      "animation-17"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "sun-glare"
+  },
+  {
+    "en": "Sparkle",
+    "zh": "闪烁亮点",
+    "domains": [
+      "animation-17"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "sparkle"
+  },
+  {
+    "en": "Twinkle",
+    "zh": "星光闪动",
+    "domains": [
+      "animation-17"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "twinkle"
+  },
+  {
+    "en": "Flicker",
+    "zh": "明灭",
+    "domains": [
+      "animation-17"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "flicker"
+  },
+  {
+    "en": "Glimmer",
+    "zh": "幽光",
+    "domains": [
+      "animation-17"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "glimmer"
+  },
+  {
+    "en": "Chemiluminescence",
+    "zh": "化学发光",
+    "domains": [
+      "animation-17"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "chemiluminescence"
+  },
+  {
+    "en": "Electroluminescence",
+    "zh": "电致发光",
+    "domains": [
+      "animation-17"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "electroluminescence"
+  },
+  {
+    "en": "Comic Burst",
+    "zh": "漫画爆发线",
+    "domains": [
+      "animation-12"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "comic-burst"
+  },
+  {
+    "en": "Spark Shower",
+    "zh": "火花雨",
+    "domains": [
+      "animation-12"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "spark-shower"
+  },
+  {
+    "en": "Blood Mist",
+    "zh": "血雾",
+    "domains": [
+      "animation-12"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "blood-mist"
+  }
+]

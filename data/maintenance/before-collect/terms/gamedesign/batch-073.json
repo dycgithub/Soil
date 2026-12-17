@@ -1,0 +1,962 @@
+[
+  {
+    "en": "Job Level",
+    "zh": "职业等级",
+    "domains": [
+      "gamedesign-129"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "job-level"
+  },
+  {
+    "en": "Adventure Rank",
+    "zh": "冒险等阶",
+    "domains": [
+      "gamedesign-129"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "adventure-rank"
+  },
+  {
+    "en": "World Level",
+    "zh": "世界等级",
+    "domains": [
+      "gamedesign-129"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "world-level"
+  },
+  {
+    "en": "Item Progression",
+    "zh": "物品成长",
+    "domains": [
+      "gamedesign-129"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "item-progression"
+  },
+  {
+    "en": "Stat Allocation",
+    "zh": "属性点分配",
+    "domains": [
+      "gamedesign-129"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "stat-allocation"
+  },
+  {
+    "en": "Experience Curve",
+    "zh": "经验曲线",
+    "domains": [
+      "gamedesign-129"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "experience-curve"
+  },
+  {
+    "en": "Experience Threshold",
+    "zh": "经验门槛",
+    "domains": [
+      "gamedesign-129"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "experience-threshold"
+  },
+  {
+    "en": "Experience Sharing",
+    "zh": "经验共享",
+    "domains": [
+      "gamedesign-129"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "experience-sharing"
+  },
+  {
+    "en": "Experience Penalty",
+    "zh": "经验惩罚",
+    "domains": [
+      "gamedesign-129"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "experience-penalty"
+  },
+  {
+    "en": "Experience Loss",
+    "zh": "经验损失",
+    "domains": [
+      "gamedesign-129"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "experience-loss"
+  },
+  {
+    "en": "Experience Cap",
+    "zh": "经验上限",
+    "domains": [
+      "gamedesign-129"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "experience-cap"
+  },
+  {
+    "en": "Experience Overflow",
+    "zh": "经验溢出",
+    "domains": [
+      "gamedesign-129"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "experience-overflow"
+  },
+  {
+    "en": "Level Drain",
+    "zh": "等级吸取",
+    "domains": [
+      "gamedesign-129"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "level-drain"
+  },
+  {
+    "en": "Level Sync",
+    "zh": "等级同步",
+    "domains": [
+      "gamedesign-129"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "level-sync"
+  },
+  {
+    "en": "Power Leveling",
+    "zh": "带练升级",
+    "domains": [
+      "gamedesign-129"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "power-leveling"
+  },
+  {
+    "en": "Skill Decay",
+    "zh": "技能衰退",
+    "domains": [
+      "gamedesign-129"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "skill-decay"
+  },
+  {
+    "en": "Skill Training",
+    "zh": "技能训练",
+    "domains": [
+      "gamedesign-129"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "skill-training"
+  },
+  {
+    "en": "Perk",
+    "zh": "特长",
+    "domains": [
+      "gamedesign-129"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "perk"
+  },
+  {
+    "en": "Class Advancement",
+    "zh": "职业进阶",
+    "domains": [
+      "gamedesign-129"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "class-advancement"
+  },
+  {
+    "en": "Prestige Class",
+    "zh": "进阶职业",
+    "domains": [
+      "gamedesign-129"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "prestige-class"
+  },
+  {
+    "en": "Subclass",
+    "zh": "子职业",
+    "domains": [
+      "gamedesign-129"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "subclass"
+  },
+  {
+    "en": "Classless Progression",
+    "zh": "无职业成长",
+    "domains": [
+      "gamedesign-129"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "classless-progression"
+  },
+  {
+    "en": "Equipment-Based Progression",
+    "zh": "装备驱动成长",
+    "domains": [
+      "gamedesign-129"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "equipment-based-progression"
+  },
+  {
+    "en": "Offline Progression",
+    "zh": "离线成长",
+    "domains": [
+      "gamedesign-129"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "offline-progression"
+  },
+  {
+    "en": "Time Gating",
+    "zh": "时间门槛",
+    "domains": [
+      "gamedesign-129"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "time-gating"
+  },
+  {
+    "en": "New Character Bonus",
+    "zh": "新角色奖励",
+    "domains": [
+      "gamedesign-129"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "new-character-bonus"
+  },
+  {
+    "en": "Veteran Reward",
+    "zh": "老玩家奖励",
+    "domains": [
+      "gamedesign-129"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "veteran-reward"
+  },
+  {
+    "en": "Renown",
+    "zh": "名望",
+    "domains": [
+      "gamedesign-129"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "renown"
+  },
+  {
+    "en": "Honor Rank",
+    "zh": "荣誉等级",
+    "domains": [
+      "gamedesign-129"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "honor-rank"
+  },
+  {
+    "en": "Companion Level",
+    "zh": "伙伴等级",
+    "domains": [
+      "gamedesign-129"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "companion-level"
+  },
+  {
+    "en": "Bond Level",
+    "zh": "羁绊等级",
+    "domains": [
+      "gamedesign-129"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "bond-level"
+  },
+  {
+    "en": "Pet Evolution",
+    "zh": "宠物进化",
+    "domains": [
+      "gamedesign-129"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "pet-evolution"
+  },
+  {
+    "en": "Star Upgrade",
+    "zh": "升星",
+    "domains": [
+      "gamedesign-129"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "star-upgrade"
+  },
+  {
+    "en": "Transcendence",
+    "zh": "超越",
+    "domains": [
+      "gamedesign-129"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "transcendence"
+  },
+  {
+    "en": "Fusion",
+    "zh": "合体",
+    "domains": [
+      "gamedesign-129"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "fusion"
+  },
+  {
+    "en": "Perk Tree",
+    "zh": "特长树",
+    "domains": [
+      "gamedesign-132"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "perk-tree"
+  },
+  {
+    "en": "Skill Grid",
+    "zh": "技能盘",
+    "domains": [
+      "gamedesign-132"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "skill-grid"
+  },
+  {
+    "en": "Skill Node",
+    "zh": "技能节点",
+    "domains": [
+      "gamedesign-132"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "skill-node"
+  },
+  {
+    "en": "Starting Node",
+    "zh": "起始节点",
+    "domains": [
+      "gamedesign-132"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "starting-node"
+  },
+  {
+    "en": "Unlock Condition",
+    "zh": "解锁条件",
+    "domains": [
+      "gamedesign-132"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "unlock-condition"
+  },
+  {
+    "en": "Skill Book",
+    "zh": "技能书",
+    "domains": [
+      "gamedesign-132"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "skill-book"
+  },
+  {
+    "en": "Skill Gem",
+    "zh": "技能宝石",
+    "domains": [
+      "gamedesign-132"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "skill-gem"
+  },
+  {
+    "en": "Support Gem",
+    "zh": "辅助宝石",
+    "domains": [
+      "gamedesign-132"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "support-gem"
+  },
+  {
+    "en": "Skill Rune",
+    "zh": "技能符文",
+    "domains": [
+      "gamedesign-132"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "skill-rune"
+  },
+  {
+    "en": "Skill Slot",
+    "zh": "技能槽",
+    "domains": [
+      "gamedesign-132"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "skill-slot"
+  },
+  {
+    "en": "Skill Loadout",
+    "zh": "技能组合配置",
+    "domains": [
+      "gamedesign-132"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "skill-loadout"
+  },
+  {
+    "en": "Skill Mutation",
+    "zh": "技能变异",
+    "domains": [
+      "gamedesign-132"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "skill-mutation"
+  },
+  {
+    "en": "Skill Modifier",
+    "zh": "技能修饰器",
+    "domains": [
+      "gamedesign-132"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "skill-modifier"
+  },
+  {
+    "en": "Skill Link",
+    "zh": "技能连接",
+    "domains": [
+      "gamedesign-132"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "skill-link"
+  },
+  {
+    "en": "Skill Chain",
+    "zh": "技能链",
+    "domains": [
+      "gamedesign-132"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "skill-chain"
+  },
+  {
+    "en": "Skill Fusion",
+    "zh": "技能融合",
+    "domains": [
+      "gamedesign-132"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "skill-fusion"
+  },
+  {
+    "en": "Skill Cooldown",
+    "zh": "技能冷却",
+    "domains": [
+      "gamedesign-132"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "skill-cooldown"
+  },
+  {
+    "en": "Cooldown Reset",
+    "zh": "冷却重置",
+    "domains": [
+      "gamedesign-132"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "cooldown-reset"
+  },
+  {
+    "en": "Shared Cooldown",
+    "zh": "共享冷却",
+    "domains": [
+      "gamedesign-132"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "shared-cooldown"
+  },
+  {
+    "en": "Skill Cost",
+    "zh": "技能消耗",
+    "domains": [
+      "gamedesign-132"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "skill-cost"
+  },
+  {
+    "en": "Skill Rotation",
+    "zh": "技能循环",
+    "domains": [
+      "gamedesign-132"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "skill-rotation"
+  },
+  {
+    "en": "Point Refund",
+    "zh": "点数返还",
+    "domains": [
+      "gamedesign-132"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "point-refund"
+  },
+  {
+    "en": "Passive Bonus",
+    "zh": "被动加成",
+    "domains": [
+      "gamedesign-132"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "passive-bonus"
+  },
+  {
+    "en": "Channeled Ability",
+    "zh": "引导技能",
+    "domains": [
+      "gamedesign-132"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "channeled-ability"
+  },
+  {
+    "en": "Triggered Ability",
+    "zh": "触发技能",
+    "domains": [
+      "gamedesign-132"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "triggered-ability"
+  },
+  {
+    "en": "Signature Ability",
+    "zh": "招牌技能",
+    "domains": [
+      "gamedesign-132"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "signature-ability"
+  },
+  {
+    "en": "Class Skill",
+    "zh": "职业技能",
+    "domains": [
+      "gamedesign-132"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "class-skill"
+  },
+  {
+    "en": "Racial Ability",
+    "zh": "种族技能",
+    "domains": [
+      "gamedesign-132"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "racial-ability"
+  },
+  {
+    "en": "Innate Ability",
+    "zh": "固有能力",
+    "domains": [
+      "gamedesign-132"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "innate-ability"
+  },
+  {
+    "en": "Cross-Class Skill",
+    "zh": "跨职业技能",
+    "domains": [
+      "gamedesign-132"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "cross-class-skill"
+  },
+  {
+    "en": "Skill Tutor",
+    "zh": "技能导师",
+    "domains": [
+      "gamedesign-132"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "skill-tutor"
+  },
+  {
+    "en": "Tech Tier",
+    "zh": "科技层级",
+    "domains": [
+      "gamedesign-133"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "tech-tier"
+  },
+  {
+    "en": "Tech Level",
+    "zh": "技术等级",
+    "domains": [
+      "gamedesign-133"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "tech-level"
+  },
+  {
+    "en": "Technology Web",
+    "zh": "科技网",
+    "domains": [
+      "gamedesign-133"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "technology-web"
+  },
+  {
+    "en": "Research Branch",
+    "zh": "研究分支",
+    "domains": [
+      "gamedesign-133"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "research-branch"
+  },
+  {
+    "en": "Research Lab",
+    "zh": "研究所",
+    "domains": [
+      "gamedesign-133"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "research-lab"
+  },
+  {
+    "en": "Research Slot",
+    "zh": "研究槽位",
+    "domains": [
+      "gamedesign-133"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "research-slot"
+  },
+  {
+    "en": "Research Project",
+    "zh": "研究项目",
+    "domains": [
+      "gamedesign-133"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "research-project"
+  },
+  {
+    "en": "Research Time",
+    "zh": "研究时间",
+    "domains": [
+      "gamedesign-133"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "research-time"
+  },
+  {
+    "en": "Research Grant",
+    "zh": "研究资助",
+    "domains": [
+      "gamedesign-133"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "research-grant"
+  },
+  {
+    "en": "Research Budget",
+    "zh": "科研预算",
+    "domains": [
+      "gamedesign-133"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "research-budget"
+  },
+  {
+    "en": "Research Output",
+    "zh": "科研产出",
+    "domains": [
+      "gamedesign-133"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "research-output"
+  },
+  {
+    "en": "Research Progress",
+    "zh": "研究进度",
+    "domains": [
+      "gamedesign-133"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "research-progress"
+  },
+  {
+    "en": "Research Priority",
+    "zh": "研究优先级",
+    "domains": [
+      "gamedesign-133"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "research-priority"
+  },
+  {
+    "en": "Research Breakthrough",
+    "zh": "科研突破",
+    "domains": [
+      "gamedesign-133"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "research-breakthrough"
+  }
+]

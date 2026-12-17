@@ -1,0 +1,1170 @@
+[
+  {
+    "en": "Texture Bleeding",
+    "zh": "纹理渗色",
+    "domains": [
+      "engine-18"
+    ],
+    "technologies": [
+      "3d",
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "texture-bleeding"
+  },
+  {
+    "en": "Seam Artifact",
+    "zh": "接缝伪影",
+    "domains": [
+      "engine-18"
+    ],
+    "technologies": [
+      "3d",
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "seam-artifact"
+  },
+  {
+    "en": "UV Distortion",
+    "zh": "UV 变形",
+    "domains": [
+      "engine-18"
+    ],
+    "technologies": [
+      "3d",
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "uv-distortion"
+  },
+  {
+    "en": "Texture Density",
+    "zh": "纹理密度",
+    "domains": [
+      "engine-18"
+    ],
+    "technologies": [
+      "3d",
+      "rendering"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "texture-density"
+  },
+  {
+    "en": "Texture Memory Footprint",
+    "zh": "纹理显存占用",
+    "domains": [
+      "engine-18"
+    ],
+    "technologies": [
+      "3d",
+      "rendering"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "texture-memory-footprint"
+  },
+  {
+    "en": "Virtual Texture Streaming",
+    "zh": "虚拟纹理流送",
+    "domains": [
+      "engine-18"
+    ],
+    "technologies": [
+      "3d",
+      "rendering"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "virtual-texture-streaming"
+  },
+  {
+    "en": "Runtime Virtual Texture",
+    "zh": "运行时虚拟纹理",
+    "domains": [
+      "engine-18"
+    ],
+    "technologies": [
+      "3d",
+      "rendering"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "runtime-virtual-texture"
+  },
+  {
+    "en": "Tiled Texture",
+    "zh": "分块纹理",
+    "domains": [
+      "engine-18"
+    ],
+    "technologies": [
+      "3d",
+      "rendering"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "tiled-texture"
+  },
+  {
+    "en": "MegaTexture",
+    "zh": "MegaTexture 虚拟纹理技术",
+    "domains": [
+      "engine-18"
+    ],
+    "technologies": [
+      "3d",
+      "rendering"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "megatexture"
+  },
+  {
+    "en": "Texture Page",
+    "zh": "纹理页",
+    "domains": [
+      "engine-18"
+    ],
+    "technologies": [
+      "3d",
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "texture-page"
+  },
+  {
+    "en": "Texture Page Table",
+    "zh": "纹理页表",
+    "domains": [
+      "engine-18"
+    ],
+    "technologies": [
+      "3d",
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "texture-page-table"
+  },
+  {
+    "en": "Texture Pool",
+    "zh": "纹理池",
+    "domains": [
+      "engine-18"
+    ],
+    "technologies": [
+      "3d",
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "texture-pool"
+  },
+  {
+    "en": "Texture Cache",
+    "zh": "纹理缓存",
+    "domains": [
+      "engine-18"
+    ],
+    "technologies": [
+      "3d",
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "texture-cache"
+  },
+  {
+    "en": "Texture Feedback",
+    "zh": "纹理反馈",
+    "domains": [
+      "engine-18"
+    ],
+    "technologies": [
+      "3d",
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "texture-feedback"
+  },
+  {
+    "en": "Texture LOD",
+    "zh": "纹理细节层级",
+    "domains": [
+      "engine-18"
+    ],
+    "technologies": [
+      "3d",
+      "rendering"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "texture-lod"
+  },
+  {
+    "en": "Texture Mipmap Chain",
+    "zh": "纹理 Mipmap 链",
+    "domains": [
+      "engine-18"
+    ],
+    "technologies": [
+      "3d",
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "texture-mipmap-chain"
+  },
+  {
+    "en": "Mipmap Generation",
+    "zh": "Mipmap 生成",
+    "domains": [
+      "engine-18"
+    ],
+    "technologies": [
+      "3d",
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "mipmap-generation"
+  },
+  {
+    "en": "Normal Map Filtering",
+    "zh": "法线贴图过滤",
+    "domains": [
+      "engine-18"
+    ],
+    "technologies": [
+      "3d",
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "normal-map-filtering"
+  },
+  {
+    "en": "Normal Map Compression",
+    "zh": "法线贴图压缩",
+    "domains": [
+      "engine-18"
+    ],
+    "technologies": [
+      "3d",
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "normal-map-compression"
+  },
+  {
+    "en": "Normal Map Swizzle",
+    "zh": "法线贴图通道重排",
+    "domains": [
+      "engine-18"
+    ],
+    "technologies": [
+      "3d",
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "normal-map-swizzle"
+  },
+  {
+    "en": "Normal Map Green Channel Flip",
+    "zh": "法线贴图绿色通道翻转",
+    "domains": [
+      "engine-18"
+    ],
+    "technologies": [
+      "3d",
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "normal-map-green-channel-flip"
+  },
+  {
+    "en": "Tangent Basis",
+    "zh": "切线基",
+    "domains": [
+      "engine-18"
+    ],
+    "technologies": [
+      "3d",
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "tangent-basis"
+  },
+  {
+    "en": "Texture Coordinate Space",
+    "zh": "纹理坐标空间",
+    "domains": [
+      "engine-18"
+    ],
+    "technologies": [
+      "3d",
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "texture-coordinate-space"
+  },
+  {
+    "en": "UVW Coordinates",
+    "zh": "UVW 坐标",
+    "domains": [
+      "engine-18"
+    ],
+    "technologies": [
+      "3d",
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "uvw-coordinates"
+  },
+  {
+    "en": "UV Unwrap",
+    "zh": "UV 展开",
+    "domains": [
+      "engine-18"
+    ],
+    "technologies": [
+      "3d",
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "uv-unwrap"
+  },
+  {
+    "en": "UV Shell Packing",
+    "zh": "UV 壳打包",
+    "domains": [
+      "engine-18"
+    ],
+    "technologies": [
+      "3d",
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "uv-shell-packing"
+  },
+  {
+    "en": "Unique UV Layout",
+    "zh": "唯一 UV 布局",
+    "domains": [
+      "engine-18"
+    ],
+    "technologies": [
+      "3d",
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "unique-uv-layout"
+  },
+  {
+    "en": "Overlapping UVs",
+    "zh": "重叠 UV",
+    "domains": [
+      "engine-18"
+    ],
+    "technologies": [
+      "3d",
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "overlapping-uvs"
+  },
+  {
+    "en": "UDIM Tile",
+    "zh": "UDIM 瓦片",
+    "domains": [
+      "engine-18"
+    ],
+    "technologies": [
+      "3d",
+      "rendering"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "udim-tile"
+  },
+  {
+    "en": "Material ID Map",
+    "zh": "材质 ID 贴图",
+    "domains": [
+      "engine-18"
+    ],
+    "technologies": [
+      "3d",
+      "rendering"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "material-id-map"
+  },
+  {
+    "en": "Object ID Map",
+    "zh": "对象 ID 贴图",
+    "domains": [
+      "engine-18"
+    ],
+    "technologies": [
+      "3d",
+      "rendering"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "object-id-map"
+  },
+  {
+    "en": "World Normal Map",
+    "zh": "世界法线贴图",
+    "domains": [
+      "engine-18"
+    ],
+    "technologies": [
+      "3d",
+      "rendering"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "world-normal-map"
+  },
+  {
+    "en": "Displacement Subdivision",
+    "zh": "位移细分",
+    "domains": [
+      "engine-18"
+    ],
+    "technologies": [
+      "3d",
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "displacement-subdivision"
+  },
+  {
+    "en": "Steep Parallax Mapping",
+    "zh": "陡峭视差映射",
+    "domains": [
+      "engine-18"
+    ],
+    "technologies": [
+      "3d",
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "steep-parallax-mapping"
+  },
+  {
+    "en": "Virtual Heightfield Mesh",
+    "zh": "虚拟高度场网格",
+    "domains": [
+      "engine-18"
+    ],
+    "technologies": [
+      "3d",
+      "rendering"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "virtual-heightfield-mesh"
+  },
+  {
+    "en": "Terrain Control Texture",
+    "zh": "地形控制纹理",
+    "domains": [
+      "engine-18"
+    ],
+    "technologies": [
+      "3d",
+      "rendering"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "terrain-control-texture"
+  },
+  {
+    "en": "Terrain Weight Map",
+    "zh": "地形权重贴图",
+    "domains": [
+      "engine-18"
+    ],
+    "technologies": [
+      "3d",
+      "rendering"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "terrain-weight-map"
+  },
+  {
+    "en": "Landscape Layer Weight",
+    "zh": "地貌图层权重",
+    "domains": [
+      "engine-18"
+    ],
+    "technologies": [
+      "3d",
+      "rendering"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "landscape-layer-weight"
+  },
+  {
+    "en": "Stochastic Texture Tiling",
+    "zh": "随机纹理平铺",
+    "domains": [
+      "engine-18"
+    ],
+    "technologies": [
+      "3d",
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "stochastic-texture-tiling"
+  },
+  {
+    "en": "Procedural Texture",
+    "zh": "程序化纹理",
+    "domains": [
+      "engine-18"
+    ],
+    "technologies": [
+      "3d",
+      "rendering"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "procedural-texture"
+  },
+  {
+    "en": "Fractal Noise Texture",
+    "zh": "分形噪声纹理",
+    "domains": [
+      "engine-18"
+    ],
+    "technologies": [
+      "3d",
+      "rendering"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "fractal-noise-texture"
+  },
+  {
+    "en": "Worley Noise Texture",
+    "zh": "Worley 噪声纹理",
+    "domains": [
+      "engine-18"
+    ],
+    "technologies": [
+      "3d",
+      "rendering"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "worley-noise-texture"
+  },
+  {
+    "en": "Perlin Noise Texture",
+    "zh": "Perlin 噪声纹理",
+    "domains": [
+      "engine-18"
+    ],
+    "technologies": [
+      "3d",
+      "rendering"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "perlin-noise-texture"
+  },
+  {
+    "en": "Simplex Noise Texture",
+    "zh": "Simplex 噪声纹理",
+    "domains": [
+      "engine-18"
+    ],
+    "technologies": [
+      "3d",
+      "rendering"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "simplex-noise-texture"
+  },
+  {
+    "en": "Blue Noise Texture",
+    "zh": "蓝噪声纹理",
+    "domains": [
+      "engine-18"
+    ],
+    "technologies": [
+      "3d",
+      "rendering"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "blue-noise-texture"
+  },
+  {
+    "en": "Dither Texture",
+    "zh": "抖动纹理",
+    "domains": [
+      "engine-18"
+    ],
+    "technologies": [
+      "3d",
+      "rendering"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "dither-texture"
+  },
+  {
+    "en": "Bayer Matrix",
+    "zh": "Bayer 矩阵",
+    "domains": [
+      "engine-18"
+    ],
+    "technologies": [
+      "3d",
+      "rendering"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "bayer-matrix"
+  },
+  {
+    "en": "LUT Baking",
+    "zh": "查找表烘焙",
+    "domains": [
+      "engine-18"
+    ],
+    "technologies": [
+      "3d",
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "lut-baking"
+  },
+  {
+    "en": "Component",
+    "zh": "组件基类",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "component"
+  },
+  {
+    "en": "Behaviour",
+    "zh": "行为组件基类",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "behaviour"
+  },
+  {
+    "en": "ScriptableSingleton",
+    "zh": "ScriptableSingleton 单例对象",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "scriptablesingleton"
+  },
+  {
+    "en": "Application",
+    "zh": "应用程序接口",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "application"
+  },
+  {
+    "en": "SystemInfo",
+    "zh": "系统信息接口",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "systeminfo"
+  },
+  {
+    "en": "Time",
+    "zh": "时间接口",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "time"
+  },
+  {
+    "en": "Random",
+    "zh": "随机数接口",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "random"
+  },
+  {
+    "en": "Debug",
+    "zh": "调试接口",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "debug"
+  },
+  {
+    "en": "Gizmos",
+    "zh": "场景辅助绘制接口",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gizmos"
+  },
+  {
+    "en": "Handles",
+    "zh": "编辑器辅助绘制接口",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "handles"
+  },
+  {
+    "en": "Mathf",
+    "zh": "数学工具类",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "mathf"
+  },
+  {
+    "en": "Vector2",
+    "zh": "二维向量",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "vector2"
+  },
+  {
+    "en": "Vector3",
+    "zh": "三维向量",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "vector3"
+  },
+  {
+    "en": "Vector4",
+    "zh": "四维向量",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "vector4"
+  },
+  {
+    "en": "Matrix4x4",
+    "zh": "四阶变换矩阵",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "matrix4x4"
+  },
+  {
+    "en": "Color",
+    "zh": "颜色结构",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "color"
+  },
+  {
+    "en": "Bounds",
+    "zh": "轴对齐边界盒",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "bounds"
+  },
+  {
+    "en": "Ray",
+    "zh": "射线结构",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "ray"
+  },
+  {
+    "en": "RaycastHit",
+    "zh": "射线命中信息",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "raycasthit"
+  },
+  {
+    "en": "Invoke",
+    "zh": "延时调用方法",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "invoke"
+  },
+  {
+    "en": "FindObjectOfType",
+    "zh": "查找对象方法",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "findobjectoftype"
+  },
+  {
+    "en": "FindObjectsOfType",
+    "zh": "查找对象集合方法",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "findobjectsoftype"
+  },
+  {
+    "en": "FindAnyObjectByType",
+    "zh": "查找任意类型对象方法",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "findanyobjectbytype"
+  },
+  {
+    "en": "FindFirstObjectByType",
+    "zh": "查找首个类型对象方法",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "findfirstobjectbytype"
+  },
+  {
+    "en": "SceneManager",
+    "zh": "场景管理器",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "scenemanager"
+  },
+  {
+    "en": "LoadScene",
+    "zh": "加载场景方法",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "loadscene"
+  },
+  {
+    "en": "SceneAsset",
+    "zh": "场景资源",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "sceneasset"
+  },
+  {
+    "en": "PrefabUtility",
+    "zh": "预制件编辑器工具",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "prefabutility"
+  },
+  {
+    "en": "Resources",
+    "zh": "资源加载接口",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "resources"
+  },
+  {
+    "en": "Addressables",
+    "zh": "Addressables 资源寻址系统",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "addressables"
+  },
+  {
+    "en": "GraphicsSettings",
+    "zh": "图形设置",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "graphicssettings"
+  },
+  {
+    "en": "Physics",
+    "zh": "三维物理接口",
+    "domains": [
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "physics"
+  }
+]

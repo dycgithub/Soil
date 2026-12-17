@@ -1,0 +1,1122 @@
+[
+  {
+    "en": "Blender Depsgraph Update",
+    "zh": "Blender依赖图更新",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "blender"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "blender-depsgraph-update"
+  },
+  {
+    "en": "Blender Message Bus",
+    "zh": "Blender消息总线",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "blender"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "blender-message-bus"
+  },
+  {
+    "en": "Blender RNA",
+    "zh": "Blender数据接口",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "blender"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "blender-rna"
+  },
+  {
+    "en": "Blender ID Property",
+    "zh": "Blender标识属性",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "blender"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "blender-id-property"
+  },
+  {
+    "en": "Blender Library Override",
+    "zh": "Blender库覆盖",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "blender"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "blender-library-override"
+  },
+  {
+    "en": "Blender Asset Library",
+    "zh": "Blender资产库",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "blender"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "blender-asset-library"
+  },
+  {
+    "en": "Blender Collection Instance",
+    "zh": "Blender集合实例",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "blender"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "blender-collection-instance"
+  },
+  {
+    "en": "Blender Linked Library",
+    "zh": "Blender链接库",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "blender"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "blender-linked-library"
+  },
+  {
+    "en": "Blender Alembic Cache",
+    "zh": "Blender Alembic缓存",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "blender"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "blender-alembic-cache-blender"
+  },
+  {
+    "en": "Blender USD Import",
+    "zh": "Blender USD导入",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "blender"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "blender-usd-import-blender"
+  },
+  {
+    "en": "Blender USD Export",
+    "zh": "Blender USD导出",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "blender"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "blender-usd-export-blender"
+  },
+  {
+    "en": "Blender FBX Export",
+    "zh": "Blender FBX导出",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "blender"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "blender-fbx-export-blender"
+  },
+  {
+    "en": "Blender GLTF Export",
+    "zh": "Blender glTF导出",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "blender"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "blender-gltf-export-blender"
+  },
+  {
+    "en": "Godot RenderingDevice",
+    "zh": "Godot渲染设备",
+    "domains": [
+      "engine-12"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "godot-renderingdevice"
+  },
+  {
+    "en": "Godot RenderingServer",
+    "zh": "Godot渲染服务器",
+    "domains": [
+      "engine-12"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "godot-renderingserver"
+  },
+  {
+    "en": "Godot PhysicsServer3D",
+    "zh": "Godot三维物理服务器",
+    "domains": [
+      "engine-12"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "godot-physicsserver3d"
+  },
+  {
+    "en": "Godot PhysicsServer2D",
+    "zh": "Godot二维物理服务器",
+    "domains": [
+      "engine-12"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "godot-physicsserver2d"
+  },
+  {
+    "en": "Godot NavigationServer3D",
+    "zh": "Godot三维导航服务器",
+    "domains": [
+      "engine-12"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "godot-navigationserver3d"
+  },
+  {
+    "en": "Godot DisplayServer",
+    "zh": "Godot显示服务器",
+    "domains": [
+      "engine-12"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "godot-displayserver"
+  },
+  {
+    "en": "Godot AudioServer",
+    "zh": "Godot音频服务器",
+    "domains": [
+      "engine-12"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "godot-audioserver"
+  },
+  {
+    "en": "Godot XRServer",
+    "zh": "Godot XR服务器",
+    "domains": [
+      "engine-12"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "godot-xrserver-godot"
+  },
+  {
+    "en": "Godot MultiplayerAPI",
+    "zh": "Godot多人接口",
+    "domains": [
+      "engine-12"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "godot-multiplayerapi"
+  },
+  {
+    "en": "Godot ENetConnection",
+    "zh": "Godot ENet连接",
+    "domains": [
+      "engine-12"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "godot-enetconnection-godot"
+  },
+  {
+    "en": "Godot SceneMultiplayer",
+    "zh": "Godot场景多人",
+    "domains": [
+      "engine-12"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "godot-scenemultiplayer"
+  },
+  {
+    "en": "Godot RPC",
+    "zh": "Godot远程过程调用",
+    "domains": [
+      "engine-12"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "godot-rpc"
+  },
+  {
+    "en": "Godot RPCConfig",
+    "zh": "Godot远程调用配置",
+    "domains": [
+      "engine-12"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "godot-rpcconfig"
+  },
+  {
+    "en": "Godot Thread",
+    "zh": "Godot线程",
+    "domains": [
+      "engine-12"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "godot-thread"
+  },
+  {
+    "en": "Godot WorkerThreadPool",
+    "zh": "Godot工作线程池",
+    "domains": [
+      "engine-12"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "godot-workerthreadpool"
+  },
+  {
+    "en": "Godot Mutex",
+    "zh": "Godot互斥锁",
+    "domains": [
+      "engine-12"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "godot-mutex"
+  },
+  {
+    "en": "Godot Semaphore",
+    "zh": "Godot信号量",
+    "domains": [
+      "engine-12"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "godot-semaphore"
+  },
+  {
+    "en": "Godot PackedByteArray",
+    "zh": "Godot字节数组",
+    "domains": [
+      "engine-12"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "godot-packedbytearray"
+  },
+  {
+    "en": "Godot PackedFloat32Array",
+    "zh": "Godot浮点数组",
+    "domains": [
+      "engine-12"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "godot-packedfloat32array"
+  },
+  {
+    "en": "Godot PackedVector3Array",
+    "zh": "Godot三维向量数组",
+    "domains": [
+      "engine-12"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "godot-packedvector3array"
+  },
+  {
+    "en": "Godot Transform3D",
+    "zh": "Godot三维变换",
+    "domains": [
+      "engine-12"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "godot-transform3d"
+  },
+  {
+    "en": "Godot Basis",
+    "zh": "Godot基矩阵",
+    "domains": [
+      "engine-12"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "godot-basis"
+  },
+  {
+    "en": "Godot Projection",
+    "zh": "Godot投影矩阵",
+    "domains": [
+      "engine-12"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "godot-projection"
+  },
+  {
+    "en": "Godot AABB",
+    "zh": "Godot轴对齐包围盒",
+    "domains": [
+      "engine-12"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "godot-aabb"
+  },
+  {
+    "en": "Godot Plane",
+    "zh": "Godot平面",
+    "domains": [
+      "engine-12"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "godot-plane"
+  },
+  {
+    "en": "Godot RID",
+    "zh": "Godot资源标识",
+    "domains": [
+      "engine-12"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "godot-rid"
+  },
+  {
+    "en": "Godot ObjectDB",
+    "zh": "Godot对象数据库",
+    "domains": [
+      "engine-12"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "godot-objectdb"
+  },
+  {
+    "en": "Godot ClassDB",
+    "zh": "Godot类数据库",
+    "domains": [
+      "engine-12"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "godot-classdb"
+  },
+  {
+    "en": "Godot Variant",
+    "zh": "Godot变体值",
+    "domains": [
+      "engine-12"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "godot-variant"
+  },
+  {
+    "en": "Godot Callable",
+    "zh": "Godot可调用对象",
+    "domains": [
+      "engine-12"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "godot-callable"
+  },
+  {
+    "en": "Godot Lambda Callable",
+    "zh": "Godot匿名可调用对象",
+    "domains": [
+      "engine-12"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "godot-lambda-callable"
+  },
+  {
+    "en": "Godot Expression",
+    "zh": "Godot表达式",
+    "domains": [
+      "engine-12"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "godot-expression"
+  },
+  {
+    "en": "Godot RegEx",
+    "zh": "Godot正则表达式",
+    "domains": [
+      "engine-12"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "godot-regex"
+  },
+  {
+    "en": "Godot JSON",
+    "zh": "Godot JSON工具",
+    "domains": [
+      "engine-12"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "godot-json-godot"
+  },
+  {
+    "en": "Godot XMLParser",
+    "zh": "Godot XML解析器",
+    "domains": [
+      "engine-12"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "godot-xmlparser-godot"
+  },
+  {
+    "en": "Godot HTTPRequest",
+    "zh": "Godot HTTP请求",
+    "domains": [
+      "engine-12"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "godot-httprequest-godot"
+  },
+  {
+    "en": "Godot StreamPeer",
+    "zh": "Godot流对等体",
+    "domains": [
+      "engine-12"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "godot-streampeer"
+  },
+  {
+    "en": "Godot ThreadedHTTPRequest",
+    "zh": "Godot线程HTTP请求",
+    "domains": [
+      "engine-12"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "godot-threadedhttprequest"
+  },
+  {
+    "en": "Godot ZIPReader",
+    "zh": "Godot压缩包读取器",
+    "domains": [
+      "engine-12"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "godot-zipreader"
+  },
+  {
+    "en": "Godot ZIPWriter",
+    "zh": "Godot压缩包写入器",
+    "domains": [
+      "engine-12"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "godot-zipwriter"
+  },
+  {
+    "en": "Fluid Solver",
+    "zh": "流体求解器",
+    "domains": [
+      "engine-13"
+    ],
+    "technologies": [
+      "physics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "fluid-solver"
+  },
+  {
+    "en": "Navier Stokes Solver",
+    "zh": "纳维斯托克斯求解器",
+    "domains": [
+      "engine-13"
+    ],
+    "technologies": [
+      "physics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "navier-stokes-solver"
+  },
+  {
+    "en": "MAC Grid Solver",
+    "zh": "MAC网格求解器",
+    "domains": [
+      "engine-13"
+    ],
+    "technologies": [
+      "physics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "mac-grid-solver"
+  },
+  {
+    "en": "Discrete Element Method",
+    "zh": "离散元法",
+    "domains": [
+      "engine-13"
+    ],
+    "technologies": [
+      "physics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "discrete-element-method"
+  },
+  {
+    "en": "Position Based Cloth",
+    "zh": "基于位置布料",
+    "domains": [
+      "engine-13"
+    ],
+    "technologies": [
+      "physics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "position-based-cloth"
+  },
+  {
+    "en": "XPBD Cloth",
+    "zh": "XPBD布料",
+    "domains": [
+      "engine-13"
+    ],
+    "technologies": [
+      "physics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "xpbd-cloth"
+  },
+  {
+    "en": "Bending Energy",
+    "zh": "弯曲能",
+    "domains": [
+      "engine-13"
+    ],
+    "technologies": [
+      "physics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "bending-energy"
+  },
+  {
+    "en": "Stretching Constraint",
+    "zh": "拉伸约束",
+    "domains": [
+      "engine-13"
+    ],
+    "technologies": [
+      "physics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "stretching-constraint"
+  },
+  {
+    "en": "Rigid Body Cluster",
+    "zh": "刚体簇",
+    "domains": [
+      "engine-13"
+    ],
+    "technologies": [
+      "physics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "rigid-body-cluster"
+  },
+  {
+    "en": "Destruction Graph",
+    "zh": "破坏图",
+    "domains": [
+      "engine-13"
+    ],
+    "technologies": [
+      "physics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "destruction-graph"
+  },
+  {
+    "en": "Chaos Solver",
+    "zh": "Chaos求解器",
+    "domains": [
+      "engine-13"
+    ],
+    "technologies": [
+      "physics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "chaos-solver"
+  },
+  {
+    "en": "Chaos Cache",
+    "zh": "Chaos缓存",
+    "domains": [
+      "engine-13"
+    ],
+    "technologies": [
+      "physics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "chaos-cache"
+  },
+  {
+    "en": "Chaos Cloth",
+    "zh": "Chaos布料",
+    "domains": [
+      "engine-13"
+    ],
+    "technologies": [
+      "physics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "chaos-cloth"
+  },
+  {
+    "en": "Chaos Vehicle",
+    "zh": "Chaos载具",
+    "domains": [
+      "engine-13"
+    ],
+    "technologies": [
+      "physics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "chaos-vehicle"
+  },
+  {
+    "en": "Chaos Field",
+    "zh": "Chaos场",
+    "domains": [
+      "engine-13"
+    ],
+    "technologies": [
+      "physics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "chaos-field"
+  },
+  {
+    "en": "Chaos Geometry Collection",
+    "zh": "Chaos几何集合",
+    "domains": [
+      "engine-13"
+    ],
+    "technologies": [
+      "physics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "chaos-geometry-collection"
+  },
+  {
+    "en": "Chaos Collision",
+    "zh": "Chaos碰撞",
+    "domains": [
+      "engine-13"
+    ],
+    "technologies": [
+      "physics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "chaos-collision"
+  },
+  {
+    "en": "Chaos Niagara Interface",
+    "zh": "Chaos Niagara接口",
+    "domains": [
+      "engine-13"
+    ],
+    "technologies": [
+      "physics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "chaos-niagara-interface-chaos"
+  },
+  {
+    "en": "Houdini PolyExtrude",
+    "zh": "多边形挤出",
+    "domains": [
+      "engine-19"
+    ],
+    "technologies": [
+      "houdini"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "houdini-polyextrude"
+  },
+  {
+    "en": "Houdini PolyBevel",
+    "zh": "多边形倒角",
+    "domains": [
+      "engine-19"
+    ],
+    "technologies": [
+      "houdini"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "houdini-polybevel"
+  },
+  {
+    "en": "Houdini PolyReduce",
+    "zh": "多边形简化",
+    "domains": [
+      "engine-19"
+    ],
+    "technologies": [
+      "houdini"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "houdini-polyreduce"
+  },
+  {
+    "en": "Houdini Remesh",
+    "zh": "重网格",
+    "domains": [
+      "engine-19"
+    ],
+    "technologies": [
+      "houdini"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "houdini-remesh"
+  },
+  {
+    "en": "Houdini VDB",
+    "zh": "Houdini体素数据库",
+    "domains": [
+      "engine-19"
+    ],
+    "technologies": [
+      "houdini"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "houdini-vdb"
+  },
+  {
+    "en": "VDB From Polygons",
+    "zh": "多边形转VDB",
+    "domains": [
+      "engine-19"
+    ],
+    "technologies": [
+      "houdini"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vdb-from-polygons"
+  },
+  {
+    "en": "VDB From Particles",
+    "zh": "粒子转VDB",
+    "domains": [
+      "engine-19"
+    ],
+    "technologies": [
+      "houdini"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vdb-from-particles"
+  },
+  {
+    "en": "VDB Combine",
+    "zh": "VDB合并",
+    "domains": [
+      "engine-19"
+    ],
+    "technologies": [
+      "houdini"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vdb-combine"
+  },
+  {
+    "en": "VDB Reshape",
+    "zh": "VDB形态变换",
+    "domains": [
+      "engine-19"
+    ],
+    "technologies": [
+      "houdini"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vdb-reshape"
+  }
+]

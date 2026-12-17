@@ -1,0 +1,1122 @@
+[
+  {
+    "en": "Global attention",
+    "zh": "全局注意力",
+    "domains": [
+      "ai-56"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "global-attention"
+  },
+  {
+    "en": "Tanh function",
+    "zh": "Tanh函数",
+    "domains": [
+      "ai-60"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "tanh-function"
+  },
+  {
+    "en": "ReLU function",
+    "zh": "ReLU函数",
+    "domains": [
+      "ai-60"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "relu-function"
+  },
+  {
+    "en": "Leaky ReLU",
+    "zh": "LeakyReLU函数",
+    "domains": [
+      "ai-60"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "leaky-relu"
+  },
+  {
+    "en": "Parametric ReLU",
+    "zh": "参数化ReLU",
+    "domains": [
+      "ai-60"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "parametric-relu"
+  },
+  {
+    "en": "ELU function",
+    "zh": "ELU函数",
+    "domains": [
+      "ai-60"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "elu-function"
+  },
+  {
+    "en": "GELU function",
+    "zh": "GELU函数",
+    "domains": [
+      "ai-60"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gelu-function"
+  },
+  {
+    "en": "Generative adversarial network",
+    "zh": "生成对抗网络",
+    "domains": [
+      "ai-57"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "generative-adversarial-network"
+  },
+  {
+    "en": "Conditional GAN",
+    "zh": "条件生成对抗网络",
+    "domains": [
+      "ai-57"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "conditional-gan"
+  },
+  {
+    "en": "Deep convolutional GAN",
+    "zh": "深度卷积生成对抗网络",
+    "domains": [
+      "ai-57"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "deep-convolutional-gan"
+  },
+  {
+    "en": "Wasserstein GAN",
+    "zh": "Wasserstein生成对抗网络",
+    "domains": [
+      "ai-57"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "wasserstein-gan"
+  },
+  {
+    "en": "Wasserstein gradient penalty",
+    "zh": "Wasserstein梯度惩罚",
+    "domains": [
+      "ai-57"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "wasserstein-gradient-penalty"
+  },
+  {
+    "en": "Least squares GAN",
+    "zh": "最小二乘生成对抗网络",
+    "domains": [
+      "ai-57"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "least-squares-gan"
+  },
+  {
+    "en": "Boundary equilibrium GAN",
+    "zh": "边界平衡生成对抗网络",
+    "domains": [
+      "ai-57"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "boundary-equilibrium-gan"
+  },
+  {
+    "en": "Progressive GAN",
+    "zh": "渐进式生成对抗网络",
+    "domains": [
+      "ai-57"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "progressive-gan"
+  },
+  {
+    "en": "StyleGAN",
+    "zh": "风格生成对抗网络",
+    "domains": [
+      "ai-57"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "stylegan"
+  },
+  {
+    "en": "Cycle consistent GAN",
+    "zh": "循环一致生成对抗网络",
+    "domains": [
+      "ai-57"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cycle-consistent-gan"
+  },
+  {
+    "en": "Pix2Pix image translation",
+    "zh": "Pix2Pix图像转换",
+    "domains": [
+      "ai-57"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pix2pix-image-translation"
+  },
+  {
+    "en": "Denoising diffusion model",
+    "zh": "去噪扩散模型",
+    "domains": [
+      "ai-58"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "denoising-diffusion-model"
+  },
+  {
+    "en": "Score based model",
+    "zh": "基于得分的模型",
+    "domains": [
+      "ai-58"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "score-based-model"
+  },
+  {
+    "en": "Score matching",
+    "zh": "得分匹配",
+    "domains": [
+      "ai-58"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "score-matching"
+  },
+  {
+    "en": "Noise schedule",
+    "zh": "噪声调度",
+    "domains": [
+      "ai-58"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "noise-schedule"
+  },
+  {
+    "en": "Forward diffusion",
+    "zh": "正向扩散",
+    "domains": [
+      "ai-58"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "forward-diffusion"
+  },
+  {
+    "en": "Reverse diffusion",
+    "zh": "反向扩散",
+    "domains": [
+      "ai-58"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "reverse-diffusion"
+  },
+  {
+    "en": "Classifier free guidance",
+    "zh": "无分类器引导",
+    "domains": [
+      "ai-58"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "classifier-free-guidance"
+  },
+  {
+    "en": "Classifier guidance",
+    "zh": "分类器引导",
+    "domains": [
+      "ai-58"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "classifier-guidance"
+  },
+  {
+    "en": "Diffusion sampler",
+    "zh": "扩散采样器",
+    "domains": [
+      "ai-58"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "diffusion-sampler"
+  },
+  {
+    "en": "Latent diffusion",
+    "zh": "潜空间扩散",
+    "domains": [
+      "ai-58"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "latent-diffusion"
+  },
+  {
+    "en": "Stable diffusion",
+    "zh": "稳定扩散",
+    "domains": [
+      "ai-58"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "stable-diffusion"
+  },
+  {
+    "en": "Magnitude pruning",
+    "zh": "幅值剪枝",
+    "domains": [
+      "ai-66"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "magnitude-pruning"
+  },
+  {
+    "en": "Neuron pruning",
+    "zh": "神经元剪枝",
+    "domains": [
+      "ai-66"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "neuron-pruning"
+  },
+  {
+    "en": "Cluster initialization",
+    "zh": "聚类初始化",
+    "domains": [
+      "ai-47"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cluster-initialization"
+  },
+  {
+    "en": "Centroid initialization",
+    "zh": "中心初始化",
+    "domains": [
+      "ai-47"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "centroid-initialization"
+  },
+  {
+    "en": "K means plus plus",
+    "zh": "K均值加加初始化",
+    "domains": [
+      "ai-47"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "k-means-plus-plus"
+  },
+  {
+    "en": "Mini batch K means",
+    "zh": "小批量K均值",
+    "domains": [
+      "ai-47"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "mini-batch-k-means"
+  },
+  {
+    "en": "Bisecting K means",
+    "zh": "二分K均值",
+    "domains": [
+      "ai-47"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "bisecting-k-means"
+  },
+  {
+    "en": "Medoid initialization",
+    "zh": "中心点初始化",
+    "domains": [
+      "ai-47"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "medoid-initialization"
+  },
+  {
+    "en": "Cluster assignment",
+    "zh": "聚类分配",
+    "domains": [
+      "ai-47"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cluster-assignment"
+  },
+  {
+    "en": "Cluster prototype",
+    "zh": "聚类原型",
+    "domains": [
+      "ai-47"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cluster-prototype"
+  },
+  {
+    "en": "Cluster representative",
+    "zh": "聚类代表",
+    "domains": [
+      "ai-47"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cluster-representative"
+  },
+  {
+    "en": "Cluster dendrogram",
+    "zh": "聚类树状图",
+    "domains": [
+      "ai-47"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cluster-dendrogram"
+  },
+  {
+    "en": "Dynamic quantization",
+    "zh": "动态量化",
+    "domains": [
+      "ai-67"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "dynamic-quantization"
+  },
+  {
+    "en": "Static quantization",
+    "zh": "静态量化",
+    "domains": [
+      "ai-67"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "static-quantization"
+  },
+  {
+    "en": "Integer quantization",
+    "zh": "整数量化",
+    "domains": [
+      "ai-67"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "integer-quantization"
+  },
+  {
+    "en": "Binary neural network",
+    "zh": "二值神经网络",
+    "domains": [
+      "ai-67"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "binary-neural-network"
+  },
+  {
+    "en": "Ternary neural network",
+    "zh": "三值神经网络",
+    "domains": [
+      "ai-67"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "ternary-neural-network"
+  },
+  {
+    "en": "Mixed precision",
+    "zh": "混合精度",
+    "domains": [
+      "ai-67"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "mixed-precision"
+  },
+  {
+    "en": "Teacher model",
+    "zh": "教师模型",
+    "domains": [
+      "ai-68"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "teacher-model"
+  },
+  {
+    "en": "Student model",
+    "zh": "学生模型",
+    "domains": [
+      "ai-68"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "student-model"
+  },
+  {
+    "en": "Logit distillation",
+    "zh": "逻辑值蒸馏",
+    "domains": [
+      "ai-68"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "logit-distillation"
+  },
+  {
+    "en": "Feature distillation",
+    "zh": "特征蒸馏",
+    "domains": [
+      "ai-68"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "feature-distillation"
+  },
+  {
+    "en": "Attention transfer",
+    "zh": "注意力迁移",
+    "domains": [
+      "ai-68"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "attention-transfer"
+  },
+  {
+    "en": "Self distillation",
+    "zh": "自蒸馏",
+    "domains": [
+      "ai-68"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "self-distillation"
+  },
+  {
+    "en": "Online distillation",
+    "zh": "在线蒸馏",
+    "domains": [
+      "ai-68"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "online-distillation"
+  },
+  {
+    "en": "Confusion matrix",
+    "zh": "混淆矩阵",
+    "domains": [
+      "ai-65"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "confusion-matrix"
+  },
+  {
+    "en": "Precision",
+    "zh": "精确率",
+    "domains": [
+      "ai-65"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "precision"
+  },
+  {
+    "en": "Recall",
+    "zh": "召回率",
+    "domains": [
+      "ai-65"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "recall"
+  },
+  {
+    "en": "F1 score",
+    "zh": "F1分数",
+    "domains": [
+      "ai-65"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "f1-score"
+  },
+  {
+    "en": "ROC curve",
+    "zh": "ROC曲线",
+    "domains": [
+      "ai-65"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "roc-curve"
+  },
+  {
+    "en": "AUC score",
+    "zh": "AUC分数",
+    "domains": [
+      "ai-65"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "auc-score"
+  },
+  {
+    "en": "R squared",
+    "zh": "R平方",
+    "domains": [
+      "ai-65"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "r-squared"
+  },
+  {
+    "en": "Inference latency",
+    "zh": "推理延迟",
+    "domains": [
+      "ai-69"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "inference-latency"
+  },
+  {
+    "en": "Edge inference",
+    "zh": "边缘推理",
+    "domains": [
+      "ai-69"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "edge-inference"
+  },
+  {
+    "en": "Feature extraction",
+    "zh": "特征提取",
+    "domains": [
+      "ai-42"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "feature-extraction"
+  },
+  {
+    "en": "Feature construction",
+    "zh": "特征构造",
+    "domains": [
+      "ai-42"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "feature-construction"
+  },
+  {
+    "en": "Feature transformation",
+    "zh": "特征变换",
+    "domains": [
+      "ai-42"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "feature-transformation"
+  },
+  {
+    "en": "Feature scaling",
+    "zh": "特征缩放",
+    "domains": [
+      "ai-42"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "feature-scaling"
+  },
+  {
+    "en": "Robust scaling",
+    "zh": "稳健缩放",
+    "domains": [
+      "ai-42"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "robust-scaling"
+  },
+  {
+    "en": "Box Cox transform",
+    "zh": "Box-Cox变换",
+    "domains": [
+      "ai-42"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "box-cox-transform"
+  },
+  {
+    "en": "Yeo Johnson transform",
+    "zh": "Yeo-Johnson变换",
+    "domains": [
+      "ai-42"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "yeo-johnson-transform"
+  },
+  {
+    "en": "One hot encoding",
+    "zh": "独热编码",
+    "domains": [
+      "ai-42"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "one-hot-encoding"
+  },
+  {
+    "en": "Ordinal encoding",
+    "zh": "序数编码",
+    "domains": [
+      "ai-42"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "ordinal-encoding"
+  },
+  {
+    "en": "Target encoding",
+    "zh": "目标编码",
+    "domains": [
+      "ai-42"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "target-encoding"
+  },
+  {
+    "en": "Count encoding",
+    "zh": "计数编码",
+    "domains": [
+      "ai-42"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "count-encoding"
+  },
+  {
+    "en": "Hash encoding",
+    "zh": "哈希编码",
+    "domains": [
+      "ai-42"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "hash-encoding"
+  },
+  {
+    "en": "Feature crossing",
+    "zh": "特征交叉",
+    "domains": [
+      "ai-42"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "feature-crossing"
+  },
+  {
+    "en": "Polynomial features",
+    "zh": "多项式特征",
+    "domains": [
+      "ai-42"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "polynomial-features"
+  },
+  {
+    "en": "Interaction feature",
+    "zh": "交互特征",
+    "domains": [
+      "ai-42"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "interaction-feature"
+  },
+  {
+    "en": "Imputation",
+    "zh": "填补",
+    "domains": [
+      "ai-42"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "imputation"
+  },
+  {
+    "en": "Mean imputation",
+    "zh": "均值填补",
+    "domains": [
+      "ai-42"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "mean-imputation"
+  }
+]

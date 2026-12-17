@@ -1,0 +1,1122 @@
+[
+  {
+    "en": "Scalar Quantization",
+    "zh": "标量量化",
+    "domains": [
+      "ai-23"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "scalar-quantization"
+  },
+  {
+    "en": "Vector Search",
+    "zh": "向量检索",
+    "domains": [
+      "ai-23"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "vector-search"
+  },
+  {
+    "en": "Metadata Filtering",
+    "zh": "元数据过滤",
+    "domains": [
+      "ai-23"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "metadata-filtering"
+  },
+  {
+    "en": "Agent Loop",
+    "zh": "智能体循环",
+    "domains": [
+      "ai-ai-agent"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "agent-loop"
+  },
+  {
+    "en": "Tool-Using Agent",
+    "zh": "工具使用型智能体",
+    "domains": [
+      "ai-ai-agent"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "tool-using-agent"
+  },
+  {
+    "en": "Autonomous Agent",
+    "zh": "自主智能体",
+    "domains": [
+      "ai-ai-agent"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "autonomous-agent"
+  },
+  {
+    "en": "Workflow Agent",
+    "zh": "工作流智能体",
+    "domains": [
+      "ai-ai-agent"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "workflow-agent"
+  },
+  {
+    "en": "Conversational AI Agent",
+    "zh": "对话式人工智能智能体",
+    "domains": [
+      "ai-ai-agent"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "conversational-ai-agent"
+  },
+  {
+    "en": "Multi-Agent Debate",
+    "zh": "多智能体辩论",
+    "domains": [
+      "ai-13"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "multi-agent-debate"
+  },
+  {
+    "en": "Agent Handoff",
+    "zh": "智能体交接",
+    "domains": [
+      "ai-13"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "agent-handoff"
+  },
+  {
+    "en": "Agent Delegation",
+    "zh": "智能体任务委派",
+    "domains": [
+      "ai-13"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "agent-delegation"
+  },
+  {
+    "en": "Agent Coordination",
+    "zh": "智能体协调",
+    "domains": [
+      "ai-13"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "agent-coordination"
+  },
+  {
+    "en": "Agent Negotiation",
+    "zh": "智能体协商",
+    "domains": [
+      "ai-13"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "agent-negotiation"
+  },
+  {
+    "en": "Agent Environment",
+    "zh": "智能体环境",
+    "domains": [
+      "ai-ai-agent"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "agent-environment"
+  },
+  {
+    "en": "Agent Policy",
+    "zh": "智能体策略",
+    "domains": [
+      "ai-ai-agent"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "agent-policy"
+  },
+  {
+    "en": "Agent Trajectory",
+    "zh": "智能体轨迹",
+    "domains": [
+      "ai-ai-agent"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "agent-trajectory"
+  },
+  {
+    "en": "Tool Schema",
+    "zh": "工具模式定义",
+    "domains": [
+      "ai-ai-agent"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "tool-schema"
+  },
+  {
+    "en": "Tool Registry",
+    "zh": "工具注册表",
+    "domains": [
+      "ai-ai-agent"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "tool-registry"
+  },
+  {
+    "en": "Tool Invocation",
+    "zh": "工具调用执行",
+    "domains": [
+      "ai-ai-agent"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "tool-invocation"
+  },
+  {
+    "en": "Tool Result",
+    "zh": "工具调用结果",
+    "domains": [
+      "ai-ai-agent"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "tool-result"
+  },
+  {
+    "en": "Agent Observability",
+    "zh": "智能体可观测性",
+    "domains": [
+      "ai-ai-agent"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "agent-observability"
+  },
+  {
+    "en": "Agent Trace",
+    "zh": "智能体执行轨迹",
+    "domains": [
+      "ai-ai-agent"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "agent-trace"
+  },
+  {
+    "en": "Agent Benchmark",
+    "zh": "智能体基准测试",
+    "domains": [
+      "ai-ai-agent"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "agent-benchmark"
+  },
+  {
+    "en": "Centralized Training Decentralized Execution",
+    "zh": "集中训练分散执行",
+    "domains": [
+      "ai-13"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "centralized-training-decentralized-execution"
+  },
+  {
+    "en": "Decentralized Partially Observable Markov Decision Process",
+    "zh": "分散式部分可观测马尔可夫决策过程",
+    "domains": [
+      "ai-13"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "decentralized-partially-observable-markov-decision-process"
+  },
+  {
+    "en": "Self-Play Training",
+    "zh": "自我博弈训练",
+    "domains": [
+      "ai-13"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "self-play-training"
+  },
+  {
+    "en": "Opponent Policy",
+    "zh": "对手策略",
+    "domains": [
+      "ai-13"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "opponent-policy"
+  },
+  {
+    "en": "NPC Perception",
+    "zh": "NPC感知",
+    "domains": [
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "npc-perception"
+  },
+  {
+    "en": "NPC Decision-Making",
+    "zh": "NPC决策",
+    "domains": [
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "npc-decision-making"
+  },
+  {
+    "en": "NPC Navigation",
+    "zh": "NPC导航",
+    "domains": [
+      "ai-29"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "npc-navigation"
+  },
+  {
+    "en": "NPC Social Behavior",
+    "zh": "NPC社交行为",
+    "domains": [
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "npc-social-behavior"
+  },
+  {
+    "en": "NPC Relationship System",
+    "zh": "NPC关系系统",
+    "domains": [
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "npc-relationship-system"
+  },
+  {
+    "en": "NPC Daily Routine",
+    "zh": "NPC日常作息",
+    "domains": [
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "npc-daily-routine"
+  },
+  {
+    "en": "NPC Needs System",
+    "zh": "NPC需求系统",
+    "domains": [
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "npc-needs-system"
+  },
+  {
+    "en": "NPC Emotion Model",
+    "zh": "NPC情绪模型",
+    "domains": [
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "npc-emotion-model"
+  },
+  {
+    "en": "NPC Personality Model",
+    "zh": "NPC人格模型",
+    "domains": [
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "npc-personality-model"
+  },
+  {
+    "en": "NPC Reputation System",
+    "zh": "NPC声望系统",
+    "domains": [
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "npc-reputation-system"
+  },
+  {
+    "en": "NPC Faction System",
+    "zh": "NPC派系系统",
+    "domains": [
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "npc-faction-system"
+  },
+  {
+    "en": "NPC Dialogue Generation",
+    "zh": "NPC对白生成",
+    "domains": [
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "npc-dialogue-generation"
+  },
+  {
+    "en": "Ambient Behavior",
+    "zh": "环境行为",
+    "domains": [
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "action"
+    ],
+    "id": "ambient-behavior"
+  },
+  {
+    "en": "Idle Behavior",
+    "zh": "待机行为",
+    "domains": [
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "action"
+    ],
+    "id": "idle-behavior"
+  },
+  {
+    "en": "Patrol Behavior",
+    "zh": "巡逻行为",
+    "domains": [
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "action"
+    ],
+    "id": "patrol-behavior"
+  },
+  {
+    "en": "Guard Behavior",
+    "zh": "守卫行为",
+    "domains": [
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "action"
+    ],
+    "id": "guard-behavior"
+  },
+  {
+    "en": "Search Behavior",
+    "zh": "搜索行为",
+    "domains": [
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "action"
+    ],
+    "id": "search-behavior"
+  },
+  {
+    "en": "Alert Behavior",
+    "zh": "警戒行为",
+    "domains": [
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "action"
+    ],
+    "id": "alert-behavior"
+  },
+  {
+    "en": "Combat Behavior",
+    "zh": "战斗行为",
+    "domains": [
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "action"
+    ],
+    "id": "combat-behavior"
+  },
+  {
+    "en": "Retreat Behavior",
+    "zh": "撤退行为",
+    "domains": [
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "action"
+    ],
+    "id": "retreat-behavior"
+  },
+  {
+    "en": "Group Behavior",
+    "zh": "群体行为",
+    "domains": [
+      "ai-30"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "group-behavior"
+  },
+  {
+    "en": "Crowd Agent",
+    "zh": "人群智能体",
+    "domains": [
+      "ai-30"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "crowd-agent"
+  },
+  {
+    "en": "Crowd Density Map",
+    "zh": "人群密度图",
+    "domains": [
+      "ai-30"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "crowd-density-map"
+  },
+  {
+    "en": "Reciprocal Collision Avoidance",
+    "zh": "互惠碰撞规避",
+    "domains": [
+      "ai-29"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "reciprocal-collision-avoidance"
+  },
+  {
+    "en": "Navmesh Tile",
+    "zh": "导航网格瓦片",
+    "domains": [
+      "ai-29"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "navmesh-tile"
+  },
+  {
+    "en": "Waypoint",
+    "zh": "航点",
+    "domains": [
+      "ai-29"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "waypoint"
+  },
+  {
+    "en": "Tactical Navigation",
+    "zh": "战术导航",
+    "domains": [
+      "ai-29"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "tactical-navigation"
+  },
+  {
+    "en": "Cover Point",
+    "zh": "掩体点",
+    "domains": [
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "cover-point"
+  },
+  {
+    "en": "Sound Propagation",
+    "zh": "声音传播",
+    "domains": [
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "sound-propagation"
+  },
+  {
+    "en": "Perception Cone",
+    "zh": "感知锥",
+    "domains": [
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "perception-cone"
+  },
+  {
+    "en": "Alertness State",
+    "zh": "警觉状态",
+    "domains": [
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "alertness-state"
+  },
+  {
+    "en": "Spawn Budget",
+    "zh": "生成预算",
+    "domains": [
+      "ai-ai-director"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "spawn-budget"
+  },
+  {
+    "en": "Director Tension Curve",
+    "zh": "导演张力曲线",
+    "domains": [
+      "ai-ai-director"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "director-tension-curve"
+  },
+  {
+    "en": "Pacing Model",
+    "zh": "节奏模型",
+    "domains": [
+      "ai-ai-director"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "pacing-model"
+  },
+  {
+    "en": "Player Stress Model",
+    "zh": "玩家压力模型",
+    "domains": [
+      "ai-ai-director"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "player-stress-model"
+  },
+  {
+    "en": "Adaptive Encounter",
+    "zh": "自适应遭遇",
+    "domains": [
+      "ai-ai-director"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "adaptive-encounter"
+  },
+  {
+    "en": "Rationality Principle",
+    "zh": "理性原则",
+    "domains": [
+      "ai-4"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "principle"
+    ],
+    "id": "rationality-principle"
+  },
+  {
+    "en": "Turing Test",
+    "zh": "图灵测试",
+    "domains": [
+      "ai-4"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "turing-test"
+  },
+  {
+    "en": "Chinese Room Argument",
+    "zh": "中文房间论证",
+    "domains": [
+      "ai-4"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "theory"
+    ],
+    "id": "chinese-room-argument"
+  },
+  {
+    "en": "Symbol Grounding Problem",
+    "zh": "符号接地问题",
+    "domains": [
+      "ai-5"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "symbol-grounding-problem"
+  },
+  {
+    "en": "Frame Problem",
+    "zh": "框架问题",
+    "domains": [
+      "ai-5"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "frame-problem"
+  },
+  {
+    "en": "Qualification Problem",
+    "zh": "资格问题",
+    "domains": [
+      "ai-5"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "qualification-problem"
+  },
+  {
+    "en": "Commonsense Reasoning",
+    "zh": "常识推理",
+    "domains": [
+      "ai-8"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "commonsense-reasoning"
+  },
+  {
+    "en": "Temporal Reasoning",
+    "zh": "时序推理",
+    "domains": [
+      "ai-8"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "temporal-reasoning"
+  },
+  {
+    "en": "Counterfactual Reasoning",
+    "zh": "反事实推理",
+    "domains": [
+      "ai-8"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "counterfactual-reasoning"
+  },
+  {
+    "en": "Case-Based Reasoning",
+    "zh": "基于案例的推理",
+    "domains": [
+      "ai-8"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "case-based-reasoning"
+  },
+  {
+    "en": "Model-Based Reasoning",
+    "zh": "基于模型的推理",
+    "domains": [
+      "ai-8"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "model-based-reasoning"
+  },
+  {
+    "en": "Qualitative Reasoning",
+    "zh": "定性推理",
+    "domains": [
+      "ai-8"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "qualitative-reasoning"
+  },
+  {
+    "en": "Fuzzy Reasoning",
+    "zh": "模糊推理",
+    "domains": [
+      "ai-16"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "fuzzy-reasoning"
+  },
+  {
+    "en": "Open-World Assumption",
+    "zh": "开放世界假设",
+    "domains": [
+      "ai-5"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "open-world-assumption"
+  },
+  {
+    "en": "Closed-World Assumption",
+    "zh": "封闭世界假设",
+    "domains": [
+      "ai-5"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "closed-world-assumption"
+  },
+  {
+    "en": "Unique Name Assumption",
+    "zh": "唯一名称假设",
+    "domains": [
+      "ai-5"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "unique-name-assumption"
+  },
+  {
+    "en": "Entity-Relationship Model",
+    "zh": "实体关系模型",
+    "domains": [
+      "ai-5"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "entity-relationship-model"
+  }
+]

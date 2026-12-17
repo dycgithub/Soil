@@ -1,0 +1,968 @@
+[
+  {
+    "en": "Fishing Spot",
+    "zh": "钓鱼点",
+    "domains": [
+      "gamedesign-116"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "fishing-spot"
+  },
+  {
+    "en": "Harvestable",
+    "zh": "可采集物",
+    "domains": [
+      "gamedesign-116"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "harvestable"
+  },
+  {
+    "en": "Resource Vein",
+    "zh": "资源矿脉",
+    "domains": [
+      "gamedesign-116"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "resource-vein"
+  },
+  {
+    "en": "Supply Cache",
+    "zh": "补给藏匿点",
+    "domains": [
+      "gamedesign-116"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "supply-cache"
+  },
+  {
+    "en": "Supply Drop",
+    "zh": "空投补给",
+    "domains": [
+      "gamedesign-116"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "supply-drop"
+  },
+  {
+    "en": "Health Pickup",
+    "zh": "生命恢复拾取物",
+    "domains": [
+      "gamedesign-116"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "health-pickup"
+  },
+  {
+    "en": "Armor Pickup",
+    "zh": "护甲拾取物",
+    "domains": [
+      "gamedesign-116"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "armor-pickup"
+  },
+  {
+    "en": "Item Spawn",
+    "zh": "物品刷新",
+    "domains": [
+      "gamedesign-116"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "item-spawn"
+  },
+  {
+    "en": "Loot Spawn",
+    "zh": "战利品刷新",
+    "domains": [
+      "gamedesign-116"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "loot-spawn"
+  },
+  {
+    "en": "Pickup Radius",
+    "zh": "拾取半径",
+    "domains": [
+      "gamedesign-116"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "pickup-radius"
+  },
+  {
+    "en": "Pickup Range",
+    "zh": "拾取距离",
+    "domains": [
+      "gamedesign-116"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "pickup-range"
+  },
+  {
+    "en": "Hidden Cache",
+    "zh": "隐藏储物点",
+    "domains": [
+      "gamedesign-116"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "hidden-cache"
+  },
+  {
+    "en": "Resource Distribution",
+    "zh": "资源分布",
+    "domains": [
+      "gamedesign-116"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "resource-distribution"
+  },
+  {
+    "en": "Resource Density",
+    "zh": "资源密度",
+    "domains": [
+      "gamedesign-116"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "resource-density"
+  },
+  {
+    "en": "Resource Availability",
+    "zh": "资源可用性",
+    "domains": [
+      "gamedesign-116"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "resource-availability"
+  },
+  {
+    "en": "Abundance",
+    "zh": "资源丰度",
+    "domains": [
+      "gamedesign-116"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "abundance"
+  },
+  {
+    "en": "Exhaustible Resource",
+    "zh": "可耗竭资源",
+    "domains": [
+      "gamedesign-116"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "exhaustible-resource"
+  },
+  {
+    "en": "Time Limit Challenge",
+    "zh": "限时挑战关",
+    "domains": [
+      "gamedesign-111"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "time-limit-challenge"
+  },
+  {
+    "en": "Score Target",
+    "zh": "目标分数",
+    "domains": [
+      "gamedesign-111"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "score-target"
+  },
+  {
+    "en": "Survival Timer",
+    "zh": "生存计时器",
+    "domains": [
+      "gamedesign-111"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "survival-timer"
+  },
+  {
+    "en": "Perfect Run",
+    "zh": "完美通关",
+    "domains": [
+      "gamedesign-111"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "perfect-run"
+  },
+  {
+    "en": "No-Death Run",
+    "zh": "零死亡通关",
+    "domains": [
+      "gamedesign-111"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "no-death-run"
+  },
+  {
+    "en": "No-Damage Run",
+    "zh": "无伤通关",
+    "domains": [
+      "gamedesign-111"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "no-damage-run"
+  },
+  {
+    "en": "No-Upgrade Run",
+    "zh": "无升级通关",
+    "domains": [
+      "gamedesign-111"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "no-upgrade-run"
+  },
+  {
+    "en": "Low-Level Run",
+    "zh": "低等级通关",
+    "domains": [
+      "gamedesign-111"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "low-level-run"
+  },
+  {
+    "en": "Pacifist Run",
+    "zh": "和平通关",
+    "domains": [
+      "gamedesign-111"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "pacifist-run"
+  },
+  {
+    "en": "Permadeath Mode",
+    "zh": "永久死亡模式",
+    "domains": [
+      "gamedesign-111"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "permadeath-mode"
+  },
+  {
+    "en": "Hardcore Mode",
+    "zh": "硬核模式",
+    "domains": [
+      "gamedesign-111"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "hardcore-mode"
+  },
+  {
+    "en": "Endless Mode",
+    "zh": "无尽模式",
+    "domains": [
+      "gamedesign-111",
+      "gamedesign-36"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic",
+      "game-tag"
+    ],
+    "id": "endless-mode"
+  },
+  {
+    "en": "Survival Mode",
+    "zh": "生存模式",
+    "domains": [
+      "gamedesign-111"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "survival-mode"
+  },
+  {
+    "en": "Boss Challenge",
+    "zh": "首领挑战",
+    "domains": [
+      "gamedesign-111"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "boss-challenge"
+  },
+  {
+    "en": "Daily Run",
+    "zh": "每日一局",
+    "domains": [
+      "gamedesign-111"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "daily-run"
+  },
+  {
+    "en": "Seeded Run",
+    "zh": "指定种子挑战",
+    "domains": [
+      "gamedesign-111"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "seeded-run"
+  },
+  {
+    "en": "Fixed Seed",
+    "zh": "固定种子",
+    "domains": [
+      "gamedesign-111"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "fixed-seed"
+  },
+  {
+    "en": "Time Bonus",
+    "zh": "时间奖励",
+    "domains": [
+      "gamedesign-111"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "time-bonus"
+  },
+  {
+    "en": "Full Combo",
+    "zh": "全连击",
+    "domains": [
+      "gamedesign-111"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "full-combo"
+  },
+  {
+    "en": "Gold Medal",
+    "zh": "金牌评价",
+    "domains": [
+      "gamedesign-111"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "gold-medal"
+  },
+  {
+    "en": "Three-Star Rating",
+    "zh": "三星评级",
+    "domains": [
+      "gamedesign-111"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "three-star-rating"
+  },
+  {
+    "en": "Rank Requirement",
+    "zh": "评级要求",
+    "domains": [
+      "gamedesign-111"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "rank-requirement"
+  },
+  {
+    "en": "Trial Tower",
+    "zh": "试炼之塔",
+    "domains": [
+      "gamedesign-111"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "trial-tower"
+  },
+  {
+    "en": "Challenge Course",
+    "zh": "挑战赛道",
+    "domains": [
+      "gamedesign-111"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "challenge-course"
+  },
+  {
+    "en": "Optional Boss",
+    "zh": "可选首领",
+    "domains": [
+      "gamedesign-111",
+      "gamedesign-boss",
+      "gamedesign-64",
+      "gamedesign-63"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "optional-boss"
+  },
+  {
+    "en": "Superboss",
+    "zh": "超级首领",
+    "domains": [
+      "gamedesign-111",
+      "gamedesign-boss"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "superboss"
+  },
+  {
+    "en": "Challenge Modifier",
+    "zh": "挑战修正器",
+    "domains": [
+      "gamedesign-111"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "challenge-modifier"
+  },
+  {
+    "en": "Experiential Learning",
+    "zh": "体验式学习",
+    "domains": [
+      "gamedesign-112"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "experiential-learning"
+  },
+  {
+    "en": "Situated Learning",
+    "zh": "情境学习",
+    "domains": [
+      "gamedesign-112"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "situated-learning"
+  },
+  {
+    "en": "Discovery Learning",
+    "zh": "发现式学习",
+    "domains": [
+      "gamedesign-112"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "discovery-learning"
+  },
+  {
+    "en": "Mastery Learning",
+    "zh": "掌握学习",
+    "domains": [
+      "gamedesign-112"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "mastery-learning"
+  },
+  {
+    "en": "Problem-Based Learning",
+    "zh": "问题式学习",
+    "domains": [
+      "gamedesign-112"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "problem-based-learning"
+  },
+  {
+    "en": "Direct Instruction",
+    "zh": "直接教学",
+    "domains": [
+      "gamedesign-112"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "direct-instruction"
+  },
+  {
+    "en": "Explicit Learning",
+    "zh": "外显学习",
+    "domains": [
+      "gamedesign-112"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "explicit-learning"
+  },
+  {
+    "en": "Active Recall",
+    "zh": "主动回忆",
+    "domains": [
+      "gamedesign-112"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "active-recall"
+  },
+  {
+    "en": "Deliberate Practice",
+    "zh": "刻意练习",
+    "domains": [
+      "gamedesign-112"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "deliberate-practice"
+  },
+  {
+    "en": "Transfer of Learning",
+    "zh": "学习迁移",
+    "domains": [
+      "gamedesign-112"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "transfer-of-learning"
+  },
+  {
+    "en": "Errorless Learning",
+    "zh": "无错学习",
+    "domains": [
+      "gamedesign-112"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "errorless-learning"
+  },
+  {
+    "en": "Learning Objective",
+    "zh": "学习目标",
+    "domains": [
+      "gamedesign-112"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "learning-objective"
+  },
+  {
+    "en": "Learning Outcome",
+    "zh": "学习成果",
+    "domains": [
+      "gamedesign-112"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "learning-outcome"
+  },
+  {
+    "en": "Prerequisite Knowledge",
+    "zh": "先备知识",
+    "domains": [
+      "gamedesign-112"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "prerequisite-knowledge"
+  },
+  {
+    "en": "Formative Assessment",
+    "zh": "形成性评价",
+    "domains": [
+      "gamedesign-112"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "formative-assessment"
+  },
+  {
+    "en": "Summative Assessment",
+    "zh": "总结性评价",
+    "domains": [
+      "gamedesign-112"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "summative-assessment"
+  },
+  {
+    "en": "Guided Discovery",
+    "zh": "引导式发现",
+    "domains": [
+      "gamedesign-112"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "guided-discovery"
+  },
+  {
+    "en": "Delayed Feedback",
+    "zh": "延迟反馈",
+    "domains": [
+      "gamedesign-112"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "delayed-feedback"
+  },
+  {
+    "en": "Corrective Feedback",
+    "zh": "纠错反馈",
+    "domains": [
+      "gamedesign-112"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "corrective-feedback"
+  },
+  {
+    "en": "Cognitive Load Theory",
+    "zh": "认知负荷理论",
+    "domains": [
+      "gamedesign-112"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "cognitive-load-theory"
+  },
+  {
+    "en": "Bloom's Taxonomy",
+    "zh": "布鲁姆教育目标分类",
+    "domains": [
+      "gamedesign-112"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "bloom-s-taxonomy"
+  },
+  {
+    "en": "Instructional Design",
+    "zh": "教学设计",
+    "domains": [
+      "gamedesign-112"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "instructional-design"
+  },
+  {
+    "en": "Fading Guidance",
+    "zh": "逐步撤除引导",
+    "domains": [
+      "gamedesign-112"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "fading-guidance"
+  },
+  {
+    "en": "Tutorial Island",
+    "zh": "新手教学岛",
+    "domains": [
+      "gamedesign-113"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "tutorial-island"
+  },
+  {
+    "en": "Starter Area",
+    "zh": "新手区域",
+    "domains": [
+      "gamedesign-113"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "starter-area"
+  },
+  {
+    "en": "Starter Gear",
+    "zh": "初始装备",
+    "domains": [
+      "gamedesign-113"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "starter-gear"
+  },
+  {
+    "en": "Starter Deck",
+    "zh": "初始牌组",
+    "domains": [
+      "gamedesign-113"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "starter-deck"
+  },
+  {
+    "en": "New Player Protection",
+    "zh": "新手保护",
+    "domains": [
+      "gamedesign-113"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "new-player-protection"
+  },
+  {
+    "en": "Interactive Tutorial",
+    "zh": "交互式教学",
+    "domains": [
+      "gamedesign-113"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "interactive-tutorial"
+  },
+  {
+    "en": "Tutorial Overlay",
+    "zh": "教学覆盖层",
+    "domains": [
+      "gamedesign-113"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "tutorial-overlay"
+  },
+  {
+    "en": "Button Prompt",
+    "zh": "按键提示",
+    "domains": [
+      "gamedesign-113"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "button-prompt"
+  },
+  {
+    "en": "Control Hint",
+    "zh": "操作提示",
+    "domains": [
+      "gamedesign-113"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "control-hint"
+  },
+  {
+    "en": "Contextual Hint",
+    "zh": "情境提示",
+    "domains": [
+      "gamedesign-113"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "contextual-hint"
+  },
+  {
+    "en": "Hint Trigger",
+    "zh": "提示触发器",
+    "domains": [
+      "gamedesign-113"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "hint-trigger"
+  },
+  {
+    "en": "Hint Cooldown",
+    "zh": "提示冷却时间",
+    "domains": [
+      "gamedesign-113"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "hint-cooldown"
+  },
+  {
+    "en": "Practice Dummy",
+    "zh": "练习假人",
+    "domains": [
+      "gamedesign-113"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "practice-dummy"
+  }
+]

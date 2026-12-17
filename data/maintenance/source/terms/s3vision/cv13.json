@@ -1,0 +1,15 @@
+[
+{"id": "static-nerf", "en": "Static NeRF", "zh": "静态神经辐射场", "domains": ["26神经辐射场"], "types": ["model"], "technologies": ["computer-vision"]},
+{"id": "dynamic-nerf", "en": "Dynamic NeRF", "zh": "动态神经辐射场", "domains": ["26神经辐射场"], "types": ["model"], "technologies": ["computer-vision"]},
+{"id": "generalizable-nerf", "en": "Generalizable NeRF", "zh": "可泛化神经辐射场", "domains": ["26神经辐射场"], "types": ["model"], "technologies": ["computer-vision"]},
+{"id": "few-shot-nerf", "en": "Few-Shot NeRF", "zh": "小样本神经辐射场", "domains": ["26神经辐射场"], "types": ["model"], "technologies": ["computer-vision"]},
+{"id": "sparse-view-nerf", "en": "Sparse-View NeRF", "zh": "稀疏视图神经辐射场", "domains": ["26神经辐射场"], "types": ["model"], "technologies": ["computer-vision"]},
+{"id": "unbounded-nerf", "en": "Unbounded NeRF", "zh": "无界神经辐射场", "domains": ["26神经辐射场"], "types": ["model"], "technologies": ["computer-vision"]},
+{"id": "indoor-nerf", "en": "Indoor NeRF", "zh": "室内神经辐射场", "domains": ["26神经辐射场"], "types": ["model"], "technologies": ["computer-vision"]},
+{"id": "outdoor-nerf", "en": "Outdoor NeRF", "zh": "室外神经辐射场", "domains": ["26神经辐射场"], "types": ["model"], "technologies": ["computer-vision"]},
+{"id": "nerf-rendering", "en": "NeRF Rendering", "zh": "神经辐射场渲染", "domains": ["26神经辐射场"], "types": ["model"], "technologies": ["computer-vision"]},
+{"id": "nerf-training", "en": "NeRF Training", "zh": "神经辐射场训练", "domains": ["26神经辐射场"], "types": ["model"], "technologies": ["computer-vision"]},
+{"id": "nerf-sampling", "en": "NeRF Sampling", "zh": "神经辐射场采样", "domains": ["26神经辐射场"], "types": ["model"], "technologies": ["computer-vision"]},
+{"id": "ray-sampling", "en": "Ray Sampling", "zh": "光线采样", "domains": ["26神经辐射场"], "types": ["model"], "technologies": ["computer-vision"]},
+{"id": "hierarchical-sampling", "en": "Hierarchical Sampling", "zh": "分层重要性采样", "domains": ["26神经辐射场"], "types": ["model"], "technologies": ["computer-vision"]}
+]

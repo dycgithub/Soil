@@ -1,0 +1,20 @@
+[
+{"id": "fluid-solver", "en": "Fluid Solver", "zh": "流体求解器", "domains": ["19物理引擎"], "types": ["algorithm"], "technologies": ["physics"]},
+{"id": "navier-stokes-solver", "en": "Navier Stokes Solver", "zh": "纳维斯托克斯求解器", "domains": ["19物理引擎"], "types": ["algorithm"], "technologies": ["physics"]},
+{"id": "mac-grid-solver", "en": "MAC Grid Solver", "zh": "MAC网格求解器", "domains": ["19物理引擎"], "types": ["algorithm"], "technologies": ["physics"]},
+{"id": "discrete-element-method", "en": "Discrete Element Method", "zh": "离散元法", "domains": ["19物理引擎"], "types": ["algorithm"], "technologies": ["physics"]},
+{"id": "position-based-cloth", "en": "Position Based Cloth", "zh": "基于位置布料", "domains": ["19物理引擎"], "types": ["algorithm"], "technologies": ["physics"]},
+{"id": "xpbd-cloth", "en": "XPBD Cloth", "zh": "XPBD布料", "domains": ["19物理引擎"], "types": ["algorithm"], "technologies": ["physics"]},
+{"id": "bending-energy", "en": "Bending Energy", "zh": "弯曲能", "domains": ["19物理引擎"], "types": ["algorithm"], "technologies": ["physics"]},
+{"id": "stretching-constraint", "en": "Stretching Constraint", "zh": "拉伸约束", "domains": ["19物理引擎"], "types": ["algorithm"], "technologies": ["physics"]},
+{"id": "rigid-body-cluster", "en": "Rigid Body Cluster", "zh": "刚体簇", "domains": ["19物理引擎"], "types": ["algorithm"], "technologies": ["physics"]},
+{"id": "destruction-graph", "en": "Destruction Graph", "zh": "破坏图", "domains": ["19物理引擎"], "types": ["algorithm"], "technologies": ["physics"]},
+{"id": "chaos-solver", "en": "Chaos Solver", "zh": "Chaos求解器", "domains": ["19物理引擎"], "types": ["algorithm"], "technologies": ["physics"]},
+{"id": "chaos-cache", "en": "Chaos Cache", "zh": "Chaos缓存", "domains": ["19物理引擎"], "types": ["algorithm"], "technologies": ["physics"]},
+{"id": "chaos-cloth", "en": "Chaos Cloth", "zh": "Chaos布料", "domains": ["19物理引擎"], "types": ["algorithm"], "technologies": ["physics"]},
+{"id": "chaos-vehicle", "en": "Chaos Vehicle", "zh": "Chaos载具", "domains": ["19物理引擎"], "types": ["algorithm"], "technologies": ["physics"]},
+{"id": "chaos-field", "en": "Chaos Field", "zh": "Chaos场", "domains": ["19物理引擎"], "types": ["algorithm"], "technologies": ["physics"]},
+{"id": "chaos-geometry-collection", "en": "Chaos Geometry Collection", "zh": "Chaos几何集合", "domains": ["19物理引擎"], "types": ["algorithm"], "technologies": ["physics"]},
+{"id": "chaos-collision", "en": "Chaos Collision", "zh": "Chaos碰撞", "domains": ["19物理引擎"], "types": ["algorithm"], "technologies": ["physics"]},
+{"id": "chaos-niagara-interface-chaos", "en": "Chaos Niagara Interface Chaos", "zh": "Niagara接口", "domains": ["19物理引擎"], "types": ["algorithm"], "technologies": ["physics"]}
+]

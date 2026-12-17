@@ -1,0 +1,1211 @@
+[
+  {
+    "en": "Interior Mapping",
+    "zh": "室内映射",
+    "domains": [
+      "graphics-shader-effects"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "interior-mapping"
+  },
+  {
+    "en": "Parallax Mapping",
+    "zh": "视差映射",
+    "domains": [
+      "graphics-shader-effects"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "parallax-mapping"
+  },
+  {
+    "en": "Parallax Occlusion Mapping",
+    "zh": "视差遮蔽映射",
+    "domains": [
+      "graphics-shader-effects"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "parallax-occlusion-mapping"
+  },
+  {
+    "en": "Relief Mapping",
+    "zh": "浮雕映射",
+    "domains": [
+      "graphics-shader-effects"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "relief-mapping"
+  },
+  {
+    "en": "Normal Mapping",
+    "zh": "法线映射",
+    "domains": [
+      "graphics-shader-effects"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "normal-mapping"
+  },
+  {
+    "en": "Bump Mapping",
+    "zh": "凹凸映射",
+    "domains": [
+      "graphics-shader-effects"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "bump-mapping"
+  },
+  {
+    "en": "Displacement Mapping",
+    "zh": "置换映射",
+    "domains": [
+      "graphics-shader-effects"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "displacement-mapping"
+  },
+  {
+    "en": "Flipbook Animation",
+    "zh": "序列帧动画",
+    "domains": [
+      "graphics-shader-effects"
+    ],
+    "technologies": [
+      "shader",
+      "2d"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "flipbook-animation"
+  },
+  {
+    "en": "Dot Product",
+    "zh": "点积",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28",
+      "graphics-29"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "dot-product"
+  },
+  {
+    "en": "Cross Product",
+    "zh": "叉积",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28",
+      "graphics-29"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "cross-product"
+  },
+  {
+    "en": "Vector Normalization",
+    "zh": "向量归一化",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "vector-normalization"
+  },
+  {
+    "en": "Vector Length",
+    "zh": "向量长度",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "vector-length"
+  },
+  {
+    "en": "Euclidean Distance",
+    "zh": "欧氏距离",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "euclidean-distance"
+  },
+  {
+    "en": "Manhattan Distance",
+    "zh": "曼哈顿距离",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "manhattan-distance"
+  },
+  {
+    "en": "Chebyshev Distance",
+    "zh": "切比雪夫距离",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "chebyshev-distance"
+  },
+  {
+    "en": "Spherical Linear Interpolation",
+    "zh": "球面线性插值",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "spherical-linear-interpolation"
+  },
+  {
+    "en": "Smoothstep",
+    "zh": "平滑阶跃函数",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "smoothstep"
+  },
+  {
+    "en": "Step Function",
+    "zh": "阶跃函数",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "step-function"
+  },
+  {
+    "en": "Clamp",
+    "zh": "钳制",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "clamp"
+  },
+  {
+    "en": "Saturate",
+    "zh": "饱和钳制",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "saturate"
+  },
+  {
+    "en": "Fractional Part",
+    "zh": "小数部分",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "fractional-part"
+  },
+  {
+    "en": "Floor",
+    "zh": "向下取整",
+    "domains": [
+      "graphics-shader-mathematics",
+      "gamedesign-142",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "function",
+      "mathematical-model"
+    ],
+    "aliases": [
+      "Floor Function"
+    ],
+    "id": "floor"
+  },
+  {
+    "en": "Ceiling",
+    "zh": "向上取整",
+    "domains": [
+      "graphics-shader-mathematics",
+      "gamedesign-142",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "function",
+      "mathematical-model"
+    ],
+    "aliases": [
+      "Ceiling Function"
+    ],
+    "id": "ceiling"
+  },
+  {
+    "en": "Absolute Value",
+    "zh": "绝对值",
+    "domains": [
+      "graphics-shader-mathematics",
+      "gamedesign-142",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "function",
+      "mathematical-model"
+    ],
+    "aliases": [
+      "Absolute Value Function"
+    ],
+    "id": "absolute-value"
+  },
+  {
+    "en": "Sign Function",
+    "zh": "符号函数",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "sign-function"
+  },
+  {
+    "en": "Modulo",
+    "zh": "取模",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "modulo"
+  },
+  {
+    "en": "Reciprocal Square Root",
+    "zh": "平方根倒数",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "reciprocal-square-root"
+  },
+  {
+    "en": "Power Function",
+    "zh": "幂函数",
+    "domains": [
+      "graphics-shader-mathematics",
+      "gamedesign-142",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "function",
+      "mathematical-model"
+    ],
+    "id": "power-function"
+  },
+  {
+    "en": "Exponential Function",
+    "zh": "指数函数",
+    "domains": [
+      "graphics-shader-mathematics",
+      "gamedesign-142",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "function",
+      "mathematical-model"
+    ],
+    "id": "exponential-function"
+  },
+  {
+    "en": "Logarithm",
+    "zh": "对数",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "logarithm"
+  },
+  {
+    "en": "Sine",
+    "zh": "正弦",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "sine"
+  },
+  {
+    "en": "Cosine",
+    "zh": "余弦",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "cosine"
+  },
+  {
+    "en": "Arctangent",
+    "zh": "反正切",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "arctangent"
+  },
+  {
+    "en": "Reflect",
+    "zh": "反射向量函数",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "reflect"
+  },
+  {
+    "en": "Refract",
+    "zh": "折射向量函数",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "refract"
+  },
+  {
+    "en": "Matrix Transpose",
+    "zh": "矩阵转置",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "matrix-transpose"
+  },
+  {
+    "en": "Matrix Inverse",
+    "zh": "矩阵求逆",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "matrix-inverse"
+  },
+  {
+    "en": "Determinant",
+    "zh": "行列式",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "determinant"
+  },
+  {
+    "en": "Fwidth",
+    "zh": "屏幕空间变化率",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "fwidth"
+  },
+  {
+    "en": "Perlin Noise",
+    "zh": "柏林噪声",
+    "domains": [
+      "graphics-18",
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "shader",
+      "procedural-generation",
+      "map-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "perlin-noise"
+  },
+  {
+    "en": "Simplex Noise",
+    "zh": "单纯形噪声",
+    "domains": [
+      "graphics-18",
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "shader",
+      "procedural-generation",
+      "map-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "simplex-noise"
+  },
+  {
+    "en": "OpenSimplex Noise",
+    "zh": "开放单纯形噪声",
+    "domains": [
+      "graphics-18"
+    ],
+    "technologies": [
+      "shader",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "opensimplex-noise"
+  },
+  {
+    "en": "Value Noise",
+    "zh": "值噪声",
+    "domains": [
+      "graphics-18"
+    ],
+    "technologies": [
+      "shader",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "value-noise"
+  },
+  {
+    "en": "Gradient Noise",
+    "zh": "梯度噪声",
+    "domains": [
+      "graphics-18"
+    ],
+    "technologies": [
+      "shader",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "gradient-noise"
+  },
+  {
+    "en": "Worley Noise",
+    "zh": "沃利噪声",
+    "domains": [
+      "graphics-18",
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "shader",
+      "procedural-generation",
+      "map-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "worley-noise"
+  },
+  {
+    "en": "Curl Noise",
+    "zh": "旋度噪声",
+    "domains": [
+      "graphics-18"
+    ],
+    "technologies": [
+      "shader",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "curl-noise"
+  },
+  {
+    "en": "Blue Noise",
+    "zh": "蓝噪声",
+    "domains": [
+      "graphics-18"
+    ],
+    "technologies": [
+      "shader",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "blue-noise"
+  },
+  {
+    "en": "White Noise",
+    "zh": "白噪声",
+    "domains": [
+      "graphics-18"
+    ],
+    "technologies": [
+      "shader",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "white-noise"
+  },
+  {
+    "en": "Pink Noise",
+    "zh": "粉红噪声",
+    "domains": [
+      "graphics-18"
+    ],
+    "technologies": [
+      "shader",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "pink-noise"
+  },
+  {
+    "en": "Gabor Noise",
+    "zh": "伽博噪声",
+    "domains": [
+      "graphics-18"
+    ],
+    "technologies": [
+      "shader",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "gabor-noise"
+  },
+  {
+    "en": "Sparse Convolution Noise",
+    "zh": "稀疏卷积噪声",
+    "domains": [
+      "graphics-18"
+    ],
+    "technologies": [
+      "shader",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "sparse-convolution-noise"
+  },
+  {
+    "en": "Fractal Brownian Motion",
+    "zh": "分形布朗运动",
+    "domains": [
+      "graphics-18",
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "shader",
+      "procedural-generation",
+      "map-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "fractal-brownian-motion"
+  },
+  {
+    "en": "Ridged Multifractal",
+    "zh": "脊状多重分形",
+    "domains": [
+      "graphics-18"
+    ],
+    "technologies": [
+      "shader",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "ridged-multifractal"
+  },
+  {
+    "en": "Tileable Noise",
+    "zh": "可平铺噪声",
+    "domains": [
+      "graphics-18"
+    ],
+    "technologies": [
+      "shader",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "tileable-noise"
+  },
+  {
+    "en": "Interleaved Gradient Noise",
+    "zh": "交错梯度噪声",
+    "domains": [
+      "graphics-18"
+    ],
+    "technologies": [
+      "shader",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "interleaved-gradient-noise"
+  },
+  {
+    "en": "Lacunarity",
+    "zh": "间隙度",
+    "domains": [
+      "graphics-18"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "lacunarity"
+  },
+  {
+    "en": "Persistence",
+    "zh": "持续度",
+    "domains": [
+      "graphics-18"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "persistence"
+  },
+  {
+    "en": "Octave Count",
+    "zh": "倍频层数",
+    "domains": [
+      "graphics-18"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "octave-count"
+  },
+  {
+    "en": "Signed Distance Field",
+    "zh": "有符号距离场",
+    "domains": [
+      "graphics-19",
+      "graphics-43"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "SDF"
+    ],
+    "id": "signed-distance-field"
+  },
+  {
+    "en": "Unsigned Distance Field",
+    "zh": "无符号距离场",
+    "domains": [
+      "graphics-19"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "unsigned-distance-field"
+  },
+  {
+    "en": "Multi-Channel Signed Distance Field",
+    "zh": "多通道有符号距离场",
+    "domains": [
+      "graphics-19"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "multi-channel-signed-distance-field"
+  },
+  {
+    "en": "Mesh Distance Field",
+    "zh": "网格距离场",
+    "domains": [
+      "graphics-19"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "mesh-distance-field"
+  },
+  {
+    "en": "Global Distance Field",
+    "zh": "全局距离场",
+    "domains": [
+      "graphics-19"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "global-distance-field"
+  },
+  {
+    "en": "Distance Transform",
+    "zh": "距离变换",
+    "domains": [
+      "graphics-19"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "distance-transform"
+  },
+  {
+    "en": "Jump Flooding Algorithm",
+    "zh": "跳跃泛洪算法",
+    "domains": [
+      "graphics-19"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "jump-flooding-algorithm"
+  },
+  {
+    "en": "Smooth Union",
+    "zh": "平滑并集",
+    "domains": [
+      "graphics-19"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "smooth-union"
+  },
+  {
+    "en": "Smooth Intersection",
+    "zh": "平滑交集",
+    "domains": [
+      "graphics-19"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "smooth-intersection"
+  },
+  {
+    "en": "Smooth Subtraction",
+    "zh": "平滑差集",
+    "domains": [
+      "graphics-19"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "smooth-subtraction"
+  },
+  {
+    "en": "Distance Estimator",
+    "zh": "距离估计器",
+    "domains": [
+      "graphics-19"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "distance-estimator"
+  },
+  {
+    "en": "Isosurface",
+    "zh": "等值面",
+    "domains": [
+      "graphics-19"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "isosurface"
+  },
+  {
+    "en": "Zero Level Set",
+    "zh": "零水平集",
+    "domains": [
+      "graphics-19"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "zero-level-set"
+  },
+  {
+    "en": "Distance Field Soft Shadows",
+    "zh": "距离场软阴影",
+    "domains": [
+      "graphics-19"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "distance-field-soft-shadows"
+  },
+  {
+    "en": "Triplanar Mapping",
+    "zh": "三平面映射",
+    "domains": [
+      "graphics-20"
+    ],
+    "technologies": [
+      "shader",
+      "procedural-generation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "triplanar-mapping"
+  },
+  {
+    "en": "World-Aligned Texture",
+    "zh": "世界对齐纹理",
+    "domains": [
+      "graphics-20"
+    ],
+    "technologies": [
+      "shader",
+      "procedural-generation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "world-aligned-texture"
+  },
+  {
+    "en": "Stochastic Tiling",
+    "zh": "随机平铺",
+    "domains": [
+      "graphics-20"
+    ],
+    "technologies": [
+      "shader",
+      "procedural-generation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "stochastic-tiling"
+  },
+  {
+    "en": "Wang Tiles",
+    "zh": "王氏砖",
+    "domains": [
+      "graphics-20"
+    ],
+    "technologies": [
+      "shader",
+      "procedural-generation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "wang-tiles"
+  },
+  {
+    "en": "Texture Bombing",
+    "zh": "纹理随机散布",
+    "domains": [
+      "graphics-20"
+    ],
+    "technologies": [
+      "shader",
+      "procedural-generation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "texture-bombing"
+  },
+  {
+    "en": "Texture Synthesis",
+    "zh": "纹理合成",
+    "domains": [
+      "graphics-20"
+    ],
+    "technologies": [
+      "shader",
+      "procedural-generation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "texture-synthesis"
+  },
+  {
+    "en": "Texture Quilting",
+    "zh": "纹理拼接",
+    "domains": [
+      "graphics-20"
+    ],
+    "technologies": [
+      "shader",
+      "procedural-generation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "texture-quilting"
+  },
+  {
+    "en": "Texture Splatting",
+    "zh": "纹理混合铺绘",
+    "domains": [
+      "graphics-20"
+    ],
+    "technologies": [
+      "shader",
+      "procedural-generation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "texture-splatting"
+  }
+]

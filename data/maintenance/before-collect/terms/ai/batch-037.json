@@ -1,0 +1,1122 @@
+[
+  {
+    "en": "Point Cloud Simplification",
+    "zh": "点云简化",
+    "domains": [
+      "ai-110"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "point-cloud-simplification"
+  },
+  {
+    "en": "Point Cloud Sampling",
+    "zh": "点云采样",
+    "domains": [
+      "ai-110"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "point-cloud-sampling"
+  },
+  {
+    "en": "Random Point Sampling",
+    "zh": "随机点采样",
+    "domains": [
+      "ai-110"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "random-point-sampling"
+  },
+  {
+    "en": "Voxel Downsampling",
+    "zh": "体素下采样",
+    "domains": [
+      "ai-110"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "voxel-downsampling"
+  },
+  {
+    "en": "Point Normal",
+    "zh": "点云法线",
+    "domains": [
+      "ai-110"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "point-normal"
+  },
+  {
+    "en": "Point Curvature",
+    "zh": "点云曲率",
+    "domains": [
+      "ai-110"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "point-curvature"
+  },
+  {
+    "en": "Point Density",
+    "zh": "点密度",
+    "domains": [
+      "ai-110"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "point-density"
+  },
+  {
+    "en": "Average Surface Distance",
+    "zh": "平均表面距离",
+    "domains": [
+      "ai-119"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "average-surface-distance"
+  },
+  {
+    "en": "Panoptic Quality",
+    "zh": "全景质量",
+    "domains": [
+      "ai-119"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "panoptic-quality"
+  },
+  {
+    "en": "No-Reference Image Quality",
+    "zh": "无参考图像质量",
+    "domains": [
+      "ai-119"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "no-reference-image-quality"
+  },
+  {
+    "en": "Full-Reference Image Quality",
+    "zh": "全参考图像质量",
+    "domains": [
+      "ai-119"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "full-reference-image-quality"
+  },
+  {
+    "en": "Reduced-Reference Quality",
+    "zh": "降参考图像质量",
+    "domains": [
+      "ai-119"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "reduced-reference-quality"
+  },
+  {
+    "en": "Perceptual Quality Assessment",
+    "zh": "感知质量评价",
+    "domains": [
+      "ai-119"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "perceptual-quality-assessment"
+  },
+  {
+    "en": "Sharpness Metric",
+    "zh": "清晰度指标",
+    "domains": [
+      "ai-119"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "sharpness-metric"
+  },
+  {
+    "en": "Blur Metric",
+    "zh": "模糊度指标",
+    "domains": [
+      "ai-119"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "blur-metric"
+  },
+  {
+    "en": "Noise Quality Metric",
+    "zh": "噪声质量指标",
+    "domains": [
+      "ai-119"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "noise-quality-metric"
+  },
+  {
+    "en": "Contrast Quality",
+    "zh": "对比度质量",
+    "domains": [
+      "ai-119"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "contrast-quality"
+  },
+  {
+    "en": "Colorfulness Metric",
+    "zh": "色彩丰富度指标",
+    "domains": [
+      "ai-119"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "colorfulness-metric"
+  },
+  {
+    "en": "Naturalness Score",
+    "zh": "自然度分数",
+    "domains": [
+      "ai-119"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "naturalness-score"
+  },
+  {
+    "en": "cv::cvtColor",
+    "zh": "颜色空间转换函数",
+    "domains": [
+      "ai-opencv"
+    ],
+    "technologies": [
+      "opencv"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "cv-cvtcolor"
+  },
+  {
+    "en": "cv::resize",
+    "zh": "图像缩放函数",
+    "domains": [
+      "ai-opencv"
+    ],
+    "technologies": [
+      "opencv"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "cv-resize"
+  },
+  {
+    "en": "cv::warpAffine",
+    "zh": "仿射变换函数",
+    "domains": [
+      "ai-opencv"
+    ],
+    "technologies": [
+      "opencv"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "cv-warpaffine"
+  },
+  {
+    "en": "cv::warpPerspective",
+    "zh": "透视变换函数",
+    "domains": [
+      "ai-opencv"
+    ],
+    "technologies": [
+      "opencv"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "cv-warpperspective"
+  },
+  {
+    "en": "cv::remap",
+    "zh": "重映射函数",
+    "domains": [
+      "ai-opencv"
+    ],
+    "technologies": [
+      "opencv"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "cv-remap"
+  },
+  {
+    "en": "cv::threshold",
+    "zh": "阈值函数",
+    "domains": [
+      "ai-opencv"
+    ],
+    "technologies": [
+      "opencv"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "cv-threshold"
+  },
+  {
+    "en": "cv::adaptiveThreshold",
+    "zh": "自适应阈值函数",
+    "domains": [
+      "ai-opencv"
+    ],
+    "technologies": [
+      "opencv"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "cv-adaptivethreshold"
+  },
+  {
+    "en": "cv::connectedComponents",
+    "zh": "连通组件函数",
+    "domains": [
+      "ai-opencv"
+    ],
+    "technologies": [
+      "opencv"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "cv-connectedcomponents"
+  },
+  {
+    "en": "cv::findContours",
+    "zh": "轮廓查找函数",
+    "domains": [
+      "ai-opencv"
+    ],
+    "technologies": [
+      "opencv"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "cv-findcontours"
+  },
+  {
+    "en": "cv::drawContours",
+    "zh": "轮廓绘制函数",
+    "domains": [
+      "ai-opencv"
+    ],
+    "technologies": [
+      "opencv"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "cv-drawcontours"
+  },
+  {
+    "en": "Contrast-to-Noise Ratio",
+    "zh": "对比噪声比",
+    "domains": [
+      "ai-119"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "contrast-to-noise-ratio"
+  },
+  {
+    "en": "Noise Equivalent Quanta",
+    "zh": "噪声等效量子数",
+    "domains": [
+      "ai-119"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "noise-equivalent-quanta"
+  },
+  {
+    "en": "Detective Quantum Efficiency",
+    "zh": "探测量子效率",
+    "domains": [
+      "ai-119"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "detective-quantum-efficiency"
+  },
+  {
+    "en": "Signal Transfer Function",
+    "zh": "信号传递函数",
+    "domains": [
+      "ai-119"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "signal-transfer-function"
+  },
+  {
+    "en": "SNR50",
+    "zh": "信噪比百分之五十",
+    "domains": [
+      "ai-119"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "snr50"
+  },
+  {
+    "en": "Perceptual Difference",
+    "zh": "感知差异",
+    "domains": [
+      "ai-119"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "perceptual-difference"
+  },
+  {
+    "en": "Static NeRF",
+    "zh": "静态神经辐射场",
+    "domains": [
+      "ai-117"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "static-nerf"
+  },
+  {
+    "en": "Dynamic NeRF",
+    "zh": "动态神经辐射场",
+    "domains": [
+      "ai-117"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "dynamic-nerf"
+  },
+  {
+    "en": "Generalizable NeRF",
+    "zh": "可泛化神经辐射场",
+    "domains": [
+      "ai-117"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "generalizable-nerf"
+  },
+  {
+    "en": "Few-Shot NeRF",
+    "zh": "小样本神经辐射场",
+    "domains": [
+      "ai-117"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "few-shot-nerf"
+  },
+  {
+    "en": "Sparse-View NeRF",
+    "zh": "稀疏视图神经辐射场",
+    "domains": [
+      "ai-117"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "sparse-view-nerf"
+  },
+  {
+    "en": "Unbounded NeRF",
+    "zh": "无界神经辐射场",
+    "domains": [
+      "ai-117"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "unbounded-nerf"
+  },
+  {
+    "en": "Indoor NeRF",
+    "zh": "室内神经辐射场",
+    "domains": [
+      "ai-117"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "indoor-nerf"
+  },
+  {
+    "en": "Outdoor NeRF",
+    "zh": "室外神经辐射场",
+    "domains": [
+      "ai-117"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "outdoor-nerf"
+  },
+  {
+    "en": "NeRF Rendering",
+    "zh": "神经辐射场渲染",
+    "domains": [
+      "ai-117"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "nerf-rendering"
+  },
+  {
+    "en": "NeRF Training",
+    "zh": "神经辐射场训练",
+    "domains": [
+      "ai-117"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "nerf-training"
+  },
+  {
+    "en": "NeRF Sampling",
+    "zh": "神经辐射场采样",
+    "domains": [
+      "ai-117"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "nerf-sampling"
+  },
+  {
+    "en": "Ray Sampling",
+    "zh": "光线采样",
+    "domains": [
+      "ai-117"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "ray-sampling"
+  },
+  {
+    "en": "Hierarchical Sampling",
+    "zh": "分层重要性采样",
+    "domains": [
+      "ai-117"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "hierarchical-sampling"
+  },
+  {
+    "en": "Integrated Positional Encoding",
+    "zh": "积分位置编码",
+    "domains": [
+      "ai-117"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "integrated-positional-encoding"
+  },
+  {
+    "en": "Fourier Feature",
+    "zh": "傅里叶特征",
+    "domains": [
+      "ai-117"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "fourier-feature"
+  },
+  {
+    "en": "View-Dependent Appearance",
+    "zh": "视角相关外观",
+    "domains": [
+      "ai-117"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "view-dependent-appearance"
+  },
+  {
+    "en": "View-Independent Appearance",
+    "zh": "视角无关外观",
+    "domains": [
+      "ai-117"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "view-independent-appearance"
+  },
+  {
+    "en": "Radiance Field",
+    "zh": "辐射场",
+    "domains": [
+      "ai-117"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "radiance-field"
+  },
+  {
+    "en": "Neural SDF",
+    "zh": "神经有符号距离场",
+    "domains": [
+      "ai-117"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "neural-sdf"
+  },
+  {
+    "en": "Occupancy Field",
+    "zh": "占据场",
+    "domains": [
+      "ai-117"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "occupancy-field"
+  },
+  {
+    "en": "Occupancy Network",
+    "zh": "占据网络",
+    "domains": [
+      "ai-117"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "occupancy-network"
+  },
+  {
+    "en": "Neural Surface",
+    "zh": "神经表面",
+    "domains": [
+      "ai-117"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "neural-surface"
+  },
+  {
+    "en": "Volumetric Rendering",
+    "zh": "体积渲染",
+    "domains": [
+      "ai-117"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "volumetric-rendering"
+  },
+  {
+    "en": "Kernelized Correlation Filter Tracker",
+    "zh": "核相关滤波跟踪器",
+    "domains": [
+      "ai-87"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "kernelized-correlation-filter-tracker"
+  },
+  {
+    "en": "Discriminative Correlation Filter",
+    "zh": "判别相关滤波器",
+    "domains": [
+      "ai-87"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "discriminative-correlation-filter"
+  },
+  {
+    "en": "Minimum Output Sum of Squared Error",
+    "zh": "最小输出平方和误差",
+    "domains": [
+      "ai-87"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "minimum-output-sum-of-squared-error"
+  },
+  {
+    "en": "Staple Tracker",
+    "zh": "Staple跟踪器",
+    "domains": [
+      "ai-87"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "staple-tracker"
+  },
+  {
+    "en": "ECO Tracker",
+    "zh": "ECO跟踪器",
+    "domains": [
+      "ai-87"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "eco-tracker"
+  },
+  {
+    "en": "ATOM Tracker",
+    "zh": "ATOM跟踪器",
+    "domains": [
+      "ai-87"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "atom-tracker"
+  },
+  {
+    "en": "DiMP Tracker",
+    "zh": "DiMP跟踪器",
+    "domains": [
+      "ai-87"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "dimp-tracker"
+  },
+  {
+    "en": "PrDiMP Tracker",
+    "zh": "PrDiMP跟踪器",
+    "domains": [
+      "ai-87"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "prdimp-tracker"
+  },
+  {
+    "en": "KeepTrack Tracker",
+    "zh": "KeepTrack跟踪器",
+    "domains": [
+      "ai-87"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "keeptrack-tracker"
+  },
+  {
+    "en": "KYS Tracker",
+    "zh": "KYS跟踪器",
+    "domains": [
+      "ai-87"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "kys-tracker"
+  },
+  {
+    "en": "SiamFC Tracker",
+    "zh": "SiamFC跟踪器",
+    "domains": [
+      "ai-87"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "siamfc-tracker"
+  },
+  {
+    "en": "SiamRPN Tracker",
+    "zh": "SiamRPN跟踪器",
+    "domains": [
+      "ai-87"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "siamrpn-tracker"
+  },
+  {
+    "en": "SiamMask Tracker",
+    "zh": "SiamMask跟踪器",
+    "domains": [
+      "ai-87"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "siammask-tracker"
+  },
+  {
+    "en": "SiamBAN Tracker",
+    "zh": "SiamBAN跟踪器",
+    "domains": [
+      "ai-87"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "siamban-tracker"
+  },
+  {
+    "en": "Ocean Tracker",
+    "zh": "Ocean跟踪器",
+    "domains": [
+      "ai-87"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "ocean-tracker"
+  },
+  {
+    "en": "DaSiamRPN Tracker",
+    "zh": "DaSiamRPN跟踪器",
+    "domains": [
+      "ai-87"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "dasiamrpn-tracker"
+  },
+  {
+    "en": "KCF Tracker",
+    "zh": "KCF跟踪器",
+    "domains": [
+      "ai-87"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "kcf-tracker"
+  },
+  {
+    "en": "MOSSE Tracker",
+    "zh": "MOSSE跟踪器",
+    "domains": [
+      "ai-87"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "mosse-tracker"
+  },
+  {
+    "en": "CSRT Tracker",
+    "zh": "CSRT跟踪器",
+    "domains": [
+      "ai-87"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "csrt-tracker"
+  },
+  {
+    "en": "MedianFlow Tracker",
+    "zh": "MedianFlow跟踪器",
+    "domains": [
+      "ai-87"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "medianflow-tracker"
+  },
+  {
+    "en": "Lowe Ratio Test",
+    "zh": "Lowe比率测试",
+    "domains": [
+      "ai-83"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "lowe-ratio-test"
+  },
+  {
+    "en": "Nearest Neighbor Distance Ratio",
+    "zh": "最近邻距离比",
+    "domains": [
+      "ai-83"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "nearest-neighbor-distance-ratio"
+  }
+]

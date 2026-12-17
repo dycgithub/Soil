@@ -1,0 +1,965 @@
+[
+  {
+    "en": "Suggestiveness Level",
+    "zh": "暗示程度",
+    "domains": [
+      "psych-7"
+    ],
+    "technologies": [],
+    "types": [
+      "parameter"
+    ],
+    "id": "suggestiveness-level"
+  },
+  {
+    "en": "Adult Content Boundary",
+    "zh": "成人内容边界",
+    "domains": [
+      "psych-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "adult-content-boundary"
+  },
+  {
+    "en": "Content Warning Taxonomy",
+    "zh": "内容警告分类",
+    "domains": [
+      "psych-31"
+    ],
+    "technologies": [],
+    "types": [
+      "framework"
+    ],
+    "id": "content-warning-taxonomy"
+  },
+  {
+    "en": "Content Warning Severity",
+    "zh": "内容警告严重度",
+    "domains": [
+      "psych-31"
+    ],
+    "technologies": [],
+    "types": [
+      "parameter"
+    ],
+    "id": "content-warning-severity"
+  },
+  {
+    "en": "Content Warning Specificity",
+    "zh": "内容警告具体度",
+    "domains": [
+      "psych-31"
+    ],
+    "technologies": [],
+    "types": [
+      "parameter"
+    ],
+    "id": "content-warning-specificity"
+  },
+  {
+    "en": "Viewer Advisory",
+    "zh": "观众提示",
+    "domains": [
+      "psych-31"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "viewer-advisory"
+  },
+  {
+    "en": "Reader Advisory",
+    "zh": "读者提示",
+    "domains": [
+      "psych-31"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "reader-advisory"
+  },
+  {
+    "en": "Content Note",
+    "zh": "内容说明",
+    "domains": [
+      "psych-31"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "content-note"
+  },
+  {
+    "en": "Classical Conditioning",
+    "zh": "经典条件作用",
+    "domains": [
+      "psych-2"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "classical-conditioning"
+  },
+  {
+    "en": "Operant Conditioning",
+    "zh": "操作性条件作用",
+    "domains": [
+      "psych-2"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "operant-conditioning"
+  },
+  {
+    "en": "Positive Reinforcement",
+    "zh": "正强化",
+    "domains": [
+      "psych-2"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "positive-reinforcement"
+  },
+  {
+    "en": "Negative Reinforcement",
+    "zh": "负强化",
+    "domains": [
+      "psych-2"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "negative-reinforcement"
+  },
+  {
+    "en": "Extinction",
+    "zh": "消退",
+    "domains": [
+      "psych-2"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "extinction"
+  },
+  {
+    "en": "Sensitization",
+    "zh": "敏化",
+    "domains": [
+      "psych-2"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sensitization"
+  },
+  {
+    "en": "Cognitive Dissonance",
+    "zh": "认知失调",
+    "domains": [
+      "psych-2"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cognitive-dissonance"
+  },
+  {
+    "en": "Self-Efficacy",
+    "zh": "自我效能感",
+    "domains": [
+      "psych-2"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "self-efficacy"
+  },
+  {
+    "en": "Projection",
+    "zh": "投射",
+    "domains": [
+      "psych-2"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "projection-2"
+  },
+  {
+    "en": "Empathy",
+    "zh": "共情",
+    "domains": [
+      "psych-2"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "empathy"
+  },
+  {
+    "en": "Confirmation Bias",
+    "zh": "确认偏误",
+    "domains": [
+      "psych-2"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "confirmation-bias"
+  },
+  {
+    "en": "Hindsight Bias",
+    "zh": "后见之明偏误",
+    "domains": [
+      "psych-2"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "hindsight-bias"
+  },
+  {
+    "en": "Mere Exposure Effect",
+    "zh": "单纯曝光效应",
+    "domains": [
+      "psych-2"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "mere-exposure-effect"
+  },
+  {
+    "en": "Anchoring Effect",
+    "zh": "锚定效应",
+    "domains": [
+      "psych-2"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "anchoring-effect"
+  },
+  {
+    "en": "Halo Effect",
+    "zh": "光环效应",
+    "domains": [
+      "psych-2"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "halo-effect"
+  },
+  {
+    "en": "Working Memory",
+    "zh": "工作记忆",
+    "domains": [
+      "psych-3",
+      "cognitive-neuroscience"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "working-memory"
+  },
+  {
+    "en": "Episodic Memory",
+    "zh": "情景记忆",
+    "domains": [
+      "psych-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "episodic-memory"
+  },
+  {
+    "en": "Semantic Memory",
+    "zh": "语义记忆",
+    "domains": [
+      "psych-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "semantic-memory"
+  },
+  {
+    "en": "Procedural Memory",
+    "zh": "程序性记忆",
+    "domains": [
+      "psych-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "procedural-memory"
+  },
+  {
+    "en": "Chunking",
+    "zh": "组块化",
+    "domains": [
+      "psych-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "chunking"
+  },
+  {
+    "en": "Metacognition",
+    "zh": "元认知",
+    "domains": [
+      "psych-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "metacognition"
+  },
+  {
+    "en": "Mental Rotation",
+    "zh": "心理旋转",
+    "domains": [
+      "psych-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "mental-rotation"
+  },
+  {
+    "en": "Embodied Cognition",
+    "zh": "具身认知",
+    "domains": [
+      "psych-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "embodied-cognition"
+  },
+  {
+    "en": "Situated Cognition",
+    "zh": "情境认知",
+    "domains": [
+      "psych-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "situated-cognition"
+  },
+  {
+    "en": "Distributed Cognition",
+    "zh": "分布式认知",
+    "domains": [
+      "psych-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "distributed-cognition"
+  },
+  {
+    "en": "Selective Attention",
+    "zh": "选择性注意",
+    "domains": [
+      "psych-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "selective-attention"
+  },
+  {
+    "en": "Divided Attention",
+    "zh": "分配性注意",
+    "domains": [
+      "psych-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "divided-attention"
+  },
+  {
+    "en": "Attentional Blink",
+    "zh": "注意瞬脱",
+    "domains": [
+      "psych-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "attentional-blink"
+  },
+  {
+    "en": "Executive Function",
+    "zh": "执行功能",
+    "domains": [
+      "psych-3",
+      "cognitive-neuroscience"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "executive-function"
+  },
+  {
+    "en": "Object Permanence",
+    "zh": "客体永久性",
+    "domains": [
+      "psych-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "object-permanence"
+  },
+  {
+    "en": "Theory of Mind",
+    "zh": "心智理论",
+    "domains": [
+      "psych-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "theory-of-mind"
+  },
+  {
+    "en": "Predictive Coding",
+    "zh": "预测编码",
+    "domains": [
+      "psych-3",
+      "cognitive-neuroscience"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "predictive-coding"
+  },
+  {
+    "en": "Figure-Ground Organization",
+    "zh": "图底组织",
+    "domains": [
+      "psych-4"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "figure-ground-organization"
+  },
+  {
+    "en": "Motion Parallax",
+    "zh": "运动视差",
+    "domains": [
+      "psych-4"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "motion-parallax"
+  },
+  {
+    "en": "Binocular Disparity",
+    "zh": "双眼视差",
+    "domains": [
+      "psych-4"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "binocular-disparity"
+  },
+  {
+    "en": "Stereopsis",
+    "zh": "立体视觉",
+    "domains": [
+      "psych-4"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "stereopsis"
+  },
+  {
+    "en": "Shape Constancy",
+    "zh": "形状恒常性",
+    "domains": [
+      "psych-4"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "shape-constancy"
+  },
+  {
+    "en": "Size Constancy",
+    "zh": "大小恒常性",
+    "domains": [
+      "psych-4"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "size-constancy"
+  },
+  {
+    "en": "Peripheral Vision",
+    "zh": "周边视觉",
+    "domains": [
+      "psych-4"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "peripheral-vision"
+  },
+  {
+    "en": "Visual Crowding",
+    "zh": "视觉拥挤",
+    "domains": [
+      "psych-4"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "visual-crowding"
+  },
+  {
+    "en": "Apparent Motion",
+    "zh": "似动现象",
+    "domains": [
+      "psych-4"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "apparent-motion"
+  },
+  {
+    "en": "Pareidolia",
+    "zh": "空想性错视",
+    "domains": [
+      "psych-4"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "pareidolia"
+  },
+  {
+    "en": "Amodal Completion",
+    "zh": "非模态补全",
+    "domains": [
+      "psych-4"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "amodal-completion"
+  },
+  {
+    "en": "Illusory Contour",
+    "zh": "错觉轮廓",
+    "domains": [
+      "psych-4"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "illusory-contour"
+  },
+  {
+    "en": "Sensory Memory",
+    "zh": "感觉记忆",
+    "domains": [
+      "psych-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sensory-memory"
+  },
+  {
+    "en": "Iconic Memory",
+    "zh": "图像记忆",
+    "domains": [
+      "psych-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "iconic-memory"
+  },
+  {
+    "en": "Echoic Memory",
+    "zh": "声像记忆",
+    "domains": [
+      "psych-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "echoic-memory"
+  },
+  {
+    "en": "Haptic Memory",
+    "zh": "触觉记忆",
+    "domains": [
+      "psych-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "haptic-memory"
+  },
+  {
+    "en": "Short-Term Memory",
+    "zh": "短时记忆",
+    "domains": [
+      "psych-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "short-term-memory"
+  },
+  {
+    "en": "Long-Term Memory",
+    "zh": "长时记忆",
+    "domains": [
+      "psych-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "long-term-memory"
+  },
+  {
+    "en": "Explicit Memory",
+    "zh": "外显记忆",
+    "domains": [
+      "psych-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "explicit-memory"
+  },
+  {
+    "en": "Implicit Memory",
+    "zh": "内隐记忆",
+    "domains": [
+      "psych-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "implicit-memory"
+  },
+  {
+    "en": "Autobiographical Memory",
+    "zh": "自传体记忆",
+    "domains": [
+      "psych-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "autobiographical-memory"
+  },
+  {
+    "en": "Prospective Memory",
+    "zh": "前瞻记忆",
+    "domains": [
+      "psych-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "prospective-memory"
+  },
+  {
+    "en": "Retrospective Memory",
+    "zh": "回溯记忆",
+    "domains": [
+      "psych-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "retrospective-memory"
+  },
+  {
+    "en": "Recognition Memory",
+    "zh": "再认记忆",
+    "domains": [
+      "psych-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "recognition-memory"
+  },
+  {
+    "en": "Source Memory",
+    "zh": "来源记忆",
+    "domains": [
+      "psych-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "source-memory"
+  },
+  {
+    "en": "Flashbulb Memory",
+    "zh": "闪光灯记忆",
+    "domains": [
+      "psych-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "flashbulb-memory"
+  },
+  {
+    "en": "False Memory",
+    "zh": "错误记忆",
+    "domains": [
+      "psych-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "false-memory"
+  },
+  {
+    "en": "Infantile Amnesia",
+    "zh": "婴儿期遗忘",
+    "domains": [
+      "psych-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "infantile-amnesia"
+  },
+  {
+    "en": "Anterograde Amnesia",
+    "zh": "顺行性遗忘",
+    "domains": [
+      "psych-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "anterograde-amnesia"
+  },
+  {
+    "en": "Retrograde Amnesia",
+    "zh": "逆行性遗忘",
+    "domains": [
+      "psych-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "retrograde-amnesia"
+  },
+  {
+    "en": "Cryptomnesia",
+    "zh": "潜隐记忆",
+    "domains": [
+      "psych-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cryptomnesia"
+  },
+  {
+    "en": "Memory Consolidation",
+    "zh": "记忆巩固",
+    "domains": [
+      "psych-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "memory-consolidation"
+  },
+  {
+    "en": "Memory Reconsolidation",
+    "zh": "记忆再巩固",
+    "domains": [
+      "psych-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "memory-reconsolidation"
+  },
+  {
+    "en": "Encoding Specificity",
+    "zh": "编码特异性",
+    "domains": [
+      "psych-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "encoding-specificity"
+  },
+  {
+    "en": "Retrieval Cue",
+    "zh": "提取线索",
+    "domains": [
+      "psych-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "retrieval-cue"
+  },
+  {
+    "en": "Encoding Failure",
+    "zh": "编码失败",
+    "domains": [
+      "psych-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "encoding-failure"
+  },
+  {
+    "en": "Retrieval Failure",
+    "zh": "提取失败",
+    "domains": [
+      "psych-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "retrieval-failure"
+  },
+  {
+    "en": "Free Recall",
+    "zh": "自由回忆",
+    "domains": [
+      "psych-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "free-recall"
+  },
+  {
+    "en": "Cued Recall",
+    "zh": "线索回忆",
+    "domains": [
+      "psych-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cued-recall"
+  },
+  {
+    "en": "Serial Recall",
+    "zh": "序列回忆",
+    "domains": [
+      "psych-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "serial-recall"
+  }
+]

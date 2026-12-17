@@ -1,0 +1,1122 @@
+[
+  {
+    "en": "Always Animate",
+    "zh": "总是动画",
+    "domains": [
+      "engine-animator"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "always-animate"
+  },
+  {
+    "en": "Cull Update Transforms",
+    "zh": "剔除更新变换",
+    "domains": [
+      "engine-animator"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "cull-update-transforms"
+  },
+  {
+    "en": "Animate Physics",
+    "zh": "动画物理",
+    "domains": [
+      "engine-animator"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "animate-physics"
+  },
+  {
+    "en": "Keep State On Disable",
+    "zh": "禁用时保留状态",
+    "domains": [
+      "engine-animator"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "keep-state-on-disable"
+  },
+  {
+    "en": "Write Defaults",
+    "zh": "写入默认值",
+    "domains": [
+      "engine-animator"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "write-defaults"
+  },
+  {
+    "en": "Root Transform Position",
+    "zh": "根变换位置",
+    "domains": [
+      "engine-animator"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "root-transform-position"
+  },
+  {
+    "en": "Root Transform Rotation",
+    "zh": "根变换旋转",
+    "domains": [
+      "engine-animator"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "root-transform-rotation"
+  },
+  {
+    "en": "Root Transform Y",
+    "zh": "基准变换Y轴",
+    "domains": [
+      "engine-animator"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "root-transform-y"
+  },
+  {
+    "en": "Bake Into Pose",
+    "zh": "烘焙到姿势",
+    "domains": [
+      "engine-animator"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "bake-into-pose"
+  },
+  {
+    "en": "Foot IK Pass",
+    "zh": "足部IK通道",
+    "domains": [
+      "engine-animator"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "foot-ik-pass"
+  },
+  {
+    "en": "BurstCompilerOptions",
+    "zh": "Burst编译器选项",
+    "domains": [
+      "engine-burst"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "burstcompileroptions"
+  },
+  {
+    "en": "BurstDiscard",
+    "zh": "Burst丢弃特性",
+    "domains": [
+      "engine-burst"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "burstdiscard"
+  },
+  {
+    "en": "BurstNativeDebug",
+    "zh": "Burst原生调试",
+    "domains": [
+      "engine-burst"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "burstnativedebug"
+  },
+  {
+    "en": "BurstStaticMethod",
+    "zh": "Burst静态方法",
+    "domains": [
+      "engine-burst"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "burststaticmethod"
+  },
+  {
+    "en": "BurstCompileSynchronously",
+    "zh": "Burst同步编译",
+    "domains": [
+      "engine-burst"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "burstcompilesynchronously"
+  },
+  {
+    "en": "BurstOptimizeFor",
+    "zh": "Burst优化目标",
+    "domains": [
+      "engine-burst"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "burstoptimizefor"
+  },
+  {
+    "en": "BurstDisableDirectCall",
+    "zh": "Burst禁用直接调用",
+    "domains": [
+      "engine-burst"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "burstdisabledirectcall"
+  },
+  {
+    "en": "BurstCompilerService",
+    "zh": "Burst编译器服务",
+    "domains": [
+      "engine-burst"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "burstcompilerservice"
+  },
+  {
+    "en": "BurstReflection",
+    "zh": "Burst反射支持",
+    "domains": [
+      "engine-burst"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "burstreflection"
+  },
+  {
+    "en": "BurstInspectorAssembly",
+    "zh": "Burst检视器程序集",
+    "domains": [
+      "engine-burst"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "burstinspectorassembly"
+  },
+  {
+    "en": "BurstAotCompiler Burst",
+    "zh": "AOT编译器",
+    "domains": [
+      "engine-burst"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "burstaotcompiler-burst"
+  },
+  {
+    "en": "BurstLinker",
+    "zh": "Burst链接器",
+    "domains": [
+      "engine-burst"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "burstlinker"
+  },
+  {
+    "en": "BurstCompilationPipeline",
+    "zh": "Burst编译管线",
+    "domains": [
+      "engine-burst"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "burstcompilationpipeline"
+  },
+  {
+    "en": "EntityManager.EntityManager",
+    "zh": "实体管理器类型",
+    "domains": [
+      "engine-ecs"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "entitymanager-entitymanager"
+  },
+  {
+    "en": "EntityQueryMask",
+    "zh": "实体查询掩码",
+    "domains": [
+      "engine-ecs"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "entityquerymask"
+  },
+  {
+    "en": "EntityQueryOptions",
+    "zh": "实体查询选项",
+    "domains": [
+      "engine-ecs"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "entityqueryoptions"
+  },
+  {
+    "en": "ArchetypeChunkIterator",
+    "zh": "原型块迭代器",
+    "domains": [
+      "engine-ecs"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "archetypechunkiterator"
+  },
+  {
+    "en": "BufferTypeHandle",
+    "zh": "缓冲类型句柄",
+    "domains": [
+      "engine-ecs"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "buffertypehandle"
+  },
+  {
+    "en": "EntityTypeHandle",
+    "zh": "实体类型句柄",
+    "domains": [
+      "engine-ecs"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "entitytypehandle"
+  },
+  {
+    "en": "SharedComponentTypeHandle",
+    "zh": "共享组件类型句柄",
+    "domains": [
+      "engine-ecs"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "sharedcomponenttypehandle"
+  },
+  {
+    "en": "DynamicComponentTypeHandle",
+    "zh": "动态组件类型句柄",
+    "domains": [
+      "engine-ecs"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "dynamiccomponenttypehandle"
+  },
+  {
+    "en": "IJobEntity",
+    "zh": "作业实体接口",
+    "domains": [
+      "engine-ecs"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "ijobentity"
+  },
+  {
+    "en": "IJobChunk",
+    "zh": "作业块接口",
+    "domains": [
+      "engine-ecs"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "ijobchunk"
+  },
+  {
+    "en": "IJobForEach",
+    "zh": "作业遍历接口",
+    "domains": [
+      "engine-ecs"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "ijobforeach"
+  },
+  {
+    "en": "IJobParallelForBatch",
+    "zh": "作业并行批处理接口",
+    "domains": [
+      "engine-ecs"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "ijobparallelforbatch"
+  },
+  {
+    "en": "JobHandle",
+    "zh": "作业句柄",
+    "domains": [
+      "engine-ecs"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "jobhandle"
+  },
+  {
+    "en": "JobHandle.CombineDependencies",
+    "zh": "作业句柄合并",
+    "domains": [
+      "engine-ecs"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "jobhandle-combinedependencies"
+  },
+  {
+    "en": "ScheduleParallel",
+    "zh": "并行调度",
+    "domains": [
+      "engine-ecs"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "scheduleparallel"
+  },
+  {
+    "en": "Job Worker",
+    "zh": "作业工作线程",
+    "domains": [
+      "engine-job-system"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "job-worker"
+  },
+  {
+    "en": "Job Producer",
+    "zh": "作业生产者",
+    "domains": [
+      "engine-job-system"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "job-producer"
+  },
+  {
+    "en": "Job Consumer",
+    "zh": "作业消费者",
+    "domains": [
+      "engine-job-system"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "job-consumer"
+  },
+  {
+    "en": "Job Dependency",
+    "zh": "作业依赖",
+    "domains": [
+      "engine-job-system"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "job-dependency"
+  },
+  {
+    "en": "Job Dependency Chain",
+    "zh": "作业依赖链",
+    "domains": [
+      "engine-job-system"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "job-dependency-chain"
+  },
+  {
+    "en": "Job Parallel For",
+    "zh": "作业并行循环",
+    "domains": [
+      "engine-job-system"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "job-parallel-for"
+  },
+  {
+    "en": "Job Batch Count",
+    "zh": "作业批次数",
+    "domains": [
+      "engine-job-system"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "job-batch-count"
+  },
+  {
+    "en": "Job Native Container",
+    "zh": "作业原生容器",
+    "domains": [
+      "engine-job-system"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "job-native-container"
+  },
+  {
+    "en": "GameObject Active",
+    "zh": "游戏对象激活",
+    "domains": [
+      "engine-gameobject"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "gameobject-active"
+  },
+  {
+    "en": "GameObject Hierarchy",
+    "zh": "游戏对象层级",
+    "domains": [
+      "engine-gameobject"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "gameobject-hierarchy"
+  },
+  {
+    "en": "GameObject Transform",
+    "zh": "游戏对象变换",
+    "domains": [
+      "engine-gameobject"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "gameobject-transform"
+  },
+  {
+    "en": "GameObject Layer",
+    "zh": "游戏对象层",
+    "domains": [
+      "engine-gameobject"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "gameobject-layer"
+  },
+  {
+    "en": "GameObject Tag",
+    "zh": "游戏对象标签",
+    "domains": [
+      "engine-gameobject"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "gameobject-tag"
+  },
+  {
+    "en": "GameObject Static Flag",
+    "zh": "游戏对象静态标志",
+    "domains": [
+      "engine-gameobject"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "gameobject-static-flag"
+  },
+  {
+    "en": "GameObject SendMessage",
+    "zh": "游戏对象消息发送",
+    "domains": [
+      "engine-gameobject"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "gameobject-sendmessage"
+  },
+  {
+    "en": "GameObject BroadcastMessage",
+    "zh": "游戏对象广播消息",
+    "domains": [
+      "engine-gameobject"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "gameobject-broadcastmessage"
+  },
+  {
+    "en": "GameObject FindWithTag",
+    "zh": "按标签查找游戏对象",
+    "domains": [
+      "engine-gameobject"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "gameobject-findwithtag"
+  },
+  {
+    "en": "GameObject Instantiate",
+    "zh": "游戏对象实例化",
+    "domains": [
+      "engine-gameobject"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "gameobject-instantiate"
+  },
+  {
+    "en": "ScriptableObject CreateInstance",
+    "zh": "Scriptable对象创建实例",
+    "domains": [
+      "engine-scriptableobject"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "scriptableobject-createinstance"
+  },
+  {
+    "en": "ScriptableObject Asset",
+    "zh": "Scriptable对象资产",
+    "domains": [
+      "engine-scriptableobject"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "scriptableobject-asset"
+  },
+  {
+    "en": "ScriptableObject Factory",
+    "zh": "Scriptable对象工厂",
+    "domains": [
+      "engine-scriptableobject"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "scriptableobject-factory"
+  },
+  {
+    "en": "ScriptableObject Event",
+    "zh": "Scriptable对象事件",
+    "domains": [
+      "engine-scriptableobject"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "scriptableobject-event"
+  },
+  {
+    "en": "ScriptableObject Variable",
+    "zh": "Scriptable对象变量",
+    "domains": [
+      "engine-scriptableobject"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "scriptableobject-variable"
+  },
+  {
+    "en": "ScriptableObject Runtime Set",
+    "zh": "Scriptable对象运行时设置",
+    "domains": [
+      "engine-scriptableobject"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "scriptableobject-runtime-set"
+  },
+  {
+    "en": "ScriptableObject OnEnable",
+    "zh": "Scriptable对象启用回调",
+    "domains": [
+      "engine-scriptableobject"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "scriptableobject-onenable"
+  },
+  {
+    "en": "ScriptableObject OnDisable",
+    "zh": "Scriptable对象禁用回调",
+    "domains": [
+      "engine-scriptableobject"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "scriptableobject-ondisable"
+  },
+  {
+    "en": "ScriptableObject OnValidate",
+    "zh": "Scriptable对象验证回调",
+    "domains": [
+      "engine-scriptableobject"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "scriptableobject-onvalidate"
+  },
+  {
+    "en": "ScriptableObject Reset",
+    "zh": "Scriptable对象重置",
+    "domains": [
+      "engine-scriptableobject"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "scriptableobject-reset"
+  },
+  {
+    "en": "Prefab Unpack",
+    "zh": "预制体解包",
+    "domains": [
+      "engine-gameobject"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "prefab-unpack"
+  },
+  {
+    "en": "Transform Parent",
+    "zh": "变换父级",
+    "domains": [
+      "engine-gameobject"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "transform-parent"
+  },
+  {
+    "en": "Transform Child",
+    "zh": "变换子级",
+    "domains": [
+      "engine-gameobject"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "transform-child"
+  },
+  {
+    "en": "Transform Root",
+    "zh": "变换根节点",
+    "domains": [
+      "engine-gameobject"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "transform-root"
+  },
+  {
+    "en": "Transform Sibling Index",
+    "zh": "变换兄弟索引",
+    "domains": [
+      "engine-gameobject"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "transform-sibling-index"
+  },
+  {
+    "en": "HDAdditionalCameraData",
+    "zh": "HDRP附加摄像机数据",
+    "domains": [
+      "engine-hdrp"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "hdadditionalcameradata"
+  },
+  {
+    "en": "HDAdditionalLightData",
+    "zh": "HDRP附加灯光数据",
+    "domains": [
+      "engine-hdrp"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "hdadditionallightdata"
+  },
+  {
+    "en": "HDRenderPipelineAsset",
+    "zh": "HDRP渲染管线资源",
+    "domains": [
+      "engine-hdrp"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "hdrenderpipelineasset"
+  },
+  {
+    "en": "HDRenderPipelineGlobalSettings",
+    "zh": "HDRP全局设置",
+    "domains": [
+      "engine-hdrp"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "hdrenderpipelineglobalsettings"
+  },
+  {
+    "en": "HDShadowSettings",
+    "zh": "HDRP阴影设置",
+    "domains": [
+      "engine-hdrp"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "hdshadowsettings"
+  },
+  {
+    "en": "HDProbe",
+    "zh": "HDRP探针",
+    "domains": [
+      "engine-hdrp"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "hdprobe"
+  },
+  {
+    "en": "HDLightProbeSystem",
+    "zh": "HDRP光照探针系统",
+    "domains": [
+      "engine-hdrp"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "hdlightprobesystem"
+  },
+  {
+    "en": "HDReflectionSystem",
+    "zh": "HDRP反射系统",
+    "domains": [
+      "engine-hdrp"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "hdreflectionsystem"
+  },
+  {
+    "en": "HDRenderQueue",
+    "zh": "HDRP渲染队列",
+    "domains": [
+      "engine-hdrp"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "hdrenderqueue"
+  }
+]

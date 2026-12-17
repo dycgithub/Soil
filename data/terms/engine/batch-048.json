@@ -1,0 +1,1127 @@
+[
+  {
+    "en": "Camera Rig Crane",
+    "zh": "摄像机摇臂装置",
+    "domains": [
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "camera-rig-crane"
+  },
+  {
+    "en": "Cine Camera Rig Rail",
+    "zh": "电影摄像机轨道",
+    "domains": [
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "cine-camera-rig-rail"
+  },
+  {
+    "en": "Cine Camera Rig Crane",
+    "zh": "电影摄像机摇臂",
+    "domains": [
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "cine-camera-rig-crane"
+  },
+  {
+    "en": "Cine Camera Rig Crane Pivot",
+    "zh": "电影摄像机摇臂枢轴",
+    "domains": [
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "cine-camera-rig-crane-pivot"
+  },
+  {
+    "en": "Lens File",
+    "zh": "镜头文件",
+    "domains": [
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "lens-file"
+  },
+  {
+    "en": "Lens Distortion Table",
+    "zh": "镜头畸变表",
+    "domains": [
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "lens-distortion-table"
+  },
+  {
+    "en": "Lens File Evaluation",
+    "zh": "镜头文件评估",
+    "domains": [
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "lens-file-evaluation"
+  },
+  {
+    "en": "Camera Focus Method Manual",
+    "zh": "手动对焦方式",
+    "domains": [
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "camera-focus-method-manual"
+  },
+  {
+    "en": "Camera Focus Method Tracking",
+    "zh": "跟踪对焦方式",
+    "domains": [
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "camera-focus-method-tracking"
+  },
+  {
+    "en": "Focus Target",
+    "zh": "对焦目标",
+    "domains": [
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "focus-target"
+  },
+  {
+    "en": "Focus Offset",
+    "zh": "对焦偏移",
+    "domains": [
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "focus-offset"
+  },
+  {
+    "en": "Filmback Sensor Width",
+    "zh": "胶片背板传感器宽度",
+    "domains": [
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "filmback-sensor-width"
+  },
+  {
+    "en": "Filmback Sensor Height",
+    "zh": "胶片背板传感器高度",
+    "domains": [
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "filmback-sensor-height"
+  },
+  {
+    "en": "Current Focal Length",
+    "zh": "当前焦距",
+    "domains": [
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "current-focal-length"
+  },
+  {
+    "en": "Current Aperture",
+    "zh": "当前光圈",
+    "domains": [
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "current-aperture"
+  },
+  {
+    "en": "Post Process Blend Weight",
+    "zh": "后处理混合权重",
+    "domains": [
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "post-process-blend-weight"
+  },
+  {
+    "en": "Post Process Material",
+    "zh": "后处理材质",
+    "domains": [
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "post-process-material"
+  },
+  {
+    "en": "Post Process Settings",
+    "zh": "后处理设置",
+    "domains": [
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "post-process-settings"
+  },
+  {
+    "en": "Color Grading LUT",
+    "zh": "色彩分级LUT",
+    "domains": [
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "color-grading-lut"
+  },
+  {
+    "en": "Scene Color Tint",
+    "zh": "场景颜色色调",
+    "domains": [
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "scene-color-tint"
+  },
+  {
+    "en": "Exposure Metering Mode",
+    "zh": "曝光测光模式",
+    "domains": [
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "exposure-metering-mode"
+  },
+  {
+    "en": "Bloom Method",
+    "zh": "泛光方法",
+    "domains": [
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "bloom-method"
+  },
+  {
+    "en": "Vignette Intensity",
+    "zh": "晕影强度",
+    "domains": [
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "vignette-intensity"
+  },
+  {
+    "en": "Chromatic Aberration Intensity",
+    "zh": "色差强度",
+    "domains": [
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "chromatic-aberration-intensity"
+  },
+  {
+    "en": "Motion Blur Amount",
+    "zh": "运动模糊量",
+    "domains": [
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "motion-blur-amount"
+  },
+  {
+    "en": "Temporal AA",
+    "zh": "时域抗锯齿",
+    "domains": [
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "temporal-aa"
+  },
+  {
+    "en": "Screen Percentage",
+    "zh": "屏幕百分比",
+    "domains": [
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "screen-percentage"
+  },
+  {
+    "en": "Dynamic Resolution",
+    "zh": "动态分辨率",
+    "domains": [
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "dynamic-resolution"
+  },
+  {
+    "en": "Sound Wave",
+    "zh": "声音波形",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "sound-wave"
+  },
+  {
+    "en": "Sound Class",
+    "zh": "声音类",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "sound-class"
+  },
+  {
+    "en": "Sound Mix",
+    "zh": "声音混音",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "sound-mix"
+  },
+  {
+    "en": "Sound Submix",
+    "zh": "声音子混音",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "sound-submix"
+  },
+  {
+    "en": "Sound Attenuation",
+    "zh": "声音衰减",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "sound-attenuation"
+  },
+  {
+    "en": "Sound Concurrency",
+    "zh": "声音并发",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "sound-concurrency"
+  },
+  {
+    "en": "Sound Modulation",
+    "zh": "声音调制",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "sound-modulation"
+  },
+  {
+    "en": "MetaSound",
+    "zh": "元声音",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "metasound"
+  },
+  {
+    "en": "MetaSound Source",
+    "zh": "元声音源",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "metasound-source"
+  },
+  {
+    "en": "MetaSound Preset",
+    "zh": "元声音预设",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "metasound-preset"
+  },
+  {
+    "en": "MetaSound Graph",
+    "zh": "元声音图",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "metasound-graph"
+  },
+  {
+    "en": "MetaSound Node",
+    "zh": "元声音节点",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "metasound-node"
+  },
+  {
+    "en": "MetaSound Operator",
+    "zh": "元声音运算器",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "metasound-operator"
+  },
+  {
+    "en": "MetaSound Interface",
+    "zh": "元声音接口",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "metasound-interface"
+  },
+  {
+    "en": "MetaSound Patch",
+    "zh": "元声音补丁",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "metasound-patch"
+  },
+  {
+    "en": "MetaSound Trigger",
+    "zh": "元声音触发器",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "metasound-trigger"
+  },
+  {
+    "en": "MetaSound Wave Player",
+    "zh": "元声音波形播放器",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "metasound-wave-player"
+  },
+  {
+    "en": "MetaSound Envelope Follower",
+    "zh": "元声音包络跟随器",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "metasound-envelope-follower"
+  },
+  {
+    "en": "MetaSound Sample Player",
+    "zh": "元声音采样播放器",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "metasound-sample-player"
+  },
+  {
+    "en": "Quartz",
+    "zh": "时钟系统",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "quartz"
+  },
+  {
+    "en": "Quartz Clock",
+    "zh": "Quartz时钟",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "quartz-clock"
+  },
+  {
+    "en": "Quartz Transport",
+    "zh": "Quartz传输",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "quartz-transport"
+  },
+  {
+    "en": "Quartz Quantization",
+    "zh": "Quartz量化",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "quartz-quantization"
+  },
+  {
+    "en": "Quartz Metronome",
+    "zh": "Quartz节拍器",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "quartz-metronome"
+  },
+  {
+    "en": "Quartz Tick Resolution",
+    "zh": "Quartz刻度分辨率",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "quartz-tick-resolution"
+  },
+  {
+    "en": "Audio Bus",
+    "zh": "音频总线",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "audio-bus"
+  },
+  {
+    "en": "Audio Synesthesia",
+    "zh": "音频突触",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "audio-synesthesia"
+  },
+  {
+    "en": "Loudness Analyzer",
+    "zh": "响度分析器",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "loudness-analyzer"
+  },
+  {
+    "en": "ConstantQNAnalyzer",
+    "zh": "恒定四分音符分析器",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "constantqnanalyzer"
+  },
+  {
+    "en": "OnsetNRTAnalyzer",
+    "zh": "起音NRT分析器",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "onsetnrtanalyzer"
+  },
+  {
+    "en": "MeterNRTAnalyzer",
+    "zh": "节拍NRT分析器",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "meternrtanalyzer"
+  },
+  {
+    "en": "Audio Gameplay Volume",
+    "zh": "音频游戏体积",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "audio-gameplay-volume"
+  },
+  {
+    "en": "Dialogue Voice",
+    "zh": "对话声音",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "dialogue-voice"
+  },
+  {
+    "en": "Dialogue Wave",
+    "zh": "对话波形",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "dialogue-wave"
+  },
+  {
+    "en": "Dialogue Context",
+    "zh": "对话上下文",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "dialogue-context"
+  },
+  {
+    "en": "Sound Wave Streaming",
+    "zh": "声音波形流式",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "sound-wave-streaming"
+  },
+  {
+    "en": "Sound Wave Chunk",
+    "zh": "声音波形分块",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "sound-wave-chunk"
+  },
+  {
+    "en": "Sound Wave Compression",
+    "zh": "声音波形压缩",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "sound-wave-compression"
+  },
+  {
+    "en": "Sound Wave Virtualization",
+    "zh": "声音波形虚拟化",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "sound-wave-virtualization"
+  },
+  {
+    "en": "Sound Wave Seek Table",
+    "zh": "声音波形查找表",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "sound-wave-seek-table"
+  },
+  {
+    "en": "Sound Cue Node",
+    "zh": "声音提示节点",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "sound-cue-node"
+  },
+  {
+    "en": "Sound Cue Mixer",
+    "zh": "声音提示混音节点",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "sound-cue-mixer"
+  },
+  {
+    "en": "Sound Cue Random",
+    "zh": "声音提示随机节点",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "sound-cue-random"
+  },
+  {
+    "en": "Sound Cue Modulator",
+    "zh": "声音提示调制节点",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "sound-cue-modulator"
+  },
+  {
+    "en": "Sound Cue Delay",
+    "zh": "声音提示延迟节点",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "sound-cue-delay"
+  },
+  {
+    "en": "Sound Cue Looping",
+    "zh": "声音提示循环节点",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "sound-cue-looping"
+  },
+  {
+    "en": "Sound Cue Attenuation",
+    "zh": "声音提示衰减节点",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "sound-cue-attenuation"
+  },
+  {
+    "en": "Asset Import Context",
+    "zh": "资源导入上下文",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unity",
+      "unreal-engine"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "asset-import-context"
+  },
+  {
+    "en": "Asset Import Pipeline",
+    "zh": "资源导入管线",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unity",
+      "unreal-engine"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "asset-import-pipeline"
+  },
+  {
+    "en": "Asset Import Worker",
+    "zh": "资源导入工作器",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unity",
+      "unreal-engine"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "asset-import-worker"
+  },
+  {
+    "en": "Animation Importer",
+    "zh": "动画导入器",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unity",
+      "unreal-engine"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "animation-importer"
+  },
+  {
+    "en": "Scripted Importer Attribute",
+    "zh": "脚本化导入器特性",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unity",
+      "unreal-engine"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "scripted-importer-attribute"
+  }
+]

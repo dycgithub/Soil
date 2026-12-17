@@ -1,0 +1,971 @@
+[
+  {
+    "en": "In-app Bidding",
+    "zh": "应用内竞价",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "in-app-bidding"
+  },
+  {
+    "en": "Ad Placement",
+    "zh": "广告位",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ad-placement"
+  },
+  {
+    "en": "Frequency Capping",
+    "zh": "频次控制",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "frequency-capping"
+  },
+  {
+    "en": "Real-time Bidding",
+    "zh": "实时竞价",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "real-time-bidding"
+  },
+  {
+    "en": "Fill Rate",
+    "zh": "广告填充率",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "fill-rate"
+  },
+  {
+    "en": "Effective Cost per Mille",
+    "zh": "有效千次展示收益",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "effective-cost-per-mille"
+  },
+  {
+    "en": "Viewability",
+    "zh": "广告可见率",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "viewability"
+  },
+  {
+    "en": "Ad Impression",
+    "zh": "广告展示次数",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "ad-impression"
+  },
+  {
+    "en": "Ad Revenue",
+    "zh": "广告收入",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "ad-revenue"
+  },
+  {
+    "en": "Video Completion Rate",
+    "zh": "视频完播率",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "video-completion-rate"
+  },
+  {
+    "en": "Paid Acquisition",
+    "zh": "付费获客",
+    "domains": [
+      "industry-23"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "paid-acquisition"
+  },
+  {
+    "en": "Organic Acquisition",
+    "zh": "自然获客",
+    "domains": [
+      "industry-23"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "organic-acquisition"
+  },
+  {
+    "en": "Cross-promotion",
+    "zh": "交叉推广",
+    "domains": [
+      "industry-23"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "cross-promotion"
+  },
+  {
+    "en": "Retargeting",
+    "zh": "再营销定向",
+    "domains": [
+      "industry-23"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "retargeting"
+  },
+  {
+    "en": "Lookalike Audience",
+    "zh": "相似受众",
+    "domains": [
+      "industry-23"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "lookalike-audience"
+  },
+  {
+    "en": "Attribution Window",
+    "zh": "归因窗口",
+    "domains": [
+      "industry-23"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "attribution-window"
+  },
+  {
+    "en": "Last-click Attribution",
+    "zh": "末次点击归因",
+    "domains": [
+      "industry-23"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "last-click-attribution"
+  },
+  {
+    "en": "View-through Attribution",
+    "zh": "展示归因",
+    "domains": [
+      "industry-23"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "view-through-attribution"
+  },
+  {
+    "en": "Deep Linking",
+    "zh": "深度链接",
+    "domains": [
+      "industry-23",
+      "industry-liveops"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "deep-linking"
+  },
+  {
+    "en": "Deferred Deep Linking",
+    "zh": "延迟深度链接",
+    "domains": [
+      "industry-23"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "deferred-deep-linking"
+  },
+  {
+    "en": "Referral Program",
+    "zh": "推荐计划",
+    "domains": [
+      "industry-23"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "referral-program"
+  },
+  {
+    "en": "Install Referrer",
+    "zh": "安装来源追踪",
+    "domains": [
+      "industry-23"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "install-referrer"
+  },
+  {
+    "en": "Cost per Install",
+    "zh": "单次安装成本",
+    "domains": [
+      "industry-23"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "cost-per-install"
+  },
+  {
+    "en": "Cost per Acquisition",
+    "zh": "单次获客成本",
+    "domains": [
+      "industry-23"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "cost-per-acquisition"
+  },
+  {
+    "en": "Cost per Click",
+    "zh": "单次点击成本",
+    "domains": [
+      "industry-23"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "cost-per-click"
+  },
+  {
+    "en": "Cost per Mille",
+    "zh": "千次展示成本",
+    "domains": [
+      "industry-23"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "cost-per-mille"
+  },
+  {
+    "en": "Return on Ad Spend",
+    "zh": "广告支出回报率",
+    "domains": [
+      "industry-23"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "return-on-ad-spend"
+  },
+  {
+    "en": "Click-through Rate",
+    "zh": "点击率",
+    "domains": [
+      "industry-23",
+      "gamedesign-21"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "click-through-rate"
+  },
+  {
+    "en": "Installs per Mille",
+    "zh": "千次展示安装数",
+    "domains": [
+      "industry-23"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "installs-per-mille"
+  },
+  {
+    "en": "End Card",
+    "zh": "广告尾卡",
+    "domains": [
+      "industry-24"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "end-card"
+  },
+  {
+    "en": "Call to Action",
+    "zh": "行动号召",
+    "domains": [
+      "industry-24"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "call-to-action"
+  },
+  {
+    "en": "Gameplay Footage",
+    "zh": "实机画面素材",
+    "domains": [
+      "industry-24"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "gameplay-footage"
+  },
+  {
+    "en": "User-generated Content",
+    "zh": "用户生成内容",
+    "domains": [
+      "industry-24",
+      "gamedesign-30"
+    ],
+    "technologies": [],
+    "types": [
+      "asset",
+      "game-tag"
+    ],
+    "id": "user-generated-content"
+  },
+  {
+    "en": "Video Hook",
+    "zh": "视频开场钩子",
+    "domains": [
+      "industry-24"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "video-hook"
+  },
+  {
+    "en": "Vertical Video",
+    "zh": "竖屏视频",
+    "domains": [
+      "industry-24"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "vertical-video"
+  },
+  {
+    "en": "Static Creative",
+    "zh": "静态广告素材",
+    "domains": [
+      "industry-24"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "static-creative"
+  },
+  {
+    "en": "Influencer Marketing",
+    "zh": "达人营销",
+    "domains": [
+      "industry-25"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "influencer-marketing"
+  },
+  {
+    "en": "Content Marketing",
+    "zh": "内容营销",
+    "domains": [
+      "industry-25"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "content-marketing"
+  },
+  {
+    "en": "Affiliate Marketing",
+    "zh": "联盟营销",
+    "domains": [
+      "industry-25"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "affiliate-marketing"
+  },
+  {
+    "en": "Email Marketing",
+    "zh": "邮件营销",
+    "domains": [
+      "industry-25"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "email-marketing"
+  },
+  {
+    "en": "Viral Marketing",
+    "zh": "病毒式营销",
+    "domains": [
+      "industry-25"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "viral-marketing"
+  },
+  {
+    "en": "Guerrilla Marketing",
+    "zh": "游击营销",
+    "domains": [
+      "industry-25"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "guerrilla-marketing"
+  },
+  {
+    "en": "Word of Mouth",
+    "zh": "口碑传播",
+    "domains": [
+      "industry-25"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "word-of-mouth"
+  },
+  {
+    "en": "Press Outreach",
+    "zh": "媒体联络",
+    "domains": [
+      "industry-25"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "press-outreach"
+  },
+  {
+    "en": "Event Sponsorship",
+    "zh": "活动赞助",
+    "domains": [
+      "industry-25"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "event-sponsorship"
+  },
+  {
+    "en": "Co-marketing",
+    "zh": "联合营销",
+    "domains": [
+      "industry-25"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "co-marketing"
+  },
+  {
+    "en": "Product Placement",
+    "zh": "植入式营销",
+    "domains": [
+      "industry-25"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "product-placement"
+  },
+  {
+    "en": "Press Kit",
+    "zh": "媒体资料包",
+    "domains": [
+      "industry-25"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "press-kit"
+  },
+  {
+    "en": "Press Release",
+    "zh": "新闻稿",
+    "domains": [
+      "industry-25",
+      "humanities-36"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "press-release"
+  },
+  {
+    "en": "Teaser Trailer",
+    "zh": "先导预告片",
+    "domains": [
+      "industry-25"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "teaser-trailer"
+  },
+  {
+    "en": "Launch Trailer",
+    "zh": "发售预告片",
+    "domains": [
+      "industry-25"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "launch-trailer"
+  },
+  {
+    "en": "Developer Diary",
+    "zh": "开发日志",
+    "domains": [
+      "industry-25"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "developer-diary"
+  },
+  {
+    "en": "Media Plan",
+    "zh": "媒体投放计划",
+    "domains": [
+      "industry-25"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "media-plan"
+  },
+  {
+    "en": "Pitch Deck",
+    "zh": "项目推介幻灯片",
+    "domains": [
+      "industry-25"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "pitch-deck"
+  },
+  {
+    "en": "Brand Identity",
+    "zh": "品牌识别",
+    "domains": [
+      "industry-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "brand-identity"
+  },
+  {
+    "en": "Brand Equity",
+    "zh": "品牌资产价值",
+    "domains": [
+      "industry-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "brand-equity"
+  },
+  {
+    "en": "Brand Awareness",
+    "zh": "品牌知名度",
+    "domains": [
+      "industry-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "brand-awareness"
+  },
+  {
+    "en": "Brand Recall",
+    "zh": "品牌回忆",
+    "domains": [
+      "industry-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "brand-recall"
+  },
+  {
+    "en": "Brand Recognition",
+    "zh": "品牌再认",
+    "domains": [
+      "industry-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "brand-recognition"
+  },
+  {
+    "en": "Brand Personality",
+    "zh": "品牌个性",
+    "domains": [
+      "industry-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "brand-personality"
+  },
+  {
+    "en": "Brand Voice",
+    "zh": "品牌口吻",
+    "domains": [
+      "industry-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "brand-voice"
+  },
+  {
+    "en": "Brand Architecture",
+    "zh": "品牌架构",
+    "domains": [
+      "industry-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "brand-architecture"
+  },
+  {
+    "en": "Brand Guidelines",
+    "zh": "品牌规范",
+    "domains": [
+      "industry-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "brand-guidelines"
+  },
+  {
+    "en": "Brand Mascot",
+    "zh": "品牌吉祥物",
+    "domains": [
+      "industry-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "brand-mascot"
+  },
+  {
+    "en": "Tagline",
+    "zh": "品牌标语",
+    "domains": [
+      "industry-26",
+      "humanities-36"
+    ],
+    "technologies": [],
+    "types": [
+      "concept",
+      "asset"
+    ],
+    "id": "tagline"
+  },
+  {
+    "en": "Community Moderation",
+    "zh": "社区管理",
+    "domains": [
+      "industry-27"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "community-moderation"
+  },
+  {
+    "en": "Community Guidelines",
+    "zh": "社区准则",
+    "domains": [
+      "industry-27"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "community-guidelines"
+  },
+  {
+    "en": "Code of Conduct",
+    "zh": "行为守则",
+    "domains": [
+      "industry-27"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "code-of-conduct"
+  },
+  {
+    "en": "Ask Me Anything",
+    "zh": "公开问答",
+    "domains": [
+      "industry-27"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "ask-me-anything"
+  },
+  {
+    "en": "Fan Art Contest",
+    "zh": "同人画比赛",
+    "domains": [
+      "industry-27"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "fan-art-contest"
+  },
+  {
+    "en": "Creator Program",
+    "zh": "创作者计划",
+    "domains": [
+      "industry-27"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "creator-program"
+  },
+  {
+    "en": "Ambassador Program",
+    "zh": "大使计划",
+    "domains": [
+      "industry-27"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "ambassador-program"
+  },
+  {
+    "en": "Community Spotlight",
+    "zh": "社区精选",
+    "domains": [
+      "industry-27"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "community-spotlight"
+  },
+  {
+    "en": "Feedback Collection",
+    "zh": "反馈收集",
+    "domains": [
+      "industry-27"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "feedback-collection"
+  },
+  {
+    "en": "Sentiment Analysis",
+    "zh": "情感分析",
+    "domains": [
+      "industry-27"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "sentiment-analysis"
+  },
+  {
+    "en": "Bug Bounty",
+    "zh": "漏洞奖励计划",
+    "domains": [
+      "industry-27"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "bug-bounty"
+  },
+  {
+    "en": "Daily Active Users",
+    "zh": "日活跃用户数",
+    "domains": [
+      "industry-28"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "daily-active-users"
+  },
+  {
+    "en": "Weekly Active Users",
+    "zh": "周活跃用户数",
+    "domains": [
+      "industry-28"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "weekly-active-users"
+  },
+  {
+    "en": "Monthly Active Users",
+    "zh": "月活跃用户数",
+    "domains": [
+      "industry-28"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "monthly-active-users"
+  },
+  {
+    "en": "Average Revenue per User",
+    "zh": "平均每用户收入",
+    "domains": [
+      "industry-28"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "average-revenue-per-user"
+  }
+]

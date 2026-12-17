@@ -1,0 +1,1227 @@
+[
+  {
+    "en": "Foreground Process",
+    "zh": "前台进程",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "foreground-process"
+  },
+  {
+    "en": "Background Process",
+    "zh": "后台进程",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "background-process"
+  },
+  {
+    "en": "Process State",
+    "zh": "进程状态",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "process-state"
+  },
+  {
+    "en": "Process Lifecycle",
+    "zh": "进程生命周期",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "process-lifecycle"
+  },
+  {
+    "en": "Context Switch",
+    "zh": "上下文切换",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "context-switch"
+  },
+  {
+    "en": "Mode Switch",
+    "zh": "模式切换",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "mode-switch"
+  },
+  {
+    "en": "Interprocess Communication",
+    "zh": "进程间通信",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "interprocess-communication"
+  },
+  {
+    "en": "Pipe",
+    "zh": "管道",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "pipe"
+  },
+  {
+    "en": "Named Pipe",
+    "zh": "命名管道",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "named-pipe"
+  },
+  {
+    "en": "Memory-Mapped File",
+    "zh": "内存映射文件",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "memory-mapped-file"
+  },
+  {
+    "en": "Signal",
+    "zh": "信号",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "signal"
+  },
+  {
+    "en": "Semaphore",
+    "zh": "信号量",
+    "domains": [
+      "cs-9",
+      "cs-30",
+      "cs-36"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "semaphore"
+  },
+  {
+    "en": "Condition Variable",
+    "zh": "条件变量",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "condition-variable"
+  },
+  {
+    "en": "Spinlock",
+    "zh": "自旋锁",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "spinlock"
+  },
+  {
+    "en": "Read-Write Lock",
+    "zh": "读写锁",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "read-write-lock"
+  },
+  {
+    "en": "Futex",
+    "zh": "快速用户空间互斥锁",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "futex"
+  },
+  {
+    "en": "Reentrant Lock",
+    "zh": "可重入锁",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "reentrant-lock"
+  },
+  {
+    "en": "Priority Inversion",
+    "zh": "优先级反转",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "priority-inversion"
+  },
+  {
+    "en": "Synchronous I/O",
+    "zh": "同步输入输出",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "synchronous-i-o"
+  },
+  {
+    "en": "Preemptive Multitasking",
+    "zh": "抢占式多任务",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "preemptive-multitasking"
+  },
+  {
+    "en": "Cooperative Multitasking",
+    "zh": "协作式多任务",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cooperative-multitasking"
+  },
+  {
+    "en": "Multitasking",
+    "zh": "多任务处理",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "multitasking"
+  },
+  {
+    "en": "Multiprocessing",
+    "zh": "多进程处理",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "multiprocessing"
+  },
+  {
+    "en": "Scheduler",
+    "zh": "调度器",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "scheduler"
+  },
+  {
+    "en": "Process Scheduler",
+    "zh": "进程调度器",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "process-scheduler"
+  },
+  {
+    "en": "CPU Scheduling",
+    "zh": "处理器调度",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cpu-scheduling"
+  },
+  {
+    "en": "Job Scheduling",
+    "zh": "作业调度",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "job-scheduling"
+  },
+  {
+    "en": "Long-Term Scheduler",
+    "zh": "长期调度器",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "long-term-scheduler"
+  },
+  {
+    "en": "Short-Term Scheduler",
+    "zh": "短期调度器",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "short-term-scheduler"
+  },
+  {
+    "en": "Medium-Term Scheduler",
+    "zh": "中期调度器",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "medium-term-scheduler"
+  },
+  {
+    "en": "First-Come First-Served Scheduling",
+    "zh": "先来先服务调度",
+    "domains": [
+      "cs-9",
+      "cs-2",
+      "cs-30",
+      "cs-16"
+    ],
+    "technologies": [
+      "operating-system",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "first-come-first-served-scheduling"
+  },
+  {
+    "en": "Shortest Remaining Time First",
+    "zh": "最短剩余时间优先",
+    "domains": [
+      "cs-9",
+      "cs-2",
+      "cs-30",
+      "cs-16"
+    ],
+    "technologies": [
+      "operating-system",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "shortest-remaining-time-first"
+  },
+  {
+    "en": "Multilevel Queue Scheduling",
+    "zh": "多级队列调度",
+    "domains": [
+      "cs-9",
+      "cs-2",
+      "cs-30",
+      "cs-16"
+    ],
+    "technologies": [
+      "operating-system",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "multilevel-queue-scheduling"
+  },
+  {
+    "en": "Multilevel Feedback Queue",
+    "zh": "多级反馈队列",
+    "domains": [
+      "cs-9",
+      "cs-2",
+      "cs-30",
+      "cs-16"
+    ],
+    "technologies": [
+      "operating-system",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "multilevel-feedback-queue"
+  },
+  {
+    "en": "Completely Fair Scheduler",
+    "zh": "完全公平调度器",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "completely-fair-scheduler"
+  },
+  {
+    "en": "Deadline Scheduling",
+    "zh": "期限调度",
+    "domains": [
+      "cs-9",
+      "cs-2",
+      "cs-30",
+      "cs-16"
+    ],
+    "technologies": [
+      "operating-system",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "deadline-scheduling"
+  },
+  {
+    "en": "Real-Time Scheduling",
+    "zh": "实时调度",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "real-time-scheduling"
+  },
+  {
+    "en": "Rate-Monotonic Scheduling",
+    "zh": "速率单调调度",
+    "domains": [
+      "cs-9",
+      "cs-2",
+      "cs-30",
+      "cs-16"
+    ],
+    "technologies": [
+      "operating-system",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "rate-monotonic-scheduling"
+  },
+  {
+    "en": "Time Slice",
+    "zh": "时间片",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "time-slice"
+  },
+  {
+    "en": "Scheduling Latency",
+    "zh": "调度延迟",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "scheduling-latency"
+  },
+  {
+    "en": "Turnaround Time",
+    "zh": "周转时间",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "turnaround-time"
+  },
+  {
+    "en": "CPU Affinity",
+    "zh": "处理器亲和性",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cpu-affinity"
+  },
+  {
+    "en": "Run Queue",
+    "zh": "运行队列",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "run-queue"
+  },
+  {
+    "en": "Ready Queue",
+    "zh": "就绪队列",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "ready-queue"
+  },
+  {
+    "en": "Interrupt Handler",
+    "zh": "中断处理程序",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "interrupt-handler"
+  },
+  {
+    "en": "Interrupt Request",
+    "zh": "中断请求",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "interrupt-request"
+  },
+  {
+    "en": "Interrupt Vector",
+    "zh": "中断向量",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "interrupt-vector"
+  },
+  {
+    "en": "Interrupt Descriptor Table",
+    "zh": "中断描述符表",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "interrupt-descriptor-table"
+  },
+  {
+    "en": "Hardware Interrupt",
+    "zh": "硬件中断",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "hardware-interrupt"
+  },
+  {
+    "en": "Software Interrupt",
+    "zh": "软件中断",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "software-interrupt"
+  },
+  {
+    "en": "Exception",
+    "zh": "异常",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "exception"
+  },
+  {
+    "en": "Non-Maskable Interrupt",
+    "zh": "不可屏蔽中断",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "non-maskable-interrupt"
+  },
+  {
+    "en": "Interrupt Service Routine",
+    "zh": "中断服务程序",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "interrupt-service-routine"
+  },
+  {
+    "en": "Interrupt Controller",
+    "zh": "中断控制器",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "interrupt-controller"
+  },
+  {
+    "en": "Direct Memory Access",
+    "zh": "直接内存访问",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "direct-memory-access"
+  },
+  {
+    "en": "DMA Controller",
+    "zh": "DMA控制器",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "dma-controller"
+  },
+  {
+    "en": "Memory Management Unit",
+    "zh": "内存管理单元",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "memory-management-unit"
+  },
+  {
+    "en": "Memory Protection Unit",
+    "zh": "内存保护单元",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "memory-protection-unit"
+  },
+  {
+    "en": "Virtual Memory",
+    "zh": "虚拟内存",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "virtual-memory"
+  },
+  {
+    "en": "Physical Memory",
+    "zh": "物理内存",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "physical-memory"
+  },
+  {
+    "en": "Address Space",
+    "zh": "地址空间",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "address-space"
+  },
+  {
+    "en": "Virtual Address",
+    "zh": "虚拟地址",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "virtual-address"
+  },
+  {
+    "en": "Physical Address",
+    "zh": "物理地址",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "physical-address"
+  },
+  {
+    "en": "Address Translation",
+    "zh": "地址转换",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "address-translation"
+  },
+  {
+    "en": "Page Table",
+    "zh": "页表",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "page-table"
+  },
+  {
+    "en": "Page Table Entry",
+    "zh": "页表项",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "page-table-entry"
+  },
+  {
+    "en": "Page",
+    "zh": "内存页",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "page"
+  },
+  {
+    "en": "Page Frame",
+    "zh": "页框",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "page-frame"
+  },
+  {
+    "en": "Paging",
+    "zh": "分页",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "paging"
+  },
+  {
+    "en": "Segment Table",
+    "zh": "段表",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "segment-table"
+  },
+  {
+    "en": "Translation Lookaside Buffer",
+    "zh": "地址转换后备缓冲器",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "translation-lookaside-buffer"
+  },
+  {
+    "en": "TLB Shootdown",
+    "zh": "TLB失效广播",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "tlb-shootdown"
+  },
+  {
+    "en": "Page Fault",
+    "zh": "缺页异常",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "page-fault"
+  },
+  {
+    "en": "Demand Paging",
+    "zh": "请求分页",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "demand-paging"
+  },
+  {
+    "en": "Memory-Mapped I/O",
+    "zh": "内存映射输入输出",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "memory-mapped-i-o"
+  },
+  {
+    "en": "Swap Space",
+    "zh": "交换空间",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "swap-space"
+  },
+  {
+    "en": "Page Replacement",
+    "zh": "页面置换",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "page-replacement"
+  },
+  {
+    "en": "Least Recently Used",
+    "zh": "最近最少使用",
+    "domains": [
+      "cs-9",
+      "cs-2",
+      "cs-30",
+      "cs-16"
+    ],
+    "technologies": [
+      "operating-system",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "least-recently-used"
+  },
+  {
+    "en": "Clock Page Replacement",
+    "zh": "时钟页面置换",
+    "domains": [
+      "cs-9",
+      "cs-2",
+      "cs-30",
+      "cs-16"
+    ],
+    "technologies": [
+      "operating-system",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "clock-page-replacement"
+  },
+  {
+    "en": "Working Set",
+    "zh": "工作集",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "working-set"
+  }
+]

@@ -1,0 +1,964 @@
+[
+  {
+    "en": "SnorriCam",
+    "zh": "贴身跟拍镜头",
+    "domains": [
+      "audio-9"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "snorricam"
+  },
+  {
+    "en": "Phantom Ride",
+    "zh": "车辆前端移动实拍",
+    "domains": [
+      "audio-9"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "phantom-ride"
+  },
+  {
+    "en": "Pillow Shot",
+    "zh": "间歇性空镜",
+    "domains": [
+      "audio-9"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "pillow-shot"
+  },
+  {
+    "en": "Invisible Observer",
+    "zh": "隐形旁观者",
+    "domains": [
+      "audio-9"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "invisible-observer"
+  },
+  {
+    "en": "Straight-On Angle",
+    "zh": "正面机位",
+    "domains": [
+      "audio-10"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "straight-on-angle"
+  },
+  {
+    "en": "Rear View",
+    "zh": "背面视角",
+    "domains": [
+      "audio-10"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "rear-view"
+  },
+  {
+    "en": "Oblique View",
+    "zh": "斜向视角",
+    "domains": [
+      "audio-10"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "oblique-view"
+  },
+  {
+    "en": "Shoulder-Level Shot",
+    "zh": "肩高镜头",
+    "domains": [
+      "audio-10"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "shoulder-level-shot"
+  },
+  {
+    "en": "Hip-Level Shot",
+    "zh": "腰高镜头",
+    "domains": [
+      "audio-10"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "hip-level-shot"
+  },
+  {
+    "en": "Knee-Level Shot",
+    "zh": "膝高镜头",
+    "domains": [
+      "audio-10"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "knee-level-shot"
+  },
+  {
+    "en": "Over-the-Hip Shot",
+    "zh": "过胯镜头",
+    "domains": [
+      "audio-10"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "over-the-hip-shot"
+  },
+  {
+    "en": "Undershot",
+    "zh": "垂直仰拍镜头",
+    "domains": [
+      "audio-10"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "undershot"
+  },
+  {
+    "en": "Side View",
+    "zh": "侧视图",
+    "domains": [
+      "audio-10",
+      "gamedesign-31"
+    ],
+    "technologies": [],
+    "types": [
+      "concept",
+      "game-tag"
+    ],
+    "id": "side-view"
+  },
+  {
+    "en": "Aerial Shot",
+    "zh": "航拍镜头",
+    "domains": [
+      "audio-10"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "aerial-shot"
+  },
+  {
+    "en": "Camera Height",
+    "zh": "机位高度",
+    "domains": [
+      "audio-10"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "camera-height"
+  },
+  {
+    "en": "Camera Placement",
+    "zh": "机位设置",
+    "domains": [
+      "audio-10"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "camera-placement"
+  },
+  {
+    "en": "Axis of Action",
+    "zh": "动作轴线",
+    "domains": [
+      "audio-10"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "axis-of-action"
+  },
+  {
+    "en": "Eyeline Angle",
+    "zh": "视线夹角",
+    "domains": [
+      "audio-10"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "eyeline-angle"
+  },
+  {
+    "en": "Neutral Shot",
+    "zh": "中性镜头",
+    "domains": [
+      "audio-10"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "neutral-shot"
+  },
+  {
+    "en": "Subject-to-Camera Distance",
+    "zh": "主体到摄影机距离",
+    "domains": [
+      "audio-10"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "subject-to-camera-distance"
+  },
+  {
+    "en": "Swish Tilt",
+    "zh": "快速垂直甩镜",
+    "domains": [
+      "audio-11"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "swish-tilt"
+  },
+  {
+    "en": "Follow Pan",
+    "zh": "跟摇",
+    "domains": [
+      "audio-11"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "follow-pan"
+  },
+  {
+    "en": "Reveal Pan",
+    "zh": "揭示性摇镜",
+    "domains": [
+      "audio-11"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "reveal-pan"
+  },
+  {
+    "en": "Circular Pan",
+    "zh": "环摇",
+    "domains": [
+      "audio-11"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "circular-pan"
+  },
+  {
+    "en": "Dolly Shot",
+    "zh": "移动轨道镜头",
+    "domains": [
+      "audio-11"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "dolly-shot"
+  },
+  {
+    "en": "Lateral Tracking",
+    "zh": "横向跟拍",
+    "domains": [
+      "audio-11"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "lateral-tracking"
+  },
+  {
+    "en": "Leading Shot",
+    "zh": "前方引拍",
+    "domains": [
+      "audio-11"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "leading-shot"
+  },
+  {
+    "en": "Follow Shot",
+    "zh": "后方跟拍",
+    "domains": [
+      "audio-11"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "follow-shot"
+  },
+  {
+    "en": "Parallel Tracking",
+    "zh": "平行跟拍",
+    "domains": [
+      "audio-11"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "parallel-tracking"
+  },
+  {
+    "en": "Floating Camera",
+    "zh": "漂浮运镜",
+    "domains": [
+      "audio-11"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "floating-camera"
+  },
+  {
+    "en": "Pedestal Shot",
+    "zh": "垂直升降运镜",
+    "domains": [
+      "audio-11"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "pedestal-shot"
+  },
+  {
+    "en": "Slow Zoom",
+    "zh": "缓慢变焦",
+    "domains": [
+      "audio-11"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "slow-zoom"
+  },
+  {
+    "en": "Zoom Out to Reveal",
+    "zh": "拉远揭示",
+    "domains": [
+      "audio-11"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "zoom-out-to-reveal"
+  },
+  {
+    "en": "Camera Drift",
+    "zh": "镜头漂移",
+    "domains": [
+      "audio-11"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "camera-drift"
+  },
+  {
+    "en": "Pass-Through Shot",
+    "zh": "穿越镜头",
+    "domains": [
+      "audio-11"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "pass-through-shot"
+  },
+  {
+    "en": "Steadicam Shot",
+    "zh": "稳定器跟拍",
+    "domains": [
+      "audio-11"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "steadicam-shot"
+  },
+  {
+    "en": "Unmotivated Camera Movement",
+    "zh": "无动机运镜",
+    "domains": [
+      "audio-11"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "unmotivated-camera-movement"
+  },
+  {
+    "en": "Motivated Camera Movement",
+    "zh": "有动机运镜",
+    "domains": [
+      "audio-11"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "motivated-camera-movement"
+  },
+  {
+    "en": "Locked-On Stabilization",
+    "zh": "主体锁定防抖",
+    "domains": [
+      "audio-11"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "locked-on-stabilization"
+  },
+  {
+    "en": "Motion Control Photography",
+    "zh": "运动控制摄影",
+    "domains": [
+      "audio-11"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "motion-control-photography"
+  },
+  {
+    "en": "Academy Ratio",
+    "zh": "学院画幅比",
+    "domains": [
+      "audio-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "academy-ratio"
+  },
+  {
+    "en": "CinemaScope",
+    "zh": "西尼玛斯科普宽银幕",
+    "domains": [
+      "audio-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cinemascope"
+  },
+  {
+    "en": "Pillarboxing",
+    "zh": "左右黑边",
+    "domains": [
+      "audio-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "pillarboxing"
+  },
+  {
+    "en": "Windowboxing",
+    "zh": "四周黑边",
+    "domains": [
+      "audio-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "windowboxing"
+  },
+  {
+    "en": "Pan and Scan",
+    "zh": "摇移扫描裁切",
+    "domains": [
+      "audio-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "pan-and-scan"
+  },
+  {
+    "en": "Anamorphic Widescreen",
+    "zh": "变形宽银幕",
+    "domains": [
+      "audio-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "anamorphic-widescreen"
+  },
+  {
+    "en": "Title Safe Area",
+    "zh": "字幕安全区",
+    "domains": [
+      "audio-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "title-safe-area"
+  },
+  {
+    "en": "Action Safe Area",
+    "zh": "动作安全区",
+    "domains": [
+      "audio-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "action-safe-area"
+  },
+  {
+    "en": "Frame Line",
+    "zh": "画框边界",
+    "domains": [
+      "audio-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "frame-line"
+  },
+  {
+    "en": "Frame Edge",
+    "zh": "画面边缘",
+    "domains": [
+      "audio-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "frame-edge"
+  },
+  {
+    "en": "Edge Violation",
+    "zh": "边缘侵切",
+    "domains": [
+      "audio-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "edge-violation"
+  },
+  {
+    "en": "Eyeline Level",
+    "zh": "视线高度",
+    "domains": [
+      "audio-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "eyeline-level"
+  },
+  {
+    "en": "Screen Geography",
+    "zh": "银幕空间关系",
+    "domains": [
+      "audio-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "screen-geography"
+  },
+  {
+    "en": "Foreground Occlusion",
+    "zh": "前景遮挡",
+    "domains": [
+      "audio-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "foreground-occlusion"
+  },
+  {
+    "en": "Frame Balance",
+    "zh": "画面平衡",
+    "domains": [
+      "audio-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "frame-balance"
+  },
+  {
+    "en": "Foreground Element",
+    "zh": "前景元素",
+    "domains": [
+      "audio-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "foreground-element"
+  },
+  {
+    "en": "Central Perspective",
+    "zh": "中央透视",
+    "domains": [
+      "audio-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "central-perspective"
+  },
+  {
+    "en": "Flat Space",
+    "zh": "平面空间",
+    "domains": [
+      "audio-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "flat-space"
+  },
+  {
+    "en": "Ambiguous Space",
+    "zh": "模糊空间",
+    "domains": [
+      "audio-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ambiguous-space"
+  },
+  {
+    "en": "Limited Space",
+    "zh": "受限空间",
+    "domains": [
+      "audio-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "limited-space"
+  },
+  {
+    "en": "Choker Shot",
+    "zh": "紧特写",
+    "domains": [
+      "audio-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "choker-shot"
+  },
+  {
+    "en": "Shot Breakdown",
+    "zh": "镜头分解表",
+    "domains": [
+      "audio-14"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "shot-breakdown"
+  },
+  {
+    "en": "Overhead Diagram",
+    "zh": "俯视调度图",
+    "domains": [
+      "audio-14"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "overhead-diagram"
+  },
+  {
+    "en": "Continuity Sketch",
+    "zh": "连续性草图",
+    "domains": [
+      "audio-14"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "continuity-sketch"
+  },
+  {
+    "en": "Thumbnail Board",
+    "zh": "缩略分镜板",
+    "domains": [
+      "audio-14"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "thumbnail-board"
+  },
+  {
+    "en": "Shooting Board",
+    "zh": "拍摄分镜板",
+    "domains": [
+      "audio-14"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "shooting-board"
+  },
+  {
+    "en": "Presentation Board",
+    "zh": "提案展示板",
+    "domains": [
+      "audio-14"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "presentation-board"
+  },
+  {
+    "en": "Storyboard Template",
+    "zh": "分镜模板",
+    "domains": [
+      "audio-14"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "storyboard-template"
+  },
+  {
+    "en": "Key Visual",
+    "zh": "主视觉",
+    "domains": [
+      "audio-14"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "key-visual"
+  },
+  {
+    "en": "Previsualization",
+    "zh": "预演",
+    "domains": [
+      "audio-14"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "previsualization"
+  },
+  {
+    "en": "Technical Previsualization",
+    "zh": "技术预演",
+    "domains": [
+      "audio-14"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "technical-previsualization"
+  },
+  {
+    "en": "Postvisualization",
+    "zh": "后期预演",
+    "domains": [
+      "audio-14"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "postvisualization"
+  },
+  {
+    "en": "Layout Reel",
+    "zh": "布局样片",
+    "domains": [
+      "audio-14"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "layout-reel"
+  },
+  {
+    "en": "Scratch Track",
+    "zh": "临时音轨",
+    "domains": [
+      "audio-14"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "scratch-track"
+  },
+  {
+    "en": "Shot Number",
+    "zh": "镜头编号",
+    "domains": [
+      "audio-14"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "shot-number"
+  },
+  {
+    "en": "Scene Number",
+    "zh": "场次编号",
+    "domains": [
+      "audio-14"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "scene-number"
+  },
+  {
+    "en": "Panel Number",
+    "zh": "分镜格编号",
+    "domains": [
+      "audio-14"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "panel-number"
+  },
+  {
+    "en": "Camera Direction",
+    "zh": "摄像指示",
+    "domains": [
+      "audio-14"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "camera-direction"
+  },
+  {
+    "en": "Movement Arrow",
+    "zh": "运动箭头",
+    "domains": [
+      "audio-14"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "movement-arrow"
+  },
+  {
+    "en": "Timing Note",
+    "zh": "时长备注",
+    "domains": [
+      "audio-14"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "timing-note"
+  }
+]

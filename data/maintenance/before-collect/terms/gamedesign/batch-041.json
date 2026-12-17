@@ -1,0 +1,968 @@
+[
+  {
+    "en": "Die Face",
+    "zh": "骰面",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "die-face"
+  },
+  {
+    "en": "Dice Cup",
+    "zh": "骰盅",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "dice-cup"
+  },
+  {
+    "en": "Dice Tray",
+    "zh": "骰盘",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "dice-tray"
+  },
+  {
+    "en": "Opposed Roll",
+    "zh": "对抗掷骰",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "opposed-roll"
+  },
+  {
+    "en": "Saving Throw",
+    "zh": "豁免检定",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "saving-throw"
+  },
+  {
+    "en": "Ability Check",
+    "zh": "属性检定",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "ability-check"
+  },
+  {
+    "en": "Difficulty Class",
+    "zh": "检定难度等级",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "difficulty-class"
+  },
+  {
+    "en": "Percentile Dice",
+    "zh": "百分骰",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "percentile-dice"
+  },
+  {
+    "en": "Success Counting",
+    "zh": "成功数计数",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "success-counting"
+  },
+  {
+    "en": "Roll Under",
+    "zh": "掷低判定",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "roll-under"
+  },
+  {
+    "en": "Roll Over",
+    "zh": "掷高判定",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "roll-over"
+  },
+  {
+    "en": "Once-Around Auction",
+    "zh": "单轮竞价",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "once-around-auction"
+  },
+  {
+    "en": "All-Pay Auction",
+    "zh": "全支付拍卖",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "all-pay-auction"
+  },
+  {
+    "en": "Reserve Price",
+    "zh": "保留价",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "reserve-price"
+  },
+  {
+    "en": "Bid Increment",
+    "zh": "加价幅度",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "bid-increment"
+  },
+  {
+    "en": "Bidding War",
+    "zh": "竞价战",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "bidding-war"
+  },
+  {
+    "en": "Loans",
+    "zh": "借贷机制",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "loans"
+  },
+  {
+    "en": "Stock Holding",
+    "zh": "持股机制",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "stock-holding"
+  },
+  {
+    "en": "Market Fluctuation",
+    "zh": "市场波动",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "market-fluctuation"
+  },
+  {
+    "en": "Commodity Speculation",
+    "zh": "商品投机",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "commodity-speculation"
+  },
+  {
+    "en": "Negotiation",
+    "zh": "谈判协商",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "negotiation"
+  },
+  {
+    "en": "Binding Agreement",
+    "zh": "约束性协议",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "binding-agreement"
+  },
+  {
+    "en": "Non-Binding Agreement",
+    "zh": "非约束性协议",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "non-binding-agreement"
+  },
+  {
+    "en": "Promises",
+    "zh": "承诺机制",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "promises"
+  },
+  {
+    "en": "Bluffing",
+    "zh": "诈唬",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "bluffing"
+  },
+  {
+    "en": "Double Bluff",
+    "zh": "双重诈唬",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "double-bluff"
+  },
+  {
+    "en": "Deduction",
+    "zh": "推理机制",
+    "domains": [
+      "gamedesign-46",
+      "gamedesign-30"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic",
+      "game-tag"
+    ],
+    "id": "deduction"
+  },
+  {
+    "en": "Induction",
+    "zh": "归纳机制",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "induction"
+  },
+  {
+    "en": "Hidden Roles",
+    "zh": "隐藏身份",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "hidden-roles"
+  },
+  {
+    "en": "Traitor Mechanic",
+    "zh": "叛徒机制",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "traitor-mechanic"
+  },
+  {
+    "en": "Secret Objectives",
+    "zh": "秘密目标",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "secret-objectives"
+  },
+  {
+    "en": "Team Assignment",
+    "zh": "队伍分配",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "team-assignment"
+  },
+  {
+    "en": "Player Trading",
+    "zh": "玩家间交易",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "player-trading"
+  },
+  {
+    "en": "Income Phase",
+    "zh": "收入阶段",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "income-phase"
+  },
+  {
+    "en": "Upkeep Phase",
+    "zh": "维持阶段",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "upkeep-phase"
+  },
+  {
+    "en": "Resource Conversion",
+    "zh": "资源转化",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "resource-conversion"
+  },
+  {
+    "en": "Worker Retrieval",
+    "zh": "收回工人",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "worker-retrieval"
+  },
+  {
+    "en": "Worker Blocking",
+    "zh": "工人占位阻挡",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "worker-blocking"
+  },
+  {
+    "en": "Variable Phase Order",
+    "zh": "可变阶段顺序",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "variable-phase-order"
+  },
+  {
+    "en": "Role Selection",
+    "zh": "角色选择",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "role-selection"
+  },
+  {
+    "en": "Simultaneous Planning",
+    "zh": "同步规划",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "simultaneous-planning"
+  },
+  {
+    "en": "I Cut, You Choose",
+    "zh": "我分你选",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "i-cut-you-choose"
+  },
+  {
+    "en": "One versus Many",
+    "zh": "一对多对抗",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "one-versus-many"
+  },
+  {
+    "en": "Semi-Cooperative Game",
+    "zh": "半合作游戏",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "semi-cooperative-game"
+  },
+  {
+    "en": "Communication Limits",
+    "zh": "交流限制",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "communication-limits"
+  },
+  {
+    "en": "Restricted Communication",
+    "zh": "受限沟通",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "restricted-communication"
+  },
+  {
+    "en": "Acting",
+    "zh": "表演猜词机制",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "acting"
+  },
+  {
+    "en": "Storytelling Game",
+    "zh": "讲故事游戏",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "storytelling-game"
+  },
+  {
+    "en": "Campaign Play",
+    "zh": "战役式游玩",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "campaign-play"
+  },
+  {
+    "en": "Legacy Game",
+    "zh": "传承式桌游",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "legacy-game"
+  },
+  {
+    "en": "Scenario-Based Play",
+    "zh": "情景剧本玩法",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "scenario-based-play"
+  },
+  {
+    "en": "Dexterity Game",
+    "zh": "手部技巧游戏",
+    "domains": [
+      "gamedesign-46",
+      "gamedesign-25",
+      "gamedesign-28"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic",
+      "genre",
+      "game-tag"
+    ],
+    "id": "dexterity-game"
+  },
+  {
+    "en": "Physical Stacking",
+    "zh": "实物平衡堆叠",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "physical-stacking"
+  },
+  {
+    "en": "Push-Pull",
+    "zh": "推拉机制",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "push-pull"
+  },
+  {
+    "en": "Rock-Paper-Scissors-Lizard-Spock",
+    "zh": "剪刀石头布蜥蜴史波克",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "rock-paper-scissors-lizard-spock"
+  },
+  {
+    "en": "Draw Pile",
+    "zh": "抽牌堆",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "draw-pile"
+  },
+  {
+    "en": "Discard Pile",
+    "zh": "弃牌堆",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "discard-pile"
+  },
+  {
+    "en": "Reserve Pile",
+    "zh": "后备牌堆",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "reserve-pile"
+  },
+  {
+    "en": "Foundation Pile",
+    "zh": "接龙收牌区",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "foundation-pile"
+  },
+  {
+    "en": "Tableau",
+    "zh": "桌面牌列",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tableau"
+  },
+  {
+    "en": "Waste Pile",
+    "zh": "接龙废牌堆",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "waste-pile"
+  },
+  {
+    "en": "Sideboard",
+    "zh": "备牌",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sideboard"
+  },
+  {
+    "en": "Opening Hand",
+    "zh": "起手牌",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "opening-hand"
+  },
+  {
+    "en": "Hand Size",
+    "zh": "手牌数量",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "hand-size"
+  },
+  {
+    "en": "Card Sleeve",
+    "zh": "卡套",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "card-sleeve"
+  },
+  {
+    "en": "Card Back",
+    "zh": "卡背",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "card-back"
+  },
+  {
+    "en": "Card Face",
+    "zh": "卡面",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "card-face"
+  },
+  {
+    "en": "Playing Card",
+    "zh": "扑克牌",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "playing-card"
+  },
+  {
+    "en": "Suit",
+    "zh": "花色",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "suit"
+  },
+  {
+    "en": "Rank",
+    "zh": "牌点",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "rank"
+  },
+  {
+    "en": "Face Card",
+    "zh": "人头牌",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "face-card"
+  },
+  {
+    "en": "Joker",
+    "zh": "大小王",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "joker"
+  },
+  {
+    "en": "Trump Suit",
+    "zh": "将牌花色",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "trump-suit"
+  },
+  {
+    "en": "No Trump",
+    "zh": "无将",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "no-trump"
+  },
+  {
+    "en": "Follow Suit",
+    "zh": "跟花色",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "follow-suit"
+  },
+  {
+    "en": "Lead Suit",
+    "zh": "首引花色",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "lead-suit"
+  },
+  {
+    "en": "Void Suit",
+    "zh": "缺门",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "void-suit"
+  },
+  {
+    "en": "Overruff",
+    "zh": "超将吃",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "overruff"
+  },
+  {
+    "en": "Revoke",
+    "zh": "违例不跟牌",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "revoke"
+  },
+  {
+    "en": "Dummy",
+    "zh": "明手",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "dummy"
+  }
+]

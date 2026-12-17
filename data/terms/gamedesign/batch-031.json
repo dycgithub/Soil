@@ -1,0 +1,969 @@
+[
+  {
+    "en": "Vertex Degree",
+    "zh": "顶点度数",
+    "domains": [
+      "gamedesign-103"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "vertex-degree"
+  },
+  {
+    "en": "In-Degree",
+    "zh": "入度",
+    "domains": [
+      "gamedesign-103"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "in-degree"
+  },
+  {
+    "en": "Out-Degree",
+    "zh": "出度",
+    "domains": [
+      "gamedesign-103"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "out-degree"
+  },
+  {
+    "en": "Graph Diameter",
+    "zh": "图直径",
+    "domains": [
+      "gamedesign-103"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "graph-diameter"
+  },
+  {
+    "en": "Graph Radius",
+    "zh": "图半径",
+    "domains": [
+      "gamedesign-103"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "graph-radius"
+  },
+  {
+    "en": "Geodesic Distance",
+    "zh": "测地距离",
+    "domains": [
+      "gamedesign-103"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "geodesic-distance"
+  },
+  {
+    "en": "Shortest Path",
+    "zh": "最短路径",
+    "domains": [
+      "gamedesign-103",
+      "graph-theory-math"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "shortest-path"
+  },
+  {
+    "en": "Simple Path",
+    "zh": "简单路径",
+    "domains": [
+      "gamedesign-103"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "simple-path"
+  },
+  {
+    "en": "Hamiltonian Path",
+    "zh": "哈密顿路径",
+    "domains": [
+      "gamedesign-103",
+      "graph-theory-math"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "hamiltonian-path"
+  },
+  {
+    "en": "Eulerian Path",
+    "zh": "欧拉通路",
+    "domains": [
+      "gamedesign-103",
+      "graph-theory-math"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "eulerian-path"
+  },
+  {
+    "en": "Hamiltonian Cycle",
+    "zh": "哈密顿回路",
+    "domains": [
+      "gamedesign-103"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "hamiltonian-cycle"
+  },
+  {
+    "en": "Eulerian Circuit",
+    "zh": "欧拉回路",
+    "domains": [
+      "gamedesign-103"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "eulerian-circuit"
+  },
+  {
+    "en": "Reachability",
+    "zh": "可达性",
+    "domains": [
+      "gamedesign-103"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "reachability"
+  },
+  {
+    "en": "Betweenness Centrality",
+    "zh": "介数中心性",
+    "domains": [
+      "gamedesign-103"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "betweenness-centrality"
+  },
+  {
+    "en": "Closeness Centrality",
+    "zh": "接近中心性",
+    "domains": [
+      "gamedesign-103"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "closeness-centrality"
+  },
+  {
+    "en": "Degree Centrality",
+    "zh": "度中心性",
+    "domains": [
+      "gamedesign-103"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "degree-centrality"
+  },
+  {
+    "en": "Graph Density",
+    "zh": "图密度",
+    "domains": [
+      "gamedesign-103"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "graph-density"
+  },
+  {
+    "en": "Cycle Rank",
+    "zh": "圈秩",
+    "domains": [
+      "gamedesign-103"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cycle-rank"
+  },
+  {
+    "en": "Path Length",
+    "zh": "路径长度",
+    "domains": [
+      "gamedesign-103"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "path-length"
+  },
+  {
+    "en": "Toroidal Topology",
+    "zh": "环面拓扑",
+    "domains": [
+      "gamedesign-103"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "toroidal-topology"
+  },
+  {
+    "en": "Wraparound World",
+    "zh": "边界循环世界",
+    "domains": [
+      "gamedesign-103"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "wraparound-world"
+  },
+  {
+    "en": "Circulation",
+    "zh": "空间流线",
+    "domains": [
+      "gamedesign-104"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "circulation"
+  },
+  {
+    "en": "Primary Circulation",
+    "zh": "主要交通流线",
+    "domains": [
+      "gamedesign-104"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "primary-circulation"
+  },
+  {
+    "en": "Secondary Circulation",
+    "zh": "次要交通流线",
+    "domains": [
+      "gamedesign-104"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "secondary-circulation"
+  },
+  {
+    "en": "Vertical Circulation",
+    "zh": "垂直交通流线",
+    "domains": [
+      "gamedesign-104"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "vertical-circulation"
+  },
+  {
+    "en": "Horizontal Circulation",
+    "zh": "水平交通流线",
+    "domains": [
+      "gamedesign-104"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "horizontal-circulation"
+  },
+  {
+    "en": "Threshold",
+    "zh": "空间门槛",
+    "domains": [
+      "gamedesign-104"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "threshold"
+  },
+  {
+    "en": "Spatial Hierarchy",
+    "zh": "空间层级",
+    "domains": [
+      "gamedesign-104"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "spatial-hierarchy"
+  },
+  {
+    "en": "Spatial Sequence",
+    "zh": "空间序列",
+    "domains": [
+      "gamedesign-104"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "spatial-sequence"
+  },
+  {
+    "en": "Spatial Compression",
+    "zh": "空间压缩",
+    "domains": [
+      "gamedesign-104"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "spatial-compression"
+  },
+  {
+    "en": "Spatial Expansion",
+    "zh": "空间扩张",
+    "domains": [
+      "gamedesign-104"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "spatial-expansion"
+  },
+  {
+    "en": "Nested Space",
+    "zh": "嵌套空间",
+    "domains": [
+      "gamedesign-104"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "nested-space"
+  },
+  {
+    "en": "Interstitial Zone",
+    "zh": "间隙地带",
+    "domains": [
+      "gamedesign-104"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "interstitial-zone"
+  },
+  {
+    "en": "Centralized Organization",
+    "zh": "集中式空间组织",
+    "domains": [
+      "gamedesign-104"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "centralized-organization"
+  },
+  {
+    "en": "Linear Organization",
+    "zh": "线性空间组织",
+    "domains": [
+      "gamedesign-104"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "linear-organization"
+  },
+  {
+    "en": "Radial Organization",
+    "zh": "放射式空间组织",
+    "domains": [
+      "gamedesign-104"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "radial-organization"
+  },
+  {
+    "en": "Clustered Organization",
+    "zh": "组团式空间组织",
+    "domains": [
+      "gamedesign-104"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "clustered-organization"
+  },
+  {
+    "en": "Grid Organization",
+    "zh": "网格式空间组织",
+    "domains": [
+      "gamedesign-104"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "grid-organization"
+  },
+  {
+    "en": "Prospect and Refuge",
+    "zh": "瞭望与庇护",
+    "domains": [
+      "gamedesign-104"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "prospect-and-refuge"
+  },
+  {
+    "en": "Spatial Legibility",
+    "zh": "空间易读性",
+    "domains": [
+      "gamedesign-104"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "spatial-legibility"
+  },
+  {
+    "en": "Permeability",
+    "zh": "空间渗透性",
+    "domains": [
+      "gamedesign-104"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "permeability"
+  },
+  {
+    "en": "Visual Axis",
+    "zh": "视线轴",
+    "domains": [
+      "gamedesign-104"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "visual-axis"
+  },
+  {
+    "en": "Axis of Symmetry",
+    "zh": "对称轴",
+    "domains": [
+      "gamedesign-104"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "axis-of-symmetry"
+  },
+  {
+    "en": "Isovist",
+    "zh": "等视域",
+    "domains": [
+      "gamedesign-104"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "isovist"
+  },
+  {
+    "en": "Blind Spot",
+    "zh": "视野盲区",
+    "domains": [
+      "gamedesign-104"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "blind-spot"
+  },
+  {
+    "en": "Occluded Space",
+    "zh": "被遮挡空间",
+    "domains": [
+      "gamedesign-104"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "occluded-space"
+  },
+  {
+    "en": "Threshold Space",
+    "zh": "门槛空间",
+    "domains": [
+      "gamedesign-104"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "threshold-space"
+  },
+  {
+    "en": "Liminal Space",
+    "zh": "阈限空间",
+    "domains": [
+      "gamedesign-104",
+      "gamedesign-33"
+    ],
+    "technologies": [],
+    "types": [
+      "concept",
+      "game-tag"
+    ],
+    "id": "liminal-space"
+  },
+  {
+    "en": "Courtyard",
+    "zh": "庭院",
+    "domains": [
+      "gamedesign-104"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "courtyard"
+  },
+  {
+    "en": "Balcony",
+    "zh": "阳台",
+    "domains": [
+      "gamedesign-104"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "balcony"
+  },
+  {
+    "en": "Mezzanine",
+    "zh": "夹层",
+    "domains": [
+      "gamedesign-104"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "mezzanine"
+  },
+  {
+    "en": "Catwalk",
+    "zh": "高架步道",
+    "domains": [
+      "gamedesign-104"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "catwalk"
+  },
+  {
+    "en": "Rooftop",
+    "zh": "屋顶平台",
+    "domains": [
+      "gamedesign-104"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "rooftop"
+  },
+  {
+    "en": "Underpass",
+    "zh": "地下通道",
+    "domains": [
+      "gamedesign-104"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "underpass"
+  },
+  {
+    "en": "Overpass",
+    "zh": "跨线桥",
+    "domains": [
+      "gamedesign-104"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "overpass"
+  },
+  {
+    "en": "Crawl Space",
+    "zh": "低矮爬行空间",
+    "domains": [
+      "gamedesign-104",
+      "gamedesign-109"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "crawl-space"
+  },
+  {
+    "en": "Stairwell",
+    "zh": "楼梯井",
+    "domains": [
+      "gamedesign-104"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "stairwell"
+  },
+  {
+    "en": "Lift Shaft",
+    "zh": "升降井",
+    "domains": [
+      "gamedesign-104"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "lift-shaft"
+  },
+  {
+    "en": "Ventilation Shaft",
+    "zh": "通风井",
+    "domains": [
+      "gamedesign-104",
+      "gamedesign-109"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ventilation-shaft"
+  },
+  {
+    "en": "Landing",
+    "zh": "楼梯平台",
+    "domains": [
+      "gamedesign-104"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "landing"
+  },
+  {
+    "en": "Alcove",
+    "zh": "壁龛式凹室",
+    "domains": [
+      "gamedesign-104"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "alcove"
+  },
+  {
+    "en": "Ramp",
+    "zh": "坡道",
+    "domains": [
+      "gamedesign-104"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ramp"
+  },
+  {
+    "en": "Ledge",
+    "zh": "窄台沿",
+    "domains": [
+      "gamedesign-104"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ledge"
+  },
+  {
+    "en": "Drop-Off",
+    "zh": "陡落边缘",
+    "domains": [
+      "gamedesign-104"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "drop-off"
+  },
+  {
+    "en": "Pitfall",
+    "zh": "陷坑",
+    "domains": [
+      "gamedesign-104"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "pitfall"
+  },
+  {
+    "en": "Bottomless Pit",
+    "zh": "无底深渊",
+    "domains": [
+      "gamedesign-104"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bottomless-pit"
+  },
+  {
+    "en": "Jump Gap",
+    "zh": "跳跃间隙",
+    "domains": [
+      "gamedesign-104"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "jump-gap"
+  },
+  {
+    "en": "Clearance",
+    "zh": "通行净距",
+    "domains": [
+      "gamedesign-104"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "clearance"
+  },
+  {
+    "en": "Desire Line",
+    "zh": "期望行走线",
+    "domains": [
+      "gamedesign-105"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "desire-line"
+  },
+  {
+    "en": "Branch Point",
+    "zh": "分支点",
+    "domains": [
+      "gamedesign-105"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "branch-point"
+  },
+  {
+    "en": "Merge Point",
+    "zh": "汇流点",
+    "domains": [
+      "gamedesign-105"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "merge-point"
+  },
+  {
+    "en": "Crossroads",
+    "zh": "十字路口",
+    "domains": [
+      "gamedesign-105"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "crossroads"
+  },
+  {
+    "en": "Y-Junction",
+    "zh": "人字路口",
+    "domains": [
+      "gamedesign-105"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "y-junction"
+  },
+  {
+    "en": "Hairpin Turn",
+    "zh": "发夹弯",
+    "domains": [
+      "gamedesign-105"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "hairpin-turn"
+  },
+  {
+    "en": "Chicane",
+    "zh": "减速组合弯",
+    "domains": [
+      "gamedesign-105"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "chicane"
+  },
+  {
+    "en": "S-Bend",
+    "zh": "蛇形弯",
+    "domains": [
+      "gamedesign-105"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "s-bend"
+  },
+  {
+    "en": "Banked Turn",
+    "zh": "倾斜弯道",
+    "domains": [
+      "gamedesign-105"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "banked-turn"
+  },
+  {
+    "en": "Straightaway",
+    "zh": "直道",
+    "domains": [
+      "gamedesign-105"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "straightaway"
+  },
+  {
+    "en": "Racing Line",
+    "zh": "赛车走线",
+    "domains": [
+      "gamedesign-105"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "racing-line"
+  },
+  {
+    "en": "Apex",
+    "zh": "弯心",
+    "domains": [
+      "gamedesign-105"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "apex"
+  }
+]

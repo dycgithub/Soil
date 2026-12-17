@@ -1,0 +1,965 @@
+[
+  {
+    "en": "Double Check",
+    "zh": "双将",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "double-check"
+  },
+  {
+    "en": "Discovered Check",
+    "zh": "闪将",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "discovered-check"
+  },
+  {
+    "en": "Perpetual Check",
+    "zh": "长将",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "perpetual-check"
+  },
+  {
+    "en": "Castling",
+    "zh": "王车易位",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "castling"
+  },
+  {
+    "en": "Kingside Castling",
+    "zh": "短易位",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "kingside-castling"
+  },
+  {
+    "en": "Queenside Castling",
+    "zh": "长易位",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "queenside-castling"
+  },
+  {
+    "en": "Castling Rights",
+    "zh": "易位权",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "castling-rights"
+  },
+  {
+    "en": "En Passant",
+    "zh": "吃过路兵",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "en-passant"
+  },
+  {
+    "en": "Pawn Promotion",
+    "zh": "兵升变",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "pawn-promotion"
+  },
+  {
+    "en": "Underpromotion",
+    "zh": "低升变",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "underpromotion"
+  },
+  {
+    "en": "Threefold Repetition",
+    "zh": "三次重复局面",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "threefold-repetition"
+  },
+  {
+    "en": "Fifty-Move Rule",
+    "zh": "五十回合规则",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "fifty-move-rule"
+  },
+  {
+    "en": "Insufficient Material",
+    "zh": "子力不足",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "insufficient-material"
+  },
+  {
+    "en": "Touch-Move Rule",
+    "zh": "摸子走子规则",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "touch-move-rule"
+  },
+  {
+    "en": "Illegal Move",
+    "zh": "违规着法",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "illegal-move"
+  },
+  {
+    "en": "Legal Move",
+    "zh": "合法着法",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "legal-move"
+  },
+  {
+    "en": "Draw Offer",
+    "zh": "提和",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "draw-offer"
+  },
+  {
+    "en": "Draw by Agreement",
+    "zh": "协议和棋",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "draw-by-agreement"
+  },
+  {
+    "en": "Time Forfeit",
+    "zh": "超时判负",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "time-forfeit"
+  },
+  {
+    "en": "Time Control",
+    "zh": "用时制度",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "time-control"
+  },
+  {
+    "en": "Fischer Increment",
+    "zh": "菲舍尔加秒",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "fischer-increment"
+  },
+  {
+    "en": "Bronstein Delay",
+    "zh": "布龙斯坦延时",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bronstein-delay"
+  },
+  {
+    "en": "Byo-Yomi",
+    "zh": "读秒",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "byo-yomi"
+  },
+  {
+    "en": "Chess Clock",
+    "zh": "对弈计时钟",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "chess-clock"
+  },
+  {
+    "en": "Algebraic Notation",
+    "zh": "代数记谱法",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "algebraic-notation"
+  },
+  {
+    "en": "Portable Game Notation",
+    "zh": "便携式棋谱记法",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "PGN"
+    ],
+    "id": "portable-game-notation"
+  },
+  {
+    "en": "Fork",
+    "zh": "捉双",
+    "domains": [
+      "gamedesign-55"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "fork"
+  },
+  {
+    "en": "Knight Fork",
+    "zh": "马捉双",
+    "domains": [
+      "gamedesign-55"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "knight-fork"
+  },
+  {
+    "en": "Pin",
+    "zh": "牵制",
+    "domains": [
+      "gamedesign-55"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "pin"
+  },
+  {
+    "en": "Absolute Pin",
+    "zh": "绝对牵制",
+    "domains": [
+      "gamedesign-55"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "absolute-pin"
+  },
+  {
+    "en": "Relative Pin",
+    "zh": "相对牵制",
+    "domains": [
+      "gamedesign-55"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "relative-pin"
+  },
+  {
+    "en": "Skewer",
+    "zh": "串击",
+    "domains": [
+      "gamedesign-55"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "skewer"
+  },
+  {
+    "en": "Discovered Attack",
+    "zh": "闪击",
+    "domains": [
+      "gamedesign-55"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "discovered-attack"
+  },
+  {
+    "en": "Double Attack",
+    "zh": "双重攻击",
+    "domains": [
+      "gamedesign-55"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "double-attack"
+  },
+  {
+    "en": "Decoy",
+    "zh": "引入战术",
+    "domains": [
+      "gamedesign-55"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "decoy"
+  },
+  {
+    "en": "Overloading",
+    "zh": "过载防守",
+    "domains": [
+      "gamedesign-55"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "overloading"
+  },
+  {
+    "en": "Zwischenzug",
+    "zh": "中间着",
+    "domains": [
+      "gamedesign-55"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "zwischenzug"
+  },
+  {
+    "en": "Zugzwang",
+    "zh": "被迫走子困境",
+    "domains": [
+      "gamedesign-55"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "zugzwang"
+  },
+  {
+    "en": "X-Ray Attack",
+    "zh": "穿透攻击",
+    "domains": [
+      "gamedesign-55"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "x-ray-attack"
+  },
+  {
+    "en": "Windmill Tactic",
+    "zh": "风车战术",
+    "domains": [
+      "gamedesign-55"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "windmill-tactic"
+  },
+  {
+    "en": "Desperado",
+    "zh": "亡命棋子战术",
+    "domains": [
+      "gamedesign-55"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "desperado"
+  },
+  {
+    "en": "Sacrifice",
+    "zh": "弃子",
+    "domains": [
+      "gamedesign-55"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "sacrifice"
+  },
+  {
+    "en": "Exchange Sacrifice",
+    "zh": "弃车换轻子",
+    "domains": [
+      "gamedesign-55"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "exchange-sacrifice"
+  },
+  {
+    "en": "Gambit",
+    "zh": "弃兵开局",
+    "domains": [
+      "gamedesign-55"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "gambit"
+  },
+  {
+    "en": "Countergambit",
+    "zh": "反弃兵开局",
+    "domains": [
+      "gamedesign-55"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "countergambit"
+  },
+  {
+    "en": "Smothered Mate",
+    "zh": "闷杀",
+    "domains": [
+      "gamedesign-55"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "smothered-mate"
+  },
+  {
+    "en": "Back-Rank Mate",
+    "zh": "底线杀",
+    "domains": [
+      "gamedesign-55"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "back-rank-mate"
+  },
+  {
+    "en": "Fool's Mate",
+    "zh": "傻瓜将死",
+    "domains": [
+      "gamedesign-55"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "fool-s-mate"
+  },
+  {
+    "en": "Scholar's Mate",
+    "zh": "学者将死",
+    "domains": [
+      "gamedesign-55"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "scholar-s-mate"
+  },
+  {
+    "en": "Anastasia's Mate",
+    "zh": "阿纳斯塔西娅杀法",
+    "domains": [
+      "gamedesign-55"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "anastasia-s-mate"
+  },
+  {
+    "en": "Arabian Mate",
+    "zh": "阿拉伯杀法",
+    "domains": [
+      "gamedesign-55"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "arabian-mate"
+  },
+  {
+    "en": "Boden's Mate",
+    "zh": "博登杀法",
+    "domains": [
+      "gamedesign-55"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "boden-s-mate"
+  },
+  {
+    "en": "Opposition",
+    "zh": "王的对峙",
+    "domains": [
+      "gamedesign-55"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "opposition"
+  },
+  {
+    "en": "Shouldering",
+    "zh": "阻挡对王",
+    "domains": [
+      "gamedesign-55"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "shouldering"
+  },
+  {
+    "en": "Pawn Break",
+    "zh": "兵突破",
+    "domains": [
+      "gamedesign-55"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "pawn-break"
+  },
+  {
+    "en": "Pawn Storm",
+    "zh": "兵群冲击",
+    "domains": [
+      "gamedesign-55"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "pawn-storm"
+  },
+  {
+    "en": "Passed Pawn",
+    "zh": "通路兵",
+    "domains": [
+      "gamedesign-55"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "passed-pawn"
+  },
+  {
+    "en": "Protected Passed Pawn",
+    "zh": "受保护通路兵",
+    "domains": [
+      "gamedesign-55"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "protected-passed-pawn"
+  },
+  {
+    "en": "Outside Passed Pawn",
+    "zh": "外侧通路兵",
+    "domains": [
+      "gamedesign-55"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "outside-passed-pawn"
+  },
+  {
+    "en": "Backward Pawn",
+    "zh": "落后兵",
+    "domains": [
+      "gamedesign-55"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "backward-pawn"
+  },
+  {
+    "en": "Doubled Pawns",
+    "zh": "叠兵",
+    "domains": [
+      "gamedesign-55"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "doubled-pawns"
+  },
+  {
+    "en": "Isolated Pawn",
+    "zh": "孤兵",
+    "domains": [
+      "gamedesign-55"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "isolated-pawn"
+  },
+  {
+    "en": "Hanging Pawns",
+    "zh": "悬兵",
+    "domains": [
+      "gamedesign-55"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "hanging-pawns"
+  },
+  {
+    "en": "Pawn Chain",
+    "zh": "兵链",
+    "domains": [
+      "gamedesign-55"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "pawn-chain"
+  },
+  {
+    "en": "Pawn Island",
+    "zh": "兵岛",
+    "domains": [
+      "gamedesign-55"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "pawn-island"
+  },
+  {
+    "en": "Pawn Majority",
+    "zh": "多兵优势",
+    "domains": [
+      "gamedesign-55"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "pawn-majority"
+  },
+  {
+    "en": "Pawn Structure",
+    "zh": "兵形",
+    "domains": [
+      "gamedesign-55"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "pawn-structure"
+  },
+  {
+    "en": "Open File",
+    "zh": "开放线",
+    "domains": [
+      "gamedesign-55"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "open-file"
+  },
+  {
+    "en": "Half-Open File",
+    "zh": "半开放线",
+    "domains": [
+      "gamedesign-55"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "half-open-file"
+  },
+  {
+    "en": "Outpost",
+    "zh": "前哨格",
+    "domains": [
+      "gamedesign-55"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "outpost"
+  },
+  {
+    "en": "Weak Square",
+    "zh": "弱格",
+    "domains": [
+      "gamedesign-55"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "weak-square"
+  },
+  {
+    "en": "Bishop Pair",
+    "zh": "双象优势",
+    "domains": [
+      "gamedesign-55"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "bishop-pair"
+  },
+  {
+    "en": "Opposite-Colored Bishops",
+    "zh": "异色格象",
+    "domains": [
+      "gamedesign-55"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "opposite-colored-bishops"
+  },
+  {
+    "en": "Fianchetto",
+    "zh": "侧翼出象",
+    "domains": [
+      "gamedesign-55"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "fianchetto"
+  },
+  {
+    "en": "Rook Lift",
+    "zh": "提车",
+    "domains": [
+      "gamedesign-55"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "rook-lift"
+  },
+  {
+    "en": "Rook Endgame",
+    "zh": "车残局",
+    "domains": [
+      "gamedesign-55"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "rook-endgame"
+  },
+  {
+    "en": "Pawn Endgame",
+    "zh": "兵残局",
+    "domains": [
+      "gamedesign-55"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "pawn-endgame"
+  },
+  {
+    "en": "Fortress",
+    "zh": "堡垒和棋",
+    "domains": [
+      "gamedesign-55"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "fortress"
+  },
+  {
+    "en": "Chess Opening",
+    "zh": "国际象棋开局",
+    "domains": [
+      "gamedesign-54"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "chess-opening"
+  },
+  {
+    "en": "Middlegame",
+    "zh": "中局",
+    "domains": [
+      "gamedesign-54"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "middlegame"
+  }
+]

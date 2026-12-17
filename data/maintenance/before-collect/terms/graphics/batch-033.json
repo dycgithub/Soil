@@ -1,0 +1,1122 @@
+[
+  {
+    "en": "MTLHeap",
+    "zh": "Metal堆",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtlheap"
+  },
+  {
+    "en": "MTLFence",
+    "zh": "Metal栅栏",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtlfence"
+  },
+  {
+    "en": "MTLEvent",
+    "zh": "Metal事件",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtlevent"
+  },
+  {
+    "en": "MTLSharedEvent",
+    "zh": "Metal共享事件",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtlsharedevent"
+  },
+  {
+    "en": "MTLDrawable",
+    "zh": "Metal可绘制对象",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtldrawable"
+  },
+  {
+    "en": "CAMetalLayer",
+    "zh": "Metal图层",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "cametallayer"
+  },
+  {
+    "en": "MTLRenderPassDescriptor",
+    "zh": "Metal渲染通道描述符",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtlrenderpassdescriptor"
+  },
+  {
+    "en": "MTLRenderPassColorAttachmentDescriptor",
+    "zh": "Metal颜色附件描述符",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtlrenderpasscolorattachmentdescriptor"
+  },
+  {
+    "en": "MTLRenderPassDepthAttachmentDescriptor",
+    "zh": "Metal深度附件描述符",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtlrenderpassdepthattachmentdescriptor"
+  },
+  {
+    "en": "MTLRenderPassStencilAttachmentDescriptor",
+    "zh": "Metal模板附件描述符",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtlrenderpassstencilattachmentdescriptor"
+  },
+  {
+    "en": "MTLRenderPipelineDescriptor",
+    "zh": "Metal渲染管线描述符",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtlrenderpipelinedescriptor"
+  },
+  {
+    "en": "MTLComputePipelineDescriptor",
+    "zh": "Metal计算管线描述符",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtlcomputepipelinedescriptor"
+  },
+  {
+    "en": "MTLVertexDescriptor",
+    "zh": "Metal顶点描述符",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtlvertexdescriptor"
+  },
+  {
+    "en": "MTLVertexAttribute",
+    "zh": "Metal顶点属性",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtlvertexattribute"
+  },
+  {
+    "en": "MTLVertexBufferLayoutDescriptor",
+    "zh": "Metal顶点缓冲区布局描述符",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtlvertexbufferlayoutdescriptor"
+  },
+  {
+    "en": "MTLTextureDescriptor",
+    "zh": "Metal纹理描述符",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtltexturedescriptor"
+  },
+  {
+    "en": "MTLSamplerDescriptor",
+    "zh": "Metal采样器描述符",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtlsamplerdescriptor"
+  },
+  {
+    "en": "MTLDepthStencilDescriptor",
+    "zh": "Metal深度模板描述符",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtldepthstencildescriptor"
+  },
+  {
+    "en": "MTLHeapDescriptor",
+    "zh": "Metal堆描述符",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtlheapdescriptor"
+  },
+  {
+    "en": "MTLArgumentDescriptor",
+    "zh": "Metal参数描述符",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtlargumentdescriptor"
+  },
+  {
+    "en": "MTLFunction",
+    "zh": "Metal函数",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtlfunction"
+  },
+  {
+    "en": "MTLLibrary",
+    "zh": "Metal函数库",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtllibrary"
+  },
+  {
+    "en": "MTLFunctionConstantValues",
+    "zh": "Metal函数常量值",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtlfunctionconstantvalues"
+  },
+  {
+    "en": "MTLCompileOptions",
+    "zh": "Metal编译选项",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtlcompileoptions"
+  },
+  {
+    "en": "MTLLinkedFunctions",
+    "zh": "Metal链接函数",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtllinkedfunctions"
+  },
+  {
+    "en": "MTLVisibleFunctionTable",
+    "zh": "Metal可见函数表",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtlvisiblefunctiontable"
+  },
+  {
+    "en": "MTLIntersectionFunctionTable",
+    "zh": "Metal相交函数表",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtlintersectionfunctiontable"
+  },
+  {
+    "en": "MTLAccelerationStructure",
+    "zh": "Metal加速结构",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtlaccelerationstructure"
+  },
+  {
+    "en": "MTLAccelerationStructureDescriptor",
+    "zh": "Metal加速结构描述符",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtlaccelerationstructuredescriptor"
+  },
+  {
+    "en": "MTLPrimitiveAccelerationStructureDescriptor",
+    "zh": "Metal原语加速结构描述符",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtlprimitiveaccelerationstructuredescriptor"
+  },
+  {
+    "en": "MTLInstanceAccelerationStructureDescriptor",
+    "zh": "Metal实例加速结构描述符",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtlinstanceaccelerationstructuredescriptor"
+  },
+  {
+    "en": "MTLAccelerationStructureTriangleGeometryDescriptor",
+    "zh": "Metal三角形几何描述符",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtlaccelerationstructuretrianglegeometrydescriptor"
+  },
+  {
+    "en": "MTLAccelerationStructureBoundingBoxGeometryDescriptor",
+    "zh": "Metal包围盒几何描述符",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtlaccelerationstructureboundingboxgeometrydescriptor"
+  },
+  {
+    "en": "MTLIndirectCommandBuffer",
+    "zh": "Metal间接命令缓冲区",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtlindirectcommandbuffer"
+  },
+  {
+    "en": "MTLIndirectCommandBufferDescriptor",
+    "zh": "Metal间接命令缓冲区描述符",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtlindirectcommandbufferdescriptor"
+  },
+  {
+    "en": "MTLIndirectRenderCommand",
+    "zh": "Metal间接渲染命令",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtlindirectrendercommand"
+  },
+  {
+    "en": "MTLIndirectComputeCommand",
+    "zh": "Metal间接计算命令",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtlindirectcomputecommand"
+  },
+  {
+    "en": "MTLRenderPipelineReflection",
+    "zh": "Metal渲染管线反射",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtlrenderpipelinereflection"
+  },
+  {
+    "en": "MTLComputePipelineReflection",
+    "zh": "Metal计算管线反射",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtlcomputepipelinereflection"
+  },
+  {
+    "en": "MTLRenderStages",
+    "zh": "Metal渲染阶段",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtlrenderstages"
+  },
+  {
+    "en": "MTLBarrierScope",
+    "zh": "Metal屏障作用域",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtlbarrierscope"
+  },
+  {
+    "en": "MTLResourceOptions",
+    "zh": "Metal资源选项",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtlresourceoptions"
+  },
+  {
+    "en": "MTLCPUCacheMode Metal",
+    "zh": "CPU缓存模式",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtlcpucachemode-metal"
+  },
+  {
+    "en": "MTLStorageMode",
+    "zh": "Metal存储模式",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtlstoragemode"
+  },
+  {
+    "en": "MTLHazardTrackingMode",
+    "zh": "Metal危险跟踪模式",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtlhazardtrackingmode"
+  },
+  {
+    "en": "MTLTextureUsage",
+    "zh": "Metal纹理用法",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtltextureusage"
+  },
+  {
+    "en": "MTLTextureType",
+    "zh": "Metal纹理类型",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtltexturetype"
+  },
+  {
+    "en": "MTLPixelFormat",
+    "zh": "Metal像素格式",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtlpixelformat"
+  },
+  {
+    "en": "MTLVertexFormat",
+    "zh": "Metal顶点格式",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtlvertexformat"
+  },
+  {
+    "en": "MTLPrimitiveType",
+    "zh": "Metal原语类型",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtlprimitivetype"
+  },
+  {
+    "en": "MTLCullMode",
+    "zh": "Metal剔除模式",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtlcullmode"
+  },
+  {
+    "en": "MTLWinding",
+    "zh": "Metal绕序",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtlwinding"
+  },
+  {
+    "en": "MTLTriangleFillMode",
+    "zh": "Metal三角形填充模式",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtltrianglefillmode"
+  },
+  {
+    "en": "MTLVisibilityResultMode",
+    "zh": "Metal可见性结果模式",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtlvisibilityresultmode"
+  },
+  {
+    "en": "MTLLoadAction",
+    "zh": "Metal加载动作",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtlloadaction"
+  },
+  {
+    "en": "MTLStoreAction",
+    "zh": "Metal存储动作",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtlstoreaction"
+  },
+  {
+    "en": "MTLStoreActionOptions",
+    "zh": "Metal存储动作选项",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtlstoreactionoptions"
+  },
+  {
+    "en": "MTLBlendFactor",
+    "zh": "Metal混合因子",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtlblendfactor"
+  },
+  {
+    "en": "MTLBlendOperation",
+    "zh": "Metal混合操作",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtlblendoperation"
+  },
+  {
+    "en": "MTLCompareFunction",
+    "zh": "Metal比较函数",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtlcomparefunction"
+  },
+  {
+    "en": "MTLStencilOperation",
+    "zh": "Metal模板操作",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtlstenciloperation"
+  },
+  {
+    "en": "MTLDataType",
+    "zh": "Metal数据类型",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtldatatype"
+  },
+  {
+    "en": "MTLPurgeableState",
+    "zh": "Metal可清除状态",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtlpurgeablestate"
+  },
+  {
+    "en": "MTLCommandBufferStatus",
+    "zh": "Metal命令缓冲区状态",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtlcommandbufferstatus"
+  },
+  {
+    "en": "MTLCommandBufferError",
+    "zh": "Metal命令缓冲区错误",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtlcommandbuffererror"
+  },
+  {
+    "en": "MTLTextureSwizzle",
+    "zh": "Metal纹理通道重排",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtltextureswizzle"
+  },
+  {
+    "en": "MTLTextureSwizzleChannels",
+    "zh": "Metal纹理通道重排集合",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtltextureswizzlechannels"
+  },
+  {
+    "en": "MTLOrigin",
+    "zh": "Metal原点",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtlorigin"
+  },
+  {
+    "en": "MTLSize",
+    "zh": "Metal尺寸",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtlsize"
+  },
+  {
+    "en": "MTLRegion",
+    "zh": "Metal区域",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtlregion"
+  },
+  {
+    "en": "MTLSizeAndAlign",
+    "zh": "Metal尺寸对齐",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtlsizeandalign"
+  },
+  {
+    "en": "MTLCoordinate2D",
+    "zh": "Metal二维坐标",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtlcoordinate2d"
+  },
+  {
+    "en": "MTLViewport",
+    "zh": "Metal视口",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtlviewport"
+  },
+  {
+    "en": "MTLScissorRect",
+    "zh": "Metal裁剪矩形",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtlscissorrect"
+  },
+  {
+    "en": "MTLClearColor",
+    "zh": "Metal清除颜色",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtlclearcolor"
+  },
+  {
+    "en": "MTLPackedFloat3",
+    "zh": "Metal打包浮点三元组",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtlpackedfloat3"
+  },
+  {
+    "en": "MTLPackedFloat4x3",
+    "zh": "Metal打包浮点矩阵",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtlpackedfloat4x3"
+  },
+  {
+    "en": "MTLResourceID",
+    "zh": "Metal资源ID",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtlresourceid"
+  },
+  {
+    "en": "MTLResourceStateCommandEncoder",
+    "zh": "Metal资源状态编码器",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtlresourcestatecommandencoder"
+  },
+  {
+    "en": "MTLResidencySet",
+    "zh": "Metal驻留集",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mtlresidencyset"
+  }
+]

@@ -1,0 +1,962 @@
+[
+  {
+    "en": "Long Exposure Noise Reduction",
+    "zh": "长曝光降噪",
+    "domains": [
+      "audio-5"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "long-exposure-noise-reduction"
+  },
+  {
+    "en": "Highlight Recovery",
+    "zh": "高光恢复",
+    "domains": [
+      "audio-5"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "highlight-recovery"
+  },
+  {
+    "en": "Shadow Recovery",
+    "zh": "暗部恢复",
+    "domains": [
+      "audio-5"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "shadow-recovery"
+  },
+  {
+    "en": "Neutral Density Filter",
+    "zh": "中性灰滤镜",
+    "domains": [
+      "audio-5"
+    ],
+    "technologies": [],
+    "types": [
+      "tool"
+    ],
+    "id": "neutral-density-filter"
+  },
+  {
+    "en": "Graduated Neutral Density Filter",
+    "zh": "渐变灰滤镜",
+    "domains": [
+      "audio-5"
+    ],
+    "technologies": [],
+    "types": [
+      "tool"
+    ],
+    "id": "graduated-neutral-density-filter"
+  },
+  {
+    "en": "Variable ND Filter",
+    "zh": "可调减光镜",
+    "domains": [
+      "audio-5"
+    ],
+    "technologies": [],
+    "types": [
+      "tool"
+    ],
+    "id": "variable-nd-filter"
+  },
+  {
+    "en": "Circular Polarizer",
+    "zh": "圆偏振镜",
+    "domains": [
+      "audio-5"
+    ],
+    "technologies": [],
+    "types": [
+      "tool"
+    ],
+    "id": "circular-polarizer"
+  },
+  {
+    "en": "Linear Polarizer",
+    "zh": "线偏振镜",
+    "domains": [
+      "audio-5"
+    ],
+    "technologies": [],
+    "types": [
+      "tool"
+    ],
+    "id": "linear-polarizer"
+  },
+  {
+    "en": "Ultraviolet Filter",
+    "zh": "紫外线滤镜",
+    "domains": [
+      "audio-5"
+    ],
+    "technologies": [],
+    "types": [
+      "tool"
+    ],
+    "id": "ultraviolet-filter"
+  },
+  {
+    "en": "Infrared Filter",
+    "zh": "红外滤镜",
+    "domains": [
+      "audio-5"
+    ],
+    "technologies": [],
+    "types": [
+      "tool"
+    ],
+    "id": "infrared-filter"
+  },
+  {
+    "en": "Star Filter",
+    "zh": "星光镜",
+    "domains": [
+      "audio-5"
+    ],
+    "technologies": [],
+    "types": [
+      "tool"
+    ],
+    "id": "star-filter"
+  },
+  {
+    "en": "Diffusion Filter",
+    "zh": "柔光滤镜",
+    "domains": [
+      "audio-5"
+    ],
+    "technologies": [],
+    "types": [
+      "tool"
+    ],
+    "id": "diffusion-filter"
+  },
+  {
+    "en": "Color Correction Filter",
+    "zh": "色彩校正滤镜",
+    "domains": [
+      "audio-5"
+    ],
+    "technologies": [],
+    "types": [
+      "tool"
+    ],
+    "id": "color-correction-filter"
+  },
+  {
+    "en": "Black Mist Filter",
+    "zh": "黑柔滤镜",
+    "domains": [
+      "audio-5"
+    ],
+    "technologies": [],
+    "types": [
+      "tool"
+    ],
+    "id": "black-mist-filter"
+  },
+  {
+    "en": "Zebra Stripes",
+    "zh": "斑马纹曝光提示",
+    "domains": [
+      "audio-5"
+    ],
+    "technologies": [],
+    "types": [
+      "tool"
+    ],
+    "id": "zebra-stripes"
+  },
+  {
+    "en": "Waveform Monitor",
+    "zh": "波形监视器",
+    "domains": [
+      "audio-5"
+    ],
+    "technologies": [],
+    "types": [
+      "tool"
+    ],
+    "id": "waveform-monitor"
+  },
+  {
+    "en": "False Color Monitor",
+    "zh": "伪色曝光监视器",
+    "domains": [
+      "audio-5"
+    ],
+    "technologies": [],
+    "types": [
+      "tool"
+    ],
+    "id": "false-color-monitor"
+  },
+  {
+    "en": "Exposure Histogram",
+    "zh": "曝光直方图",
+    "domains": [
+      "audio-5"
+    ],
+    "technologies": [],
+    "types": [
+      "tool"
+    ],
+    "id": "exposure-histogram"
+  },
+  {
+    "en": "Effective Focal Length",
+    "zh": "有效焦距",
+    "domains": [
+      "audio-6"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "effective-focal-length"
+  },
+  {
+    "en": "Back Focal Length",
+    "zh": "后焦距",
+    "domains": [
+      "audio-6"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "back-focal-length"
+  },
+  {
+    "en": "Front Focal Length",
+    "zh": "前焦距",
+    "domains": [
+      "audio-6"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "front-focal-length"
+  },
+  {
+    "en": "Flange Focal Distance",
+    "zh": "法兰焦距",
+    "domains": [
+      "audio-6"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "flange-focal-distance"
+  },
+  {
+    "en": "Focal Plane",
+    "zh": "焦平面",
+    "domains": [
+      "audio-6"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "focal-plane"
+  },
+  {
+    "en": "Infinity Focus",
+    "zh": "无穷远对焦",
+    "domains": [
+      "audio-6"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "infinity-focus"
+  },
+  {
+    "en": "Back Focus",
+    "zh": "后焦偏移",
+    "domains": [
+      "audio-6"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "back-focus"
+  },
+  {
+    "en": "Front Focus",
+    "zh": "前焦偏移",
+    "domains": [
+      "audio-6"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "front-focus"
+  },
+  {
+    "en": "Focus Shift",
+    "zh": "焦点漂移",
+    "domains": [
+      "audio-6"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "focus-shift"
+  },
+  {
+    "en": "Zoom Ratio",
+    "zh": "变焦倍率",
+    "domains": [
+      "audio-6"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "zoom-ratio"
+  },
+  {
+    "en": "Reproduction Ratio",
+    "zh": "近摄放大倍率",
+    "domains": [
+      "audio-6"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "reproduction-ratio"
+  },
+  {
+    "en": "Lens Compression",
+    "zh": "长焦压缩感",
+    "domains": [
+      "audio-6"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "lens-compression"
+  },
+  {
+    "en": "Perspective Distortion",
+    "zh": "透视畸变",
+    "domains": [
+      "audio-6"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "perspective-distortion"
+  },
+  {
+    "en": "Wide End",
+    "zh": "广角端",
+    "domains": [
+      "audio-6"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "wide-end"
+  },
+  {
+    "en": "Long End",
+    "zh": "长焦端",
+    "domains": [
+      "audio-6"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "long-end"
+  },
+  {
+    "en": "Zoom Creep",
+    "zh": "变焦镜筒下滑",
+    "domains": [
+      "audio-6"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "zoom-creep"
+  },
+  {
+    "en": "Internal Focusing",
+    "zh": "内对焦",
+    "domains": [
+      "audio-6"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "internal-focusing"
+  },
+  {
+    "en": "Rear Focusing",
+    "zh": "后组对焦",
+    "domains": [
+      "audio-6"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "rear-focusing"
+  },
+  {
+    "en": "Focus Throw",
+    "zh": "对焦行程",
+    "domains": [
+      "audio-6"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "focus-throw"
+  },
+  {
+    "en": "Focus-by-Wire",
+    "zh": "电子对焦环",
+    "domains": [
+      "audio-6"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "focus-by-wire"
+  },
+  {
+    "en": "Constant Aperture",
+    "zh": "恒定光圈",
+    "domains": [
+      "audio-6"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "constant-aperture"
+  },
+  {
+    "en": "Variable Aperture",
+    "zh": "可变最大光圈",
+    "domains": [
+      "audio-6"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "variable-aperture"
+  },
+  {
+    "en": "Fast Lens",
+    "zh": "大光圈镜头",
+    "domains": [
+      "audio-6"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "fast-lens"
+  },
+  {
+    "en": "Ultra-Wide-Angle Lens",
+    "zh": "超广角镜头",
+    "domains": [
+      "audio-6"
+    ],
+    "technologies": [],
+    "types": [
+      "tool"
+    ],
+    "id": "ultra-wide-angle-lens"
+  },
+  {
+    "en": "Super Telephoto Lens",
+    "zh": "超长焦镜头",
+    "domains": [
+      "audio-6"
+    ],
+    "technologies": [],
+    "types": [
+      "tool"
+    ],
+    "id": "super-telephoto-lens"
+  },
+  {
+    "en": "Macro Lens",
+    "zh": "微距镜头",
+    "domains": [
+      "audio-6"
+    ],
+    "technologies": [],
+    "types": [
+      "tool"
+    ],
+    "id": "macro-lens"
+  },
+  {
+    "en": "Portrait Lens",
+    "zh": "人像镜头",
+    "domains": [
+      "audio-6"
+    ],
+    "technologies": [],
+    "types": [
+      "tool"
+    ],
+    "id": "portrait-lens"
+  },
+  {
+    "en": "Tilt-Shift Lens",
+    "zh": "移轴镜头",
+    "domains": [
+      "audio-6"
+    ],
+    "technologies": [],
+    "types": [
+      "tool"
+    ],
+    "id": "tilt-shift-lens"
+  },
+  {
+    "en": "Mirror Lens",
+    "zh": "折返镜头",
+    "domains": [
+      "audio-6"
+    ],
+    "technologies": [],
+    "types": [
+      "tool"
+    ],
+    "id": "mirror-lens"
+  },
+  {
+    "en": "Pancake Lens",
+    "zh": "饼干镜头",
+    "domains": [
+      "audio-6"
+    ],
+    "technologies": [],
+    "types": [
+      "tool"
+    ],
+    "id": "pancake-lens"
+  },
+  {
+    "en": "Probe Lens",
+    "zh": "探针镜头",
+    "domains": [
+      "audio-6"
+    ],
+    "technologies": [],
+    "types": [
+      "tool"
+    ],
+    "id": "probe-lens"
+  },
+  {
+    "en": "Cinema Lens",
+    "zh": "电影镜头",
+    "domains": [
+      "audio-6"
+    ],
+    "technologies": [],
+    "types": [
+      "tool"
+    ],
+    "id": "cinema-lens"
+  },
+  {
+    "en": "Varifocal Lens",
+    "zh": "变焦失焦镜头",
+    "domains": [
+      "audio-6"
+    ],
+    "technologies": [],
+    "types": [
+      "tool"
+    ],
+    "id": "varifocal-lens"
+  },
+  {
+    "en": "Superzoom Lens",
+    "zh": "大变焦比镜头",
+    "domains": [
+      "audio-6"
+    ],
+    "technologies": [],
+    "types": [
+      "tool"
+    ],
+    "id": "superzoom-lens"
+  },
+  {
+    "en": "Soft Focus Lens",
+    "zh": "柔焦镜头",
+    "domains": [
+      "audio-6"
+    ],
+    "technologies": [],
+    "types": [
+      "tool"
+    ],
+    "id": "soft-focus-lens"
+  },
+  {
+    "en": "Rectilinear Lens",
+    "zh": "直线投影镜头",
+    "domains": [
+      "audio-6"
+    ],
+    "technologies": [],
+    "types": [
+      "tool"
+    ],
+    "id": "rectilinear-lens"
+  },
+  {
+    "en": "Zoom Ring",
+    "zh": "变焦环",
+    "domains": [
+      "audio-6"
+    ],
+    "technologies": [],
+    "types": [
+      "tool"
+    ],
+    "id": "zoom-ring"
+  },
+  {
+    "en": "Focus Ring",
+    "zh": "对焦环",
+    "domains": [
+      "audio-6"
+    ],
+    "technologies": [],
+    "types": [
+      "tool"
+    ],
+    "id": "focus-ring"
+  },
+  {
+    "en": "Aperture Ring",
+    "zh": "光圈环",
+    "domains": [
+      "audio-6"
+    ],
+    "technologies": [],
+    "types": [
+      "tool"
+    ],
+    "id": "aperture-ring"
+  },
+  {
+    "en": "Lens Collar",
+    "zh": "镜头脚架环",
+    "domains": [
+      "audio-6"
+    ],
+    "technologies": [],
+    "types": [
+      "tool"
+    ],
+    "id": "lens-collar"
+  },
+  {
+    "en": "Entrance Pupil",
+    "zh": "入瞳",
+    "domains": [
+      "audio-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "entrance-pupil"
+  },
+  {
+    "en": "Exit Pupil",
+    "zh": "出瞳",
+    "domains": [
+      "audio-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "exit-pupil"
+  },
+  {
+    "en": "Aperture Stop",
+    "zh": "孔径光阑",
+    "domains": [
+      "audio-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "aperture-stop"
+  },
+  {
+    "en": "Field Stop",
+    "zh": "视场光阑",
+    "domains": [
+      "audio-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "field-stop"
+  },
+  {
+    "en": "Image Circle",
+    "zh": "成像圈",
+    "domains": [
+      "audio-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "image-circle"
+  },
+  {
+    "en": "Principal Plane",
+    "zh": "主平面",
+    "domains": [
+      "audio-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "principal-plane"
+  },
+  {
+    "en": "Optical Axis",
+    "zh": "光轴",
+    "domains": [
+      "audio-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "optical-axis"
+  },
+  {
+    "en": "Chief Ray",
+    "zh": "主光线",
+    "domains": [
+      "audio-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "chief-ray"
+  },
+  {
+    "en": "Marginal Ray",
+    "zh": "边缘光线",
+    "domains": [
+      "audio-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "marginal-ray"
+  },
+  {
+    "en": "Paraxial Approximation",
+    "zh": "近轴近似",
+    "domains": [
+      "audio-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "paraxial-approximation"
+  },
+  {
+    "en": "Numerical Aperture",
+    "zh": "数值孔径",
+    "domains": [
+      "audio-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "numerical-aperture"
+  },
+  {
+    "en": "Airy Disk",
+    "zh": "艾里斑",
+    "domains": [
+      "audio-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "airy-disk"
+  },
+  {
+    "en": "Diffraction Limit",
+    "zh": "衍射极限",
+    "domains": [
+      "audio-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "diffraction-limit"
+  },
+  {
+    "en": "Rayleigh Criterion",
+    "zh": "瑞利判据",
+    "domains": [
+      "audio-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "rayleigh-criterion"
+  },
+  {
+    "en": "Modulation Transfer Function",
+    "zh": "调制传递函数",
+    "domains": [
+      "audio-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "modulation-transfer-function"
+  },
+  {
+    "en": "Point Spread Function",
+    "zh": "点扩散函数",
+    "domains": [
+      "audio-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "point-spread-function"
+  },
+  {
+    "en": "Optical Transfer Function",
+    "zh": "光学传递函数",
+    "domains": [
+      "audio-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "optical-transfer-function"
+  },
+  {
+    "en": "Sagittal Plane",
+    "zh": "弧矢面",
+    "domains": [
+      "audio-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sagittal-plane"
+  },
+  {
+    "en": "Tangential Plane",
+    "zh": "子午面",
+    "domains": [
+      "audio-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tangential-plane"
+  },
+  {
+    "en": "Longitudinal Chromatic Aberration",
+    "zh": "纵向色差",
+    "domains": [
+      "audio-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "longitudinal-chromatic-aberration"
+  },
+  {
+    "en": "Lateral Chromatic Aberration",
+    "zh": "横向色差",
+    "domains": [
+      "audio-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "lateral-chromatic-aberration"
+  },
+  {
+    "en": "Purple Fringing",
+    "zh": "紫边",
+    "domains": [
+      "audio-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "purple-fringing"
+  }
+]

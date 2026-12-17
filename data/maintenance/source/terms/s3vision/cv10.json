@@ -1,0 +1,17 @@
+[
+{"id": "monocular-visual-odometry", "en": "Monocular Visual Odometry", "zh": "单目视觉里程计", "domains": ["26视觉里程计"], "types": ["algorithm"], "technologies": ["computer-vision"]},
+{"id": "stereo-visual-odometry", "en": "Stereo Visual Odometry", "zh": "双目视觉里程计", "domains": ["26视觉里程计"], "types": ["algorithm"], "technologies": ["computer-vision"]},
+{"id": "rgb-d-odometry", "en": "RGB-D Odometry", "zh": "RGB-D里程计", "domains": ["26视觉里程计"], "types": ["algorithm"], "technologies": ["computer-vision"]},
+{"id": "direct-visual-odometry", "en": "Direct Visual Odometry", "zh": "直接法视觉里程计", "domains": ["26视觉里程计"], "types": ["algorithm"], "technologies": ["computer-vision"]},
+{"id": "feature-based-odometry", "en": "Feature-Based Odometry", "zh": "基于特征的视觉里程计", "domains": ["26视觉里程计"], "types": ["algorithm"], "technologies": ["computer-vision"]},
+{"id": "semi-direct-odometry", "en": "Semi-Direct Odometry", "zh": "半直接视觉里程计", "domains": ["26视觉里程计"], "types": ["algorithm"], "technologies": ["computer-vision"]},
+{"id": "visual-odometry-drift", "en": "Visual Odometry Drift", "zh": "视觉里程计漂移", "domains": ["26视觉里程计"], "types": ["algorithm"], "technologies": ["computer-vision"]},
+{"id": "pose-estimation", "en": "Pose Estimation", "zh": "位姿估计", "domains": ["26视觉里程计"], "types": ["algorithm"], "technologies": ["computer-vision"]},
+{"id": "relative-pose", "en": "Relative Pose", "zh": "相对位姿", "domains": ["26视觉里程计"], "types": ["algorithm"], "technologies": ["computer-vision"]},
+{"id": "absolute-pose", "en": "Absolute Pose", "zh": "绝对位姿", "domains": ["26视觉里程计"], "types": ["algorithm"], "technologies": ["computer-vision"]},
+{"id": "pose-recovery", "en": "Pose Recovery", "zh": "位姿恢复", "domains": ["26视觉里程计"], "types": ["algorithm"], "technologies": ["computer-vision"]},
+{"id": "motion-recovery", "en": "Motion Recovery", "zh": "运动恢复", "domains": ["26视觉里程计"], "types": ["algorithm"], "technologies": ["computer-vision"]},
+{"id": "rotation-estimation", "en": "Rotation Estimation", "zh": "旋转估计", "domains": ["26视觉里程计"], "types": ["algorithm"], "technologies": ["computer-vision"]},
+{"id": "translation-estimation", "en": "Translation Estimation", "zh": "平移估计", "domains": ["26视觉里程计"], "types": ["algorithm"], "technologies": ["computer-vision"]},
+{"id": "scale-estimation", "en": "Scale Estimation", "zh": "尺度估计", "domains": ["26视觉里程计"], "types": ["algorithm"], "technologies": ["computer-vision"]}
+]

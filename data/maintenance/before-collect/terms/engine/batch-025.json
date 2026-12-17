@@ -1,0 +1,1122 @@
+[
+  {
+    "en": "AR Occlusion",
+    "zh": "AR遮挡",
+    "domains": [
+      "engine-ar"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "ar-occlusion"
+  },
+  {
+    "en": "AR Illumination",
+    "zh": "AR光照",
+    "domains": [
+      "engine-ar"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "ar-illumination"
+  },
+  {
+    "en": "AR Depth API",
+    "zh": "AR深度接口",
+    "domains": [
+      "engine-ar"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "ar-depth-api"
+  },
+  {
+    "en": "AR Camera Pose",
+    "zh": "AR摄像机位姿",
+    "domains": [
+      "engine-ar"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "ar-camera-pose"
+  },
+  {
+    "en": "AR Camera Calibration",
+    "zh": "AR摄像机校准",
+    "domains": [
+      "engine-ar"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "ar-camera-calibration"
+  },
+  {
+    "en": "AR Plane Anchor",
+    "zh": "AR平面锚点",
+    "domains": [
+      "engine-ar"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "ar-plane-anchor"
+  },
+  {
+    "en": "AR World Map",
+    "zh": "AR世界地图",
+    "domains": [
+      "engine-ar"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "ar-world-map"
+  },
+  {
+    "en": "AR Session",
+    "zh": "AR会话",
+    "domains": [
+      "engine-ar"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "ar-session"
+  },
+  {
+    "en": "AR Tracking State",
+    "zh": "AR追踪状态",
+    "domains": [
+      "engine-ar"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "ar-tracking-state"
+  },
+  {
+    "en": "AR Tracking Quality",
+    "zh": "AR追踪质量",
+    "domains": [
+      "engine-ar"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "ar-tracking-quality"
+  },
+  {
+    "en": "AR Tracking Failure",
+    "zh": "AR追踪失败",
+    "domains": [
+      "engine-ar"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "ar-tracking-failure"
+  },
+  {
+    "en": "AR Relocalization",
+    "zh": "AR重定位",
+    "domains": [
+      "engine-ar"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "ar-relocalization"
+  },
+  {
+    "en": "AR Light Estimation",
+    "zh": "AR光照估计",
+    "domains": [
+      "engine-ar"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "ar-light-estimation"
+  },
+  {
+    "en": "AR Environment Probe",
+    "zh": "AR环境探针",
+    "domains": [
+      "engine-ar"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "ar-environment-probe"
+  },
+  {
+    "en": "AR Scene Reconstruction",
+    "zh": "AR场景重建",
+    "domains": [
+      "engine-ar"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "ar-scene-reconstruction"
+  },
+  {
+    "en": "AR Mesh",
+    "zh": "AR网格",
+    "domains": [
+      "engine-ar"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "ar-mesh"
+  },
+  {
+    "en": "AR Point Cloud",
+    "zh": "AR点云",
+    "domains": [
+      "engine-ar"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "ar-point-cloud"
+  },
+  {
+    "en": "AR Depth Occlusion",
+    "zh": "AR深度遮挡",
+    "domains": [
+      "engine-ar"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "ar-depth-occlusion"
+  },
+  {
+    "en": "AR Human Occlusion",
+    "zh": "AR人体遮挡",
+    "domains": [
+      "engine-ar"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "ar-human-occlusion"
+  },
+  {
+    "en": "AR Body Tracking",
+    "zh": "AR身体追踪",
+    "domains": [
+      "engine-ar"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "ar-body-tracking"
+  },
+  {
+    "en": "AR Hand Tracking",
+    "zh": "AR手部追踪",
+    "domains": [
+      "engine-ar"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "ar-hand-tracking"
+  },
+  {
+    "en": "AR Eye Tracking",
+    "zh": "AR眼动追踪",
+    "domains": [
+      "engine-ar"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "ar-eye-tracking"
+  },
+  {
+    "en": "AR Persistent Content",
+    "zh": "AR持久内容",
+    "domains": [
+      "engine-ar"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "ar-persistent-content"
+  },
+  {
+    "en": "Spatial Selection",
+    "zh": "空间选择",
+    "domains": [
+      "engine-34"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "spatial-selection"
+  },
+  {
+    "en": "Spatial Targeting",
+    "zh": "空间目标定位",
+    "domains": [
+      "engine-34"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "spatial-targeting"
+  },
+  {
+    "en": "Spatial Pointing",
+    "zh": "空间指向",
+    "domains": [
+      "engine-34"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "spatial-pointing"
+  },
+  {
+    "en": "Hit Testing",
+    "zh": "命中测试",
+    "domains": [
+      "engine-34"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "hit-testing"
+  },
+  {
+    "en": "Occlusion Testing",
+    "zh": "遮挡测试",
+    "domains": [
+      "engine-34"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "occlusion-testing"
+  },
+  {
+    "en": "Surface Snapping",
+    "zh": "表面吸附",
+    "domains": [
+      "engine-34"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "surface-snapping"
+  },
+  {
+    "en": "Object Placement",
+    "zh": "对象放置",
+    "domains": [
+      "engine-34"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "object-placement"
+  },
+  {
+    "en": "Object Scaling",
+    "zh": "对象缩放",
+    "domains": [
+      "engine-34"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "object-scaling"
+  },
+  {
+    "en": "Object Rotation",
+    "zh": "对象旋转",
+    "domains": [
+      "engine-34"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "object-rotation"
+  },
+  {
+    "en": "Object Translation",
+    "zh": "对象平移",
+    "domains": [
+      "engine-34"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "object-translation"
+  },
+  {
+    "en": "Spatial Resize",
+    "zh": "空间调整大小",
+    "domains": [
+      "engine-34"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "spatial-resize"
+  },
+  {
+    "en": "Spatial Reposition",
+    "zh": "空间重新定位",
+    "domains": [
+      "engine-34"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "spatial-reposition"
+  },
+  {
+    "en": "Spatial Annotation",
+    "zh": "空间标注",
+    "domains": [
+      "engine-34"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "spatial-annotation"
+  },
+  {
+    "en": "Spatial Bookmark",
+    "zh": "空间书签",
+    "domains": [
+      "engine-34"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "spatial-bookmark"
+  },
+  {
+    "en": "Spatial Wayfinding",
+    "zh": "空间寻路",
+    "domains": [
+      "engine-34"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "spatial-wayfinding"
+  },
+  {
+    "en": "Near-Hand Interaction",
+    "zh": "近手交互",
+    "domains": [
+      "engine-34"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "near-hand-interaction"
+  },
+  {
+    "en": "Room-Aware Interaction",
+    "zh": "房间感知交互",
+    "domains": [
+      "engine-34"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "room-aware-interaction"
+  },
+  {
+    "en": "Context-Aware Interaction",
+    "zh": "上下文感知交互",
+    "domains": [
+      "engine-34"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "context-aware-interaction"
+  },
+  {
+    "en": "Adaptive Interaction",
+    "zh": "自适应交互",
+    "domains": [
+      "engine-34"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "adaptive-interaction"
+  },
+  {
+    "en": "Proxemic Interaction",
+    "zh": "近距交互",
+    "domains": [
+      "engine-34"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "proxemic-interaction"
+  },
+  {
+    "en": "Social Spatial Interaction",
+    "zh": "社交空间交互",
+    "domains": [
+      "engine-34"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "social-spatial-interaction"
+  },
+  {
+    "en": "Collaborative Interaction",
+    "zh": "协作交互",
+    "domains": [
+      "engine-34"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "collaborative-interaction"
+  },
+  {
+    "en": "Co-Located Interaction",
+    "zh": "同地交互",
+    "domains": [
+      "engine-34"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "co-located-interaction"
+  },
+  {
+    "en": "Remote Spatial Interaction",
+    "zh": "远程空间交互",
+    "domains": [
+      "engine-34"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "remote-spatial-interaction"
+  },
+  {
+    "en": "Asymmetric Interaction",
+    "zh": "非对称交互",
+    "domains": [
+      "engine-34"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "asymmetric-interaction"
+  },
+  {
+    "en": "Cross-Device Interaction",
+    "zh": "跨设备交互",
+    "domains": [
+      "engine-34"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cross-device-interaction"
+  },
+  {
+    "en": "Cross-Reality Interaction",
+    "zh": "跨现实交互",
+    "domains": [
+      "engine-34"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cross-reality-interaction"
+  },
+  {
+    "en": "Presence Reinstatement",
+    "zh": "临场感恢复",
+    "domains": [
+      "engine-24"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "presence-reinstatement"
+  },
+  {
+    "en": "Spatial Presence Scale",
+    "zh": "空间临场感量表",
+    "domains": [
+      "engine-24"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "spatial-presence-scale"
+  },
+  {
+    "en": "Social Presence Scale",
+    "zh": "社交临场感量表",
+    "domains": [
+      "engine-24"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "social-presence-scale"
+  },
+  {
+    "en": "Immersion Level",
+    "zh": "沉浸等级",
+    "domains": [
+      "engine-24"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "immersion-level"
+  },
+  {
+    "en": "Perceptual Plausibility",
+    "zh": "感知可信度",
+    "domains": [
+      "engine-24"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "perceptual-plausibility"
+  },
+  {
+    "en": "Virtual Body Illusion",
+    "zh": "虚拟身体错觉",
+    "domains": [
+      "engine-24"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "virtual-body-illusion"
+  },
+  {
+    "en": "Out-of-Body Illusion",
+    "zh": "离身错觉",
+    "domains": [
+      "engine-24"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "out-of-body-illusion"
+  },
+  {
+    "en": "Body Transfer Illusion",
+    "zh": "身体转移错觉",
+    "domains": [
+      "engine-24"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "body-transfer-illusion"
+  },
+  {
+    "en": "First-Person Embodiment",
+    "zh": "第一人称身体化",
+    "domains": [
+      "engine-24"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "first-person-embodiment"
+  },
+  {
+    "en": "Third-Person Embodiment",
+    "zh": "第三人称身体化",
+    "domains": [
+      "engine-24"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "third-person-embodiment"
+  },
+  {
+    "en": "Presence Trigger",
+    "zh": "临场感触发",
+    "domains": [
+      "engine-24"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "presence-trigger"
+  },
+  {
+    "en": "Postural Sway",
+    "zh": "姿势摇摆",
+    "domains": [
+      "engine-37"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "postural-sway"
+  },
+  {
+    "en": "Postural Sway Area",
+    "zh": "姿势摇摆面积",
+    "domains": [
+      "engine-37"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "postural-sway-area"
+  },
+  {
+    "en": "Center of Pressure",
+    "zh": "压力中心",
+    "domains": [
+      "engine-37"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "center-of-pressure"
+  },
+  {
+    "en": "Gait Variability",
+    "zh": "步态变异性",
+    "domains": [
+      "engine-37"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gait-variability"
+  },
+  {
+    "en": "Gait Stability",
+    "zh": "步态稳定性",
+    "domains": [
+      "engine-37"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gait-stability"
+  },
+  {
+    "en": "Locomotor Stability",
+    "zh": "移动稳定性",
+    "domains": [
+      "engine-37"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "locomotor-stability"
+  },
+  {
+    "en": "Visual Motion Gain",
+    "zh": "视觉运动增益",
+    "domains": [
+      "engine-37"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "visual-motion-gain"
+  },
+  {
+    "en": "Vection Onset",
+    "zh": "视运动感起始",
+    "domains": [
+      "engine-37"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "vection-onset"
+  },
+  {
+    "en": "Vection Strength",
+    "zh": "视运动感强度",
+    "domains": [
+      "engine-37"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "vection-strength"
+  },
+  {
+    "en": "Optokinetic Stimulation",
+    "zh": "视动刺激",
+    "domains": [
+      "engine-37"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "optokinetic-stimulation"
+  },
+  {
+    "en": "Vestibulo-Ocular Reflex",
+    "zh": "前庭眼反射",
+    "domains": [
+      "engine-37"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "vestibulo-ocular-reflex"
+  },
+  {
+    "en": "VOR Gain",
+    "zh": "前庭眼反射增益",
+    "domains": [
+      "engine-37"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "vor-gain"
+  },
+  {
+    "en": "VOR Mismatch",
+    "zh": "前庭眼反射失配",
+    "domains": [
+      "engine-37"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "vor-mismatch"
+  },
+  {
+    "en": "Sensory Reweighting",
+    "zh": "感觉重加权",
+    "domains": [
+      "engine-37"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "sensory-reweighting"
+  },
+  {
+    "en": "Motion Cue Conflict",
+    "zh": "运动线索冲突",
+    "domains": [
+      "engine-37"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "motion-cue-conflict"
+  },
+  {
+    "en": "Visual Vestibular Ratio",
+    "zh": "视觉前庭比",
+    "domains": [
+      "engine-37"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "visual-vestibular-ratio"
+  },
+  {
+    "en": "Rotation Profile",
+    "zh": "旋转曲线",
+    "domains": [
+      "engine-37"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "rotation-profile"
+  },
+  {
+    "en": "Comfort Threshold",
+    "zh": "舒适阈值",
+    "domains": [
+      "engine-37"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "comfort-threshold"
+  },
+  {
+    "en": "Spatial Reference Frame",
+    "zh": "空间参考系",
+    "domains": [
+      "engine-22"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "spatial-reference-frame"
+  }
+]

@@ -1,0 +1,962 @@
+[
+  {
+    "en": "Pick Pack Ship",
+    "zh": "拣选包装发运",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "pick-pack-ship"
+  },
+  {
+    "en": "Pick List",
+    "zh": "拣货单",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "pick-list"
+  },
+  {
+    "en": "Packing List",
+    "zh": "装箱单",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "packing-list"
+  },
+  {
+    "en": "Shipping Notice",
+    "zh": "发运通知",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "shipping-notice"
+  },
+  {
+    "en": "Advance Shipping Notice",
+    "zh": "预先发运通知",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "advance-shipping-notice"
+  },
+  {
+    "en": "Goods Receipt",
+    "zh": "收货",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "goods-receipt"
+  },
+  {
+    "en": "Slotting",
+    "zh": "库位分配",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "slotting"
+  },
+  {
+    "en": "Warehouse Layout",
+    "zh": "仓库布局",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "warehouse-layout"
+  },
+  {
+    "en": "Warehouse Capacity",
+    "zh": "仓库容量",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "warehouse-capacity"
+  },
+  {
+    "en": "Storage Density",
+    "zh": "存储密度",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "storage-density"
+  },
+  {
+    "en": "Route Planning",
+    "zh": "路线规划",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "route-planning"
+  },
+  {
+    "en": "Transportation Lead Time",
+    "zh": "运输前置期",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "transportation-lead-time"
+  },
+  {
+    "en": "Transit Inventory",
+    "zh": "运输库存",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "transit-inventory"
+  },
+  {
+    "en": "In Transit",
+    "zh": "在途",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "in-transit"
+  },
+  {
+    "en": "Freight Consolidation",
+    "zh": "货运集拼",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "freight-consolidation"
+  },
+  {
+    "en": "Load Planning",
+    "zh": "装载计划",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "load-planning"
+  },
+  {
+    "en": "Containerization",
+    "zh": "集装箱化",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "containerization"
+  },
+  {
+    "en": "Packaging",
+    "zh": "包装",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "packaging"
+  },
+  {
+    "en": "Returnable Packaging",
+    "zh": "可回收包装",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "returnable-packaging"
+  },
+  {
+    "en": "Return Inventory",
+    "zh": "退货库存",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "return-inventory"
+  },
+  {
+    "en": "Refurbishment",
+    "zh": "翻新",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "refurbishment"
+  },
+  {
+    "en": "Remanufacturing",
+    "zh": "再制造",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "remanufacturing"
+  },
+  {
+    "en": "Repair Inventory",
+    "zh": "维修库存",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "repair-inventory"
+  },
+  {
+    "en": "Warranty Inventory",
+    "zh": "保修库存",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "warranty-inventory"
+  },
+  {
+    "en": "Spare Parts",
+    "zh": "备件",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "spare-parts"
+  },
+  {
+    "en": "Service Parts",
+    "zh": "服务备件",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "service-parts"
+  },
+  {
+    "en": "Critical Spare",
+    "zh": "关键备件",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "critical-spare"
+  },
+  {
+    "en": "Parts Obsolescence",
+    "zh": "备件淘汰",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "parts-obsolescence"
+  },
+  {
+    "en": "XYZ Analysis",
+    "zh": "XYZ分析",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "xyz-analysis"
+  },
+  {
+    "en": "FSN Analysis",
+    "zh": "FSN分析",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "fsn-analysis"
+  },
+  {
+    "en": "VED Analysis",
+    "zh": "VED分析",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ved-analysis"
+  },
+  {
+    "en": "HML Analysis",
+    "zh": "HML分析",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "hml-analysis"
+  },
+  {
+    "en": "SDE Analysis",
+    "zh": "SDE分析",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sde-analysis"
+  },
+  {
+    "en": "Inventory Classification",
+    "zh": "库存分类",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "inventory-classification"
+  },
+  {
+    "en": "Demand Classification",
+    "zh": "需求分类",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "demand-classification"
+  },
+  {
+    "en": "Mean Absolute Percentage Error",
+    "zh": "平均绝对百分比误差",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "mean-absolute-percentage-error"
+  },
+  {
+    "en": "Forecast Bias",
+    "zh": "预测偏差",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "forecast-bias"
+  },
+  {
+    "en": "Tracking Signal",
+    "zh": "跟踪信号",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tracking-signal"
+  },
+  {
+    "en": "Forecast Accuracy",
+    "zh": "预测准确率",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "forecast-accuracy"
+  },
+  {
+    "en": "Statistical Forecast",
+    "zh": "统计预测",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "statistical-forecast"
+  },
+  {
+    "en": "Judgmental Forecast",
+    "zh": "判断预测",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "judgmental-forecast"
+  },
+  {
+    "en": "Croston Method",
+    "zh": "克罗斯顿方法",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "croston-method"
+  },
+  {
+    "en": "Intermittent Demand",
+    "zh": "间歇需求",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "intermittent-demand"
+  },
+  {
+    "en": "Lumpy Demand",
+    "zh": "块状需求",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "lumpy-demand"
+  },
+  {
+    "en": "Slow Moving Demand",
+    "zh": "慢动需求",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "slow-moving-demand"
+  },
+  {
+    "en": "Obsolescence Forecast",
+    "zh": "过时预测",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "obsolescence-forecast"
+  },
+  {
+    "en": "Inventory Optimization",
+    "zh": "库存优化",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "inventory-optimization"
+  },
+  {
+    "en": "Multi Objective Inventory",
+    "zh": "多目标库存",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "multi-objective-inventory"
+  },
+  {
+    "en": "Robust Inventory",
+    "zh": "稳健库存",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "robust-inventory"
+  },
+  {
+    "en": "Stochastic Inventory",
+    "zh": "随机库存",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "stochastic-inventory"
+  },
+  {
+    "en": "Deterministic Inventory",
+    "zh": "确定性库存",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "deterministic-inventory"
+  },
+  {
+    "en": "Periodic Demand",
+    "zh": "周期需求",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "periodic-demand"
+  },
+  {
+    "en": "Continuous Demand",
+    "zh": "连续需求",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "continuous-demand"
+  },
+  {
+    "en": "Newsvendor Model",
+    "zh": "报童模型",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "newsvendor-model"
+  },
+  {
+    "en": "Newsvendor Problem",
+    "zh": "报童问题",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "newsvendor-problem"
+  },
+  {
+    "en": "Single Period Inventory",
+    "zh": "单周期库存",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "single-period-inventory"
+  },
+  {
+    "en": "Multi Period Inventory",
+    "zh": "多周期库存",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "multi-period-inventory"
+  },
+  {
+    "en": "Perishable Inventory",
+    "zh": "易腐库存",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "perishable-inventory"
+  },
+  {
+    "en": "Nonperishable Inventory",
+    "zh": "非易腐库存",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "nonperishable-inventory"
+  },
+  {
+    "en": "Service Level Constraint",
+    "zh": "服务水平约束",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "service-level-constraint"
+  },
+  {
+    "en": "Order Constraint",
+    "zh": "订货约束",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "order-constraint"
+  },
+  {
+    "en": "Supplier Constraint",
+    "zh": "供应商约束",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "supplier-constraint"
+  },
+  {
+    "en": "Inventory Policy",
+    "zh": "库存策略",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "inventory-policy"
+  },
+  {
+    "en": "Inventory Control",
+    "zh": "库存控制",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "inventory-control"
+  },
+  {
+    "en": "Inventory Planning",
+    "zh": "库存计划",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "inventory-planning"
+  },
+  {
+    "en": "Inventory Visibility",
+    "zh": "库存可视性",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "inventory-visibility"
+  },
+  {
+    "en": "Inventory Transparency",
+    "zh": "库存透明度",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "inventory-transparency"
+  },
+  {
+    "en": "Inventory Analytics",
+    "zh": "库存分析",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "inventory-analytics"
+  },
+  {
+    "en": "Inventory Dashboard",
+    "zh": "库存仪表板",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "inventory-dashboard"
+  },
+  {
+    "en": "Inventory Simulation",
+    "zh": "库存模拟",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "inventory-simulation"
+  },
+  {
+    "en": "Digital Inventory",
+    "zh": "数字库存",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "digital-inventory"
+  },
+  {
+    "en": "Smart Inventory",
+    "zh": "智能库存",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "smart-inventory"
+  },
+  {
+    "en": "IoT Inventory",
+    "zh": "物联网库存",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "iot-inventory"
+  },
+  {
+    "en": "RFID Inventory",
+    "zh": "RFID库存",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "rfid-inventory"
+  },
+  {
+    "en": "Barcode Inventory",
+    "zh": "条码库存",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "barcode-inventory"
+  },
+  {
+    "en": "Inventory Management System",
+    "zh": "库存管理系统",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "inventory-management-system"
+  },
+  {
+    "en": "Enterprise Resource Planning",
+    "zh": "企业资源计划",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "enterprise-resource-planning"
+  },
+  {
+    "en": "Distribution Requirements Planning",
+    "zh": "配送需求计划",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "distribution-requirements-planning"
+  },
+  {
+    "en": "Integrated Business Planning",
+    "zh": "综合业务计划",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "integrated-business-planning"
+  },
+  {
+    "en": "Replenishment Planning",
+    "zh": "补货计划",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "replenishment-planning"
+  }
+]

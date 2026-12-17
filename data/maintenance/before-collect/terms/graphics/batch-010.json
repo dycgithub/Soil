@@ -1,0 +1,1364 @@
+[
+  {
+    "en": "Triangulated Irregular Network",
+    "zh": "不规则三角网",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "TIN"
+    ],
+    "id": "triangulated-irregular-network"
+  },
+  {
+    "en": "Simple Polygon",
+    "zh": "简单多边形",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "simple-polygon"
+  },
+  {
+    "en": "Convex Polygon",
+    "zh": "凸多边形",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "convex-polygon"
+  },
+  {
+    "en": "Monotone Polygon",
+    "zh": "单调多边形",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "monotone-polygon"
+  },
+  {
+    "en": "Star-Shaped Polygon",
+    "zh": "星形多边形",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "star-shaped-polygon"
+  },
+  {
+    "en": "Polygon with Holes",
+    "zh": "带孔多边形",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "polygon-with-holes"
+  },
+  {
+    "en": "Minimum Enclosing Circle",
+    "zh": "最小包围圆",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "minimum-enclosing-circle"
+  },
+  {
+    "en": "Separating Axis",
+    "zh": "分离轴",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "separating-axis"
+  },
+  {
+    "en": "Support Function",
+    "zh": "支撑函数",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "support-function"
+  },
+  {
+    "en": "Winding Number",
+    "zh": "绕数",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "winding-number"
+  },
+  {
+    "en": "Signed Area",
+    "zh": "有向面积",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "signed-area"
+  },
+  {
+    "en": "Orientation Predicate",
+    "zh": "定向谓词",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "orientation-predicate"
+  },
+  {
+    "en": "In-Circle Test",
+    "zh": "空圆测试",
+    "domains": [
+      "graphics-6",
+      "graphics-25",
+      "cs-27",
+      "cs-16"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "in-circle-test"
+  },
+  {
+    "en": "Point Location",
+    "zh": "点定位",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "point-location"
+  },
+  {
+    "en": "Point-in-Polygon Test",
+    "zh": "点在多边形内判定",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "point-in-polygon-test"
+  },
+  {
+    "en": "Segment Intersection",
+    "zh": "线段求交",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "segment-intersection"
+  },
+  {
+    "en": "Bézier Surface",
+    "zh": "贝塞尔曲面",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "bezier-surface"
+  },
+  {
+    "en": "B-Spline Surface",
+    "zh": "B样条曲面",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "b-spline-surface"
+  },
+  {
+    "en": "Non-Uniform Rational B-Spline",
+    "zh": "非均匀有理B样条",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "mathematical-model"
+    ],
+    "aliases": [
+      "NURBS"
+    ],
+    "id": "non-uniform-rational-b-spline"
+  },
+  {
+    "en": "Hermite Spline",
+    "zh": "埃尔米特样条",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "hermite-spline"
+  },
+  {
+    "en": "Natural Cubic Spline",
+    "zh": "自然三次样条",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "natural-cubic-spline"
+  },
+  {
+    "en": "Thin Plate Spline",
+    "zh": "薄板样条",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "thin-plate-spline"
+  },
+  {
+    "en": "Bernstein Polynomial",
+    "zh": "伯恩斯坦多项式",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "bernstein-polynomial"
+  },
+  {
+    "en": "Coons Patch",
+    "zh": "孔斯曲面片",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "coons-patch"
+  },
+  {
+    "en": "Gregory Patch",
+    "zh": "格雷戈里曲面片",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "gregory-patch"
+  },
+  {
+    "en": "Bicubic Patch",
+    "zh": "双三次曲面片",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "bicubic-patch"
+  },
+  {
+    "en": "PN Triangles",
+    "zh": "点法向三角形",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "pn-triangles"
+  },
+  {
+    "en": "Superquadric",
+    "zh": "超二次曲面",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "superquadric"
+  },
+  {
+    "en": "Superellipsoid",
+    "zh": "超椭球体",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "superellipsoid"
+  },
+  {
+    "en": "Superellipse",
+    "zh": "超椭圆",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "superellipse"
+  },
+  {
+    "en": "Clothoid",
+    "zh": "回旋曲线",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "clothoid"
+  },
+  {
+    "en": "Catenary",
+    "zh": "悬链线",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "catenary"
+  },
+  {
+    "en": "Torus Knot",
+    "zh": "环面纽结",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "torus-knot"
+  },
+  {
+    "en": "Möbius Strip",
+    "zh": "莫比乌斯带",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "mobius-strip"
+  },
+  {
+    "en": "Klein Bottle",
+    "zh": "克莱因瓶",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "klein-bottle"
+  },
+  {
+    "en": "Gyroid",
+    "zh": "螺旋状三周期极小曲面",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "gyroid"
+  },
+  {
+    "en": "Hyperbolic Paraboloid",
+    "zh": "双曲抛物面",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "hyperbolic-paraboloid"
+  },
+  {
+    "en": "Ellipsoid",
+    "zh": "椭球面",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "ellipsoid"
+  },
+  {
+    "en": "Hyperboloid",
+    "zh": "双曲面",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "hyperboloid"
+  },
+  {
+    "en": "Helicoid",
+    "zh": "螺旋面",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "helicoid"
+  },
+  {
+    "en": "Catenoid",
+    "zh": "悬链面",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "catenoid"
+  },
+  {
+    "en": "Graham Scan",
+    "zh": "格雷厄姆扫描",
+    "domains": [
+      "graphics-6",
+      "graphics-25",
+      "cs-27",
+      "cs-16"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "graham-scan"
+  },
+  {
+    "en": "Jarvis March",
+    "zh": "贾维斯步进法",
+    "domains": [
+      "graphics-6",
+      "math-6",
+      "graphics-25",
+      "cs-27",
+      "cs-16"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "aliases": [
+      "Gift Wrapping Algorithm",
+      "Gift Wrapping Convex Hull Algorithm"
+    ],
+    "id": "jarvis-march"
+  },
+  {
+    "en": "Andrew's Monotone Chain",
+    "zh": "安德鲁单调链算法",
+    "domains": [
+      "graphics-6",
+      "graphics-25",
+      "cs-27",
+      "cs-16"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "andrew-s-monotone-chain"
+  },
+  {
+    "en": "Chan's Algorithm",
+    "zh": "陈氏凸包算法",
+    "domains": [
+      "graphics-6",
+      "graphics-25",
+      "cs-27",
+      "cs-16"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "chan-s-algorithm"
+  },
+  {
+    "en": "Rotating Calipers",
+    "zh": "旋转卡壳",
+    "domains": [
+      "graphics-6",
+      "graphics-25",
+      "cs-27",
+      "cs-16"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "rotating-calipers"
+  },
+  {
+    "en": "Fortune's Algorithm",
+    "zh": "福琼扫描线算法",
+    "domains": [
+      "graphics-6",
+      "graphics-25",
+      "cs-27",
+      "cs-16"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "fortune-s-algorithm"
+  },
+  {
+    "en": "Bentley-Ottmann Algorithm",
+    "zh": "本特利–奥特曼算法",
+    "domains": [
+      "graphics-6",
+      "graphics-25",
+      "cs-27",
+      "cs-16"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "bentley-ottmann-algorithm"
+  },
+  {
+    "en": "Sweep Line Algorithm",
+    "zh": "扫描线算法",
+    "domains": [
+      "graphics-6",
+      "graphics-25",
+      "cs-27",
+      "cs-16"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "sweep-line-algorithm"
+  },
+  {
+    "en": "Ramer-Douglas-Peucker Algorithm",
+    "zh": "拉默–道格拉斯–普克算法",
+    "domains": [
+      "graphics-6",
+      "graphics-25",
+      "cs-27",
+      "cs-16"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "ramer-douglas-peucker-algorithm"
+  },
+  {
+    "en": "Visvalingam-Whyatt Algorithm",
+    "zh": "维斯瓦林加姆–怀亚特算法",
+    "domains": [
+      "graphics-6",
+      "graphics-25",
+      "cs-27",
+      "cs-16"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "visvalingam-whyatt-algorithm"
+  },
+  {
+    "en": "Ruppert's Algorithm",
+    "zh": "鲁珀特网格细化算法",
+    "domains": [
+      "graphics-6",
+      "graphics-25",
+      "cs-27",
+      "cs-16"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "ruppert-s-algorithm"
+  },
+  {
+    "en": "Delaunay Refinement",
+    "zh": "德劳内细化",
+    "domains": [
+      "graphics-6",
+      "graphics-25",
+      "cs-27",
+      "cs-16"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "delaunay-refinement"
+  },
+  {
+    "en": "Advancing Front Method",
+    "zh": "推进前沿法",
+    "domains": [
+      "graphics-6",
+      "graphics-25",
+      "cs-27",
+      "cs-16"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "advancing-front-method"
+  },
+  {
+    "en": "Marching Tetrahedra",
+    "zh": "移动四面体算法",
+    "domains": [
+      "graphics-6",
+      "graphics-25",
+      "cs-27",
+      "cs-16"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "marching-tetrahedra"
+  },
+  {
+    "en": "Surface Nets",
+    "zh": "曲面网算法",
+    "domains": [
+      "graphics-6",
+      "graphics-25",
+      "cs-27",
+      "cs-16"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "surface-nets"
+  },
+  {
+    "en": "Ball Pivoting Algorithm",
+    "zh": "滚球重建算法",
+    "domains": [
+      "graphics-6",
+      "graphics-25",
+      "cs-27",
+      "cs-16"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "ball-pivoting-algorithm"
+  },
+  {
+    "en": "Screened Poisson Surface Reconstruction",
+    "zh": "带约束泊松曲面重建",
+    "domains": [
+      "graphics-6",
+      "graphics-25",
+      "cs-27",
+      "cs-16"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "screened-poisson-surface-reconstruction"
+  },
+  {
+    "en": "Moving Least Squares",
+    "zh": "移动最小二乘法",
+    "domains": [
+      "graphics-6",
+      "graphics-25",
+      "cs-27",
+      "cs-16"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "moving-least-squares"
+  },
+  {
+    "en": "Iterative Closest Point",
+    "zh": "迭代最近点算法",
+    "domains": [
+      "graphics-6",
+      "graphics-25",
+      "cs-27",
+      "cs-16",
+      "graphics-45"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "aliases": [
+      "ICP"
+    ],
+    "id": "iterative-closest-point"
+  },
+  {
+    "en": "RANSAC",
+    "zh": "随机采样一致性",
+    "domains": [
+      "graphics-6",
+      "graphics-25",
+      "cs-27",
+      "cs-16"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "ransac"
+  },
+  {
+    "en": "Kabsch Algorithm",
+    "zh": "卡布施算法",
+    "domains": [
+      "graphics-6",
+      "graphics-25",
+      "cs-27",
+      "cs-16"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "kabsch-algorithm"
+  },
+  {
+    "en": "Principal Component Analysis",
+    "zh": "主成分分析",
+    "domains": [
+      "graphics-6",
+      "graphics-25",
+      "cs-27",
+      "cs-16"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "aliases": [
+      "PCA"
+    ],
+    "id": "principal-component-analysis"
+  },
+  {
+    "en": "De Casteljau's Algorithm",
+    "zh": "德卡斯特里奥算法",
+    "domains": [
+      "graphics-6",
+      "graphics-25",
+      "cs-27",
+      "cs-16"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "de-casteljau-s-algorithm"
+  },
+  {
+    "en": "De Boor's Algorithm",
+    "zh": "德布尔算法",
+    "domains": [
+      "graphics-6",
+      "graphics-25",
+      "cs-27",
+      "cs-16"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "de-boor-s-algorithm"
+  },
+  {
+    "en": "Chaikin's Corner Cutting",
+    "zh": "柴金切角算法",
+    "domains": [
+      "graphics-6",
+      "graphics-25",
+      "cs-27",
+      "cs-16"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "chaikin-s-corner-cutting"
+  },
+  {
+    "en": "Doo-Sabin Subdivision",
+    "zh": "杜–萨宾细分",
+    "domains": [
+      "graphics-6",
+      "graphics-25",
+      "cs-27",
+      "cs-16"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "doo-sabin-subdivision"
+  },
+  {
+    "en": "Butterfly Subdivision",
+    "zh": "蝶形细分",
+    "domains": [
+      "graphics-6",
+      "graphics-25",
+      "cs-27",
+      "cs-16"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "butterfly-subdivision"
+  },
+  {
+    "en": "Modified Butterfly Subdivision",
+    "zh": "改进蝶形细分",
+    "domains": [
+      "graphics-6",
+      "graphics-25",
+      "cs-27",
+      "cs-16"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "modified-butterfly-subdivision"
+  },
+  {
+    "en": "Sqrt3 Subdivision",
+    "zh": "根号三细分",
+    "domains": [
+      "graphics-6",
+      "graphics-25",
+      "cs-27",
+      "cs-16"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "sqrt3-subdivision"
+  },
+  {
+    "en": "Taubin Smoothing",
+    "zh": "陶宾平滑",
+    "domains": [
+      "graphics-6",
+      "graphics-25",
+      "cs-27",
+      "cs-16"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "taubin-smoothing"
+  },
+  {
+    "en": "Mean Curvature Flow",
+    "zh": "平均曲率流",
+    "domains": [
+      "graphics-6",
+      "graphics-25",
+      "cs-27",
+      "cs-16"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "mean-curvature-flow"
+  },
+  {
+    "en": "Ricci Flow",
+    "zh": "里奇流",
+    "domains": [
+      "graphics-6",
+      "graphics-25",
+      "cs-27",
+      "cs-16"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "ricci-flow"
+  },
+  {
+    "en": "Heat Method",
+    "zh": "热流测地距离法",
+    "domains": [
+      "graphics-6",
+      "graphics-25",
+      "cs-27",
+      "cs-16"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "heat-method"
+  },
+  {
+    "en": "Fast Marching Method",
+    "zh": "快速行进法",
+    "domains": [
+      "graphics-6",
+      "graphics-25",
+      "cs-27",
+      "cs-16"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "fast-marching-method"
+  },
+  {
+    "en": "As-Rigid-As-Possible Deformation",
+    "zh": "尽可能刚性形变",
+    "domains": [
+      "graphics-6",
+      "graphics-25",
+      "cs-27",
+      "cs-16"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "aliases": [
+      "ARAP Deformation"
+    ],
+    "id": "as-rigid-as-possible-deformation"
+  },
+  {
+    "en": "Laplacian Surface Editing",
+    "zh": "拉普拉斯曲面编辑",
+    "domains": [
+      "graphics-6",
+      "graphics-25",
+      "cs-27",
+      "cs-16"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "laplacian-surface-editing"
+  },
+  {
+    "en": "Harmonic Mapping",
+    "zh": "调和映射",
+    "domains": [
+      "graphics-6",
+      "graphics-25",
+      "cs-27",
+      "cs-16"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "harmonic-mapping"
+  },
+  {
+    "en": "Least Squares Conformal Maps",
+    "zh": "最小二乘保角映射",
+    "domains": [
+      "graphics-6",
+      "graphics-25",
+      "cs-27",
+      "cs-16"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "aliases": [
+      "LSCM"
+    ],
+    "id": "least-squares-conformal-maps"
+  },
+  {
+    "en": "Angle Based Flattening",
+    "zh": "基于角度的展平",
+    "domains": [
+      "graphics-6",
+      "graphics-25",
+      "cs-27",
+      "cs-16"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "aliases": [
+      "ABF"
+    ],
+    "id": "angle-based-flattening"
+  }
+]

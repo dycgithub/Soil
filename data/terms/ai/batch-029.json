@@ -1,0 +1,962 @@
+[
+  {
+    "en": "Class hierarchy",
+    "zh": "类层次",
+    "domains": [
+      "ai-5"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "class-hierarchy"
+  },
+  {
+    "en": "Relation ontology",
+    "zh": "关系本体",
+    "domains": [
+      "ai-5"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "relation-ontology"
+  },
+  {
+    "en": "Lexical substitution",
+    "zh": "词汇替换",
+    "domains": [
+      "ai-17"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "lexical-substitution"
+  },
+  {
+    "en": "Text similarity",
+    "zh": "文本相似度",
+    "domains": [
+      "ai-17"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "text-similarity"
+  },
+  {
+    "en": "Semantic similarity",
+    "zh": "语义相似度",
+    "domains": [
+      "ai-17"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "semantic-similarity"
+  },
+  {
+    "en": "Emotion classification",
+    "zh": "情绪分类",
+    "domains": [
+      "ai-17"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "emotion-classification"
+  },
+  {
+    "en": "Automatic speech recognition",
+    "zh": "自动语音识别",
+    "domains": [
+      "ai-17"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "automatic-speech-recognition"
+  },
+  {
+    "en": "Speaker recognition",
+    "zh": "说话人识别",
+    "domains": [
+      "ai-17"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "speaker-recognition"
+  },
+  {
+    "en": "Speaker verification",
+    "zh": "说话人验证",
+    "domains": [
+      "ai-17"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "speaker-verification"
+  },
+  {
+    "en": "Speaker diarization",
+    "zh": "说话人分离",
+    "domains": [
+      "ai-17"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "speaker-diarization"
+  },
+  {
+    "en": "Voice activity detection",
+    "zh": "语音活动检测",
+    "domains": [
+      "ai-17"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "voice-activity-detection"
+  },
+  {
+    "en": "Keyword spotting",
+    "zh": "关键词检出",
+    "domains": [
+      "ai-17"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "keyword-spotting"
+  },
+  {
+    "en": "Wake word detection",
+    "zh": "唤醒词检测",
+    "domains": [
+      "ai-17"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "wake-word-detection"
+  },
+  {
+    "en": "Phoneme recognition",
+    "zh": "音素识别",
+    "domains": [
+      "ai-17"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "phoneme-recognition"
+  },
+  {
+    "en": "Grapheme to phoneme",
+    "zh": "字素到音素",
+    "domains": [
+      "ai-17"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "grapheme-to-phoneme"
+  },
+  {
+    "en": "Acoustic model",
+    "zh": "声学模型",
+    "domains": [
+      "ai-17"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "acoustic-model"
+  },
+  {
+    "en": "Pronunciation lexicon",
+    "zh": "发音词典",
+    "domains": [
+      "ai-17"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "pronunciation-lexicon"
+  },
+  {
+    "en": "Decoding graph",
+    "zh": "解码图",
+    "domains": [
+      "ai-17"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "decoding-graph"
+  },
+  {
+    "en": "End to end ASR",
+    "zh": "端到端语音识别",
+    "domains": [
+      "ai-17"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "end-to-end-asr"
+  },
+  {
+    "en": "Neural vocoder",
+    "zh": "神经声码器",
+    "domains": [
+      "ai-17"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "neural-vocoder"
+  },
+  {
+    "en": "Safety alignment",
+    "zh": "安全对齐",
+    "domains": [
+      "ai-20"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "safety-alignment"
+  },
+  {
+    "en": "Long context",
+    "zh": "长上下文",
+    "domains": [
+      "ai-20"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "long-context"
+  },
+  {
+    "en": "In context learning",
+    "zh": "上下文学习",
+    "domains": [
+      "ai-20"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "in-context-learning"
+  },
+  {
+    "en": "Chain of thought",
+    "zh": "思维链",
+    "domains": [
+      "ai-20"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "chain-of-thought"
+  },
+  {
+    "en": "Document retrieval",
+    "zh": "文档检索",
+    "domains": [
+      "ai-rag"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "document-retrieval"
+  },
+  {
+    "en": "Lexical retrieval",
+    "zh": "词法检索",
+    "domains": [
+      "ai-rag"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "lexical-retrieval"
+  },
+  {
+    "en": "Semantic retrieval",
+    "zh": "语义检索",
+    "domains": [
+      "ai-rag"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "semantic-retrieval"
+  },
+  {
+    "en": "Passage retrieval",
+    "zh": "段落检索",
+    "domains": [
+      "ai-rag"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "passage-retrieval"
+  },
+  {
+    "en": "Retriever",
+    "zh": "检索器",
+    "domains": [
+      "ai-rag"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "retriever"
+  },
+  {
+    "en": "Retrieval index",
+    "zh": "检索索引",
+    "domains": [
+      "ai-rag"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "retrieval-index"
+  },
+  {
+    "en": "Grounding evidence",
+    "zh": "溯源证据",
+    "domains": [
+      "ai-rag"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "grounding-evidence"
+  },
+  {
+    "en": "Dialogue management",
+    "zh": "对话管理",
+    "domains": [
+      "ai-17"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "dialogue-management"
+  },
+  {
+    "en": "Conversation history",
+    "zh": "会话历史",
+    "domains": [
+      "ai-17"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "conversation-history"
+  },
+  {
+    "en": "Clarification question",
+    "zh": "澄清问题",
+    "domains": [
+      "ai-17"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "clarification-question"
+  },
+  {
+    "en": "Fallback response",
+    "zh": "回退回复",
+    "domains": [
+      "ai-17"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "fallback-response"
+  },
+  {
+    "en": "Slot filling",
+    "zh": "槽位填充",
+    "domains": [
+      "ai-17"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "slot-filling"
+  },
+  {
+    "en": "Intent detection",
+    "zh": "意图检测",
+    "domains": [
+      "ai-17"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "intent-detection"
+  },
+  {
+    "en": "Dialogue evaluation",
+    "zh": "对话评估",
+    "domains": [
+      "ai-17"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "dialogue-evaluation"
+  },
+  {
+    "en": "Automated planning",
+    "zh": "自动规划",
+    "domains": [
+      "ai-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "automated-planning"
+  },
+  {
+    "en": "State space planning",
+    "zh": "状态空间规划",
+    "domains": [
+      "ai-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "state-space-planning"
+  },
+  {
+    "en": "Plan space planning",
+    "zh": "计划空间规划",
+    "domains": [
+      "ai-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "plan-space-planning"
+  },
+  {
+    "en": "Total order planning",
+    "zh": "全序规划",
+    "domains": [
+      "ai-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "total-order-planning"
+  },
+  {
+    "en": "Numeric planning",
+    "zh": "数值规划",
+    "domains": [
+      "ai-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "numeric-planning"
+  },
+  {
+    "en": "Conformant planning",
+    "zh": "一致规划",
+    "domains": [
+      "ai-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "conformant-planning"
+  },
+  {
+    "en": "Conditional planning",
+    "zh": "条件规划",
+    "domains": [
+      "ai-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "conditional-planning"
+  },
+  {
+    "en": "Multi agent planning",
+    "zh": "多智能体规划",
+    "domains": [
+      "ai-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "multi-agent-planning"
+  },
+  {
+    "en": "Real time planning",
+    "zh": "实时规划",
+    "domains": [
+      "ai-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "real-time-planning"
+  },
+  {
+    "en": "Sequential decision problem",
+    "zh": "序贯决策问题",
+    "domains": [
+      "ai-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sequential-decision-problem"
+  },
+  {
+    "en": "Decision diagram",
+    "zh": "决策图",
+    "domains": [
+      "ai-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "decision-diagram"
+  },
+  {
+    "en": "Influence diagram",
+    "zh": "影响图",
+    "domains": [
+      "ai-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "influence-diagram"
+  },
+  {
+    "en": "Logical inference",
+    "zh": "逻辑推理",
+    "domains": [
+      "ai-8"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "logical-inference"
+  },
+  {
+    "en": "Monotonic reasoning",
+    "zh": "单调推理",
+    "domains": [
+      "ai-8"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "monotonic-reasoning"
+  },
+  {
+    "en": "Epistemic logic",
+    "zh": "认知逻辑",
+    "domains": [
+      "ai-8"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "epistemic-logic"
+  },
+  {
+    "en": "Deontic logic",
+    "zh": "道义逻辑",
+    "domains": [
+      "ai-8"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "deontic-logic"
+  },
+  {
+    "en": "Second order logic",
+    "zh": "二阶逻辑",
+    "domains": [
+      "ai-8"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "second-order-logic"
+  },
+  {
+    "en": "Many valued logic",
+    "zh": "多值逻辑",
+    "domains": [
+      "ai-8"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "many-valued-logic"
+  },
+  {
+    "en": "Paraconsistent logic",
+    "zh": "非经典容错逻辑",
+    "domains": [
+      "ai-8"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "paraconsistent-logic"
+  },
+  {
+    "en": "Intuitionistic logic",
+    "zh": "直觉主义逻辑",
+    "domains": [
+      "ai-8"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "intuitionistic-logic"
+  },
+  {
+    "en": "Relevance logic",
+    "zh": "相关逻辑",
+    "domains": [
+      "ai-8"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "relevance-logic"
+  },
+  {
+    "en": "Linear logic",
+    "zh": "线性逻辑",
+    "domains": [
+      "ai-8"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "linear-logic"
+  },
+  {
+    "en": "Higher order logic",
+    "zh": "高阶逻辑",
+    "domains": [
+      "ai-8"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "higher-order-logic"
+  },
+  {
+    "en": "Resolution inference",
+    "zh": "归结推理",
+    "domains": [
+      "ai-8"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "resolution-inference"
+  },
+  {
+    "en": "Natural deduction",
+    "zh": "自然演绎",
+    "domains": [
+      "ai-8"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "natural-deduction"
+  },
+  {
+    "en": "Sequent calculus",
+    "zh": "序列演算",
+    "domains": [
+      "ai-8"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sequent-calculus"
+  },
+  {
+    "en": "Tableau method",
+    "zh": "语义表方法",
+    "domains": [
+      "ai-8"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tableau-method"
+  },
+  {
+    "en": "Rewrite system",
+    "zh": "重写系统",
+    "domains": [
+      "ai-8"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "rewrite-system"
+  },
+  {
+    "en": "Higher order unification",
+    "zh": "高阶合一",
+    "domains": [
+      "ai-8"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "higher-order-unification"
+  },
+  {
+    "en": "Assumption based truth maintenance",
+    "zh": "基于假设的真值维护",
+    "domains": [
+      "ai-8"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "assumption-based-truth-maintenance"
+  },
+  {
+    "en": "Justification based truth maintenance",
+    "zh": "基于理由的真值维护",
+    "domains": [
+      "ai-8"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "justification-based-truth-maintenance"
+  },
+  {
+    "en": "Belief revision",
+    "zh": "信念修正",
+    "domains": [
+      "ai-8"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "belief-revision"
+  },
+  {
+    "en": "Nonmonotonic entailment",
+    "zh": "非单调蕴含",
+    "domains": [
+      "ai-8"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "nonmonotonic-entailment"
+  },
+  {
+    "en": "Autoepistemic logic",
+    "zh": "自认知逻辑",
+    "domains": [
+      "ai-8"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "autoepistemic-logic"
+  },
+  {
+    "en": "Belief desire intention",
+    "zh": "信念愿望意图",
+    "domains": [
+      "ai-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "belief-desire-intention"
+  },
+  {
+    "en": "Agent cooperation",
+    "zh": "代理合作",
+    "domains": [
+      "ai-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "agent-cooperation"
+  },
+  {
+    "en": "Agent coalition",
+    "zh": "代理联盟",
+    "domains": [
+      "ai-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "agent-coalition"
+  },
+  {
+    "en": "Collective decision making",
+    "zh": "集体决策",
+    "domains": [
+      "ai-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "collective-decision-making"
+  },
+  {
+    "en": "Auction based allocation",
+    "zh": "基于拍卖的分配",
+    "domains": [
+      "ai-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "auction-based-allocation"
+  },
+  {
+    "en": "Distributed agreement",
+    "zh": "分布式一致",
+    "domains": [
+      "ai-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "distributed-agreement"
+  },
+  {
+    "en": "Social choice theory",
+    "zh": "社会选择理论",
+    "domains": [
+      "ai-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "social-choice-theory"
+  },
+  {
+    "en": "Multi agent learning",
+    "zh": "多智能体学习",
+    "domains": [
+      "ai-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "multi-agent-learning"
+  }
+]

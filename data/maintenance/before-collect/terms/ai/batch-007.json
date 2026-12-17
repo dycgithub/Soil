@@ -1,0 +1,1123 @@
+[
+  {
+    "en": "Embedding Model",
+    "zh": "嵌入模型",
+    "domains": [
+      "ai-23"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "embedding-model"
+  },
+  {
+    "en": "Semantic Cache",
+    "zh": "语义缓存",
+    "domains": [
+      "ai-rag"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "semantic-cache"
+  },
+  {
+    "en": "Agentic Workflow",
+    "zh": "智能体工作流",
+    "domains": [
+      "ai-ai-agent"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "agentic-workflow"
+  },
+  {
+    "en": "AI Agent",
+    "zh": "AI智能体",
+    "domains": [
+      "ai-ai-agent"
+    ],
+    "technologies": [
+      "ai",
+      "ai-agent"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "ai-agent"
+  },
+  {
+    "en": "Tool Selection",
+    "zh": "工具选择",
+    "domains": [
+      "ai-ai-agent"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "tool-selection"
+  },
+  {
+    "en": "Planning Agent",
+    "zh": "规划智能体",
+    "domains": [
+      "ai-ai-agent"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "planning-agent"
+  },
+  {
+    "en": "Reflexion",
+    "zh": "反思式智能体",
+    "domains": [
+      "ai-ai-agent"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "reflexion"
+  },
+  {
+    "en": "ReAct",
+    "zh": "推理与行动框架",
+    "domains": [
+      "ai-ai-agent"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "framework"
+    ],
+    "id": "react"
+  },
+  {
+    "en": "Memory-Augmented Agent",
+    "zh": "记忆增强智能体",
+    "domains": [
+      "ai-ai-agent"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "memory-augmented-agent"
+  },
+  {
+    "en": "Agent Memory",
+    "zh": "智能体记忆",
+    "domains": [
+      "ai-27"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "agent-memory"
+  },
+  {
+    "en": "Working Memory (Agent)",
+    "zh": "智能体工作记忆",
+    "domains": [
+      "ai-27"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "working-memory-agent"
+  },
+  {
+    "en": "Episodic Memory (Agent)",
+    "zh": "智能体情景记忆",
+    "domains": [
+      "ai-27"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "episodic-memory-agent"
+  },
+  {
+    "en": "Semantic Memory (Agent)",
+    "zh": "智能体语义记忆",
+    "domains": [
+      "ai-27"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "semantic-memory-agent"
+  },
+  {
+    "en": "Long-Term Memory (Agent)",
+    "zh": "智能体长期记忆",
+    "domains": [
+      "ai-27"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "long-term-memory-agent"
+  },
+  {
+    "en": "Short-Term Memory (Agent)",
+    "zh": "智能体短期记忆",
+    "domains": [
+      "ai-27"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "short-term-memory-agent"
+  },
+  {
+    "en": "Agent Orchestration",
+    "zh": "智能体编排",
+    "domains": [
+      "ai-ai-agent"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "agent-orchestration"
+  },
+  {
+    "en": "Multi-Agent Orchestration",
+    "zh": "多智能体编排",
+    "domains": [
+      "ai-13"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "multi-agent-orchestration"
+  },
+  {
+    "en": "Agent Communication",
+    "zh": "智能体通信",
+    "domains": [
+      "ai-13"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "agent-communication"
+  },
+  {
+    "en": "Blackboard Architecture",
+    "zh": "黑板架构",
+    "domains": [
+      "ai-13"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "blackboard-architecture"
+  },
+  {
+    "en": "Contract Net Protocol",
+    "zh": "合同网协议",
+    "domains": [
+      "ai-13"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "contract-net-protocol"
+  },
+  {
+    "en": "Consensus Protocol",
+    "zh": "共识协议",
+    "domains": [
+      "ai-13"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "consensus-protocol"
+  },
+  {
+    "en": "Cooperative Multi-Agent Planning",
+    "zh": "协作式多智能体规划",
+    "domains": [
+      "ai-13"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "cooperative-multi-agent-planning"
+  },
+  {
+    "en": "Competitive Multi-Agent Learning",
+    "zh": "竞争式多智能体学习",
+    "domains": [
+      "ai-13"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "competitive-multi-agent-learning"
+  },
+  {
+    "en": "Agent Evaluation",
+    "zh": "智能体评测",
+    "domains": [
+      "ai-ai-agent"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "agent-evaluation"
+  },
+  {
+    "en": "Tool-Calling Accuracy",
+    "zh": "工具调用准确率",
+    "domains": [
+      "ai-ai-agent"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "tool-calling-accuracy"
+  },
+  {
+    "en": "Adversarial Search",
+    "zh": "对抗搜索",
+    "domains": [
+      "ai-7"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "adversarial-search"
+  },
+  {
+    "en": "Iterative Deepening A*",
+    "zh": "迭代加深A*",
+    "domains": [
+      "ai-7"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "iterative-deepening-a"
+  },
+  {
+    "en": "Genetic Programming",
+    "zh": "遗传编程",
+    "domains": [
+      "ai-14"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "genetic-programming"
+  },
+  {
+    "en": "Evolution Strategy",
+    "zh": "进化策略",
+    "domains": [
+      "ai-14"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "evolution-strategy"
+  },
+  {
+    "en": "Differential Evolution",
+    "zh": "差分进化",
+    "domains": [
+      "ai-14"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "differential-evolution"
+  },
+  {
+    "en": "Artificial Bee Colony",
+    "zh": "人工蜂群算法",
+    "domains": [
+      "ai-15"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "artificial-bee-colony"
+  },
+  {
+    "en": "Cuckoo Search",
+    "zh": "布谷鸟搜索",
+    "domains": [
+      "ai-15"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "cuckoo-search"
+  },
+  {
+    "en": "Memetic Algorithm",
+    "zh": "模因算法",
+    "domains": [
+      "ai-14"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "memetic-algorithm"
+  },
+  {
+    "en": "Evolutionary Multiobjective Optimization",
+    "zh": "进化多目标优化",
+    "domains": [
+      "ai-14"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "evolutionary-multiobjective-optimization"
+  },
+  {
+    "en": "Fuzzy Set",
+    "zh": "模糊集",
+    "domains": [
+      "ai-16"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "fuzzy-set"
+  },
+  {
+    "en": "Fuzzy Inference System",
+    "zh": "模糊推理系统",
+    "domains": [
+      "ai-16"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "fuzzy-inference-system"
+  },
+  {
+    "en": "Mamdani Fuzzy Model",
+    "zh": "Mamdani模糊模型",
+    "domains": [
+      "ai-16"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "mamdani-fuzzy-model"
+  },
+  {
+    "en": "Sugeno Fuzzy Model",
+    "zh": "Sugeno模糊模型",
+    "domains": [
+      "ai-16"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "sugeno-fuzzy-model"
+  },
+  {
+    "en": "Fuzzification",
+    "zh": "模糊化",
+    "domains": [
+      "ai-16"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "fuzzification"
+  },
+  {
+    "en": "Defuzzification",
+    "zh": "去模糊化",
+    "domains": [
+      "ai-16"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "defuzzification"
+  },
+  {
+    "en": "Fuzzy Rule",
+    "zh": "模糊规则",
+    "domains": [
+      "ai-16"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "fuzzy-rule"
+  },
+  {
+    "en": "Dynamic Bayesian Network",
+    "zh": "动态贝叶斯网络",
+    "domains": [
+      "ai-8"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "dynamic-bayesian-network"
+  },
+  {
+    "en": "Markov Network",
+    "zh": "马尔可夫网络",
+    "domains": [
+      "ai-8"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "markov-network"
+  },
+  {
+    "en": "Factor Graph",
+    "zh": "因子图",
+    "domains": [
+      "ai-8"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "factor-graph"
+  },
+  {
+    "en": "Belief Network",
+    "zh": "信念网络",
+    "domains": [
+      "ai-8"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "belief-network"
+  },
+  {
+    "en": "Probabilistic Inference",
+    "zh": "概率推理",
+    "domains": [
+      "ai-8"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "probabilistic-inference"
+  },
+  {
+    "en": "Approximate Inference",
+    "zh": "近似推理",
+    "domains": [
+      "ai-8"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "approximate-inference"
+  },
+  {
+    "en": "Variational Inference",
+    "zh": "变分推理",
+    "domains": [
+      "ai-8"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "variational-inference"
+  },
+  {
+    "en": "Belief Propagation",
+    "zh": "置信传播",
+    "domains": [
+      "ai-8"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "belief-propagation"
+  },
+  {
+    "en": "Particle Filter",
+    "zh": "粒子滤波",
+    "domains": [
+      "ai-8"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "particle-filter"
+  },
+  {
+    "en": "Conditional Random Field",
+    "zh": "条件随机场",
+    "domains": [
+      "ai-17"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "conditional-random-field"
+  },
+  {
+    "en": "Finite-State Automaton",
+    "zh": "有限状态自动机",
+    "domains": [
+      "ai-17"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "finite-state-automaton"
+  },
+  {
+    "en": "Regular Expression Grammar",
+    "zh": "正则文法",
+    "domains": [
+      "ai-17"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "regular-expression-grammar"
+  },
+  {
+    "en": "Probabilistic Context-Free Grammar",
+    "zh": "概率上下文无关文法",
+    "domains": [
+      "ai-17"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "probabilistic-context-free-grammar"
+  },
+  {
+    "en": "Lexical Semantics",
+    "zh": "词汇语义学",
+    "domains": [
+      "ai-17"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "lexical-semantics"
+  },
+  {
+    "en": "Compositional Semantics",
+    "zh": "组合语义学",
+    "domains": [
+      "ai-17"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "compositional-semantics"
+  },
+  {
+    "en": "Distributional Hypothesis",
+    "zh": "分布假说",
+    "domains": [
+      "ai-17"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "theory"
+    ],
+    "id": "distributional-hypothesis"
+  },
+  {
+    "en": "Skip-Gram",
+    "zh": "Skip-Gram模型",
+    "domains": [
+      "ai-17"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "skip-gram"
+  },
+  {
+    "en": "Continuous Bag of Words",
+    "zh": "连续词袋模型",
+    "domains": [
+      "ai-17"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "continuous-bag-of-words"
+  },
+  {
+    "en": "FastText",
+    "zh": "FastText词向量",
+    "domains": [
+      "ai-17"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "fasttext"
+  },
+  {
+    "en": "Sentence Embedding",
+    "zh": "句子嵌入",
+    "domains": [
+      "ai-17"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "sentence-embedding"
+  },
+  {
+    "en": "Document Embedding",
+    "zh": "文档嵌入",
+    "domains": [
+      "ai-17"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "document-embedding"
+  },
+  {
+    "en": "Subword Embedding",
+    "zh": "子词嵌入",
+    "domains": [
+      "ai-17"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "subword-embedding"
+  },
+  {
+    "en": "Character-Level Model",
+    "zh": "字符级模型",
+    "domains": [
+      "ai-17"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "character-level-model"
+  },
+  {
+    "en": "Sequence Labeling",
+    "zh": "序列标注",
+    "domains": [
+      "ai-17"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "sequence-labeling"
+  },
+  {
+    "en": "Sequence-to-Sequence Model",
+    "zh": "序列到序列模型",
+    "domains": [
+      "ai-17"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "sequence-to-sequence-model"
+  },
+  {
+    "en": "Pointer-Generator Network",
+    "zh": "指针生成网络",
+    "domains": [
+      "ai-17"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "pointer-generator-network"
+  },
+  {
+    "en": "Copy Mechanism",
+    "zh": "复制机制",
+    "domains": [
+      "ai-17"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "copy-mechanism"
+  },
+  {
+    "en": "Text-to-SQL",
+    "zh": "文本转SQL",
+    "domains": [
+      "ai-17"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "text-to-sql"
+  },
+  {
+    "en": "Natural Language Inference",
+    "zh": "自然语言推理",
+    "domains": [
+      "ai-17"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "natural-language-inference"
+  },
+  {
+    "en": "Paraphrase Detection",
+    "zh": "释义识别",
+    "domains": [
+      "ai-17"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "paraphrase-detection"
+  },
+  {
+    "en": "Semantic Textual Similarity",
+    "zh": "语义文本相似度",
+    "domains": [
+      "ai-17"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "semantic-textual-similarity"
+  },
+  {
+    "en": "Text Entailment",
+    "zh": "文本蕴含",
+    "domains": [
+      "ai-17"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "text-entailment"
+  },
+  {
+    "en": "Discourse Parsing",
+    "zh": "篇章分析",
+    "domains": [
+      "ai-17"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "discourse-parsing"
+  },
+  {
+    "en": "Discourse Relation",
+    "zh": "篇章关系",
+    "domains": [
+      "ai-17"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "discourse-relation"
+  },
+  {
+    "en": "Dialogue Act",
+    "zh": "对话行为",
+    "domains": [
+      "ai-17"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "dialogue-act"
+  },
+  {
+    "en": "Dialogue Policy",
+    "zh": "对话策略",
+    "domains": [
+      "ai-17"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "dialogue-policy"
+  },
+  {
+    "en": "Task-Oriented Dialogue",
+    "zh": "任务型对话",
+    "domains": [
+      "ai-17"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "task-oriented-dialogue"
+  },
+  {
+    "en": "Open-Domain Dialogue",
+    "zh": "开放域对话",
+    "domains": [
+      "ai-17"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "open-domain-dialogue"
+  },
+  {
+    "en": "Response Generation",
+    "zh": "响应生成",
+    "domains": [
+      "ai-17"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "response-generation"
+  }
+]

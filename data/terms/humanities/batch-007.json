@@ -1,0 +1,962 @@
+[
+  {
+    "en": "Legend",
+    "zh": "传说",
+    "domains": [
+      "humanities-12"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "legend"
+  },
+  {
+    "en": "Folktale",
+    "zh": "民间故事",
+    "domains": [
+      "humanities-12"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "folktale"
+  },
+  {
+    "en": "Heroic Epic",
+    "zh": "英雄史诗",
+    "domains": [
+      "humanities-12"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "heroic-epic"
+  },
+  {
+    "en": "Saga",
+    "zh": "萨迦",
+    "domains": [
+      "humanities-12"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "saga"
+  },
+  {
+    "en": "Fabliau",
+    "zh": "滑稽短故事",
+    "domains": [
+      "humanities-12"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "fabliau"
+  },
+  {
+    "en": "Animal Fable",
+    "zh": "动物寓言",
+    "domains": [
+      "humanities-12"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "animal-fable"
+  },
+  {
+    "en": "Droll",
+    "zh": "故事笑话",
+    "domains": [
+      "humanities-12"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "droll"
+  },
+  {
+    "en": "Conte",
+    "zh": "童话故事",
+    "domains": [
+      "humanities-12"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "conte"
+  },
+  {
+    "en": "Lyric Sequence",
+    "zh": "抒情诗组",
+    "domains": [
+      "humanities-12"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "lyric-sequence"
+  },
+  {
+    "en": "Cycle of Tales",
+    "zh": "故事循环",
+    "domains": [
+      "humanities-12"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "cycle-of-tales"
+  },
+  {
+    "en": "Anthology Cycle",
+    "zh": "选集循环",
+    "domains": [
+      "humanities-12"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "anthology-cycle"
+  },
+  {
+    "en": "Narrative Mechanics",
+    "zh": "叙事机制",
+    "domains": [
+      "humanities-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "narrative-mechanics"
+  },
+  {
+    "en": "Narrative Gameplay",
+    "zh": "叙事玩法",
+    "domains": [
+      "humanities-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "narrative-gameplay"
+  },
+  {
+    "en": "Embedded Lore",
+    "zh": "嵌入式传说",
+    "domains": [
+      "humanities-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "embedded-lore"
+  },
+  {
+    "en": "Item-based Storytelling",
+    "zh": "道具叙事",
+    "domains": [
+      "humanities-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "item-based-storytelling"
+  },
+  {
+    "en": "Found Document",
+    "zh": "发现文档",
+    "domains": [
+      "humanities-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "found-document"
+  },
+  {
+    "en": "Lore Fragment",
+    "zh": "传说碎片",
+    "domains": [
+      "humanities-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "lore-fragment"
+  },
+  {
+    "en": "Optional Lore",
+    "zh": "可选传说",
+    "domains": [
+      "humanities-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "optional-lore"
+  },
+  {
+    "en": "Persistent World State",
+    "zh": "持久世界状态",
+    "domains": [
+      "humanities-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "persistent-world-state"
+  },
+  {
+    "en": "Narrative Persistence",
+    "zh": "叙事持久性",
+    "domains": [
+      "humanities-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "narrative-persistence"
+  },
+  {
+    "en": "Reactive Narrative",
+    "zh": "反应式叙事",
+    "domains": [
+      "humanities-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "reactive-narrative"
+  },
+  {
+    "en": "Chivalric Romance",
+    "zh": "骑士传奇",
+    "domains": [
+      "humanities-11"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "chivalric-romance"
+  },
+  {
+    "en": "Künstlerroman",
+    "zh": "艺术家成长小说",
+    "domains": [
+      "humanities-11"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "kunstlerroman"
+  },
+  {
+    "en": "Gothic Novel",
+    "zh": "哥特小说",
+    "domains": [
+      "humanities-11"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "gothic-novel"
+  },
+  {
+    "en": "Sensation Novel",
+    "zh": "轰动小说",
+    "domains": [
+      "humanities-11"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "sensation-novel"
+  },
+  {
+    "en": "Domestic Novel",
+    "zh": "家庭小说",
+    "domains": [
+      "humanities-11"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "domestic-novel"
+  },
+  {
+    "en": "Historical Novel",
+    "zh": "历史小说",
+    "domains": [
+      "humanities-11"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "historical-novel"
+  },
+  {
+    "en": "Philosophical Novel",
+    "zh": "哲理小说",
+    "domains": [
+      "humanities-11"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "philosophical-novel"
+  },
+  {
+    "en": "Social Novel",
+    "zh": "社会小说",
+    "domains": [
+      "humanities-11"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "social-novel"
+  },
+  {
+    "en": "Novel of Ideas",
+    "zh": "思想小说",
+    "domains": [
+      "humanities-11"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "novel-of-ideas"
+  },
+  {
+    "en": "Campus Novel",
+    "zh": "校园小说",
+    "domains": [
+      "humanities-11"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "campus-novel"
+  },
+  {
+    "en": "War Novel",
+    "zh": "战争小说",
+    "domains": [
+      "humanities-11"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "war-novel"
+  },
+  {
+    "en": "Anti-war Novel",
+    "zh": "反战小说",
+    "domains": [
+      "humanities-11"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "anti-war-novel"
+  },
+  {
+    "en": "Detective Fiction",
+    "zh": "侦探小说",
+    "domains": [
+      "humanities-11"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "detective-fiction"
+  },
+  {
+    "en": "Hard-boiled Fiction",
+    "zh": "硬汉侦探小说",
+    "domains": [
+      "humanities-11"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "hard-boiled-fiction"
+  },
+  {
+    "en": "Cozy Mystery",
+    "zh": "温馨推理小说",
+    "domains": [
+      "humanities-11"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "cozy-mystery"
+  },
+  {
+    "en": "Legal Thriller",
+    "zh": "法律惊悚小说",
+    "domains": [
+      "humanities-11"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "legal-thriller"
+  },
+  {
+    "en": "Psychological Thriller",
+    "zh": "心理惊悚小说",
+    "domains": [
+      "humanities-11"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "psychological-thriller"
+  },
+  {
+    "en": "Techno-thriller",
+    "zh": "科技惊悚小说",
+    "domains": [
+      "humanities-11"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "techno-thriller"
+  },
+  {
+    "en": "Eco-fiction",
+    "zh": "生态小说",
+    "domains": [
+      "humanities-11"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "eco-fiction"
+  },
+  {
+    "en": "Climate Fiction",
+    "zh": "气候小说",
+    "domains": [
+      "humanities-11"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "climate-fiction"
+  },
+  {
+    "en": "New Weird",
+    "zh": "新怪谭",
+    "domains": [
+      "humanities-11"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "new-weird"
+  },
+  {
+    "en": "Slipstream Fiction",
+    "zh": "滑流文学",
+    "domains": [
+      "humanities-11"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "slipstream-fiction"
+  },
+  {
+    "en": "Weird Fiction",
+    "zh": "怪奇小说",
+    "domains": [
+      "humanities-11"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "weird-fiction"
+  },
+  {
+    "en": "Speculative Fiction",
+    "zh": "推想文学",
+    "domains": [
+      "humanities-11"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "speculative-fiction"
+  },
+  {
+    "en": "Dystopian Fiction",
+    "zh": "反乌托邦文学",
+    "domains": [
+      "humanities-11"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "dystopian-fiction"
+  },
+  {
+    "en": "Utopian Fiction",
+    "zh": "乌托邦文学",
+    "domains": [
+      "humanities-11"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "utopian-fiction"
+  },
+  {
+    "en": "Apocalyptic Fiction",
+    "zh": "末世文学",
+    "domains": [
+      "humanities-11"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "apocalyptic-fiction"
+  },
+  {
+    "en": "Post-apocalyptic Fiction",
+    "zh": "后末世文学",
+    "domains": [
+      "humanities-11"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "post-apocalyptic-fiction"
+  },
+  {
+    "en": "Psychological Realism",
+    "zh": "心理现实主义",
+    "domains": [
+      "humanities-11"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "psychological-realism"
+  },
+  {
+    "en": "Surrealist Fiction",
+    "zh": "超现实主义小说",
+    "domains": [
+      "humanities-11"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "surrealist-fiction"
+  },
+  {
+    "en": "Absurdist Fiction",
+    "zh": "荒诞主义小说",
+    "domains": [
+      "humanities-11"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "absurdist-fiction"
+  },
+  {
+    "en": "Divine Kingship",
+    "zh": "神王制",
+    "domains": [
+      "humanities-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "divine-kingship"
+  },
+  {
+    "en": "Sacred Kingship",
+    "zh": "神圣王权",
+    "domains": [
+      "humanities-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sacred-kingship"
+  },
+  {
+    "en": "Elective Monarchy",
+    "zh": "选举君主制",
+    "domains": [
+      "humanities-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "elective-monarchy"
+  },
+  {
+    "en": "Absolute Monarchy",
+    "zh": "绝对君主制",
+    "domains": [
+      "humanities-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "absolute-monarchy"
+  },
+  {
+    "en": "Constitutional Monarchy",
+    "zh": "君主立宪制",
+    "domains": [
+      "humanities-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "constitutional-monarchy"
+  },
+  {
+    "en": "Suzerainty",
+    "zh": "宗主权",
+    "domains": [
+      "humanities-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "suzerainty"
+  },
+  {
+    "en": "Imperial Mandate",
+    "zh": "帝国授权",
+    "domains": [
+      "humanities-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "imperial-mandate"
+  },
+  {
+    "en": "Mandate of Heaven",
+    "zh": "天命",
+    "domains": [
+      "humanities-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "mandate-of-heaven"
+  },
+  {
+    "en": "Hereditary Aristocracy",
+    "zh": "世袭贵族制",
+    "domains": [
+      "humanities-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "hereditary-aristocracy"
+  },
+  {
+    "en": "Meritocracy",
+    "zh": "任人唯才制",
+    "domains": [
+      "humanities-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "meritocracy"
+  },
+  {
+    "en": "Bureaucratic Empire",
+    "zh": "官僚帝国",
+    "domains": [
+      "humanities-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bureaucratic-empire"
+  },
+  {
+    "en": "Theocratic Monarchy",
+    "zh": "神权君主制",
+    "domains": [
+      "humanities-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "theocratic-monarchy"
+  },
+  {
+    "en": "Elective Kingship",
+    "zh": "选举王权",
+    "domains": [
+      "humanities-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "elective-kingship"
+  },
+  {
+    "en": "Diarchy",
+    "zh": "二元君主制",
+    "domains": [
+      "humanities-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "diarchy"
+  },
+  {
+    "en": "Triumvirate",
+    "zh": "三头政治",
+    "domains": [
+      "humanities-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "triumvirate"
+  },
+  {
+    "en": "Gerontocracy",
+    "zh": "长老政治",
+    "domains": [
+      "humanities-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "gerontocracy"
+  },
+  {
+    "en": "Technocracy",
+    "zh": "技术官僚制",
+    "domains": [
+      "humanities-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "technocracy"
+  },
+  {
+    "en": "Kleptocracy",
+    "zh": "窃盗政体",
+    "domains": [
+      "humanities-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "kleptocracy"
+  },
+  {
+    "en": "Plutocracy",
+    "zh": "财阀政治",
+    "domains": [
+      "humanities-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "plutocracy"
+  },
+  {
+    "en": "Autocracy",
+    "zh": "独裁政体",
+    "domains": [
+      "humanities-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "autocracy"
+  },
+  {
+    "en": "Anarchy",
+    "zh": "无政府状态",
+    "domains": [
+      "humanities-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "anarchy"
+  },
+  {
+    "en": "Protectorate",
+    "zh": "保护国",
+    "domains": [
+      "humanities-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "protectorate"
+  },
+  {
+    "en": "Neutrality",
+    "zh": "中立国",
+    "domains": [
+      "humanities-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "neutrality"
+  },
+  {
+    "en": "Demilitarized Zone",
+    "zh": "非军事区",
+    "domains": [
+      "humanities-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "demilitarized-zone"
+  },
+  {
+    "en": "Colonial Administration",
+    "zh": "殖民行政",
+    "domains": [
+      "humanities-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "colonial-administration"
+  },
+  {
+    "en": "Charter Colony",
+    "zh": "特许殖民地",
+    "domains": [
+      "humanities-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "charter-colony"
+  },
+  {
+    "en": "Plantation Colony",
+    "zh": "种植园殖民地",
+    "domains": [
+      "humanities-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "plantation-colony"
+  },
+  {
+    "en": "Settler Colony",
+    "zh": "移民殖民地",
+    "domains": [
+      "humanities-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "settler-colony"
+  }
+]

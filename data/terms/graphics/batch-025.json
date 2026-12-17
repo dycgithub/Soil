@@ -1,0 +1,1234 @@
+[
+  {
+    "en": "DispatchMesh",
+    "zh": "网格工作组派发",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "hlsl"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "dispatchmesh"
+  },
+  {
+    "en": "SetMeshOutputCounts",
+    "zh": "网格输出计数设置",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "hlsl"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "setmeshoutputcounts"
+  },
+  {
+    "en": "TraceRay",
+    "zh": "发起光线追踪",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "hlsl"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "traceray"
+  },
+  {
+    "en": "ReportHit",
+    "zh": "报告交点",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "hlsl"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "reporthit"
+  },
+  {
+    "en": "IgnoreHit",
+    "zh": "忽略交点",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "hlsl"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "ignorehit"
+  },
+  {
+    "en": "AcceptHitAndEndSearch",
+    "zh": "接受命中并终止遍历",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "hlsl"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "accepthitandendsearch"
+  },
+  {
+    "en": "CallShader",
+    "zh": "调用可调用着色器",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "hlsl"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "callshader"
+  },
+  {
+    "en": "Shader Model",
+    "zh": "着色器模型",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "shader-model"
+  },
+  {
+    "en": "Shader Stage",
+    "zh": "着色阶段",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "shader-stage"
+  },
+  {
+    "en": "Entry Point",
+    "zh": "着色器入口点",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "entry-point"
+  },
+  {
+    "en": "Shader Interface",
+    "zh": "着色器接口",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "shader-interface"
+  },
+  {
+    "en": "Binding Point",
+    "zh": "绑定点",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "binding-point"
+  },
+  {
+    "en": "Register Space",
+    "zh": "寄存器空间",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "register-space"
+  },
+  {
+    "en": "Semantic",
+    "zh": "语义标识",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "semantic"
+  },
+  {
+    "en": "System-Value Semantic",
+    "zh": "系统值语义",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "system-value-semantic"
+  },
+  {
+    "en": "Interpolation Qualifier",
+    "zh": "插值限定符",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "interpolation-qualifier"
+  },
+  {
+    "en": "Precision Qualifier",
+    "zh": "精度限定符",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "precision-qualifier"
+  },
+  {
+    "en": "Layout Qualifier",
+    "zh": "布局限定符",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "layout-qualifier"
+  },
+  {
+    "en": "Storage Qualifier",
+    "zh": "存储限定符",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "storage-qualifier"
+  },
+  {
+    "en": "Interface Block",
+    "zh": "接口块",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "interface-block"
+  },
+  {
+    "en": "Uniform Block",
+    "zh": "统一变量块",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "uniform-block"
+  },
+  {
+    "en": "Shader Storage Buffer Object",
+    "zh": "着色器存储缓冲对象",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "SSBO"
+    ],
+    "id": "shader-storage-buffer-object"
+  },
+  {
+    "en": "Push Constant",
+    "zh": "推送常量",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "push-constant"
+  },
+  {
+    "en": "Specialization Constant",
+    "zh": "特化常量",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "specialization-constant"
+  },
+  {
+    "en": "Non-Uniform Indexing",
+    "zh": "非统一索引",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "non-uniform-indexing"
+  },
+  {
+    "en": "Opaque Type",
+    "zh": "不透明类型",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "opaque-type"
+  },
+  {
+    "en": "Scalar Type",
+    "zh": "标量类型",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "scalar-type"
+  },
+  {
+    "en": "Vector Type",
+    "zh": "向量类型",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "vector-type"
+  },
+  {
+    "en": "Matrix Type",
+    "zh": "矩阵类型",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "matrix-type"
+  },
+  {
+    "en": "Row-Major Order",
+    "zh": "行主序",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "row-major-order"
+  },
+  {
+    "en": "Column-Major Order",
+    "zh": "列主序",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "column-major-order"
+  },
+  {
+    "en": "Half Precision",
+    "zh": "半精度",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "half-precision"
+  },
+  {
+    "en": "Single Precision",
+    "zh": "单精度",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "single-precision"
+  },
+  {
+    "en": "Double Precision",
+    "zh": "双精度",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "double-precision"
+  },
+  {
+    "en": "Fixed-Point Arithmetic",
+    "zh": "定点运算",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "fixed-point-arithmetic"
+  },
+  {
+    "en": "Data Layout",
+    "zh": "数据布局",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "data-layout"
+  },
+  {
+    "en": "Type Casting",
+    "zh": "类型转换",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "type-casting"
+  },
+  {
+    "en": "Implicit Conversion",
+    "zh": "隐式转换",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "implicit-conversion"
+  },
+  {
+    "en": "Function Overloading",
+    "zh": "函数重载",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "function-overloading"
+  },
+  {
+    "en": "Preprocessor Directive",
+    "zh": "预处理指令",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "preprocessor-directive"
+  },
+  {
+    "en": "Macro Expansion",
+    "zh": "宏展开",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "macro-expansion"
+  },
+  {
+    "en": "Include Guard",
+    "zh": "包含保护",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "include-guard"
+  },
+  {
+    "en": "Shader Compilation",
+    "zh": "着色器编译",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "shader-compilation"
+  },
+  {
+    "en": "Shader Linking",
+    "zh": "着色器链接",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "shader-linking"
+  },
+  {
+    "en": "Shader Reflection",
+    "zh": "着色器反射",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "shader-reflection"
+  },
+  {
+    "en": "Shader Bytecode",
+    "zh": "着色器字节码",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "shader-bytecode"
+  },
+  {
+    "en": "Intermediate Representation",
+    "zh": "中间表示",
+    "domains": [
+      "graphics-shader-programming",
+      "software-3",
+      "graphics-gpu-2",
+      "software-23"
+    ],
+    "technologies": [
+      "shader",
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "intermediate-representation"
+  },
+  {
+    "en": "Workgroup Size",
+    "zh": "工作组大小",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "workgroup-size"
+  },
+  {
+    "en": "Subgroup",
+    "zh": "子组",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "subgroup"
+  },
+  {
+    "en": "Invocation",
+    "zh": "着色器调用实例",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "invocation"
+  },
+  {
+    "en": "Helper Invocation",
+    "zh": "辅助调用实例",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "helper-invocation"
+  },
+  {
+    "en": "Thread Divergence",
+    "zh": "线程分歧",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "thread-divergence"
+  },
+  {
+    "en": "Execution Mask",
+    "zh": "执行掩码",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "execution-mask"
+  },
+  {
+    "en": "Atomic Operation",
+    "zh": "原子操作",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "atomic-operation"
+  },
+  {
+    "en": "Memory Coherency",
+    "zh": "内存一致性",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "memory-coherency"
+  },
+  {
+    "en": "Read-After-Write Hazard",
+    "zh": "写后读冲突",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "read-after-write-hazard"
+  },
+  {
+    "en": "Write-After-Read Hazard",
+    "zh": "读后写冲突",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "write-after-read-hazard"
+  },
+  {
+    "en": "Write-After-Write Hazard",
+    "zh": "写后写冲突",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "write-after-write-hazard"
+  },
+  {
+    "en": "Thread Synchronization",
+    "zh": "线程同步",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "thread-synchronization"
+  },
+  {
+    "en": "Memory Scope",
+    "zh": "内存作用域",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "memory-scope"
+  },
+  {
+    "en": "High-Level Shading Language",
+    "zh": "高级着色语言",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "technology"
+    ],
+    "aliases": [
+      "HLSL"
+    ],
+    "id": "high-level-shading-language"
+  },
+  {
+    "en": "OpenGL Shading Language",
+    "zh": "OpenGL着色语言",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "technology"
+    ],
+    "aliases": [
+      "GLSL"
+    ],
+    "id": "opengl-shading-language"
+  },
+  {
+    "en": "Metal Shading Language",
+    "zh": "Metal着色语言",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "technology"
+    ],
+    "aliases": [
+      "MSL"
+    ],
+    "id": "metal-shading-language"
+  },
+  {
+    "en": "Open Shading Language",
+    "zh": "开放着色语言",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "technology"
+    ],
+    "aliases": [
+      "OSL"
+    ],
+    "id": "open-shading-language"
+  },
+  {
+    "en": "Slang",
+    "zh": "Slang着色语言",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "slang"
+  },
+  {
+    "en": "ShaderLab",
+    "zh": "ShaderLab着色器描述语言",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "shaderlab"
+  },
+  {
+    "en": "SPIR-V",
+    "zh": "SPIR-V着色器中间表示",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "spir-v"
+  },
+  {
+    "en": "DXIL",
+    "zh": "DirectX中间语言",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "dxil"
+  },
+  {
+    "en": "DirectX Bytecode",
+    "zh": "DirectX字节码",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "technology"
+    ],
+    "aliases": [
+      "DXBC"
+    ],
+    "id": "directx-bytecode"
+  },
+  {
+    "en": "DirectX Shader Compiler",
+    "zh": "DirectX着色器编译器",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "tool"
+    ],
+    "aliases": [
+      "DXC"
+    ],
+    "id": "directx-shader-compiler"
+  },
+  {
+    "en": "Glslang",
+    "zh": "GLSL参考编译器",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "glslang"
+  },
+  {
+    "en": "SPIRV-Cross",
+    "zh": "着色器交叉编译器",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "spirv-cross"
+  },
+  {
+    "en": "RenderDoc",
+    "zh": "RenderDoc图形帧调试器",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "renderdoc"
+  },
+  {
+    "en": "NVIDIA Nsight Graphics",
+    "zh": "英伟达图形调试分析工具",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "nvidia-nsight-graphics"
+  },
+  {
+    "en": "Radeon GPU Profiler",
+    "zh": "Radeon图形性能分析器",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "radeon-gpu-profiler"
+  },
+  {
+    "en": "PIX for Windows",
+    "zh": "Windows图形分析工具",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "pix-for-windows"
+  },
+  {
+    "en": "Shader Graph",
+    "zh": "着色器图",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2",
+      "engine-shader-graph"
+    ],
+    "technologies": [
+      "shader",
+      "shader-graph",
+      "unity"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "shader-graph"
+  },
+  {
+    "en": "Shader Editor",
+    "zh": "着色器编辑器",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "shader-editor"
+  },
+  {
+    "en": "Material Editor",
+    "zh": "材质编辑器",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "material-editor"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "material-editor"
+  },
+  {
+    "en": "Affine Space",
+    "zh": "仿射空间",
+    "domains": [
+      "graphics-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "affine-space"
+  }
+]

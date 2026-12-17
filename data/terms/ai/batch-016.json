@@ -1,0 +1,1203 @@
+[
+  {
+    "en": "Frame Differencing",
+    "zh": "帧间差分",
+    "domains": [
+      "ai-86",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "frame-differencing"
+  },
+  {
+    "en": "Temporal Median Filter",
+    "zh": "时域中值滤波器",
+    "domains": [
+      "ai-86",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "temporal-median-filter"
+  },
+  {
+    "en": "Motion History Image",
+    "zh": "运动历史图像",
+    "domains": [
+      "ai-100",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "motion-history-image"
+  },
+  {
+    "en": "Image Stabilization",
+    "zh": "图像稳像",
+    "domains": [
+      "ai-112",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "image-stabilization"
+  },
+  {
+    "en": "Video Stabilization",
+    "zh": "视频稳像",
+    "domains": [
+      "ai-112",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "video-stabilization"
+  },
+  {
+    "en": "Video Object Tracking",
+    "zh": "视频目标跟踪",
+    "domains": [
+      "ai-87",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "video-object-tracking"
+  },
+  {
+    "en": "Single-Object Tracking",
+    "zh": "单目标跟踪",
+    "domains": [
+      "ai-87",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "single-object-tracking"
+  },
+  {
+    "en": "Multi-Object Tracking",
+    "zh": "多目标跟踪",
+    "domains": [
+      "ai-88",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "multi-object-tracking"
+  },
+  {
+    "en": "Tracking-by-Detection",
+    "zh": "基于检测的跟踪",
+    "domains": [
+      "ai-88",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "tracking-by-detection"
+  },
+  {
+    "en": "Data Association",
+    "zh": "数据关联",
+    "domains": [
+      "ai-88",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "data-association"
+  },
+  {
+    "en": "SORT",
+    "zh": "简单在线实时跟踪",
+    "domains": [
+      "ai-88",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "sort"
+  },
+  {
+    "en": "Deep SORT",
+    "zh": "深度简单在线实时跟踪",
+    "domains": [
+      "ai-88",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "deep-sort"
+  },
+  {
+    "en": "ByteTrack",
+    "zh": "ByteTrack 多目标跟踪算法",
+    "domains": [
+      "ai-88",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "bytetrack"
+  },
+  {
+    "en": "Kalman Box Filter",
+    "zh": "卡尔曼边界框滤波器",
+    "domains": [
+      "ai-88",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "kalman-box-filter"
+  },
+  {
+    "en": "Intersection over Union",
+    "zh": "交并比",
+    "domains": [
+      "ai-119",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "intersection-over-union"
+  },
+  {
+    "en": "Multiple Object Tracking Accuracy",
+    "zh": "多目标跟踪准确度",
+    "domains": [
+      "ai-119",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "multiple-object-tracking-accuracy"
+  },
+  {
+    "en": "Multiple Object Tracking Precision",
+    "zh": "多目标跟踪精确度",
+    "domains": [
+      "ai-119",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "multiple-object-tracking-precision"
+  },
+  {
+    "en": "ID Switch",
+    "zh": "身份切换次数",
+    "domains": [
+      "ai-119",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "id-switch"
+  },
+  {
+    "en": "Track Fragmentation",
+    "zh": "轨迹碎片化",
+    "domains": [
+      "ai-119",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "track-fragmentation"
+  },
+  {
+    "en": "Object Detection",
+    "zh": "目标检测",
+    "domains": [
+      "ai-86",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "object-detection"
+  },
+  {
+    "en": "Two-Stage Detector",
+    "zh": "两阶段检测器",
+    "domains": [
+      "ai-86",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "two-stage-detector"
+  },
+  {
+    "en": "One-Stage Detector",
+    "zh": "单阶段检测器",
+    "domains": [
+      "ai-86",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "one-stage-detector"
+  },
+  {
+    "en": "Region Proposal Network",
+    "zh": "区域建议网络",
+    "domains": [
+      "ai-86",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "region-proposal-network"
+  },
+  {
+    "en": "Region of Interest",
+    "zh": "感兴趣区域",
+    "domains": [
+      "ai-86",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "region-of-interest"
+  },
+  {
+    "en": "Selective Search",
+    "zh": "选择性搜索",
+    "domains": [
+      "ai-86",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "selective-search"
+  },
+  {
+    "en": "Soft-NMS",
+    "zh": "软非极大值抑制",
+    "domains": [
+      "ai-86",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "soft-nms"
+  },
+  {
+    "en": "Feature Pyramid Network",
+    "zh": "特征金字塔网络",
+    "domains": [
+      "ai-86",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "feature-pyramid-network"
+  },
+  {
+    "en": "Faster R-CNN",
+    "zh": "Faster R-CNN 目标检测器",
+    "domains": [
+      "ai-86",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "faster-r-cnn"
+  },
+  {
+    "en": "Fast R-CNN",
+    "zh": "Fast R-CNN 目标检测器",
+    "domains": [
+      "ai-86",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model",
+      "algorithm"
+    ],
+    "id": "fast-r-cnn"
+  },
+  {
+    "en": "R-CNN",
+    "zh": "R-CNN 区域卷积网络",
+    "domains": [
+      "ai-86",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "r-cnn"
+  },
+  {
+    "en": "Mask R-CNN",
+    "zh": "Mask R-CNN 实例分割器",
+    "domains": [
+      "ai-91",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "mask-r-cnn"
+  },
+  {
+    "en": "Cascade R-CNN",
+    "zh": "Cascade R-CNN 检测器",
+    "domains": [
+      "ai-86",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "cascade-r-cnn"
+  },
+  {
+    "en": "RetinaNet",
+    "zh": "RetinaNet 单阶段检测器",
+    "domains": [
+      "ai-86",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "retinanet"
+  },
+  {
+    "en": "Focal Loss",
+    "zh": "焦点损失",
+    "domains": [
+      "ai-86",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "focal-loss"
+  },
+  {
+    "en": "SSD",
+    "zh": "单次多框检测器",
+    "domains": [
+      "ai-86",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "ssd"
+  },
+  {
+    "en": "YOLO",
+    "zh": "YOLO 实时目标检测器",
+    "domains": [
+      "ai-86",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "yolo"
+  },
+  {
+    "en": "YOLOv1",
+    "zh": "YOLOv1 检测器",
+    "domains": [
+      "ai-86",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "yolov1"
+  },
+  {
+    "en": "YOLOv2",
+    "zh": "YOLOv2 检测器",
+    "domains": [
+      "ai-86",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "yolov2"
+  },
+  {
+    "en": "YOLOv3",
+    "zh": "YOLOv3 检测器",
+    "domains": [
+      "ai-86",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "yolov3"
+  },
+  {
+    "en": "YOLOv4",
+    "zh": "YOLOv4 检测器",
+    "domains": [
+      "ai-86",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "yolov4"
+  },
+  {
+    "en": "YOLOv5",
+    "zh": "YOLOv5 检测器",
+    "domains": [
+      "ai-86",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "yolov5"
+  },
+  {
+    "en": "YOLOv6",
+    "zh": "YOLOv6 检测器",
+    "domains": [
+      "ai-86",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "yolov6"
+  },
+  {
+    "en": "YOLOv7",
+    "zh": "YOLOv7 检测器",
+    "domains": [
+      "ai-86",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "yolov7"
+  },
+  {
+    "en": "YOLOv8",
+    "zh": "YOLOv8 检测器",
+    "domains": [
+      "ai-86",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "yolov8"
+  },
+  {
+    "en": "YOLOX",
+    "zh": "YOLOX 检测器",
+    "domains": [
+      "ai-86",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "yolox"
+  },
+  {
+    "en": "FCOS",
+    "zh": "全卷积单阶段检测器",
+    "domains": [
+      "ai-86",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "fcos"
+  },
+  {
+    "en": "CenterNet",
+    "zh": "CenterNet 中心点检测器",
+    "domains": [
+      "ai-86",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "centernet"
+  },
+  {
+    "en": "CornerNet",
+    "zh": "CornerNet 角点检测器",
+    "domains": [
+      "ai-86",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "cornernet"
+  },
+  {
+    "en": "DETR",
+    "zh": "DETR 检测 Transformer",
+    "domains": [
+      "ai-86",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "detr"
+  },
+  {
+    "en": "Deformable DETR",
+    "zh": "可变形 DETR",
+    "domains": [
+      "ai-86",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "deformable-detr"
+  },
+  {
+    "en": "DINO Detector",
+    "zh": "DINO 检测器",
+    "domains": [
+      "ai-86",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "dino-detector"
+  },
+  {
+    "en": "Grounding DINO",
+    "zh": "Grounding DINO 开放集检测器",
+    "domains": [
+      "ai-86",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "grounding-dino"
+  },
+  {
+    "en": "Region-Based Fully Convolutional Network",
+    "zh": "基于区域的全卷积网络",
+    "domains": [
+      "ai-86",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "region-based-fully-convolutional-network"
+  },
+  {
+    "en": "Dynamic R-CNN",
+    "zh": "Dynamic R-CNN 检测器",
+    "domains": [
+      "ai-86",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "dynamic-r-cnn"
+  },
+  {
+    "en": "Libra R-CNN",
+    "zh": "Libra R-CNN 检测器",
+    "domains": [
+      "ai-86",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "libra-r-cnn"
+  },
+  {
+    "en": "Sparse R-CNN",
+    "zh": "Sparse R-CNN 检测器",
+    "domains": [
+      "ai-86",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "sparse-r-cnn"
+  },
+  {
+    "en": "Oriented R-CNN",
+    "zh": "旋转框 R-CNN 检测器",
+    "domains": [
+      "ai-86",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "oriented-r-cnn"
+  },
+  {
+    "en": "Rotated RetinaNet",
+    "zh": "旋转框 RetinaNet 检测器",
+    "domains": [
+      "ai-86",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "rotated-retinanet"
+  },
+  {
+    "en": "Anchor Box",
+    "zh": "锚框",
+    "domains": [
+      "ai-86",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "anchor-box"
+  },
+  {
+    "en": "Anchor-Free Detector",
+    "zh": "无锚框检测器",
+    "domains": [
+      "ai-86",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "anchor-free-detector"
+  },
+  {
+    "en": "Bounding Box Regression",
+    "zh": "边界框回归",
+    "domains": [
+      "ai-86",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "bounding-box-regression"
+  },
+  {
+    "en": "Class-Agnostic Detection",
+    "zh": "类别无关检测",
+    "domains": [
+      "ai-86",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "class-agnostic-detection"
+  },
+  {
+    "en": "Open-Vocabulary Object Detection",
+    "zh": "开放词汇目标检测",
+    "domains": [
+      "ai-86",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "open-vocabulary-object-detection"
+  },
+  {
+    "en": "Zero-Shot Object Detection",
+    "zh": "零样本目标检测",
+    "domains": [
+      "ai-86",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "zero-shot-object-detection"
+  },
+  {
+    "en": "Few-Shot Object Detection",
+    "zh": "小样本目标检测",
+    "domains": [
+      "ai-86",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "few-shot-object-detection"
+  },
+  {
+    "en": "Small Object Detection",
+    "zh": "小目标检测",
+    "domains": [
+      "ai-86",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "small-object-detection"
+  },
+  {
+    "en": "Rotated Object Detection",
+    "zh": "旋转目标检测",
+    "domains": [
+      "ai-86",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "rotated-object-detection"
+  },
+  {
+    "en": "Objectness Score",
+    "zh": "目标性得分",
+    "domains": [
+      "ai-86",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "objectness-score"
+  },
+  {
+    "en": "Average Precision",
+    "zh": "平均精度",
+    "domains": [
+      "ai-119",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "average-precision"
+  },
+  {
+    "en": "Mean Average Precision",
+    "zh": "平均平均精度",
+    "domains": [
+      "ai-119",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "mean-average-precision"
+  },
+  {
+    "en": "Precision–Recall Curve",
+    "zh": "精确率–召回率曲线",
+    "domains": [
+      "ai-119",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "precisionrecall-curve"
+  },
+  {
+    "en": "Average Recall",
+    "zh": "平均召回率",
+    "domains": [
+      "ai-119",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "average-recall"
+  },
+  {
+    "en": "Semantic Segmentation",
+    "zh": "语义分割",
+    "domains": [
+      "ai-90",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "semantic-segmentation"
+  },
+  {
+    "en": "Instance Segmentation",
+    "zh": "实例分割",
+    "domains": [
+      "ai-91",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "instance-segmentation"
+  },
+  {
+    "en": "Panoptic Segmentation",
+    "zh": "全景分割",
+    "domains": [
+      "ai-92",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "panoptic-segmentation"
+  },
+  {
+    "en": "Fully Convolutional Network",
+    "zh": "全卷积网络",
+    "domains": [
+      "ai-90",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "fully-convolutional-network"
+  },
+  {
+    "en": "U-Net",
+    "zh": "U-Net 分割网络",
+    "domains": [
+      "ai-90",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "u-net"
+  },
+  {
+    "en": "SegNet",
+    "zh": "SegNet 分割网络",
+    "domains": [
+      "ai-90",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "segnet"
+  },
+  {
+    "en": "DeepLab",
+    "zh": "DeepLab 分割网络",
+    "domains": [
+      "ai-90",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "deeplab"
+  },
+  {
+    "en": "DeepLabv3",
+    "zh": "DeepLabv3 分割网络",
+    "domains": [
+      "ai-90",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "deeplabv3"
+  }
+]

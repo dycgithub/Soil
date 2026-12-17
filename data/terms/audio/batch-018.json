@@ -1,0 +1,962 @@
+[
+  {
+    "en": "Mustache Distortion",
+    "zh": "波浪形畸变",
+    "domains": [
+      "audio-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "mustache-distortion"
+  },
+  {
+    "en": "Ghost Image",
+    "zh": "鬼影",
+    "domains": [
+      "audio-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ghost-image"
+  },
+  {
+    "en": "Veiling Glare",
+    "zh": "雾状眩光",
+    "domains": [
+      "audio-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "veiling-glare"
+  },
+  {
+    "en": "Halation",
+    "zh": "光晕扩散",
+    "domains": [
+      "audio-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "halation"
+  },
+  {
+    "en": "Cat's Eye Bokeh",
+    "zh": "猫眼光斑",
+    "domains": [
+      "audio-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cat-s-eye-bokeh"
+  },
+  {
+    "en": "Onion Ring Bokeh",
+    "zh": "洋葱圈光斑",
+    "domains": [
+      "audio-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "onion-ring-bokeh"
+  },
+  {
+    "en": "Swirly Bokeh",
+    "zh": "旋涡焦外",
+    "domains": [
+      "audio-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "swirly-bokeh"
+  },
+  {
+    "en": "Chromatic Fringing",
+    "zh": "彩边",
+    "domains": [
+      "audio-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "chromatic-fringing"
+  },
+  {
+    "en": "Decentering",
+    "zh": "镜片偏心",
+    "domains": [
+      "audio-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "decentering"
+  },
+  {
+    "en": "Focus Hunting",
+    "zh": "对焦拉风箱",
+    "domains": [
+      "audio-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "focus-hunting"
+  },
+  {
+    "en": "Field of Focus",
+    "zh": "合焦面",
+    "domains": [
+      "audio-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "field-of-focus"
+  },
+  {
+    "en": "Scheimpflug Principle",
+    "zh": "沙姆定律",
+    "domains": [
+      "audio-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "scheimpflug-principle"
+  },
+  {
+    "en": "Lens Element",
+    "zh": "镜片",
+    "domains": [
+      "audio-7"
+    ],
+    "technologies": [],
+    "types": [
+      "component"
+    ],
+    "id": "lens-element"
+  },
+  {
+    "en": "Lens Group",
+    "zh": "镜组",
+    "domains": [
+      "audio-7"
+    ],
+    "technologies": [],
+    "types": [
+      "component"
+    ],
+    "id": "lens-group"
+  },
+  {
+    "en": "Aspherical Element",
+    "zh": "非球面镜片",
+    "domains": [
+      "audio-7"
+    ],
+    "technologies": [],
+    "types": [
+      "component"
+    ],
+    "id": "aspherical-element"
+  },
+  {
+    "en": "Achromatic Doublet",
+    "zh": "消色差双胶合透镜",
+    "domains": [
+      "audio-7"
+    ],
+    "technologies": [],
+    "types": [
+      "component"
+    ],
+    "id": "achromatic-doublet"
+  },
+  {
+    "en": "Apochromatic Lens",
+    "zh": "复消色差镜头",
+    "domains": [
+      "audio-7"
+    ],
+    "technologies": [],
+    "types": [
+      "component"
+    ],
+    "id": "apochromatic-lens"
+  },
+  {
+    "en": "Low-Dispersion Glass",
+    "zh": "低色散玻璃",
+    "domains": [
+      "audio-7"
+    ],
+    "technologies": [],
+    "types": [
+      "component"
+    ],
+    "id": "low-dispersion-glass"
+  },
+  {
+    "en": "Fluorite Element",
+    "zh": "萤石镜片",
+    "domains": [
+      "audio-7"
+    ],
+    "technologies": [],
+    "types": [
+      "component"
+    ],
+    "id": "fluorite-element"
+  },
+  {
+    "en": "Anti-Reflective Coating",
+    "zh": "增透膜",
+    "domains": [
+      "audio-7"
+    ],
+    "technologies": [],
+    "types": [
+      "component"
+    ],
+    "id": "anti-reflective-coating"
+  },
+  {
+    "en": "Iris Diaphragm",
+    "zh": "虹膜光圈",
+    "domains": [
+      "audio-7"
+    ],
+    "technologies": [],
+    "types": [
+      "component"
+    ],
+    "id": "iris-diaphragm"
+  },
+  {
+    "en": "Aperture Blade",
+    "zh": "光圈叶片",
+    "domains": [
+      "audio-7"
+    ],
+    "technologies": [],
+    "types": [
+      "component"
+    ],
+    "id": "aperture-blade"
+  },
+  {
+    "en": "Floating Element",
+    "zh": "浮动镜组",
+    "domains": [
+      "audio-7"
+    ],
+    "technologies": [],
+    "types": [
+      "component"
+    ],
+    "id": "floating-element"
+  },
+  {
+    "en": "Fresnel Lens",
+    "zh": "菲涅尔透镜",
+    "domains": [
+      "audio-7"
+    ],
+    "technologies": [],
+    "types": [
+      "component"
+    ],
+    "id": "fresnel-lens"
+  },
+  {
+    "en": "Phase Detection Autofocus",
+    "zh": "相位检测自动对焦",
+    "domains": [
+      "audio-7"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "phase-detection-autofocus"
+  },
+  {
+    "en": "Contrast Detection Autofocus",
+    "zh": "反差检测自动对焦",
+    "domains": [
+      "audio-7"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "contrast-detection-autofocus"
+  },
+  {
+    "en": "Continuous Autofocus",
+    "zh": "连续自动对焦",
+    "domains": [
+      "audio-7"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "continuous-autofocus"
+  },
+  {
+    "en": "Single Autofocus",
+    "zh": "单次自动对焦",
+    "domains": [
+      "audio-7"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "single-autofocus"
+  },
+  {
+    "en": "Eye Autofocus",
+    "zh": "眼部自动对焦",
+    "domains": [
+      "audio-7"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "eye-autofocus"
+  },
+  {
+    "en": "Manual Focus",
+    "zh": "手动对焦",
+    "domains": [
+      "audio-7"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "manual-focus"
+  },
+  {
+    "en": "Zone Focusing",
+    "zh": "区域估焦",
+    "domains": [
+      "audio-7"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "zone-focusing"
+  },
+  {
+    "en": "Back-Button Focus",
+    "zh": "后键对焦",
+    "domains": [
+      "audio-7"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "back-button-focus"
+  },
+  {
+    "en": "Focus and Recompose",
+    "zh": "先对焦后构图",
+    "domains": [
+      "audio-7"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "focus-and-recompose"
+  },
+  {
+    "en": "Focus Peaking",
+    "zh": "峰值对焦",
+    "domains": [
+      "audio-7"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "focus-peaking"
+  },
+  {
+    "en": "Optical Image Stabilization",
+    "zh": "光学防抖",
+    "domains": [
+      "audio-7"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "optical-image-stabilization"
+  },
+  {
+    "en": "In-Body Image Stabilization",
+    "zh": "机身防抖",
+    "domains": [
+      "audio-7"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "in-body-image-stabilization"
+  },
+  {
+    "en": "Digital Stabilization",
+    "zh": "数字防抖",
+    "domains": [
+      "audio-7"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "digital-stabilization"
+  },
+  {
+    "en": "Stop Down",
+    "zh": "收小光圈",
+    "domains": [
+      "audio-7"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "stop-down"
+  },
+  {
+    "en": "Shoot Wide Open",
+    "zh": "全开光圈拍摄",
+    "domains": [
+      "audio-7"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "shoot-wide-open"
+  },
+  {
+    "en": "Proscenium Stage",
+    "zh": "镜框式舞台",
+    "domains": [
+      "audio-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "proscenium-stage"
+  },
+  {
+    "en": "Thrust Stage",
+    "zh": "伸出式舞台",
+    "domains": [
+      "audio-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "thrust-stage"
+  },
+  {
+    "en": "Arena Stage",
+    "zh": "中心式舞台",
+    "domains": [
+      "audio-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "arena-stage"
+  },
+  {
+    "en": "Traverse Stage",
+    "zh": "对列式舞台",
+    "domains": [
+      "audio-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "traverse-stage"
+  },
+  {
+    "en": "Black Box Theatre",
+    "zh": "黑匣子剧场",
+    "domains": [
+      "audio-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "black-box-theatre"
+  },
+  {
+    "en": "Site-Specific Theatre",
+    "zh": "特定场域戏剧",
+    "domains": [
+      "audio-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "site-specific-theatre"
+  },
+  {
+    "en": "Orchestra Pit",
+    "zh": "乐池",
+    "domains": [
+      "audio-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "orchestra-pit"
+  },
+  {
+    "en": "Apron Stage",
+    "zh": "台唇",
+    "domains": [
+      "audio-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "apron-stage"
+  },
+  {
+    "en": "Stage Wings",
+    "zh": "侧台幕后区",
+    "domains": [
+      "audio-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "stage-wings"
+  },
+  {
+    "en": "Fly Loft",
+    "zh": "舞台上空吊景区",
+    "domains": [
+      "audio-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "fly-loft"
+  },
+  {
+    "en": "Fly Rail",
+    "zh": "吊景操纵台",
+    "domains": [
+      "audio-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "fly-rail"
+  },
+  {
+    "en": "Prompt Corner",
+    "zh": "提词角",
+    "domains": [
+      "audio-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "prompt-corner"
+  },
+  {
+    "en": "Crossover",
+    "zh": "后台过场通道",
+    "domains": [
+      "audio-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "crossover"
+  },
+  {
+    "en": "Green Room",
+    "zh": "演员休息室",
+    "domains": [
+      "audio-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "green-room"
+  },
+  {
+    "en": "Backstage",
+    "zh": "后台",
+    "domains": [
+      "audio-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "backstage"
+  },
+  {
+    "en": "Front of House",
+    "zh": "前厅观众区",
+    "domains": [
+      "audio-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "front-of-house"
+  },
+  {
+    "en": "House Left",
+    "zh": "观众席左方",
+    "domains": [
+      "audio-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "house-left"
+  },
+  {
+    "en": "House Right",
+    "zh": "观众席右方",
+    "domains": [
+      "audio-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "house-right"
+  },
+  {
+    "en": "Center Stage",
+    "zh": "舞台中央",
+    "domains": [
+      "audio-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "center-stage"
+  },
+  {
+    "en": "Theatrical Flat",
+    "zh": "舞台景片",
+    "domains": [
+      "audio-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "theatrical-flat"
+  },
+  {
+    "en": "Cyclorama",
+    "zh": "天幕",
+    "domains": [
+      "audio-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cyclorama"
+  },
+  {
+    "en": "Main Drape",
+    "zh": "大幕",
+    "domains": [
+      "audio-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "main-drape"
+  },
+  {
+    "en": "Stage Border",
+    "zh": "横条幕",
+    "domains": [
+      "audio-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "stage-border"
+  },
+  {
+    "en": "Leg Curtain",
+    "zh": "侧条幕",
+    "domains": [
+      "audio-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "leg-curtain"
+  },
+  {
+    "en": "Traveler Curtain",
+    "zh": "对开幕",
+    "domains": [
+      "audio-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "traveler-curtain"
+  },
+  {
+    "en": "Fire Curtain",
+    "zh": "防火幕",
+    "domains": [
+      "audio-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "fire-curtain"
+  },
+  {
+    "en": "Stage Trap",
+    "zh": "舞台活板门",
+    "domains": [
+      "audio-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "stage-trap"
+  },
+  {
+    "en": "Revolving Stage",
+    "zh": "旋转舞台",
+    "domains": [
+      "audio-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "revolving-stage"
+  },
+  {
+    "en": "Stage Lift",
+    "zh": "升降台",
+    "domains": [
+      "audio-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "stage-lift"
+  },
+  {
+    "en": "Scenery Wagon",
+    "zh": "布景车",
+    "domains": [
+      "audio-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "scenery-wagon"
+  },
+  {
+    "en": "Raked Stage",
+    "zh": "斜坡舞台",
+    "domains": [
+      "audio-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "raked-stage"
+  },
+  {
+    "en": "Spike Mark",
+    "zh": "走位标记",
+    "domains": [
+      "audio-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "spike-mark"
+  },
+  {
+    "en": "Prompt Book",
+    "zh": "舞台监督提示本",
+    "domains": [
+      "audio-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "prompt-book"
+  },
+  {
+    "en": "Preset",
+    "zh": "预置场景",
+    "domains": [
+      "audio-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "preset"
+  },
+  {
+    "en": "Scene Change",
+    "zh": "换景",
+    "domains": [
+      "audio-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "scene-change"
+  },
+  {
+    "en": "Entrance",
+    "zh": "登场",
+    "domains": [
+      "audio-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "entrance"
+  },
+  {
+    "en": "Exit",
+    "zh": "退场",
+    "domains": [
+      "audio-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "exit"
+  },
+  {
+    "en": "Stage Picture",
+    "zh": "舞台画面",
+    "domains": [
+      "audio-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "stage-picture"
+  },
+  {
+    "en": "Tableau Vivant",
+    "zh": "活人画",
+    "domains": [
+      "audio-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tableau-vivant"
+  },
+  {
+    "en": "Stage Door",
+    "zh": "剧场后台入口",
+    "domains": [
+      "audio-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "stage-door"
+  },
+  {
+    "en": "Fourth Wall",
+    "zh": "第四堵墙",
+    "domains": [
+      "audio-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "fourth-wall"
+  }
+]

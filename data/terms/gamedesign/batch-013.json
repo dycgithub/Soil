@@ -1,0 +1,1111 @@
+[
+  {
+    "en": "Overlay Camera",
+    "zh": "叠加相机",
+    "domains": [
+      "gamedesign-2"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "overlay-camera"
+  },
+  {
+    "en": "Cinemachine Brain",
+    "zh": "相机大脑组件",
+    "domains": [
+      "gamedesign-2"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "cinemachine-brain"
+  },
+  {
+    "en": "FreeLook Camera",
+    "zh": "自由环视相机",
+    "domains": [
+      "gamedesign-2"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "freelook-camera"
+  },
+  {
+    "en": "State-Driven Camera",
+    "zh": "状态驱动相机",
+    "domains": [
+      "gamedesign-2"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "state-driven-camera"
+  },
+  {
+    "en": "ClearShot Camera",
+    "zh": "清晰视野相机",
+    "domains": [
+      "gamedesign-2"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "clearshot-camera"
+  },
+  {
+    "en": "Mixing Camera",
+    "zh": "混合相机",
+    "domains": [
+      "gamedesign-2"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "mixing-camera"
+  },
+  {
+    "en": "Blend List Camera",
+    "zh": "混合列表相机",
+    "domains": [
+      "gamedesign-2"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "blend-list-camera"
+  },
+  {
+    "en": "Cinemachine Impulse Source",
+    "zh": "相机脉冲源",
+    "domains": [
+      "gamedesign-2"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "cinemachine-impulse-source"
+  },
+  {
+    "en": "Cinemachine Impulse Listener",
+    "zh": "相机脉冲监听器",
+    "domains": [
+      "gamedesign-2"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "cinemachine-impulse-listener"
+  },
+  {
+    "en": "Orthographic Size",
+    "zh": "正交尺寸",
+    "domains": [
+      "gamedesign-3"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "orthographic-size"
+  },
+  {
+    "en": "Lens Shift",
+    "zh": "镜头偏移",
+    "domains": [
+      "gamedesign-3"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "lens-shift"
+  },
+  {
+    "en": "Sensor Size",
+    "zh": "传感器尺寸",
+    "domains": [
+      "gamedesign-3"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "sensor-size"
+  },
+  {
+    "en": "Gate Fit",
+    "zh": "画幅适配",
+    "domains": [
+      "gamedesign-3"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "gate-fit"
+  },
+  {
+    "en": "Viewport Rect",
+    "zh": "视口矩形",
+    "domains": [
+      "gamedesign-3"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "viewport-rect"
+  },
+  {
+    "en": "Culling Mask",
+    "zh": "剔除遮罩",
+    "domains": [
+      "gamedesign-3"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "culling-mask"
+  },
+  {
+    "en": "Layer Cull Distance",
+    "zh": "分层剔除距离",
+    "domains": [
+      "gamedesign-3"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "layer-cull-distance"
+  },
+  {
+    "en": "Camera Depth",
+    "zh": "相机深度",
+    "domains": [
+      "gamedesign-3"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "camera-depth"
+  },
+  {
+    "en": "Clear Flags",
+    "zh": "清除标志",
+    "domains": [
+      "gamedesign-3"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "clear-flags"
+  },
+  {
+    "en": "Target Display",
+    "zh": "目标显示器",
+    "domains": [
+      "gamedesign-3"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "target-display"
+  },
+  {
+    "en": "Target Texture",
+    "zh": "目标纹理",
+    "domains": [
+      "gamedesign-3"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "target-texture"
+  },
+  {
+    "en": "Camera Transform",
+    "zh": "相机变换",
+    "domains": [
+      "gamedesign-3"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "camera-transform"
+  },
+  {
+    "en": "Camera Speed",
+    "zh": "相机移动速度",
+    "domains": [
+      "gamedesign-3"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "camera-speed"
+  },
+  {
+    "en": "Rotation Speed",
+    "zh": "旋转速度",
+    "domains": [
+      "gamedesign-3"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "rotation-speed"
+  },
+  {
+    "en": "Zoom Speed",
+    "zh": "缩放速度",
+    "domains": [
+      "gamedesign-3"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "zoom-speed"
+  },
+  {
+    "en": "Mouse Sensitivity",
+    "zh": "鼠标灵敏度",
+    "domains": [
+      "gamedesign-3"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "mouse-sensitivity"
+  },
+  {
+    "en": "Invert Y Axis",
+    "zh": "反转纵轴",
+    "domains": [
+      "gamedesign-3"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "invert-y-axis"
+  },
+  {
+    "en": "Horizontal Field of View",
+    "zh": "水平视场角",
+    "domains": [
+      "gamedesign-3"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "horizontal-field-of-view"
+  },
+  {
+    "en": "Vertical Field of View",
+    "zh": "垂直视场角",
+    "domains": [
+      "gamedesign-3"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "vertical-field-of-view"
+  },
+  {
+    "en": "Follow Target",
+    "zh": "跟随目标",
+    "domains": [
+      "gamedesign-4"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "follow-target"
+  },
+  {
+    "en": "Binding Mode",
+    "zh": "绑定模式",
+    "domains": [
+      "gamedesign-4"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "binding-mode"
+  },
+  {
+    "en": "Lock to Target",
+    "zh": "锁定至目标",
+    "domains": [
+      "gamedesign-4"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "lock-to-target"
+  },
+  {
+    "en": "Third Person Follow",
+    "zh": "第三人称跟随",
+    "domains": [
+      "gamedesign-4"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "third-person-follow"
+  },
+  {
+    "en": "Orbital Follow",
+    "zh": "轨道跟随",
+    "domains": [
+      "gamedesign-4"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "orbital-follow"
+  },
+  {
+    "en": "Position Composer",
+    "zh": "位置构图器",
+    "domains": [
+      "gamedesign-4"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "position-composer"
+  },
+  {
+    "en": "Rotation Composer",
+    "zh": "旋转构图器",
+    "domains": [
+      "gamedesign-4"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "rotation-composer"
+  },
+  {
+    "en": "Hard Look At",
+    "zh": "硬性注视",
+    "domains": [
+      "gamedesign-4"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "hard-look-at"
+  },
+  {
+    "en": "Pan Tilt",
+    "zh": "水平垂直摇摄",
+    "domains": [
+      "gamedesign-4"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pan-tilt"
+  },
+  {
+    "en": "Spline Dolly",
+    "zh": "样条轨道车",
+    "domains": [
+      "gamedesign-4"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "spline-dolly"
+  },
+  {
+    "en": "Tracked Dolly",
+    "zh": "跟踪轨道车",
+    "domains": [
+      "gamedesign-4"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "tracked-dolly"
+  },
+  {
+    "en": "Path Position",
+    "zh": "路径位置",
+    "domains": [
+      "gamedesign-4"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "path-position"
+  },
+  {
+    "en": "Path Offset",
+    "zh": "轨道偏移",
+    "domains": [
+      "gamedesign-4"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "path-offset"
+  },
+  {
+    "en": "Auto Dolly",
+    "zh": "自动轨道定位",
+    "domains": [
+      "gamedesign-4"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "auto-dolly"
+  },
+  {
+    "en": "Shoulder Offset",
+    "zh": "肩部偏移",
+    "domains": [
+      "gamedesign-4"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "shoulder-offset"
+  },
+  {
+    "en": "Vertical Arm Length",
+    "zh": "垂直臂长",
+    "domains": [
+      "gamedesign-4"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "vertical-arm-length"
+  },
+  {
+    "en": "Camera Side",
+    "zh": "相机侧别",
+    "domains": [
+      "gamedesign-4"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "camera-side"
+  },
+  {
+    "en": "Camera Radius",
+    "zh": "相机半径",
+    "domains": [
+      "gamedesign-4"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "camera-radius"
+  },
+  {
+    "en": "Lookahead Time",
+    "zh": "前瞻时间",
+    "domains": [
+      "gamedesign-4"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "lookahead-time"
+  },
+  {
+    "en": "Lookahead Smoothing",
+    "zh": "前瞻平滑",
+    "domains": [
+      "gamedesign-4"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "lookahead-smoothing"
+  },
+  {
+    "en": "Position Damping",
+    "zh": "位置阻尼",
+    "domains": [
+      "gamedesign-4"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "position-damping"
+  },
+  {
+    "en": "Rotation Damping",
+    "zh": "旋转阻尼",
+    "domains": [
+      "gamedesign-4"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "rotation-damping"
+  },
+  {
+    "en": "Recentering Time",
+    "zh": "回正时间",
+    "domains": [
+      "gamedesign-4"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "recentering-time"
+  },
+  {
+    "en": "Recentering Wait Time",
+    "zh": "回正等待时长",
+    "domains": [
+      "gamedesign-4"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "recentering-wait-time"
+  },
+  {
+    "en": "Camera Confiner",
+    "zh": "相机限位器",
+    "domains": [
+      "gamedesign-5"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "camera-confiner"
+  },
+  {
+    "en": "Bounding Shape",
+    "zh": "边界形状",
+    "domains": [
+      "gamedesign-5"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "bounding-shape"
+  },
+  {
+    "en": "Bounding Volume",
+    "zh": "包围体",
+    "domains": [
+      "gamedesign-5"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "bounding-volume"
+  },
+  {
+    "en": "Confine Screen Edges",
+    "zh": "限制屏幕边缘",
+    "domains": [
+      "gamedesign-5"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "confine-screen-edges"
+  },
+  {
+    "en": "Oversize Window",
+    "zh": "超大视窗",
+    "domains": [
+      "gamedesign-5"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "oversize-window"
+  },
+  {
+    "en": "Camera Collider",
+    "zh": "相机碰撞器",
+    "domains": [
+      "gamedesign-5"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "camera-collider"
+  },
+  {
+    "en": "Minimum Distance from Target",
+    "zh": "距目标最小距离",
+    "domains": [
+      "gamedesign-5"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "minimum-distance-from-target"
+  },
+  {
+    "en": "Minimum Occlusion Time",
+    "zh": "最短遮挡时间",
+    "domains": [
+      "gamedesign-5"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "minimum-occlusion-time"
+  },
+  {
+    "en": "Optimal Target Distance",
+    "zh": "最佳目标距离",
+    "domains": [
+      "gamedesign-5"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "optimal-target-distance"
+  },
+  {
+    "en": "Shot Quality",
+    "zh": "镜头质量",
+    "domains": [
+      "gamedesign-5"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "shot-quality"
+  },
+  {
+    "en": "Camera Collision Filter",
+    "zh": "相机碰撞过滤器",
+    "domains": [
+      "gamedesign-5"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "camera-collision-filter"
+  },
+  {
+    "en": "Wall Clipping",
+    "zh": "穿墙显示",
+    "domains": [
+      "gamedesign-5"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "wall-clipping"
+  },
+  {
+    "en": "Camera Blocking Volume",
+    "zh": "相机阻挡体积",
+    "domains": [
+      "gamedesign-5"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "camera-blocking-volume"
+  },
+  {
+    "en": "Tracked Object Offset",
+    "zh": "跟踪对象偏移",
+    "domains": [
+      "gamedesign-6"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "tracked-object-offset"
+  },
+  {
+    "en": "Group Center",
+    "zh": "组中心",
+    "domains": [
+      "gamedesign-6"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "group-center"
+  },
+  {
+    "en": "Group Average",
+    "zh": "组加权平均位置",
+    "domains": [
+      "gamedesign-6"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "group-average"
+  },
+  {
+    "en": "Target Weight",
+    "zh": "目标权重",
+    "domains": [
+      "gamedesign-6"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "target-weight"
+  },
+  {
+    "en": "Framing Mode",
+    "zh": "构图模式",
+    "domains": [
+      "gamedesign-6"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "framing-mode"
+  },
+  {
+    "en": "Adjustment Mode",
+    "zh": "调整模式",
+    "domains": [
+      "gamedesign-6"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "adjustment-mode"
+  },
+  {
+    "en": "Composition Guides",
+    "zh": "构图参考线",
+    "domains": [
+      "gamedesign-6"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "composition-guides"
+  },
+  {
+    "en": "Immersion",
+    "zh": "沉浸感",
+    "domains": [
+      "gamedesign-40",
+      "gamedesign-35",
+      "engine-23"
+    ],
+    "technologies": [],
+    "types": [
+      "concept",
+      "game-tag"
+    ],
+    "id": "immersion"
+  },
+  {
+    "en": "Presence",
+    "zh": "临场感",
+    "domains": [
+      "gamedesign-40",
+      "engine-24"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "presence"
+  },
+  {
+    "en": "Player Agency",
+    "zh": "玩家能动性",
+    "domains": [
+      "gamedesign-40"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "player-agency"
+  },
+  {
+    "en": "Player Autonomy",
+    "zh": "玩家自主性",
+    "domains": [
+      "gamedesign-40"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "player-autonomy"
+  },
+  {
+    "en": "Sense of Mastery",
+    "zh": "掌控感",
+    "domains": [
+      "gamedesign-40"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sense-of-mastery"
+  },
+  {
+    "en": "Sensory Immersion",
+    "zh": "感官沉浸",
+    "domains": [
+      "gamedesign-40"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sensory-immersion"
+  },
+  {
+    "en": "Imaginative Immersion",
+    "zh": "想象沉浸",
+    "domains": [
+      "gamedesign-40",
+      "gamedesign-43"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "imaginative-immersion"
+  },
+  {
+    "en": "Challenge-Based Immersion",
+    "zh": "挑战式沉浸",
+    "domains": [
+      "gamedesign-40"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "challenge-based-immersion"
+  }
+]

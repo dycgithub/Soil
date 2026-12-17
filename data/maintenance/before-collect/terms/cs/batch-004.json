@@ -1,0 +1,1247 @@
+[
+  {
+    "en": "PostgreSQL",
+    "zh": "PostgreSQL 对象关系数据库",
+    "domains": [
+      "cs-10",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "postgresql"
+  },
+  {
+    "en": "MySQL",
+    "zh": "MySQL 关系数据库",
+    "domains": [
+      "cs-10",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "mysql"
+  },
+  {
+    "en": "MariaDB",
+    "zh": "MariaDB 关系数据库",
+    "domains": [
+      "cs-10",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "mariadb"
+  },
+  {
+    "en": "Microsoft SQL Server",
+    "zh": "微软 SQL Server 数据库",
+    "domains": [
+      "cs-10",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "microsoft-sql-server"
+  },
+  {
+    "en": "Redis",
+    "zh": "Redis 内存数据存储",
+    "domains": [
+      "cs-10",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "redis"
+  },
+  {
+    "en": "MongoDB",
+    "zh": "MongoDB 文档数据库",
+    "domains": [
+      "cs-10",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "mongodb"
+  },
+  {
+    "en": "Apache Cassandra",
+    "zh": "Apache Cassandra 宽列数据库",
+    "domains": [
+      "cs-10",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "apache-cassandra"
+  },
+  {
+    "en": "RocksDB",
+    "zh": "RocksDB 嵌入式键值存储",
+    "domains": [
+      "cs-10",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "rocksdb"
+  },
+  {
+    "en": "LevelDB",
+    "zh": "LevelDB 键值存储",
+    "domains": [
+      "cs-10",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "leveldb"
+  },
+  {
+    "en": "ClickHouse",
+    "zh": "ClickHouse 列式数据库",
+    "domains": [
+      "cs-10",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "clickhouse"
+  },
+  {
+    "en": "DuckDB",
+    "zh": "DuckDB 分析型数据库",
+    "domains": [
+      "cs-10",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "duckdb"
+  },
+  {
+    "en": "Neo4j",
+    "zh": "Neo4j 图数据库",
+    "domains": [
+      "cs-10",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "neo4j"
+  },
+  {
+    "en": "Amazon DynamoDB",
+    "zh": "Amazon DynamoDB 托管数据库",
+    "domains": [
+      "cs-10",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "amazon-dynamodb"
+  },
+  {
+    "en": "Cloud Firestore",
+    "zh": "Cloud Firestore 云文档数据库",
+    "domains": [
+      "cs-10",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "cloud-firestore"
+  },
+  {
+    "en": "Relational Model",
+    "zh": "关系模型",
+    "domains": [
+      "cs-11",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "relational-model"
+  },
+  {
+    "en": "Database Schema",
+    "zh": "数据库模式",
+    "domains": [
+      "cs-11",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "database-schema"
+  },
+  {
+    "en": "Database Table",
+    "zh": "数据库表",
+    "domains": [
+      "cs-11",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "database-table"
+  },
+  {
+    "en": "Table Row",
+    "zh": "数据行",
+    "domains": [
+      "cs-11",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "table-row"
+  },
+  {
+    "en": "Table Column",
+    "zh": "数据列",
+    "domains": [
+      "cs-11",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "table-column"
+  },
+  {
+    "en": "Tuple",
+    "zh": "元组",
+    "domains": [
+      "cs-11",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "tuple"
+  },
+  {
+    "en": "Record",
+    "zh": "记录",
+    "domains": [
+      "cs-11",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "record"
+  },
+  {
+    "en": "Field",
+    "zh": "字段",
+    "domains": [
+      "cs-11",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "field"
+  },
+  {
+    "en": "Primary Key",
+    "zh": "主键",
+    "domains": [
+      "cs-11",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "primary-key"
+  },
+  {
+    "en": "Foreign Key",
+    "zh": "外键",
+    "domains": [
+      "cs-11",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "foreign-key"
+  },
+  {
+    "en": "Candidate Key",
+    "zh": "候选键",
+    "domains": [
+      "cs-11",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "candidate-key"
+  },
+  {
+    "en": "Superkey",
+    "zh": "超键",
+    "domains": [
+      "cs-11",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "superkey"
+  },
+  {
+    "en": "Composite Key",
+    "zh": "复合键",
+    "domains": [
+      "cs-11",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "composite-key"
+  },
+  {
+    "en": "Natural Key",
+    "zh": "自然键",
+    "domains": [
+      "cs-11",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "natural-key"
+  },
+  {
+    "en": "Surrogate Key",
+    "zh": "代理键",
+    "domains": [
+      "cs-11",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "surrogate-key"
+  },
+  {
+    "en": "Unique Constraint",
+    "zh": "唯一性约束",
+    "domains": [
+      "cs-11",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "unique-constraint"
+  },
+  {
+    "en": "Check Constraint",
+    "zh": "检查约束",
+    "domains": [
+      "cs-11",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "check-constraint"
+  },
+  {
+    "en": "Not Null Constraint",
+    "zh": "非空约束",
+    "domains": [
+      "cs-11",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "not-null-constraint"
+  },
+  {
+    "en": "Default Value",
+    "zh": "默认值",
+    "domains": [
+      "cs-11",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "default-value"
+  },
+  {
+    "en": "Referential Integrity",
+    "zh": "参照完整性",
+    "domains": [
+      "cs-11",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "referential-integrity"
+  },
+  {
+    "en": "Entity Integrity",
+    "zh": "实体完整性",
+    "domains": [
+      "cs-11",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "entity-integrity"
+  },
+  {
+    "en": "Functional Dependency",
+    "zh": "函数依赖",
+    "domains": [
+      "cs-11",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "functional-dependency"
+  },
+  {
+    "en": "Multivalued Dependency",
+    "zh": "多值依赖",
+    "domains": [
+      "cs-11",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "multivalued-dependency"
+  },
+  {
+    "en": "First Normal Form",
+    "zh": "第一范式",
+    "domains": [
+      "cs-11",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "1NF"
+    ],
+    "id": "first-normal-form"
+  },
+  {
+    "en": "Second Normal Form",
+    "zh": "第二范式",
+    "domains": [
+      "cs-11",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "2NF"
+    ],
+    "id": "second-normal-form"
+  },
+  {
+    "en": "Third Normal Form",
+    "zh": "第三范式",
+    "domains": [
+      "cs-11",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "3NF"
+    ],
+    "id": "third-normal-form"
+  },
+  {
+    "en": "Boyce-Codd Normal Form",
+    "zh": "巴斯–科德范式",
+    "domains": [
+      "cs-11",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "BCNF"
+    ],
+    "id": "boyce-codd-normal-form"
+  },
+  {
+    "en": "Fourth Normal Form",
+    "zh": "第四范式",
+    "domains": [
+      "cs-11",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "4NF"
+    ],
+    "id": "fourth-normal-form"
+  },
+  {
+    "en": "Fifth Normal Form",
+    "zh": "第五范式",
+    "domains": [
+      "cs-11",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "5NF"
+    ],
+    "id": "fifth-normal-form"
+  },
+  {
+    "en": "One-to-One Relationship",
+    "zh": "一对一关系",
+    "domains": [
+      "cs-11",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "one-to-one-relationship"
+  },
+  {
+    "en": "One-to-Many Relationship",
+    "zh": "一对多关系",
+    "domains": [
+      "cs-11",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "one-to-many-relationship"
+  },
+  {
+    "en": "Many-to-Many Relationship",
+    "zh": "多对多关系",
+    "domains": [
+      "cs-11",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "many-to-many-relationship"
+  },
+  {
+    "en": "Junction Table",
+    "zh": "关联表",
+    "domains": [
+      "cs-11",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "junction-table"
+  },
+  {
+    "en": "Database View",
+    "zh": "数据库视图",
+    "domains": [
+      "cs-11",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "database-view"
+  },
+  {
+    "en": "Materialized View",
+    "zh": "物化视图",
+    "domains": [
+      "cs-11",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "materialized-view"
+  },
+  {
+    "en": "Generated Column",
+    "zh": "生成列",
+    "domains": [
+      "cs-11",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "generated-column"
+  },
+  {
+    "en": "Auto-Increment",
+    "zh": "自增列",
+    "domains": [
+      "cs-11",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "auto-increment"
+  },
+  {
+    "en": "Database Sequence",
+    "zh": "数据库序列",
+    "domains": [
+      "cs-11",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "database-sequence"
+  },
+  {
+    "en": "Binary Large Object",
+    "zh": "二进制大对象",
+    "domains": [
+      "cs-11",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "BLOB"
+    ],
+    "id": "binary-large-object"
+  },
+  {
+    "en": "Character Large Object",
+    "zh": "字符大对象",
+    "domains": [
+      "cs-11",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "CLOB"
+    ],
+    "id": "character-large-object"
+  },
+  {
+    "en": "Null Value",
+    "zh": "空值",
+    "domains": [
+      "cs-11",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "null-value"
+  },
+  {
+    "en": "Star Schema",
+    "zh": "星型模式",
+    "domains": [
+      "cs-11",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "star-schema"
+  },
+  {
+    "en": "Snowflake Schema",
+    "zh": "雪花模式",
+    "domains": [
+      "cs-11",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "snowflake-schema"
+  },
+  {
+    "en": "Fact Table",
+    "zh": "事实表",
+    "domains": [
+      "cs-11",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "fact-table"
+  },
+  {
+    "en": "Dimension Table",
+    "zh": "维度表",
+    "domains": [
+      "cs-11",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "dimension-table"
+  },
+  {
+    "en": "Slowly Changing Dimension",
+    "zh": "缓慢变化维",
+    "domains": [
+      "cs-11",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "SCD"
+    ],
+    "id": "slowly-changing-dimension"
+  },
+  {
+    "en": "Database Normalization",
+    "zh": "数据库规范化",
+    "domains": [
+      "cs-11",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "database-normalization"
+  },
+  {
+    "en": "Denormalization",
+    "zh": "反规范化",
+    "domains": [
+      "cs-11",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "denormalization"
+  },
+  {
+    "en": "Schema Migration",
+    "zh": "数据库模式迁移",
+    "domains": [
+      "cs-11",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "schema-migration"
+  },
+  {
+    "en": "Object-Relational Mapping",
+    "zh": "对象关系映射",
+    "domains": [
+      "cs-11",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "method"
+    ],
+    "aliases": [
+      "ORM"
+    ],
+    "id": "object-relational-mapping"
+  },
+  {
+    "en": "Schema Evolution",
+    "zh": "模式演化",
+    "domains": [
+      "cs-11",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "schema-evolution"
+  },
+  {
+    "en": "Cascading Delete",
+    "zh": "级联删除",
+    "domains": [
+      "cs-11",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "cascading-delete"
+  },
+  {
+    "en": "Structured Query Language",
+    "zh": "结构化查询语言",
+    "domains": [
+      "cs-sql",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "SQL"
+    ],
+    "id": "structured-query-language"
+  },
+  {
+    "en": "Data Definition Language",
+    "zh": "数据定义语言",
+    "domains": [
+      "cs-sql",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "DDL"
+    ],
+    "id": "data-definition-language"
+  },
+  {
+    "en": "Data Manipulation Language",
+    "zh": "数据操纵语言",
+    "domains": [
+      "cs-sql",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "DML"
+    ],
+    "id": "data-manipulation-language"
+  },
+  {
+    "en": "Data Control Language",
+    "zh": "数据控制语言",
+    "domains": [
+      "cs-sql",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "DCL"
+    ],
+    "id": "data-control-language"
+  },
+  {
+    "en": "Transaction Control Language",
+    "zh": "事务控制语言",
+    "domains": [
+      "cs-sql",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "TCL"
+    ],
+    "id": "transaction-control-language"
+  },
+  {
+    "en": "Select Statement",
+    "zh": "查询语句",
+    "domains": [
+      "cs-sql",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "select-statement"
+  },
+  {
+    "en": "Insert Statement",
+    "zh": "插入语句",
+    "domains": [
+      "cs-sql",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "insert-statement"
+  },
+  {
+    "en": "Update Statement",
+    "zh": "更新语句",
+    "domains": [
+      "cs-sql",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "update-statement"
+  },
+  {
+    "en": "Delete Statement",
+    "zh": "删除语句",
+    "domains": [
+      "cs-sql",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "delete-statement"
+  },
+  {
+    "en": "Upsert",
+    "zh": "插入或更新",
+    "domains": [
+      "cs-sql",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "upsert"
+  },
+  {
+    "en": "Merge Statement",
+    "zh": "合并语句",
+    "domains": [
+      "cs-sql",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "merge-statement"
+  },
+  {
+    "en": "Having Clause",
+    "zh": "分组过滤子句",
+    "domains": [
+      "cs-sql",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "having-clause"
+  },
+  {
+    "en": "Distinct Keyword",
+    "zh": "去重关键字",
+    "domains": [
+      "cs-sql",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "distinct-keyword"
+  },
+  {
+    "en": "Left Outer Join",
+    "zh": "左外连接",
+    "domains": [
+      "cs-sql",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "left-outer-join"
+  }
+]

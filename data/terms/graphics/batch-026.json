@@ -1,0 +1,1067 @@
+[
+  {
+    "en": "Affine Combination",
+    "zh": "仿射组合",
+    "domains": [
+      "graphics-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "affine-combination"
+  },
+  {
+    "en": "Trilinear Coordinates",
+    "zh": "重心三线坐标",
+    "domains": [
+      "graphics-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "trilinear-coordinates"
+  },
+  {
+    "en": "Bilinear Coordinates",
+    "zh": "双线性坐标",
+    "domains": [
+      "graphics-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bilinear-coordinates"
+  },
+  {
+    "en": "Projective Space",
+    "zh": "射影空间",
+    "domains": [
+      "graphics-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "projective-space"
+  },
+  {
+    "en": "Triple Product",
+    "zh": "三重积",
+    "domains": [
+      "graphics-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "triple-product"
+  },
+  {
+    "en": "Block Matrix",
+    "zh": "分块矩阵",
+    "domains": [
+      "graphics-28",
+      "matrix-operations"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "block-matrix"
+  },
+  {
+    "en": "NURBS Curve",
+    "zh": "NURBS曲线",
+    "domains": [
+      "graphics-36"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "nurbs-curve"
+  },
+  {
+    "en": "Hermite Curve",
+    "zh": "Hermite曲线",
+    "domains": [
+      "graphics-36"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "hermite-curve"
+  },
+  {
+    "en": "Natural Spline",
+    "zh": "自然样条",
+    "domains": [
+      "graphics-36"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "natural-spline"
+  },
+  {
+    "en": "De Casteljau Algorithm",
+    "zh": "deCasteljau算法",
+    "domains": [
+      "graphics-36"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "de-casteljau-algorithm"
+  },
+  {
+    "en": "de Boor Algorithm",
+    "zh": "deBoor算法",
+    "domains": [
+      "graphics-36"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "de-boor-algorithm"
+  },
+  {
+    "en": "Curve Degree",
+    "zh": "曲线次数",
+    "domains": [
+      "graphics-36"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "curve-degree"
+  },
+  {
+    "en": "Rank Matrix",
+    "zh": "Rank矩阵秩",
+    "domains": [
+      "graphics-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "rank-matrix"
+  },
+  {
+    "en": "Matrix Pseudoinverse",
+    "zh": "矩阵伪逆",
+    "domains": [
+      "graphics-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "matrix-pseudoinverse"
+  },
+  {
+    "en": "QR Iteration",
+    "zh": "QR迭代",
+    "domains": [
+      "graphics-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "qr-iteration"
+  },
+  {
+    "en": "Time Domain",
+    "zh": "时域",
+    "domains": [
+      "graphics-67"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "time-domain"
+  },
+  {
+    "en": "Nyquist Sampling Theorem",
+    "zh": "奈奎斯特采样定理",
+    "domains": [
+      "graphics-61"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "nyquist-sampling-theorem"
+  },
+  {
+    "en": "Sampling Frequency",
+    "zh": "采样频率",
+    "domains": [
+      "graphics-61"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sampling-frequency"
+  },
+  {
+    "en": "Monte Carlo Sampling",
+    "zh": "蒙特卡洛采样",
+    "domains": [
+      "graphics-61"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "monte-carlo-sampling"
+  },
+  {
+    "en": "Importance Resampling",
+    "zh": "重要性重采样",
+    "domains": [
+      "graphics-61"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "importance-resampling"
+  },
+  {
+    "en": "Supersampling",
+    "zh": "超采样",
+    "domains": [
+      "graphics-61"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "supersampling"
+  },
+  {
+    "en": "Multisampling",
+    "zh": "多重采样",
+    "domains": [
+      "graphics-61"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "multisampling"
+  },
+  {
+    "en": "BVH Traversal",
+    "zh": "BVH遍历",
+    "domains": [
+      "graphics-47"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bvh-traversal"
+  },
+  {
+    "en": "Cell And Portal",
+    "zh": "单元与门户",
+    "domains": [
+      "graphics-47"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cell-and-portal"
+  },
+  {
+    "en": "sRGB Color Space",
+    "zh": "sRGB色彩空间",
+    "domains": [
+      "graphics-65"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "srgb-color-space"
+  },
+  {
+    "en": "Taylor Remainder",
+    "zh": "泰勒余项",
+    "domains": [
+      "graphics-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "taylor-remainder"
+  },
+  {
+    "en": "Finite Difference",
+    "zh": "有限差分",
+    "domains": [
+      "graphics-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "finite-difference"
+  },
+  {
+    "en": "Richardson Extrapolation",
+    "zh": "Richardson外推",
+    "domains": [
+      "graphics-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "richardson-extrapolation"
+  },
+  {
+    "en": "Offline Rendering",
+    "zh": "离线渲染",
+    "domains": [
+      "graphics-71"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "offline-rendering"
+  },
+  {
+    "en": "Out-of-Core Rendering",
+    "zh": "核外渲染",
+    "domains": [
+      "graphics-71"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "out-of-core-rendering"
+  },
+  {
+    "en": "Distributed Rendering",
+    "zh": "分布式渲染",
+    "domains": [
+      "graphics-71"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "distributed-rendering"
+  },
+  {
+    "en": "Direct3D Device",
+    "zh": "Direct3D设备",
+    "domains": [
+      "graphics-directx"
+    ],
+    "technologies": [
+      "directx"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "direct3d-device"
+  },
+  {
+    "en": "Stream Output Stage",
+    "zh": "流输出阶段",
+    "domains": [
+      "graphics-directx"
+    ],
+    "technologies": [
+      "directx"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "stream-output-stage"
+  },
+  {
+    "en": "Rasterizer Ordered View",
+    "zh": "光栅器有序视图",
+    "domains": [
+      "graphics-directx"
+    ],
+    "technologies": [
+      "directx"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "rasterizer-ordered-view"
+  },
+  {
+    "en": "Pixel Buffer Object",
+    "zh": "像素缓冲对象",
+    "domains": [
+      "graphics-opengl"
+    ],
+    "technologies": [
+      "opengl"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "pixel-buffer-object"
+  },
+  {
+    "en": "OpenGL Context",
+    "zh": "OpenGL上下文",
+    "domains": [
+      "graphics-opengl"
+    ],
+    "technologies": [
+      "opengl"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "opengl-context"
+  },
+  {
+    "en": "Transform Feedback Object",
+    "zh": "变换反馈对象",
+    "domains": [
+      "graphics-opengl"
+    ],
+    "technologies": [
+      "opengl"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "transform-feedback-object"
+  },
+  {
+    "en": "Sampler Object",
+    "zh": "采样器对象",
+    "domains": [
+      "graphics-opengl"
+    ],
+    "technologies": [
+      "opengl"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "sampler-object"
+  },
+  {
+    "en": "Vulkan Instance",
+    "zh": "Vulkan实例",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "vulkan-instance"
+  },
+  {
+    "en": "Physical Device",
+    "zh": "物理设备",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "physical-device"
+  },
+  {
+    "en": "Logical Device",
+    "zh": "逻辑设备",
+    "domains": [
+      "graphics-vulkan"
+    ],
+    "technologies": [
+      "vulkan"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "logical-device"
+  },
+  {
+    "en": "Metal Performance Shaders",
+    "zh": "Metal性能着色器",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "metal-performance-shaders"
+  },
+  {
+    "en": "Metal Argument Buffer",
+    "zh": "Metal参数缓冲区",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "metal-argument-buffer"
+  },
+  {
+    "en": "Tile Shader",
+    "zh": "瓦片着色器",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "tile-shader"
+  },
+  {
+    "en": "Render Command Encoder",
+    "zh": "渲染命令编码器",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "render-command-encoder"
+  },
+  {
+    "en": "Blit Command Encoder",
+    "zh": "拷贝命令编码器",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "blit-command-encoder"
+  },
+  {
+    "en": "Metal Library",
+    "zh": "Metal着色器库",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "metal-library"
+  },
+  {
+    "en": "Indirect Command Buffer",
+    "zh": "间接命令缓冲区",
+    "domains": [
+      "graphics-metal"
+    ],
+    "technologies": [
+      "metal"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "indirect-command-buffer"
+  },
+  {
+    "en": "WebGL Context Loss",
+    "zh": "WebGL上下文丢失",
+    "domains": [
+      "graphics-webgl"
+    ],
+    "technologies": [
+      "webgl"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "webgl-context-loss"
+  },
+  {
+    "en": "WebGL Shader Precision Format",
+    "zh": "WebGL着色器精度格式",
+    "domains": [
+      "graphics-webgl"
+    ],
+    "technologies": [
+      "webgl"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "webgl-shader-precision-format"
+  },
+  {
+    "en": "GPU Error Scope",
+    "zh": "GPU错误作用域",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "gpu-error-scope"
+  },
+  {
+    "en": "External Texture",
+    "zh": "外部纹理",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "external-texture"
+  },
+  {
+    "en": "hashed grid",
+    "zh": "哈希网格",
+    "domains": [
+      "graphics-47"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "hashed-grid"
+  },
+  {
+    "en": "refit BVH",
+    "zh": "重拟合BVH",
+    "domains": [
+      "graphics-47"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "refit-bvh"
+  },
+  {
+    "en": "rebuild BVH",
+    "zh": "重建BVH",
+    "domains": [
+      "graphics-47"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "rebuild-bvh"
+  },
+  {
+    "en": "HLBVH",
+    "zh": "层级线性BVH",
+    "domains": [
+      "graphics-47"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "hlbvh"
+  },
+  {
+    "en": "quantized BVH",
+    "zh": "量化BVH",
+    "domains": [
+      "graphics-47"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "quantized-bvh"
+  },
+  {
+    "en": "wide BVH",
+    "zh": "宽BVH",
+    "domains": [
+      "graphics-47"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "wide-bvh"
+  },
+  {
+    "en": "linear octree",
+    "zh": "线性八叉树",
+    "domains": [
+      "graphics-47"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "linear-octree"
+  },
+  {
+    "en": "pointerless octree",
+    "zh": "无指针八叉树",
+    "domains": [
+      "graphics-47"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "pointerless-octree"
+  },
+  {
+    "en": "bounding interval hierarchy",
+    "zh": "包围区间层次结构",
+    "domains": [
+      "graphics-47"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "bounding-interval-hierarchy"
+  },
+  {
+    "en": "split BVH",
+    "zh": "分割BVH",
+    "domains": [
+      "graphics-47"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "split-bvh"
+  },
+  {
+    "en": "object split BVH",
+    "zh": "对象分割BVH",
+    "domains": [
+      "graphics-47"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "object-split-bvh"
+  },
+  {
+    "en": "volume hierarchy",
+    "zh": "体层次结构",
+    "domains": [
+      "graphics-47"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "volume-hierarchy"
+  },
+  {
+    "en": "cone hierarchy",
+    "zh": "锥层次结构",
+    "domains": [
+      "graphics-47"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "cone-hierarchy"
+  },
+  {
+    "en": "ray binning",
+    "zh": "射线分箱",
+    "domains": [
+      "graphics-47"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "ray-binning"
+  },
+  {
+    "en": "ray reordering",
+    "zh": "射线重排",
+    "domains": [
+      "graphics-47"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "ray-reordering"
+  },
+  {
+    "en": "surface scattering",
+    "zh": "表面散射",
+    "domains": [
+      "graphics-brdf"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "surface-scattering"
+  },
+  {
+    "en": "volume scattering",
+    "zh": "体散射",
+    "domains": [
+      "graphics-brdf"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "volume-scattering"
+  },
+  {
+    "en": "elastic scattering",
+    "zh": "弹性散射",
+    "domains": [
+      "graphics-brdf"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "elastic-scattering"
+  },
+  {
+    "en": "inelastic scattering",
+    "zh": "非弹性散射",
+    "domains": [
+      "graphics-brdf"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "inelastic-scattering"
+  },
+  {
+    "en": "Fresnel reflection",
+    "zh": "菲涅耳反射",
+    "domains": [
+      "graphics-brdf"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "fresnel-reflection"
+  },
+  {
+    "en": "Fresnel transmittance",
+    "zh": "菲涅耳透射",
+    "domains": [
+      "graphics-brdf"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "fresnel-transmittance"
+  },
+  {
+    "en": "Fresnel-Schlick approximation",
+    "zh": "Fresnel-Schlick近似",
+    "domains": [
+      "graphics-brdf"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "fresnel-schlick-approximation"
+  },
+  {
+    "en": "exact Fresnel equations",
+    "zh": "精确菲涅耳方程",
+    "domains": [
+      "graphics-brdf"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "exact-fresnel-equations"
+  },
+  {
+    "en": "refraction vector",
+    "zh": "折射向量",
+    "domains": [
+      "graphics-brdf"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "refraction-vector"
+  },
+  {
+    "en": "reflection vector",
+    "zh": "反射向量",
+    "domains": [
+      "graphics-brdf"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "reflection-vector"
+  },
+  {
+    "en": "visible normal",
+    "zh": "可见法线",
+    "domains": [
+      "graphics-brdf"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "visible-normal"
+  },
+  {
+    "en": "geometry shadowing function",
+    "zh": "几何遮蔽函数",
+    "domains": [
+      "graphics-brdf"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "geometry-shadowing-function"
+  },
+  {
+    "en": "masking function",
+    "zh": "遮蔽函数",
+    "domains": [
+      "graphics-brdf"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "masking-function"
+  }
+]

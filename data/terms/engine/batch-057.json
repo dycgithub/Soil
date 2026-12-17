@@ -1,0 +1,1126 @@
+[
+  {
+    "en": "World-Locked Interaction",
+    "zh": "世界锁定交互",
+    "domains": [
+      "engine-34"
+    ],
+    "technologies": [
+      "spatial-computing"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "world-locked-interaction"
+  },
+  {
+    "en": "Object-Locked Interaction",
+    "zh": "物体锁定交互",
+    "domains": [
+      "engine-34"
+    ],
+    "technologies": [
+      "spatial-computing"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "object-locked-interaction"
+  },
+  {
+    "en": "Body-Locked UI",
+    "zh": "身体锁定界面",
+    "domains": [
+      "engine-ui"
+    ],
+    "technologies": [
+      "spatial-computing"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "body-locked-ui"
+  },
+  {
+    "en": "Gaze-Driven UI",
+    "zh": "注视驱动界面",
+    "domains": [
+      "engine-ui"
+    ],
+    "technologies": [
+      "spatial-computing"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gaze-driven-ui"
+  },
+  {
+    "en": "Hand Menu",
+    "zh": "手部菜单",
+    "domains": [
+      "engine-ui"
+    ],
+    "technologies": [
+      "spatial-computing"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "hand-menu"
+  },
+  {
+    "en": "Spatial Panel",
+    "zh": "空间面板",
+    "domains": [
+      "engine-ui"
+    ],
+    "technologies": [
+      "spatial-computing"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "spatial-panel"
+  },
+  {
+    "en": "Volumetric UI",
+    "zh": "体积界面",
+    "domains": [
+      "engine-ui"
+    ],
+    "technologies": [
+      "spatial-computing"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "volumetric-ui"
+  },
+  {
+    "en": "Persistent UI",
+    "zh": "持久界面",
+    "domains": [
+      "engine-ui"
+    ],
+    "technologies": [
+      "spatial-computing"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "persistent-ui"
+  },
+  {
+    "en": "Smooth Locomotion",
+    "zh": "平滑移动",
+    "domains": [
+      "engine-35"
+    ],
+    "technologies": [
+      "spatial-computing"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "smooth-locomotion"
+  },
+  {
+    "en": "Arm Swing Locomotion",
+    "zh": "摆臂移动",
+    "domains": [
+      "engine-35"
+    ],
+    "technologies": [
+      "spatial-computing"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "arm-swing-locomotion"
+  },
+  {
+    "en": "Dash Locomotion",
+    "zh": "冲刺移动",
+    "domains": [
+      "engine-35"
+    ],
+    "technologies": [
+      "spatial-computing"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "dash-locomotion"
+  },
+  {
+    "en": "Climbing Locomotion",
+    "zh": "攀爬移动",
+    "domains": [
+      "engine-35"
+    ],
+    "technologies": [
+      "spatial-computing"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "climbing-locomotion"
+  },
+  {
+    "en": "Vehicle Locomotion",
+    "zh": "载具移动",
+    "domains": [
+      "engine-35"
+    ],
+    "technologies": [
+      "spatial-computing"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "vehicle-locomotion"
+  },
+  {
+    "en": "Room-Scale Locomotion",
+    "zh": "房间规模移动",
+    "domains": [
+      "engine-35"
+    ],
+    "technologies": [
+      "spatial-computing"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "room-scale-locomotion"
+  },
+  {
+    "en": "Natural Walking",
+    "zh": "自然行走",
+    "domains": [
+      "engine-35"
+    ],
+    "technologies": [
+      "spatial-computing"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "natural-walking"
+  },
+  {
+    "en": "Locomotion Comfort",
+    "zh": "移动舒适性",
+    "domains": [
+      "engine-35"
+    ],
+    "technologies": [
+      "spatial-computing"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "locomotion-comfort"
+  },
+  {
+    "en": "Teleport Arc",
+    "zh": "传送弧线",
+    "domains": [
+      "engine-36"
+    ],
+    "technologies": [
+      "spatial-computing"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "teleport-arc"
+  },
+  {
+    "en": "Teleport Destination",
+    "zh": "传送目的地",
+    "domains": [
+      "engine-36"
+    ],
+    "technologies": [
+      "spatial-computing"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "teleport-destination"
+  },
+  {
+    "en": "Teleport Fade",
+    "zh": "传送淡入淡出",
+    "domains": [
+      "engine-36"
+    ],
+    "technologies": [
+      "spatial-computing"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "teleport-fade"
+  },
+  {
+    "en": "Blink Teleport",
+    "zh": "瞬移传送",
+    "domains": [
+      "engine-36"
+    ],
+    "technologies": [
+      "spatial-computing"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "blink-teleport"
+  },
+  {
+    "en": "Parabolic Pointer",
+    "zh": "抛物线指针",
+    "domains": [
+      "engine-36"
+    ],
+    "technologies": [
+      "spatial-computing"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "parabolic-pointer"
+  },
+  {
+    "en": "Turning Comfort",
+    "zh": "转向舒适性",
+    "domains": [
+      "engine-36"
+    ],
+    "technologies": [
+      "spatial-computing"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "turning-comfort"
+  },
+  {
+    "en": "Play Area Boundary",
+    "zh": "游戏区域边界",
+    "domains": [
+      "engine-36"
+    ],
+    "technologies": [
+      "spatial-computing"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "play-area-boundary"
+  },
+  {
+    "en": "Virtual Reality Sickness",
+    "zh": "虚拟现实晕动症",
+    "domains": [
+      "engine-37"
+    ],
+    "technologies": [
+      "spatial-computing"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "virtual-reality-sickness"
+  },
+  {
+    "en": "Simulator Sickness",
+    "zh": "模拟器晕动症",
+    "domains": [
+      "engine-37"
+    ],
+    "technologies": [
+      "spatial-computing"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "simulator-sickness"
+  },
+  {
+    "en": "Visually Induced Motion Sickness",
+    "zh": "视觉诱发晕动症",
+    "domains": [
+      "engine-37"
+    ],
+    "technologies": [
+      "spatial-computing"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "visually-induced-motion-sickness"
+  },
+  {
+    "en": "Postural Instability",
+    "zh": "姿势不稳定",
+    "domains": [
+      "engine-37"
+    ],
+    "technologies": [
+      "spatial-computing"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "postural-instability"
+  },
+  {
+    "en": "Motion-Visual Conflict",
+    "zh": "运动视觉冲突",
+    "domains": [
+      "engine-37"
+    ],
+    "technologies": [
+      "spatial-computing"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "motion-visual-conflict"
+  },
+  {
+    "en": "Latency-Induced Sickness",
+    "zh": "延迟诱发不适",
+    "domains": [
+      "engine-37"
+    ],
+    "technologies": [
+      "spatial-computing"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "latency-induced-sickness"
+  },
+  {
+    "en": "Flicker Fusion",
+    "zh": "闪烁融合",
+    "domains": [
+      "engine-37"
+    ],
+    "technologies": [
+      "spatial-computing"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "flicker-fusion"
+  },
+  {
+    "en": "Comfort Vignette",
+    "zh": "舒适暗角",
+    "domains": [
+      "engine-37"
+    ],
+    "technologies": [
+      "spatial-computing"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "comfort-vignette"
+  },
+  {
+    "en": "Asynchronous Reprojection",
+    "zh": "异步重投影",
+    "domains": [
+      "engine-38"
+    ],
+    "technologies": [
+      "spatial-computing"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "asynchronous-reprojection"
+  },
+  {
+    "en": "Persistent Display",
+    "zh": "持久显示",
+    "domains": [
+      "engine-38"
+    ],
+    "technologies": [
+      "spatial-computing"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "persistent-display"
+  },
+  {
+    "en": "Comfort Mode",
+    "zh": "舒适模式",
+    "domains": [
+      "engine-38"
+    ],
+    "technologies": [
+      "spatial-computing"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "comfort-mode"
+  },
+  {
+    "en": "Eye Relief",
+    "zh": "出瞳距离",
+    "domains": [
+      "engine-39"
+    ],
+    "technologies": [
+      "spatial-computing"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "eye-relief"
+  },
+  {
+    "en": "Binocular Depth Cue",
+    "zh": "双目深度线索",
+    "domains": [
+      "engine-39"
+    ],
+    "technologies": [
+      "spatial-computing"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "binocular-depth-cue"
+  },
+  {
+    "en": "Instanced Stereo",
+    "zh": "实例化立体渲染",
+    "domains": [
+      "engine-40"
+    ],
+    "technologies": [
+      "spatial-computing"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "instanced-stereo"
+  },
+  {
+    "en": "Eye Texture",
+    "zh": "眼睛纹理",
+    "domains": [
+      "engine-40"
+    ],
+    "technologies": [
+      "spatial-computing"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "eye-texture"
+  },
+  {
+    "en": "Left Eye View",
+    "zh": "左眼视图",
+    "domains": [
+      "engine-40"
+    ],
+    "technologies": [
+      "spatial-computing"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "left-eye-view"
+  },
+  {
+    "en": "Right Eye View",
+    "zh": "右眼视图",
+    "domains": [
+      "engine-40"
+    ],
+    "technologies": [
+      "spatial-computing"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "right-eye-view"
+  },
+  {
+    "en": "Per-Eye Camera",
+    "zh": "每眼相机",
+    "domains": [
+      "engine-40"
+    ],
+    "technologies": [
+      "spatial-computing"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "per-eye-camera"
+  },
+  {
+    "en": "Stereo Culling",
+    "zh": "立体剔除",
+    "domains": [
+      "engine-40"
+    ],
+    "technologies": [
+      "spatial-computing"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "stereo-culling"
+  },
+  {
+    "en": "Eye-Tracked Foveation",
+    "zh": "眼动注视点渲染",
+    "domains": [
+      "engine-41"
+    ],
+    "technologies": [
+      "spatial-computing"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "eye-tracked-foveation"
+  },
+  {
+    "en": "Foveal Region",
+    "zh": "中心凹区域",
+    "domains": [
+      "engine-41"
+    ],
+    "technologies": [
+      "spatial-computing"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "foveal-region"
+  },
+  {
+    "en": "Peripheral Region",
+    "zh": "周边区域",
+    "domains": [
+      "engine-41"
+    ],
+    "technologies": [
+      "spatial-computing"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "peripheral-region"
+  },
+  {
+    "en": "Gaze Contingent Rendering",
+    "zh": "注视相关渲染",
+    "domains": [
+      "engine-41"
+    ],
+    "technologies": [
+      "spatial-computing"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "gaze-contingent-rendering"
+  },
+  {
+    "en": "Shading Rate Image",
+    "zh": "着色速率图",
+    "domains": [
+      "engine-41"
+    ],
+    "technologies": [
+      "spatial-computing"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "shading-rate-image"
+  },
+  {
+    "en": "Foveation Profile",
+    "zh": "注视点配置曲线",
+    "domains": [
+      "engine-41"
+    ],
+    "technologies": [
+      "spatial-computing"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "foveation-profile"
+  },
+  {
+    "en": "Soundfield",
+    "zh": "声场",
+    "domains": [
+      "engine-42"
+    ],
+    "technologies": [
+      "spatial-computing"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "soundfield"
+  },
+  {
+    "en": "Spatial Audio Rendering",
+    "zh": "空间音频渲染",
+    "domains": [
+      "engine-42"
+    ],
+    "technologies": [
+      "spatial-computing"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "spatial-audio-rendering"
+  },
+  {
+    "en": "Audio Occlusion",
+    "zh": "音频遮挡",
+    "domains": [
+      "engine-42"
+    ],
+    "technologies": [
+      "spatial-computing"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "audio-occlusion"
+  },
+  {
+    "en": "Marker-Based AR",
+    "zh": "基于标记的增强现实",
+    "domains": [
+      "engine-ar"
+    ],
+    "technologies": [
+      "spatial-computing"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "marker-based-ar"
+  },
+  {
+    "en": "Markerless AR",
+    "zh": "无标记增强现实",
+    "domains": [
+      "engine-ar"
+    ],
+    "technologies": [
+      "spatial-computing"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "markerless-ar"
+  },
+  {
+    "en": "Image Target",
+    "zh": "图像目标",
+    "domains": [
+      "engine-ar"
+    ],
+    "technologies": [
+      "spatial-computing"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "image-target"
+  },
+  {
+    "en": "Plane Tracking",
+    "zh": "平面跟踪",
+    "domains": [
+      "engine-ar"
+    ],
+    "technologies": [
+      "spatial-computing"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "plane-tracking"
+  },
+  {
+    "en": "Horizontal Plane",
+    "zh": "水平平面",
+    "domains": [
+      "engine-ar"
+    ],
+    "technologies": [
+      "spatial-computing"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "horizontal-plane"
+  },
+  {
+    "en": "Vertical Plane",
+    "zh": "垂直平面",
+    "domains": [
+      "engine-ar"
+    ],
+    "technologies": [
+      "spatial-computing"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "vertical-plane"
+  },
+  {
+    "en": "Passthrough AR",
+    "zh": "透视增强现实",
+    "domains": [
+      "engine-ar"
+    ],
+    "technologies": [
+      "spatial-computing"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "passthrough-ar"
+  },
+  {
+    "en": "Mesh Occlusion",
+    "zh": "网格遮挡",
+    "domains": [
+      "engine-mr"
+    ],
+    "technologies": [
+      "spatial-computing"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "mesh-occlusion"
+  },
+  {
+    "en": "Environment Probe",
+    "zh": "环境探针",
+    "domains": [
+      "engine-mr"
+    ],
+    "technologies": [
+      "spatial-computing"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "environment-probe"
+  },
+  {
+    "en": "Scene Mesh",
+    "zh": "场景网格",
+    "domains": [
+      "engine-mr"
+    ],
+    "technologies": [
+      "spatial-computing"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "scene-mesh"
+  },
+  {
+    "en": "World Mesh",
+    "zh": "世界网格",
+    "domains": [
+      "engine-mr"
+    ],
+    "technologies": [
+      "spatial-computing"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "world-mesh"
+  },
+  {
+    "en": "Room Acoustics",
+    "zh": "房间声学",
+    "domains": [
+      "engine-42"
+    ],
+    "technologies": [
+      "audio",
+      "spatial-computing"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "room-acoustics"
+  },
+  {
+    "en": "Audio Ray Tracing",
+    "zh": "音频光线追踪",
+    "domains": [
+      "engine-42"
+    ],
+    "technologies": [
+      "audio",
+      "spatial-computing"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "audio-ray-tracing"
+  },
+  {
+    "en": "Near-Field HRTF",
+    "zh": "近场头相关传递函数",
+    "domains": [
+      "engine-42"
+    ],
+    "technologies": [
+      "audio",
+      "spatial-computing"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "near-field-hrtf"
+  },
+  {
+    "en": "Head Tracking Audio",
+    "zh": "头部跟踪音频",
+    "domains": [
+      "engine-42"
+    ],
+    "technologies": [
+      "audio",
+      "spatial-computing"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "head-tracking-audio"
+  },
+  {
+    "en": "OpenXR Runtime",
+    "zh": "OpenXR运行时",
+    "domains": [
+      "engine-xr-2"
+    ],
+    "technologies": [
+      "openxr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "openxr-runtime"
+  },
+  {
+    "en": "OpenXR Loader",
+    "zh": "OpenXR加载器",
+    "domains": [
+      "engine-xr-2"
+    ],
+    "technologies": [
+      "openxr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "openxr-loader"
+  },
+  {
+    "en": "OpenXR Instance",
+    "zh": "OpenXR实例",
+    "domains": [
+      "engine-xr-2"
+    ],
+    "technologies": [
+      "openxr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "openxr-instance"
+  },
+  {
+    "en": "OpenXR Session",
+    "zh": "OpenXR会话",
+    "domains": [
+      "engine-xr-2"
+    ],
+    "technologies": [
+      "openxr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "openxr-session"
+  },
+  {
+    "en": "OpenXR Action",
+    "zh": "OpenXR动作",
+    "domains": [
+      "engine-xr-2"
+    ],
+    "technologies": [
+      "openxr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "openxr-action"
+  },
+  {
+    "en": "OpenXR Action Set",
+    "zh": "OpenXR动作集",
+    "domains": [
+      "engine-xr-2"
+    ],
+    "technologies": [
+      "openxr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "openxr-action-set"
+  },
+  {
+    "en": "OpenXR Space",
+    "zh": "OpenXR空间",
+    "domains": [
+      "engine-xr-2"
+    ],
+    "technologies": [
+      "openxr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "openxr-space"
+  },
+  {
+    "en": "Reference Space",
+    "zh": "参考空间",
+    "domains": [
+      "engine-xr-2"
+    ],
+    "technologies": [
+      "openxr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "reference-space"
+  },
+  {
+    "en": "View Configuration",
+    "zh": "视图配置",
+    "domains": [
+      "engine-xr-2"
+    ],
+    "technologies": [
+      "openxr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "view-configuration"
+  },
+  {
+    "en": "OpenXR Extension",
+    "zh": "OpenXR扩展",
+    "domains": [
+      "engine-xr-2"
+    ],
+    "technologies": [
+      "openxr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "openxr-extension"
+  },
+  {
+    "en": "OpenXR Layer",
+    "zh": "OpenXR层",
+    "domains": [
+      "engine-xr-2"
+    ],
+    "technologies": [
+      "openxr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "openxr-layer"
+  },
+  {
+    "en": "Composition Layer",
+    "zh": "合成层",
+    "domains": [
+      "engine-xr-2"
+    ],
+    "technologies": [
+      "openxr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "composition-layer"
+  },
+  {
+    "en": "Projection Layer",
+    "zh": "投影合成层",
+    "domains": [
+      "engine-xr-2"
+    ],
+    "technologies": [
+      "openxr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "projection-layer"
+  },
+  {
+    "en": "Quad Layer",
+    "zh": "四边形合成层",
+    "domains": [
+      "engine-xr-2"
+    ],
+    "technologies": [
+      "openxr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "quad-layer"
+  }
+]

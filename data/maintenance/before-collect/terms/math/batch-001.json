@@ -1,0 +1,1091 @@
+[
+  {
+    "en": "Numerical Algorithm",
+    "zh": "数值算法",
+    "domains": [
+      "math-6",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "numerical-algorithm"
+  },
+  {
+    "en": "Floating-Point Error",
+    "zh": "浮点误差",
+    "domains": [
+      "math-6",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "floating-point-error"
+  },
+  {
+    "en": "Numerical Stability",
+    "zh": "数值稳定性",
+    "domains": [
+      "math-6",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "numerical-stability"
+  },
+  {
+    "en": "Fixed-Point Iteration",
+    "zh": "不动点迭代",
+    "domains": [
+      "math-6",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "fixed-point-iteration"
+  },
+  {
+    "en": "Regula Falsi",
+    "zh": "假位法",
+    "domains": [
+      "math-6",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "aliases": [
+      "False Position Method"
+    ],
+    "id": "regula-falsi"
+  },
+  {
+    "en": "Newton Fractal Algorithm",
+    "zh": "牛顿分形算法",
+    "domains": [
+      "math-6",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "newton-fractal-algorithm"
+  },
+  {
+    "en": "Gauss–Jordan Elimination",
+    "zh": "高斯–若尔当消元法",
+    "domains": [
+      "math-6",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "gaussjordan-elimination"
+  },
+  {
+    "en": "LU Decomposition",
+    "zh": "LU 分解",
+    "domains": [
+      "math-6",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "lu-decomposition"
+  },
+  {
+    "en": "Jacobi Eigenvalue Algorithm",
+    "zh": "Jacobi 特征值算法",
+    "domains": [
+      "math-6",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "jacobi-eigenvalue-algorithm"
+  },
+  {
+    "en": "Power Iteration",
+    "zh": "幂迭代法",
+    "domains": [
+      "math-6",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "power-iteration"
+  },
+  {
+    "en": "Jacobi Iterative Method",
+    "zh": "Jacobi 迭代法",
+    "domains": [
+      "math-6",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "jacobi-iterative-method"
+  },
+  {
+    "en": "Polynomial Interpolation",
+    "zh": "多项式插值",
+    "domains": [
+      "math-6",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "polynomial-interpolation"
+  },
+  {
+    "en": "Lagrange Interpolation",
+    "zh": "拉格朗日插值",
+    "domains": [
+      "math-6",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "lagrange-interpolation"
+  },
+  {
+    "en": "Newton Divided-Difference Interpolation",
+    "zh": "牛顿差商插值",
+    "domains": [
+      "math-6",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "newton-divided-difference-interpolation"
+  },
+  {
+    "en": "Cubic Spline Interpolation",
+    "zh": "三次样条插值",
+    "domains": [
+      "math-6",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "cubic-spline-interpolation"
+  },
+  {
+    "en": "Bézier Curve Evaluation",
+    "zh": "贝塞尔曲线求值",
+    "domains": [
+      "math-6",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "bezier-curve-evaluation"
+  },
+  {
+    "en": "Numerical Integration",
+    "zh": "数值积分",
+    "domains": [
+      "math-6",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "numerical-integration"
+  },
+  {
+    "en": "Trapezoidal Rule",
+    "zh": "梯形公式",
+    "domains": [
+      "math-6",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "trapezoidal-rule"
+  },
+  {
+    "en": "Simpson's Rule",
+    "zh": "辛普森公式",
+    "domains": [
+      "math-6",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "simpson-s-rule"
+  },
+  {
+    "en": "Gaussian Quadrature",
+    "zh": "高斯求积",
+    "domains": [
+      "math-6",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "gaussian-quadrature"
+  },
+  {
+    "en": "Fast Walsh–Hadamard Transform",
+    "zh": "快速沃尔什–阿达马变换",
+    "domains": [
+      "math-6",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "fast-walshhadamard-transform"
+  },
+  {
+    "en": "Number-Theoretic Transform",
+    "zh": "数论变换",
+    "domains": [
+      "math-6",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "aliases": [
+      "NTT"
+    ],
+    "id": "number-theoretic-transform"
+  },
+  {
+    "en": "Fast Convolution Algorithm",
+    "zh": "快速卷积算法",
+    "domains": [
+      "math-6",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "fast-convolution-algorithm"
+  },
+  {
+    "en": "Midpoint Ellipse Algorithm",
+    "zh": "中点椭圆算法",
+    "domains": [
+      "math-6",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "midpoint-ellipse-algorithm"
+  },
+  {
+    "en": "Digital Differential Analyzer Line Algorithm",
+    "zh": "数字微分分析仪直线算法",
+    "domains": [
+      "math-6",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "aliases": [
+      "DDA Line Algorithm"
+    ],
+    "id": "digital-differential-analyzer-line-algorithm"
+  },
+  {
+    "en": "Signed Distance Field Evaluation",
+    "zh": "有符号距离场求值",
+    "domains": [
+      "math-6",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "signed-distance-field-evaluation"
+  },
+  {
+    "en": "Gillespie Algorithm",
+    "zh": "Gillespie 算法",
+    "domains": [
+      "math-6",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "aliases": [
+      "Stochastic Simulation Algorithm"
+    ],
+    "id": "gillespie-algorithm"
+  },
+  {
+    "en": "Xorshift Pseudorandom Number Generator",
+    "zh": "Xorshift 伪随机数生成器",
+    "domains": [
+      "math-6",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "xorshift-pseudorandom-number-generator"
+  },
+  {
+    "en": "xoshiro Pseudorandom Number Generator",
+    "zh": "xoshiro 伪随机数生成器",
+    "domains": [
+      "math-6",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "xoshiro-pseudorandom-number-generator"
+  },
+  {
+    "en": "PCG Hash Algorithm",
+    "zh": "PCG 哈希算法",
+    "domains": [
+      "math-6",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "pcg-hash-algorithm"
+  },
+  {
+    "en": "Cellular Automaton Algorithm",
+    "zh": "元胞自动机算法",
+    "domains": [
+      "math-6",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "cellular-automaton-algorithm"
+  },
+  {
+    "en": "Voronoi Diagram Algorithm",
+    "zh": "Voronoi 图算法",
+    "domains": [
+      "math-6",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "voronoi-diagram-algorithm"
+  },
+  {
+    "en": "Fortune's Sweep Algorithm",
+    "zh": "Fortune 扫描线算法",
+    "domains": [
+      "math-6",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "fortune-s-sweep-algorithm"
+  },
+  {
+    "en": "Monotone Chain Convex Hull Algorithm",
+    "zh": "Andrew 单调链凸包算法",
+    "domains": [
+      "math-6",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "monotone-chain-convex-hull-algorithm"
+  },
+  {
+    "en": "Line Segment Intersection Sweep Algorithm",
+    "zh": "线段相交扫描线算法",
+    "domains": [
+      "math-6",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "line-segment-intersection-sweep-algorithm"
+  },
+  {
+    "en": "Ray-Casting Point-in-Polygon Test",
+    "zh": "射线法点在多边形内检测",
+    "domains": [
+      "math-6",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "ray-casting-point-in-polygon-test"
+  },
+  {
+    "en": "Winding Number Test",
+    "zh": "绕数检测",
+    "domains": [
+      "math-6",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "winding-number-test"
+  },
+  {
+    "en": "Bresenham's Circle Algorithm",
+    "zh": "Bresenham 圆算法",
+    "domains": [
+      "math-6",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "bresenham-s-circle-algorithm"
+  },
+  {
+    "en": "Midpoint Line Algorithm",
+    "zh": "中点直线算法",
+    "domains": [
+      "math-6",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "midpoint-line-algorithm"
+  },
+  {
+    "en": "Uniform Distribution",
+    "zh": "均匀分布",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "uniform-distribution"
+  },
+  {
+    "en": "Cumulant",
+    "zh": "累积量",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cumulant"
+  },
+  {
+    "en": "Maximum Likelihood Estimator",
+    "zh": "最大似然估计量",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "maximum-likelihood-estimator"
+  },
+  {
+    "en": "Minimum Variance Estimator",
+    "zh": "最小方差估计量",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "minimum-variance-estimator"
+  },
+  {
+    "en": "Bayes Estimator",
+    "zh": "贝叶斯估计量",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bayes-estimator"
+  },
+  {
+    "en": "MAP Estimator",
+    "zh": "最大后验估计量",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "map-estimator"
+  },
+  {
+    "en": "MLE Asymptotics",
+    "zh": "最大似然渐近性",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "mle-asymptotics"
+  },
+  {
+    "en": "Fisher Information",
+    "zh": "Fisher信息",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "fisher-information"
+  },
+  {
+    "en": "Cramer Rao Bound",
+    "zh": "CramerRao下界",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cramer-rao-bound"
+  },
+  {
+    "en": "Ancillary Statistic",
+    "zh": "辅助统计量",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ancillary-statistic"
+  },
+  {
+    "en": "Confidence Region",
+    "zh": "置信域",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "confidence-region"
+  },
+  {
+    "en": "Tolerance Interval",
+    "zh": "容差区间",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tolerance-interval"
+  },
+  {
+    "en": "Bootstrap Confidence Interval",
+    "zh": "Bootstrap置信区间",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bootstrap-confidence-interval"
+  },
+  {
+    "en": "Score Test",
+    "zh": "得分检验",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "score-test"
+  },
+  {
+    "en": "Kolmogorov Smirnov Test",
+    "zh": "KolmogorovSmirnov检验",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "kolmogorov-smirnov-test"
+  },
+  {
+    "en": "Null Distribution",
+    "zh": "零分布",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "null-distribution"
+  },
+  {
+    "en": "Familywise Error Rate",
+    "zh": "家族错误率",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "familywise-error-rate"
+  },
+  {
+    "en": "Completely Randomized Design",
+    "zh": "完全随机设计",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "completely-randomized-design"
+  },
+  {
+    "en": "Nested Design",
+    "zh": "嵌套设计",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "nested-design"
+  },
+  {
+    "en": "Randomization",
+    "zh": "随机化",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "randomization"
+  },
+  {
+    "en": "One Way ANOVA",
+    "zh": "单因素方差分析",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "one-way-anova"
+  },
+  {
+    "en": "Two Way ANOVA",
+    "zh": "双因素方差分析",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "two-way-anova"
+  },
+  {
+    "en": "Analysis Of Covariance",
+    "zh": "协方差分析",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "analysis-of-covariance"
+  },
+  {
+    "en": "Linear Contrast",
+    "zh": "线性对比",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "linear-contrast"
+  },
+  {
+    "en": "Post Hoc Test",
+    "zh": "事后检验",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "post-hoc-test"
+  },
+  {
+    "en": "Tukey Test",
+    "zh": "Tukey检验",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tukey-test"
+  },
+  {
+    "en": "Levene Test",
+    "zh": "Levene检验",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "levene-test"
+  },
+  {
+    "en": "Model Diagnostics",
+    "zh": "模型诊断",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "model-diagnostics"
+  },
+  {
+    "en": "Multiple Regression",
+    "zh": "多元回归",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "multiple-regression"
+  },
+  {
+    "en": "Mixed Effects Model",
+    "zh": "混合效应模型",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "mixed-effects-model"
+  },
+  {
+    "en": "Probit Model",
+    "zh": "Probit模型",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "probit-model"
+  },
+  {
+    "en": "Survival Model",
+    "zh": "生存模型",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "survival-model"
+  },
+  {
+    "en": "Hazard Function",
+    "zh": "风险函数",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "hazard-function"
+  },
+  {
+    "en": "Cox Proportional Hazards",
+    "zh": "Cox比例风险",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cox-proportional-hazards"
+  },
+  {
+    "en": "Accelerated Failure Time",
+    "zh": "加速失效时间",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "accelerated-failure-time"
+  },
+  {
+    "en": "Hierarchical Model",
+    "zh": "层次模型",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "hierarchical-model"
+  },
+  {
+    "en": "Random Effects",
+    "zh": "随机效应",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "random-effects"
+  },
+  {
+    "en": "Fixed Effects",
+    "zh": "固定效应",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "fixed-effects"
+  },
+  {
+    "en": "Convex Set",
+    "zh": "凸集",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "convex-set"
+  },
+  {
+    "en": "Convex Function",
+    "zh": "凸函数",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "convex-function"
+  },
+  {
+    "en": "Strict Convexity",
+    "zh": "严格凸性",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "strict-convexity"
+  }
+]

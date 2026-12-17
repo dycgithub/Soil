@@ -1,0 +1,1176 @@
+[
+  {
+    "en": "Potential Function",
+    "zh": "势函数",
+    "domains": [
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "potential-function"
+  },
+  {
+    "en": "Lower Bound Argument",
+    "zh": "下界论证",
+    "domains": [
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "lower-bound-argument"
+  },
+  {
+    "en": "Adversary Method",
+    "zh": "对手法",
+    "domains": [
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "adversary-method"
+  },
+  {
+    "en": "Complexity Class",
+    "zh": "复杂度类",
+    "domains": [
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "complexity-class"
+  },
+  {
+    "en": "Parallel Prefix",
+    "zh": "并行前缀",
+    "domains": [
+      "cs-36"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "parallel-prefix"
+  },
+  {
+    "en": "Data Decomposition",
+    "zh": "数据分解",
+    "domains": [
+      "cs-36"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "data-decomposition"
+  },
+  {
+    "en": "Domain Decomposition",
+    "zh": "域分解",
+    "domains": [
+      "cs-36"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "domain-decomposition"
+  },
+  {
+    "en": "Load Imbalance",
+    "zh": "负载不均衡",
+    "domains": [
+      "cs-36"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "load-imbalance"
+  },
+  {
+    "en": "Parallel Overhead",
+    "zh": "并行开销",
+    "domains": [
+      "cs-36"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "parallel-overhead"
+  },
+  {
+    "en": "Strong Scaling",
+    "zh": "强扩展",
+    "domains": [
+      "cs-36"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "strong-scaling"
+  },
+  {
+    "en": "Weak Scaling",
+    "zh": "弱扩展",
+    "domains": [
+      "cs-36"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "weak-scaling"
+  },
+  {
+    "en": "Amdahl Law",
+    "zh": "Amdahl定律",
+    "domains": [
+      "cs-36"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "amdahl-law"
+  },
+  {
+    "en": "Gustafson Law",
+    "zh": "Gustafson定律",
+    "domains": [
+      "cs-36"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gustafson-law"
+  },
+  {
+    "en": "Isoefficiency",
+    "zh": "等效率函数",
+    "domains": [
+      "cs-36"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "isoefficiency"
+  },
+  {
+    "en": "Synchronization Cost",
+    "zh": "同步成本",
+    "domains": [
+      "cs-36"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "synchronization-cost"
+  },
+  {
+    "en": "Communication Cost",
+    "zh": "通信成本",
+    "domains": [
+      "cs-36"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "communication-cost"
+  },
+  {
+    "en": "Critical Section Contention",
+    "zh": "临界区竞争",
+    "domains": [
+      "cs-36"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "critical-section-contention"
+  },
+  {
+    "en": "Barrier Cost",
+    "zh": "屏障成本",
+    "domains": [
+      "cs-36"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "barrier-cost"
+  },
+  {
+    "en": "Algorithmic Paradigm",
+    "zh": "算法范式",
+    "domains": [
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "algorithmic-paradigm"
+  },
+  {
+    "en": "Transform And Conquer",
+    "zh": "变换征服",
+    "domains": [
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "transform-and-conquer"
+  },
+  {
+    "en": "Decrease And Conquer",
+    "zh": "减治",
+    "domains": [
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "decrease-and-conquer"
+  },
+  {
+    "en": "Parameter Search",
+    "zh": "参数搜索",
+    "domains": [
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "parameter-search"
+  },
+  {
+    "en": "Priority Deque",
+    "zh": "优先双端队列",
+    "domains": [
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "priority-deque"
+  },
+  {
+    "en": "Order Statistic Tree",
+    "zh": "顺序统计树",
+    "domains": [
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "order-statistic-tree"
+  },
+  {
+    "en": "Quotient Filter",
+    "zh": "商过滤器",
+    "domains": [
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "quotient-filter"
+  },
+  {
+    "en": "Cuckoo Filter",
+    "zh": "布谷鸟过滤器",
+    "domains": [
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cuckoo-filter"
+  },
+  {
+    "en": "Concurrency",
+    "zh": "并发",
+    "domains": [
+      "cs-36",
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "concurrency"
+  },
+  {
+    "en": "Asynchronous Execution",
+    "zh": "异步执行",
+    "domains": [
+      "cs-36",
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "asynchronous-execution"
+  },
+  {
+    "en": "Synchronous Execution",
+    "zh": "同步执行",
+    "domains": [
+      "cs-36",
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "synchronous-execution"
+  },
+  {
+    "en": "Fork Join Parallelism",
+    "zh": "分叉合并并行",
+    "domains": [
+      "cs-36",
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "fork-join-parallelism"
+  },
+  {
+    "en": "Structured Concurrency",
+    "zh": "结构化并发",
+    "domains": [
+      "cs-36",
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "structured-concurrency"
+  },
+  {
+    "en": "Communicating Sequential Processes",
+    "zh": "通信顺序进程",
+    "domains": [
+      "cs-36",
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "communicating-sequential-processes"
+  },
+  {
+    "en": "Shared State",
+    "zh": "共享状态",
+    "domains": [
+      "cs-36",
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "shared-state"
+  },
+  {
+    "en": "Immutable State",
+    "zh": "不可变状态",
+    "domains": [
+      "cs-36",
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "immutable-state"
+  },
+  {
+    "en": "Thread Confinement",
+    "zh": "线程封闭",
+    "domains": [
+      "cs-36",
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "thread-confinement"
+  },
+  {
+    "en": "Isolation",
+    "zh": "隔离性",
+    "domains": [
+      "cs-36",
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "isolation"
+  },
+  {
+    "en": "Weak Consistency",
+    "zh": "弱一致性",
+    "domains": [
+      "cs-36",
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "weak-consistency"
+  },
+  {
+    "en": "Memory Model",
+    "zh": "内存模型",
+    "domains": [
+      "cs-36",
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "memory-model"
+  },
+  {
+    "en": "Memory Fence",
+    "zh": "内存栅栏",
+    "domains": [
+      "cs-36",
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "memory-fence"
+  },
+  {
+    "en": "Compiler Barrier",
+    "zh": "编译器屏障",
+    "domains": [
+      "cs-36",
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "compiler-barrier"
+  },
+  {
+    "en": "Hardware Barrier",
+    "zh": "硬件屏障",
+    "domains": [
+      "cs-36",
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "hardware-barrier"
+  },
+  {
+    "en": "Load Acquire",
+    "zh": "获取加载",
+    "domains": [
+      "cs-36",
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "load-acquire"
+  },
+  {
+    "en": "Store Release",
+    "zh": "释放存储",
+    "domains": [
+      "cs-36",
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "store-release"
+  },
+  {
+    "en": "Compare And Swap",
+    "zh": "比较并交换",
+    "domains": [
+      "cs-36",
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "compare-and-swap"
+  },
+  {
+    "en": "Fetch And Add",
+    "zh": "取值加法",
+    "domains": [
+      "cs-36",
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "fetch-and-add"
+  },
+  {
+    "en": "Test And Set",
+    "zh": "测试并设置",
+    "domains": [
+      "cs-36",
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "test-and-set"
+  },
+  {
+    "en": "Load Linked",
+    "zh": "加载链接",
+    "domains": [
+      "cs-36",
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "load-linked"
+  },
+  {
+    "en": "Store Conditional",
+    "zh": "条件存储",
+    "domains": [
+      "cs-36",
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "store-conditional"
+  },
+  {
+    "en": "Atomic Integer",
+    "zh": "原子整数",
+    "domains": [
+      "cs-36",
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "atomic-integer"
+  },
+  {
+    "en": "Atomic Pointer",
+    "zh": "原子指针",
+    "domains": [
+      "cs-36",
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "atomic-pointer"
+  },
+  {
+    "en": "Mutex",
+    "zh": "互斥锁",
+    "domains": [
+      "cs-36",
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "mutex"
+  },
+  {
+    "en": "Recursive Mutex",
+    "zh": "递归互斥锁",
+    "domains": [
+      "cs-36",
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "recursive-mutex"
+  },
+  {
+    "en": "Timed Mutex",
+    "zh": "定时互斥锁",
+    "domains": [
+      "cs-36",
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "timed-mutex"
+  },
+  {
+    "en": "Read Write Mutex",
+    "zh": "读写互斥锁",
+    "domains": [
+      "cs-36",
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "read-write-mutex"
+  },
+  {
+    "en": "Monitor Lock",
+    "zh": "监视器锁",
+    "domains": [
+      "cs-36",
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "monitor-lock"
+  },
+  {
+    "en": "Ticket Lock",
+    "zh": "票据锁",
+    "domains": [
+      "cs-36",
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "ticket-lock"
+  },
+  {
+    "en": "MCS Lock",
+    "zh": "MCS锁",
+    "domains": [
+      "cs-36",
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "mcs-lock"
+  },
+  {
+    "en": "Queue Lock",
+    "zh": "队列锁",
+    "domains": [
+      "cs-36",
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "queue-lock"
+  },
+  {
+    "en": "Sequence Lock",
+    "zh": "序列锁",
+    "domains": [
+      "cs-36",
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "sequence-lock"
+  },
+  {
+    "en": "Optimistic Lock",
+    "zh": "乐观锁",
+    "domains": [
+      "cs-36",
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "optimistic-lock"
+  },
+  {
+    "en": "Lock Striping",
+    "zh": "锁分条",
+    "domains": [
+      "cs-36",
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "lock-striping"
+  },
+  {
+    "en": "Fine Grained Lock",
+    "zh": "细粒度锁",
+    "domains": [
+      "cs-36",
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "fine-grained-lock"
+  },
+  {
+    "en": "Coarse Grained Lock",
+    "zh": "粗粒度锁",
+    "domains": [
+      "cs-36",
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "coarse-grained-lock"
+  },
+  {
+    "en": "Deadlock Avoidance",
+    "zh": "死锁避免",
+    "domains": [
+      "cs-36",
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "deadlock-avoidance"
+  },
+  {
+    "en": "Deadlock Detection",
+    "zh": "死锁检测",
+    "domains": [
+      "cs-36",
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "deadlock-detection"
+  },
+  {
+    "en": "Deadlock Recovery",
+    "zh": "死锁恢复",
+    "domains": [
+      "cs-36",
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "deadlock-recovery"
+  },
+  {
+    "en": "Wait For Graph",
+    "zh": "等待图",
+    "domains": [
+      "cs-36",
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "wait-for-graph"
+  },
+  {
+    "en": "Resource Allocation Graph",
+    "zh": "资源分配图",
+    "domains": [
+      "cs-36",
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "resource-allocation-graph"
+  },
+  {
+    "en": "Priority Inheritance",
+    "zh": "优先级继承",
+    "domains": [
+      "cs-36",
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "priority-inheritance"
+  },
+  {
+    "en": "Priority Ceiling",
+    "zh": "优先级上限",
+    "domains": [
+      "cs-36",
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "priority-ceiling"
+  },
+  {
+    "en": "Convoy Effect",
+    "zh": "护航效应",
+    "domains": [
+      "cs-36",
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "convoy-effect"
+  },
+  {
+    "en": "Thundering Herd",
+    "zh": "惊群效应",
+    "domains": [
+      "cs-36",
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "thundering-herd"
+  },
+  {
+    "en": "Lost Wakeup",
+    "zh": "丢失唤醒",
+    "domains": [
+      "cs-36",
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "lost-wakeup"
+  },
+  {
+    "en": "Spurious Wakeup",
+    "zh": "虚假唤醒",
+    "domains": [
+      "cs-36",
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "spurious-wakeup"
+  },
+  {
+    "en": "Busy Waiting",
+    "zh": "忙等待",
+    "domains": [
+      "cs-36",
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "busy-waiting"
+  },
+  {
+    "en": "Backoff",
+    "zh": "回退",
+    "domains": [
+      "cs-36",
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "backoff"
+  },
+  {
+    "en": "Fairness",
+    "zh": "公平性",
+    "domains": [
+      "cs-36",
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "fairness"
+  },
+  {
+    "en": "Nonblocking Algorithm",
+    "zh": "非阻塞算法",
+    "domains": [
+      "cs-36",
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "nonblocking-algorithm"
+  },
+  {
+    "en": "Epoch Based Reclamation",
+    "zh": "基于纪元回收",
+    "domains": [
+      "cs-36",
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "epoch-based-reclamation"
+  },
+  {
+    "en": "Work Sharing",
+    "zh": "工作共享",
+    "domains": [
+      "cs-36",
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "work-sharing"
+  }
+]

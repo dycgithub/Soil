@@ -1,0 +1,1204 @@
+[
+  {
+    "en": "Image Histogram",
+    "zh": "图像直方图",
+    "domains": [
+      "ai-72",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "image-histogram"
+  },
+  {
+    "en": "Histogram of Oriented Gradients",
+    "zh": "方向梯度直方图",
+    "domains": [
+      "ai-82",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "histogram-of-oriented-gradients"
+  },
+  {
+    "en": "Color Histogram",
+    "zh": "颜色直方图",
+    "domains": [
+      "ai-82",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "color-histogram"
+  },
+  {
+    "en": "Grayscale Image",
+    "zh": "灰度图像",
+    "domains": [
+      "ai-72",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "grayscale-image"
+  },
+  {
+    "en": "Label Map",
+    "zh": "标签图",
+    "domains": [
+      "ai-72",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "label-map"
+  },
+  {
+    "en": "Depth Map",
+    "zh": "深度图",
+    "domains": [
+      "ai-72",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "depth-map"
+  },
+  {
+    "en": "Disparity Map",
+    "zh": "视差图",
+    "domains": [
+      "ai-72",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "disparity-map"
+  },
+  {
+    "en": "RGB Color Model",
+    "zh": "RGB 色彩模型",
+    "domains": [
+      "ai-72",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "rgb-color-model"
+  },
+  {
+    "en": "HSV Color Model",
+    "zh": "HSV 色彩模型",
+    "domains": [
+      "ai-72",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "hsv-color-model"
+  },
+  {
+    "en": "HSL Color Model",
+    "zh": "HSL 色彩模型",
+    "domains": [
+      "ai-72",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "hsl-color-model"
+  },
+  {
+    "en": "CIE XYZ Color Space",
+    "zh": "CIE XYZ 色彩空间",
+    "domains": [
+      "ai-72",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "cie-xyz-color-space"
+  },
+  {
+    "en": "CIE Lab Color Space",
+    "zh": "CIE Lab 色彩空间",
+    "domains": [
+      "ai-72",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "cie-lab-color-space"
+  },
+  {
+    "en": "YCbCr Color Space",
+    "zh": "YCbCr 色彩空间",
+    "domains": [
+      "ai-72",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "ycbcr-color-space"
+  },
+  {
+    "en": "YUV Color Space",
+    "zh": "YUV 色彩空间",
+    "domains": [
+      "ai-72",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "yuv-color-space"
+  },
+  {
+    "en": "Projective Transformation",
+    "zh": "射影变换",
+    "domains": [
+      "ai-73",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "projective-transformation"
+  },
+  {
+    "en": "Perspective Transformation",
+    "zh": "透视变换",
+    "domains": [
+      "ai-73",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "perspective-transformation"
+  },
+  {
+    "en": "Image Resampling",
+    "zh": "图像重采样",
+    "domains": [
+      "ai-73",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "image-resampling"
+  },
+  {
+    "en": "Image Remapping",
+    "zh": "图像重映射",
+    "domains": [
+      "ai-73",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "image-remapping"
+  },
+  {
+    "en": "Wavelet Transform",
+    "zh": "小波变换",
+    "domains": [
+      "ai-73",
+      "ai-18",
+      "fourier-analysis"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "wavelet-transform"
+  },
+  {
+    "en": "Walsh–Hadamard Transform",
+    "zh": "沃尔什–哈达玛变换",
+    "domains": [
+      "ai-73",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "walshhadamard-transform"
+  },
+  {
+    "en": "Z-Transform",
+    "zh": "Z 变换",
+    "domains": [
+      "ai-73",
+      "ai-18",
+      "signal-processing"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "z-transform"
+  },
+  {
+    "en": "Polar Transform",
+    "zh": "极坐标变换",
+    "domains": [
+      "ai-73",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "polar-transform"
+  },
+  {
+    "en": "Log-Polar Transform",
+    "zh": "对数极坐标变换",
+    "domains": [
+      "ai-73",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "log-polar-transform"
+  },
+  {
+    "en": "Spatial Filter",
+    "zh": "空间滤波器",
+    "domains": [
+      "ai-74",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "spatial-filter"
+  },
+  {
+    "en": "Box Filter",
+    "zh": "方框滤波器",
+    "domains": [
+      "ai-74",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "box-filter"
+  },
+  {
+    "en": "Mean Filter",
+    "zh": "均值滤波器",
+    "domains": [
+      "ai-74",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "mean-filter"
+  },
+  {
+    "en": "Gaussian Filter",
+    "zh": "高斯滤波器",
+    "domains": [
+      "ai-74",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "gaussian-filter"
+  },
+  {
+    "en": "Guided Filter",
+    "zh": "引导滤波器",
+    "domains": [
+      "ai-74",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "guided-filter"
+  },
+  {
+    "en": "Laplacian Filter",
+    "zh": "拉普拉斯滤波器",
+    "domains": [
+      "ai-74",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "laplacian-filter"
+  },
+  {
+    "en": "Sharpening Filter",
+    "zh": "锐化滤波器",
+    "domains": [
+      "ai-75",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "sharpening-filter"
+  },
+  {
+    "en": "Ideal Low-Pass Filter",
+    "zh": "理想低通滤波器",
+    "domains": [
+      "ai-74",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "ideal-low-pass-filter"
+  },
+  {
+    "en": "Spatial-Domain Filtering",
+    "zh": "空域滤波",
+    "domains": [
+      "ai-74",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "spatial-domain-filtering"
+  },
+  {
+    "en": "Adaptive Filtering",
+    "zh": "自适应滤波",
+    "domains": [
+      "ai-74",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "adaptive-filtering"
+  },
+  {
+    "en": "Intensity Slicing",
+    "zh": "灰度级切片",
+    "domains": [
+      "ai-75",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "intensity-slicing"
+  },
+  {
+    "en": "Retinex",
+    "zh": "视网膜皮层理论",
+    "domains": [
+      "ai-75",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "retinex"
+  },
+  {
+    "en": "Single-Scale Retinex",
+    "zh": "单尺度 Retinex",
+    "domains": [
+      "ai-75",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "single-scale-retinex"
+  },
+  {
+    "en": "Multi-Scale Retinex",
+    "zh": "多尺度 Retinex",
+    "domains": [
+      "ai-75",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "multi-scale-retinex"
+  },
+  {
+    "en": "Image Blending",
+    "zh": "图像融合",
+    "domains": [
+      "ai-75",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "image-blending"
+  },
+  {
+    "en": "Multi-Exposure Fusion",
+    "zh": "多曝光融合",
+    "domains": [
+      "ai-75",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "multi-exposure-fusion"
+  },
+  {
+    "en": "White Top-Hat Transform",
+    "zh": "白顶帽变换",
+    "domains": [
+      "ai-78",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "white-top-hat-transform"
+  },
+  {
+    "en": "Black Top-Hat Transform",
+    "zh": "黑顶帽变换",
+    "domains": [
+      "ai-78",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "black-top-hat-transform"
+  },
+  {
+    "en": "Morphological Dilation",
+    "zh": "形态学膨胀",
+    "domains": [
+      "ai-78",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "morphological-dilation"
+  },
+  {
+    "en": "Morphological Erosion",
+    "zh": "形态学腐蚀",
+    "domains": [
+      "ai-78",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "morphological-erosion"
+  },
+  {
+    "en": "Thinning",
+    "zh": "细化",
+    "domains": [
+      "ai-78",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "thinning"
+  },
+  {
+    "en": "Watershed Algorithm",
+    "zh": "分水岭算法",
+    "domains": [
+      "ai-89",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "watershed-algorithm"
+  },
+  {
+    "en": "Chan–Vese Model",
+    "zh": "Chan–Vese 模型",
+    "domains": [
+      "ai-89",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "chanvese-model"
+  },
+  {
+    "en": "Active Contour Model",
+    "zh": "主动轮廓模型",
+    "domains": [
+      "ai-89",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "active-contour-model"
+  },
+  {
+    "en": "Random Walker Segmentation",
+    "zh": "随机游走分割",
+    "domains": [
+      "ai-89",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "random-walker-segmentation"
+  },
+  {
+    "en": "Mean-Shift Segmentation",
+    "zh": "均值漂移分割",
+    "domains": [
+      "ai-89",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "mean-shift-segmentation"
+  },
+  {
+    "en": "Felzenszwalb–Huttenlocher Segmentation",
+    "zh": "Felzenszwalb–Huttenlocher 分割算法",
+    "domains": [
+      "ai-89",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "felzenszwalbhuttenlocher-segmentation"
+  },
+  {
+    "en": "SLIC Superpixel",
+    "zh": "SLIC 超像素算法",
+    "domains": [
+      "ai-89",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "slic-superpixel"
+  },
+  {
+    "en": "Simple Linear Iterative Clustering",
+    "zh": "简单线性迭代聚类",
+    "domains": [
+      "ai-89",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "simple-linear-iterative-clustering"
+  },
+  {
+    "en": "Quickshift",
+    "zh": "Quickshift 分割算法",
+    "domains": [
+      "ai-89",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "quickshift"
+  },
+  {
+    "en": "Normalized Cuts",
+    "zh": "归一化割",
+    "domains": [
+      "ai-89",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "normalized-cuts"
+  },
+  {
+    "en": "Marr–Hildreth Edge Detector",
+    "zh": "Marr–Hildreth 边缘检测器",
+    "domains": [
+      "ai-79",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "marrhildreth-edge-detector"
+  },
+  {
+    "en": "Zero-Crossing Edge Detection",
+    "zh": "零交叉边缘检测",
+    "domains": [
+      "ai-79",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "zero-crossing-edge-detection"
+  },
+  {
+    "en": "Edge Linking",
+    "zh": "边缘连接",
+    "domains": [
+      "ai-79",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "edge-linking"
+  },
+  {
+    "en": "Edge Thinning",
+    "zh": "边缘细化",
+    "domains": [
+      "ai-79",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "edge-thinning"
+  },
+  {
+    "en": "Line Segment Detector",
+    "zh": "线段检测器",
+    "domains": [
+      "ai-79",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "line-segment-detector"
+  },
+  {
+    "en": "Progressive Probabilistic Hough Transform",
+    "zh": "渐进概率霍夫变换",
+    "domains": [
+      "ai-79",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "progressive-probabilistic-hough-transform"
+  },
+  {
+    "en": "Circle Hough Transform",
+    "zh": "圆霍夫变换",
+    "domains": [
+      "ai-79",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "circle-hough-transform"
+  },
+  {
+    "en": "FAST Corner Detector",
+    "zh": "FAST 角点检测器",
+    "domains": [
+      "ai-80",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "fast-corner-detector"
+  },
+  {
+    "en": "AGAST Corner Detector",
+    "zh": "AGAST 角点检测器",
+    "domains": [
+      "ai-80",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "agast-corner-detector"
+  },
+  {
+    "en": "Good Features to Track",
+    "zh": "优良可跟踪特征",
+    "domains": [
+      "ai-80",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "good-features-to-track"
+  },
+  {
+    "en": "Speeded-Up Robust Features",
+    "zh": "加速稳健特征",
+    "domains": [
+      "ai-82",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "speeded-up-robust-features"
+  },
+  {
+    "en": "Oriented FAST and Rotated BRIEF",
+    "zh": "定向 FAST 与旋转 BRIEF",
+    "domains": [
+      "ai-82",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "oriented-fast-and-rotated-brief"
+  },
+  {
+    "en": "Binary Robust Independent Elementary Features",
+    "zh": "二进制鲁棒独立基本特征",
+    "domains": [
+      "ai-82",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "binary-robust-independent-elementary-features"
+  },
+  {
+    "en": "KAZE Features",
+    "zh": "KAZE 特征",
+    "domains": [
+      "ai-82",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "kaze-features"
+  },
+  {
+    "en": "Accelerated KAZE",
+    "zh": "加速 KAZE 特征",
+    "domains": [
+      "ai-82",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "accelerated-kaze"
+  },
+  {
+    "en": "FREAK Descriptor",
+    "zh": "FREAK 描述子",
+    "domains": [
+      "ai-82",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "freak-descriptor"
+  },
+  {
+    "en": "BRISK Descriptor",
+    "zh": "BRISK 描述子",
+    "domains": [
+      "ai-82",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "brisk-descriptor"
+  },
+  {
+    "en": "DAISY Descriptor",
+    "zh": "DAISY 描述子",
+    "domains": [
+      "ai-82",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "daisy-descriptor"
+  },
+  {
+    "en": "Local Binary Pattern",
+    "zh": "局部二值模式",
+    "domains": [
+      "ai-82",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "local-binary-pattern"
+  },
+  {
+    "en": "Census Transform",
+    "zh": "Census 变换",
+    "domains": [
+      "ai-82",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "census-transform"
+  },
+  {
+    "en": "Shape Context",
+    "zh": "形状上下文",
+    "domains": [
+      "ai-82",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "shape-context"
+  },
+  {
+    "en": "Haar-Like Feature",
+    "zh": "Haar 类特征",
+    "domains": [
+      "ai-81",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "haar-like-feature"
+  },
+  {
+    "en": "Harris Response",
+    "zh": "Harris 响应值",
+    "domains": [
+      "ai-80",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "harris-response"
+  },
+  {
+    "en": "Cornerness Measure",
+    "zh": "角点度量",
+    "domains": [
+      "ai-80",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cornerness-measure"
+  },
+  {
+    "en": "Blob Detection",
+    "zh": "斑点检测",
+    "domains": [
+      "ai-81",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "blob-detection"
+  },
+  {
+    "en": "Scale-Space Theory",
+    "zh": "尺度空间理论",
+    "domains": [
+      "ai-81",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "theory"
+    ],
+    "id": "scale-space-theory"
+  }
+]

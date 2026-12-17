@@ -1,0 +1,964 @@
+[
+  {
+    "en": "Dodge Meter",
+    "zh": "闪避槽",
+    "domains": [
+      "gamedesign-91"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "dodge-meter"
+  },
+  {
+    "en": "Dodge Direction",
+    "zh": "闪避方向",
+    "domains": [
+      "gamedesign-91"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "dodge-direction"
+  },
+  {
+    "en": "Dodge Recovery",
+    "zh": "闪避后摇",
+    "domains": [
+      "gamedesign-91"
+    ],
+    "technologies": [],
+    "types": [
+      "parameter"
+    ],
+    "id": "dodge-recovery"
+  },
+  {
+    "en": "Dodge Roll Distance",
+    "zh": "翻滚距离",
+    "domains": [
+      "gamedesign-91"
+    ],
+    "technologies": [],
+    "types": [
+      "parameter"
+    ],
+    "id": "dodge-roll-distance"
+  },
+  {
+    "en": "Panic Roll",
+    "zh": "慌乱翻滚",
+    "domains": [
+      "gamedesign-91"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "panic-roll"
+  },
+  {
+    "en": "Roll Catch",
+    "zh": "抓翻滚",
+    "domains": [
+      "gamedesign-91"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "roll-catch"
+  },
+  {
+    "en": "Fat Roll",
+    "zh": "超重翻滚",
+    "domains": [
+      "gamedesign-91"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "fat-roll"
+  },
+  {
+    "en": "Medium Roll",
+    "zh": "中负重翻滚",
+    "domains": [
+      "gamedesign-91"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "medium-roll"
+  },
+  {
+    "en": "Fast Roll",
+    "zh": "轻负重翻滚",
+    "domains": [
+      "gamedesign-91"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "fast-roll"
+  },
+  {
+    "en": "Backstep",
+    "zh": "后跳步",
+    "domains": [
+      "gamedesign-91"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "backstep"
+  },
+  {
+    "en": "Side Roll",
+    "zh": "侧滚",
+    "domains": [
+      "gamedesign-91"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "side-roll"
+  },
+  {
+    "en": "Dive Roll",
+    "zh": "飞扑翻滚",
+    "domains": [
+      "gamedesign-91"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "dive-roll"
+  },
+  {
+    "en": "Emergency Evade",
+    "zh": "紧急回避",
+    "domains": [
+      "gamedesign-91"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "emergency-evade"
+  },
+  {
+    "en": "Witch Time",
+    "zh": "魔女时间",
+    "domains": [
+      "gamedesign-91"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "witch-time"
+  },
+  {
+    "en": "Dodge Staling",
+    "zh": "闪避衰减",
+    "domains": [
+      "gamedesign-91"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "dodge-staling"
+  },
+  {
+    "en": "Directional Dodge",
+    "zh": "定向回避",
+    "domains": [
+      "gamedesign-91"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "directional-dodge"
+  },
+  {
+    "en": "Evasive Maneuver",
+    "zh": "规避动作",
+    "domains": [
+      "gamedesign-91"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "evasive-maneuver"
+  },
+  {
+    "en": "Evasion Tank",
+    "zh": "闪避坦克",
+    "domains": [
+      "gamedesign-91"
+    ],
+    "technologies": [],
+    "types": [
+      "archetype"
+    ],
+    "id": "evasion-tank"
+  },
+  {
+    "en": "Graze",
+    "zh": "擦弹",
+    "domains": [
+      "gamedesign-91"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "graze"
+  },
+  {
+    "en": "Damage Avoidance",
+    "zh": "伤害规避",
+    "domains": [
+      "gamedesign-91"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "damage-avoidance"
+  },
+  {
+    "en": "Parry Timing",
+    "zh": "弹反时机",
+    "domains": [
+      "gamedesign-90"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "parry-timing"
+  },
+  {
+    "en": "Parry Startup",
+    "zh": "弹反起手",
+    "domains": [
+      "gamedesign-90"
+    ],
+    "technologies": [],
+    "types": [
+      "parameter"
+    ],
+    "id": "parry-startup"
+  },
+  {
+    "en": "Parry Recovery",
+    "zh": "弹反后摇",
+    "domains": [
+      "gamedesign-90"
+    ],
+    "technologies": [],
+    "types": [
+      "parameter"
+    ],
+    "id": "parry-recovery"
+  },
+  {
+    "en": "Partial Parry",
+    "zh": "部分弹反",
+    "domains": [
+      "gamedesign-90"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "partial-parry"
+  },
+  {
+    "en": "Perfect Parry",
+    "zh": "完美弹反",
+    "domains": [
+      "gamedesign-90"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "perfect-parry"
+  },
+  {
+    "en": "Low Parry",
+    "zh": "下段弹反",
+    "domains": [
+      "gamedesign-90"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "low-parry"
+  },
+  {
+    "en": "Red Parry",
+    "zh": "红色弹反",
+    "domains": [
+      "gamedesign-90"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "red-parry"
+  },
+  {
+    "en": "Multi-Hit Parry",
+    "zh": "多段弹反",
+    "domains": [
+      "gamedesign-90"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "multi-hit-parry"
+  },
+  {
+    "en": "Spell Parry",
+    "zh": "法术弹反",
+    "domains": [
+      "gamedesign-90"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "spell-parry"
+  },
+  {
+    "en": "Parryable Attack",
+    "zh": "可弹反攻击",
+    "domains": [
+      "gamedesign-90"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "parryable-attack"
+  },
+  {
+    "en": "Unparryable Attack",
+    "zh": "不可弹反攻击",
+    "domains": [
+      "gamedesign-90"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "unparryable-attack"
+  },
+  {
+    "en": "Parry Bait",
+    "zh": "诱骗弹反",
+    "domains": [
+      "gamedesign-90"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "parry-bait"
+  },
+  {
+    "en": "Posture Damage",
+    "zh": "架势伤害",
+    "domains": [
+      "gamedesign-90"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "posture-damage"
+  },
+  {
+    "en": "Posture Break",
+    "zh": "架势崩溃",
+    "domains": [
+      "gamedesign-90"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "posture-break"
+  },
+  {
+    "en": "Posture Recovery",
+    "zh": "架势恢复",
+    "domains": [
+      "gamedesign-90"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "posture-recovery"
+  },
+  {
+    "en": "Posture Meter",
+    "zh": "架势槽",
+    "domains": [
+      "gamedesign-90"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "posture-meter"
+  },
+  {
+    "en": "Mikiri Counter",
+    "zh": "识破",
+    "domains": [
+      "gamedesign-90"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "mikiri-counter"
+  },
+  {
+    "en": "Reversal Edge",
+    "zh": "逆刃反击",
+    "domains": [
+      "gamedesign-90"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "reversal-edge"
+  },
+  {
+    "en": "Guard Impact",
+    "zh": "防御冲击",
+    "domains": [
+      "gamedesign-90"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "guard-impact"
+  },
+  {
+    "en": "Landing Animation",
+    "zh": "落地动画",
+    "domains": [
+      "gamedesign-78"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "landing-animation"
+  },
+  {
+    "en": "Landing Impact",
+    "zh": "落地冲击",
+    "domains": [
+      "gamedesign-78"
+    ],
+    "technologies": [],
+    "types": [
+      "parameter"
+    ],
+    "id": "landing-impact"
+  },
+  {
+    "en": "Auto-Cancel",
+    "zh": "自动取消落地硬直",
+    "domains": [
+      "gamedesign-78"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "auto-cancel"
+  },
+  {
+    "en": "L-Cancel",
+    "zh": "手动落地取消",
+    "domains": [
+      "gamedesign-78"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "l-cancel"
+  },
+  {
+    "en": "Landing Shockwave",
+    "zh": "落地冲击波",
+    "domains": [
+      "gamedesign-78",
+      "animation-16"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "landing-shockwave"
+  },
+  {
+    "en": "Landing Splash",
+    "zh": "落水水花",
+    "domains": [
+      "gamedesign-78",
+      "gamedesign-97"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "landing-splash"
+  },
+  {
+    "en": "Landing Pose",
+    "zh": "落地姿势",
+    "domains": [
+      "gamedesign-78"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "landing-pose"
+  },
+  {
+    "en": "Landing Anticipation",
+    "zh": "落地准备",
+    "domains": [
+      "gamedesign-78"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "landing-anticipation"
+  },
+  {
+    "en": "Impact Velocity",
+    "zh": "着地速度",
+    "domains": [
+      "gamedesign-78"
+    ],
+    "technologies": [],
+    "types": [
+      "parameter"
+    ],
+    "id": "impact-velocity"
+  },
+  {
+    "en": "Fall Height",
+    "zh": "坠落高度",
+    "domains": [
+      "gamedesign-78"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "fall-height"
+  },
+  {
+    "en": "Safe Fall Distance",
+    "zh": "安全坠落距离",
+    "domains": [
+      "gamedesign-78"
+    ],
+    "technologies": [],
+    "types": [
+      "parameter"
+    ],
+    "id": "safe-fall-distance"
+  },
+  {
+    "en": "Terminal Velocity",
+    "zh": "终端速度",
+    "domains": [
+      "gamedesign-78"
+    ],
+    "technologies": [],
+    "types": [
+      "parameter"
+    ],
+    "id": "terminal-velocity"
+  },
+  {
+    "en": "Ground Snap",
+    "zh": "贴地吸附",
+    "domains": [
+      "gamedesign-78"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "ground-snap"
+  },
+  {
+    "en": "Ground Check",
+    "zh": "接地检测",
+    "domains": [
+      "gamedesign-78"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "ground-check"
+  },
+  {
+    "en": "Ground Normal",
+    "zh": "地面法线",
+    "domains": [
+      "gamedesign-78"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "ground-normal"
+  },
+  {
+    "en": "Slope Limit",
+    "zh": "坡度上限",
+    "domains": [
+      "gamedesign-78"
+    ],
+    "technologies": [],
+    "types": [
+      "parameter"
+    ],
+    "id": "slope-limit"
+  },
+  {
+    "en": "Step Offset",
+    "zh": "台阶偏移",
+    "domains": [
+      "gamedesign-78"
+    ],
+    "technologies": [],
+    "types": [
+      "parameter"
+    ],
+    "id": "step-offset"
+  },
+  {
+    "en": "Fall Damage Threshold",
+    "zh": "坠落伤害阈值",
+    "domains": [
+      "gamedesign-78"
+    ],
+    "technologies": [],
+    "types": [
+      "parameter"
+    ],
+    "id": "fall-damage-threshold"
+  },
+  {
+    "en": "Breakfall",
+    "zh": "缓冲受身",
+    "domains": [
+      "gamedesign-78"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "breakfall"
+  },
+  {
+    "en": "Crash Landing",
+    "zh": "坠落着陆",
+    "domains": [
+      "gamedesign-78"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "crash-landing"
+  },
+  {
+    "en": "Three-Point Landing",
+    "zh": "三点式落地",
+    "domains": [
+      "gamedesign-78"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "three-point-landing"
+  },
+  {
+    "en": "Perfect Landing",
+    "zh": "完美落地",
+    "domains": [
+      "gamedesign-78"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "perfect-landing"
+  },
+  {
+    "en": "Ground Pound",
+    "zh": "下砸",
+    "domains": [
+      "gamedesign-78"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "ground-pound"
+  },
+  {
+    "en": "Slow Fall",
+    "zh": "缓降",
+    "domains": [
+      "gamedesign-78"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "slow-fall"
+  },
+  {
+    "en": "Ground Friction",
+    "zh": "地面摩擦",
+    "domains": [
+      "gamedesign-78"
+    ],
+    "technologies": [],
+    "types": [
+      "parameter"
+    ],
+    "id": "ground-friction"
+  },
+  {
+    "en": "Vibrotactile Feedback",
+    "zh": "振动触觉反馈",
+    "domains": [
+      "gamedesign-74"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "vibrotactile-feedback"
+  },
+  {
+    "en": "Kinesthetic Feedback",
+    "zh": "动觉反馈",
+    "domains": [
+      "gamedesign-74"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "kinesthetic-feedback"
+  },
+  {
+    "en": "Cutaneous Feedback",
+    "zh": "皮肤触觉反馈",
+    "domains": [
+      "gamedesign-74"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cutaneous-feedback"
+  },
+  {
+    "en": "Thermal Feedback",
+    "zh": "温度反馈",
+    "domains": [
+      "gamedesign-74"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "thermal-feedback"
+  },
+  {
+    "en": "Electrotactile Stimulation",
+    "zh": "电触觉刺激",
+    "domains": [
+      "gamedesign-74"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "electrotactile-stimulation"
+  },
+  {
+    "en": "Ultrasonic Haptics",
+    "zh": "超声触觉",
+    "domains": [
+      "gamedesign-74"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ultrasonic-haptics"
+  },
+  {
+    "en": "Mid-Air Haptics",
+    "zh": "空中触觉",
+    "domains": [
+      "gamedesign-74"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "mid-air-haptics"
+  },
+  {
+    "en": "Skin Stretch",
+    "zh": "皮肤拉伸触觉",
+    "domains": [
+      "gamedesign-74"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "skin-stretch"
+  },
+  {
+    "en": "Haptic Illusion",
+    "zh": "触觉错觉",
+    "domains": [
+      "gamedesign-74"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "haptic-illusion"
+  },
+  {
+    "en": "Phantom Sensation",
+    "zh": "幻触觉",
+    "domains": [
+      "gamedesign-74"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "phantom-sensation"
+  },
+  {
+    "en": "Tactile Masking",
+    "zh": "触觉掩蔽",
+    "domains": [
+      "gamedesign-74"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tactile-masking"
+  },
+  {
+    "en": "Haptic Texture",
+    "zh": "触觉纹理",
+    "domains": [
+      "gamedesign-74"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "haptic-texture"
+  },
+  {
+    "en": "Tacton",
+    "zh": "触觉图标",
+    "domains": [
+      "gamedesign-74"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tacton"
+  },
+  {
+    "en": "Haptic Envelope",
+    "zh": "触觉包络",
+    "domains": [
+      "gamedesign-74"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "haptic-envelope"
+  },
+  {
+    "en": "Haptic Pulse",
+    "zh": "触觉脉冲",
+    "domains": [
+      "gamedesign-74"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "haptic-pulse"
+  },
+  {
+    "en": "Haptic Pattern",
+    "zh": "触觉模式",
+    "domains": [
+      "gamedesign-74"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "haptic-pattern"
+  }
+]

@@ -1,0 +1,964 @@
+[
+  {
+    "en": "Copper Plate",
+    "zh": "铜版",
+    "domains": [
+      "visual-31"
+    ],
+    "technologies": [],
+    "types": [
+      "tool"
+    ],
+    "id": "copper-plate"
+  },
+  {
+    "en": "Linoleum",
+    "zh": "油毡版材",
+    "domains": [
+      "visual-31"
+    ],
+    "technologies": [],
+    "types": [
+      "tool"
+    ],
+    "id": "linoleum"
+  },
+  {
+    "en": "Artist's Proof",
+    "zh": "艺术家自留版",
+    "domains": [
+      "visual-31"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "artist-s-proof"
+  },
+  {
+    "en": "Trial Proof",
+    "zh": "试印样张",
+    "domains": [
+      "visual-31"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "trial-proof"
+  },
+  {
+    "en": "State Proof",
+    "zh": "阶段试印",
+    "domains": [
+      "visual-31"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "state-proof"
+  },
+  {
+    "en": "Printer's Proof",
+    "zh": "印刷师留版",
+    "domains": [
+      "visual-31"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "printer-s-proof"
+  },
+  {
+    "en": "Edition Size",
+    "zh": "版数",
+    "domains": [
+      "visual-31"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "edition-size"
+  },
+  {
+    "en": "Plate Mark",
+    "zh": "版痕",
+    "domains": [
+      "visual-31"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "plate-mark"
+  },
+  {
+    "en": "Key Block",
+    "zh": "主版",
+    "domains": [
+      "visual-31"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "key-block"
+  },
+  {
+    "en": "Registration",
+    "zh": "套准",
+    "domains": [
+      "visual-31"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "registration"
+  },
+  {
+    "en": "Matrix (Printmaking)",
+    "zh": "版画母版",
+    "domains": [
+      "visual-31"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "matrix-printmaking"
+  },
+  {
+    "en": "Colophon",
+    "zh": "刊记",
+    "domains": [
+      "visual-31"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "colophon"
+  },
+  {
+    "en": "Artist's Book",
+    "zh": "艺术家书",
+    "domains": [
+      "visual-31"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "artist-s-book"
+  },
+  {
+    "en": "Ex Libris Stamp",
+    "zh": "藏书印",
+    "domains": [
+      "visual-31"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ex-libris-stamp"
+  },
+  {
+    "en": "Illuminated Manuscript",
+    "zh": "泥金装饰手抄本",
+    "domains": [
+      "visual-31"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "illuminated-manuscript"
+  },
+  {
+    "en": "Historiated Initial",
+    "zh": "故事图饰首字母",
+    "domains": [
+      "visual-31"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "historiated-initial"
+  },
+  {
+    "en": "Marginalia",
+    "zh": "页边图文",
+    "domains": [
+      "visual-31",
+      "visual-56",
+      "humanities-34"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "marginalia"
+  },
+  {
+    "en": "Tailpiece",
+    "zh": "篇尾装饰图",
+    "domains": [
+      "visual-31"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tailpiece"
+  },
+  {
+    "en": "Headpiece",
+    "zh": "篇首装饰图",
+    "domains": [
+      "visual-31"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "headpiece"
+  },
+  {
+    "en": "Chapbook",
+    "zh": "通俗小册子",
+    "domains": [
+      "visual-31"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "chapbook"
+  },
+  {
+    "en": "Broadside",
+    "zh": "单面印刷大页",
+    "domains": [
+      "visual-31"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "broadside"
+  },
+  {
+    "en": "Zine",
+    "zh": "独立小志",
+    "domains": [
+      "visual-31"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "zine"
+  },
+  {
+    "en": "Typeface",
+    "zh": "字体",
+    "domains": [
+      "visual-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "typeface"
+  },
+  {
+    "en": "Font Family",
+    "zh": "字体家族",
+    "domains": [
+      "visual-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "font-family"
+  },
+  {
+    "en": "Font Weight",
+    "zh": "字重",
+    "domains": [
+      "visual-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "font-weight"
+  },
+  {
+    "en": "Font Width",
+    "zh": "字宽",
+    "domains": [
+      "visual-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "font-width"
+  },
+  {
+    "en": "Optical Size",
+    "zh": "光学尺寸",
+    "domains": [
+      "visual-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "optical-size"
+  },
+  {
+    "en": "Font Metrics",
+    "zh": "字体度量",
+    "domains": [
+      "visual-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "font-metrics"
+  },
+  {
+    "en": "Glyph Outline",
+    "zh": "字形轮廓",
+    "domains": [
+      "visual-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "glyph-outline"
+  },
+  {
+    "en": "Advance Width",
+    "zh": "前进宽度",
+    "domains": [
+      "visual-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "advance-width"
+  },
+  {
+    "en": "Sidebearing",
+    "zh": "字侧留白",
+    "domains": [
+      "visual-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sidebearing"
+  },
+  {
+    "en": "Em Square",
+    "zh": "全身方框",
+    "domains": [
+      "visual-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "em-square"
+  },
+  {
+    "en": "Units Per Em",
+    "zh": "每全身单位数",
+    "domains": [
+      "visual-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "units-per-em"
+  },
+  {
+    "en": "Baseline",
+    "zh": "基线",
+    "domains": [
+      "visual-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "baseline"
+  },
+  {
+    "en": "Mean Line",
+    "zh": "中线",
+    "domains": [
+      "visual-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "mean-line"
+  },
+  {
+    "en": "Cap Line",
+    "zh": "大写顶线",
+    "domains": [
+      "visual-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cap-line"
+  },
+  {
+    "en": "Ascender Line",
+    "zh": "升部线",
+    "domains": [
+      "visual-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ascender-line"
+  },
+  {
+    "en": "Descender Line",
+    "zh": "降部线",
+    "domains": [
+      "visual-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "descender-line"
+  },
+  {
+    "en": "Body Size",
+    "zh": "字身大小",
+    "domains": [
+      "visual-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "body-size"
+  },
+  {
+    "en": "Stroke Contrast",
+    "zh": "笔画对比",
+    "domains": [
+      "visual-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "stroke-contrast"
+  },
+  {
+    "en": "Stress Axis",
+    "zh": "笔画倾斜轴",
+    "domains": [
+      "visual-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "stress-axis"
+  },
+  {
+    "en": "Hairline",
+    "zh": "细发线",
+    "domains": [
+      "visual-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "hairline"
+  },
+  {
+    "en": "Bowl",
+    "zh": "弧腹",
+    "domains": [
+      "visual-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bowl"
+  },
+  {
+    "en": "Cross Stroke",
+    "zh": "横穿笔画",
+    "domains": [
+      "visual-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cross-stroke"
+  },
+  {
+    "en": "Diagonal Stroke",
+    "zh": "斜笔画",
+    "domains": [
+      "visual-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "diagonal-stroke"
+  },
+  {
+    "en": "Arm (Type)",
+    "zh": "横臂",
+    "domains": [
+      "visual-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "arm-type"
+  },
+  {
+    "en": "Leg (Type)",
+    "zh": "字腿",
+    "domains": [
+      "visual-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "leg-type"
+  },
+  {
+    "en": "Tail (Type)",
+    "zh": "字尾",
+    "domains": [
+      "visual-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tail-type"
+  },
+  {
+    "en": "Ear (Type)",
+    "zh": "字耳",
+    "domains": [
+      "visual-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ear-type"
+  },
+  {
+    "en": "Eye (Type)",
+    "zh": "字眼",
+    "domains": [
+      "visual-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "eye-type"
+  },
+  {
+    "en": "Link (Type)",
+    "zh": "连接笔画",
+    "domains": [
+      "visual-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "link-type"
+  },
+  {
+    "en": "Loop (Type)",
+    "zh": "下字环",
+    "domains": [
+      "visual-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "loop-type"
+  },
+  {
+    "en": "Vertex (Type)",
+    "zh": "字底交角",
+    "domains": [
+      "visual-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "vertex-type"
+  },
+  {
+    "en": "Crotch (Type)",
+    "zh": "笔画内角",
+    "domains": [
+      "visual-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "crotch-type"
+  },
+  {
+    "en": "Spur",
+    "zh": "短突笔",
+    "domains": [
+      "visual-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "spur"
+  },
+  {
+    "en": "Bracket (Type)",
+    "zh": "衬线过渡弧",
+    "domains": [
+      "visual-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bracket-type"
+  },
+  {
+    "en": "Tittle",
+    "zh": "字母顶点",
+    "domains": [
+      "visual-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tittle"
+  },
+  {
+    "en": "Ball Terminal",
+    "zh": "球形笔端",
+    "domains": [
+      "visual-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ball-terminal"
+  },
+  {
+    "en": "Beak (Type)",
+    "zh": "喙形笔端",
+    "domains": [
+      "visual-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "beak-type"
+  },
+  {
+    "en": "Teardrop Terminal",
+    "zh": "水滴形笔端",
+    "domains": [
+      "visual-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "teardrop-terminal"
+  },
+  {
+    "en": "Wedge Serif",
+    "zh": "楔形衬线",
+    "domains": [
+      "visual-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "wedge-serif"
+  },
+  {
+    "en": "Bifurcated Serif",
+    "zh": "分叉衬线",
+    "domains": [
+      "visual-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bifurcated-serif"
+  },
+  {
+    "en": "Uncial",
+    "zh": "安色尔体",
+    "domains": [
+      "visual-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "uncial"
+  },
+  {
+    "en": "Open Counter",
+    "zh": "开放字腔",
+    "domains": [
+      "visual-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "open-counter"
+  },
+  {
+    "en": "Closed Counter",
+    "zh": "封闭字腔",
+    "domains": [
+      "visual-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "closed-counter"
+  },
+  {
+    "en": "Single-Storey A",
+    "zh": "单层小写字母a",
+    "domains": [
+      "visual-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "single-storey-a"
+  },
+  {
+    "en": "Double-Storey G",
+    "zh": "双层小写字母g",
+    "domains": [
+      "visual-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "double-storey-g"
+  },
+  {
+    "en": "Monoline",
+    "zh": "等线笔画",
+    "domains": [
+      "visual-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "monoline"
+  },
+  {
+    "en": "Slant",
+    "zh": "倾斜度",
+    "domains": [
+      "visual-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "slant"
+  },
+  {
+    "en": "Italic",
+    "zh": "意大利斜体",
+    "domains": [
+      "visual-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "italic"
+  },
+  {
+    "en": "Oblique Type",
+    "zh": "机械倾斜体",
+    "domains": [
+      "visual-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "oblique-type"
+  },
+  {
+    "en": "Roman Type",
+    "zh": "正体",
+    "domains": [
+      "visual-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "roman-type"
+  },
+  {
+    "en": "Upright Italic",
+    "zh": "直立意大利体",
+    "domains": [
+      "visual-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "upright-italic"
+  },
+  {
+    "en": "Condensed Type",
+    "zh": "窄体",
+    "domains": [
+      "visual-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "condensed-type"
+  },
+  {
+    "en": "Extended Type",
+    "zh": "宽体",
+    "domains": [
+      "visual-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "extended-type"
+  },
+  {
+    "en": "Display Type",
+    "zh": "标题用字",
+    "domains": [
+      "visual-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "display-type"
+  },
+  {
+    "en": "Text Type",
+    "zh": "正文字体",
+    "domains": [
+      "visual-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "text-type"
+  },
+  {
+    "en": "Monospaced Font",
+    "zh": "等宽字体",
+    "domains": [
+      "visual-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "monospaced-font"
+  },
+  {
+    "en": "Proportional Font",
+    "zh": "比例字体",
+    "domains": [
+      "visual-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "proportional-font"
+  },
+  {
+    "en": "Lining Figures",
+    "zh": "齐线数字",
+    "domains": [
+      "visual-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "lining-figures"
+  }
+]

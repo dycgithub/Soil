@@ -1,0 +1,964 @@
+[
+  {
+    "en": "Flower Tiles",
+    "zh": "花牌",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "flower-tiles"
+  },
+  {
+    "en": "Seat Wind",
+    "zh": "门风",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "seat-wind"
+  },
+  {
+    "en": "Prevailing Wind",
+    "zh": "圈风",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "prevailing-wind"
+  },
+  {
+    "en": "Chow",
+    "zh": "吃牌",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "chow"
+  },
+  {
+    "en": "Pung",
+    "zh": "碰牌",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "pung"
+  },
+  {
+    "en": "Kong",
+    "zh": "杠牌",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "kong"
+  },
+  {
+    "en": "Concealed Kong",
+    "zh": "暗杠",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "concealed-kong"
+  },
+  {
+    "en": "Exposed Kong",
+    "zh": "明杠",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "exposed-kong"
+  },
+  {
+    "en": "Mahjong Pair",
+    "zh": "麻将雀头",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "mahjong-pair"
+  },
+  {
+    "en": "Winning Hand",
+    "zh": "和牌",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "winning-hand"
+  },
+  {
+    "en": "Self-Draw",
+    "zh": "自摸",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "self-draw"
+  },
+  {
+    "en": "Winning on Discard",
+    "zh": "荣和",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "winning-on-discard"
+  },
+  {
+    "en": "Robbing a Kong",
+    "zh": "抢杠和",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "robbing-a-kong"
+  },
+  {
+    "en": "Tenpai",
+    "zh": "听牌状态",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "tenpai"
+  },
+  {
+    "en": "Shanten",
+    "zh": "向听数",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "shanten"
+  },
+  {
+    "en": "Riichi",
+    "zh": "立直",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "riichi"
+  },
+  {
+    "en": "Double Riichi",
+    "zh": "双立直",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "double-riichi"
+  },
+  {
+    "en": "Ippatsu",
+    "zh": "一发",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "ippatsu"
+  },
+  {
+    "en": "Dora",
+    "zh": "宝牌",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "dora"
+  },
+  {
+    "en": "Dora Indicator",
+    "zh": "宝牌指示牌",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "dora-indicator"
+  },
+  {
+    "en": "Ura-Dora",
+    "zh": "里宝牌",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "ura-dora"
+  },
+  {
+    "en": "Red Five",
+    "zh": "赤五牌",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "red-five"
+  },
+  {
+    "en": "Furiten",
+    "zh": "振听",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "furiten"
+  },
+  {
+    "en": "Yaku",
+    "zh": "役种",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "yaku"
+  },
+  {
+    "en": "Yakuman",
+    "zh": "役满",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "yakuman"
+  },
+  {
+    "en": "Han",
+    "zh": "番数",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "han"
+  },
+  {
+    "en": "All Simples",
+    "zh": "断幺九",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "all-simples"
+  },
+  {
+    "en": "Pinfu",
+    "zh": "平和役",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "pinfu"
+  },
+  {
+    "en": "Seven Pairs",
+    "zh": "七对子",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "seven-pairs"
+  },
+  {
+    "en": "Thirteen Orphans",
+    "zh": "国士无双",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "thirteen-orphans"
+  },
+  {
+    "en": "Four Concealed Triplets",
+    "zh": "四暗刻",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "four-concealed-triplets"
+  },
+  {
+    "en": "Big Three Dragons",
+    "zh": "大三元",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "big-three-dragons"
+  },
+  {
+    "en": "Little Three Dragons",
+    "zh": "小三元",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "little-three-dragons"
+  },
+  {
+    "en": "All Triplets",
+    "zh": "对对和",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "all-triplets"
+  },
+  {
+    "en": "Mixed Triple Sequence",
+    "zh": "三色同顺",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "mixed-triple-sequence"
+  },
+  {
+    "en": "Pure Straight",
+    "zh": "一气通贯",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "pure-straight"
+  },
+  {
+    "en": "Half Flush",
+    "zh": "混一色",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "half-flush"
+  },
+  {
+    "en": "Full Flush",
+    "zh": "清一色",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "full-flush"
+  },
+  {
+    "en": "All Honors",
+    "zh": "字一色",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "all-honors"
+  },
+  {
+    "en": "All Green",
+    "zh": "绿一色",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "all-green"
+  },
+  {
+    "en": "Nine Gates",
+    "zh": "九莲宝灯",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "nine-gates"
+  },
+  {
+    "en": "Blessing of Heaven",
+    "zh": "天和",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "blessing-of-heaven"
+  },
+  {
+    "en": "Blessing of Earth",
+    "zh": "地和",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "blessing-of-earth"
+  },
+  {
+    "en": "Exhaustive Draw",
+    "zh": "荒牌流局",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "exhaustive-draw"
+  },
+  {
+    "en": "Abortive Draw",
+    "zh": "途中流局",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "abortive-draw"
+  },
+  {
+    "en": "Strategic Complexity",
+    "zh": "策略复杂度",
+    "domains": [
+      "gamedesign-62"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "strategic-complexity"
+  },
+  {
+    "en": "State-Space Complexity",
+    "zh": "状态空间复杂度",
+    "domains": [
+      "gamedesign-62"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "state-space-complexity"
+  },
+  {
+    "en": "Decision Complexity",
+    "zh": "决策复杂度",
+    "domains": [
+      "gamedesign-62"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "decision-complexity"
+  },
+  {
+    "en": "Computational Complexity",
+    "zh": "计算复杂度",
+    "domains": [
+      "gamedesign-62"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "computational-complexity"
+  },
+  {
+    "en": "Effective Branching Factor",
+    "zh": "有效分支因子",
+    "domains": [
+      "gamedesign-62"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "effective-branching-factor"
+  },
+  {
+    "en": "Decision Depth",
+    "zh": "决策深度",
+    "domains": [
+      "gamedesign-62"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "decision-depth"
+  },
+  {
+    "en": "Ply",
+    "zh": "博弈半回合",
+    "domains": [
+      "gamedesign-62"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ply"
+  },
+  {
+    "en": "Horizon Effect",
+    "zh": "地平线效应",
+    "domains": [
+      "gamedesign-62"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "horizon-effect"
+  },
+  {
+    "en": "Transposition",
+    "zh": "局面转置",
+    "domains": [
+      "gamedesign-62"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "transposition"
+  },
+  {
+    "en": "Solved Game",
+    "zh": "已解游戏",
+    "domains": [
+      "gamedesign-62"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "solved-game"
+  },
+  {
+    "en": "Strong Solution",
+    "zh": "强解",
+    "domains": [
+      "gamedesign-62"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "strong-solution"
+  },
+  {
+    "en": "Weak Solution",
+    "zh": "弱解",
+    "domains": [
+      "gamedesign-62"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "weak-solution"
+  },
+  {
+    "en": "Ultra-Weak Solution",
+    "zh": "超弱解",
+    "domains": [
+      "gamedesign-62"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ultra-weak-solution"
+  },
+  {
+    "en": "Game-Theoretic Value",
+    "zh": "博弈论值",
+    "domains": [
+      "gamedesign-62"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "game-theoretic-value"
+  },
+  {
+    "en": "Mastery Curve",
+    "zh": "精通曲线",
+    "domains": [
+      "gamedesign-62"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "mastery-curve"
+  },
+  {
+    "en": "Depth of Play",
+    "zh": "玩法深度",
+    "domains": [
+      "gamedesign-62"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "depth-of-play"
+  },
+  {
+    "en": "Execution Skill",
+    "zh": "操作技巧",
+    "domains": [
+      "gamedesign-62"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "execution-skill"
+  },
+  {
+    "en": "Decision-Making Skill",
+    "zh": "决策能力",
+    "domains": [
+      "gamedesign-62"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "decision-making-skill"
+  },
+  {
+    "en": "Mechanical Skill",
+    "zh": "机械操作能力",
+    "domains": [
+      "gamedesign-62"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "mechanical-skill"
+  },
+  {
+    "en": "Situational Awareness",
+    "zh": "态势感知",
+    "domains": [
+      "gamedesign-62"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "situational-awareness"
+  },
+  {
+    "en": "Game Sense",
+    "zh": "游戏意识",
+    "domains": [
+      "gamedesign-62"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "game-sense"
+  },
+  {
+    "en": "Yomi",
+    "zh": "预判对手意图",
+    "domains": [
+      "gamedesign-62"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "yomi"
+  },
+  {
+    "en": "Matchup Knowledge",
+    "zh": "对局知识",
+    "domains": [
+      "gamedesign-62"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "matchup-knowledge"
+  },
+  {
+    "en": "Option Coverage",
+    "zh": "选项覆盖",
+    "domains": [
+      "gamedesign-62"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "option-coverage"
+  },
+  {
+    "en": "Action Space",
+    "zh": "行动空间",
+    "domains": [
+      "gamedesign-63"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "action-space"
+  },
+  {
+    "en": "Player Choice",
+    "zh": "玩家选择",
+    "domains": [
+      "gamedesign-63",
+      "gamedesign-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept",
+      "game-tag"
+    ],
+    "id": "player-choice"
+  },
+  {
+    "en": "Choice Set",
+    "zh": "选择集合",
+    "domains": [
+      "gamedesign-63"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "choice-set"
+  },
+  {
+    "en": "Move Set",
+    "zh": "招式集合",
+    "domains": [
+      "gamedesign-63"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "move-set"
+  },
+  {
+    "en": "Roster Size",
+    "zh": "可选角色数",
+    "domains": [
+      "gamedesign-63"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "roster-size"
+  },
+  {
+    "en": "Character Roster",
+    "zh": "可选角色阵容",
+    "domains": [
+      "gamedesign-63"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "character-roster"
+  },
+  {
+    "en": "Class Selection",
+    "zh": "职业选择",
+    "domains": [
+      "gamedesign-63"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "class-selection"
+  },
+  {
+    "en": "Loadout Selection",
+    "zh": "出战配置选择",
+    "domains": [
+      "gamedesign-63"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "loadout-selection"
+  },
+  {
+    "en": "Roster Rotation",
+    "zh": "可选阵容轮换",
+    "domains": [
+      "gamedesign-63"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "roster-rotation"
+  },
+  {
+    "en": "Playstyle",
+    "zh": "游玩风格",
+    "domains": [
+      "gamedesign-63"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "playstyle"
+  },
+  {
+    "en": "Playstyle Customization",
+    "zh": "玩法风格定制",
+    "domains": [
+      "gamedesign-63"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "playstyle-customization"
+  }
+]

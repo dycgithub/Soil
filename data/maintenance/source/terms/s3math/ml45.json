@@ -1,0 +1,18 @@
+[
+{"id": "forecasting", "en": "Forecasting", "zh": "预测", "domains": ["24时间序列预测"], "types": ["concept"], "technologies": ["machine-learning"]},
+{"id": "point-forecast", "en": "Point forecast", "zh": "点预测", "domains": ["24时间序列预测"], "types": ["concept"], "technologies": ["machine-learning"]},
+{"id": "probabilistic-forecast", "en": "Probabilistic forecast", "zh": "概率预测", "domains": ["24时间序列预测"], "types": ["concept"], "technologies": ["machine-learning"]},
+{"id": "forecast-distribution", "en": "Forecast distribution", "zh": "预测分布", "domains": ["24时间序列预测"], "types": ["concept"], "technologies": ["machine-learning"]},
+{"id": "prediction-interval", "en": "Prediction interval", "zh": "预测区间", "domains": ["24时间序列预测"], "types": ["concept"], "technologies": ["machine-learning"]},
+{"id": "symmetric-mape", "en": "Symmetric MAPE", "zh": "对称平均绝对百分比误差", "domains": ["24时间序列预测"], "types": ["concept"], "technologies": ["machine-learning"]},
+{"id": "mean-absolute-scaled-error", "en": "Mean absolute scaled error", "zh": "平均绝对缩放误差", "domains": ["24时间序列预测"], "types": ["concept"], "technologies": ["machine-learning"]},
+{"id": "diebold-mariano-test", "en": "Diebold Mariano test", "zh": "Diebold-Mariano检验", "domains": ["24时间序列预测"], "types": ["concept"], "technologies": ["machine-learning"]},
+{"id": "forecast-reconciliation", "en": "Forecast reconciliation", "zh": "预测协调", "domains": ["24时间序列预测"], "types": ["concept"], "technologies": ["machine-learning"]},
+{"id": "hierarchical-forecasting", "en": "Hierarchical forecasting", "zh": "层次预测", "domains": ["24时间序列预测"], "types": ["concept"], "technologies": ["machine-learning"]},
+{"id": "temporal-cross-validation", "en": "Temporal cross validation", "zh": "时间交叉验证", "domains": ["24时间序列预测"], "types": ["concept"], "technologies": ["machine-learning"]},
+{"id": "blocked-cross-validation", "en": "Blocked cross validation", "zh": "分块交叉验证", "domains": ["24时间序列预测"], "types": ["concept"], "technologies": ["machine-learning"]},
+{"id": "expanding-window", "en": "Expanding window", "zh": "扩展窗口", "domains": ["24时间序列预测"], "types": ["concept"], "technologies": ["machine-learning"]},
+{"id": "seasonal-naive-forecast", "en": "Seasonal naive forecast", "zh": "季节朴素预测", "domains": ["24时间序列预测"], "types": ["concept"], "technologies": ["machine-learning"]},
+{"id": "drift-method", "en": "Drift method", "zh": "漂移法", "domains": ["24时间序列预测"], "types": ["concept"], "technologies": ["machine-learning"]},
+{"id": "theta-method", "en": "Theta method", "zh": "Theta方法", "domains": ["24时间序列预测"], "types": ["concept"], "technologies": ["machine-learning"]}
+]

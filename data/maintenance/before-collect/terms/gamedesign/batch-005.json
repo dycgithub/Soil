@@ -1,0 +1,978 @@
+[
+  {
+    "en": "Silence",
+    "zh": "沉默",
+    "domains": [
+      "gamedesign-87"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "silence"
+  },
+  {
+    "en": "Dispel",
+    "zh": "驱散",
+    "domains": [
+      "gamedesign-87"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "dispel"
+  },
+  {
+    "en": "Summoning",
+    "zh": "召唤",
+    "domains": [
+      "gamedesign-87"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "summoning"
+  },
+  {
+    "en": "Elemental Reaction",
+    "zh": "元素反应",
+    "domains": [
+      "gamedesign-87"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "elemental-reaction"
+  },
+  {
+    "en": "Damage Reduction",
+    "zh": "伤害减免",
+    "domains": [
+      "gamedesign-88",
+      "gamedesign-141"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic",
+      "parameter"
+    ],
+    "id": "damage-reduction"
+  },
+  {
+    "en": "Armor",
+    "zh": "护甲",
+    "domains": [
+      "gamedesign-88",
+      "gamedesign-141"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic",
+      "parameter"
+    ],
+    "id": "armor"
+  },
+  {
+    "en": "Damage Absorption",
+    "zh": "伤害吸收",
+    "domains": [
+      "gamedesign-88"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "damage-absorption"
+  },
+  {
+    "en": "Invincibility Frames",
+    "zh": "无敌帧",
+    "domains": [
+      "gamedesign-88"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "invincibility-frames"
+  },
+  {
+    "en": "Super Armor",
+    "zh": "霸体",
+    "domains": [
+      "gamedesign-88"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "super-armor"
+  },
+  {
+    "en": "Poise",
+    "zh": "强韧度",
+    "domains": [
+      "gamedesign-88",
+      "gamedesign-141"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic",
+      "parameter"
+    ],
+    "id": "poise"
+  },
+  {
+    "en": "Damage Immunity",
+    "zh": "伤害免疫",
+    "domains": [
+      "gamedesign-88"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "damage-immunity"
+  },
+  {
+    "en": "Resistance",
+    "zh": "抗性",
+    "domains": [
+      "gamedesign-88"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "resistance"
+  },
+  {
+    "en": "Block",
+    "zh": "格挡",
+    "domains": [
+      "gamedesign-89"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "block"
+  },
+  {
+    "en": "Perfect Block",
+    "zh": "完美格挡",
+    "domains": [
+      "gamedesign-89"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "perfect-block"
+  },
+  {
+    "en": "Guard Break",
+    "zh": "破防",
+    "domains": [
+      "gamedesign-89"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "guard-break"
+  },
+  {
+    "en": "Chip Damage",
+    "zh": "削血伤害",
+    "domains": [
+      "gamedesign-89"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "chip-damage"
+  },
+  {
+    "en": "Blockstun",
+    "zh": "格挡硬直",
+    "domains": [
+      "gamedesign-89"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "blockstun"
+  },
+  {
+    "en": "Guard Meter",
+    "zh": "防御槽",
+    "domains": [
+      "gamedesign-89"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "guard-meter"
+  },
+  {
+    "en": "High Block",
+    "zh": "上段格挡",
+    "domains": [
+      "gamedesign-89"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "high-block"
+  },
+  {
+    "en": "Low Block",
+    "zh": "下段格挡",
+    "domains": [
+      "gamedesign-89"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "low-block"
+  },
+  {
+    "en": "Parry",
+    "zh": "弹反",
+    "domains": [
+      "gamedesign-90"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "parry"
+  },
+  {
+    "en": "Parry Window",
+    "zh": "弹反窗口",
+    "domains": [
+      "gamedesign-90"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "parry-window"
+  },
+  {
+    "en": "Deflection",
+    "zh": "偏转",
+    "domains": [
+      "gamedesign-90"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "deflection"
+  },
+  {
+    "en": "Projectile Reflection",
+    "zh": "弹反投射物",
+    "domains": [
+      "gamedesign-90",
+      "gamedesign-82"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "projectile-reflection"
+  },
+  {
+    "en": "Air Parry",
+    "zh": "空中弹反",
+    "domains": [
+      "gamedesign-90"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "air-parry"
+  },
+  {
+    "en": "Auto-Parry",
+    "zh": "自动弹反",
+    "domains": [
+      "gamedesign-90"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "auto-parry"
+  },
+  {
+    "en": "Dodge Roll",
+    "zh": "闪避翻滚",
+    "domains": [
+      "gamedesign-91"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "dodge-roll"
+  },
+  {
+    "en": "Sidestep",
+    "zh": "侧闪",
+    "domains": [
+      "gamedesign-91",
+      "descriptors-23"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic",
+      "descriptor",
+      "action"
+    ],
+    "id": "sidestep"
+  },
+  {
+    "en": "Perfect Dodge",
+    "zh": "完美闪避",
+    "domains": [
+      "gamedesign-91"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "perfect-dodge"
+  },
+  {
+    "en": "Air Dodge",
+    "zh": "空中闪避",
+    "domains": [
+      "gamedesign-91"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "air-dodge"
+  },
+  {
+    "en": "Evasion Rate",
+    "zh": "闪避率",
+    "domains": [
+      "gamedesign-91"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "evasion-rate"
+  },
+  {
+    "en": "Quickstep",
+    "zh": "快速垫步",
+    "domains": [
+      "gamedesign-91"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "quickstep"
+  },
+  {
+    "en": "Counterattack",
+    "zh": "反击",
+    "domains": [
+      "gamedesign-92"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "counterattack"
+  },
+  {
+    "en": "Counter Hit",
+    "zh": "破招",
+    "domains": [
+      "gamedesign-92"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "counter-hit"
+  },
+  {
+    "en": "Whiff Punish",
+    "zh": "挥空惩罚",
+    "domains": [
+      "gamedesign-92"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "whiff-punish"
+  },
+  {
+    "en": "Reversal",
+    "zh": "起身反击",
+    "domains": [
+      "gamedesign-92"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "reversal"
+  },
+  {
+    "en": "Throw Tech",
+    "zh": "拆投",
+    "domains": [
+      "gamedesign-92"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "throw-tech"
+  },
+  {
+    "en": "Combo Breaker",
+    "zh": "连段中断",
+    "domains": [
+      "gamedesign-92"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "combo-breaker"
+  },
+  {
+    "en": "Burst Escape",
+    "zh": "爆气脱身",
+    "domains": [
+      "gamedesign-92"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "burst-escape"
+  },
+  {
+    "en": "Frame Trap",
+    "zh": "帧陷阱",
+    "domains": [
+      "gamedesign-92"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "frame-trap"
+  },
+  {
+    "en": "Cooldown",
+    "zh": "冷却时间",
+    "domains": [
+      "gamedesign-93"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "cooldown"
+  },
+  {
+    "en": "Global Cooldown",
+    "zh": "公共冷却时间",
+    "domains": [
+      "gamedesign-93"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "global-cooldown"
+  },
+  {
+    "en": "Skill Charge",
+    "zh": "技能充能次数",
+    "domains": [
+      "gamedesign-93"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "skill-charge"
+  },
+  {
+    "en": "Area of Effect",
+    "zh": "作用范围",
+    "domains": [
+      "gamedesign-93"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "area-of-effect"
+  },
+  {
+    "en": "Passive Skill",
+    "zh": "被动技能",
+    "domains": [
+      "gamedesign-93",
+      "gamedesign-132"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "passive-skill"
+  },
+  {
+    "en": "Active Skill",
+    "zh": "主动技能",
+    "domains": [
+      "gamedesign-93",
+      "gamedesign-132"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "active-skill"
+  },
+  {
+    "en": "Ultimate",
+    "zh": "终极技能",
+    "domains": [
+      "gamedesign-93"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "ultimate"
+  },
+  {
+    "en": "Toggle Ability",
+    "zh": "开关技能",
+    "domains": [
+      "gamedesign-93"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "toggle-ability"
+  },
+  {
+    "en": "Skill Shot",
+    "zh": "非指向性技能",
+    "domains": [
+      "gamedesign-93"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "skill-shot"
+  },
+  {
+    "en": "Lock-On",
+    "zh": "锁定",
+    "domains": [
+      "gamedesign-93"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "lock-on"
+  },
+  {
+    "en": "Charged Attack",
+    "zh": "蓄力攻击",
+    "domains": [
+      "gamedesign-94"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "charged-attack"
+  },
+  {
+    "en": "Charge Time",
+    "zh": "蓄力时间",
+    "domains": [
+      "gamedesign-94"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "charge-time"
+  },
+  {
+    "en": "Charge Level",
+    "zh": "蓄力等级",
+    "domains": [
+      "gamedesign-94"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "charge-level"
+  },
+  {
+    "en": "Overcharge",
+    "zh": "过度蓄力",
+    "domains": [
+      "gamedesign-94"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "overcharge"
+  },
+  {
+    "en": "Charge Cancel",
+    "zh": "蓄力取消",
+    "domains": [
+      "gamedesign-94"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "charge-cancel"
+  },
+  {
+    "en": "Perfect Release",
+    "zh": "完美释放",
+    "domains": [
+      "gamedesign-94"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "perfect-release"
+  },
+  {
+    "en": "Charge Meter",
+    "zh": "蓄力槽",
+    "domains": [
+      "gamedesign-94"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "charge-meter"
+  },
+  {
+    "en": "Buff",
+    "zh": "增益",
+    "domains": [
+      "gamedesign-95"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "buff"
+  },
+  {
+    "en": "Debuff",
+    "zh": "减益",
+    "domains": [
+      "gamedesign-95"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "debuff"
+  },
+  {
+    "en": "Stun",
+    "zh": "眩晕",
+    "domains": [
+      "gamedesign-95"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "stun"
+  },
+  {
+    "en": "Root",
+    "zh": "定身",
+    "domains": [
+      "gamedesign-95"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "root"
+  },
+  {
+    "en": "Slow",
+    "zh": "减速",
+    "domains": [
+      "gamedesign-95"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "slow"
+  },
+  {
+    "en": "Freeze",
+    "zh": "冻结",
+    "domains": [
+      "gamedesign-95"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "freeze"
+  },
+  {
+    "en": "Burn",
+    "zh": "灼烧",
+    "domains": [
+      "gamedesign-95"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "burn"
+  },
+  {
+    "en": "Poison",
+    "zh": "中毒",
+    "domains": [
+      "gamedesign-95"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "poison"
+  },
+  {
+    "en": "Bleed",
+    "zh": "流血",
+    "domains": [
+      "gamedesign-95"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "bleed-2"
+  },
+  {
+    "en": "Fear",
+    "zh": "恐惧",
+    "domains": [
+      "gamedesign-95"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "fear"
+  },
+  {
+    "en": "Taunt",
+    "zh": "嘲讽",
+    "domains": [
+      "gamedesign-95"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "taunt"
+  },
+  {
+    "en": "Charm",
+    "zh": "魅惑",
+    "domains": [
+      "gamedesign-95"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "charm"
+  },
+  {
+    "en": "Blind",
+    "zh": "致盲",
+    "domains": [
+      "gamedesign-95"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "blind"
+  },
+  {
+    "en": "Confusion",
+    "zh": "混乱",
+    "domains": [
+      "gamedesign-95"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "confusion"
+  },
+  {
+    "en": "Sleep",
+    "zh": "睡眠",
+    "domains": [
+      "gamedesign-95"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "sleep"
+  },
+  {
+    "en": "Damage over Time",
+    "zh": "持续伤害",
+    "domains": [
+      "gamedesign-95"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "damage-over-time"
+  },
+  {
+    "en": "Destructible Environment",
+    "zh": "可破坏环境",
+    "domains": [
+      "gamedesign-96",
+      "gamedesign-30"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic",
+      "game-tag"
+    ],
+    "id": "destructible-environment"
+  },
+  {
+    "en": "Explosive Barrel",
+    "zh": "爆炸桶",
+    "domains": [
+      "gamedesign-96"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "explosive-barrel"
+  },
+  {
+    "en": "Environmental Kill",
+    "zh": "环境击杀",
+    "domains": [
+      "gamedesign-96"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "environmental-kill"
+  },
+  {
+    "en": "Ring Out",
+    "zh": "出界判负",
+    "domains": [
+      "gamedesign-96"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "ring-out"
+  },
+  {
+    "en": "Grappling Hook",
+    "zh": "抓钩",
+    "domains": [
+      "gamedesign-96",
+      "gamedesign-30"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic",
+      "game-tag"
+    ],
+    "id": "grappling-hook"
+  },
+  {
+    "en": "Zipline",
+    "zh": "滑索",
+    "domains": [
+      "gamedesign-96"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "zipline"
+  },
+  {
+    "en": "Launch Pad",
+    "zh": "弹射板",
+    "domains": [
+      "gamedesign-96"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "launch-pad"
+  }
+]

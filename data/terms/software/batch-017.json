@@ -1,0 +1,1122 @@
+[
+  {
+    "en": "Declarative Environment",
+    "zh": "声明式环境",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "declarative-environment"
+  },
+  {
+    "en": "Object Environment",
+    "zh": "对象环境",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "object-environment"
+  },
+  {
+    "en": "Module Environment",
+    "zh": "模块环境",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "module-environment"
+  },
+  {
+    "en": "Global Environment Record",
+    "zh": "全局环境记录",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "global-environment-record"
+  },
+  {
+    "en": "Declarative Environment Record",
+    "zh": "声明式环境记录",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "declarative-environment-record"
+  },
+  {
+    "en": "Object Environment Record",
+    "zh": "对象环境记录",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "object-environment-record"
+  },
+  {
+    "en": "Function Environment Record",
+    "zh": "函数环境记录",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "function-environment-record"
+  },
+  {
+    "en": "Module Environment Record",
+    "zh": "模块环境记录",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "module-environment-record"
+  },
+  {
+    "en": "Reference Record",
+    "zh": "引用记录",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "reference-record"
+  },
+  {
+    "en": "Property Descriptor",
+    "zh": "属性描述符",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "property-descriptor"
+  },
+  {
+    "en": "Data Descriptor",
+    "zh": "数据描述符",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "data-descriptor"
+  },
+  {
+    "en": "Accessor Descriptor",
+    "zh": "访问器描述符",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "accessor-descriptor"
+  },
+  {
+    "en": "Own Property",
+    "zh": "自有属性",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "own-property"
+  },
+  {
+    "en": "Inherited Property",
+    "zh": "继承属性",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "inherited-property"
+  },
+  {
+    "en": "Enumerable Property",
+    "zh": "可枚举属性",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "enumerable-property"
+  },
+  {
+    "en": "Configurable Property",
+    "zh": "可配置属性",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "configurable-property"
+  },
+  {
+    "en": "Writable Property",
+    "zh": "可写属性",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "writable-property"
+  },
+  {
+    "en": "Internal Slot",
+    "zh": "内部槽",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "internal-slot"
+  },
+  {
+    "en": "Internal Method",
+    "zh": "内部方法",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "internal-method"
+  },
+  {
+    "en": "Get Method",
+    "zh": "获取方法",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "get-method"
+  },
+  {
+    "en": "Set Method",
+    "zh": "设置方法",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "set-method"
+  },
+  {
+    "en": "Define Own Property",
+    "zh": "定义自有属性",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "define-own-property"
+  },
+  {
+    "en": "Delete Property",
+    "zh": "删除属性",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "delete-property"
+  },
+  {
+    "en": "Has Property",
+    "zh": "有属性判断",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "has-property"
+  },
+  {
+    "en": "Get Prototype Of",
+    "zh": "获取原型",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "get-prototype-of"
+  },
+  {
+    "en": "Set Prototype Of",
+    "zh": "设置原型",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "set-prototype-of"
+  },
+  {
+    "en": "Is Extensible",
+    "zh": "可扩展判断",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "is-extensible"
+  },
+  {
+    "en": "Prevent Extensions",
+    "zh": "阻止扩展",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "prevent-extensions"
+  },
+  {
+    "en": "Own Keys",
+    "zh": "自有键",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "own-keys"
+  },
+  {
+    "en": "Property Key",
+    "zh": "属性键",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "property-key"
+  },
+  {
+    "en": "To Primitive",
+    "zh": "原始转换",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "to-primitive"
+  },
+  {
+    "en": "To Boolean",
+    "zh": "布尔转换",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "to-boolean"
+  },
+  {
+    "en": "To Number",
+    "zh": "数值转换",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "to-number"
+  },
+  {
+    "en": "To String",
+    "zh": "字符串转换",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "to-string"
+  },
+  {
+    "en": "To Object",
+    "zh": "对象转换",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "to-object"
+  },
+  {
+    "en": "To Property Key",
+    "zh": "属性键转换",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "to-property-key"
+  },
+  {
+    "en": "To Numeric",
+    "zh": "数值类型转换",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "to-numeric"
+  },
+  {
+    "en": "Same Value",
+    "zh": "同值比较",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "same-value"
+  },
+  {
+    "en": "Same Value Zero",
+    "zh": "同值零比较",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "same-value-zero"
+  },
+  {
+    "en": "Strict Equality",
+    "zh": "严格相等",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "strict-equality"
+  },
+  {
+    "en": "Abstract Equality",
+    "zh": "抽象相等",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "abstract-equality"
+  },
+  {
+    "en": "Relational Comparison",
+    "zh": "关系比较",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "relational-comparison"
+  },
+  {
+    "en": "Iterator Record",
+    "zh": "迭代器记录",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "iterator-record"
+  },
+  {
+    "en": "Iterator Result",
+    "zh": "迭代器结果",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "iterator-result"
+  },
+  {
+    "en": "Iterator Close",
+    "zh": "迭代器关闭",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "iterator-close"
+  },
+  {
+    "en": "Async From Sync",
+    "zh": "异步适配同步",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "async-from-sync"
+  },
+  {
+    "en": "Iterator Helper",
+    "zh": "迭代器辅助器",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "iterator-helper"
+  },
+  {
+    "en": "Generator Object",
+    "zh": "生成器对象",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "generator-object"
+  },
+  {
+    "en": "Generator Resume",
+    "zh": "生成器恢复",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "generator-resume"
+  },
+  {
+    "en": "Generator Yield",
+    "zh": "生成器让出",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "generator-yield"
+  },
+  {
+    "en": "Generator Return",
+    "zh": "生成器返回",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "generator-return"
+  },
+  {
+    "en": "Async Generator Yield",
+    "zh": "异步生成器让出",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "async-generator-yield"
+  },
+  {
+    "en": "Async Generator Close",
+    "zh": "异步生成器关闭",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "async-generator-close"
+  },
+  {
+    "en": "Promise Capability",
+    "zh": "Promise能力",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "promise-capability"
+  },
+  {
+    "en": "Promise Reaction",
+    "zh": "Promise反应",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "promise-reaction"
+  },
+  {
+    "en": "Promise Resolve Function",
+    "zh": "Promise解析函数",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "promise-resolve-function"
+  },
+  {
+    "en": "Promise Reject Function",
+    "zh": "Promise拒绝函数",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "promise-reject-function"
+  },
+  {
+    "en": "Promise Resolve Thenable",
+    "zh": "Promise解析Thenable",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "promise-resolve-thenable"
+  },
+  {
+    "en": "Thenable",
+    "zh": "Thenable对象",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "thenable"
+  },
+  {
+    "en": "Promise Species",
+    "zh": "Promise派生",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "promise-species"
+  },
+  {
+    "en": "Promise.any",
+    "zh": "Promise任一",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "promise-any"
+  },
+  {
+    "en": "Promise.all",
+    "zh": "Promise全量",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "promise-all"
+  },
+  {
+    "en": "Promise.allSettled",
+    "zh": "Promise全量结算",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "promise-allsettled"
+  },
+  {
+    "en": "Promise.race",
+    "zh": "Promise竞速",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "promise-race"
+  },
+  {
+    "en": "Promise.withResolvers",
+    "zh": "Promise解析器",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "promise-withresolvers"
+  },
+  {
+    "en": "Async Await",
+    "zh": "异步等待",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "async-await"
+  },
+  {
+    "en": "Await Fulfilled",
+    "zh": "等待已兑现",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "await-fulfilled"
+  },
+  {
+    "en": "Await Rejected",
+    "zh": "等待已拒绝",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "await-rejected"
+  },
+  {
+    "en": "Async Context",
+    "zh": "异步上下文",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "async-context"
+  },
+  {
+    "en": "Microtask Checkpoint",
+    "zh": "微任务检查点",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "microtask-checkpoint"
+  },
+  {
+    "en": "Host Promise Rejection",
+    "zh": "宿主Promise拒绝",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "host-promise-rejection"
+  },
+  {
+    "en": "Unhandled Rejection",
+    "zh": "未处理拒绝",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "unhandled-rejection"
+  },
+  {
+    "en": "Structured Clone Algorithm",
+    "zh": "结构化克隆算法",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "structured-clone-algorithm"
+  },
+  {
+    "en": "Transfer Array Buffer",
+    "zh": "转移数组缓冲",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "transfer-array-buffer"
+  },
+  {
+    "en": "Resizable ArrayBuffer",
+    "zh": "可调整数组缓冲",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "resizable-arraybuffer"
+  },
+  {
+    "en": "Growable SharedArrayBuffer",
+    "zh": "可增长共享数组缓冲",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "growable-sharedarraybuffer"
+  },
+  {
+    "en": "Atomics Wait",
+    "zh": "原子等待",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "atomics-wait"
+  },
+  {
+    "en": "Atomics Notify",
+    "zh": "原子通知",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "atomics-notify"
+  },
+  {
+    "en": "Atomics Is Lock Free",
+    "zh": "原子无锁判断",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "atomics-is-lock-free"
+  },
+  {
+    "en": "Finalization Registry",
+    "zh": "终结注册表",
+    "domains": [
+      "software-javascript"
+    ],
+    "technologies": [
+      "javascript"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "finalization-registry"
+  }
+]

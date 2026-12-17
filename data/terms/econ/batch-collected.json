@@ -1,0 +1,942 @@
+[
+  {
+    "en": "Stochastic Calculus",
+    "zh": "随机微积分",
+    "domains": [
+      "financial-mathematics"
+    ],
+    "technologies": [],
+    "types": [
+      "theory",
+      "method"
+    ],
+    "id": "stochastic-calculus"
+  },
+  {
+    "en": "Black-Scholes Formula",
+    "zh": "布莱克舒尔斯公式",
+    "domains": [
+      "financial-mathematics"
+    ],
+    "technologies": [],
+    "types": [
+      "model"
+    ],
+    "id": "black-scholes-formula"
+  },
+  {
+    "en": "Black-Scholes Equation",
+    "zh": "布莱克舒尔斯方程",
+    "domains": [
+      "financial-mathematics"
+    ],
+    "technologies": [],
+    "types": [
+      "model"
+    ],
+    "id": "black-scholes-equation"
+  },
+  {
+    "en": "Poisson Jump",
+    "zh": "泊松跳跃",
+    "domains": [
+      "financial-mathematics"
+    ],
+    "technologies": [],
+    "types": [
+      "model",
+      "concept"
+    ],
+    "id": "poisson-jump"
+  },
+  {
+    "en": "Mean Reversion",
+    "zh": "均值回归",
+    "domains": [
+      "financial-mathematics"
+    ],
+    "technologies": [],
+    "types": [
+      "concept",
+      "model"
+    ],
+    "id": "mean-reversion"
+  },
+  {
+    "en": "Jump Diffusion",
+    "zh": "跳跃扩散",
+    "domains": [
+      "financial-mathematics"
+    ],
+    "technologies": [],
+    "types": [
+      "model"
+    ],
+    "id": "jump-diffusion"
+  },
+  {
+    "en": "Risk-Neutral Measure",
+    "zh": "风险中性测度",
+    "domains": [
+      "financial-mathematics"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "risk-neutral-measure"
+  },
+  {
+    "en": "Girsanov Theorem",
+    "zh": "吉尔萨诺夫定理",
+    "domains": [
+      "financial-mathematics"
+    ],
+    "technologies": [],
+    "types": [
+      "theory"
+    ],
+    "id": "girsanov-theorem-2"
+  },
+  {
+    "en": "Quantitative Finance",
+    "zh": "量化金融",
+    "domains": [
+      "quantitative-finance"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "quantitative-finance"
+  },
+  {
+    "en": "Statistical Arbitrage",
+    "zh": "统计套利",
+    "domains": [
+      "quantitative-finance"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "statistical-arbitrage"
+  },
+  {
+    "en": "High-Frequency Trading",
+    "zh": "高频交易",
+    "domains": [
+      "quantitative-finance"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "high-frequency-trading"
+  },
+  {
+    "en": "Algorithmic Trading",
+    "zh": "算法交易",
+    "domains": [
+      "quantitative-trading"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "algorithmic-trading"
+  },
+  {
+    "en": "VWAP",
+    "zh": "成交量加权平均价",
+    "domains": [
+      "quantitative-trading"
+    ],
+    "technologies": [],
+    "types": [
+      "metric",
+      "algorithm"
+    ],
+    "id": "vwap"
+  },
+  {
+    "en": "TWAP",
+    "zh": "时间加权平均价",
+    "domains": [
+      "quantitative-trading"
+    ],
+    "technologies": [],
+    "types": [
+      "algorithm"
+    ],
+    "id": "twap"
+  },
+  {
+    "en": "Optimal Execution",
+    "zh": "最优执行",
+    "domains": [
+      "quantitative-trading"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "optimal-execution"
+  },
+  {
+    "en": "Market Impact",
+    "zh": "市场冲击",
+    "domains": [
+      "quantitative-trading"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "market-impact"
+  },
+  {
+    "en": "Pairs Trading",
+    "zh": "配对交易",
+    "domains": [
+      "quantitative-trading"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "pairs-trading"
+  },
+  {
+    "en": "Momentum Strategy",
+    "zh": "动量策略",
+    "domains": [
+      "quantitative-trading"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "momentum-strategy"
+  },
+  {
+    "en": "Transaction Cost Analysis",
+    "zh": "交易成本分析",
+    "domains": [
+      "quantitative-trading"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "transaction-cost-analysis"
+  },
+  {
+    "en": "Iceberg Order",
+    "zh": "冰山单",
+    "domains": [
+      "quantitative-trading"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "iceberg-order"
+  },
+  {
+    "en": "Almgren-Chriss Model",
+    "zh": "阿尔姆格伦克里斯模型",
+    "domains": [
+      "quantitative-trading"
+    ],
+    "technologies": [],
+    "types": [
+      "model"
+    ],
+    "id": "almgren-chriss-model"
+  },
+  {
+    "en": "Implementation Shortfall",
+    "zh": "执行缺口",
+    "domains": [
+      "quantitative-trading"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "implementation-shortfall"
+  },
+  {
+    "en": "Multi-Factor Model",
+    "zh": "多因子模型",
+    "domains": [
+      "multifactor-models"
+    ],
+    "technologies": [],
+    "types": [
+      "model"
+    ],
+    "id": "multi-factor-model"
+  },
+  {
+    "en": "Fama-French Three-Factor Model",
+    "zh": "法玛弗兰奇三因子模型",
+    "domains": [
+      "multifactor-models"
+    ],
+    "technologies": [],
+    "types": [
+      "model"
+    ],
+    "id": "fama-french-three-factor-model"
+  },
+  {
+    "en": "Factor Loading",
+    "zh": "因子载荷",
+    "domains": [
+      "multifactor-models"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "factor-loading"
+  },
+  {
+    "en": "Style Factor",
+    "zh": "风格因子",
+    "domains": [
+      "multifactor-models"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "style-factor"
+  },
+  {
+    "en": "Risk Factor",
+    "zh": "风险因子",
+    "domains": [
+      "multifactor-models"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "risk-factor"
+  },
+  {
+    "en": "Barra Risk Model",
+    "zh": "巴拉风险模型",
+    "domains": [
+      "multifactor-models"
+    ],
+    "technologies": [],
+    "types": [
+      "model"
+    ],
+    "id": "barra-risk-model"
+  },
+  {
+    "en": "Cross-Sectional Regression",
+    "zh": "截面回归",
+    "domains": [
+      "multifactor-models"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "cross-sectional-regression"
+  },
+  {
+    "en": "Idiosyncratic Risk",
+    "zh": "特质风险",
+    "domains": [
+      "multifactor-models"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "idiosyncratic-risk"
+  },
+  {
+    "en": "Value Factor",
+    "zh": "价值因子",
+    "domains": [
+      "multifactor-models"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "value-factor"
+  },
+  {
+    "en": "Momentum Factor",
+    "zh": "动量因子",
+    "domains": [
+      "multifactor-models"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "momentum-factor"
+  },
+  {
+    "en": "Size Factor",
+    "zh": "规模因子",
+    "domains": [
+      "multifactor-models"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "size-factor"
+  },
+  {
+    "en": "Residual Return",
+    "zh": "残差收益",
+    "domains": [
+      "multifactor-models"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "residual-return"
+  },
+  {
+    "en": "No-Arbitrage Principle",
+    "zh": "无套利原理",
+    "domains": [
+      "asset-pricing"
+    ],
+    "technologies": [],
+    "types": [
+      "principle"
+    ],
+    "id": "no-arbitrage-principle"
+  },
+  {
+    "en": "Stochastic Discount Factor",
+    "zh": "随机折现因子",
+    "domains": [
+      "asset-pricing"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "stochastic-discount-factor"
+  },
+  {
+    "en": "Duration",
+    "zh": "久期",
+    "domains": [
+      "asset-pricing"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "duration-2"
+  },
+  {
+    "en": "Derivative",
+    "zh": "衍生品",
+    "domains": [
+      "derivatives-math"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "derivative-2"
+  },
+  {
+    "en": "Swap",
+    "zh": "互换",
+    "domains": [
+      "derivatives-math"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "swap-2"
+  },
+  {
+    "en": "Hedging",
+    "zh": "对冲",
+    "domains": [
+      "risk-management"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "hedging-2"
+  },
+  {
+    "en": "Maximum Drawdown",
+    "zh": "最大回撤",
+    "domains": [
+      "risk-management"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "maximum-drawdown"
+  },
+  {
+    "en": "Cointegration",
+    "zh": "协整",
+    "domains": [
+      "econometrics"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cointegration"
+  },
+  {
+    "en": "Heteroscedasticity",
+    "zh": "异方差性",
+    "domains": [
+      "econometrics"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "heteroscedasticity"
+  },
+  {
+    "en": "Panel Data",
+    "zh": "面板数据",
+    "domains": [
+      "econometrics"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "panel-data"
+  },
+  {
+    "en": "Unit Root",
+    "zh": "单位根",
+    "domains": [
+      "econometrics"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "unit-root"
+  },
+  {
+    "en": "Vector Autoregression",
+    "zh": "向量自回归",
+    "domains": [
+      "econometrics"
+    ],
+    "technologies": [],
+    "types": [
+      "model"
+    ],
+    "id": "vector-autoregression"
+  },
+  {
+    "en": "Endogeneity",
+    "zh": "内生性",
+    "domains": [
+      "econometrics"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "endogeneity"
+  },
+  {
+    "en": "Bayes Decision Rule",
+    "zh": "贝叶斯决策规则",
+    "domains": [
+      "decision-theory"
+    ],
+    "technologies": [],
+    "types": [
+      "principle"
+    ],
+    "id": "bayes-decision-rule"
+  },
+  {
+    "en": "Loss Function",
+    "zh": "损失函数",
+    "domains": [
+      "decision-theory"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "loss-function"
+  },
+  {
+    "en": "Subjective Probability",
+    "zh": "主观概率",
+    "domains": [
+      "decision-theory"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "subjective-probability"
+  },
+  {
+    "en": "Regret",
+    "zh": "后悔",
+    "domains": [
+      "decision-theory"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "regret-2"
+  },
+  {
+    "en": "Duality",
+    "zh": "对偶性",
+    "domains": [
+      "operations-research"
+    ],
+    "technologies": [],
+    "types": [
+      "theory"
+    ],
+    "id": "duality"
+  },
+  {
+    "en": "Assignment Problem",
+    "zh": "指派问题",
+    "domains": [
+      "operations-research"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "assignment-problem"
+  },
+  {
+    "en": "M/M/1 Queue",
+    "zh": "M/M/1排队",
+    "domains": [
+      "queueing-theory"
+    ],
+    "technologies": [],
+    "types": [
+      "model"
+    ],
+    "id": "m-m-1-queue"
+  },
+  {
+    "en": "M/M/c Queue",
+    "zh": "M/M/c排队",
+    "domains": [
+      "queueing-theory"
+    ],
+    "technologies": [],
+    "types": [
+      "model"
+    ],
+    "id": "m-m-c-queue"
+  },
+  {
+    "en": "M/G/1 Queue",
+    "zh": "M/G/1排队",
+    "domains": [
+      "queueing-theory"
+    ],
+    "technologies": [],
+    "types": [
+      "model"
+    ],
+    "id": "m-g-1-queue"
+  },
+  {
+    "en": "Kendall's Notation",
+    "zh": "肯德尔记号",
+    "domains": [
+      "queueing-theory"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "kendalls-notation"
+  },
+  {
+    "en": "Steady-State Distribution",
+    "zh": "稳态分布",
+    "domains": [
+      "queueing-theory"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "steady-state-distribution"
+  },
+  {
+    "en": "Erlang Formula",
+    "zh": "厄朗公式",
+    "domains": [
+      "queueing-theory"
+    ],
+    "technologies": [],
+    "types": [
+      "model"
+    ],
+    "id": "erlang-formula"
+  },
+  {
+    "en": "Core",
+    "zh": "核",
+    "domains": [
+      "cooperative-games"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "core-3"
+  },
+  {
+    "en": "Coalition",
+    "zh": "联盟",
+    "domains": [
+      "cooperative-games"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "coalition"
+  },
+  {
+    "en": "Transferable Utility",
+    "zh": "可转移效用",
+    "domains": [
+      "cooperative-games"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "transferable-utility"
+  },
+  {
+    "en": "Minimax Theorem",
+    "zh": "极小极大定理",
+    "domains": [
+      "zero-sum-games"
+    ],
+    "technologies": [],
+    "types": [
+      "theory"
+    ],
+    "id": "minimax-theorem"
+  },
+  {
+    "en": "Value of the Game",
+    "zh": "博弈值",
+    "domains": [
+      "zero-sum-games"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "value-of-the-game"
+  },
+  {
+    "en": "Strictly Competitive Game",
+    "zh": "严格竞争博弈",
+    "domains": [
+      "zero-sum-games"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "strictly-competitive-game"
+  },
+  {
+    "en": "Sequential Move",
+    "zh": "序贯行动",
+    "domains": [
+      "dynamic-games"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sequential-move"
+  },
+  {
+    "en": "Timing Game",
+    "zh": "时机博弈",
+    "domains": [
+      "dynamic-games"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "timing-game"
+  },
+  {
+    "en": "Folk Theorem",
+    "zh": "无名氏定理",
+    "domains": [
+      "repeated-games"
+    ],
+    "technologies": [],
+    "types": [
+      "theory"
+    ],
+    "id": "folk-theorem"
+  },
+  {
+    "en": "Reputation Effect",
+    "zh": "声誉效应",
+    "domains": [
+      "repeated-games"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "reputation-effect"
+  },
+  {
+    "en": "Stage Game",
+    "zh": "阶段博弈",
+    "domains": [
+      "repeated-games"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "stage-game"
+  },
+  {
+    "en": "Fitness",
+    "zh": "适应度",
+    "domains": [
+      "evolutionary-games"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "fitness"
+  },
+  {
+    "en": "Population Game",
+    "zh": "种群博弈",
+    "domains": [
+      "evolutionary-games"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "population-game"
+  },
+  {
+    "en": "Hawk-Dove Game",
+    "zh": "鹰鸽博弈",
+    "domains": [
+      "evolutionary-games"
+    ],
+    "technologies": [],
+    "types": [
+      "model"
+    ],
+    "id": "hawk-dove-game"
+  },
+  {
+    "en": "Moran Process",
+    "zh": "莫兰过程",
+    "domains": [
+      "evolutionary-games"
+    ],
+    "technologies": [],
+    "types": [
+      "model"
+    ],
+    "id": "moran-process"
+  },
+  {
+    "en": "Mutation-Selection Balance",
+    "zh": "突变选择平衡",
+    "domains": [
+      "evolutionary-games"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "mutation-selection-balance"
+  },
+  {
+    "en": "Prior Belief",
+    "zh": "先验信念",
+    "domains": [
+      "bayesian-games"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "prior-belief"
+  },
+  {
+    "en": "Posterior Belief",
+    "zh": "后验信念",
+    "domains": [
+      "bayesian-games"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "posterior-belief"
+  },
+  {
+    "en": "Common Prior",
+    "zh": "共同先验",
+    "domains": [
+      "bayesian-games"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "common-prior"
+  }
+]

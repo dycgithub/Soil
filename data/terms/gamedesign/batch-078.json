@@ -1,0 +1,1022 @@
+[
+  {
+    "en": "Operating Point",
+    "zh": "工作点",
+    "domains": [
+      "gamedesign-126"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "operating-point"
+  },
+  {
+    "en": "Stability",
+    "zh": "稳定性",
+    "domains": [
+      "gamedesign-126",
+      "cybernetics"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "stability"
+  },
+  {
+    "en": "Controllability",
+    "zh": "可控性",
+    "domains": [
+      "gamedesign-126",
+      "cybernetics"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "controllability"
+  },
+  {
+    "en": "Observability",
+    "zh": "可观测性",
+    "domains": [
+      "gamedesign-126",
+      "software-9",
+      "engine-14",
+      "cybernetics"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "observability"
+  },
+  {
+    "en": "Sensitivity",
+    "zh": "灵敏度",
+    "domains": [
+      "gamedesign-126"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sensitivity"
+  },
+  {
+    "en": "Adaptability",
+    "zh": "适应性",
+    "domains": [
+      "gamedesign-126"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "adaptability"
+  },
+  {
+    "en": "Lock-In Effect",
+    "zh": "锁定效应",
+    "domains": [
+      "gamedesign-126"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "lock-in-effect"
+  },
+  {
+    "en": "Response Time",
+    "zh": "响应时间",
+    "domains": [
+      "gamedesign-126"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "response-time"
+  },
+  {
+    "en": "Time Horizon",
+    "zh": "时间跨度",
+    "domains": [
+      "gamedesign-126"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "time-horizon"
+  },
+  {
+    "en": "Critical Mass",
+    "zh": "临界规模",
+    "domains": [
+      "gamedesign-126"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "critical-mass"
+  },
+  {
+    "en": "Requisite Variety",
+    "zh": "必要多样性",
+    "domains": [
+      "gamedesign-126"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "requisite-variety"
+  },
+  {
+    "en": "Discrete-Time System",
+    "zh": "离散时间系统",
+    "domains": [
+      "gamedesign-126"
+    ],
+    "technologies": [],
+    "types": [
+      "model"
+    ],
+    "id": "discrete-time-system"
+  },
+  {
+    "en": "Continuous-Time System",
+    "zh": "连续时间系统",
+    "domains": [
+      "gamedesign-126"
+    ],
+    "technologies": [],
+    "types": [
+      "model"
+    ],
+    "id": "continuous-time-system"
+  },
+  {
+    "en": "Deterministic System",
+    "zh": "确定性系统",
+    "domains": [
+      "gamedesign-126"
+    ],
+    "technologies": [],
+    "types": [
+      "model"
+    ],
+    "id": "deterministic-system"
+  },
+  {
+    "en": "Stochastic System",
+    "zh": "随机系统",
+    "domains": [
+      "gamedesign-126"
+    ],
+    "technologies": [],
+    "types": [
+      "model"
+    ],
+    "id": "stochastic-system"
+  },
+  {
+    "en": "Complex Adaptive System",
+    "zh": "复杂适应系统",
+    "domains": [
+      "gamedesign-126",
+      "complex-systems"
+    ],
+    "technologies": [],
+    "types": [
+      "model"
+    ],
+    "id": "complex-adaptive-system"
+  },
+  {
+    "en": "Nonlinear System",
+    "zh": "非线性系统",
+    "domains": [
+      "gamedesign-126"
+    ],
+    "technologies": [],
+    "types": [
+      "model"
+    ],
+    "id": "nonlinear-system"
+  },
+  {
+    "en": "Linear Time-Invariant System",
+    "zh": "线性时不变系统",
+    "domains": [
+      "gamedesign-126",
+      "signal-processing"
+    ],
+    "technologies": [],
+    "types": [
+      "model"
+    ],
+    "id": "linear-time-invariant-system"
+  },
+  {
+    "en": "Hybrid System",
+    "zh": "混杂系统",
+    "domains": [
+      "gamedesign-126"
+    ],
+    "technologies": [],
+    "types": [
+      "model"
+    ],
+    "id": "hybrid-system"
+  },
+  {
+    "en": "Dynamical System",
+    "zh": "动力系统",
+    "domains": [
+      "gamedesign-126"
+    ],
+    "technologies": [],
+    "types": [
+      "model"
+    ],
+    "id": "dynamical-system"
+  },
+  {
+    "en": "Multi-Agent System",
+    "zh": "多智能体系统",
+    "domains": [
+      "gamedesign-126",
+      "complex-systems"
+    ],
+    "technologies": [],
+    "types": [
+      "model"
+    ],
+    "id": "multi-agent-system"
+  },
+  {
+    "en": "Discrete Event Simulation",
+    "zh": "离散事件仿真",
+    "domains": [
+      "gamedesign-126"
+    ],
+    "technologies": [],
+    "types": [
+      "model"
+    ],
+    "id": "discrete-event-simulation"
+  },
+  {
+    "en": "Hybrid Simulation",
+    "zh": "混合仿真",
+    "domains": [
+      "gamedesign-126"
+    ],
+    "technologies": [],
+    "types": [
+      "model"
+    ],
+    "id": "hybrid-simulation"
+  },
+  {
+    "en": "State Space Model",
+    "zh": "状态空间模型",
+    "domains": [
+      "gamedesign-126"
+    ],
+    "technologies": [],
+    "types": [
+      "model"
+    ],
+    "id": "state-space-model"
+  },
+  {
+    "en": "Input-Output Model",
+    "zh": "投入产出模型",
+    "domains": [
+      "gamedesign-126",
+      "systems-science"
+    ],
+    "technologies": [],
+    "types": [
+      "model"
+    ],
+    "id": "input-output-model"
+  },
+  {
+    "en": "One-Way Coupling",
+    "zh": "单向耦合",
+    "domains": [
+      "gamedesign-127"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "one-way-coupling"
+  },
+  {
+    "en": "Bidirectional Coupling",
+    "zh": "双向耦合",
+    "domains": [
+      "gamedesign-127"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bidirectional-coupling"
+  },
+  {
+    "en": "Temporal Coupling",
+    "zh": "时间耦合",
+    "domains": [
+      "gamedesign-127"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "temporal-coupling"
+  },
+  {
+    "en": "Structural Coupling",
+    "zh": "结构耦合",
+    "domains": [
+      "gamedesign-127"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "structural-coupling"
+  },
+  {
+    "en": "Shared Resource",
+    "zh": "共享资源",
+    "domains": [
+      "gamedesign-127"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "shared-resource"
+  },
+  {
+    "en": "Resource Contention",
+    "zh": "资源争用",
+    "domains": [
+      "gamedesign-127"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "resource-contention"
+  },
+  {
+    "en": "Race Condition",
+    "zh": "竞态条件",
+    "domains": [
+      "gamedesign-127",
+      "software-3",
+      "software-23",
+      "cs-36"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "race-condition"
+  },
+  {
+    "en": "Deadlock",
+    "zh": "死锁",
+    "domains": [
+      "gamedesign-127",
+      "software-3",
+      "software-23",
+      "cs-36"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "deadlock"
+  },
+  {
+    "en": "Livelock",
+    "zh": "活锁",
+    "domains": [
+      "gamedesign-127",
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "livelock"
+  },
+  {
+    "en": "Starvation",
+    "zh": "资源饥饿",
+    "domains": [
+      "gamedesign-127",
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "starvation"
+  },
+  {
+    "en": "Deadlock Prevention",
+    "zh": "死锁预防",
+    "domains": [
+      "gamedesign-127"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "deadlock-prevention"
+  },
+  {
+    "en": "Synchronization",
+    "zh": "同步",
+    "domains": [
+      "gamedesign-127",
+      "software-3",
+      "software-23",
+      "self-organization"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "synchronization"
+  },
+  {
+    "en": "Mutual Inhibition",
+    "zh": "相互抑制",
+    "domains": [
+      "gamedesign-127"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "mutual-inhibition"
+  },
+  {
+    "en": "Antagonism",
+    "zh": "拮抗作用",
+    "domains": [
+      "gamedesign-127"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "antagonism"
+  },
+  {
+    "en": "Complementarity",
+    "zh": "互补性",
+    "domains": [
+      "gamedesign-127"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "complementarity"
+  },
+  {
+    "en": "Substitutability",
+    "zh": "可替代性",
+    "domains": [
+      "gamedesign-127"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "substitutability"
+  },
+  {
+    "en": "Multiplicative Interaction",
+    "zh": "乘法交互作用",
+    "domains": [
+      "gamedesign-127"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "multiplicative-interaction"
+  },
+  {
+    "en": "Interaction Effect",
+    "zh": "交互效应",
+    "domains": [
+      "gamedesign-127"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "interaction-effect"
+  },
+  {
+    "en": "Priority Rule",
+    "zh": "优先级规则",
+    "domains": [
+      "gamedesign-127"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "priority-rule"
+  },
+  {
+    "en": "Conflict Resolution",
+    "zh": "冲突消解",
+    "domains": [
+      "gamedesign-127"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "conflict-resolution-2"
+  },
+  {
+    "en": "Transitive Dependency",
+    "zh": "传递依赖",
+    "domains": [
+      "gamedesign-127",
+      "cs-11",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "transitive-dependency"
+  },
+  {
+    "en": "Causal Link",
+    "zh": "因果联系",
+    "domains": [
+      "gamedesign-127"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "causal-link"
+  },
+  {
+    "en": "Causal Chain",
+    "zh": "因果链",
+    "domains": [
+      "gamedesign-127"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "causal-chain"
+  },
+  {
+    "en": "Spillover Effect",
+    "zh": "溢出效应",
+    "domains": [
+      "gamedesign-127"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "spillover-effect"
+  },
+  {
+    "en": "Crowding Out",
+    "zh": "挤出效应",
+    "domains": [
+      "gamedesign-127"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "crowding-out"
+  },
+  {
+    "en": "Rebound Effect",
+    "zh": "回弹效应",
+    "domains": [
+      "gamedesign-127"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "rebound-effect"
+  },
+  {
+    "en": "Decomposition",
+    "zh": "分解",
+    "domains": [
+      "gamedesign-128"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "decomposition"
+  },
+  {
+    "en": "Functional Decomposition",
+    "zh": "功能分解",
+    "domains": [
+      "gamedesign-128"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "functional-decomposition"
+  },
+  {
+    "en": "Abstraction Layer",
+    "zh": "抽象层",
+    "domains": [
+      "gamedesign-128"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "abstraction-layer"
+  },
+  {
+    "en": "Encapsulation",
+    "zh": "封装",
+    "domains": [
+      "gamedesign-128"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "encapsulation"
+  },
+  {
+    "en": "Interoperability",
+    "zh": "互操作性",
+    "domains": [
+      "gamedesign-128"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "interoperability"
+  },
+  {
+    "en": "Extensibility",
+    "zh": "可扩展性",
+    "domains": [
+      "gamedesign-128"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "extensibility"
+  },
+  {
+    "en": "Reusability",
+    "zh": "可复用性",
+    "domains": [
+      "gamedesign-128"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "reusability"
+  },
+  {
+    "en": "Plug-in Architecture",
+    "zh": "插件架构",
+    "domains": [
+      "gamedesign-128"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "plug-in-architecture"
+  },
+  {
+    "en": "Dependency Matrix",
+    "zh": "依赖矩阵",
+    "domains": [
+      "gamedesign-128"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "dependency-matrix"
+  },
+  {
+    "en": "Compatibility Matrix",
+    "zh": "兼容性矩阵",
+    "domains": [
+      "gamedesign-128"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "compatibility-matrix"
+  },
+  {
+    "en": "Transitivity",
+    "zh": "传递性",
+    "domains": [
+      "gamedesign-128"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "transitivity"
+  },
+  {
+    "en": "Commutativity",
+    "zh": "交换性",
+    "domains": [
+      "gamedesign-128"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "commutativity"
+  },
+  {
+    "en": "Associativity",
+    "zh": "结合性",
+    "domains": [
+      "gamedesign-128"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "associativity"
+  },
+  {
+    "en": "Distributivity",
+    "zh": "分配性",
+    "domains": [
+      "gamedesign-128"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "distributivity"
+  },
+  {
+    "en": "Idempotence",
+    "zh": "幂等性",
+    "domains": [
+      "gamedesign-128",
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "idempotence"
+  },
+  {
+    "en": "Intersection",
+    "zh": "交集",
+    "domains": [
+      "gamedesign-128",
+      "set-theory"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "intersection"
+  },
+  {
+    "en": "Union",
+    "zh": "并集",
+    "domains": [
+      "gamedesign-128",
+      "cs-sql",
+      "cs-34",
+      "set-theory"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "Set Union"
+    ],
+    "id": "union"
+  },
+  {
+    "en": "Set Difference",
+    "zh": "差集",
+    "domains": [
+      "gamedesign-128",
+      "cs-sql",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "set-difference"
+  },
+  {
+    "en": "Symmetric Difference",
+    "zh": "对称差集",
+    "domains": [
+      "gamedesign-128"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "symmetric-difference"
+  },
+  {
+    "en": "Subset",
+    "zh": "子集",
+    "domains": [
+      "gamedesign-128",
+      "set-theory"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "subset"
+  },
+  {
+    "en": "Complement",
+    "zh": "补集",
+    "domains": [
+      "gamedesign-128",
+      "set-theory"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "complement"
+  },
+  {
+    "en": "Partition",
+    "zh": "集合划分",
+    "domains": [
+      "gamedesign-128",
+      "set-theory"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "partition"
+  },
+  {
+    "en": "Equivalence Class",
+    "zh": "等价类",
+    "domains": [
+      "gamedesign-128"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "equivalence-class"
+  },
+  {
+    "en": "Partial Order",
+    "zh": "偏序",
+    "domains": [
+      "gamedesign-128",
+      "discrete-mathematics"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "partial-order"
+  },
+  {
+    "en": "Total Order",
+    "zh": "全序",
+    "domains": [
+      "gamedesign-128",
+      "discrete-mathematics"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "total-order"
+  },
+  {
+    "en": "Topological Ordering",
+    "zh": "拓扑序",
+    "domains": [
+      "gamedesign-128"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "topological-ordering"
+  },
+  {
+    "en": "Combinations with Repetition",
+    "zh": "可重复组合",
+    "domains": [
+      "gamedesign-128"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "combinations-with-repetition"
+  },
+  {
+    "en": "Circular Permutation",
+    "zh": "圆排列",
+    "domains": [
+      "gamedesign-128"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "circular-permutation"
+  },
+  {
+    "en": "Derangement",
+    "zh": "错排",
+    "domains": [
+      "gamedesign-128"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "derangement"
+  }
+]

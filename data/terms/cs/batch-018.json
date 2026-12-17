@@ -1,0 +1,1098 @@
+[
+  {
+    "en": "Capacity Miss",
+    "zh": "容量失效",
+    "domains": [
+      "cs-31"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "capacity-miss"
+  },
+  {
+    "en": "Conflict Miss",
+    "zh": "冲突失效",
+    "domains": [
+      "cs-31"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "conflict-miss"
+  },
+  {
+    "en": "Cold Miss",
+    "zh": "冷启动失效",
+    "domains": [
+      "cs-31"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cold-miss"
+  },
+  {
+    "en": "Write Through",
+    "zh": "直写",
+    "domains": [
+      "cs-31"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "write-through"
+  },
+  {
+    "en": "Write Back",
+    "zh": "回写",
+    "domains": [
+      "cs-31"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "write-back"
+  },
+  {
+    "en": "Write Allocate",
+    "zh": "写分配",
+    "domains": [
+      "cs-31"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "write-allocate"
+  },
+  {
+    "en": "No Write Allocate",
+    "zh": "非写分配",
+    "domains": [
+      "cs-31"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "no-write-allocate"
+  },
+  {
+    "en": "Replacement Policy",
+    "zh": "替换策略",
+    "domains": [
+      "cs-31"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "replacement-policy"
+  },
+  {
+    "en": "Most Recently Used",
+    "zh": "最近最多使用",
+    "domains": [
+      "cs-31"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "most-recently-used"
+  },
+  {
+    "en": "Pseudo LRU",
+    "zh": "伪最近最少使用",
+    "domains": [
+      "cs-31"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pseudo-lru"
+  },
+  {
+    "en": "Random Replacement",
+    "zh": "随机替换",
+    "domains": [
+      "cs-31"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "random-replacement"
+  },
+  {
+    "en": "Cache Prefetch",
+    "zh": "缓存预取",
+    "domains": [
+      "cs-31"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cache-prefetch"
+  },
+  {
+    "en": "Hardware Prefetch",
+    "zh": "硬件预取",
+    "domains": [
+      "cs-31"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "hardware-prefetch"
+  },
+  {
+    "en": "Software Prefetch",
+    "zh": "软件预取",
+    "domains": [
+      "cs-31"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "software-prefetch"
+  },
+  {
+    "en": "Stride Prefetch",
+    "zh": "步幅预取",
+    "domains": [
+      "cs-31"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "stride-prefetch"
+  },
+  {
+    "en": "Prefetcher",
+    "zh": "预取器",
+    "domains": [
+      "cs-31"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "prefetcher"
+  },
+  {
+    "en": "Cache Pollution",
+    "zh": "缓存污染",
+    "domains": [
+      "cs-31"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cache-pollution"
+  },
+  {
+    "en": "Cache Thrashing",
+    "zh": "缓存抖动",
+    "domains": [
+      "cs-31"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cache-thrashing"
+  },
+  {
+    "en": "Cache Warmup",
+    "zh": "缓存预热",
+    "domains": [
+      "cs-31"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cache-warmup"
+  },
+  {
+    "en": "Cache Flush",
+    "zh": "缓存刷新",
+    "domains": [
+      "cs-31"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cache-flush"
+  },
+  {
+    "en": "Cache Consistency",
+    "zh": "缓存一致性模型",
+    "domains": [
+      "cs-31"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cache-consistency"
+  },
+  {
+    "en": "Snoop Protocol",
+    "zh": "侦听协议",
+    "domains": [
+      "cs-31"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "snoop-protocol"
+  },
+  {
+    "en": "Snooping Cache",
+    "zh": "侦听缓存",
+    "domains": [
+      "cs-31"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "snooping-cache"
+  },
+  {
+    "en": "Directory Protocol",
+    "zh": "目录协议",
+    "domains": [
+      "cs-31"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "directory-protocol"
+  },
+  {
+    "en": "MESI Protocol",
+    "zh": "MESI协议",
+    "domains": [
+      "cs-31"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "mesi-protocol"
+  },
+  {
+    "en": "MESIF Protocol",
+    "zh": "MESIF协议",
+    "domains": [
+      "cs-31"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "mesif-protocol"
+  },
+  {
+    "en": "MOESI Protocol",
+    "zh": "MOESI协议",
+    "domains": [
+      "cs-31"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "moesi-protocol"
+  },
+  {
+    "en": "Exclusive State",
+    "zh": "独占状态",
+    "domains": [
+      "cs-31"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "exclusive-state"
+  },
+  {
+    "en": "Modified State",
+    "zh": "修改状态",
+    "domains": [
+      "cs-31"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "modified-state"
+  },
+  {
+    "en": "Invalid State",
+    "zh": "无效状态",
+    "domains": [
+      "cs-31"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "invalid-state"
+  },
+  {
+    "en": "Owned State",
+    "zh": "拥有状态",
+    "domains": [
+      "cs-31"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "owned-state"
+  },
+  {
+    "en": "Forward State",
+    "zh": "转发状态",
+    "domains": [
+      "cs-31"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "forward-state"
+  },
+  {
+    "en": "Compiler Front End",
+    "zh": "编译器前端",
+    "domains": [
+      "cs-32"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "compiler-front-end"
+  },
+  {
+    "en": "Compiler Back End",
+    "zh": "编译器后端",
+    "domains": [
+      "cs-32"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "compiler-back-end"
+  },
+  {
+    "en": "Three Address Code",
+    "zh": "三地址码",
+    "domains": [
+      "cs-32"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "three-address-code"
+  },
+  {
+    "en": "Static Single Assignment",
+    "zh": "静态单赋值",
+    "domains": [
+      "cs-32"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "static-single-assignment"
+  },
+  {
+    "en": "Call Graph",
+    "zh": "调用图",
+    "domains": [
+      "cs-32"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "call-graph"
+  },
+  {
+    "en": "Dominator Tree",
+    "zh": "支配树",
+    "domains": [
+      "cs-32"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "dominator-tree"
+  },
+  {
+    "en": "Data Flow Analysis",
+    "zh": "数据流分析",
+    "domains": [
+      "cs-32"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "data-flow-analysis"
+  },
+  {
+    "en": "Liveness Analysis",
+    "zh": "活跃性分析",
+    "domains": [
+      "cs-32"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "liveness-analysis"
+  },
+  {
+    "en": "Reaching Definitions",
+    "zh": "到达定义分析",
+    "domains": [
+      "cs-32"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "reaching-definitions"
+  },
+  {
+    "en": "Available Expressions",
+    "zh": "可用表达式分析",
+    "domains": [
+      "cs-32"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "available-expressions"
+  },
+  {
+    "en": "Constant Propagation",
+    "zh": "常量传播",
+    "domains": [
+      "cs-32"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "constant-propagation"
+  },
+  {
+    "en": "Copy Propagation",
+    "zh": "复制传播",
+    "domains": [
+      "cs-32"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "copy-propagation"
+  },
+  {
+    "en": "Induction Variable",
+    "zh": "归纳变量",
+    "domains": [
+      "cs-32"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "induction-variable"
+  },
+  {
+    "en": "Loop Fusion",
+    "zh": "循环融合",
+    "domains": [
+      "cs-32"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "loop-fusion"
+  },
+  {
+    "en": "Loop Fission",
+    "zh": "循环分裂",
+    "domains": [
+      "cs-32"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "loop-fission"
+  },
+  {
+    "en": "Loop Tiling",
+    "zh": "循环分块",
+    "domains": [
+      "cs-32"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "loop-tiling"
+  },
+  {
+    "en": "Auto Vectorization",
+    "zh": "自动向量化",
+    "domains": [
+      "cs-32"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "auto-vectorization"
+  },
+  {
+    "en": "Inlining",
+    "zh": "内联",
+    "domains": [
+      "cs-32"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "inlining"
+  },
+  {
+    "en": "Devirtualization",
+    "zh": "去虚拟化",
+    "domains": [
+      "cs-32"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "devirtualization"
+  },
+  {
+    "en": "Interprocedural Analysis",
+    "zh": "过程间分析",
+    "domains": [
+      "cs-32"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "interprocedural-analysis"
+  },
+  {
+    "en": "Whole Program Optimization",
+    "zh": "全程序优化",
+    "domains": [
+      "cs-32"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "whole-program-optimization"
+  },
+  {
+    "en": "Link Time Optimization",
+    "zh": "链接时优化",
+    "domains": [
+      "cs-32"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "link-time-optimization"
+  },
+  {
+    "en": "Profile Guided Optimization",
+    "zh": "基于性能剖析优化",
+    "domains": [
+      "cs-32"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "profile-guided-optimization"
+  },
+  {
+    "en": "Dynamic Compilation",
+    "zh": "动态编译",
+    "domains": [
+      "cs-32"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "dynamic-compilation"
+  },
+  {
+    "en": "Tiered Compilation",
+    "zh": "分层编译",
+    "domains": [
+      "cs-32"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "tiered-compilation"
+  },
+  {
+    "en": "Runtime Compiler",
+    "zh": "运行时编译器",
+    "domains": [
+      "cs-32"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "runtime-compiler"
+  },
+  {
+    "en": "Graph Coloring Allocation",
+    "zh": "图着色分配",
+    "domains": [
+      "cs-32"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "graph-coloring-allocation"
+  },
+  {
+    "en": "Linear Scan Allocation",
+    "zh": "线性扫描分配",
+    "domains": [
+      "cs-32"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "linear-scan-allocation"
+  },
+  {
+    "en": "Instruction Selection",
+    "zh": "指令选择",
+    "domains": [
+      "cs-32"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "instruction-selection"
+  },
+  {
+    "en": "Instruction Scheduling",
+    "zh": "指令调度",
+    "domains": [
+      "cs-32"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "instruction-scheduling"
+  },
+  {
+    "en": "Peephole Optimization",
+    "zh": "窥孔优化",
+    "domains": [
+      "cs-32"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "peephole-optimization"
+  },
+  {
+    "en": "Machine Code Generation",
+    "zh": "机器码生成",
+    "domains": [
+      "cs-32"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "machine-code-generation"
+  },
+  {
+    "en": "Linker",
+    "zh": "链接器",
+    "domains": [
+      "cs-32"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "linker"
+  },
+  {
+    "en": "Loader",
+    "zh": "加载器",
+    "domains": [
+      "cs-32"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "loader"
+  },
+  {
+    "en": "Symbol Table",
+    "zh": "符号表",
+    "domains": [
+      "cs-32"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "symbol-table"
+  },
+  {
+    "en": "Demangler",
+    "zh": "反修饰器",
+    "domains": [
+      "cs-32"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "demangler"
+  },
+  {
+    "en": "Shoelace Formula",
+    "zh": "鞋带公式",
+    "domains": [
+      "cs-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "shoelace-formula"
+  },
+  {
+    "en": "Point Orientation",
+    "zh": "点方向",
+    "domains": [
+      "cs-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "point-orientation"
+  },
+  {
+    "en": "Collinear Points",
+    "zh": "共线点",
+    "domains": [
+      "cs-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "collinear-points"
+  },
+  {
+    "en": "Segment Parameter",
+    "zh": "线段参数",
+    "domains": [
+      "cs-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "segment-parameter"
+  },
+  {
+    "en": "Sweep Line Status",
+    "zh": "扫描线状态",
+    "domains": [
+      "cs-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sweep-line-status"
+  },
+  {
+    "en": "Plane Partition",
+    "zh": "平面划分",
+    "domains": [
+      "cs-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "plane-partition"
+  },
+  {
+    "en": "Trapezoidal Decomposition",
+    "zh": "梯形分解",
+    "domains": [
+      "cs-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "trapezoidal-decomposition"
+  },
+  {
+    "en": "Polygon Triangulation",
+    "zh": "多边形三角剖分",
+    "domains": [
+      "cs-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "polygon-triangulation"
+  },
+  {
+    "en": "Constrained Triangulation",
+    "zh": "约束三角剖分",
+    "domains": [
+      "cs-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "constrained-triangulation"
+  },
+  {
+    "en": "Visibility Polygon",
+    "zh": "可见多边形",
+    "domains": [
+      "cs-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "visibility-polygon"
+  },
+  {
+    "en": "Kernel Of Polygon",
+    "zh": "多边形核",
+    "domains": [
+      "cs-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "kernel-of-polygon"
+  },
+  {
+    "en": "Art Gallery Theorem",
+    "zh": "美术馆定理",
+    "domains": [
+      "cs-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "art-gallery-theorem"
+  }
+]

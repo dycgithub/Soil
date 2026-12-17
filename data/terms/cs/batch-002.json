@@ -1,0 +1,1266 @@
+[
+  {
+    "en": "Maze Generation Algorithm",
+    "zh": "迷宫生成算法",
+    "domains": [
+      "cs-6",
+      "cs-22",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "maze-generation-algorithm"
+  },
+  {
+    "en": "Cycle Detection in Graphs",
+    "zh": "图环检测",
+    "domains": [
+      "cs-6",
+      "cs-22",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "cycle-detection-in-graphs"
+  },
+  {
+    "en": "Eulerian Path Algorithm",
+    "zh": "欧拉路径算法",
+    "domains": [
+      "cs-6",
+      "cs-22",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "eulerian-path-algorithm"
+  },
+  {
+    "en": "Hierholzer's Algorithm",
+    "zh": "Hierholzer 算法",
+    "domains": [
+      "cs-6",
+      "cs-22",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "hierholzer-s-algorithm"
+  },
+  {
+    "en": "Chinese Postman Algorithm",
+    "zh": "中国邮递员问题算法",
+    "domains": [
+      "cs-6",
+      "cs-22",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "chinese-postman-algorithm"
+  },
+  {
+    "en": "Traveling Salesperson Problem",
+    "zh": "旅行商问题",
+    "domains": [
+      "cs-6",
+      "cs-22",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "TSP"
+    ],
+    "id": "traveling-salesperson-problem"
+  },
+  {
+    "en": "Graph Coloring Algorithm",
+    "zh": "图着色算法",
+    "domains": [
+      "cs-6",
+      "cs-22",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "graph-coloring-algorithm"
+  },
+  {
+    "en": "Welsh–Powell Algorithm",
+    "zh": "Welsh–Powell 算法",
+    "domains": [
+      "cs-6",
+      "cs-22",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "welshpowell-algorithm"
+  },
+  {
+    "en": "PageRank Algorithm",
+    "zh": "PageRank 算法",
+    "domains": [
+      "cs-6",
+      "cs-22",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "pagerank-algorithm"
+  },
+  {
+    "en": "Label Propagation Algorithm",
+    "zh": "标签传播算法",
+    "domains": [
+      "cs-6",
+      "cs-22",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "label-propagation-algorithm"
+  },
+  {
+    "en": "String Matching",
+    "zh": "字符串匹配",
+    "domains": [
+      "cs-7",
+      "cs-23",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "string-matching"
+  },
+  {
+    "en": "Naive String Search",
+    "zh": "朴素字符串搜索",
+    "domains": [
+      "cs-7",
+      "cs-23",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "naive-string-search"
+  },
+  {
+    "en": "Knuth–Morris–Pratt Algorithm",
+    "zh": "Knuth–Morris–Pratt 算法",
+    "domains": [
+      "cs-7",
+      "cs-23",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "aliases": [
+      "KMP"
+    ],
+    "id": "knuthmorrispratt-algorithm"
+  },
+  {
+    "en": "Boyer–Moore String Search",
+    "zh": "Boyer–Moore 字符串搜索",
+    "domains": [
+      "cs-7",
+      "cs-23",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "boyermoore-string-search"
+  },
+  {
+    "en": "Boyer–Moore–Horspool Algorithm",
+    "zh": "Boyer–Moore–Horspool 算法",
+    "domains": [
+      "cs-7",
+      "cs-23",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "boyermoorehorspool-algorithm"
+  },
+  {
+    "en": "Rabin–Karp Algorithm",
+    "zh": "Rabin–Karp 算法",
+    "domains": [
+      "cs-7",
+      "cs-23",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "rabinkarp-algorithm"
+  },
+  {
+    "en": "Aho–Corasick Algorithm",
+    "zh": "Aho–Corasick 算法",
+    "domains": [
+      "cs-7",
+      "cs-23",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "ahocorasick-algorithm"
+  },
+  {
+    "en": "Z Algorithm",
+    "zh": "Z 算法",
+    "domains": [
+      "cs-7",
+      "cs-23",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "z-algorithm"
+  },
+  {
+    "en": "Manacher's Algorithm",
+    "zh": "Manacher 算法",
+    "domains": [
+      "cs-7",
+      "cs-23",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "manacher-s-algorithm"
+  },
+  {
+    "en": "Ukkonen's Algorithm",
+    "zh": "Ukkonen 算法",
+    "domains": [
+      "cs-7",
+      "cs-23",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "ukkonen-s-algorithm"
+  },
+  {
+    "en": "Suffix Automaton",
+    "zh": "后缀自动机",
+    "domains": [
+      "cs-7",
+      "cs-23",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "suffix-automaton"
+  },
+  {
+    "en": "Longest Common Subsequence Algorithm",
+    "zh": "最长公共子序列算法",
+    "domains": [
+      "cs-7",
+      "cs-23",
+      "cs-16",
+      "cs-24"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "aliases": [
+      "LCS"
+    ],
+    "id": "longest-common-subsequence-algorithm"
+  },
+  {
+    "en": "Longest Common Substring Algorithm",
+    "zh": "最长公共子串算法",
+    "domains": [
+      "cs-7",
+      "cs-23",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "longest-common-substring-algorithm"
+  },
+  {
+    "en": "Edit Distance Algorithm",
+    "zh": "编辑距离算法",
+    "domains": [
+      "cs-7",
+      "cs-23",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "edit-distance-algorithm"
+  },
+  {
+    "en": "Levenshtein Distance",
+    "zh": "Levenshtein 距离",
+    "domains": [
+      "cs-7",
+      "cs-23",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "levenshtein-distance"
+  },
+  {
+    "en": "Damerau–Levenshtein Distance",
+    "zh": "Damerau–Levenshtein 距离",
+    "domains": [
+      "cs-7",
+      "cs-23",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "dameraulevenshtein-distance"
+  },
+  {
+    "en": "Hamming Distance",
+    "zh": "汉明距离",
+    "domains": [
+      "cs-7",
+      "cs-23",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "hamming-distance"
+  },
+  {
+    "en": "Jaro–Winkler Distance",
+    "zh": "Jaro–Winkler 距离",
+    "domains": [
+      "cs-7",
+      "cs-23",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "jarowinkler-distance"
+  },
+  {
+    "en": "Longest Palindromic Substring Algorithm",
+    "zh": "最长回文子串算法",
+    "domains": [
+      "cs-7",
+      "cs-23",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "longest-palindromic-substring-algorithm"
+  },
+  {
+    "en": "Palindrome Partitioning Algorithm",
+    "zh": "回文划分算法",
+    "domains": [
+      "cs-7",
+      "cs-23",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "palindrome-partitioning-algorithm"
+  },
+  {
+    "en": "String Periodicity Algorithm",
+    "zh": "字符串周期性算法",
+    "domains": [
+      "cs-7",
+      "cs-23",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "string-periodicity-algorithm"
+  },
+  {
+    "en": "Burrows–Wheeler Transform",
+    "zh": "Burrows–Wheeler 变换",
+    "domains": [
+      "cs-7",
+      "cs-23",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "aliases": [
+      "BWT"
+    ],
+    "id": "burrowswheeler-transform"
+  },
+  {
+    "en": "UTF-8 Decoding Algorithm",
+    "zh": "UTF-8 解码算法",
+    "domains": [
+      "cs-7",
+      "cs-23",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "utf-8-decoding-algorithm"
+  },
+  {
+    "en": "String Tokenization Algorithm",
+    "zh": "字符串分词算法",
+    "domains": [
+      "cs-7",
+      "cs-23",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "string-tokenization-algorithm"
+  },
+  {
+    "en": "Regular Expression Matching Algorithm",
+    "zh": "正则表达式匹配算法",
+    "domains": [
+      "cs-7",
+      "cs-23",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "regular-expression-matching-algorithm"
+  },
+  {
+    "en": "Wildcard Matching Algorithm",
+    "zh": "通配符匹配算法",
+    "domains": [
+      "cs-7",
+      "cs-23",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "wildcard-matching-algorithm"
+  },
+  {
+    "en": "Glob Matching Algorithm",
+    "zh": "Glob 匹配算法",
+    "domains": [
+      "cs-7",
+      "cs-23",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "glob-matching-algorithm"
+  },
+  {
+    "en": "String Interleaving Algorithm",
+    "zh": "字符串交错判定算法",
+    "domains": [
+      "cs-7",
+      "cs-23",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "string-interleaving-algorithm"
+  },
+  {
+    "en": "Minimum Window Substring Algorithm",
+    "zh": "最小覆盖子串算法",
+    "domains": [
+      "cs-7",
+      "cs-23",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "minimum-window-substring-algorithm"
+  },
+  {
+    "en": "Suffix Array Construction Algorithm",
+    "zh": "后缀数组构造算法",
+    "domains": [
+      "cs-7",
+      "cs-23",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "suffix-array-construction-algorithm"
+  },
+  {
+    "en": "Lyndon Factorization Algorithm",
+    "zh": "Lyndon 分解算法",
+    "domains": [
+      "cs-7",
+      "cs-23",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "lyndon-factorization-algorithm"
+  },
+  {
+    "en": "Algorithm",
+    "zh": "算法",
+    "domains": [
+      "cs-4",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "algorithm"
+  },
+  {
+    "en": "Algorithmic Complexity",
+    "zh": "算法复杂度",
+    "domains": [
+      "cs-4",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "algorithmic-complexity"
+  },
+  {
+    "en": "Big O Notation",
+    "zh": "大 O 记号",
+    "domains": [
+      "cs-4",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "big-o-notation"
+  },
+  {
+    "en": "Time Complexity",
+    "zh": "时间复杂度",
+    "domains": [
+      "cs-4",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "time-complexity"
+  },
+  {
+    "en": "Space Complexity",
+    "zh": "空间复杂度",
+    "domains": [
+      "cs-4",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "space-complexity"
+  },
+  {
+    "en": "Worst-Case Analysis",
+    "zh": "最坏情况分析",
+    "domains": [
+      "cs-4",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "worst-case-analysis"
+  },
+  {
+    "en": "Average-Case Analysis",
+    "zh": "平均情况分析",
+    "domains": [
+      "cs-4",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "average-case-analysis"
+  },
+  {
+    "en": "Amortized Analysis",
+    "zh": "摊还分析",
+    "domains": [
+      "cs-4",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "amortized-analysis"
+  },
+  {
+    "en": "Asymptotic Analysis",
+    "zh": "渐近分析",
+    "domains": [
+      "cs-4",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "asymptotic-analysis"
+  },
+  {
+    "en": "Master Theorem",
+    "zh": "主定理",
+    "domains": [
+      "cs-4",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "theory"
+    ],
+    "id": "master-theorem"
+  },
+  {
+    "en": "Randomized Algorithm",
+    "zh": "随机化算法",
+    "domains": [
+      "cs-4",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "randomized-algorithm"
+  },
+  {
+    "en": "Monte Carlo Algorithm",
+    "zh": "蒙特卡洛算法",
+    "domains": [
+      "cs-4",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "monte-carlo-algorithm"
+  },
+  {
+    "en": "Las Vegas Algorithm",
+    "zh": "拉斯维加斯算法",
+    "domains": [
+      "cs-4",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "las-vegas-algorithm"
+  },
+  {
+    "en": "Approximation Algorithm",
+    "zh": "近似算法",
+    "domains": [
+      "cs-4",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "approximation-algorithm"
+  },
+  {
+    "en": "Heuristic Algorithm",
+    "zh": "启发式算法",
+    "domains": [
+      "cs-4",
+      "cs-16",
+      "operations-research"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "heuristic-algorithm"
+  },
+  {
+    "en": "Metaheuristic",
+    "zh": "元启发式算法",
+    "domains": [
+      "cs-4",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "metaheuristic"
+  },
+  {
+    "en": "Local Search",
+    "zh": "局部搜索",
+    "domains": [
+      "cs-4",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "local-search"
+  },
+  {
+    "en": "Ant Colony Optimization",
+    "zh": "蚁群优化",
+    "domains": [
+      "cs-4",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "ant-colony-optimization"
+  },
+  {
+    "en": "Boolean Satisfiability Solving",
+    "zh": "布尔可满足性求解",
+    "domains": [
+      "cs-4",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "aliases": [
+      "SAT Solving"
+    ],
+    "id": "boolean-satisfiability-solving"
+  },
+  {
+    "en": "Tabulation",
+    "zh": "制表法",
+    "domains": [
+      "cs-4",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "tabulation"
+  },
+  {
+    "en": "Online Algorithm",
+    "zh": "在线算法",
+    "domains": [
+      "cs-4",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "online-algorithm"
+  },
+  {
+    "en": "Offline Algorithm",
+    "zh": "离线算法",
+    "domains": [
+      "cs-4",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "offline-algorithm"
+  },
+  {
+    "en": "Parallel Algorithm",
+    "zh": "并行算法",
+    "domains": [
+      "cs-4",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "parallel-algorithm"
+  },
+  {
+    "en": "Parallel Prefix Scan",
+    "zh": "并行前缀扫描",
+    "domains": [
+      "cs-4",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "aliases": [
+      "Parallel Scan"
+    ],
+    "id": "parallel-prefix-scan"
+  },
+  {
+    "en": "Work–Span Model",
+    "zh": "工作量–跨度模型",
+    "domains": [
+      "cs-4",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "workspan-model"
+  },
+  {
+    "en": "Cache-Oblivious Algorithm",
+    "zh": "缓存无关算法",
+    "domains": [
+      "cs-4",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cache-oblivious-algorithm"
+  },
+  {
+    "en": "Streaming Algorithm",
+    "zh": "流式算法",
+    "domains": [
+      "cs-4",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "streaming-algorithm"
+  },
+  {
+    "en": "Consistent Hashing",
+    "zh": "一致性哈希",
+    "domains": [
+      "cs-4",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "consistent-hashing"
+  },
+  {
+    "en": "Locality-Sensitive Hashing",
+    "zh": "局部敏感哈希",
+    "domains": [
+      "cs-4",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "aliases": [
+      "LSH"
+    ],
+    "id": "locality-sensitive-hashing"
+  },
+  {
+    "en": "Treap",
+    "zh": "树堆",
+    "domains": [
+      "cs-3",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "treap"
+  },
+  {
+    "en": "Splay Tree",
+    "zh": "伸展树",
+    "domains": [
+      "cs-3",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "splay-tree"
+  },
+  {
+    "en": "Interval Heap",
+    "zh": "区间堆",
+    "domains": [
+      "cs-3",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "interval-heap"
+  },
+  {
+    "en": "Pairing Heap",
+    "zh": "配对堆",
+    "domains": [
+      "cs-3",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pairing-heap"
+  },
+  {
+    "en": "Fibonacci Heap",
+    "zh": "斐波那契堆",
+    "domains": [
+      "cs-3",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "fibonacci-heap"
+  },
+  {
+    "en": "Binomial Heap",
+    "zh": "二项堆",
+    "domains": [
+      "cs-3",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "binomial-heap"
+  },
+  {
+    "en": "Leftist Heap",
+    "zh": "左偏堆",
+    "domains": [
+      "cs-3",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "leftist-heap"
+  },
+  {
+    "en": "Skew Heap",
+    "zh": "斜堆",
+    "domains": [
+      "cs-3",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "skew-heap"
+  },
+  {
+    "en": "van Emde Boas Tree",
+    "zh": "van Emde Boas 树",
+    "domains": [
+      "cs-3",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "van-emde-boas-tree"
+  },
+  {
+    "en": "Wavelet Tree",
+    "zh": "波列树",
+    "domains": [
+      "cs-3",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "wavelet-tree"
+  }
+]

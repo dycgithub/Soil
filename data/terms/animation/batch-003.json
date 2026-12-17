@@ -1,0 +1,1150 @@
+[
+  {
+    "en": "Radial Velocity",
+    "zh": "径向速度",
+    "domains": [
+      "animation-19"
+    ],
+    "technologies": [
+      "particle-system"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "radial-velocity"
+  },
+  {
+    "en": "Velocity over Lifetime",
+    "zh": "生命周期速度",
+    "domains": [
+      "animation-19"
+    ],
+    "technologies": [
+      "particle-system"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "velocity-over-lifetime"
+  },
+  {
+    "en": "Force over Lifetime",
+    "zh": "生命周期作用力",
+    "domains": [
+      "animation-19"
+    ],
+    "technologies": [
+      "particle-system"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "force-over-lifetime"
+  },
+  {
+    "en": "Inherit Velocity",
+    "zh": "继承速度",
+    "domains": [
+      "animation-19"
+    ],
+    "technologies": [
+      "particle-system"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "inherit-velocity"
+  },
+  {
+    "en": "Drag",
+    "zh": "阻力",
+    "domains": [
+      "animation-19",
+      "fluid-mechanics"
+    ],
+    "technologies": [
+      "particle-system"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "drag"
+  },
+  {
+    "en": "Turbulence",
+    "zh": "湍流",
+    "domains": [
+      "animation-19",
+      "graphics-18",
+      "gamedesign-81",
+      "fluid-mechanics"
+    ],
+    "technologies": [
+      "particle-system",
+      "shader",
+      "procedural-generation"
+    ],
+    "types": [
+      "parameter",
+      "function"
+    ],
+    "id": "turbulence"
+  },
+  {
+    "en": "Vorticity",
+    "zh": "涡量",
+    "domains": [
+      "animation-19",
+      "fluid-mechanics"
+    ],
+    "technologies": [
+      "particle-system"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "vorticity"
+  },
+  {
+    "en": "Damping",
+    "zh": "阻尼",
+    "domains": [
+      "animation-19",
+      "gamedesign-152"
+    ],
+    "technologies": [
+      "particle-system"
+    ],
+    "types": [
+      "parameter",
+      "concept"
+    ],
+    "id": "damping"
+  },
+  {
+    "en": "Angular Velocity",
+    "zh": "角速度",
+    "domains": [
+      "animation-19",
+      "engine-4",
+      "engine-13",
+      "rigid-body-mechanics"
+    ],
+    "technologies": [
+      "particle-system",
+      "physics",
+      "physics-engine"
+    ],
+    "types": [
+      "parameter",
+      "concept"
+    ],
+    "id": "angular-velocity"
+  },
+  {
+    "en": "Start Lifetime",
+    "zh": "初始生命周期",
+    "domains": [
+      "animation-20"
+    ],
+    "technologies": [
+      "particle-system"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "start-lifetime"
+  },
+  {
+    "en": "Start Delay",
+    "zh": "启动延迟",
+    "domains": [
+      "animation-20"
+    ],
+    "technologies": [
+      "particle-system"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "start-delay"
+  },
+  {
+    "en": "Duration",
+    "zh": "持续时长",
+    "domains": [
+      "animation-20"
+    ],
+    "technologies": [
+      "particle-system"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "duration"
+  },
+  {
+    "en": "Prewarm",
+    "zh": "预热",
+    "domains": [
+      "animation-20"
+    ],
+    "technologies": [
+      "particle-system"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "prewarm"
+  },
+  {
+    "en": "Looping",
+    "zh": "循环播放",
+    "domains": [
+      "animation-20",
+      "descriptors-25"
+    ],
+    "technologies": [
+      "particle-system"
+    ],
+    "types": [
+      "parameter",
+      "descriptor"
+    ],
+    "id": "looping"
+  },
+  {
+    "en": "Color over Lifetime",
+    "zh": "生命周期颜色",
+    "domains": [
+      "animation-20"
+    ],
+    "technologies": [
+      "particle-system"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "color-over-lifetime"
+  },
+  {
+    "en": "Size over Lifetime",
+    "zh": "生命周期尺寸",
+    "domains": [
+      "animation-20"
+    ],
+    "technologies": [
+      "particle-system"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "size-over-lifetime"
+  },
+  {
+    "en": "Rotation over Lifetime",
+    "zh": "生命周期旋转",
+    "domains": [
+      "animation-20"
+    ],
+    "technologies": [
+      "particle-system"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "rotation-over-lifetime"
+  },
+  {
+    "en": "Stop Action",
+    "zh": "停止动作",
+    "domains": [
+      "animation-20"
+    ],
+    "technologies": [
+      "particle-system"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "stop-action"
+  },
+  {
+    "en": "Simulation Speed",
+    "zh": "模拟速度",
+    "domains": [
+      "animation-20"
+    ],
+    "technologies": [
+      "particle-system"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "simulation-speed"
+  },
+  {
+    "en": "Squash and Stretch",
+    "zh": "挤压与拉伸",
+    "domains": [
+      "animation-21"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "principle"
+    ],
+    "id": "squash-and-stretch"
+  },
+  {
+    "en": "Anticipation",
+    "zh": "预备动作",
+    "domains": [
+      "animation-21",
+      "gamedesign-69"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "principle"
+    ],
+    "id": "anticipation"
+  },
+  {
+    "en": "Staging",
+    "zh": "动作呈现",
+    "domains": [
+      "animation-21"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "principle"
+    ],
+    "id": "staging"
+  },
+  {
+    "en": "Straight Ahead Action",
+    "zh": "逐帧顺画",
+    "domains": [
+      "animation-21"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "principle"
+    ],
+    "id": "straight-ahead-action"
+  },
+  {
+    "en": "Pose to Pose",
+    "zh": "关键姿势法",
+    "domains": [
+      "animation-21"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "principle"
+    ],
+    "id": "pose-to-pose"
+  },
+  {
+    "en": "Follow Through",
+    "zh": "跟随动作",
+    "domains": [
+      "animation-21"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "principle"
+    ],
+    "id": "follow-through"
+  },
+  {
+    "en": "Overlapping Action",
+    "zh": "重叠动作",
+    "domains": [
+      "animation-21"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "principle"
+    ],
+    "id": "overlapping-action"
+  },
+  {
+    "en": "Slow In and Slow Out",
+    "zh": "渐入渐出",
+    "domains": [
+      "animation-21"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "principle"
+    ],
+    "id": "slow-in-and-slow-out"
+  },
+  {
+    "en": "Arcs",
+    "zh": "弧形运动",
+    "domains": [
+      "animation-21"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "principle"
+    ],
+    "id": "arcs"
+  },
+  {
+    "en": "Secondary Action",
+    "zh": "次要动作",
+    "domains": [
+      "animation-21"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "principle"
+    ],
+    "id": "secondary-action"
+  },
+  {
+    "en": "Timing",
+    "zh": "时间安排",
+    "domains": [
+      "animation-21"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "principle"
+    ],
+    "id": "timing"
+  },
+  {
+    "en": "Exaggeration",
+    "zh": "夸张",
+    "domains": [
+      "animation-21",
+      "descriptors-25"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "principle",
+      "descriptor"
+    ],
+    "aliases": [
+      "Exaggerated"
+    ],
+    "id": "exaggeration"
+  },
+  {
+    "en": "Solid Drawing",
+    "zh": "扎实造型",
+    "domains": [
+      "animation-21"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "principle"
+    ],
+    "id": "solid-drawing"
+  },
+  {
+    "en": "Appeal",
+    "zh": "吸引力",
+    "domains": [
+      "animation-21"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "principle"
+    ],
+    "id": "appeal"
+  },
+  {
+    "en": "Walk Cycle",
+    "zh": "行走循环",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "walk-cycle"
+  },
+  {
+    "en": "Run Cycle",
+    "zh": "奔跑循环",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "run-cycle"
+  },
+  {
+    "en": "Idle Animation",
+    "zh": "待机动画",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "idle-animation"
+  },
+  {
+    "en": "Lip Sync",
+    "zh": "口型同步",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "lip-sync"
+  },
+  {
+    "en": "Facial Animation",
+    "zh": "面部动画",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "facial-animation"
+  },
+  {
+    "en": "Root Motion",
+    "zh": "根运动",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "root-motion"
+  },
+  {
+    "en": "Motion Capture",
+    "zh": "动作捕捉",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "motion-capture"
+  },
+  {
+    "en": "Animation Retargeting",
+    "zh": "动画重定向",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "animation-retargeting"
+  },
+  {
+    "en": "Pose Matching",
+    "zh": "姿势匹配",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "pose-matching"
+  },
+  {
+    "en": "Foot Planting",
+    "zh": "足部固定",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "foot-planting"
+  },
+  {
+    "en": "In-Betweening",
+    "zh": "补间绘制",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [
+      "animation",
+      "2d"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "in-betweening"
+  },
+  {
+    "en": "Forward Kinematics",
+    "zh": "正向运动学",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "forward-kinematics"
+  },
+  {
+    "en": "Inverse Kinematics",
+    "zh": "反向运动学",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "inverse-kinematics"
+  },
+  {
+    "en": "Two-Bone IK",
+    "zh": "双骨骼反向运动学",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "two-bone-ik"
+  },
+  {
+    "en": "Spline IK",
+    "zh": "样条反向运动学",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "spline-ik"
+  },
+  {
+    "en": "Skin Weight Painting",
+    "zh": "蒙皮权重绘制",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "skin-weight-painting"
+  },
+  {
+    "en": "Bone Constraint",
+    "zh": "骨骼约束",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "bone-constraint"
+  },
+  {
+    "en": "Parent Constraint",
+    "zh": "父级约束",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "parent-constraint"
+  },
+  {
+    "en": "Aim Constraint",
+    "zh": "瞄准约束",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "aim-constraint"
+  },
+  {
+    "en": "Motion Matching",
+    "zh": "运动匹配",
+    "domains": [
+      "animation-24"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "motion-matching"
+  },
+  {
+    "en": "Foot Placement",
+    "zh": "足部放置",
+    "domains": [
+      "animation-24"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "foot-placement"
+  },
+  {
+    "en": "Look At",
+    "zh": "注视控制",
+    "domains": [
+      "animation-24"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "look-at"
+  },
+  {
+    "en": "Ragdoll Physics",
+    "zh": "布娃娃物理",
+    "domains": [
+      "animation-24"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "ragdoll-physics"
+  },
+  {
+    "en": "Active Ragdoll",
+    "zh": "主动物理布娃娃",
+    "domains": [
+      "animation-24"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "active-ragdoll"
+  },
+  {
+    "en": "Spring Bone",
+    "zh": "弹簧骨骼",
+    "domains": [
+      "animation-24"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "spring-bone"
+  },
+  {
+    "en": "Jiggle Physics",
+    "zh": "抖动物理",
+    "domains": [
+      "animation-24"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "jiggle-physics"
+  },
+  {
+    "en": "Stride Warping",
+    "zh": "步幅扭曲",
+    "domains": [
+      "animation-24"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "stride-warping"
+  },
+  {
+    "en": "Orientation Warping",
+    "zh": "朝向扭曲",
+    "domains": [
+      "animation-24"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "orientation-warping"
+  },
+  {
+    "en": "Motion Warping",
+    "zh": "运动扭曲",
+    "domains": [
+      "animation-24"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "motion-warping"
+  },
+  {
+    "en": "Inertialization",
+    "zh": "惯性过渡",
+    "domains": [
+      "animation-24"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "inertialization"
+  },
+  {
+    "en": "Morph Target",
+    "zh": "变形目标",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "morph-target"
+  },
+  {
+    "en": "Vertex Animation",
+    "zh": "顶点动画",
+    "domains": [
+      "animation-25",
+      "graphics-shader-effects"
+    ],
+    "technologies": [
+      "animation",
+      "shader"
+    ],
+    "types": [
+      "technique",
+      "visual-effect"
+    ],
+    "id": "vertex-animation"
+  },
+  {
+    "en": "Lattice Deformation",
+    "zh": "晶格变形",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "lattice-deformation"
+  },
+  {
+    "en": "Free-Form Deformation",
+    "zh": "自由变形",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "free-form-deformation"
+  },
+  {
+    "en": "Corrective Shape Key",
+    "zh": "修正形态键",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "corrective-shape-key"
+  },
+  {
+    "en": "Pose Space Deformation",
+    "zh": "姿势空间变形",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "pose-space-deformation"
+  },
+  {
+    "en": "Mesh Morphing",
+    "zh": "网格渐变",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "mesh-morphing"
+  },
+  {
+    "en": "Bend Deformer",
+    "zh": "弯曲变形器",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "bend-deformer"
+  },
+  {
+    "en": "Twist Deformer",
+    "zh": "扭曲变形器",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "twist-deformer"
+  },
+  {
+    "en": "Key Pose",
+    "zh": "关键姿势",
+    "domains": [
+      "animation-26"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "key-pose"
+  },
+  {
+    "en": "Breakdown Pose",
+    "zh": "过渡姿势",
+    "domains": [
+      "animation-26"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "breakdown-pose"
+  },
+  {
+    "en": "Contact Pose",
+    "zh": "接触姿势",
+    "domains": [
+      "animation-26"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "contact-pose"
+  },
+  {
+    "en": "Passing Pose",
+    "zh": "经过姿势",
+    "domains": [
+      "animation-26"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "passing-pose"
+  },
+  {
+    "en": "Extreme Pose",
+    "zh": "极端姿势",
+    "domains": [
+      "animation-26"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "extreme-pose"
+  },
+  {
+    "en": "Blocking",
+    "zh": "粗摆动作",
+    "domains": [
+      "animation-26"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "blocking"
+  },
+  {
+    "en": "Pose Library",
+    "zh": "姿势库",
+    "domains": [
+      "animation-26"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "pose-library"
+  },
+  {
+    "en": "Mirroring",
+    "zh": "动作镜像",
+    "domains": [
+      "animation-26"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "mirroring"
+  }
+]

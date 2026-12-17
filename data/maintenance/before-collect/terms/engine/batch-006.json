@@ -1,0 +1,1122 @@
+[
+  {
+    "en": "AnimationNodeBlendSpace1D",
+    "zh": "一维混合空间节点",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "animationnodeblendspace1d"
+  },
+  {
+    "en": "AnimationNodeBlendSpace2D",
+    "zh": "二维混合空间节点",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "animationnodeblendspace2d"
+  },
+  {
+    "en": "AnimationNodeOneShot",
+    "zh": "单次播放混合节点",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "animationnodeoneshot"
+  },
+  {
+    "en": "AnimationNodeTransition",
+    "zh": "动画过渡节点",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "animationnodetransition"
+  },
+  {
+    "en": "AnimationNodeTimeScale",
+    "zh": "动画时间缩放节点",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "animationnodetimescale"
+  },
+  {
+    "en": "AnimationNodeTimeSeek",
+    "zh": "动画时间定位节点",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "animationnodetimeseek"
+  },
+  {
+    "en": "Skeleton3D",
+    "zh": "三维骨架",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "skeleton3d"
+  },
+  {
+    "en": "Skeleton2D",
+    "zh": "二维骨架",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "skeleton2d"
+  },
+  {
+    "en": "BoneAttachment3D",
+    "zh": "骨骼附着节点",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "boneattachment3d"
+  },
+  {
+    "en": "Bone2D",
+    "zh": "二维骨骼节点",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "bone2d"
+  },
+  {
+    "en": "PhysicalBone3D",
+    "zh": "物理骨骼节点",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "physicalbone3d"
+  },
+  {
+    "en": "IKModifier3D",
+    "zh": "三维逆运动学修改器",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "ikmodifier3d"
+  },
+  {
+    "en": "RetargetModifier3D",
+    "zh": "动画重定向修改器",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "retargetmodifier3d"
+  },
+  {
+    "en": "MeshInstance3D",
+    "zh": "三维网格实例",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "meshinstance3d"
+  },
+  {
+    "en": "MultiMeshInstance3D",
+    "zh": "多重网格实例",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "multimeshinstance3d"
+  },
+  {
+    "en": "CSGBox3D",
+    "zh": "盒形 CSG 节点",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "csgbox3d"
+  },
+  {
+    "en": "CSGSphere3D",
+    "zh": "球形 CSG 节点",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "csgsphere3d"
+  },
+  {
+    "en": "CSGCylinder3D",
+    "zh": "圆柱 CSG 节点",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "csgcylinder3d"
+  },
+  {
+    "en": "CSGCombiner3D",
+    "zh": "CSG 组合节点",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "csgcombiner3d"
+  },
+  {
+    "en": "GridMap",
+    "zh": "网格地图",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "gridmap"
+  },
+  {
+    "en": "GeometryInstance3D",
+    "zh": "几何实例基类",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "geometryinstance3d"
+  },
+  {
+    "en": "Camera3D",
+    "zh": "三维摄像机",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "camera3d"
+  },
+  {
+    "en": "Camera2D",
+    "zh": "二维摄像机",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "camera2d"
+  },
+  {
+    "en": "WorldEnvironment",
+    "zh": "世界环境节点",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "worldenvironment"
+  },
+  {
+    "en": "DirectionalLight3D",
+    "zh": "方向光源",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "directionallight3d"
+  },
+  {
+    "en": "OmniLight3D",
+    "zh": "全向光源",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "omnilight3d"
+  },
+  {
+    "en": "VoxelGI",
+    "zh": "体素全局光照",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "voxelgi"
+  },
+  {
+    "en": "LightmapGI",
+    "zh": "光照贴图全局光照",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "lightmapgi"
+  },
+  {
+    "en": "LightmapProbe",
+    "zh": "光照贴图探针",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "lightmapprobe"
+  },
+  {
+    "en": "FogVolume",
+    "zh": "雾效体积",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "fogvolume"
+  },
+  {
+    "en": "GPUParticles3D",
+    "zh": "GPU 粒子系统",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "gpuparticles3d"
+  },
+  {
+    "en": "CPUParticles3D",
+    "zh": "CPU 粒子系统",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "cpuparticles3d"
+  },
+  {
+    "en": "GPUParticles2D",
+    "zh": "二维 GPU 粒子系统",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "gpuparticles2d"
+  },
+  {
+    "en": "CPUParticles2D",
+    "zh": "二维 CPU 粒子系统",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "cpuparticles2d"
+  },
+  {
+    "en": "GPUParticlesCollisionBox3D",
+    "zh": "GPU 粒子盒形碰撞器",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "gpuparticlescollisionbox3d"
+  },
+  {
+    "en": "GPUParticlesCollisionSphere3D",
+    "zh": "GPU 粒子球形碰撞器",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "gpuparticlescollisionsphere3d"
+  },
+  {
+    "en": "GPUParticlesAttractor3D",
+    "zh": "GPU 粒子吸引器",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "gpuparticlesattractor3d"
+  },
+  {
+    "en": "GPUParticlesAttractorSphere3D",
+    "zh": "球形 GPU 粒子吸引器",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "gpuparticlesattractorsphere3d"
+  },
+  {
+    "en": "GPUParticlesAttractorVectorField3D",
+    "zh": "向量场 GPU 粒子吸引器",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "gpuparticlesattractorvectorfield3d"
+  },
+  {
+    "en": "GPUParticlesCollisionSDF3D",
+    "zh": "GPU 粒子有符号距离场碰撞器",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "gpuparticlescollisionsdf3d"
+  },
+  {
+    "en": "GPUParticlesCollisionHeightField3D",
+    "zh": "GPU 粒子高度场碰撞器",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "gpuparticlescollisionheightfield3d"
+  },
+  {
+    "en": "GPUParticlesAttractorBox3D",
+    "zh": "盒形 GPU 粒子吸引器",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "gpuparticlesattractorbox3d"
+  },
+  {
+    "en": "ParticleProcessMaterial",
+    "zh": "粒子处理材质",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "particleprocessmaterial"
+  },
+  {
+    "en": "Curve",
+    "zh": "曲线资源",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "curve"
+  },
+  {
+    "en": "CurveTexture",
+    "zh": "曲线纹理",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "curvetexture"
+  },
+  {
+    "en": "GradientTexture1D",
+    "zh": "一维渐变纹理",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "gradienttexture1d"
+  },
+  {
+    "en": "GradientTexture2D",
+    "zh": "二维渐变纹理",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "gradienttexture2d"
+  },
+  {
+    "en": "CompressedTexture2D",
+    "zh": "压缩二维纹理",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "compressedtexture2d"
+  },
+  {
+    "en": "AtlasTexture",
+    "zh": "图集纹理",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "atlastexture"
+  },
+  {
+    "en": "AnimatedTexture",
+    "zh": "动画纹理",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "animatedtexture"
+  },
+  {
+    "en": "ImageTexture",
+    "zh": "图像纹理",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "imagetexture"
+  },
+  {
+    "en": "NoiseTexture2D",
+    "zh": "噪声纹理",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "noisetexture2d"
+  },
+  {
+    "en": "ViewportTexture",
+    "zh": "视口纹理",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "viewporttexture"
+  },
+  {
+    "en": "Texture3D",
+    "zh": "三维纹理",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "texture3d"
+  },
+  {
+    "en": "TextureCubemap",
+    "zh": "立方体纹理",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "texturecubemap"
+  },
+  {
+    "en": "ShaderMaterial",
+    "zh": "着色器材质",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "shadermaterial"
+  },
+  {
+    "en": "StandardMaterial3D",
+    "zh": "标准三维材质",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "standardmaterial3d"
+  },
+  {
+    "en": "ORMMaterial3D",
+    "zh": "ORM 三通道材质",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "ormmaterial3d"
+  },
+  {
+    "en": "BaseMaterial3D",
+    "zh": "三维材质基类",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "basematerial3d"
+  },
+  {
+    "en": "CanvasItemMaterial",
+    "zh": "画布项目材质",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "canvasitemmaterial"
+  },
+  {
+    "en": "FogMaterial",
+    "zh": "体积雾材质",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "fogmaterial"
+  },
+  {
+    "en": "VisualShader",
+    "zh": "可视化着色器资源",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "visualshader"
+  },
+  {
+    "en": "VisualShaderNode",
+    "zh": "可视化着色器节点基类",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "visualshadernode"
+  },
+  {
+    "en": "VisualShaderNodeInput",
+    "zh": "可视化着色器输入节点",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "visualshadernodeinput"
+  },
+  {
+    "en": "VisualShaderNodeOutput",
+    "zh": "可视化着色器输出节点",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "visualshadernodeoutput"
+  },
+  {
+    "en": "VisualShaderNodeTexture",
+    "zh": "可视化纹理采样节点",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "visualshadernodetexture"
+  },
+  {
+    "en": "VisualShaderNodeTexture2DArray",
+    "zh": "二维纹理数组采样节点",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "visualshadernodetexture2darray"
+  },
+  {
+    "en": "VisualShaderNodeTexture3D",
+    "zh": "三维纹理采样节点",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "visualshadernodetexture3d"
+  },
+  {
+    "en": "VisualShaderNodeCubeMap",
+    "zh": "立方体贴图采样节点",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "visualshadernodecubemap"
+  },
+  {
+    "en": "VisualShaderNodeColorConstant",
+    "zh": "颜色常量着色器节点",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "visualshadernodecolorconstant"
+  },
+  {
+    "en": "VisualShaderNodeFloatConstant",
+    "zh": "浮点常量着色器节点",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "visualshadernodefloatconstant"
+  },
+  {
+    "en": "VisualShaderNodeVec2Constant",
+    "zh": "二维向量常量着色器节点",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "visualshadernodevec2constant"
+  },
+  {
+    "en": "VisualShaderNodeVec3Constant",
+    "zh": "三维向量常量着色器节点",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "visualshadernodevec3constant"
+  },
+  {
+    "en": "VisualShaderNodeVec4Constant",
+    "zh": "四维向量常量着色器节点",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "visualshadernodevec4constant"
+  },
+  {
+    "en": "VisualShaderNodeFloatOp",
+    "zh": "浮点运算着色器节点",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "visualshadernodefloatop"
+  },
+  {
+    "en": "VisualShaderNodeVectorOp",
+    "zh": "向量运算着色器节点",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "visualshadernodevectorop"
+  },
+  {
+    "en": "VisualShaderNodeVectorFunc",
+    "zh": "向量函数着色器节点",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "visualshadernodevectorfunc"
+  },
+  {
+    "en": "VisualShaderNodeColorFunc",
+    "zh": "颜色函数着色器节点",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "visualshadernodecolorfunc"
+  },
+  {
+    "en": "VisualShaderNodeTransformOp",
+    "zh": "变换运算着色器节点",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "visualshadernodetransformop"
+  },
+  {
+    "en": "VisualShaderNodeTransformFunc",
+    "zh": "变换函数着色器节点",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "visualshadernodetransformfunc"
+  }
+]

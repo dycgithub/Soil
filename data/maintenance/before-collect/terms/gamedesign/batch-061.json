@@ -1,0 +1,982 @@
+[
+  {
+    "en": "Vertical Progression",
+    "zh": "纵向成长",
+    "domains": [
+      "gamedesign-129"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "vertical-progression"
+  },
+  {
+    "en": "Horizontal Progression",
+    "zh": "横向成长",
+    "domains": [
+      "gamedesign-129"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "horizontal-progression"
+  },
+  {
+    "en": "Power Spike",
+    "zh": "强度突增",
+    "domains": [
+      "gamedesign-129"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "power-spike"
+  },
+  {
+    "en": "Progression Gate",
+    "zh": "成长门槛",
+    "domains": [
+      "gamedesign-129"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "progression-gate"
+  },
+  {
+    "en": "Power Ceiling",
+    "zh": "强度上限",
+    "domains": [
+      "gamedesign-129"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "power-ceiling"
+  },
+  {
+    "en": "Progression Curve",
+    "zh": "成长曲线",
+    "domains": [
+      "gamedesign-129"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "progression-curve"
+  },
+  {
+    "en": "Daily Reward",
+    "zh": "每日奖励",
+    "domains": [
+      "gamedesign-130"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "daily-reward"
+  },
+  {
+    "en": "Login Streak",
+    "zh": "连续登录",
+    "domains": [
+      "gamedesign-130"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "login-streak"
+  },
+  {
+    "en": "First Clear Reward",
+    "zh": "首次通关奖励",
+    "domains": [
+      "gamedesign-130"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "first-clear-reward"
+  },
+  {
+    "en": "First Win Bonus",
+    "zh": "首胜加成",
+    "domains": [
+      "gamedesign-130"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "first-win-bonus"
+  },
+  {
+    "en": "Completion Bonus",
+    "zh": "完成奖励",
+    "domains": [
+      "gamedesign-130"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "completion-bonus"
+  },
+  {
+    "en": "Bounty",
+    "zh": "悬赏金",
+    "domains": [
+      "gamedesign-130"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "bounty-2"
+  },
+  {
+    "en": "Loot Chest",
+    "zh": "战利品宝箱",
+    "domains": [
+      "gamedesign-130"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "loot-chest"
+  },
+  {
+    "en": "Bonus Roll",
+    "zh": "额外掷骰",
+    "domains": [
+      "gamedesign-130"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "bonus-roll"
+  },
+  {
+    "en": "Drop Table",
+    "zh": "掉落表",
+    "domains": [
+      "gamedesign-130"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "drop-table"
+  },
+  {
+    "en": "Guaranteed Drop",
+    "zh": "必定掉落",
+    "domains": [
+      "gamedesign-130"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "guaranteed-drop"
+  },
+  {
+    "en": "Personal Loot",
+    "zh": "个人拾取",
+    "domains": [
+      "gamedesign-130"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "personal-loot"
+  },
+  {
+    "en": "Shared Loot",
+    "zh": "共享战利品",
+    "domains": [
+      "gamedesign-130"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "shared-loot"
+  },
+  {
+    "en": "Need Before Greed",
+    "zh": "需求优先分配",
+    "domains": [
+      "gamedesign-130"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "need-before-greed"
+  },
+  {
+    "en": "Master Looter",
+    "zh": "队长分配",
+    "domains": [
+      "gamedesign-130"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "master-looter"
+  },
+  {
+    "en": "Dragon Kill Points",
+    "zh": "屠龙点数",
+    "domains": [
+      "gamedesign-130"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "aliases": [
+      "DKP"
+    ],
+    "id": "dragon-kill-points"
+  },
+  {
+    "en": "Fixed Ratio Schedule",
+    "zh": "固定比率强化程序",
+    "domains": [
+      "gamedesign-130"
+    ],
+    "technologies": [],
+    "types": [
+      "model"
+    ],
+    "id": "fixed-ratio-schedule"
+  },
+  {
+    "en": "Fixed Interval Schedule",
+    "zh": "固定时距强化程序",
+    "domains": [
+      "gamedesign-130"
+    ],
+    "technologies": [],
+    "types": [
+      "model"
+    ],
+    "id": "fixed-interval-schedule"
+  },
+  {
+    "en": "Variable Interval Schedule",
+    "zh": "可变时距强化程序",
+    "domains": [
+      "gamedesign-130"
+    ],
+    "technologies": [],
+    "types": [
+      "model"
+    ],
+    "id": "variable-interval-schedule"
+  },
+  {
+    "en": "Continuous Reinforcement",
+    "zh": "连续强化",
+    "domains": [
+      "gamedesign-130"
+    ],
+    "technologies": [],
+    "types": [
+      "model"
+    ],
+    "id": "continuous-reinforcement"
+  },
+  {
+    "en": "Intermittent Reinforcement",
+    "zh": "间歇强化",
+    "domains": [
+      "gamedesign-130"
+    ],
+    "technologies": [],
+    "types": [
+      "model"
+    ],
+    "id": "intermittent-reinforcement"
+  },
+  {
+    "en": "Equipment Slot",
+    "zh": "装备槽",
+    "domains": [
+      "gamedesign-131",
+      "gamedesign-10"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "mechanic",
+      "component"
+    ],
+    "id": "equipment-slot"
+  },
+  {
+    "en": "Set Bonus",
+    "zh": "套装加成",
+    "domains": [
+      "gamedesign-131",
+      "humanities-34"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic",
+      "asset"
+    ],
+    "id": "set-bonus"
+  },
+  {
+    "en": "Item Level",
+    "zh": "物品等级",
+    "domains": [
+      "gamedesign-131"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "item-level"
+  },
+  {
+    "en": "Item Rarity",
+    "zh": "物品稀有度",
+    "domains": [
+      "gamedesign-131"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "item-rarity"
+  },
+  {
+    "en": "Durability",
+    "zh": "耐久度",
+    "domains": [
+      "gamedesign-131"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "durability"
+  },
+  {
+    "en": "Socket",
+    "zh": "镶嵌孔",
+    "domains": [
+      "gamedesign-131"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "socket"
+  },
+  {
+    "en": "Gem Socketing",
+    "zh": "宝石镶嵌",
+    "domains": [
+      "gamedesign-131"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "gem-socketing"
+  },
+  {
+    "en": "Enchantment",
+    "zh": "附魔",
+    "domains": [
+      "gamedesign-131"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "enchantment"
+  },
+  {
+    "en": "Affix",
+    "zh": "词缀",
+    "domains": [
+      "gamedesign-131"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "affix"
+  },
+  {
+    "en": "Prefix",
+    "zh": "前缀",
+    "domains": [
+      "gamedesign-131"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "prefix"
+  },
+  {
+    "en": "Suffix",
+    "zh": "后缀",
+    "domains": [
+      "gamedesign-131"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "suffix"
+  },
+  {
+    "en": "Implicit Modifier",
+    "zh": "固定隐性词缀",
+    "domains": [
+      "gamedesign-131"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "implicit-modifier"
+  },
+  {
+    "en": "Random Affix",
+    "zh": "随机词缀",
+    "domains": [
+      "gamedesign-131"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "random-affix"
+  },
+  {
+    "en": "Reforging",
+    "zh": "重铸",
+    "domains": [
+      "gamedesign-131"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "reforging"
+  },
+  {
+    "en": "Transmogrification",
+    "zh": "幻化",
+    "domains": [
+      "gamedesign-131"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "transmogrification"
+  },
+  {
+    "en": "Bind on Equip",
+    "zh": "装备后绑定",
+    "domains": [
+      "gamedesign-131"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "aliases": [
+      "BoE"
+    ],
+    "id": "bind-on-equip"
+  },
+  {
+    "en": "Bind on Pickup",
+    "zh": "拾取后绑定",
+    "domains": [
+      "gamedesign-131"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "aliases": [
+      "BoP"
+    ],
+    "id": "bind-on-pickup"
+  },
+  {
+    "en": "Account Bound",
+    "zh": "账号绑定",
+    "domains": [
+      "gamedesign-131"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "account-bound"
+  },
+  {
+    "en": "Unique-Equipped",
+    "zh": "唯一装备限制",
+    "domains": [
+      "gamedesign-131"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "unique-equipped"
+  },
+  {
+    "en": "Attunement",
+    "zh": "同调",
+    "domains": [
+      "gamedesign-131"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "attunement"
+  },
+  {
+    "en": "Equipment Load",
+    "zh": "装备负重",
+    "domains": [
+      "gamedesign-131"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "equipment-load"
+  },
+  {
+    "en": "Loadout",
+    "zh": "配装方案",
+    "domains": [
+      "gamedesign-131"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "loadout"
+  },
+  {
+    "en": "Skill Tree",
+    "zh": "技能树",
+    "domains": [
+      "gamedesign-132",
+      "gamedesign-30"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic",
+      "game-tag"
+    ],
+    "id": "skill-tree"
+  },
+  {
+    "en": "Keystone Passive",
+    "zh": "核心被动天赋",
+    "domains": [
+      "gamedesign-132"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "keystone-passive"
+  },
+  {
+    "en": "Skill Rank",
+    "zh": "技能等级",
+    "domains": [
+      "gamedesign-132"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "skill-rank"
+  },
+  {
+    "en": "Prerequisite Skill",
+    "zh": "前置技能",
+    "domains": [
+      "gamedesign-132"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "prerequisite-skill"
+  },
+  {
+    "en": "Skill Branch",
+    "zh": "技能分支",
+    "domains": [
+      "gamedesign-132"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "skill-branch"
+  },
+  {
+    "en": "Skill Unlock",
+    "zh": "技能解锁",
+    "domains": [
+      "gamedesign-132"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "skill-unlock"
+  },
+  {
+    "en": "Respec",
+    "zh": "洗点",
+    "domains": [
+      "gamedesign-132"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "respec"
+  },
+  {
+    "en": "Skill Specialization",
+    "zh": "技能专精",
+    "domains": [
+      "gamedesign-132"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "skill-specialization"
+  },
+  {
+    "en": "Capstone Skill",
+    "zh": "终极天赋",
+    "domains": [
+      "gamedesign-132"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "capstone-skill"
+  },
+  {
+    "en": "Talent Tier",
+    "zh": "天赋层级",
+    "domains": [
+      "gamedesign-132"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "talent-tier"
+  },
+  {
+    "en": "Skill Evolution",
+    "zh": "技能进化",
+    "domains": [
+      "gamedesign-132"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "skill-evolution"
+  },
+  {
+    "en": "Skill Inheritance",
+    "zh": "技能继承",
+    "domains": [
+      "gamedesign-132"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "skill-inheritance"
+  },
+  {
+    "en": "Tech Tree",
+    "zh": "科技树",
+    "domains": [
+      "gamedesign-133"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "aliases": [
+      "Technology Tree"
+    ],
+    "id": "tech-tree"
+  },
+  {
+    "en": "Research Point",
+    "zh": "研究点",
+    "domains": [
+      "gamedesign-133"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "research-point"
+  },
+  {
+    "en": "Research Queue",
+    "zh": "研究队列",
+    "domains": [
+      "gamedesign-133"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "research-queue"
+  },
+  {
+    "en": "Research Cost",
+    "zh": "研究成本",
+    "domains": [
+      "gamedesign-133"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "research-cost"
+  },
+  {
+    "en": "Research Speed",
+    "zh": "研究速度",
+    "domains": [
+      "gamedesign-133"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "research-speed"
+  },
+  {
+    "en": "Technology Prerequisite",
+    "zh": "科技前置条件",
+    "domains": [
+      "gamedesign-133"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "technology-prerequisite"
+  },
+  {
+    "en": "Technology Diffusion",
+    "zh": "科技扩散",
+    "domains": [
+      "gamedesign-133"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "technology-diffusion"
+  },
+  {
+    "en": "Technology Trading",
+    "zh": "科技交易",
+    "domains": [
+      "gamedesign-133"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "technology-trading"
+  },
+  {
+    "en": "Technology Theft",
+    "zh": "科技窃取",
+    "domains": [
+      "gamedesign-133"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "technology-theft"
+  },
+  {
+    "en": "Era Advancement",
+    "zh": "时代推进",
+    "domains": [
+      "gamedesign-133"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "era-advancement"
+  },
+  {
+    "en": "Obsolescence",
+    "zh": "淘汰机制",
+    "domains": [
+      "gamedesign-133"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "obsolescence"
+  },
+  {
+    "en": "Research Agreement",
+    "zh": "科研协议",
+    "domains": [
+      "gamedesign-133"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "research-agreement"
+  },
+  {
+    "en": "Technology Boost",
+    "zh": "科技加速",
+    "domains": [
+      "gamedesign-133"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "technology-boost"
+  },
+  {
+    "en": "Build",
+    "zh": "构筑",
+    "domains": [
+      "gamedesign-134"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "build"
+  },
+  {
+    "en": "Tank",
+    "zh": "坦克",
+    "domains": [
+      "gamedesign-134"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tank"
+  },
+  {
+    "en": "Healer",
+    "zh": "治疗者",
+    "domains": [
+      "gamedesign-134"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "healer"
+  },
+  {
+    "en": "Damage Dealer",
+    "zh": "输出角色",
+    "domains": [
+      "gamedesign-134"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "damage-dealer"
+  },
+  {
+    "en": "Support",
+    "zh": "辅助角色",
+    "domains": [
+      "gamedesign-134"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "support"
+  },
+  {
+    "en": "Summoner",
+    "zh": "召唤师",
+    "domains": [
+      "gamedesign-134"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "summoner"
+  },
+  {
+    "en": "Hybrid Class",
+    "zh": "混合职业",
+    "domains": [
+      "gamedesign-134"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "hybrid-class"
+  }
+]

@@ -1,0 +1,1123 @@
+[
+  {
+    "en": "Gradient accumulation",
+    "zh": "梯度累积",
+    "domains": [
+      "ai-64"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gradient-accumulation"
+  },
+  {
+    "en": "Adam optimizer",
+    "zh": "Adam优化器",
+    "domains": [
+      "ai-61"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "adam-optimizer"
+  },
+  {
+    "en": "AdamW optimizer",
+    "zh": "AdamW优化器",
+    "domains": [
+      "ai-61"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "adamw-optimizer"
+  },
+  {
+    "en": "AdaGrad optimizer",
+    "zh": "AdaGrad优化器",
+    "domains": [
+      "ai-61"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "adagrad-optimizer"
+  },
+  {
+    "en": "AdaDelta optimizer",
+    "zh": "AdaDelta优化器",
+    "domains": [
+      "ai-61"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "adadelta-optimizer"
+  },
+  {
+    "en": "RMSProp optimizer",
+    "zh": "RMSProp优化器",
+    "domains": [
+      "ai-61"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "rmsprop-optimizer"
+  },
+  {
+    "en": "Nadam optimizer",
+    "zh": "Nadam优化器",
+    "domains": [
+      "ai-61"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "nadam-optimizer"
+  },
+  {
+    "en": "Lion optimizer",
+    "zh": "Lion优化器",
+    "domains": [
+      "ai-61"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "lion-optimizer"
+  },
+  {
+    "en": "LAMB optimizer",
+    "zh": "LAMB优化器",
+    "domains": [
+      "ai-61"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "lamb-optimizer"
+  },
+  {
+    "en": "LARS optimizer",
+    "zh": "LARS优化器",
+    "domains": [
+      "ai-61"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "lars-optimizer"
+  },
+  {
+    "en": "SGD with momentum",
+    "zh": "带动量随机梯度下降",
+    "domains": [
+      "ai-61"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "sgd-with-momentum"
+  },
+  {
+    "en": "Nesterov momentum",
+    "zh": "Nesterov动量",
+    "domains": [
+      "ai-61"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "nesterov-momentum"
+  },
+  {
+    "en": "Lookahead optimizer",
+    "zh": "Lookahead优化器",
+    "domains": [
+      "ai-61"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "lookahead-optimizer"
+  },
+  {
+    "en": "RAdam optimizer",
+    "zh": "RAdam优化器",
+    "domains": [
+      "ai-61"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "radam-optimizer"
+  },
+  {
+    "en": "Adafactor optimizer",
+    "zh": "Adafactor优化器",
+    "domains": [
+      "ai-61"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "adafactor-optimizer"
+  },
+  {
+    "en": "Shampoo optimizer",
+    "zh": "Shampoo优化器",
+    "domains": [
+      "ai-61"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "shampoo-optimizer"
+  },
+  {
+    "en": "L1 regularization",
+    "zh": "L1正则化",
+    "domains": [
+      "ai-62"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "l1-regularization"
+  },
+  {
+    "en": "L2 regularization",
+    "zh": "L2正则化",
+    "domains": [
+      "ai-62"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "l2-regularization"
+  },
+  {
+    "en": "Elastic net regularization",
+    "zh": "弹性网络正则化",
+    "domains": [
+      "ai-62"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "elastic-net-regularization"
+  },
+  {
+    "en": "Dropout",
+    "zh": "丢弃正则化",
+    "domains": [
+      "ai-62"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "dropout"
+  },
+  {
+    "en": "DropConnect",
+    "zh": "连接丢弃",
+    "domains": [
+      "ai-62"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "dropconnect"
+  },
+  {
+    "en": "Label smoothing",
+    "zh": "标签平滑",
+    "domains": [
+      "ai-62"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "label-smoothing"
+  },
+  {
+    "en": "Data augmentation regularization",
+    "zh": "数据增强正则化",
+    "domains": [
+      "ai-62"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "data-augmentation-regularization"
+  },
+  {
+    "en": "Early stopping regularization",
+    "zh": "提前停止正则化",
+    "domains": [
+      "ai-62"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "early-stopping-regularization"
+  },
+  {
+    "en": "Spectral normalization",
+    "zh": "谱归一化",
+    "domains": [
+      "ai-62"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "spectral-normalization"
+  },
+  {
+    "en": "Batch normalization",
+    "zh": "批归一化",
+    "domains": [
+      "ai-62"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "batch-normalization"
+  },
+  {
+    "en": "Group normalization",
+    "zh": "组归一化",
+    "domains": [
+      "ai-62"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "group-normalization"
+  },
+  {
+    "en": "Concept hierarchy",
+    "zh": "概念层次",
+    "domains": [
+      "ai-5"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "concept-hierarchy"
+  },
+  {
+    "en": "Script representation",
+    "zh": "脚本表示",
+    "domains": [
+      "ai-5"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "script-representation"
+  },
+  {
+    "en": "Concept language",
+    "zh": "概念语言",
+    "domains": [
+      "ai-5"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "concept-language"
+  },
+  {
+    "en": "Role hierarchy",
+    "zh": "角色层次",
+    "domains": [
+      "ai-5"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "role-hierarchy"
+  },
+  {
+    "en": "Class assertion",
+    "zh": "类断言",
+    "domains": [
+      "ai-5"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "class-assertion"
+  },
+  {
+    "en": "Property assertion",
+    "zh": "属性断言",
+    "domains": [
+      "ai-5"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "property-assertion"
+  },
+  {
+    "en": "Instance assertion",
+    "zh": "实例断言",
+    "domains": [
+      "ai-5"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "instance-assertion"
+  },
+  {
+    "en": "Ontology population",
+    "zh": "本体填充",
+    "domains": [
+      "ai-5"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "ontology-population"
+  },
+  {
+    "en": "Knowledge fusion",
+    "zh": "知识融合",
+    "domains": [
+      "ai-5"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "knowledge-fusion"
+  },
+  {
+    "en": "Knowledge completion",
+    "zh": "知识补全",
+    "domains": [
+      "ai-5"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "knowledge-completion"
+  },
+  {
+    "en": "Entity extraction",
+    "zh": "实体抽取",
+    "domains": [
+      "ai-5"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "entity-extraction"
+  },
+  {
+    "en": "Triple store",
+    "zh": "三元组存储",
+    "domains": [
+      "ai-5"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "triple-store"
+  },
+  {
+    "en": "SPARQL query",
+    "zh": "SPARQL查询",
+    "domains": [
+      "ai-5"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "sparql-query"
+  },
+  {
+    "en": "Common sense knowledge",
+    "zh": "常识知识",
+    "domains": [
+      "ai-5"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "common-sense-knowledge"
+  },
+  {
+    "en": "Knowledge engineer",
+    "zh": "知识工程师",
+    "domains": [
+      "ai-6"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "knowledge-engineer"
+  },
+  {
+    "en": "Automated reasoning",
+    "zh": "自动推理",
+    "domains": [
+      "ai-8"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "automated-reasoning"
+  },
+  {
+    "en": "Default reasoning",
+    "zh": "默认推理",
+    "domains": [
+      "ai-8"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "default-reasoning"
+  },
+  {
+    "en": "Constraint reasoning",
+    "zh": "约束推理",
+    "domains": [
+      "ai-8"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "constraint-reasoning"
+  },
+  {
+    "en": "Herbrand universe",
+    "zh": "Herbrand论域",
+    "domains": [
+      "ai-8"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "herbrand-universe"
+  },
+  {
+    "en": "Herbrand base",
+    "zh": "Herbrand基",
+    "domains": [
+      "ai-8"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "herbrand-base"
+  },
+  {
+    "en": "Definite clause",
+    "zh": "确定子句",
+    "domains": [
+      "ai-8"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "definite-clause"
+  },
+  {
+    "en": "Satisfiability",
+    "zh": "可满足性",
+    "domains": [
+      "ai-8",
+      "mathematical-logic"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "satisfiability"
+  },
+  {
+    "en": "Entailment",
+    "zh": "蕴含",
+    "domains": [
+      "ai-8"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "entailment"
+  },
+  {
+    "en": "Theorem proving",
+    "zh": "定理证明",
+    "domains": [
+      "ai-8"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "theorem-proving"
+  },
+  {
+    "en": "Automated theorem proving",
+    "zh": "自动定理证明",
+    "domains": [
+      "ai-8"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "automated-theorem-proving"
+  },
+  {
+    "en": "SMT solving",
+    "zh": "SMT求解",
+    "domains": [
+      "ai-8"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "smt-solving"
+  },
+  {
+    "en": "Answer set programming",
+    "zh": "答集编程",
+    "domains": [
+      "ai-8"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "answer-set-programming"
+  },
+  {
+    "en": "Inductive logic programming",
+    "zh": "归纳逻辑编程",
+    "domains": [
+      "ai-8"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "inductive-logic-programming"
+  },
+  {
+    "en": "Constraint logic programming",
+    "zh": "约束逻辑编程",
+    "domains": [
+      "ai-8"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "constraint-logic-programming"
+  },
+  {
+    "en": "Description logic reasoner",
+    "zh": "描述逻辑推理器",
+    "domains": [
+      "ai-8"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "description-logic-reasoner"
+  },
+  {
+    "en": "Fuzzy relation",
+    "zh": "模糊关系",
+    "domains": [
+      "ai-16"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "fuzzy-relation"
+  },
+  {
+    "en": "Mamdani inference",
+    "zh": "Mamdani推理",
+    "domains": [
+      "ai-16"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "mamdani-inference"
+  },
+  {
+    "en": "Sugeno inference",
+    "zh": "Sugeno推理",
+    "domains": [
+      "ai-16"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "sugeno-inference"
+  },
+  {
+    "en": "Type two fuzzy logic",
+    "zh": "二型模糊逻辑",
+    "domains": [
+      "ai-16"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "type-two-fuzzy-logic"
+  },
+  {
+    "en": "Blind search",
+    "zh": "盲目搜索",
+    "domains": [
+      "ai-7"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "blind-search"
+  },
+  {
+    "en": "Heuristic search",
+    "zh": "启发式搜索",
+    "domains": [
+      "ai-7"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "heuristic-search"
+  },
+  {
+    "en": "Minimax algorithm",
+    "zh": "极小极大算法",
+    "domains": [
+      "ai-7"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "minimax-algorithm"
+  },
+  {
+    "en": "Hybrid agent",
+    "zh": "混合型代理",
+    "domains": [
+      "ai-ai-agent"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "hybrid-agent"
+  },
+  {
+    "en": "Reflective agent",
+    "zh": "反思型代理",
+    "domains": [
+      "ai-ai-agent"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "reflective-agent"
+  },
+  {
+    "en": "Multi agent collaboration",
+    "zh": "多代理协作",
+    "domains": [
+      "ai-ai-agent"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "multi-agent-collaboration"
+  },
+  {
+    "en": "Agent workflow",
+    "zh": "代理工作流",
+    "domains": [
+      "ai-ai-agent"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "agent-workflow"
+  },
+  {
+    "en": "Retrieval augmented agent",
+    "zh": "检索增强代理",
+    "domains": [
+      "ai-ai-agent"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "retrieval-augmented-agent"
+  },
+  {
+    "en": "Action planning",
+    "zh": "行动规划",
+    "domains": [
+      "ai-ai-agent"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "action-planning"
+  },
+  {
+    "en": "Observation space",
+    "zh": "观测空间",
+    "domains": [
+      "ai-ai-agent"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "observation-space"
+  },
+  {
+    "en": "Perception module",
+    "zh": "感知模块",
+    "domains": [
+      "ai-27"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "perception-module"
+  },
+  {
+    "en": "Visual perception",
+    "zh": "视觉感知",
+    "domains": [
+      "ai-27"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "visual-perception"
+  },
+  {
+    "en": "Auditory perception",
+    "zh": "听觉感知",
+    "domains": [
+      "ai-27"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "auditory-perception"
+  },
+  {
+    "en": "Memory retrieval",
+    "zh": "记忆检索",
+    "domains": [
+      "ai-27"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "memory-retrieval"
+  },
+  {
+    "en": "Information retrieval",
+    "zh": "信息检索",
+    "domains": [
+      "ai-17"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "information-retrieval"
+  },
+  {
+    "en": "Text generation",
+    "zh": "文本生成",
+    "domains": [
+      "ai-17"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "text-generation"
+  },
+  {
+    "en": "Dialogue system",
+    "zh": "对话系统",
+    "domains": [
+      "ai-17"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "dialogue-system"
+  },
+  {
+    "en": "Pragmatic inference",
+    "zh": "语用推理",
+    "domains": [
+      "ai-17"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pragmatic-inference"
+  },
+  {
+    "en": "Game playing",
+    "zh": "游戏博弈",
+    "domains": [
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "game-playing"
+  }
+]

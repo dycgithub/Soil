@@ -1,0 +1,962 @@
+[
+  {
+    "en": "Extra Turn",
+    "zh": "额外回合",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "extra-turn"
+  },
+  {
+    "en": "Lose a Turn",
+    "zh": "暂停一回合",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "lose-a-turn"
+  },
+  {
+    "en": "Simultaneous Turns",
+    "zh": "同步回合",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "simultaneous-turns"
+  },
+  {
+    "en": "Alternating Activation",
+    "zh": "交替激活",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "alternating-activation"
+  },
+  {
+    "en": "Time Track",
+    "zh": "时间轨",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "time-track"
+  },
+  {
+    "en": "Sand Timer",
+    "zh": "沙漏计时",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "sand-timer"
+  },
+  {
+    "en": "Real-Time Play",
+    "zh": "实时玩法",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "real-time-play"
+  },
+  {
+    "en": "Phase Order",
+    "zh": "阶段顺序",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "phase-order"
+  },
+  {
+    "en": "Endgame Trigger",
+    "zh": "终局触发条件",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "endgame-trigger"
+  },
+  {
+    "en": "Endgame Scoring",
+    "zh": "终局计分",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "endgame-scoring"
+  },
+  {
+    "en": "In-Game Scoring",
+    "zh": "局中计分",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "in-game-scoring"
+  },
+  {
+    "en": "Victory Points",
+    "zh": "胜利点",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "victory-points"
+  },
+  {
+    "en": "Hidden Victory Points",
+    "zh": "隐藏胜利点",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "hidden-victory-points"
+  },
+  {
+    "en": "Negative Scoring",
+    "zh": "负分计分",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "negative-scoring"
+  },
+  {
+    "en": "Majority Scoring",
+    "zh": "多数计分",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "majority-scoring"
+  },
+  {
+    "en": "Area Majority",
+    "zh": "区域多数",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "area-majority"
+  },
+  {
+    "en": "Area Enclosure",
+    "zh": "区域围合",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "area-enclosure"
+  },
+  {
+    "en": "Area Impulse",
+    "zh": "区域脉冲激活",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "area-impulse"
+  },
+  {
+    "en": "Territory Building",
+    "zh": "版图扩张",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "territory-building"
+  },
+  {
+    "en": "Network Building",
+    "zh": "网络铺设",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "network-building"
+  },
+  {
+    "en": "Modular Board",
+    "zh": "模块化版图",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "modular-board"
+  },
+  {
+    "en": "Variable Setup",
+    "zh": "可变开局",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "variable-setup"
+  },
+  {
+    "en": "Map Expansion",
+    "zh": "地图扩展",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "map-expansion"
+  },
+  {
+    "en": "Map Reduction",
+    "zh": "地图缩减",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "map-reduction"
+  },
+  {
+    "en": "Tile Drafting",
+    "zh": "板块轮抽",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "tile-drafting"
+  },
+  {
+    "en": "Tile Flipping",
+    "zh": "板块翻面",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "tile-flipping"
+  },
+  {
+    "en": "Tile Sliding",
+    "zh": "板块滑移",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "tile-sliding"
+  },
+  {
+    "en": "Tile Laying",
+    "zh": "铺设板块",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "tile-laying"
+  },
+  {
+    "en": "Pattern Movement",
+    "zh": "按图样移动",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "pattern-movement"
+  },
+  {
+    "en": "Programmed Movement",
+    "zh": "预设移动",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "programmed-movement"
+  },
+  {
+    "en": "Movement Points",
+    "zh": "移动点",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "movement-points"
+  },
+  {
+    "en": "Line Drawing",
+    "zh": "画线机制",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "line-drawing"
+  },
+  {
+    "en": "Crayon Rail System",
+    "zh": "蜡笔铁路机制",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "crayon-rail-system"
+  },
+  {
+    "en": "Grid Coverage",
+    "zh": "网格覆盖",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "grid-coverage"
+  },
+  {
+    "en": "Piece Movement",
+    "zh": "棋子移动",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "piece-movement"
+  },
+  {
+    "en": "Multiple Boards",
+    "zh": "多版图",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "multiple-boards"
+  },
+  {
+    "en": "Variable Board",
+    "zh": "可变版图",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "variable-board"
+  },
+  {
+    "en": "Secret Unit Deployment",
+    "zh": "秘密部署单位",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "secret-unit-deployment"
+  },
+  {
+    "en": "Simultaneous Reveal",
+    "zh": "同时揭示",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "simultaneous-reveal"
+  },
+  {
+    "en": "Pool Building",
+    "zh": "池库构筑",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "pool-building"
+  },
+  {
+    "en": "Engine Building",
+    "zh": "引擎构筑",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "engine-building"
+  },
+  {
+    "en": "Tableau Building",
+    "zh": "桌面牌阵构筑",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "tableau-building"
+  },
+  {
+    "en": "Deck Construction",
+    "zh": "赛前组牌",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "deck-construction"
+  },
+  {
+    "en": "Card Play",
+    "zh": "打牌",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "card-play"
+  },
+  {
+    "en": "Multi-Use Cards",
+    "zh": "多用途卡牌",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "multi-use-cards"
+  },
+  {
+    "en": "Card Crafting",
+    "zh": "卡牌拼装",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "card-crafting"
+  },
+  {
+    "en": "Card Driven",
+    "zh": "卡牌驱动",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "card-driven"
+  },
+  {
+    "en": "Hand Limit",
+    "zh": "手牌上限",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "hand-limit"
+  },
+  {
+    "en": "Hand Building",
+    "zh": "手牌构筑",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "hand-building"
+  },
+  {
+    "en": "Closed Drafting",
+    "zh": "暗抽轮选",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "closed-drafting"
+  },
+  {
+    "en": "Snake Draft",
+    "zh": "蛇形轮抽",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "snake-draft"
+  },
+  {
+    "en": "Rochester Draft",
+    "zh": "罗切斯特轮抽",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "rochester-draft"
+  },
+  {
+    "en": "Cube Draft",
+    "zh": "自组牌池轮抽",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "cube-draft"
+  },
+  {
+    "en": "Sealed Deck",
+    "zh": "现开组牌",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "sealed-deck"
+  },
+  {
+    "en": "Deck Cycling",
+    "zh": "牌库循环",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "deck-cycling"
+  },
+  {
+    "en": "Card Counting",
+    "zh": "记牌",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "card-counting"
+  },
+  {
+    "en": "Card Draw",
+    "zh": "抽牌",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "card-draw"
+  },
+  {
+    "en": "Card Discard",
+    "zh": "弃牌",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "card-discard"
+  },
+  {
+    "en": "Deck Stacking",
+    "zh": "操控牌序",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "deck-stacking"
+  },
+  {
+    "en": "Hand Exchange",
+    "zh": "手牌交换",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "hand-exchange"
+  },
+  {
+    "en": "Hand Reveal",
+    "zh": "展示手牌",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "hand-reveal"
+  },
+  {
+    "en": "Draw and Discard",
+    "zh": "摸打机制",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "draw-and-discard"
+  },
+  {
+    "en": "Drawing from the Bottom",
+    "zh": "从牌堆底抽牌",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "drawing-from-the-bottom"
+  },
+  {
+    "en": "Deck Exhaustion",
+    "zh": "牌库耗尽",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "deck-exhaustion"
+  },
+  {
+    "en": "Card Combo",
+    "zh": "卡牌连携",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "card-combo"
+  },
+  {
+    "en": "Card Rotation",
+    "zh": "卡牌转向",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "card-rotation"
+  },
+  {
+    "en": "Trick Avoidance",
+    "zh": "避墩",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "trick-avoidance"
+  },
+  {
+    "en": "Shedding",
+    "zh": "出清手牌",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "shedding"
+  },
+  {
+    "en": "Melding",
+    "zh": "亮出牌组",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "melding"
+  },
+  {
+    "en": "Matching",
+    "zh": "配对机制",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "matching"
+  },
+  {
+    "en": "Memory Matching",
+    "zh": "记忆配对",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "memory-matching"
+  },
+  {
+    "en": "Speed Matching",
+    "zh": "快速配对",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "speed-matching"
+  },
+  {
+    "en": "Pattern Recognition Game",
+    "zh": "图形辨识游戏",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "pattern-recognition-game"
+  },
+  {
+    "en": "Dice Drafting",
+    "zh": "骰子轮抽",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "dice-drafting"
+  },
+  {
+    "en": "Dice Building",
+    "zh": "骰池构筑",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "dice-building"
+  },
+  {
+    "en": "Dice Tower",
+    "zh": "骰塔",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "dice-tower"
+  },
+  {
+    "en": "Custom Dice",
+    "zh": "定制骰子",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "custom-dice"
+  },
+  {
+    "en": "Dice Manipulation",
+    "zh": "骰面操控",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "dice-manipulation"
+  },
+  {
+    "en": "Roll and Write",
+    "zh": "掷骰填表",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "roll-and-write"
+  },
+  {
+    "en": "Flip and Write",
+    "zh": "翻牌填表",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "flip-and-write"
+  }
+]

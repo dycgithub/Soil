@@ -1,0 +1,15 @@
+[
+{"id": "marker-based-capture", "en": "Marker-Based Capture", "zh": "基于标记点捕捉", "domains": ["22全身追踪"], "types": ["concept"], "technologies": ["xr"]},
+{"id": "facial-capture", "en": "Facial Capture", "zh": "面部捕捉", "domains": ["22全身追踪"], "types": ["concept"], "technologies": ["xr"]},
+{"id": "finger-motion-capture", "en": "Finger Motion Capture", "zh": "手指动作捕捉", "domains": ["22全身追踪"], "types": ["concept"], "technologies": ["xr"]},
+{"id": "mocap-retargeting", "en": "Mocap Retargeting", "zh": "动捕重定向", "domains": ["22全身追踪"], "types": ["concept"], "technologies": ["xr"]},
+{"id": "capture-volume", "en": "Capture Volume", "zh": "捕捉空间", "domains": ["22全身追踪"], "types": ["concept"], "technologies": ["xr"]},
+{"id": "calibration-pose", "en": "Calibration Pose", "zh": "校准姿态", "domains": ["22全身追踪"], "types": ["concept"], "technologies": ["xr"]},
+{"id": "t-pose-calibration", "en": "T-Pose Calibration", "zh": "T形校准", "domains": ["22全身追踪"], "types": ["concept"], "technologies": ["xr"]},
+{"id": "a-pose-calibration", "en": "A-Pose Calibration", "zh": "A形校准", "domains": ["22全身追踪"], "types": ["concept"], "technologies": ["xr"]},
+{"id": "rest-pose-calibration", "en": "Rest Pose Calibration", "zh": "静止姿态校准", "domains": ["22全身追踪"], "types": ["concept"], "technologies": ["xr"]},
+{"id": "marker-swap", "en": "Marker Swap", "zh": "标记交换", "domains": ["22全身追踪"], "types": ["concept"], "technologies": ["xr"]},
+{"id": "marker-drift", "en": "Marker Drift", "zh": "标记漂移", "domains": ["22全身追踪"], "types": ["concept"], "technologies": ["xr"]},
+{"id": "skeleton-solve", "en": "Skeleton Solve", "zh": "骨架求解", "domains": ["22全身追踪"], "types": ["concept"], "technologies": ["xr"]},
+{"id": "pose-cleanup", "en": "Pose Cleanup", "zh": "姿态清理", "domains": ["22全身追踪"], "types": ["concept"], "technologies": ["xr"]}
+]

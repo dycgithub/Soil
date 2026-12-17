@@ -1,0 +1,962 @@
+[
+  {
+    "en": "Queueing Simulation",
+    "zh": "排队模拟",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "queueing-simulation"
+  },
+  {
+    "en": "Lost Sales",
+    "zh": "销售损失",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "lost-sales"
+  },
+  {
+    "en": "Inventory Sharing",
+    "zh": "库存共享",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "inventory-sharing"
+  },
+  {
+    "en": "Lateral Transshipment",
+    "zh": "横向转运",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "lateral-transshipment"
+  },
+  {
+    "en": "Risk Pooling",
+    "zh": "风险池化",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "risk-pooling"
+  },
+  {
+    "en": "Postponement",
+    "zh": "延迟策略",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "postponement"
+  },
+  {
+    "en": "Transportation Network",
+    "zh": "运输网络",
+    "domains": [
+      "econ-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "transportation-network"
+  },
+  {
+    "en": "Hub Location",
+    "zh": "枢纽选址",
+    "domains": [
+      "econ-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "hub-location"
+  },
+  {
+    "en": "Freight Network",
+    "zh": "货运网络",
+    "domains": [
+      "econ-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "freight-network"
+  },
+  {
+    "en": "Air Cargo Network",
+    "zh": "航空货运网络",
+    "domains": [
+      "econ-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "air-cargo-network"
+  },
+  {
+    "en": "Maritime Network",
+    "zh": "海运网络",
+    "domains": [
+      "econ-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "maritime-network"
+  },
+  {
+    "en": "Intermodal Network",
+    "zh": "多式联运网络",
+    "domains": [
+      "econ-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "intermodal-network"
+  },
+  {
+    "en": "Transshipment Node",
+    "zh": "转运节点",
+    "domains": [
+      "econ-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "transshipment-node"
+  },
+  {
+    "en": "Load Consolidation",
+    "zh": "装载集拼",
+    "domains": [
+      "econ-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "load-consolidation"
+  },
+  {
+    "en": "Stochastic Routing",
+    "zh": "随机路径",
+    "domains": [
+      "econ-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "stochastic-routing"
+  },
+  {
+    "en": "Green Routing",
+    "zh": "绿色路径",
+    "domains": [
+      "econ-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "green-routing"
+  },
+  {
+    "en": "K Shortest Paths",
+    "zh": "K条最短路",
+    "domains": [
+      "econ-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "k-shortest-paths"
+  },
+  {
+    "en": "Traffic Assignment",
+    "zh": "交通分配",
+    "domains": [
+      "econ-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "traffic-assignment"
+  },
+  {
+    "en": "User Equilibrium",
+    "zh": "用户均衡",
+    "domains": [
+      "econ-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "user-equilibrium"
+  },
+  {
+    "en": "System Optimum",
+    "zh": "系统最优",
+    "domains": [
+      "econ-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "system-optimum"
+  },
+  {
+    "en": "Wardrop Equilibrium",
+    "zh": "沃德罗普均衡",
+    "domains": [
+      "econ-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "wardrop-equilibrium"
+  },
+  {
+    "en": "Toll Design",
+    "zh": "通行费设计",
+    "domains": [
+      "econ-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "toll-design"
+  },
+  {
+    "en": "Freight Demand",
+    "zh": "货运需求",
+    "domains": [
+      "econ-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "freight-demand"
+  },
+  {
+    "en": "Freight Supply",
+    "zh": "货运供给",
+    "domains": [
+      "econ-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "freight-supply"
+  },
+  {
+    "en": "Spot Freight",
+    "zh": "现货运价",
+    "domains": [
+      "econ-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "spot-freight"
+  },
+  {
+    "en": "Contract Freight",
+    "zh": "合同运价",
+    "domains": [
+      "econ-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "contract-freight"
+  },
+  {
+    "en": "Empty Backhaul",
+    "zh": "空驶回程",
+    "domains": [
+      "econ-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "empty-backhaul"
+  },
+  {
+    "en": "Deadhead",
+    "zh": "空驶",
+    "domains": [
+      "econ-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "deadhead"
+  },
+  {
+    "en": "Fleet Sizing",
+    "zh": "车队规模",
+    "domains": [
+      "econ-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "fleet-sizing"
+  },
+  {
+    "en": "Fleet Assignment",
+    "zh": "车队分配",
+    "domains": [
+      "econ-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "fleet-assignment"
+  },
+  {
+    "en": "Network Resilience",
+    "zh": "网络韧性",
+    "domains": [
+      "econ-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "network-resilience"
+  },
+  {
+    "en": "Logistics Cost",
+    "zh": "物流成本",
+    "domains": [
+      "econ-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "logistics-cost"
+  },
+  {
+    "en": "CES Production Function",
+    "zh": "常替代弹性生产函数",
+    "domains": [
+      "econ-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ces-production-function"
+  },
+  {
+    "en": "Translog Production Function",
+    "zh": "超越对数生产函数",
+    "domains": [
+      "econ-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "translog-production-function"
+  },
+  {
+    "en": "Constant Returns To Scale",
+    "zh": "规模报酬不变",
+    "domains": [
+      "econ-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "constant-returns-to-scale"
+  },
+  {
+    "en": "Increasing Returns To Scale",
+    "zh": "规模报酬递增",
+    "domains": [
+      "econ-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "increasing-returns-to-scale"
+  },
+  {
+    "en": "Decreasing Returns To Scale",
+    "zh": "规模报酬递减",
+    "domains": [
+      "econ-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "decreasing-returns-to-scale"
+  },
+  {
+    "en": "Marginal Product Of Capital",
+    "zh": "资本边际产量",
+    "domains": [
+      "econ-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "marginal-product-of-capital"
+  },
+  {
+    "en": "Neutral Technical Change",
+    "zh": "中性技术变迁",
+    "domains": [
+      "econ-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "neutral-technical-change"
+  },
+  {
+    "en": "Labor Augmenting",
+    "zh": "技术劳动增进",
+    "domains": [
+      "econ-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "labor-augmenting"
+  },
+  {
+    "en": "Capital Augmenting",
+    "zh": "资本增进",
+    "domains": [
+      "econ-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "capital-augmenting"
+  },
+  {
+    "en": "Factor Neutrality",
+    "zh": "要素中性",
+    "domains": [
+      "econ-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "factor-neutrality"
+  },
+  {
+    "en": "Productivity Measurement",
+    "zh": "生产率测量",
+    "domains": [
+      "econ-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "productivity-measurement"
+  },
+  {
+    "en": "Expansion Path",
+    "zh": "扩张路径",
+    "domains": [
+      "econ-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "expansion-path"
+  },
+  {
+    "en": "Cost Minimization",
+    "zh": "成本最小化",
+    "domains": [
+      "econ-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cost-minimization"
+  },
+  {
+    "en": "Profit Maximization",
+    "zh": "利润最大化",
+    "domains": [
+      "econ-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "profit-maximization"
+  },
+  {
+    "en": "Short Run Cost",
+    "zh": "短期成本",
+    "domains": [
+      "econ-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "short-run-cost"
+  },
+  {
+    "en": "Long Run Cost",
+    "zh": "长期成本",
+    "domains": [
+      "econ-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "long-run-cost"
+  },
+  {
+    "en": "Fixed Factor",
+    "zh": "固定要素",
+    "domains": [
+      "econ-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "fixed-factor"
+  },
+  {
+    "en": "Variable Factor",
+    "zh": "可变要素",
+    "domains": [
+      "econ-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "variable-factor"
+  },
+  {
+    "en": "Fixed Proportion",
+    "zh": "固定比例",
+    "domains": [
+      "econ-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "fixed-proportion"
+  },
+  {
+    "en": "Factor Substitution",
+    "zh": "要素替代",
+    "domains": [
+      "econ-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "factor-substitution"
+  },
+  {
+    "en": "Elasticity Of Substitution",
+    "zh": "替代弹性",
+    "domains": [
+      "econ-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "elasticity-of-substitution"
+  },
+  {
+    "en": "Capital Intensity",
+    "zh": "资本密集度",
+    "domains": [
+      "econ-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "capital-intensity"
+  },
+  {
+    "en": "Labor Intensity",
+    "zh": "劳动密集度",
+    "domains": [
+      "econ-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "labor-intensity"
+  },
+  {
+    "en": "Production Frontier",
+    "zh": "生产前沿",
+    "domains": [
+      "econ-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "production-frontier"
+  },
+  {
+    "en": "Production Planning",
+    "zh": "生产计划",
+    "domains": [
+      "econ-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "production-planning"
+  },
+  {
+    "en": "Capacity Requirements Planning",
+    "zh": "能力需求计划",
+    "domains": [
+      "econ-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "capacity-requirements-planning"
+  },
+  {
+    "en": "Flow Shop Scheduling",
+    "zh": "流水车间调度",
+    "domains": [
+      "econ-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "flow-shop-scheduling"
+  },
+  {
+    "en": "Makespan",
+    "zh": "完工期",
+    "domains": [
+      "econ-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "makespan"
+  },
+  {
+    "en": "Dispatching Rule",
+    "zh": "调度规则",
+    "domains": [
+      "econ-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "dispatching-rule"
+  },
+  {
+    "en": "Flow Shop",
+    "zh": "流水车间",
+    "domains": [
+      "econ-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "flow-shop"
+  },
+  {
+    "en": "Open Shop",
+    "zh": "开放车间",
+    "domains": [
+      "econ-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "open-shop"
+  },
+  {
+    "en": "Flexible Job Shop",
+    "zh": "柔性作业车间",
+    "domains": [
+      "econ-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "flexible-job-shop"
+  },
+  {
+    "en": "Changeover Time",
+    "zh": "换型时间",
+    "domains": [
+      "econ-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "changeover-time"
+  },
+  {
+    "en": "Machine Utilization",
+    "zh": "机器利用率",
+    "domains": [
+      "econ-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "machine-utilization"
+  },
+  {
+    "en": "OEE",
+    "zh": "综合设备效率",
+    "domains": [
+      "econ-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "oee"
+  },
+  {
+    "en": "Availability",
+    "zh": "可用率",
+    "domains": [
+      "econ-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "availability"
+  },
+  {
+    "en": "Performance Rate",
+    "zh": "性能率",
+    "domains": [
+      "econ-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "performance-rate"
+  },
+  {
+    "en": "Quality Rate",
+    "zh": "良品率",
+    "domains": [
+      "econ-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "quality-rate"
+  },
+  {
+    "en": "Preventive Maintenance",
+    "zh": "预防性维护",
+    "domains": [
+      "econ-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "preventive-maintenance"
+  },
+  {
+    "en": "Predictive Maintenance",
+    "zh": "预测性维护",
+    "domains": [
+      "econ-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "predictive-maintenance"
+  },
+  {
+    "en": "Failure Mode",
+    "zh": "失效模式",
+    "domains": [
+      "econ-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "failure-mode"
+  },
+  {
+    "en": "Reliability Engineering",
+    "zh": "可靠性工程",
+    "domains": [
+      "econ-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "reliability-engineering"
+  },
+  {
+    "en": "Six Sigma",
+    "zh": "六西格玛",
+    "domains": [
+      "econ-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "six-sigma"
+  },
+  {
+    "en": "Acceptance Sampling",
+    "zh": "验收抽样",
+    "domains": [
+      "econ-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "acceptance-sampling"
+  },
+  {
+    "en": "Process Yield",
+    "zh": "工艺良率",
+    "domains": [
+      "econ-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "process-yield"
+  },
+  {
+    "en": "Rework Rate",
+    "zh": "返工率",
+    "domains": [
+      "econ-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "rework-rate"
+  },
+  {
+    "en": "Quality Cost",
+    "zh": "质量成本",
+    "domains": [
+      "econ-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "quality-cost"
+  },
+  {
+    "en": "Lean Manufacturing",
+    "zh": "精益制造",
+    "domains": [
+      "econ-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "lean-manufacturing"
+  }
+]

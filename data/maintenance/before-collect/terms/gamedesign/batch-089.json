@@ -1,0 +1,1128 @@
+[
+  {
+    "en": "Scale-independent Pixel",
+    "zh": "缩放无关像素",
+    "domains": [
+      "gamedesign-ui-5"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "sp"
+    ],
+    "id": "scale-independent-pixel"
+  },
+  {
+    "en": "Viewport Width",
+    "zh": "视口宽度",
+    "domains": [
+      "gamedesign-ui-5"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "viewport-width"
+  },
+  {
+    "en": "Viewport Height",
+    "zh": "视口高度",
+    "domains": [
+      "gamedesign-ui-5"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "viewport-height"
+  },
+  {
+    "en": "Layout Shift",
+    "zh": "布局偏移",
+    "domains": [
+      "gamedesign-ui-5"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "layout-shift"
+  },
+  {
+    "en": "Visual Overflow",
+    "zh": "视觉溢出",
+    "domains": [
+      "gamedesign-ui-5"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "visual-overflow"
+  },
+  {
+    "en": "Clipping Region",
+    "zh": "裁剪区域",
+    "domains": [
+      "gamedesign-ui-5"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "clipping-region"
+  },
+  {
+    "en": "Stacking Context",
+    "zh": "层叠上下文",
+    "domains": [
+      "gamedesign-ui-5"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "stacking-context"
+  },
+  {
+    "en": "Z-order",
+    "zh": "Z 轴顺序",
+    "domains": [
+      "gamedesign-ui-5"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "z-order"
+  },
+  {
+    "en": "Hit Area",
+    "zh": "命中区域",
+    "domains": [
+      "gamedesign-ui-5"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "hit-area"
+  },
+  {
+    "en": "Touch Target",
+    "zh": "触摸目标",
+    "domains": [
+      "gamedesign-ui-5"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "touch-target"
+  },
+  {
+    "en": "Flexbox",
+    "zh": "弹性盒布局",
+    "domains": [
+      "gamedesign-ui-5"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "flexbox"
+  },
+  {
+    "en": "Auto Layout",
+    "zh": "自动布局",
+    "domains": [
+      "gamedesign-ui-5"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "auto-layout"
+  },
+  {
+    "en": "Absolute Positioning",
+    "zh": "绝对定位",
+    "domains": [
+      "gamedesign-ui-5"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "absolute-positioning"
+  },
+  {
+    "en": "Relative Positioning",
+    "zh": "相对定位",
+    "domains": [
+      "gamedesign-ui-5"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "relative-positioning"
+  },
+  {
+    "en": "Fixed Positioning",
+    "zh": "固定定位",
+    "domains": [
+      "gamedesign-ui-5"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "fixed-positioning"
+  },
+  {
+    "en": "Sticky Positioning",
+    "zh": "粘性定位",
+    "domains": [
+      "gamedesign-ui-5"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "sticky-positioning"
+  },
+  {
+    "en": "Edge-to-edge Layout",
+    "zh": "全面屏布局",
+    "domains": [
+      "gamedesign-ui-5"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "edge-to-edge-layout"
+  },
+  {
+    "en": "Single-column Layout",
+    "zh": "单栏布局",
+    "domains": [
+      "gamedesign-ui-5"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "single-column-layout"
+  },
+  {
+    "en": "Multi-column Layout",
+    "zh": "多栏布局",
+    "domains": [
+      "gamedesign-ui-5"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "multi-column-layout"
+  },
+  {
+    "en": "Split View",
+    "zh": "分栏视图",
+    "domains": [
+      "gamedesign-ui-5"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "split-view"
+  },
+  {
+    "en": "Responsive Grid",
+    "zh": "响应式网格",
+    "domains": [
+      "gamedesign-ui-5"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "responsive-grid"
+  },
+  {
+    "en": "Container Query",
+    "zh": "容器查询",
+    "domains": [
+      "gamedesign-ui-5"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "container-query"
+  },
+  {
+    "en": "Media Query",
+    "zh": "媒体查询",
+    "domains": [
+      "gamedesign-ui-5"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "media-query"
+  },
+  {
+    "en": "Layout Mirroring",
+    "zh": "布局镜像",
+    "domains": [
+      "gamedesign-ui-5"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "layout-mirroring"
+  },
+  {
+    "en": "Right-to-left Layout",
+    "zh": "从右到左布局",
+    "domains": [
+      "gamedesign-ui-5"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "right-to-left-layout"
+  },
+  {
+    "en": "Auto Sizing",
+    "zh": "自动尺寸调整",
+    "domains": [
+      "gamedesign-ui-5"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "auto-sizing"
+  },
+  {
+    "en": "Text Wrapping",
+    "zh": "文本换行",
+    "domains": [
+      "gamedesign-ui-5"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "text-wrapping"
+  },
+  {
+    "en": "Line Clamping",
+    "zh": "行数截断",
+    "domains": [
+      "gamedesign-ui-5"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "line-clamping"
+  },
+  {
+    "en": "Overflow Scrolling",
+    "zh": "溢出滚动",
+    "domains": [
+      "gamedesign-ui-5"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "overflow-scrolling"
+  },
+  {
+    "en": "Scroll Snapping",
+    "zh": "滚动吸附",
+    "domains": [
+      "gamedesign-ui-5"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "scroll-snapping"
+  },
+  {
+    "en": "Scroll Anchoring",
+    "zh": "滚动锚定",
+    "domains": [
+      "gamedesign-ui-5"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "scroll-anchoring"
+  },
+  {
+    "en": "Viewport Culling",
+    "zh": "视口剔除",
+    "domains": [
+      "gamedesign-ui-5"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "viewport-culling"
+  },
+  {
+    "en": "List Virtualization",
+    "zh": "列表虚拟化",
+    "domains": [
+      "gamedesign-ui-5"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "list-virtualization"
+  },
+  {
+    "en": "Cell Recycling",
+    "zh": "单元格复用",
+    "domains": [
+      "gamedesign-ui-5"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "cell-recycling"
+  },
+  {
+    "en": "Layout Invalidation",
+    "zh": "布局失效标记",
+    "domains": [
+      "gamedesign-ui-5"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "layout-invalidation"
+  },
+  {
+    "en": "Pixel Snapping",
+    "zh": "像素对齐",
+    "domains": [
+      "gamedesign-ui-5"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "pixel-snapping"
+  },
+  {
+    "en": "Responsive Typography",
+    "zh": "响应式排版",
+    "domains": [
+      "gamedesign-ui-5"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "responsive-typography"
+  },
+  {
+    "en": "Content Fitting",
+    "zh": "内容适配",
+    "domains": [
+      "gamedesign-ui-5"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "content-fitting"
+  },
+  {
+    "en": "Design Principles",
+    "zh": "设计原则",
+    "domains": [
+      "gamedesign-19"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "design-principles"
+  },
+  {
+    "en": "Design Foundation",
+    "zh": "设计基础规范",
+    "domains": [
+      "gamedesign-19"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "design-foundation"
+  },
+  {
+    "en": "Design Guideline",
+    "zh": "设计指南",
+    "domains": [
+      "gamedesign-19"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "design-guideline"
+  },
+  {
+    "en": "Component Anatomy",
+    "zh": "组件结构",
+    "domains": [
+      "gamedesign-19"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "component-anatomy"
+  },
+  {
+    "en": "Component State",
+    "zh": "组件状态",
+    "domains": [
+      "gamedesign-19"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "component-state"
+  },
+  {
+    "en": "Component Property",
+    "zh": "组件属性",
+    "domains": [
+      "gamedesign-19"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "component-property"
+  },
+  {
+    "en": "Component Slot",
+    "zh": "组件插槽",
+    "domains": [
+      "gamedesign-19"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "component-slot"
+  },
+  {
+    "en": "Component Composition",
+    "zh": "组件组合",
+    "domains": [
+      "gamedesign-19"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "component-composition"
+  },
+  {
+    "en": "Compound Component",
+    "zh": "复合组件",
+    "domains": [
+      "gamedesign-19"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "compound-component"
+  },
+  {
+    "en": "Base Component",
+    "zh": "基础组件",
+    "domains": [
+      "gamedesign-19"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "base-component"
+  },
+  {
+    "en": "Component Instance",
+    "zh": "组件实例",
+    "domains": [
+      "gamedesign-19"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "component-instance"
+  },
+  {
+    "en": "Component Override",
+    "zh": "组件覆盖",
+    "domains": [
+      "gamedesign-19"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "component-override"
+  },
+  {
+    "en": "Component Set",
+    "zh": "组件集",
+    "domains": [
+      "gamedesign-19"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "component-set"
+  },
+  {
+    "en": "Component Documentation",
+    "zh": "组件文档",
+    "domains": [
+      "gamedesign-19"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "component-documentation"
+  },
+  {
+    "en": "Component API",
+    "zh": "组件接口",
+    "domains": [
+      "gamedesign-19"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "component-api"
+  },
+  {
+    "en": "Component Lifecycle",
+    "zh": "组件生命周期",
+    "domains": [
+      "gamedesign-19"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "component-lifecycle"
+  },
+  {
+    "en": "Design System Governance",
+    "zh": "设计系统治理",
+    "domains": [
+      "gamedesign-19"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "design-system-governance"
+  },
+  {
+    "en": "Contribution Model",
+    "zh": "贡献模式",
+    "domains": [
+      "gamedesign-19"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "contribution-model"
+  },
+  {
+    "en": "Deprecation",
+    "zh": "弃用",
+    "domains": [
+      "gamedesign-19"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "deprecation"
+  },
+  {
+    "en": "Versioning",
+    "zh": "版本管理",
+    "domains": [
+      "gamedesign-19"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "versioning"
+  },
+  {
+    "en": "Semantic Versioning",
+    "zh": "语义化版本",
+    "domains": [
+      "gamedesign-19",
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "ui",
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "semantic-versioning"
+  },
+  {
+    "en": "Changelog",
+    "zh": "变更日志",
+    "domains": [
+      "gamedesign-19"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "changelog"
+  },
+  {
+    "en": "Design Debt",
+    "zh": "设计债务",
+    "domains": [
+      "gamedesign-19"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "design-debt"
+  },
+  {
+    "en": "Design Audit",
+    "zh": "设计审计",
+    "domains": [
+      "gamedesign-19"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "design-audit"
+  },
+  {
+    "en": "Interface Inventory",
+    "zh": "界面清单",
+    "domains": [
+      "gamedesign-19"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "interface-inventory"
+  },
+  {
+    "en": "Design Handoff",
+    "zh": "设计交付",
+    "domains": [
+      "gamedesign-19"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "design-handoff"
+  },
+  {
+    "en": "Redline",
+    "zh": "标注稿",
+    "domains": [
+      "gamedesign-19"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "redline"
+  },
+  {
+    "en": "UI Kit",
+    "zh": "界面套件",
+    "domains": [
+      "gamedesign-19"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "ui-kit"
+  },
+  {
+    "en": "Interaction Guideline",
+    "zh": "交互规范",
+    "domains": [
+      "gamedesign-19"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "interaction-guideline"
+  },
+  {
+    "en": "Content Guideline",
+    "zh": "内容规范",
+    "domains": [
+      "gamedesign-19"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "content-guideline"
+  },
+  {
+    "en": "Accessibility Guideline",
+    "zh": "无障碍规范",
+    "domains": [
+      "gamedesign-19"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "accessibility-guideline"
+  },
+  {
+    "en": "Motion Guideline",
+    "zh": "动效规范",
+    "domains": [
+      "gamedesign-19"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "motion-guideline"
+  },
+  {
+    "en": "Elevation",
+    "zh": "层级高度",
+    "domains": [
+      "gamedesign-19"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "elevation"
+  },
+  {
+    "en": "Surface",
+    "zh": "表面层",
+    "domains": [
+      "gamedesign-19"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "surface"
+  },
+  {
+    "en": "Container Shape",
+    "zh": "容器形状",
+    "domains": [
+      "gamedesign-19"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "container-shape"
+  },
+  {
+    "en": "Visual Density",
+    "zh": "视觉密度",
+    "domains": [
+      "gamedesign-19"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "visual-density"
+  },
+  {
+    "en": "Dark Theme",
+    "zh": "深色主题",
+    "domains": [
+      "gamedesign-19"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "dark-theme"
+  },
+  {
+    "en": "Light Theme",
+    "zh": "浅色主题",
+    "domains": [
+      "gamedesign-19"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "light-theme"
+  },
+  {
+    "en": "Dynamic Color",
+    "zh": "动态配色",
+    "domains": [
+      "gamedesign-19"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "dynamic-color"
+  },
+  {
+    "en": "Brand Color",
+    "zh": "品牌色",
+    "domains": [
+      "gamedesign-19"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "brand-color"
+  },
+  {
+    "en": "Semantic Color",
+    "zh": "语义色",
+    "domains": [
+      "gamedesign-19"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "semantic-color"
+  },
+  {
+    "en": "Neutral Color",
+    "zh": "中性色",
+    "domains": [
+      "gamedesign-19"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "neutral-color"
+  }
+]

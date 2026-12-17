@@ -1,0 +1,969 @@
+[
+  {
+    "en": "Edge Definition",
+    "zh": "边缘清晰度",
+    "domains": [
+      "visual-15"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "edge-definition"
+  },
+  {
+    "en": "Broken Edge",
+    "zh": "断续边缘",
+    "domains": [
+      "visual-15"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "broken-edge"
+  },
+  {
+    "en": "Diffused Edge",
+    "zh": "晕散边缘",
+    "domains": [
+      "visual-15"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "diffused-edge"
+  },
+  {
+    "en": "Edge Transition",
+    "zh": "边缘过渡",
+    "domains": [
+      "visual-15"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "edge-transition"
+  },
+  {
+    "en": "Calligraphic Stroke",
+    "zh": "书法性笔触",
+    "domains": [
+      "visual-16"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "calligraphic-stroke"
+  },
+  {
+    "en": "Brush Loading",
+    "zh": "笔刷蘸色",
+    "domains": [
+      "visual-16"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "brush-loading"
+  },
+  {
+    "en": "Blending",
+    "zh": "混色",
+    "domains": [
+      "visual-16"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "blending"
+  },
+  {
+    "en": "Dragging",
+    "zh": "拖笔",
+    "domains": [
+      "visual-16"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "dragging"
+  },
+  {
+    "en": "Brush Rolling",
+    "zh": "转笔",
+    "domains": [
+      "visual-16"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "brush-rolling"
+  },
+  {
+    "en": "Side Stroke",
+    "zh": "侧锋",
+    "domains": [
+      "visual-16"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "side-stroke"
+  },
+  {
+    "en": "Center Tip",
+    "zh": "中锋",
+    "domains": [
+      "visual-16"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "center-tip"
+  },
+  {
+    "en": "Concealed Tip",
+    "zh": "藏锋",
+    "domains": [
+      "visual-16"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "concealed-tip"
+  },
+  {
+    "en": "Exposed Tip",
+    "zh": "露锋",
+    "domains": [
+      "visual-16"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "exposed-tip"
+  },
+  {
+    "en": "Flying White",
+    "zh": "飞白",
+    "domains": [
+      "visual-16"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "flying-white"
+  },
+  {
+    "en": "Broken Ink",
+    "zh": "破墨",
+    "domains": [
+      "visual-16"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "broken-ink"
+  },
+  {
+    "en": "Accumulated Ink",
+    "zh": "积墨",
+    "domains": [
+      "visual-16"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "accumulated-ink"
+  },
+  {
+    "en": "Splashed Ink",
+    "zh": "泼墨",
+    "domains": [
+      "visual-16"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "splashed-ink"
+  },
+  {
+    "en": "Boneless Painting",
+    "zh": "没骨法",
+    "domains": [
+      "visual-16"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "boneless-painting"
+  },
+  {
+    "en": "Ink Dots",
+    "zh": "点苔",
+    "domains": [
+      "visual-16"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "ink-dots"
+  },
+  {
+    "en": "Hemp-Fiber Texture Strokes",
+    "zh": "披麻皴",
+    "domains": [
+      "visual-16"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "hemp-fiber-texture-strokes"
+  },
+  {
+    "en": "Axe-Cut Texture Strokes",
+    "zh": "斧劈皴",
+    "domains": [
+      "visual-16"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "axe-cut-texture-strokes"
+  },
+  {
+    "en": "Raindrop Texture Strokes",
+    "zh": "雨点皴",
+    "domains": [
+      "visual-16"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "raindrop-texture-strokes"
+  },
+  {
+    "en": "Cloud-Head Texture Strokes",
+    "zh": "云头皴",
+    "domains": [
+      "visual-16"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "cloud-head-texture-strokes"
+  },
+  {
+    "en": "Iron-Wire Line",
+    "zh": "铁线描",
+    "domains": [
+      "visual-16"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "iron-wire-line"
+  },
+  {
+    "en": "Orchid-Leaf Stroke",
+    "zh": "兰叶描",
+    "domains": [
+      "visual-16"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "orchid-leaf-stroke"
+  },
+  {
+    "en": "Curvilinear Form",
+    "zh": "曲线形态",
+    "domains": [
+      "visual-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "curvilinear-form"
+  },
+  {
+    "en": "Zigzag Line",
+    "zh": "折线",
+    "domains": [
+      "visual-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "zigzag-line"
+  },
+  {
+    "en": "Dotted Line",
+    "zh": "点线",
+    "domains": [
+      "visual-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "dotted-line"
+  },
+  {
+    "en": "Dashed Line",
+    "zh": "虚线",
+    "domains": [
+      "visual-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "dashed-line"
+  },
+  {
+    "en": "Perpendicular Lines",
+    "zh": "垂直线",
+    "domains": [
+      "visual-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "perpendicular-lines"
+  },
+  {
+    "en": "Line Density",
+    "zh": "线条密度",
+    "domains": [
+      "visual-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "line-density"
+  },
+  {
+    "en": "Line Direction",
+    "zh": "线条方向",
+    "domains": [
+      "visual-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "line-direction"
+  },
+  {
+    "en": "Line Spacing",
+    "zh": "线间距",
+    "domains": [
+      "visual-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "line-spacing"
+  },
+  {
+    "en": "Planar Composition",
+    "zh": "平面构成",
+    "domains": [
+      "visual-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "planar-composition"
+  },
+  {
+    "en": "Watermark",
+    "zh": "水印",
+    "domains": [
+      "visual-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "watermark"
+  },
+  {
+    "en": "Embossed Texture",
+    "zh": "压纹",
+    "domains": [
+      "visual-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "embossed-texture"
+  },
+  {
+    "en": "Crackle Glaze",
+    "zh": "开片釉",
+    "domains": [
+      "visual-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "crackle-glaze"
+  },
+  {
+    "en": "Dendritic Pattern",
+    "zh": "树枝状纹理",
+    "domains": [
+      "visual-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "dendritic-pattern"
+  },
+  {
+    "en": "Ripple Pattern",
+    "zh": "涟漪纹",
+    "domains": [
+      "visual-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ripple-pattern"
+  },
+  {
+    "en": "Pitting",
+    "zh": "点蚀",
+    "domains": [
+      "visual-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "pitting"
+  },
+  {
+    "en": "Efflorescence",
+    "zh": "泛碱",
+    "domains": [
+      "visual-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "efflorescence"
+  },
+  {
+    "en": "Peeling Paint",
+    "zh": "漆面剥落",
+    "domains": [
+      "visual-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "peeling-paint"
+  },
+  {
+    "en": "Chipped Paint",
+    "zh": "漆面崩损",
+    "domains": [
+      "visual-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "chipped-paint"
+  },
+  {
+    "en": "Distressing",
+    "zh": "做旧",
+    "domains": [
+      "visual-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "distressing"
+  },
+  {
+    "en": "Grain Direction",
+    "zh": "纹理方向",
+    "domains": [
+      "visual-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "grain-direction"
+  },
+  {
+    "en": "Visual Rhetoric",
+    "zh": "视觉修辞",
+    "domains": [
+      "visual-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "visual-rhetoric"
+  },
+  {
+    "en": "Visual Analogy",
+    "zh": "视觉类比",
+    "domains": [
+      "visual-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "visual-analogy"
+  },
+  {
+    "en": "Visual Pun",
+    "zh": "视觉双关",
+    "domains": [
+      "visual-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "visual-pun"
+  },
+  {
+    "en": "Graphic Symbol",
+    "zh": "图形符号",
+    "domains": [
+      "visual-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "graphic-symbol"
+  },
+  {
+    "en": "Sign System",
+    "zh": "标识体系",
+    "domains": [
+      "visual-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sign-system"
+  },
+  {
+    "en": "Identity System",
+    "zh": "识别系统",
+    "domains": [
+      "visual-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "identity-system"
+  },
+  {
+    "en": "Visual Communication",
+    "zh": "视觉传达",
+    "domains": [
+      "visual-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "visual-communication"
+  },
+  {
+    "en": "Universal Symbol",
+    "zh": "通用符号",
+    "domains": [
+      "visual-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "universal-symbol"
+  },
+  {
+    "en": "Isotype",
+    "zh": "国际图形教育系统",
+    "domains": [
+      "visual-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "isotype"
+  },
+  {
+    "en": "Character Concept Art",
+    "zh": "角色概念原画",
+    "domains": [
+      "visual-39"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "character-concept-art"
+  },
+  {
+    "en": "Environment Concept Art",
+    "zh": "环境概念原画",
+    "domains": [
+      "visual-39"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "environment-concept-art"
+  },
+  {
+    "en": "Prop Concept Art",
+    "zh": "道具概念原画",
+    "domains": [
+      "visual-39"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "prop-concept-art"
+  },
+  {
+    "en": "Vehicle Concept Art",
+    "zh": "载具概念原画",
+    "domains": [
+      "visual-39"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "vehicle-concept-art"
+  },
+  {
+    "en": "Creature Concept Art",
+    "zh": "生物概念原画",
+    "domains": [
+      "visual-39"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "creature-concept-art"
+  },
+  {
+    "en": "Production Painting",
+    "zh": "制作设定画",
+    "domains": [
+      "visual-39"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "production-painting"
+  },
+  {
+    "en": "Technical Drawing",
+    "zh": "技术制图",
+    "domains": [
+      "visual-39"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "technical-drawing"
+  },
+  {
+    "en": "Line Art",
+    "zh": "线稿",
+    "domains": [
+      "visual-39"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "line-art"
+  },
+  {
+    "en": "Clean-Up Drawing",
+    "zh": "清稿",
+    "domains": [
+      "visual-39"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "clean-up-drawing"
+  },
+  {
+    "en": "Detail Drawing",
+    "zh": "细节图",
+    "domains": [
+      "visual-39"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "detail-drawing"
+  },
+  {
+    "en": "Cross Section",
+    "zh": "横截面图",
+    "domains": [
+      "visual-39"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "cross-section"
+  },
+  {
+    "en": "Front View",
+    "zh": "正视图",
+    "domains": [
+      "visual-39"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "front-view"
+  },
+  {
+    "en": "Top View",
+    "zh": "俯视图",
+    "domains": [
+      "visual-39"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "top-view"
+  },
+  {
+    "en": "Cutaway View",
+    "zh": "局部剖视图",
+    "domains": [
+      "visual-39"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "cutaway-view"
+  },
+  {
+    "en": "Perspective Drawing",
+    "zh": "透视图",
+    "domains": [
+      "visual-39"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "perspective-drawing"
+  },
+  {
+    "en": "Character Appeal",
+    "zh": "角色吸引力",
+    "domains": [
+      "visual-40"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "character-appeal"
+  },
+  {
+    "en": "Body Type",
+    "zh": "体型",
+    "domains": [
+      "visual-40"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "body-type"
+  },
+  {
+    "en": "Head-to-Body Ratio",
+    "zh": "头身比",
+    "domains": [
+      "visual-40"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "head-to-body-ratio"
+  },
+  {
+    "en": "Distinctive Feature",
+    "zh": "辨识特征",
+    "domains": [
+      "visual-40"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "distinctive-feature"
+  },
+  {
+    "en": "Character Posture",
+    "zh": "角色体态",
+    "domains": [
+      "visual-40"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "character-posture"
+  },
+  {
+    "en": "Exaggerated Proportions",
+    "zh": "夸张比例",
+    "domains": [
+      "visual-40"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "exaggerated-proportions"
+  },
+  {
+    "en": "Chibi",
+    "zh": "萌系大头造型",
+    "domains": [
+      "visual-40",
+      "gamedesign-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept",
+      "game-tag"
+    ],
+    "id": "chibi"
+  },
+  {
+    "en": "Anthropomorphism",
+    "zh": "拟人化",
+    "domains": [
+      "visual-40",
+      "gamedesign-34"
+    ],
+    "technologies": [],
+    "types": [
+      "concept",
+      "game-tag"
+    ],
+    "aliases": [
+      "Anthropomorphic"
+    ],
+    "id": "anthropomorphism"
+  },
+  {
+    "en": "Zoomorphism",
+    "zh": "动物化",
+    "domains": [
+      "visual-40"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "zoomorphism"
+  },
+  {
+    "en": "Animal Hybrid",
+    "zh": "动物混合体",
+    "domains": [
+      "visual-40"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "animal-hybrid"
+  },
+  {
+    "en": "Mascot",
+    "zh": "吉祥物",
+    "domains": [
+      "visual-40"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "mascot"
+  }
+]

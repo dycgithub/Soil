@@ -1,0 +1,1123 @@
+[
+  {
+    "en": "NavMeshBuildSettings",
+    "zh": "导航网格构建设置",
+    "domains": [
+      "engine-component"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "navmeshbuildsettings"
+  },
+  {
+    "en": "NavMeshBuildSource",
+    "zh": "导航网格构建源",
+    "domains": [
+      "engine-component"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "navmeshbuildsource"
+  },
+  {
+    "en": "Area Mask",
+    "zh": "区域掩码",
+    "domains": [
+      "engine-component"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "area-mask"
+  },
+  {
+    "en": "Path Status",
+    "zh": "路径状态",
+    "domains": [
+      "engine-component"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "path-status"
+  },
+  {
+    "en": "Agent Type",
+    "zh": "代理类型",
+    "domains": [
+      "engine-component"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "agent-type"
+  },
+  {
+    "en": "Animator State Machine",
+    "zh": "动画状态机",
+    "domains": [
+      "engine-component",
+      "engine-animator"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "animator-state-machine"
+  },
+  {
+    "en": "Animator State Info",
+    "zh": "动画状态信息",
+    "domains": [
+      "engine-component"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "animator-state-info"
+  },
+  {
+    "en": "Animator Transition",
+    "zh": "动画过渡",
+    "domains": [
+      "engine-component"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "animator-transition"
+  },
+  {
+    "en": "Animator Parameter",
+    "zh": "动画参数",
+    "domains": [
+      "engine-component"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "animator-parameter"
+  },
+  {
+    "en": "Animator Override",
+    "zh": "动画覆盖",
+    "domains": [
+      "engine-component"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "animator-override"
+  },
+  {
+    "en": "Animation Keyframe",
+    "zh": "动画关键帧",
+    "domains": [
+      "engine-component"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "animation-keyframe"
+  },
+  {
+    "en": "Rig Constraint",
+    "zh": "绑定约束",
+    "domains": [
+      "engine-component"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "rig-constraint"
+  },
+  {
+    "en": "Multi-Aim Constraint",
+    "zh": "多目标约束",
+    "domains": [
+      "engine-component"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "multi-aim-constraint"
+  },
+  {
+    "en": "Multi-Parent Constraint",
+    "zh": "多父约束",
+    "domains": [
+      "engine-component"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "multi-parent-constraint"
+  },
+  {
+    "en": "Two Bone IK Constraint",
+    "zh": "双骨骼IK约束",
+    "domains": [
+      "engine-component"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "two-bone-ik-constraint"
+  },
+  {
+    "en": "Chain IK Constraint",
+    "zh": "链式IK约束",
+    "domains": [
+      "engine-component"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "chain-ik-constraint"
+  },
+  {
+    "en": "Damped Transform Constraint",
+    "zh": "阻尼变换约束",
+    "domains": [
+      "engine-component"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "damped-transform-constraint"
+  },
+  {
+    "en": "Override Transform Constraint",
+    "zh": "覆盖变换约束",
+    "domains": [
+      "engine-component"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "override-transform-constraint"
+  },
+  {
+    "en": "Rotation Constraint",
+    "zh": "旋转约束",
+    "domains": [
+      "engine-component"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "rotation-constraint"
+  },
+  {
+    "en": "Position Constraint",
+    "zh": "位置约束",
+    "domains": [
+      "engine-component"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "position-constraint"
+  },
+  {
+    "en": "Look At Constraint",
+    "zh": "注视约束",
+    "domains": [
+      "engine-component"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "look-at-constraint"
+  },
+  {
+    "en": "Rig Builder",
+    "zh": "绑定构建器",
+    "domains": [
+      "engine-component"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "rig-builder"
+  },
+  {
+    "en": "Rig Layer",
+    "zh": "绑定层",
+    "domains": [
+      "engine-component"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "rig-layer"
+  },
+  {
+    "en": "Rig",
+    "zh": "协议绑定",
+    "domains": [
+      "engine-component"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "rig"
+  },
+  {
+    "en": "Humanoid Avatar",
+    "zh": "人形化身",
+    "domains": [
+      "engine-component"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "humanoid-avatar"
+  },
+  {
+    "en": "Generic Avatar",
+    "zh": "通用化身",
+    "domains": [
+      "engine-component"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "generic-avatar"
+  },
+  {
+    "en": "Human Pose",
+    "zh": "人体姿态",
+    "domains": [
+      "engine-component"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "human-pose"
+  },
+  {
+    "en": "Human Trait",
+    "zh": "人体特征",
+    "domains": [
+      "engine-component"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "human-trait"
+  },
+  {
+    "en": "Human Bone",
+    "zh": "人体骨骼",
+    "domains": [
+      "engine-component"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "human-bone"
+  },
+  {
+    "en": "Muscle",
+    "zh": "人体肌肉",
+    "domains": [
+      "engine-component"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "muscle"
+  },
+  {
+    "en": "Apply Root Motion",
+    "zh": "应用根运动",
+    "domains": [
+      "engine-component"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "apply-root-motion"
+  },
+  {
+    "en": "State Machine Behaviour",
+    "zh": "状态机行为",
+    "domains": [
+      "engine-component"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "state-machine-behaviour"
+  },
+  {
+    "en": "Playable",
+    "zh": "可播放对象",
+    "domains": [
+      "engine-component"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "playable"
+  },
+  {
+    "en": "Playable Output",
+    "zh": "可播放输出",
+    "domains": [
+      "engine-component"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "playable-output"
+  },
+  {
+    "en": "Animation Playable",
+    "zh": "动画可播放对象",
+    "domains": [
+      "engine-component"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "animation-playable"
+  },
+  {
+    "en": "Animation Mixer Playable",
+    "zh": "动画混合可播放对象",
+    "domains": [
+      "engine-component"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "animation-mixer-playable"
+  },
+  {
+    "en": "Animation Layer Mixer Playable",
+    "zh": "动画层混合对象",
+    "domains": [
+      "engine-component"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "animation-layer-mixer-playable"
+  },
+  {
+    "en": "Animation Clip Playable",
+    "zh": "动画剪辑对象",
+    "domains": [
+      "engine-component"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "animation-clip-playable"
+  },
+  {
+    "en": "Script Playable",
+    "zh": "脚本可播放对象",
+    "domains": [
+      "engine-component"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "script-playable"
+  },
+  {
+    "en": "Track Asset",
+    "zh": "轨道资源",
+    "domains": [
+      "engine-component"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "track-asset"
+  },
+  {
+    "en": "Playable Asset",
+    "zh": "可播放资源",
+    "domains": [
+      "engine-component"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "playable-asset"
+  },
+  {
+    "en": "Signal Asset",
+    "zh": "信号资源",
+    "domains": [
+      "engine-component"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "signal-asset"
+  },
+  {
+    "en": "Playable Track",
+    "zh": "可播放轨道",
+    "domains": [
+      "engine-component"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "playable-track"
+  },
+  {
+    "en": "Cinemachine Camera",
+    "zh": "Cinemachine摄像机",
+    "domains": [
+      "engine-component"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "cinemachine-camera"
+  },
+  {
+    "en": "Cinemachine Virtual Camera",
+    "zh": "Cinemachine虚拟摄像机",
+    "domains": [
+      "engine-component"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "cinemachine-virtual-camera"
+  },
+  {
+    "en": "Cinemachine Dolly Cart",
+    "zh": "Cinemachine轨道车",
+    "domains": [
+      "engine-component"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "cinemachine-dolly-cart"
+  },
+  {
+    "en": "Cinemachine Target Group",
+    "zh": "Cinemachine目标组",
+    "domains": [
+      "engine-component"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "cinemachine-target-group"
+  },
+  {
+    "en": "Cinemachine Confiner",
+    "zh": "Cinemachine边界器",
+    "domains": [
+      "engine-component"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "cinemachine-confiner"
+  },
+  {
+    "en": "Cinemachine Composer",
+    "zh": "Cinemachine构图器",
+    "domains": [
+      "engine-component"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "cinemachine-composer"
+  },
+  {
+    "en": "Cinemachine Framing Transposer",
+    "zh": "Cinemachine取景变换器",
+    "domains": [
+      "engine-component"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "cinemachine-framing-transposer"
+  },
+  {
+    "en": "Cinemachine Transposer",
+    "zh": "Cinemachine变换器",
+    "domains": [
+      "engine-component"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "cinemachine-transposer"
+  },
+  {
+    "en": "Cinemachine POV",
+    "zh": "Cinemachine视角控制",
+    "domains": [
+      "engine-component"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "cinemachine-pov"
+  },
+  {
+    "en": "Cinemachine Collider",
+    "zh": "Cinemachine碰撞器",
+    "domains": [
+      "engine-component"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "cinemachine-collider"
+  },
+  {
+    "en": "Cinemachine Impulse",
+    "zh": "Cinemachine冲击",
+    "domains": [
+      "engine-component"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "cinemachine-impulse"
+  },
+  {
+    "en": "Cinemachine Noise",
+    "zh": "Cinemachine噪声",
+    "domains": [
+      "engine-component"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "cinemachine-noise"
+  },
+  {
+    "en": "Cinemachine Blend",
+    "zh": "Cinemachine混合",
+    "domains": [
+      "engine-component"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "cinemachine-blend"
+  },
+  {
+    "en": "Cinemachine Blend List",
+    "zh": "Cinemachine混合列表",
+    "domains": [
+      "engine-component"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "cinemachine-blend-list"
+  },
+  {
+    "en": "Cinemachine State Driven Camera",
+    "zh": "Cinemachine状态驱动摄像机",
+    "domains": [
+      "engine-component"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "cinemachine-state-driven-camera"
+  },
+  {
+    "en": "Entities Package",
+    "zh": "实体包",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "entities-package"
+  },
+  {
+    "en": "Entities Journaling",
+    "zh": "实体日志",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "entities-journaling"
+  },
+  {
+    "en": "EntityManager",
+    "zh": "实体管理器",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "entitymanager"
+  },
+  {
+    "en": "EntityCommandBuffer",
+    "zh": "实体命令缓冲",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "entitycommandbuffer"
+  },
+  {
+    "en": "EntityCommandBufferSystem",
+    "zh": "实体命令缓冲系统",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "entitycommandbuffersystem"
+  },
+  {
+    "en": "EntityQuery",
+    "zh": "实体查询",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "entityquery"
+  },
+  {
+    "en": "EntityQueryBuilder",
+    "zh": "实体查询构建器",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "entityquerybuilder"
+  },
+  {
+    "en": "EntityQueryDesc",
+    "zh": "实体查询描述",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "entityquerydesc"
+  },
+  {
+    "en": "EntityArchetype",
+    "zh": "实体原型",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "entityarchetype"
+  },
+  {
+    "en": "ArchetypeChunk",
+    "zh": "原型块",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "archetypechunk"
+  },
+  {
+    "en": "Chunk Component",
+    "zh": "块组件",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "chunk-component"
+  },
+  {
+    "en": "Chunk Header",
+    "zh": "块头",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "chunk-header"
+  },
+  {
+    "en": "Chunk Capacity",
+    "zh": "块容量",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "chunk-capacity"
+  },
+  {
+    "en": "Chunk Iteration",
+    "zh": "块迭代",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "chunk-iteration"
+  },
+  {
+    "en": "Chunk Index",
+    "zh": "块索引",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "chunk-index"
+  },
+  {
+    "en": "Component Type",
+    "zh": "组件类型",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "component-type"
+  },
+  {
+    "en": "Component Type Handle",
+    "zh": "组件类型句柄",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "component-type-handle"
+  },
+  {
+    "en": "Component Lookup",
+    "zh": "组件查找",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "component-lookup"
+  },
+  {
+    "en": "Component Object",
+    "zh": "组件对象",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "component-object"
+  },
+  {
+    "en": "Component Data",
+    "zh": "组件数据",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "component-data"
+  },
+  {
+    "en": "IComponentData",
+    "zh": "组件数据接口",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "icomponentdata"
+  },
+  {
+    "en": "IBufferElementData",
+    "zh": "缓冲元素数据接口",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "ibufferelementdata"
+  }
+]

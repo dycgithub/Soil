@@ -1,0 +1,1122 @@
+[
+  {
+    "en": "Capture Volume",
+    "zh": "捕捉空间",
+    "domains": [
+      "engine-30"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "capture-volume"
+  },
+  {
+    "en": "Calibration Pose",
+    "zh": "校准姿态",
+    "domains": [
+      "engine-30"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "calibration-pose"
+  },
+  {
+    "en": "T-Pose Calibration",
+    "zh": "T形校准",
+    "domains": [
+      "engine-30"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "t-pose-calibration"
+  },
+  {
+    "en": "A-Pose Calibration",
+    "zh": "A形校准",
+    "domains": [
+      "engine-30"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "a-pose-calibration"
+  },
+  {
+    "en": "Rest Pose Calibration",
+    "zh": "静止姿态校准",
+    "domains": [
+      "engine-30"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "rest-pose-calibration"
+  },
+  {
+    "en": "Marker Swap",
+    "zh": "标记交换",
+    "domains": [
+      "engine-30"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "marker-swap"
+  },
+  {
+    "en": "Marker Drift",
+    "zh": "标记漂移",
+    "domains": [
+      "engine-30"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "marker-drift"
+  },
+  {
+    "en": "Skeleton Solve",
+    "zh": "骨架求解",
+    "domains": [
+      "engine-30"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "skeleton-solve"
+  },
+  {
+    "en": "Pose Cleanup",
+    "zh": "姿态清理",
+    "domains": [
+      "engine-30"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pose-cleanup"
+  },
+  {
+    "en": "Self-Presence",
+    "zh": "自我临场感",
+    "domains": [
+      "engine-23"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "self-presence"
+  },
+  {
+    "en": "Envelopment",
+    "zh": "包裹感",
+    "domains": [
+      "engine-23"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "envelopment"
+  },
+  {
+    "en": "Immersive Fidelity",
+    "zh": "沉浸保真度",
+    "domains": [
+      "engine-23"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "immersive-fidelity"
+  },
+  {
+    "en": "Perceptual Fidelity",
+    "zh": "感知保真度",
+    "domains": [
+      "engine-23"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "perceptual-fidelity"
+  },
+  {
+    "en": "Sensorimotor Contingency",
+    "zh": "感觉运动对应",
+    "domains": [
+      "engine-23"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "sensorimotor-contingency"
+  },
+  {
+    "en": "Virtual Body",
+    "zh": "虚拟身体",
+    "domains": [
+      "engine-23"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "virtual-body"
+  },
+  {
+    "en": "Location Presence",
+    "zh": "位置临场感",
+    "domains": [
+      "engine-23"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "location-presence"
+  },
+  {
+    "en": "Break in Presence",
+    "zh": "临场感中断",
+    "domains": [
+      "engine-23"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "break-in-presence"
+  },
+  {
+    "en": "Room-Scale Game",
+    "zh": "房间尺度游戏",
+    "domains": [
+      "engine-vr-2"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "room-scale-game"
+  },
+  {
+    "en": "Seated VR Game",
+    "zh": "坐姿VR游戏",
+    "domains": [
+      "engine-vr-2"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "seated-vr-game"
+  },
+  {
+    "en": "Standing VR Game",
+    "zh": "站立VR游戏",
+    "domains": [
+      "engine-vr-2"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "standing-vr-game"
+  },
+  {
+    "en": "Locomotion System",
+    "zh": "移动系统",
+    "domains": [
+      "engine-vr-2"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "locomotion-system"
+  },
+  {
+    "en": "Teleport Locomotion",
+    "zh": "传送移动系统",
+    "domains": [
+      "engine-vr-2"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "teleport-locomotion"
+  },
+  {
+    "en": "World-In-Miniature",
+    "zh": "世界缩微模型",
+    "domains": [
+      "engine-vr-2"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "world-in-miniature"
+  },
+  {
+    "en": "Diegetic VR UI",
+    "zh": "世界内VR界面",
+    "domains": [
+      "engine-vr-2"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "diegetic-vr-ui"
+  },
+  {
+    "en": "Hand Presence",
+    "zh": "手部临场",
+    "domains": [
+      "engine-vr-2"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "hand-presence"
+  },
+  {
+    "en": "Grab Point",
+    "zh": "抓取点",
+    "domains": [
+      "engine-vr-2"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "grab-point"
+  },
+  {
+    "en": "Interaction Proxy",
+    "zh": "交互代理",
+    "domains": [
+      "engine-vr-2"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "interaction-proxy"
+  },
+  {
+    "en": "Throwing Mechanic",
+    "zh": "投掷机制",
+    "domains": [
+      "engine-vr-2"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "throwing-mechanic"
+  },
+  {
+    "en": "Weapon Handling Mechanic",
+    "zh": "武器操控机制",
+    "domains": [
+      "engine-vr-2"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "weapon-handling-mechanic"
+  },
+  {
+    "en": "Climbing Mechanic",
+    "zh": "攀爬机制",
+    "domains": [
+      "engine-vr-2"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "climbing-mechanic"
+  },
+  {
+    "en": "Physics Interaction",
+    "zh": "物理交互",
+    "domains": [
+      "engine-vr-2"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "physics-interaction"
+  },
+  {
+    "en": "Gaze Point",
+    "zh": "注视点",
+    "domains": [
+      "engine-28"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gaze-point"
+  },
+  {
+    "en": "Point of Regard",
+    "zh": "注视位置",
+    "domains": [
+      "engine-28"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "point-of-regard"
+  },
+  {
+    "en": "Blink Detection",
+    "zh": "眨眼检测",
+    "domains": [
+      "engine-28"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "blink-detection"
+  },
+  {
+    "en": "Eye Openness",
+    "zh": "眼睛开合度",
+    "domains": [
+      "engine-28"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "eye-openness"
+  },
+  {
+    "en": "Pupil Dilation",
+    "zh": "瞳孔扩张",
+    "domains": [
+      "engine-28"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pupil-dilation"
+  },
+  {
+    "en": "Pupil Center",
+    "zh": "瞳孔中心",
+    "domains": [
+      "engine-28"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pupil-center"
+  },
+  {
+    "en": "Corneal Reflection",
+    "zh": "角膜反射",
+    "domains": [
+      "engine-28"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "corneal-reflection"
+  },
+  {
+    "en": "Gaze Origin",
+    "zh": "注视原点",
+    "domains": [
+      "engine-28"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gaze-origin"
+  },
+  {
+    "en": "Gaze Direction",
+    "zh": "注视方向",
+    "domains": [
+      "engine-28"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gaze-direction"
+  },
+  {
+    "en": "Vergence Angle",
+    "zh": "辐辏角",
+    "domains": [
+      "engine-28"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "vergence-angle"
+  },
+  {
+    "en": "Six-DoF Tracking",
+    "zh": "六自由度追踪",
+    "domains": [
+      "engine-31"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "six-dof-tracking"
+  },
+  {
+    "en": "Three-DoF Tracking",
+    "zh": "三自由度追踪",
+    "domains": [
+      "engine-31"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "three-dof-tracking"
+  },
+  {
+    "en": "Pose Tracking",
+    "zh": "姿态追踪",
+    "domains": [
+      "engine-31"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pose-tracking"
+  },
+  {
+    "en": "Orientation Tracking",
+    "zh": "朝向追踪",
+    "domains": [
+      "engine-31"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "orientation-tracking"
+  },
+  {
+    "en": "Absolute Tracking",
+    "zh": "绝对追踪",
+    "domains": [
+      "engine-31"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "absolute-tracking"
+  },
+  {
+    "en": "Relative Tracking",
+    "zh": "相对追踪",
+    "domains": [
+      "engine-31"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "relative-tracking"
+  },
+  {
+    "en": "Drift Correction",
+    "zh": "漂移校正",
+    "domains": [
+      "engine-31"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "drift-correction"
+  },
+  {
+    "en": "Tracking Recovery",
+    "zh": "追踪恢复",
+    "domains": [
+      "engine-31"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "tracking-recovery"
+  },
+  {
+    "en": "Tracking Loss",
+    "zh": "追踪丢失",
+    "domains": [
+      "engine-31"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "tracking-loss"
+  },
+  {
+    "en": "Tracking Confidence",
+    "zh": "追踪置信度",
+    "domains": [
+      "engine-31"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "tracking-confidence"
+  },
+  {
+    "en": "Tracking Quality",
+    "zh": "追踪质量",
+    "domains": [
+      "engine-31"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "tracking-quality"
+  },
+  {
+    "en": "Localization",
+    "zh": "定位",
+    "domains": [
+      "engine-31"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "localization"
+  },
+  {
+    "en": "Stage Space",
+    "zh": "舞台空间",
+    "domains": [
+      "engine-31"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "stage-space"
+  },
+  {
+    "en": "Headset",
+    "zh": "头显",
+    "domains": [
+      "engine-44"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "headset"
+  },
+  {
+    "en": "Standalone Headset",
+    "zh": "一体式头显",
+    "domains": [
+      "engine-44"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "standalone-headset"
+  },
+  {
+    "en": "Tethered Headset",
+    "zh": "有线头显",
+    "domains": [
+      "engine-44"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "tethered-headset"
+  },
+  {
+    "en": "Wireless Headset",
+    "zh": "无线头显",
+    "domains": [
+      "engine-44"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "wireless-headset"
+  },
+  {
+    "en": "Mobile VR Headset",
+    "zh": "移动VR头显",
+    "domains": [
+      "engine-44"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "mobile-vr-headset"
+  },
+  {
+    "en": "PC VR Headset",
+    "zh": "PCVR头显",
+    "domains": [
+      "engine-44"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pc-vr-headset"
+  },
+  {
+    "en": "AR Glasses",
+    "zh": "AR眼镜",
+    "domains": [
+      "engine-44"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "ar-glasses"
+  },
+  {
+    "en": "Smart Glasses",
+    "zh": "智能眼镜",
+    "domains": [
+      "engine-44"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "smart-glasses"
+  },
+  {
+    "en": "Mixed Reality Headset",
+    "zh": "混合现实头显",
+    "domains": [
+      "engine-44"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "mixed-reality-headset"
+  },
+  {
+    "en": "Passthrough Headset",
+    "zh": "透视头显",
+    "domains": [
+      "engine-44"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "passthrough-headset"
+  },
+  {
+    "en": "Headset Shell",
+    "zh": "头显外壳",
+    "domains": [
+      "engine-44"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "headset-shell"
+  },
+  {
+    "en": "Head Strap",
+    "zh": "头带",
+    "domains": [
+      "engine-44"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "head-strap"
+  },
+  {
+    "en": "Halo Strap",
+    "zh": "光环头带",
+    "domains": [
+      "engine-44"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "halo-strap"
+  },
+  {
+    "en": "Face Gasket",
+    "zh": "面罩垫",
+    "domains": [
+      "engine-44"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "face-gasket"
+  },
+  {
+    "en": "Nose Guard",
+    "zh": "鼻托",
+    "domains": [
+      "engine-44"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "nose-guard"
+  },
+  {
+    "en": "Headset Fit",
+    "zh": "头显佩戴适配",
+    "domains": [
+      "engine-44"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "headset-fit"
+  },
+  {
+    "en": "Retinal Disparity",
+    "zh": "视网膜视差",
+    "domains": [
+      "engine-39"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "retinal-disparity"
+  },
+  {
+    "en": "Stereoscopic Depth",
+    "zh": "立体深度",
+    "domains": [
+      "engine-39"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "stereoscopic-depth"
+  },
+  {
+    "en": "Occlusion Cue",
+    "zh": "遮挡线索",
+    "domains": [
+      "engine-39"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "occlusion-cue"
+  },
+  {
+    "en": "Motion Parallax Cue",
+    "zh": "运动视差线索",
+    "domains": [
+      "engine-39"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "motion-parallax-cue"
+  },
+  {
+    "en": "Perspective Cue",
+    "zh": "透视线索",
+    "domains": [
+      "engine-39"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "perspective-cue"
+  },
+  {
+    "en": "Stereo Comfort",
+    "zh": "立体舒适度",
+    "domains": [
+      "engine-39"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "stereo-comfort"
+  },
+  {
+    "en": "Stereo Window",
+    "zh": "立体窗口",
+    "domains": [
+      "engine-39"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "stereo-window"
+  },
+  {
+    "en": "Screen Plane",
+    "zh": "屏幕平面",
+    "domains": [
+      "engine-39"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "screen-plane"
+  },
+  {
+    "en": "Zero Parallax",
+    "zh": "零视差",
+    "domains": [
+      "engine-39"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "zero-parallax"
+  },
+  {
+    "en": "Positive Parallax",
+    "zh": "正视差",
+    "domains": [
+      "engine-39"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "positive-parallax"
+  }
+]

@@ -1,0 +1,1122 @@
+[
+  {
+    "en": "Bitangent Vector",
+    "zh": "副切线向量",
+    "domains": [
+      "engine-shader-graph"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "bitangent-vector"
+  },
+  {
+    "en": "Face Sign",
+    "zh": "面朝向符号",
+    "domains": [
+      "engine-shader-graph"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "face-sign"
+  },
+  {
+    "en": "Time Parameters",
+    "zh": "时间参数",
+    "domains": [
+      "engine-shader-graph"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "time-parameters"
+  },
+  {
+    "en": "Screen Parameters",
+    "zh": "屏幕参数",
+    "domains": [
+      "engine-shader-graph"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "screen-parameters"
+  },
+  {
+    "en": "Geometry Proximity",
+    "zh": "几何邻近",
+    "domains": [
+      "engine-17"
+    ],
+    "technologies": [
+      "blender"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "geometry-proximity"
+  },
+  {
+    "en": "Sample Index",
+    "zh": "索引采样节点",
+    "domains": [
+      "engine-17"
+    ],
+    "technologies": [
+      "blender"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "sample-index"
+  },
+  {
+    "en": "Attribute Statistic",
+    "zh": "属性统计节点",
+    "domains": [
+      "engine-17"
+    ],
+    "technologies": [
+      "blender"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "attribute-statistic"
+  },
+  {
+    "en": "Domain Size",
+    "zh": "域尺寸节点",
+    "domains": [
+      "engine-17"
+    ],
+    "technologies": [
+      "blender"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "domain-size"
+  },
+  {
+    "en": "Switch",
+    "zh": "节点切换",
+    "domains": [
+      "engine-17"
+    ],
+    "technologies": [
+      "blender"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "switch"
+  },
+  {
+    "en": "Math",
+    "zh": "数学节点",
+    "domains": [
+      "engine-17"
+    ],
+    "technologies": [
+      "blender"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "math"
+  },
+  {
+    "en": "PhysicsMaterial2D",
+    "zh": "二维物理材质",
+    "domains": [
+      "engine-13"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "physicsmaterial2d"
+  },
+  {
+    "en": "RigidbodyConstraints",
+    "zh": "刚体约束",
+    "domains": [
+      "engine-13"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "rigidbodyconstraints"
+  },
+  {
+    "en": "RigidbodySleepMode",
+    "zh": "刚体休眠模式",
+    "domains": [
+      "engine-13"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "rigidbodysleepmode"
+  },
+  {
+    "en": "RigidbodyCollisionDetectionMode",
+    "zh": "刚体碰撞检测模式",
+    "domains": [
+      "engine-13"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "rigidbodycollisiondetectionmode"
+  },
+  {
+    "en": "Rigidbody2DInterpolation",
+    "zh": "二维刚体插值",
+    "domains": [
+      "engine-13"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "rigidbody2dinterpolation"
+  },
+  {
+    "en": "Rigidbody2DConstraints",
+    "zh": "二维刚体约束",
+    "domains": [
+      "engine-13"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "rigidbody2dconstraints"
+  },
+  {
+    "en": "Rigidbody2DBodyType",
+    "zh": "二维刚体类型",
+    "domains": [
+      "engine-13"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "rigidbody2dbodytype"
+  },
+  {
+    "en": "Rigidbody2DInterpolationMode",
+    "zh": "二维刚体插值模式",
+    "domains": [
+      "engine-13"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "rigidbody2dinterpolationmode"
+  },
+  {
+    "en": "ColliderDistance2D",
+    "zh": "二维碰撞距离",
+    "domains": [
+      "engine-13"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "colliderdistance2d"
+  },
+  {
+    "en": "ContactPoint2D",
+    "zh": "二维接触点",
+    "domains": [
+      "engine-13"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "contactpoint2d"
+  },
+  {
+    "en": "Effector2D",
+    "zh": "二维效应器",
+    "domains": [
+      "engine-13"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "effector2d"
+  },
+  {
+    "en": "AreaEffector2D",
+    "zh": "区域二维效应器",
+    "domains": [
+      "engine-13"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "areaeffector2d"
+  },
+  {
+    "en": "BuoyancyEffector2D",
+    "zh": "浮力二维效应器",
+    "domains": [
+      "engine-13"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "buoyancyeffector2d"
+  },
+  {
+    "en": "PointEffector2D",
+    "zh": "点二维效应器",
+    "domains": [
+      "engine-13"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "pointeffector2d"
+  },
+  {
+    "en": "PlatformEffector2D",
+    "zh": "平台二维效应器",
+    "domains": [
+      "engine-13"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "platformeffector2d"
+  },
+  {
+    "en": "SurfaceEffector2D",
+    "zh": "表面二维效应器",
+    "domains": [
+      "engine-13"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "surfaceeffector2d"
+  },
+  {
+    "en": "FixedJoint2D",
+    "zh": "二维固定关节",
+    "domains": [
+      "engine-13"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "fixedjoint2d"
+  },
+  {
+    "en": "HingeJoint2D",
+    "zh": "二维铰链关节",
+    "domains": [
+      "engine-13"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "hingejoint2d"
+  },
+  {
+    "en": "DistanceJoint2D",
+    "zh": "二维距离关节",
+    "domains": [
+      "engine-13"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "distancejoint2d"
+  },
+  {
+    "en": "SpringJoint2D",
+    "zh": "二维弹簧关节",
+    "domains": [
+      "engine-13"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "springjoint2d"
+  },
+  {
+    "en": "SliderJoint2D",
+    "zh": "二维滑动关节",
+    "domains": [
+      "engine-13"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "sliderjoint2d"
+  },
+  {
+    "en": "WheelJoint2D",
+    "zh": "二维车轮关节",
+    "domains": [
+      "engine-13"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "wheeljoint2d"
+  },
+  {
+    "en": "RelativeJoint2D",
+    "zh": "二维相对关节",
+    "domains": [
+      "engine-13"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "relativejoint2d"
+  },
+  {
+    "en": "Friction Joint2D",
+    "zh": "二维摩擦关节",
+    "domains": [
+      "engine-13"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "friction-joint2d"
+  },
+  {
+    "en": "TargetJoint2D",
+    "zh": "二维目标关节",
+    "domains": [
+      "engine-13"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "targetjoint2d"
+  },
+  {
+    "en": "PhysicsMaterialCombine",
+    "zh": "物理材质合并",
+    "domains": [
+      "engine-13"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "physicsmaterialcombine"
+  },
+  {
+    "en": "CollisionDetectionMode",
+    "zh": "碰撞检测模式",
+    "domains": [
+      "engine-13"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "collisiondetectionmode"
+  },
+  {
+    "en": "QueryTriggerInteraction",
+    "zh": "触发器查询交互",
+    "domains": [
+      "engine-13"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "querytriggerinteraction"
+  },
+  {
+    "en": "ContactPairHeader",
+    "zh": "接触对头",
+    "domains": [
+      "engine-13"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "contactpairheader"
+  },
+  {
+    "en": "ContactPairPoint",
+    "zh": "接触对点",
+    "domains": [
+      "engine-13"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "contactpairpoint"
+  },
+  {
+    "en": "PhysicsSceneExtensions",
+    "zh": "物理场景扩展",
+    "domains": [
+      "engine-13"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "physicssceneextensions"
+  },
+  {
+    "en": "PhysicsSceneExtensions2D",
+    "zh": "二维物理场景扩展",
+    "domains": [
+      "engine-13"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "physicssceneextensions2d"
+  },
+  {
+    "en": "PhysicsJobOptions2D",
+    "zh": "二维物理作业选项",
+    "domains": [
+      "engine-13"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "physicsjoboptions2d"
+  },
+  {
+    "en": "PhysicsShapeGroup2D",
+    "zh": "二维物理形状组",
+    "domains": [
+      "engine-13"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "physicsshapegroup2d"
+  },
+  {
+    "en": "PhysicsShape2D",
+    "zh": "二维物理形状",
+    "domains": [
+      "engine-13"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "physicsshape2d"
+  },
+  {
+    "en": "PhysicsShapeType2D",
+    "zh": "二维物理形状类型",
+    "domains": [
+      "engine-13"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "physicsshapetype2d"
+  },
+  {
+    "en": "PhysicsDebugWindow",
+    "zh": "物理调试窗口",
+    "domains": [
+      "engine-13"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "physicsdebugwindow"
+  },
+  {
+    "en": "PhysicsContactEvent",
+    "zh": "物理接触事件",
+    "domains": [
+      "engine-13"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "physicscontactevent"
+  },
+  {
+    "en": "PhysicsCallbacks",
+    "zh": "物理回调",
+    "domains": [
+      "engine-13"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "physicscallbacks"
+  },
+  {
+    "en": "TriggerCallbacks",
+    "zh": "触发器回调",
+    "domains": [
+      "engine-13"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "triggercallbacks"
+  },
+  {
+    "en": "Principled BSDF",
+    "zh": "原理化BSDF",
+    "domains": [
+      "engine-16"
+    ],
+    "technologies": [
+      "blender"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "principled-bsdf"
+  },
+  {
+    "en": "Shader to RGB",
+    "zh": "着色器转RGB",
+    "domains": [
+      "engine-16"
+    ],
+    "technologies": [
+      "blender"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "shader-to-rgb"
+  },
+  {
+    "en": "Mix Shader",
+    "zh": "混合着色器",
+    "domains": [
+      "engine-16"
+    ],
+    "technologies": [
+      "blender"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "mix-shader"
+  },
+  {
+    "en": "Add Shader",
+    "zh": "相加着色器",
+    "domains": [
+      "engine-16"
+    ],
+    "technologies": [
+      "blender"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "add-shader"
+  },
+  {
+    "en": "Emission Shader",
+    "zh": "自发光着色器",
+    "domains": [
+      "engine-16"
+    ],
+    "technologies": [
+      "blender"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "emission-shader"
+  },
+  {
+    "en": "Transparent BSDF",
+    "zh": "透明BSDF",
+    "domains": [
+      "engine-16"
+    ],
+    "technologies": [
+      "blender"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "transparent-bsdf"
+  },
+  {
+    "en": "Glossy BSDF",
+    "zh": "光泽BSDF",
+    "domains": [
+      "engine-16"
+    ],
+    "technologies": [
+      "blender"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "glossy-bsdf"
+  },
+  {
+    "en": "Refraction BSDF",
+    "zh": "折射BSDF",
+    "domains": [
+      "engine-16"
+    ],
+    "technologies": [
+      "blender"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "refraction-bsdf"
+  },
+  {
+    "en": "OpenXR System",
+    "zh": "OpenXR系统",
+    "domains": [
+      "engine-xr-2"
+    ],
+    "technologies": [
+      "openxr"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "openxr-system"
+  },
+  {
+    "en": "OpenXR View",
+    "zh": "OpenXR视图",
+    "domains": [
+      "engine-xr-2"
+    ],
+    "technologies": [
+      "openxr"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "openxr-view"
+  },
+  {
+    "en": "OpenXR Swapchain",
+    "zh": "OpenXR交换链",
+    "domains": [
+      "engine-xr-2"
+    ],
+    "technologies": [
+      "openxr"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "openxr-swapchain"
+  },
+  {
+    "en": "OpenXR Interaction Profile",
+    "zh": "OpenXR交互配置",
+    "domains": [
+      "engine-xr-2"
+    ],
+    "technologies": [
+      "openxr"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "openxr-interaction-profile"
+  },
+  {
+    "en": "OpenXR Compositor",
+    "zh": "OpenXR合成器",
+    "domains": [
+      "engine-xr-2"
+    ],
+    "technologies": [
+      "openxr"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "openxr-compositor"
+  },
+  {
+    "en": "OpenXR Reference Space",
+    "zh": "OpenXR参考空间",
+    "domains": [
+      "engine-xr-2"
+    ],
+    "technologies": [
+      "openxr"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "openxr-reference-space"
+  },
+  {
+    "en": "OpenXR View Configuration",
+    "zh": "OpenXR视图配置",
+    "domains": [
+      "engine-xr-2"
+    ],
+    "technologies": [
+      "openxr"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "openxr-view-configuration"
+  },
+  {
+    "en": "XR_EXT_hand_tracking",
+    "zh": "XR手部追踪扩展",
+    "domains": [
+      "engine-xr-2"
+    ],
+    "technologies": [
+      "openxr"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "xr-ext-hand-tracking"
+  },
+  {
+    "en": "XR_EXT_eye_gaze_interaction",
+    "zh": "XR注视交互扩展",
+    "domains": [
+      "engine-xr-2"
+    ],
+    "technologies": [
+      "openxr"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "xr-ext-eye-gaze-interaction"
+  },
+  {
+    "en": "XR_EXT_hand_interaction",
+    "zh": "XR手部交互扩展",
+    "domains": [
+      "engine-xr-2"
+    ],
+    "technologies": [
+      "openxr"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "xr-ext-hand-interaction"
+  },
+  {
+    "en": "XR_EXT_palm_pose",
+    "zh": "XR掌部姿态扩展",
+    "domains": [
+      "engine-xr-2"
+    ],
+    "technologies": [
+      "openxr"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "xr-ext-palm-pose"
+  },
+  {
+    "en": "XR_EXT_active_action_set_priority",
+    "zh": "XR动作集优先级扩展",
+    "domains": [
+      "engine-xr-2"
+    ],
+    "technologies": [
+      "openxr"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "xr-ext-active-action-set-priority"
+  },
+  {
+    "en": "XR_EXT_local_floor",
+    "zh": "XR本地地板扩展",
+    "domains": [
+      "engine-xr-2"
+    ],
+    "technologies": [
+      "openxr"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "xr-ext-local-floor"
+  },
+  {
+    "en": "XR_EXT_stage_bounds",
+    "zh": "XR舞台边界扩展",
+    "domains": [
+      "engine-xr-2"
+    ],
+    "technologies": [
+      "openxr"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "xr-ext-stage-bounds"
+  },
+  {
+    "en": "XR_EXT spatial entity",
+    "zh": "XR空间实体扩展",
+    "domains": [
+      "engine-xr-2"
+    ],
+    "technologies": [
+      "openxr"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "xr-ext-spatial-entity"
+  },
+  {
+    "en": "XR_MSFT_spatial_anchor",
+    "zh": "XR微软空间锚点扩展",
+    "domains": [
+      "engine-xr-2"
+    ],
+    "technologies": [
+      "openxr"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "xr-msft-spatial-anchor"
+  },
+  {
+    "en": "XR_FB_spatial_entity",
+    "zh": "XR脸书空间实体扩展",
+    "domains": [
+      "engine-xr-2"
+    ],
+    "technologies": [
+      "openxr"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "xr-fb-spatial-entity"
+  },
+  {
+    "en": "XR_KHR_composition_layer_depth",
+    "zh": "深度合成层扩展",
+    "domains": [
+      "engine-xr-2"
+    ],
+    "technologies": [
+      "openxr"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "xr-khr-composition-layer-depth"
+  },
+  {
+    "en": "XR_KHR_visibility_mask",
+    "zh": "可见性遮罩扩展",
+    "domains": [
+      "engine-xr-2"
+    ],
+    "technologies": [
+      "openxr"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "xr-khr-visibility-mask"
+  },
+  {
+    "en": "XR_KHR_convert_timespec_time",
+    "zh": "时间转换扩展",
+    "domains": [
+      "engine-xr-2"
+    ],
+    "technologies": [
+      "openxr"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "xr-khr-convert-timespec-time"
+  },
+  {
+    "en": "XR_EXTX_overlay",
+    "zh": "覆盖层扩展",
+    "domains": [
+      "engine-xr-2"
+    ],
+    "technologies": [
+      "openxr"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "xr-extx-overlay"
+  },
+  {
+    "en": "XR_EXT_debug_utils",
+    "zh": "调试工具扩展",
+    "domains": [
+      "engine-xr-2"
+    ],
+    "technologies": [
+      "openxr"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "xr-ext-debug-utils"
+  }
+]

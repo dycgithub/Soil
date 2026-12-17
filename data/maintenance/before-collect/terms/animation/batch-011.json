@@ -1,0 +1,1174 @@
+[
+  {
+    "en": "Smooth Binding",
+    "zh": "平滑绑定",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "smooth-binding"
+  },
+  {
+    "en": "Envelope Skinning",
+    "zh": "包络蒙皮",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "envelope-skinning"
+  },
+  {
+    "en": "Prune Weights",
+    "zh": "修剪权重",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "prune-weights"
+  },
+  {
+    "en": "Mirror Weights",
+    "zh": "镜像权重",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "mirror-weights"
+  },
+  {
+    "en": "Delta Mush",
+    "zh": "增量平滑变形",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "delta-mush"
+  },
+  {
+    "en": "Skin Sliding",
+    "zh": "皮肤滑动",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "skin-sliding"
+  },
+  {
+    "en": "Muscle Simulation",
+    "zh": "肌肉模拟",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "muscle-simulation"
+  },
+  {
+    "en": "Bulge Compensation",
+    "zh": "鼓胀补偿",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "bulge-compensation"
+  },
+  {
+    "en": "Corrective Sculpting",
+    "zh": "修形雕刻",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "corrective-sculpting"
+  },
+  {
+    "en": "Space Switching",
+    "zh": "空间切换",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "space-switching"
+  },
+  {
+    "en": "IK/FK Switching",
+    "zh": "正逆运动学切换",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "ik-fk-switching"
+  },
+  {
+    "en": "IK/FK Matching",
+    "zh": "正逆运动学对齐",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "ik-fk-matching"
+  },
+  {
+    "en": "Stretchy IK",
+    "zh": "可拉伸逆运动学",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "stretchy-ik"
+  },
+  {
+    "en": "Soft IK",
+    "zh": "柔性逆运动学",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "soft-ik"
+  },
+  {
+    "en": "Full Body IK",
+    "zh": "全身逆运动学",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "full-body-ik"
+  },
+  {
+    "en": "Multi-Effector IK",
+    "zh": "多末端逆运动学",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "multi-effector-ik"
+  },
+  {
+    "en": "Bone Parenting",
+    "zh": "骨骼父级绑定",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "bone-parenting"
+  },
+  {
+    "en": "Bone Mirroring",
+    "zh": "骨骼镜像",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "bone-mirroring"
+  },
+  {
+    "en": "Set Driven Key",
+    "zh": "设置驱动关键帧",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "set-driven-key"
+  },
+  {
+    "en": "Constraint Baking",
+    "zh": "约束烘焙",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "constraint-baking"
+  },
+  {
+    "en": "Transform Matching",
+    "zh": "变换匹配",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "transform-matching"
+  },
+  {
+    "en": "Matrix Rigging",
+    "zh": "矩阵绑定",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "matrix-rigging"
+  },
+  {
+    "en": "Procedural Rigging",
+    "zh": "程序化绑定",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "procedural-rigging"
+  },
+  {
+    "en": "Auto Rigging",
+    "zh": "自动绑定",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "auto-rigging"
+  },
+  {
+    "en": "Modular Rigging",
+    "zh": "模块化绑定",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "modular-rigging"
+  },
+  {
+    "en": "Retarget Pose",
+    "zh": "重定向姿势",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "retarget-pose"
+  },
+  {
+    "en": "Joint Mapping",
+    "zh": "关节映射",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "joint-mapping"
+  },
+  {
+    "en": "Additive Rotation",
+    "zh": "叠加旋转",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "additive-rotation"
+  },
+  {
+    "en": "Rotation Order",
+    "zh": "旋转顺序",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "rotation-order"
+  },
+  {
+    "en": "Gimbal Lock",
+    "zh": "万向锁",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "gimbal-lock"
+  },
+  {
+    "en": "Quaternion Rotation",
+    "zh": "四元数旋转",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "quaternion-rotation"
+  },
+  {
+    "en": "Euler Rotation",
+    "zh": "欧拉旋转",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "euler-rotation"
+  },
+  {
+    "en": "Swing-Twist Decomposition",
+    "zh": "摆动扭转分解",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "swing-twist-decomposition"
+  },
+  {
+    "en": "Point Constraint",
+    "zh": "点约束",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "point-constraint"
+  },
+  {
+    "en": "Orient Constraint",
+    "zh": "朝向约束",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "orient-constraint"
+  },
+  {
+    "en": "Scale Constraint",
+    "zh": "缩放约束",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "scale-constraint"
+  },
+  {
+    "en": "Pole Vector Constraint",
+    "zh": "极向量约束",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "pole-vector-constraint"
+  },
+  {
+    "en": "Path Constraint",
+    "zh": "路径约束",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "path-constraint"
+  },
+  {
+    "en": "Surface Constraint",
+    "zh": "表面约束",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "surface-constraint"
+  },
+  {
+    "en": "Distance Constraint",
+    "zh": "距离约束",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "distance-constraint"
+  },
+  {
+    "en": "Limit Rotation Constraint",
+    "zh": "限制旋转约束",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "limit-rotation-constraint"
+  },
+  {
+    "en": "Limit Location Constraint",
+    "zh": "限制位置约束",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "limit-location-constraint"
+  },
+  {
+    "en": "Copy Transforms Constraint",
+    "zh": "复制变换约束",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "copy-transforms-constraint"
+  },
+  {
+    "en": "Child Of Constraint",
+    "zh": "子级约束",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "child-of-constraint"
+  },
+  {
+    "en": "Stretch To Constraint",
+    "zh": "拉伸至约束",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "stretch-to-constraint"
+  },
+  {
+    "en": "Damped Track Constraint",
+    "zh": "阻尼追踪约束",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "damped-track-constraint"
+  },
+  {
+    "en": "Locked Track Constraint",
+    "zh": "锁定追踪约束",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "locked-track-constraint"
+  },
+  {
+    "en": "Track To Constraint",
+    "zh": "跟踪至约束",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "track-to-constraint"
+  },
+  {
+    "en": "Shrinkwrap Constraint",
+    "zh": "缩裹约束",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "shrinkwrap-constraint"
+  },
+  {
+    "en": "Transformation Constraint",
+    "zh": "变换映射约束",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "transformation-constraint"
+  },
+  {
+    "en": "Clamp To Constraint",
+    "zh": "钳制到曲线约束",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "clamp-to-constraint"
+  },
+  {
+    "en": "Armature Constraint",
+    "zh": "骨架约束",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "armature-constraint"
+  },
+  {
+    "en": "Maintain Offset",
+    "zh": "保持偏移",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "maintain-offset"
+  },
+  {
+    "en": "Constraint Influence",
+    "zh": "约束影响度",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "constraint-influence"
+  },
+  {
+    "en": "Solver Iterations",
+    "zh": "求解迭代次数",
+    "domains": [
+      "animation-23",
+      "engine-3",
+      "engine-13"
+    ],
+    "technologies": [
+      "animation",
+      "physics-engine"
+    ],
+    "types": [
+      "component",
+      "parameter"
+    ],
+    "aliases": [
+      "Solver Iteration"
+    ],
+    "id": "solver-iterations"
+  },
+  {
+    "en": "Cyclic Coordinate Descent",
+    "zh": "循环坐标下降法",
+    "domains": [
+      "animation-24",
+      "cs-2",
+      "cs-16"
+    ],
+    "technologies": [
+      "animation",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "cyclic-coordinate-descent"
+  },
+  {
+    "en": "FABRIK",
+    "zh": "前后向迭代逆运动学",
+    "domains": [
+      "animation-24",
+      "cs-2",
+      "cs-16"
+    ],
+    "technologies": [
+      "animation",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "fabrik"
+  },
+  {
+    "en": "Jacobian Transpose",
+    "zh": "雅可比转置法",
+    "domains": [
+      "animation-24",
+      "cs-2",
+      "cs-16"
+    ],
+    "technologies": [
+      "animation",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "jacobian-transpose"
+  },
+  {
+    "en": "Damped Least Squares",
+    "zh": "阻尼最小二乘法",
+    "domains": [
+      "animation-24",
+      "cs-2",
+      "cs-16"
+    ],
+    "technologies": [
+      "animation",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "damped-least-squares"
+  },
+  {
+    "en": "Jacobian Pseudoinverse",
+    "zh": "雅可比伪逆法",
+    "domains": [
+      "animation-24",
+      "cs-2",
+      "cs-16"
+    ],
+    "technologies": [
+      "animation",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "jacobian-pseudoinverse"
+  },
+  {
+    "en": "Analytical IK",
+    "zh": "解析逆运动学",
+    "domains": [
+      "animation-24",
+      "cs-2",
+      "cs-16"
+    ],
+    "technologies": [
+      "animation",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "analytical-ik"
+  },
+  {
+    "en": "Numerical IK",
+    "zh": "数值逆运动学",
+    "domains": [
+      "animation-24",
+      "cs-2",
+      "cs-16"
+    ],
+    "technologies": [
+      "animation",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "numerical-ik"
+  },
+  {
+    "en": "Pose Search",
+    "zh": "姿势检索",
+    "domains": [
+      "animation-24",
+      "cs-2",
+      "cs-16"
+    ],
+    "technologies": [
+      "animation",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "pose-search"
+  },
+  {
+    "en": "Trajectory Matching",
+    "zh": "轨迹匹配",
+    "domains": [
+      "animation-24",
+      "cs-2",
+      "cs-16"
+    ],
+    "technologies": [
+      "animation",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "trajectory-matching"
+  },
+  {
+    "en": "Dynamic Time Warping",
+    "zh": "动态时间规整",
+    "domains": [
+      "animation-24",
+      "cs-2",
+      "cs-16"
+    ],
+    "technologies": [
+      "animation",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "dynamic-time-warping"
+  },
+  {
+    "en": "Kalman Filter",
+    "zh": "卡尔曼滤波",
+    "domains": [
+      "animation-24",
+      "cs-2",
+      "cs-16"
+    ],
+    "technologies": [
+      "animation",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "kalman-filter"
+  },
+  {
+    "en": "One Euro Filter",
+    "zh": "一欧元滤波器",
+    "domains": [
+      "animation-24",
+      "cs-2",
+      "cs-16"
+    ],
+    "technologies": [
+      "animation",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "one-euro-filter"
+  },
+  {
+    "en": "Mass-Spring System",
+    "zh": "质点弹簧系统",
+    "domains": [
+      "animation-24",
+      "cs-2",
+      "cs-16"
+    ],
+    "technologies": [
+      "animation",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "mass-spring-system"
+  },
+  {
+    "en": "Radial Basis Function",
+    "zh": "径向基函数",
+    "domains": [
+      "animation-24",
+      "cs-2",
+      "cs-16"
+    ],
+    "technologies": [
+      "animation",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "radial-basis-function"
+  },
+  {
+    "en": "Quintic Polynomial",
+    "zh": "五次多项式",
+    "domains": [
+      "animation-24",
+      "cs-2",
+      "cs-16"
+    ],
+    "technologies": [
+      "animation",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "quintic-polynomial"
+  },
+  {
+    "en": "Absolute Shape Keys",
+    "zh": "绝对形态键",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "absolute-shape-keys"
+  },
+  {
+    "en": "Relative Shape Keys",
+    "zh": "相对形态键",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "relative-shape-keys"
+  },
+  {
+    "en": "In-Between Shapes",
+    "zh": "中间变形形状",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "in-between-shapes"
+  },
+  {
+    "en": "Shape Interpolation",
+    "zh": "形态插值",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "shape-interpolation"
+  },
+  {
+    "en": "Shape Transfer",
+    "zh": "形态传递",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "shape-transfer"
+  },
+  {
+    "en": "Mesh Deformation",
+    "zh": "网格形变",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "mesh-deformation"
+  },
+  {
+    "en": "Cage Deformation",
+    "zh": "笼形变形",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "cage-deformation"
+  },
+  {
+    "en": "Wire Deformer",
+    "zh": "线变形器",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "wire-deformer"
+  },
+  {
+    "en": "Cluster Deformer",
+    "zh": "簇变形器",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "cluster-deformer"
+  },
+  {
+    "en": "Wrap Deformer",
+    "zh": "包裹变形器",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "wrap-deformer"
+  }
+]

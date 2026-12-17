@@ -1,0 +1,12 @@
+[
+{"id": "entitycommandbuffer-parallelwriter", "en": "EntityCommandBuffer.ParallelWriter", "zh": "实体命令缓冲并行写入器", "domains": ["19ECS"], "types": ["component"], "technologies": ["unity"]},
+{"id": "entityquery-calculateentitycount", "en": "EntityQuery.CalculateEntityCount", "zh": "实体查询计数", "domains": ["19ECS"], "types": ["component"], "technologies": ["unity"]},
+{"id": "entityquery-toentityarray", "en": "EntityQuery.ToEntityArray", "zh": "实体查询实体数组", "domains": ["19ECS"], "types": ["component"], "technologies": ["unity"]},
+{"id": "entityquery-tocomponentdataarray", "en": "EntityQuery.ToComponentDataArray", "zh": "实体查询组件数组", "domains": ["19ECS"], "types": ["component"], "technologies": ["unity"]},
+{"id": "entitymanager-createentity", "en": "EntityManager.CreateEntity", "zh": "实体管理器创建实体", "domains": ["19ECS"], "types": ["component"], "technologies": ["unity"]},
+{"id": "entitymanager-instantiate", "en": "EntityManager.Instantiate", "zh": "实体管理器实例化", "domains": ["19ECS"], "types": ["component"], "technologies": ["unity"]},
+{"id": "entitymanager-destroyentity", "en": "EntityManager.DestroyEntity", "zh": "实体管理器销毁", "domains": ["19ECS"], "types": ["component"], "technologies": ["unity"]},
+{"id": "entitymanager-addcomponent", "en": "EntityManager.AddComponent", "zh": "实体管理器添加组件", "domains": ["19ECS"], "types": ["component"], "technologies": ["unity"]},
+{"id": "entitymanager-setcomponentdata", "en": "EntityManager.SetComponentData", "zh": "实体管理器设置组件", "domains": ["19ECS"], "types": ["component"], "technologies": ["unity"]},
+{"id": "entitymanager-getcomponentdata", "en": "EntityManager.GetComponentData", "zh": "实体管理器获取组件", "domains": ["19ECS"], "types": ["component"], "technologies": ["unity"]}
+]

@@ -1,0 +1,1122 @@
+[
+  {
+    "en": "Array Pool",
+    "zh": "数组池",
+    "domains": [
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "array-pool"
+  },
+  {
+    "en": "Generic Math Interface",
+    "zh": "泛型数学接口",
+    "domains": [
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "generic-math-interface"
+  },
+  {
+    "en": "Frozen Dictionary",
+    "zh": "冻结字典",
+    "domains": [
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "frozen-dictionary"
+  },
+  {
+    "en": "Immutable Collection",
+    "zh": "不可变集合",
+    "domains": [
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "immutable-collection"
+  },
+  {
+    "en": "Channel Reader",
+    "zh": "通道读取器",
+    "domains": [
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "channel-reader"
+  },
+  {
+    "en": "Channel Writer",
+    "zh": "通道写入器",
+    "domains": [
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "channel-writer"
+  },
+  {
+    "en": "Cancellation Registration",
+    "zh": "取消注册",
+    "domains": [
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cancellation-registration"
+  },
+  {
+    "en": "Exception Filter",
+    "zh": "异常筛选器",
+    "domains": [
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "exception-filter"
+  },
+  {
+    "en": "C++ Allocator Traits",
+    "zh": "分配器特征",
+    "domains": [
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "c-allocator-traits"
+  },
+  {
+    "en": "Iterator Category",
+    "zh": "迭代器类别",
+    "domains": [
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "iterator-category"
+  },
+  {
+    "en": "Contiguous Iterator",
+    "zh": "连续迭代器",
+    "domains": [
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "contiguous-iterator"
+  },
+  {
+    "en": "Sentinel Type",
+    "zh": "哨兵类型",
+    "domains": [
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "sentinel-type"
+  },
+  {
+    "en": "Format String",
+    "zh": "格式字符串",
+    "domains": [
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "format-string"
+  },
+  {
+    "en": "Source Location",
+    "zh": "源位置",
+    "domains": [
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "source-location"
+  },
+  {
+    "en": "Expected Type",
+    "zh": "expected类型",
+    "domains": [
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "expected-type"
+  },
+  {
+    "en": "Once Cell",
+    "zh": "一次单元",
+    "domains": [
+      "software-rust"
+    ],
+    "technologies": [
+      "rust"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "once-cell"
+  },
+  {
+    "en": "Lazy Lock",
+    "zh": "惰性锁",
+    "domains": [
+      "software-rust"
+    ],
+    "technologies": [
+      "rust"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "lazy-lock"
+  },
+  {
+    "en": "Atomic Ordering",
+    "zh": "原子序",
+    "domains": [
+      "software-rust"
+    ],
+    "technologies": [
+      "rust"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "atomic-ordering"
+  },
+  {
+    "en": "Acquire Ordering",
+    "zh": "获取序",
+    "domains": [
+      "software-rust"
+    ],
+    "technologies": [
+      "rust"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "acquire-ordering"
+  },
+  {
+    "en": "Release Ordering",
+    "zh": "释放序",
+    "domains": [
+      "software-rust"
+    ],
+    "technologies": [
+      "rust"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "release-ordering"
+  },
+  {
+    "en": "SeqCst Ordering",
+    "zh": "顺序一致序",
+    "domains": [
+      "software-rust"
+    ],
+    "technologies": [
+      "rust"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "seqcst-ordering"
+  },
+  {
+    "en": "Thread Scope",
+    "zh": "线程作用域",
+    "domains": [
+      "software-rust"
+    ],
+    "technologies": [
+      "rust"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "thread-scope"
+  },
+  {
+    "en": "Python Threading Lock",
+    "zh": "Python线程锁",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "python-threading-lock"
+  },
+  {
+    "en": "Python RLock",
+    "zh": "Python可重入锁",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "python-rlock"
+  },
+  {
+    "en": "Python Semaphore",
+    "zh": "Python信号量",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "python-semaphore"
+  },
+  {
+    "en": "Python Barrier",
+    "zh": "Python屏障",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "python-barrier"
+  },
+  {
+    "en": "Thread Event",
+    "zh": "线程事件",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "thread-event"
+  },
+  {
+    "en": "Queue Join",
+    "zh": "队列连接",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "queue-join"
+  },
+  {
+    "en": "Asyncio Lock",
+    "zh": "asyncio锁",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "asyncio-lock"
+  },
+  {
+    "en": "Asyncio Semaphore",
+    "zh": "asyncio信号量",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "asyncio-semaphore"
+  },
+  {
+    "en": "Asyncio Condition",
+    "zh": "asyncio条件变量",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "asyncio-condition"
+  },
+  {
+    "en": "Asyncio Barrier",
+    "zh": "asyncio屏障",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "asyncio-barrier"
+  },
+  {
+    "en": "C# Lock Statement",
+    "zh": "lock语句",
+    "domains": [
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "c-lock-statement"
+  },
+  {
+    "en": "Monitor Wait",
+    "zh": "Monitor等待",
+    "domains": [
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "monitor-wait"
+  },
+  {
+    "en": "Monitor Pulse",
+    "zh": "Monitor通知",
+    "domains": [
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "monitor-pulse"
+  },
+  {
+    "en": "Semaphore Slim",
+    "zh": "轻量信号量",
+    "domains": [
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "semaphore-slim"
+  },
+  {
+    "en": "Reader Writer Lock Slim",
+    "zh": "轻量读写锁",
+    "domains": [
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "reader-writer-lock-slim"
+  },
+  {
+    "en": "Spin Wait",
+    "zh": "自旋等待",
+    "domains": [
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "spin-wait"
+  },
+  {
+    "en": "Thread Volatile",
+    "zh": "线程易失访问",
+    "domains": [
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "thread-volatile"
+  },
+  {
+    "en": "Interlocked Operation",
+    "zh": "交错操作",
+    "domains": [
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "interlocked-operation"
+  },
+  {
+    "en": "Async Local",
+    "zh": "异步本地存储",
+    "domains": [
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "async-local"
+  },
+  {
+    "en": "C++ Jthread",
+    "zh": "jthread线程",
+    "domains": [
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "c-jthread"
+  },
+  {
+    "en": "Stop Source",
+    "zh": "停止源",
+    "domains": [
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "stop-source"
+  },
+  {
+    "en": "Latch",
+    "zh": "闩锁",
+    "domains": [
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "latch"
+  },
+  {
+    "en": "Barrier",
+    "zh": "屏障",
+    "domains": [
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "barrier"
+  },
+  {
+    "en": "Count Down Latch",
+    "zh": "倒计数闩锁",
+    "domains": [
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "count-down-latch"
+  },
+  {
+    "en": "Synchronized Value",
+    "zh": "同步值",
+    "domains": [
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "synchronized-value"
+  },
+  {
+    "en": "Scoped Lock",
+    "zh": "作用域锁",
+    "domains": [
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "scoped-lock"
+  },
+  {
+    "en": "Rust Panic Hook",
+    "zh": "panic钩子",
+    "domains": [
+      "software-rust"
+    ],
+    "technologies": [
+      "rust"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "rust-panic-hook"
+  },
+  {
+    "en": "Rust Backtrace",
+    "zh": "Rust回溯",
+    "domains": [
+      "software-rust"
+    ],
+    "technologies": [
+      "rust"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "rust-backtrace"
+  },
+  {
+    "en": "Cargo Test Harness",
+    "zh": "Cargo测试线束",
+    "domains": [
+      "software-rust"
+    ],
+    "technologies": [
+      "rust"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cargo-test-harness"
+  },
+  {
+    "en": "Cargo Workspace",
+    "zh": "Cargo工作空间",
+    "domains": [
+      "software-rust"
+    ],
+    "technologies": [
+      "rust"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cargo-workspace"
+  },
+  {
+    "en": "Cargo Build Script",
+    "zh": "Cargo构建脚本",
+    "domains": [
+      "software-rust"
+    ],
+    "technologies": [
+      "rust"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cargo-build-script"
+  },
+  {
+    "en": "Cargo Feature Unification",
+    "zh": "Cargo特性统一",
+    "domains": [
+      "software-rust"
+    ],
+    "technologies": [
+      "rust"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cargo-feature-unification"
+  },
+  {
+    "en": "Rustfmt Formatter",
+    "zh": "Rustfmt格式化器",
+    "domains": [
+      "software-rust"
+    ],
+    "technologies": [
+      "rust"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "rustfmt-formatter"
+  },
+  {
+    "en": "Clippy Lint",
+    "zh": "Clippy检查",
+    "domains": [
+      "software-rust"
+    ],
+    "technologies": [
+      "rust"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "clippy-lint"
+  },
+  {
+    "en": "Miri Interpreter",
+    "zh": "Miri解释器",
+    "domains": [
+      "software-rust"
+    ],
+    "technologies": [
+      "rust"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "miri-interpreter"
+  },
+  {
+    "en": "Address Sanitizer",
+    "zh": "地址消毒器",
+    "domains": [
+      "software-rust"
+    ],
+    "technologies": [
+      "rust"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "address-sanitizer"
+  },
+  {
+    "en": "Python Debugger",
+    "zh": "Python调试器",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "python-debugger"
+  },
+  {
+    "en": "Breakpoint Hook",
+    "zh": "断点钩子",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "breakpoint-hook"
+  },
+  {
+    "en": "Trace Function",
+    "zh": "跟踪函数",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "trace-function"
+  },
+  {
+    "en": "Profile Function",
+    "zh": "剖析函数",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "profile-function"
+  },
+  {
+    "en": "Logging Handler",
+    "zh": "日志处理器",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "logging-handler"
+  },
+  {
+    "en": "Logging Filter",
+    "zh": "日志过滤器",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "logging-filter"
+  },
+  {
+    "en": "Warnings Filter",
+    "zh": "警告过滤器",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "warnings-filter"
+  },
+  {
+    "en": "faulthandler",
+    "zh": "故障处理器",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "faulthandler"
+  },
+  {
+    "en": "Resource Tracker",
+    "zh": "资源跟踪器",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "resource-tracker"
+  },
+  {
+    "en": "Coverage Measurement",
+    "zh": "覆盖率测量",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "coverage-measurement"
+  },
+  {
+    "en": "C# DebuggerDisplay",
+    "zh": "DebuggerDisplay特性",
+    "domains": [
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "c-debuggerdisplay"
+  },
+  {
+    "en": "Conditional Attribute",
+    "zh": "Conditional特性",
+    "domains": [
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "conditional-attribute"
+  },
+  {
+    "en": "Caller Member Name",
+    "zh": "调用方成员名",
+    "domains": [
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "caller-member-name"
+  },
+  {
+    "en": "Caller File Path",
+    "zh": "调用方文件路径",
+    "domains": [
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "caller-file-path"
+  },
+  {
+    "en": "Caller Line Number",
+    "zh": "调用方行号",
+    "domains": [
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "caller-line-number"
+  },
+  {
+    "en": "Debug Assert",
+    "zh": "调试断言",
+    "domains": [
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "debug-assert"
+  },
+  {
+    "en": "Trace Source",
+    "zh": "跟踪源",
+    "domains": [
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "trace-source"
+  },
+  {
+    "en": "EventSource",
+    "zh": "事件源",
+    "domains": [
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "eventsource"
+  },
+  {
+    "en": "Diagnostic Listener",
+    "zh": "诊断侦听器",
+    "domains": [
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "diagnostic-listener"
+  },
+  {
+    "en": "Activity Source",
+    "zh": "活动源",
+    "domains": [
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "activity-source"
+  },
+  {
+    "en": "C++ Sanitizer",
+    "zh": "消毒器",
+    "domains": [
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "c-sanitizer"
+  },
+  {
+    "en": "UndefinedBehaviorSanitizer",
+    "zh": "未定义行为消毒器",
+    "domains": [
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "undefinedbehaviorsanitizer"
+  }
+]

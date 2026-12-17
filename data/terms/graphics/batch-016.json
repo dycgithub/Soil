@@ -1,0 +1,1193 @@
+[
+  {
+    "en": "Interreflection",
+    "zh": "相互反射",
+    "domains": [
+      "graphics-21",
+      "graphics-11"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "interreflection"
+  },
+  {
+    "en": "Anisotropic Highlight",
+    "zh": "各向异性高光",
+    "domains": [
+      "graphics-21",
+      "graphics-11"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "anisotropic-highlight"
+  },
+  {
+    "en": "Specular Tint",
+    "zh": "高光染色",
+    "domains": [
+      "graphics-21",
+      "graphics-11"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "specular-tint"
+  },
+  {
+    "en": "Specular Albedo",
+    "zh": "镜面反照率",
+    "domains": [
+      "graphics-21",
+      "graphics-11"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "specular-albedo"
+  },
+  {
+    "en": "Fresnel Term",
+    "zh": "菲涅尔项",
+    "domains": [
+      "graphics-21",
+      "graphics-11"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "fresnel-term"
+  },
+  {
+    "en": "Geometry Term",
+    "zh": "几何项",
+    "domains": [
+      "graphics-21",
+      "graphics-11"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "geometry-term"
+  },
+  {
+    "en": "Microfacet Normal",
+    "zh": "微表面法线",
+    "domains": [
+      "graphics-21",
+      "graphics-11"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "microfacet-normal"
+  },
+  {
+    "en": "Microfacet Slope",
+    "zh": "微表面坡度",
+    "domains": [
+      "graphics-21",
+      "graphics-11"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "microfacet-slope"
+  },
+  {
+    "en": "Microfacet Shadowing",
+    "zh": "微表面阴影",
+    "domains": [
+      "graphics-21",
+      "graphics-11"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "microfacet-shadowing"
+  },
+  {
+    "en": "Visible Normal Distribution",
+    "zh": "可见法线分布",
+    "domains": [
+      "graphics-21",
+      "graphics-11"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "visible-normal-distribution"
+  },
+  {
+    "en": "Slope Distribution",
+    "zh": "坡度分布",
+    "domains": [
+      "graphics-21",
+      "graphics-11"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "slope-distribution"
+  },
+  {
+    "en": "Microfacet Multiple Scattering",
+    "zh": "微表面多次散射",
+    "domains": [
+      "graphics-21",
+      "graphics-11"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "microfacet-multiple-scattering"
+  },
+  {
+    "en": "Roughness Remapping",
+    "zh": "粗糙度重映射",
+    "domains": [
+      "graphics-21",
+      "graphics-11"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "roughness-remapping"
+  },
+  {
+    "en": "Perceptual Roughness",
+    "zh": "感知粗糙度",
+    "domains": [
+      "graphics-21",
+      "graphics-11"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "perceptual-roughness"
+  },
+  {
+    "en": "Geometric Attenuation",
+    "zh": "几何衰减",
+    "domains": [
+      "graphics-21",
+      "graphics-11"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "geometric-attenuation"
+  },
+  {
+    "en": "BRDF Integration Map",
+    "zh": "双向反射分布函数积分贴图",
+    "domains": [
+      "graphics-21",
+      "graphics-11"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "brdf-integration-map"
+  },
+  {
+    "en": "Measured BRDF",
+    "zh": "实测双向反射分布函数",
+    "domains": [
+      "graphics-21",
+      "graphics-11"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "measured-brdf"
+  },
+  {
+    "en": "Reflectance Field",
+    "zh": "反射场",
+    "domains": [
+      "graphics-21",
+      "graphics-11"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "reflectance-field"
+  },
+  {
+    "en": "Bidirectional Texture Function",
+    "zh": "双向纹理函数",
+    "domains": [
+      "graphics-21",
+      "graphics-11"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "BTF"
+    ],
+    "id": "bidirectional-texture-function"
+  },
+  {
+    "en": "Bidirectional Surface Scattering Reflectance Distribution Function",
+    "zh": "双向表面散射反射分布函数",
+    "domains": [
+      "graphics-21",
+      "graphics-11"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "BSSRDF"
+    ],
+    "id": "bidirectional-surface-scattering-reflectance-distribution-function"
+  },
+  {
+    "en": "Dielectric",
+    "zh": "电介质",
+    "domains": [
+      "graphics-21",
+      "graphics-12",
+      "electromagnetism"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "dielectric"
+  },
+  {
+    "en": "Conductor",
+    "zh": "导体",
+    "domains": [
+      "graphics-21",
+      "graphics-12"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "conductor"
+  },
+  {
+    "en": "Complex Refractive Index",
+    "zh": "复折射率",
+    "domains": [
+      "graphics-21",
+      "graphics-12"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "complex-refractive-index"
+  },
+  {
+    "en": "Relative Refractive Index",
+    "zh": "相对折射率",
+    "domains": [
+      "graphics-21",
+      "graphics-12"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "relative-refractive-index"
+  },
+  {
+    "en": "Extinction Coefficient",
+    "zh": "消光系数",
+    "domains": [
+      "graphics-21",
+      "graphics-12"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "extinction-coefficient"
+  },
+  {
+    "en": "Absorption Coefficient",
+    "zh": "吸收系数",
+    "domains": [
+      "graphics-21",
+      "graphics-12"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "absorption-coefficient"
+  },
+  {
+    "en": "Scattering Coefficient",
+    "zh": "散射系数",
+    "domains": [
+      "graphics-21",
+      "graphics-12"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "scattering-coefficient"
+  },
+  {
+    "en": "Reduced Scattering Coefficient",
+    "zh": "约化散射系数",
+    "domains": [
+      "graphics-21",
+      "graphics-12"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "reduced-scattering-coefficient"
+  },
+  {
+    "en": "Single Scattering Albedo",
+    "zh": "单次散射反照率",
+    "domains": [
+      "graphics-21",
+      "graphics-12"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "single-scattering-albedo"
+  },
+  {
+    "en": "Mean Free Path",
+    "zh": "平均自由程",
+    "domains": [
+      "graphics-21",
+      "graphics-12"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "mean-free-path"
+  },
+  {
+    "en": "Diffusion Profile",
+    "zh": "扩散剖面",
+    "domains": [
+      "graphics-21",
+      "graphics-12"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "diffusion-profile"
+  },
+  {
+    "en": "Scattering Radius",
+    "zh": "散射半径",
+    "domains": [
+      "graphics-21",
+      "graphics-12"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "scattering-radius"
+  },
+  {
+    "en": "Optical Path Length",
+    "zh": "光程",
+    "domains": [
+      "graphics-21",
+      "graphics-12"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "optical-path-length"
+  },
+  {
+    "en": "Attenuation Length",
+    "zh": "衰减长度",
+    "domains": [
+      "graphics-21",
+      "graphics-12"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "attenuation-length"
+  },
+  {
+    "en": "Thin-Walled Material",
+    "zh": "薄壁材质",
+    "domains": [
+      "graphics-21",
+      "graphics-12"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "thin-walled-material"
+  },
+  {
+    "en": "Specular Transmission",
+    "zh": "镜面透射",
+    "domains": [
+      "graphics-21",
+      "graphics-12"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "specular-transmission"
+  },
+  {
+    "en": "Diffuse Transmission",
+    "zh": "漫透射",
+    "domains": [
+      "graphics-21",
+      "graphics-12"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "diffuse-transmission"
+  },
+  {
+    "en": "Transmission Lobe",
+    "zh": "透射瓣",
+    "domains": [
+      "graphics-21",
+      "graphics-12"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "transmission-lobe"
+  },
+  {
+    "en": "Abbe Number",
+    "zh": "阿贝数",
+    "domains": [
+      "graphics-21",
+      "graphics-12"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "abbe-number"
+  },
+  {
+    "en": "Brewster's Angle",
+    "zh": "布儒斯特角",
+    "domains": [
+      "graphics-21",
+      "graphics-12",
+      "optics"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "brewster-s-angle"
+  },
+  {
+    "en": "Fresnel Transmission",
+    "zh": "菲涅尔透射",
+    "domains": [
+      "graphics-21",
+      "graphics-12"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "fresnel-transmission"
+  },
+  {
+    "en": "Polarization",
+    "zh": "偏振",
+    "domains": [
+      "graphics-21",
+      "graphics-12",
+      "optics"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "polarization"
+  },
+  {
+    "en": "Linear Polarization",
+    "zh": "线偏振",
+    "domains": [
+      "graphics-21",
+      "graphics-12"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "linear-polarization"
+  },
+  {
+    "en": "Circular Polarization",
+    "zh": "圆偏振",
+    "domains": [
+      "graphics-21",
+      "graphics-12"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "circular-polarization"
+  },
+  {
+    "en": "Dichroism",
+    "zh": "二向色性",
+    "domains": [
+      "graphics-21",
+      "graphics-12"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "dichroism"
+  },
+  {
+    "en": "Anomalous Dispersion",
+    "zh": "反常色散",
+    "domains": [
+      "graphics-21",
+      "graphics-12"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "anomalous-dispersion"
+  },
+  {
+    "en": "Normal Dispersion",
+    "zh": "正常色散",
+    "domains": [
+      "graphics-21",
+      "graphics-12"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "normal-dispersion"
+  },
+  {
+    "en": "Diffraction Grating",
+    "zh": "衍射光栅",
+    "domains": [
+      "graphics-21",
+      "graphics-12"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "diffraction-grating"
+  },
+  {
+    "en": "Interference Pattern",
+    "zh": "干涉条纹",
+    "domains": [
+      "graphics-21",
+      "graphics-12"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "interference-pattern"
+  },
+  {
+    "en": "Ashikhmin-Shirley Model",
+    "zh": "阿希赫明–雪莉模型",
+    "domains": [
+      "graphics-21"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "ashikhmin-shirley-model"
+  },
+  {
+    "en": "Lafortune Model",
+    "zh": "拉福蒂纳反射模型",
+    "domains": [
+      "graphics-21"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "lafortune-model"
+  },
+  {
+    "en": "Torrance-Sparrow Model",
+    "zh": "托兰斯–斯帕罗模型",
+    "domains": [
+      "graphics-21"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "torrance-sparrow-model"
+  },
+  {
+    "en": "Kajiya-Kay Model",
+    "zh": "卡吉亚–凯毛发模型",
+    "domains": [
+      "graphics-21"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "kajiya-kay-model"
+  },
+  {
+    "en": "Marschner Hair Model",
+    "zh": "马施纳毛发模型",
+    "domains": [
+      "graphics-21"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "marschner-hair-model"
+  },
+  {
+    "en": "Burley Diffuse",
+    "zh": "伯利漫反射模型",
+    "domains": [
+      "graphics-21"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "burley-diffuse"
+  },
+  {
+    "en": "Burley Normalized Diffusion",
+    "zh": "伯利归一化扩散模型",
+    "domains": [
+      "graphics-21"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "burley-normalized-diffusion"
+  },
+  {
+    "en": "Charlie Distribution",
+    "zh": "查理分布",
+    "domains": [
+      "graphics-21"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "charlie-distribution"
+  },
+  {
+    "en": "GTR Distribution",
+    "zh": "广义特罗布里奇–赖茨分布",
+    "domains": [
+      "graphics-21"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "gtr-distribution"
+  },
+  {
+    "en": "Blinn Distribution",
+    "zh": "布林分布",
+    "domains": [
+      "graphics-21"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "blinn-distribution"
+  },
+  {
+    "en": "Schlick-GGX Geometry Function",
+    "zh": "施利克–GGX几何函数",
+    "domains": [
+      "graphics-21"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "schlick-ggx-geometry-function"
+  },
+  {
+    "en": "Height-Correlated Smith Function",
+    "zh": "高度相关史密斯函数",
+    "domains": [
+      "graphics-21"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "height-correlated-smith-function"
+  },
+  {
+    "en": "Separable Subsurface Scattering",
+    "zh": "可分离次表面散射",
+    "domains": [
+      "graphics-21"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "separable-subsurface-scattering"
+  },
+  {
+    "en": "Screen-Space Subsurface Scattering",
+    "zh": "屏幕空间次表面散射",
+    "domains": [
+      "graphics-21"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "screen-space-subsurface-scattering"
+  },
+  {
+    "en": "Multipole Diffusion Model",
+    "zh": "多极扩散模型",
+    "domains": [
+      "graphics-21"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "multipole-diffusion-model"
+  },
+  {
+    "en": "Cauchy's Equation",
+    "zh": "柯西色散方程",
+    "domains": [
+      "graphics-21"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "cauchy-s-equation"
+  },
+  {
+    "en": "Sellmeier Equation",
+    "zh": "塞尔迈耶方程",
+    "domains": [
+      "graphics-21"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "sellmeier-equation"
+  },
+  {
+    "en": "Kubelka-Munk Model",
+    "zh": "库贝尔卡–蒙克模型",
+    "domains": [
+      "graphics-21"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "kubelka-munk-model"
+  },
+  {
+    "en": "Hapke Model",
+    "zh": "哈普克反射模型",
+    "domains": [
+      "graphics-21"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "hapke-model"
+  },
+  {
+    "en": "Participating Medium",
+    "zh": "参与介质",
+    "domains": [
+      "graphics-9",
+      "graphics-58"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "participating-medium"
+  },
+  {
+    "en": "Homogeneous Medium",
+    "zh": "均匀介质",
+    "domains": [
+      "graphics-9",
+      "graphics-58"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "homogeneous-medium"
+  },
+  {
+    "en": "Heterogeneous Medium",
+    "zh": "非均匀介质",
+    "domains": [
+      "graphics-9",
+      "graphics-58"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "heterogeneous-medium"
+  },
+  {
+    "en": "Phase Function",
+    "zh": "相函数",
+    "domains": [
+      "graphics-9",
+      "graphics-58"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "phase-function"
+  },
+  {
+    "en": "Isotropic Scattering",
+    "zh": "各向同性散射",
+    "domains": [
+      "graphics-9",
+      "graphics-58"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "isotropic-scattering"
+  },
+  {
+    "en": "Anisotropic Scattering",
+    "zh": "各向异性散射",
+    "domains": [
+      "graphics-9",
+      "graphics-58"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "anisotropic-scattering"
+  },
+  {
+    "en": "Forward Scattering",
+    "zh": "前向散射",
+    "domains": [
+      "graphics-9",
+      "graphics-58"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "forward-scattering"
+  },
+  {
+    "en": "Backscattering",
+    "zh": "后向散射",
+    "domains": [
+      "graphics-9",
+      "graphics-58"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "backscattering"
+  },
+  {
+    "en": "In-Scattering",
+    "zh": "内散射",
+    "domains": [
+      "graphics-9",
+      "graphics-58"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "in-scattering"
+  },
+  {
+    "en": "Out-Scattering",
+    "zh": "外散射",
+    "domains": [
+      "graphics-9",
+      "graphics-58"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "out-scattering"
+  },
+  {
+    "en": "Atmospheric Scattering",
+    "zh": "大气散射",
+    "domains": [
+      "graphics-9",
+      "graphics-58"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "atmospheric-scattering"
+  },
+  {
+    "en": "Volume Rendering",
+    "zh": "体渲染",
+    "domains": [
+      "graphics-9",
+      "graphics-58",
+      "graphics-68"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "volume-rendering"
+  }
+]

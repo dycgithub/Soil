@@ -1,0 +1,1164 @@
+[
+  {
+    "en": "Wavelet Shrinkage",
+    "zh": "小波收缩",
+    "domains": [
+      "ai-76"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "wavelet-shrinkage"
+  },
+  {
+    "en": "Speckle Reducing Anisotropic Diffusion",
+    "zh": "抑斑各向异性扩散",
+    "domains": [
+      "ai-76"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "speckle-reducing-anisotropic-diffusion"
+  },
+  {
+    "en": "Noise2Noise",
+    "zh": "噪声到噪声去噪",
+    "domains": [
+      "ai-76"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "noise2noise"
+  },
+  {
+    "en": "Blind-Spot Network",
+    "zh": "盲点网络",
+    "domains": [
+      "ai-76"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "blind-spot-network"
+  },
+  {
+    "en": "Wiener Deconvolution",
+    "zh": "维纳反卷积",
+    "domains": [
+      "ai-77"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "wiener-deconvolution"
+  },
+  {
+    "en": "Inverse Filtering",
+    "zh": "逆滤波",
+    "domains": [
+      "ai-77"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "inverse-filtering"
+  },
+  {
+    "en": "Dark Channel Prior",
+    "zh": "暗通道先验",
+    "domains": [
+      "ai-77"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "dark-channel-prior"
+  },
+  {
+    "en": "Image Dehazing",
+    "zh": "图像去雾",
+    "domains": [
+      "ai-77"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "image-dehazing"
+  },
+  {
+    "en": "Image Deraining",
+    "zh": "图像去雨",
+    "domains": [
+      "ai-77"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "image-deraining"
+  },
+  {
+    "en": "Absolute Relative Error",
+    "zh": "绝对相对误差",
+    "domains": [
+      "ai-101"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "absolute-relative-error"
+  },
+  {
+    "en": "Squared Relative Error",
+    "zh": "平方相对误差",
+    "domains": [
+      "ai-101"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "squared-relative-error"
+  },
+  {
+    "en": "Scale-Invariant Logarithmic Error",
+    "zh": "尺度不变对数误差",
+    "domains": [
+      "ai-101"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "scale-invariant-logarithmic-error"
+  },
+  {
+    "en": "Disparity Error",
+    "zh": "视差误差",
+    "domains": [
+      "ai-101"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "disparity-error"
+  },
+  {
+    "en": "Monocular Depth Estimation",
+    "zh": "单目深度估计",
+    "domains": [
+      "ai-102",
+      "ai-101"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "monocular-depth-estimation"
+  },
+  {
+    "en": "Scale Ambiguity",
+    "zh": "尺度歧义",
+    "domains": [
+      "ai-102",
+      "ai-101"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "scale-ambiguity"
+  },
+  {
+    "en": "Relative Depth",
+    "zh": "相对深度",
+    "domains": [
+      "ai-102",
+      "ai-101"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "relative-depth"
+  },
+  {
+    "en": "Stereo Block Matching",
+    "zh": "立体块匹配",
+    "domains": [
+      "ai-103"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "stereo-block-matching"
+  },
+  {
+    "en": "Left-Right Consistency Check",
+    "zh": "左右一致性检验",
+    "domains": [
+      "ai-103"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "left-right-consistency-check"
+  },
+  {
+    "en": "Dense Image Matching",
+    "zh": "密集影像匹配",
+    "domains": [
+      "ai-107",
+      "ai-108"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "dense-image-matching"
+  },
+  {
+    "en": "Aerial Triangulation",
+    "zh": "空中三角测量",
+    "domains": [
+      "ai-107",
+      "ai-108"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "aerial-triangulation"
+  },
+  {
+    "en": "Orthorectification",
+    "zh": "正射校正",
+    "domains": [
+      "ai-107",
+      "ai-108"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "orthorectification"
+  },
+  {
+    "en": "Space Resection",
+    "zh": "空间后方交会",
+    "domains": [
+      "ai-107",
+      "ai-108"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "space-resection"
+  },
+  {
+    "en": "Forward Intersection",
+    "zh": "前方交会",
+    "domains": [
+      "ai-107",
+      "ai-108"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "forward-intersection"
+  },
+  {
+    "en": "Relative Orientation",
+    "zh": "相对定向",
+    "domains": [
+      "ai-107",
+      "ai-108"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "relative-orientation"
+  },
+  {
+    "en": "Absolute Orientation",
+    "zh": "绝对定向",
+    "domains": [
+      "ai-107",
+      "ai-108"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "absolute-orientation"
+  },
+  {
+    "en": "Ground Control Point",
+    "zh": "地面控制点",
+    "domains": [
+      "ai-108"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "ground-control-point"
+  },
+  {
+    "en": "Tie Point",
+    "zh": "连接点",
+    "domains": [
+      "ai-108"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "tie-point"
+  },
+  {
+    "en": "Ground Sampling Distance",
+    "zh": "地面采样距离",
+    "domains": [
+      "ai-108"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "ground-sampling-distance"
+  },
+  {
+    "en": "Fiducial Mark",
+    "zh": "框标",
+    "domains": [
+      "ai-108"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "fiducial-mark"
+  },
+  {
+    "en": "Collinearity Equation",
+    "zh": "共线方程",
+    "domains": [
+      "ai-108"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "collinearity-equation"
+  },
+  {
+    "en": "Coplanarity Condition",
+    "zh": "共面条件",
+    "domains": [
+      "ai-108"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "coplanarity-condition"
+  },
+  {
+    "en": "Along-Track Overlap",
+    "zh": "航向重叠度",
+    "domains": [
+      "ai-108"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "along-track-overlap"
+  },
+  {
+    "en": "Side Overlap",
+    "zh": "旁向重叠度",
+    "domains": [
+      "ai-108"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "side-overlap"
+  },
+  {
+    "en": "Point-to-Plane ICP",
+    "zh": "点到平面迭代最近点",
+    "domains": [
+      "ai-110",
+      "graphics-45"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "point-to-plane-icp"
+  },
+  {
+    "en": "Generalized ICP",
+    "zh": "广义迭代最近点",
+    "domains": [
+      "ai-110",
+      "graphics-45"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "generalized-icp"
+  },
+  {
+    "en": "Normal Distributions Transform",
+    "zh": "正态分布变换",
+    "domains": [
+      "ai-110",
+      "graphics-45"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "normal-distributions-transform"
+  },
+  {
+    "en": "Voxel Grid Filter",
+    "zh": "体素网格滤波",
+    "domains": [
+      "ai-110",
+      "graphics-45"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "voxel-grid-filter"
+  },
+  {
+    "en": "Statistical Outlier Removal",
+    "zh": "统计离群点移除",
+    "domains": [
+      "ai-110",
+      "graphics-45"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "statistical-outlier-removal"
+  },
+  {
+    "en": "Radius Outlier Removal",
+    "zh": "半径离群点移除",
+    "domains": [
+      "ai-110",
+      "graphics-45"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "radius-outlier-removal"
+  },
+  {
+    "en": "Fast Point Feature Histogram",
+    "zh": "快速点特征直方图",
+    "domains": [
+      "ai-110",
+      "graphics-45"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "fast-point-feature-histogram"
+  },
+  {
+    "en": "Point Pair Feature",
+    "zh": "点对特征",
+    "domains": [
+      "ai-110",
+      "graphics-45"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "point-pair-feature"
+  },
+  {
+    "en": "Euclidean Cluster Extraction",
+    "zh": "欧氏聚类提取",
+    "domains": [
+      "ai-110",
+      "graphics-45"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "euclidean-cluster-extraction"
+  },
+  {
+    "en": "Farthest Point Sampling",
+    "zh": "最远点采样",
+    "domains": [
+      "ai-110",
+      "graphics-45"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "farthest-point-sampling"
+  },
+  {
+    "en": "Telea Inpainting",
+    "zh": "Telea图像修复",
+    "domains": [
+      "ai-114"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "telea-inpainting"
+  },
+  {
+    "en": "Partial Convolution",
+    "zh": "部分卷积",
+    "domains": [
+      "ai-114"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "partial-convolution"
+  },
+  {
+    "en": "Gated Convolution",
+    "zh": "门控卷积",
+    "domains": [
+      "ai-114"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "gated-convolution"
+  },
+  {
+    "en": "Contextual Attention",
+    "zh": "上下文注意力",
+    "domains": [
+      "ai-114"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "contextual-attention"
+  },
+  {
+    "en": "SRCNN",
+    "zh": "超分辨率卷积神经网络",
+    "domains": [
+      "ai-115"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "srcnn"
+  },
+  {
+    "en": "ESRGAN",
+    "zh": "增强型超分辨率生成对抗网络",
+    "domains": [
+      "ai-115"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "esrgan"
+  },
+  {
+    "en": "EDSR",
+    "zh": "增强型深度超分辨率网络",
+    "domains": [
+      "ai-115"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "edsr"
+  },
+  {
+    "en": "RCAN",
+    "zh": "残差通道注意力网络",
+    "domains": [
+      "ai-115"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "rcan"
+  },
+  {
+    "en": "SwinIR",
+    "zh": "图像复原Swin变换器",
+    "domains": [
+      "ai-115"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "swinir"
+  },
+  {
+    "en": "Real-ESRGAN",
+    "zh": "真实场景超分辨率生成对抗网络",
+    "domains": [
+      "ai-115"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "real-esrgan"
+  },
+  {
+    "en": "Adaptive Instance Normalization",
+    "zh": "自适应实例归一化",
+    "domains": [
+      "ai-116"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "adaptive-instance-normalization"
+  },
+  {
+    "en": "Whitening and Coloring Transform",
+    "zh": "白化与着色变换",
+    "domains": [
+      "ai-116"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "whitening-and-coloring-transform"
+  },
+  {
+    "en": "Neural Style Transfer",
+    "zh": "神经风格迁移",
+    "domains": [
+      "ai-116"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "neural-style-transfer"
+  },
+  {
+    "en": "Style Loss",
+    "zh": "风格损失",
+    "domains": [
+      "ai-116"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "style-loss"
+  },
+  {
+    "en": "Content Loss",
+    "zh": "内容损失",
+    "domains": [
+      "ai-116"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "content-loss"
+  },
+  {
+    "en": "Mip-NeRF",
+    "zh": "多尺度神经辐射场",
+    "domains": [
+      "ai-117",
+      "graphics-72"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "mip-nerf"
+  },
+  {
+    "en": "Instant Neural Graphics Primitives",
+    "zh": "即时神经图形基元",
+    "domains": [
+      "ai-117",
+      "graphics-72"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "instant-neural-graphics-primitives"
+  },
+  {
+    "en": "Plenoxels",
+    "zh": "稀疏辐射体素",
+    "domains": [
+      "ai-117",
+      "graphics-72"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "plenoxels"
+  },
+  {
+    "en": "Tensorial Radiance Fields",
+    "zh": "张量辐射场",
+    "domains": [
+      "ai-117",
+      "graphics-72"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "tensorial-radiance-fields"
+  },
+  {
+    "en": "Adaptive Density Control",
+    "zh": "自适应密度控制",
+    "domains": [
+      "ai-3d-gaussian-splatting",
+      "graphics-72"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "adaptive-density-control"
+  },
+  {
+    "en": "Gaussian Densification",
+    "zh": "高斯致密化",
+    "domains": [
+      "ai-3d-gaussian-splatting",
+      "graphics-72"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "gaussian-densification"
+  },
+  {
+    "en": "Gaussian Pruning",
+    "zh": "高斯剪枝",
+    "domains": [
+      "ai-3d-gaussian-splatting",
+      "graphics-72"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "gaussian-pruning"
+  },
+  {
+    "en": "Differentiable Splatting",
+    "zh": "可微泼溅",
+    "domains": [
+      "ai-3d-gaussian-splatting",
+      "graphics-72"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "differentiable-splatting"
+  },
+  {
+    "en": "Opacity Reset",
+    "zh": "不透明度重置",
+    "domains": [
+      "ai-3d-gaussian-splatting",
+      "graphics-72"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "opacity-reset"
+  },
+  {
+    "en": "Vision Transformer",
+    "zh": "视觉变换器",
+    "domains": [
+      "ai-transformer-3",
+      "ai-transformer-2"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "vision-transformer"
+  },
+  {
+    "en": "Swin Transformer",
+    "zh": "移位窗口变换器",
+    "domains": [
+      "ai-transformer-3",
+      "ai-transformer-2"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "swin-transformer"
+  },
+  {
+    "en": "Data-Efficient Image Transformer",
+    "zh": "数据高效图像变换器",
+    "domains": [
+      "ai-transformer-3",
+      "ai-transformer-2"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "data-efficient-image-transformer"
+  },
+  {
+    "en": "Pyramid Vision Transformer",
+    "zh": "金字塔视觉变换器",
+    "domains": [
+      "ai-transformer-3",
+      "ai-transformer-2"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "pyramid-vision-transformer"
+  },
+  {
+    "en": "Detection Transformer",
+    "zh": "检测变换器",
+    "domains": [
+      "ai-transformer-3",
+      "ai-transformer-2"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "detection-transformer"
+  },
+  {
+    "en": "Masked Autoencoder",
+    "zh": "掩码自编码器",
+    "domains": [
+      "ai-transformer-3",
+      "ai-transformer-2"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "masked-autoencoder"
+  },
+  {
+    "en": "Digital Image",
+    "zh": "数字图像",
+    "domains": [
+      "ai-71",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "digital-image"
+  },
+  {
+    "en": "Image Processing",
+    "zh": "图像处理",
+    "domains": [
+      "ai-71",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "image-processing"
+  },
+  {
+    "en": "Computer Vision",
+    "zh": "计算机视觉",
+    "domains": [
+      "ai-71",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "computer-vision"
+  },
+  {
+    "en": "Image Acquisition",
+    "zh": "图像采集",
+    "domains": [
+      "ai-71",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "image-acquisition"
+  },
+  {
+    "en": "Sampling",
+    "zh": "采样",
+    "domains": [
+      "ai-71",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "sampling"
+  },
+  {
+    "en": "Radiometric Resolution",
+    "zh": "辐射分辨率",
+    "domains": [
+      "ai-72",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "radiometric-resolution"
+  },
+  {
+    "en": "Bit Depth",
+    "zh": "位深度",
+    "domains": [
+      "ai-72",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "bit-depth"
+  }
+]

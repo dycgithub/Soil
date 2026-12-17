@@ -1,0 +1,964 @@
+[
+  {
+    "en": "Snowball Sampling",
+    "zh": "滚雪球抽样",
+    "domains": [
+      "humanities-7"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "snowball-sampling"
+  },
+  {
+    "en": "Screenplay",
+    "zh": "电影剧本",
+    "domains": [
+      "humanities-22"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "screenplay"
+  },
+  {
+    "en": "Stage Play",
+    "zh": "舞台剧本",
+    "domains": [
+      "humanities-22"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "stage-play"
+  },
+  {
+    "en": "Teleplay",
+    "zh": "电视剧本",
+    "domains": [
+      "humanities-22"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "teleplay"
+  },
+  {
+    "en": "Radio Play",
+    "zh": "广播剧本",
+    "domains": [
+      "humanities-22"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "radio-play"
+  },
+  {
+    "en": "Audio Drama",
+    "zh": "有声剧",
+    "domains": [
+      "humanities-22",
+      "gamedesign-35"
+    ],
+    "technologies": [],
+    "types": [
+      "asset",
+      "game-tag"
+    ],
+    "id": "audio-drama"
+  },
+  {
+    "en": "One-Act Play",
+    "zh": "独幕剧",
+    "domains": [
+      "humanities-22"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "one-act-play"
+  },
+  {
+    "en": "Short Film Script",
+    "zh": "短片剧本",
+    "domains": [
+      "humanities-22"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "short-film-script"
+  },
+  {
+    "en": "Adapted Screenplay",
+    "zh": "改编剧本",
+    "domains": [
+      "humanities-22"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "adapted-screenplay"
+  },
+  {
+    "en": "Original Screenplay",
+    "zh": "原创剧本",
+    "domains": [
+      "humanities-22"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "original-screenplay"
+  },
+  {
+    "en": "Pilot Script",
+    "zh": "试播集剧本",
+    "domains": [
+      "humanities-22"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "pilot-script"
+  },
+  {
+    "en": "Series Outline",
+    "zh": "剧集大纲",
+    "domains": [
+      "humanities-22"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "series-outline"
+  },
+  {
+    "en": "Episode Outline",
+    "zh": "分集大纲",
+    "domains": [
+      "humanities-22"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "episode-outline"
+  },
+  {
+    "en": "Step Outline",
+    "zh": "分场大纲",
+    "domains": [
+      "humanities-22"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "step-outline"
+  },
+  {
+    "en": "Scene List",
+    "zh": "场景清单",
+    "domains": [
+      "humanities-22"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "scene-list"
+  },
+  {
+    "en": "Character Biography",
+    "zh": "人物小传",
+    "domains": [
+      "humanities-22"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "character-biography"
+  },
+  {
+    "en": "Character Breakdown",
+    "zh": "角色分解表",
+    "domains": [
+      "humanities-22"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "character-breakdown"
+  },
+  {
+    "en": "Character Bible",
+    "zh": "角色设定集",
+    "domains": [
+      "humanities-22"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "character-bible"
+  },
+  {
+    "en": "Pitch Document",
+    "zh": "提案文档",
+    "domains": [
+      "humanities-22"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "pitch-document"
+  },
+  {
+    "en": "Script Coverage",
+    "zh": "剧本评估报告",
+    "domains": [
+      "humanities-22"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "script-coverage"
+  },
+  {
+    "en": "Script Notes",
+    "zh": "剧本修改意见",
+    "domains": [
+      "humanities-22"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "script-notes"
+  },
+  {
+    "en": "Script Revision",
+    "zh": "剧本修订稿",
+    "domains": [
+      "humanities-22"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "script-revision"
+  },
+  {
+    "en": "First Draft",
+    "zh": "初稿",
+    "domains": [
+      "humanities-22"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "first-draft"
+  },
+  {
+    "en": "Final Draft",
+    "zh": "定稿",
+    "domains": [
+      "humanities-22"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "final-draft"
+  },
+  {
+    "en": "Locked Script",
+    "zh": "锁定剧本",
+    "domains": [
+      "humanities-22"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "locked-script"
+  },
+  {
+    "en": "Cast List",
+    "zh": "演员表",
+    "domains": [
+      "humanities-22"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "cast-list"
+  },
+  {
+    "en": "Dramatis Personae",
+    "zh": "剧中人物表",
+    "domains": [
+      "humanities-22"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "dramatis-personae"
+  },
+  {
+    "en": "Character Cue",
+    "zh": "角色台词提示",
+    "domains": [
+      "humanities-22"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "character-cue"
+  },
+  {
+    "en": "Dialogue Block",
+    "zh": "对白段",
+    "domains": [
+      "humanities-22"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "dialogue-block"
+  },
+  {
+    "en": "Transition Cue",
+    "zh": "转场提示",
+    "domains": [
+      "humanities-22"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "transition-cue"
+  },
+  {
+    "en": "Scene Break",
+    "zh": "场景分隔",
+    "domains": [
+      "humanities-22"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "scene-break"
+  },
+  {
+    "en": "Cue Sheet",
+    "zh": "提示表",
+    "domains": [
+      "humanities-22"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "cue-sheet"
+  },
+  {
+    "en": "Script Doctoring",
+    "zh": "剧本修补",
+    "domains": [
+      "humanities-22"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "script-doctoring"
+  },
+  {
+    "en": "Playwriting",
+    "zh": "戏剧写作",
+    "domains": [
+      "humanities-22"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "playwriting"
+  },
+  {
+    "en": "Screenwriting",
+    "zh": "电影剧本写作",
+    "domains": [
+      "humanities-22"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "screenwriting"
+  },
+  {
+    "en": "Dramaturgy",
+    "zh": "戏剧构作",
+    "domains": [
+      "humanities-22"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "dramaturgy"
+  },
+  {
+    "en": "Script Editing",
+    "zh": "剧本编辑",
+    "domains": [
+      "humanities-22"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "script-editing"
+  },
+  {
+    "en": "Punch-Up",
+    "zh": "润色增趣",
+    "domains": [
+      "humanities-22"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "punch-up"
+  },
+  {
+    "en": "Page-One Rewrite",
+    "zh": "全稿重写",
+    "domains": [
+      "humanities-22"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "page-one-rewrite"
+  },
+  {
+    "en": "Scene Omission",
+    "zh": "删场",
+    "domains": [
+      "humanities-22"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "scene-omission"
+  },
+  {
+    "en": "Cold Open",
+    "zh": "冷开场",
+    "domains": [
+      "humanities-22"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "cold-open"
+  },
+  {
+    "en": "Tag Scene",
+    "zh": "片尾短场",
+    "domains": [
+      "humanities-22"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "tag-scene"
+  },
+  {
+    "en": "Button",
+    "zh": "场尾点睛句",
+    "domains": [
+      "humanities-22"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "button"
+  },
+  {
+    "en": "Voice-Over Narration",
+    "zh": "画外音叙述",
+    "domains": [
+      "humanities-22"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "voice-over-narration"
+  },
+  {
+    "en": "Off-Screen Dialogue",
+    "zh": "画外对白",
+    "domains": [
+      "humanities-22"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "off-screen-dialogue"
+  },
+  {
+    "en": "Dual Dialogue",
+    "zh": "双栏对白",
+    "domains": [
+      "humanities-22"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "dual-dialogue"
+  },
+  {
+    "en": "Greek Chorus",
+    "zh": "希腊歌队",
+    "domains": [
+      "humanities-22"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "greek-chorus"
+  },
+  {
+    "en": "Dialogue",
+    "zh": "对白",
+    "domains": [
+      "humanities-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "dialogue"
+  },
+  {
+    "en": "Action Beat",
+    "zh": "对白间动作",
+    "domains": [
+      "humanities-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "action-beat"
+  },
+  {
+    "en": "Conversation Turn",
+    "zh": "话轮",
+    "domains": [
+      "humanities-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "conversation-turn"
+  },
+  {
+    "en": "Turn-Taking",
+    "zh": "话轮转换",
+    "domains": [
+      "humanities-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "turn-taking"
+  },
+  {
+    "en": "Adjacency Pair",
+    "zh": "相邻对",
+    "domains": [
+      "humanities-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "adjacency-pair"
+  },
+  {
+    "en": "Speech Act",
+    "zh": "言语行为",
+    "domains": [
+      "humanities-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "speech-act"
+  },
+  {
+    "en": "Locutionary Act",
+    "zh": "言内行为",
+    "domains": [
+      "humanities-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "locutionary-act"
+  },
+  {
+    "en": "Illocutionary Act",
+    "zh": "言外行为",
+    "domains": [
+      "humanities-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "illocutionary-act"
+  },
+  {
+    "en": "Perlocutionary Act",
+    "zh": "言后行为",
+    "domains": [
+      "humanities-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "perlocutionary-act"
+  },
+  {
+    "en": "Indirect Speech Act",
+    "zh": "间接言语行为",
+    "domains": [
+      "humanities-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "indirect-speech-act"
+  },
+  {
+    "en": "Conversational Implicature",
+    "zh": "会话含义",
+    "domains": [
+      "humanities-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "conversational-implicature"
+  },
+  {
+    "en": "Presupposition",
+    "zh": "预设",
+    "domains": [
+      "humanities-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "presupposition"
+  },
+  {
+    "en": "Deixis",
+    "zh": "指示现象",
+    "domains": [
+      "humanities-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "deixis"
+  },
+  {
+    "en": "Discourse Marker",
+    "zh": "话语标记",
+    "domains": [
+      "humanities-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "discourse-marker"
+  },
+  {
+    "en": "Politeness Strategy",
+    "zh": "礼貌策略",
+    "domains": [
+      "humanities-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "politeness-strategy"
+  },
+  {
+    "en": "Face-Threatening Act",
+    "zh": "威胁面子的行为",
+    "domains": [
+      "humanities-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "face-threatening-act"
+  },
+  {
+    "en": "Hedging",
+    "zh": "模糊限制语",
+    "domains": [
+      "humanities-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "hedging"
+  },
+  {
+    "en": "Code-Switching",
+    "zh": "语码转换",
+    "domains": [
+      "humanities-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "code-switching"
+  },
+  {
+    "en": "Echolalia",
+    "zh": "仿说",
+    "domains": [
+      "humanities-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "echolalia"
+  },
+  {
+    "en": "Disfluency",
+    "zh": "言语不流畅",
+    "domains": [
+      "humanities-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "disfluency"
+  },
+  {
+    "en": "Filled Pause",
+    "zh": "填充停顿",
+    "domains": [
+      "humanities-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "filled-pause"
+  },
+  {
+    "en": "Backchannel",
+    "zh": "反馈语",
+    "domains": [
+      "humanities-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "backchannel"
+  },
+  {
+    "en": "Interruption",
+    "zh": "打断",
+    "domains": [
+      "humanities-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "interruption"
+  },
+  {
+    "en": "Conversational Repair",
+    "zh": "会话修正",
+    "domains": [
+      "humanities-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "conversational-repair"
+  },
+  {
+    "en": "Small Talk",
+    "zh": "寒暄",
+    "domains": [
+      "humanities-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "small-talk"
+  },
+  {
+    "en": "Witty Comeback",
+    "zh": "机智回击",
+    "domains": [
+      "humanities-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "witty-comeback"
+  },
+  {
+    "en": "One-Liner",
+    "zh": "俏皮短句",
+    "domains": [
+      "humanities-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "one-liner"
+  },
+  {
+    "en": "Punchline",
+    "zh": "笑点包袱",
+    "domains": [
+      "humanities-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "punchline"
+  },
+  {
+    "en": "Setup",
+    "zh": "笑料铺垫",
+    "domains": [
+      "humanities-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "setup"
+  },
+  {
+    "en": "Running Gag",
+    "zh": "贯穿笑料",
+    "domains": [
+      "humanities-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "running-gag"
+  },
+  {
+    "en": "Shaggy Dog Story",
+    "zh": "冗长无聊的笑话",
+    "domains": [
+      "humanities-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "shaggy-dog-story"
+  },
+  {
+    "en": "Double Act",
+    "zh": "二人喜剧组合",
+    "domains": [
+      "humanities-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "double-act"
+  },
+  {
+    "en": "Straight Line",
+    "zh": "捧哏台词",
+    "domains": [
+      "humanities-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "straight-line"
+  }
+]

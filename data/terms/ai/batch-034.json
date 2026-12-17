@@ -1,0 +1,1123 @@
+[
+  {
+    "en": "World-to-Camera Transform",
+    "zh": "世界到相机变换",
+    "domains": [
+      "ai-105"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "world-to-camera-transform"
+  },
+  {
+    "en": "Camera-to-World Transform",
+    "zh": "相机到世界变换",
+    "domains": [
+      "ai-105"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "camera-to-world-transform"
+  },
+  {
+    "en": "Projection Geometry",
+    "zh": "投影几何",
+    "domains": [
+      "ai-105"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "projection-geometry"
+  },
+  {
+    "en": "Weak Perspective Projection",
+    "zh": "弱透视投影",
+    "domains": [
+      "ai-105"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "weak-perspective-projection"
+  },
+  {
+    "en": "Stereo Projection",
+    "zh": "双目投影",
+    "domains": [
+      "ai-105"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "stereo-projection"
+  },
+  {
+    "en": "Epipolar Plane",
+    "zh": "极平面",
+    "domains": [
+      "ai-105"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "epipolar-plane"
+  },
+  {
+    "en": "Epipolar Line",
+    "zh": "极线",
+    "domains": [
+      "ai-105"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "epipolar-line"
+  },
+  {
+    "en": "Homography Matrix",
+    "zh": "单应矩阵",
+    "domains": [
+      "ai-105"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "homography-matrix"
+  },
+  {
+    "en": "Disparity",
+    "zh": "视差",
+    "domains": [
+      "ai-105"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "disparity"
+  },
+  {
+    "en": "Parallax",
+    "zh": "视差效应",
+    "domains": [
+      "ai-105",
+      "astronomy"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "parallax"
+  },
+  {
+    "en": "Stereo Baseline",
+    "zh": "双目基线",
+    "domains": [
+      "ai-105"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "stereo-baseline"
+  },
+  {
+    "en": "Rectified Image",
+    "zh": "校正图像",
+    "domains": [
+      "ai-105"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "rectified-image"
+  },
+  {
+    "en": "Stereo Rectification",
+    "zh": "双目校正",
+    "domains": [
+      "ai-105"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "stereo-rectification"
+  },
+  {
+    "en": "Uncalibrated Stereo",
+    "zh": "未标定双目",
+    "domains": [
+      "ai-105"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "uncalibrated-stereo"
+  },
+  {
+    "en": "Calibrated Stereo",
+    "zh": "已标定双目",
+    "domains": [
+      "ai-105"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "calibrated-stereo"
+  },
+  {
+    "en": "Rectification Transform",
+    "zh": "校正变换",
+    "domains": [
+      "ai-105"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "rectification-transform"
+  },
+  {
+    "en": "Disparity Search",
+    "zh": "视差搜索",
+    "domains": [
+      "ai-105"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "disparity-search"
+  },
+  {
+    "en": "Correspondence Constraint",
+    "zh": "对应约束",
+    "domains": [
+      "ai-105"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "correspondence-constraint"
+  },
+  {
+    "en": "Ordering Constraint",
+    "zh": "顺序约束",
+    "domains": [
+      "ai-105"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "ordering-constraint"
+  },
+  {
+    "en": "Smoothness Constraint",
+    "zh": "平滑约束",
+    "domains": [
+      "ai-105"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "smoothness-constraint"
+  },
+  {
+    "en": "Left-Right Consistency",
+    "zh": "左右一致性",
+    "domains": [
+      "ai-105"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "left-right-consistency"
+  },
+  {
+    "en": "Stereo Matching",
+    "zh": "双目匹配",
+    "domains": [
+      "ai-105"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "stereo-matching"
+  },
+  {
+    "en": "Semi-Global Matching",
+    "zh": "半全局匹配",
+    "domains": [
+      "ai-105"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "semi-global-matching"
+  },
+  {
+    "en": "Graph Cut Stereo",
+    "zh": "图割双目匹配",
+    "domains": [
+      "ai-105"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "graph-cut-stereo"
+  },
+  {
+    "en": "Dynamic Programming Stereo",
+    "zh": "动态规划双目匹配",
+    "domains": [
+      "ai-105"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "dynamic-programming-stereo"
+  },
+  {
+    "en": "Cost Volume",
+    "zh": "代价体",
+    "domains": [
+      "ai-105"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cost-volume"
+  },
+  {
+    "en": "Matching Cost",
+    "zh": "匹配代价",
+    "domains": [
+      "ai-105"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "matching-cost"
+  },
+  {
+    "en": "Birchfield-Tomasi Cost",
+    "zh": "Birchfield-Tomasi代价",
+    "domains": [
+      "ai-105"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "birchfield-tomasi-cost"
+  },
+  {
+    "en": "Subpixel Disparity",
+    "zh": "亚像素视差",
+    "domains": [
+      "ai-105"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "subpixel-disparity"
+  },
+  {
+    "en": "Disparity Refinement",
+    "zh": "视差细化",
+    "domains": [
+      "ai-105"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "disparity-refinement"
+  },
+  {
+    "en": "Disparity Completion",
+    "zh": "视差补全",
+    "domains": [
+      "ai-105"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "disparity-completion"
+  },
+  {
+    "en": "Depth from Stereo",
+    "zh": "双目深度",
+    "domains": [
+      "ai-105"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "depth-from-stereo"
+  },
+  {
+    "en": "Depth from Defocus",
+    "zh": "散焦深度",
+    "domains": [
+      "ai-105"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "depth-from-defocus"
+  },
+  {
+    "en": "Depth from Focus",
+    "zh": "聚焦深度",
+    "domains": [
+      "ai-105"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "depth-from-focus"
+  },
+  {
+    "en": "Depth from Motion",
+    "zh": "运动深度",
+    "domains": [
+      "ai-105"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "depth-from-motion"
+  },
+  {
+    "en": "Depth from Shading",
+    "zh": "阴影深度",
+    "domains": [
+      "ai-105"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "depth-from-shading"
+  },
+  {
+    "en": "Shape from Shading",
+    "zh": "从阴影恢复形状",
+    "domains": [
+      "ai-105"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "shape-from-shading"
+  },
+  {
+    "en": "Shape from Texture",
+    "zh": "从纹理恢复形状",
+    "domains": [
+      "ai-105"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "shape-from-texture"
+  },
+  {
+    "en": "Shape from Contour",
+    "zh": "从等高线恢复形状",
+    "domains": [
+      "ai-105"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "shape-from-contour"
+  },
+  {
+    "en": "Photometric Stereo",
+    "zh": "光度立体",
+    "domains": [
+      "ai-105"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "photometric-stereo"
+  },
+  {
+    "en": "Multi-View Stereo",
+    "zh": "多视图立体",
+    "domains": [
+      "ai-105"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "multi-view-stereo"
+  },
+  {
+    "en": "Shape-From-X",
+    "zh": "从X恢复形状",
+    "domains": [
+      "ai-105"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "shape-from-x"
+  },
+  {
+    "en": "Metric Depth Estimation",
+    "zh": "度量深度估计",
+    "domains": [
+      "ai-101"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "metric-depth-estimation"
+  },
+  {
+    "en": "Relative Depth Estimation",
+    "zh": "相对深度估计",
+    "domains": [
+      "ai-101"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "relative-depth-estimation"
+  },
+  {
+    "en": "Dense Depth Estimation",
+    "zh": "稠密深度估计",
+    "domains": [
+      "ai-101"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "dense-depth-estimation"
+  },
+  {
+    "en": "Sparse Depth Estimation",
+    "zh": "稀疏深度估计",
+    "domains": [
+      "ai-101"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "sparse-depth-estimation"
+  },
+  {
+    "en": "Depth Completion",
+    "zh": "深度补全",
+    "domains": [
+      "ai-101"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "depth-completion"
+  },
+  {
+    "en": "Depth Refinement",
+    "zh": "深度细化",
+    "domains": [
+      "ai-101"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "depth-refinement"
+  },
+  {
+    "en": "Depth Upsampling",
+    "zh": "深度上采样",
+    "domains": [
+      "ai-101"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "depth-upsampling"
+  },
+  {
+    "en": "Depth Super-Resolution",
+    "zh": "深度超分辨率",
+    "domains": [
+      "ai-101"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "depth-super-resolution"
+  },
+  {
+    "en": "Depth Edge",
+    "zh": "深度边缘",
+    "domains": [
+      "ai-101"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "depth-edge"
+  },
+  {
+    "en": "Incremental SfM",
+    "zh": "增量式运动恢复结构",
+    "domains": [
+      "ai-107"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "incremental-sfm"
+  },
+  {
+    "en": "Global SfM",
+    "zh": "全局运动恢复结构",
+    "domains": [
+      "ai-107"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "global-sfm"
+  },
+  {
+    "en": "Hierarchical SfM",
+    "zh": "分层运动恢复结构",
+    "domains": [
+      "ai-107"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "hierarchical-sfm"
+  },
+  {
+    "en": "Pose Graph",
+    "zh": "位姿图",
+    "domains": [
+      "ai-107"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "pose-graph"
+  },
+  {
+    "en": "Local Bundle Adjustment",
+    "zh": "局部光束法平差",
+    "domains": [
+      "ai-107"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "local-bundle-adjustment"
+  },
+  {
+    "en": "Global Bundle Adjustment",
+    "zh": "全局光束法平差",
+    "domains": [
+      "ai-107"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "global-bundle-adjustment"
+  },
+  {
+    "en": "Linear Triangulation",
+    "zh": "线性三角测量",
+    "domains": [
+      "ai-107"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "linear-triangulation"
+  },
+  {
+    "en": "Optimal Triangulation",
+    "zh": "最优三角测量",
+    "domains": [
+      "ai-107"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "optimal-triangulation"
+  },
+  {
+    "en": "Point Triangulation",
+    "zh": "点三角测量",
+    "domains": [
+      "ai-107"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "point-triangulation"
+  },
+  {
+    "en": "Track Triangulation",
+    "zh": "轨迹三角测量",
+    "domains": [
+      "ai-107"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "track-triangulation"
+  },
+  {
+    "en": "Reconstruction Graph",
+    "zh": "重建图",
+    "domains": [
+      "ai-107"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "reconstruction-graph"
+  },
+  {
+    "en": "Sparse Reconstruction",
+    "zh": "稀疏重建",
+    "domains": [
+      "ai-107"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "sparse-reconstruction"
+  },
+  {
+    "en": "Dense Reconstruction",
+    "zh": "稠密重建",
+    "domains": [
+      "ai-107"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "dense-reconstruction"
+  },
+  {
+    "en": "View Graph",
+    "zh": "视图图",
+    "domains": [
+      "ai-104"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "view-graph"
+  },
+  {
+    "en": "Image Graph",
+    "zh": "图像图",
+    "domains": [
+      "ai-104"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "image-graph"
+  },
+  {
+    "en": "Camera Graph",
+    "zh": "相机图",
+    "domains": [
+      "ai-104"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "camera-graph"
+  },
+  {
+    "en": "View Overlap",
+    "zh": "视图重叠",
+    "domains": [
+      "ai-104"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "view-overlap"
+  },
+  {
+    "en": "View Selection",
+    "zh": "视图选择",
+    "domains": [
+      "ai-104"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "view-selection"
+  },
+  {
+    "en": "Keyframe Selection",
+    "zh": "关键帧选择",
+    "domains": [
+      "ai-104"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "keyframe-selection"
+  },
+  {
+    "en": "Reference View",
+    "zh": "参考视图",
+    "domains": [
+      "ai-104"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "reference-view"
+  },
+  {
+    "en": "Source View",
+    "zh": "源视图",
+    "domains": [
+      "ai-104"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "source-view"
+  },
+  {
+    "en": "Target View",
+    "zh": "目标视图",
+    "domains": [
+      "ai-104"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "target-view"
+  },
+  {
+    "en": "Neighbor View",
+    "zh": "邻近视图",
+    "domains": [
+      "ai-104"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "neighbor-view"
+  },
+  {
+    "en": "Correspondence Set",
+    "zh": "对应集合",
+    "domains": [
+      "ai-104"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "correspondence-set"
+  },
+  {
+    "en": "Geometric Correspondence",
+    "zh": "几何对应",
+    "domains": [
+      "ai-104"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "geometric-correspondence"
+  },
+  {
+    "en": "Photometric Correspondence",
+    "zh": "光度对应",
+    "domains": [
+      "ai-104"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "photometric-correspondence"
+  },
+  {
+    "en": "View Consistency",
+    "zh": "视图一致性",
+    "domains": [
+      "ai-104"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "view-consistency"
+  },
+  {
+    "en": "Monocular Visual Odometry",
+    "zh": "单目视觉里程计",
+    "domains": [
+      "ai-109"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "monocular-visual-odometry"
+  },
+  {
+    "en": "Stereo Visual Odometry",
+    "zh": "双目视觉里程计",
+    "domains": [
+      "ai-109"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "stereo-visual-odometry"
+  }
+]

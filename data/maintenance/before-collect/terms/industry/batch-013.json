@@ -1,0 +1,962 @@
+[
+  {
+    "en": "Churn Risk",
+    "zh": "流失风险",
+    "domains": [
+      "industry-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "churn-risk"
+  },
+  {
+    "en": "Resurrected User",
+    "zh": "复活用户",
+    "domains": [
+      "industry-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "resurrected-user"
+  },
+  {
+    "en": "Habit Formation",
+    "zh": "习惯养成",
+    "domains": [
+      "industry-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "habit-formation"
+  },
+  {
+    "en": "User Engagement",
+    "zh": "用户参与度",
+    "domains": [
+      "industry-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "user-engagement"
+  },
+  {
+    "en": "Retention Window",
+    "zh": "留存窗口",
+    "domains": [
+      "industry-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "retention-window"
+  },
+  {
+    "en": "Engagement Loop",
+    "zh": "参与循环",
+    "domains": [
+      "industry-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "engagement-loop"
+  },
+  {
+    "en": "Survival Analysis",
+    "zh": "生存分析",
+    "domains": [
+      "industry-29"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "survival-analysis"
+  },
+  {
+    "en": "Conversion Event",
+    "zh": "转化事件",
+    "domains": [
+      "industry-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "conversion-event"
+  },
+  {
+    "en": "Conversion Funnel",
+    "zh": "转化漏斗",
+    "domains": [
+      "industry-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "conversion-funnel"
+  },
+  {
+    "en": "Conversion Window",
+    "zh": "转化窗口",
+    "domains": [
+      "industry-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "conversion-window"
+  },
+  {
+    "en": "Micro-conversion",
+    "zh": "微转化",
+    "domains": [
+      "industry-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "micro-conversion"
+  },
+  {
+    "en": "Macro-conversion",
+    "zh": "宏观转化",
+    "domains": [
+      "industry-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "macro-conversion"
+  },
+  {
+    "en": "Assisted Conversion",
+    "zh": "辅助转化",
+    "domains": [
+      "industry-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "assisted-conversion"
+  },
+  {
+    "en": "Last-click Conversion",
+    "zh": "末次点击转化",
+    "domains": [
+      "industry-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "last-click-conversion"
+  },
+  {
+    "en": "Conversion Lag",
+    "zh": "转化延迟",
+    "domains": [
+      "industry-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "conversion-lag"
+  },
+  {
+    "en": "Conversion Rate Optimization",
+    "zh": "转化率优化",
+    "domains": [
+      "industry-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "conversion-rate-optimization"
+  },
+  {
+    "en": "Purchase Frequency",
+    "zh": "购买频次",
+    "domains": [
+      "industry-30"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "purchase-frequency"
+  },
+  {
+    "en": "Checkout Abandonment",
+    "zh": "结账流失",
+    "domains": [
+      "industry-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "checkout-abandonment"
+  },
+  {
+    "en": "Repeat Customer",
+    "zh": "回头客",
+    "domains": [
+      "industry-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "repeat-customer"
+  },
+  {
+    "en": "Qualified Lead",
+    "zh": "合格销售线索",
+    "domains": [
+      "industry-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "qualified-lead"
+  },
+  {
+    "en": "Keyword Ranking",
+    "zh": "关键词排名",
+    "domains": [
+      "industry-31"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "keyword-ranking"
+  },
+  {
+    "en": "Search Volume",
+    "zh": "搜索量",
+    "domains": [
+      "industry-31"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "search-volume"
+  },
+  {
+    "en": "Keyword Difficulty",
+    "zh": "关键词难度",
+    "domains": [
+      "industry-31"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "keyword-difficulty"
+  },
+  {
+    "en": "Category Rank",
+    "zh": "分类排名",
+    "domains": [
+      "industry-31"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "category-rank"
+  },
+  {
+    "en": "Average Rating",
+    "zh": "平均评分",
+    "domains": [
+      "industry-31"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "average-rating"
+  },
+  {
+    "en": "Rating Count",
+    "zh": "评分数量",
+    "domains": [
+      "industry-31"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "rating-count"
+  },
+  {
+    "en": "Review Count",
+    "zh": "评测数量",
+    "domains": [
+      "industry-31"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "review-count"
+  },
+  {
+    "en": "Product Page Views",
+    "zh": "产品页浏览量",
+    "domains": [
+      "industry-31"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "product-page-views"
+  },
+  {
+    "en": "Store Listing Visitors",
+    "zh": "商店详情页访客数",
+    "domains": [
+      "industry-31"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "store-listing-visitors"
+  },
+  {
+    "en": "Wishlist Additions",
+    "zh": "愿望单新增数",
+    "domains": [
+      "industry-31"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "wishlist-additions"
+  },
+  {
+    "en": "Wishlist Deletions",
+    "zh": "愿望单移除数",
+    "domains": [
+      "industry-31"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "wishlist-deletions"
+  },
+  {
+    "en": "Wishlist Balance",
+    "zh": "愿望单净存量",
+    "domains": [
+      "industry-31"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "wishlist-balance"
+  },
+  {
+    "en": "Wishlist Velocity",
+    "zh": "愿望单增长速度",
+    "domains": [
+      "industry-31"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "wishlist-velocity"
+  },
+  {
+    "en": "First-time Downloads",
+    "zh": "首次下载量",
+    "domains": [
+      "industry-31"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "first-time-downloads"
+  },
+  {
+    "en": "Redownloads",
+    "zh": "重新下载量",
+    "domains": [
+      "industry-31"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "redownloads"
+  },
+  {
+    "en": "Download Conversion Rate",
+    "zh": "下载转化率",
+    "domains": [
+      "industry-31"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "download-conversion-rate"
+  },
+  {
+    "en": "Keyword Localization",
+    "zh": "关键词本地化",
+    "domains": [
+      "industry-31"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "keyword-localization"
+  },
+  {
+    "en": "Keyword Density",
+    "zh": "关键词密度",
+    "domains": [
+      "industry-31"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "keyword-density"
+  },
+  {
+    "en": "Long-tail Keyword",
+    "zh": "长尾关键词",
+    "domains": [
+      "industry-31"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "long-tail-keyword"
+  },
+  {
+    "en": "Branded Keyword",
+    "zh": "品牌关键词",
+    "domains": [
+      "industry-31"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "branded-keyword"
+  },
+  {
+    "en": "Search Suggestion",
+    "zh": "搜索建议",
+    "domains": [
+      "industry-31"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "search-suggestion"
+  },
+  {
+    "en": "Search Visibility",
+    "zh": "搜索可见度",
+    "domains": [
+      "industry-31"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "search-visibility"
+  },
+  {
+    "en": "Review Prompt",
+    "zh": "评价提示",
+    "domains": [
+      "industry-31"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "review-prompt"
+  },
+  {
+    "en": "In-app Review",
+    "zh": "应用内评价",
+    "domains": [
+      "industry-31"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "in-app-review"
+  },
+  {
+    "en": "Icon Testing",
+    "zh": "图标测试",
+    "domains": [
+      "industry-31"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "icon-testing"
+  },
+  {
+    "en": "Screenshot Optimization",
+    "zh": "截图优化",
+    "domains": [
+      "industry-31"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "screenshot-optimization"
+  },
+  {
+    "en": "Pay-per-play",
+    "zh": "按次付费",
+    "domains": [
+      "industry-18"
+    ],
+    "technologies": [],
+    "types": [
+      "business-model"
+    ],
+    "id": "pay-per-play"
+  },
+  {
+    "en": "Pay-as-you-go",
+    "zh": "按量付费",
+    "domains": [
+      "industry-18"
+    ],
+    "technologies": [],
+    "types": [
+      "business-model"
+    ],
+    "id": "pay-as-you-go"
+  },
+  {
+    "en": "Rent-to-own",
+    "zh": "以租代购",
+    "domains": [
+      "industry-18"
+    ],
+    "technologies": [],
+    "types": [
+      "business-model"
+    ],
+    "id": "rent-to-own"
+  },
+  {
+    "en": "Rental Model",
+    "zh": "租赁模式",
+    "domains": [
+      "industry-18"
+    ],
+    "technologies": [],
+    "types": [
+      "business-model"
+    ],
+    "id": "rental-model"
+  },
+  {
+    "en": "Donationware",
+    "zh": "捐赠软件模式",
+    "domains": [
+      "industry-18"
+    ],
+    "technologies": [],
+    "types": [
+      "business-model"
+    ],
+    "id": "donationware"
+  },
+  {
+    "en": "Patronage",
+    "zh": "赞助人模式",
+    "domains": [
+      "industry-18"
+    ],
+    "technologies": [],
+    "types": [
+      "business-model"
+    ],
+    "id": "patronage"
+  },
+  {
+    "en": "Reward-based Crowdfunding",
+    "zh": "回报型众筹",
+    "domains": [
+      "industry-18"
+    ],
+    "technologies": [],
+    "types": [
+      "business-model"
+    ],
+    "id": "reward-based-crowdfunding"
+  },
+  {
+    "en": "Equity Crowdfunding",
+    "zh": "股权众筹",
+    "domains": [
+      "industry-18"
+    ],
+    "technologies": [],
+    "types": [
+      "business-model"
+    ],
+    "id": "equity-crowdfunding"
+  },
+  {
+    "en": "All-or-nothing Funding",
+    "zh": "全有或全无筹资",
+    "domains": [
+      "industry-18"
+    ],
+    "technologies": [],
+    "types": [
+      "business-model"
+    ],
+    "id": "all-or-nothing-funding"
+  },
+  {
+    "en": "Flexible Funding",
+    "zh": "灵活筹资",
+    "domains": [
+      "industry-18"
+    ],
+    "technologies": [],
+    "types": [
+      "business-model"
+    ],
+    "id": "flexible-funding"
+  },
+  {
+    "en": "Sponsorship",
+    "zh": "赞助模式",
+    "domains": [
+      "industry-18"
+    ],
+    "technologies": [],
+    "types": [
+      "business-model"
+    ],
+    "id": "sponsorship"
+  },
+  {
+    "en": "White Label",
+    "zh": "白标模式",
+    "domains": [
+      "industry-18"
+    ],
+    "technologies": [],
+    "types": [
+      "business-model"
+    ],
+    "id": "white-label"
+  },
+  {
+    "en": "Franchising",
+    "zh": "特许经营",
+    "domains": [
+      "industry-18"
+    ],
+    "technologies": [],
+    "types": [
+      "business-model"
+    ],
+    "id": "franchising"
+  },
+  {
+    "en": "Contract Development",
+    "zh": "外包开发",
+    "domains": [
+      "industry-18"
+    ],
+    "technologies": [],
+    "types": [
+      "business-model"
+    ],
+    "id": "contract-development"
+  },
+  {
+    "en": "Direct-to-consumer",
+    "zh": "直面消费者模式",
+    "domains": [
+      "industry-18"
+    ],
+    "technologies": [],
+    "types": [
+      "business-model"
+    ],
+    "id": "direct-to-consumer"
+  },
+  {
+    "en": "Business-to-business",
+    "zh": "企业对企业模式",
+    "domains": [
+      "industry-18"
+    ],
+    "technologies": [],
+    "types": [
+      "business-model"
+    ],
+    "id": "business-to-business"
+  },
+  {
+    "en": "Business-to-consumer",
+    "zh": "企业对消费者模式",
+    "domains": [
+      "industry-18"
+    ],
+    "technologies": [],
+    "types": [
+      "business-model"
+    ],
+    "id": "business-to-consumer"
+  },
+  {
+    "en": "Two-sided Marketplace",
+    "zh": "双边市场",
+    "domains": [
+      "industry-18"
+    ],
+    "technologies": [],
+    "types": [
+      "business-model"
+    ],
+    "id": "two-sided-marketplace"
+  },
+  {
+    "en": "Revenue-based Financing",
+    "zh": "收入分成融资",
+    "domains": [
+      "industry-18"
+    ],
+    "technologies": [],
+    "types": [
+      "business-model"
+    ],
+    "id": "revenue-based-financing"
+  },
+  {
+    "en": "Bootstrapping",
+    "zh": "自筹资金创业",
+    "domains": [
+      "industry-18"
+    ],
+    "technologies": [],
+    "types": [
+      "business-model"
+    ],
+    "id": "bootstrapping"
+  },
+  {
+    "en": "Angel Investment",
+    "zh": "天使投资",
+    "domains": [
+      "industry-18"
+    ],
+    "technologies": [],
+    "types": [
+      "business-model"
+    ],
+    "id": "angel-investment"
+  },
+  {
+    "en": "Venture Capital",
+    "zh": "风险投资",
+    "domains": [
+      "industry-18"
+    ],
+    "technologies": [],
+    "types": [
+      "business-model"
+    ],
+    "id": "venture-capital"
+  },
+  {
+    "en": "Public Funding",
+    "zh": "公共资金资助",
+    "domains": [
+      "industry-18"
+    ],
+    "technologies": [],
+    "types": [
+      "business-model"
+    ],
+    "id": "public-funding"
+  },
+  {
+    "en": "Cross-subsidization",
+    "zh": "交叉补贴",
+    "domains": [
+      "industry-18"
+    ],
+    "technologies": [],
+    "types": [
+      "business-model"
+    ],
+    "id": "cross-subsidization"
+  },
+  {
+    "en": "Creator Economy",
+    "zh": "创作者经济",
+    "domains": [
+      "industry-18"
+    ],
+    "technologies": [],
+    "types": [
+      "business-model"
+    ],
+    "id": "creator-economy"
+  },
+  {
+    "en": "Monetization Strategy",
+    "zh": "变现策略",
+    "domains": [
+      "industry-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "monetization-strategy"
+  },
+  {
+    "en": "Monetization Funnel",
+    "zh": "变现漏斗",
+    "domains": [
+      "industry-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "monetization-funnel"
+  },
+  {
+    "en": "Revenue Stream",
+    "zh": "收入来源",
+    "domains": [
+      "industry-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "revenue-stream"
+  },
+  {
+    "en": "Recurring Revenue",
+    "zh": "经常性收入",
+    "domains": [
+      "industry-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "recurring-revenue"
+  },
+  {
+    "en": "One-time Purchase",
+    "zh": "一次性购买",
+    "domains": [
+      "industry-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "one-time-purchase"
+  },
+  {
+    "en": "Paid Upgrade",
+    "zh": "付费升级",
+    "domains": [
+      "industry-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "paid-upgrade"
+  },
+  {
+    "en": "Currency Pack",
+    "zh": "货币包",
+    "domains": [
+      "industry-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "currency-pack"
+  },
+  {
+    "en": "Content Pack",
+    "zh": "内容包",
+    "domains": [
+      "industry-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "content-pack"
+  },
+  {
+    "en": "Loot Box",
+    "zh": "战利品箱",
+    "domains": [
+      "industry-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "loot-box"
+  }
+]

@@ -1,0 +1,1138 @@
+[
+  {
+    "en": "Doppler Effect",
+    "zh": "多普勒效应",
+    "domains": [
+      "audio-43",
+      "acoustics"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "doppler-effect"
+  },
+  {
+    "en": "Distance Attenuation",
+    "zh": "距离衰减",
+    "domains": [
+      "audio-43"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "distance-attenuation"
+  },
+  {
+    "en": "Sound Occlusion",
+    "zh": "声音遮蔽",
+    "domains": [
+      "audio-43"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "sound-occlusion"
+  },
+  {
+    "en": "Sound Obstruction",
+    "zh": "声音阻挡",
+    "domains": [
+      "audio-43"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "sound-obstruction"
+  },
+  {
+    "en": "Early Reflections",
+    "zh": "早期反射声",
+    "domains": [
+      "audio-43"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "early-reflections"
+  },
+  {
+    "en": "Sound Localization",
+    "zh": "声源定位",
+    "domains": [
+      "audio-43"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "sound-localization"
+  },
+  {
+    "en": "Surround Sound",
+    "zh": "环绕声",
+    "domains": [
+      "audio-43"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "surround-sound"
+  },
+  {
+    "en": "Object-Based Audio",
+    "zh": "基于对象的音频",
+    "domains": [
+      "audio-43"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "object-based-audio"
+  },
+  {
+    "en": "Spatial Blend",
+    "zh": "空间混合",
+    "domains": [
+      "audio-43"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "spatial-blend"
+  },
+  {
+    "en": "Reverb Zone",
+    "zh": "混响区域",
+    "domains": [
+      "audio-43"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "reverb-zone"
+  },
+  {
+    "en": "Audio Listener",
+    "zh": "音频监听器",
+    "domains": [
+      "audio-43"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "audio-listener"
+  },
+  {
+    "en": "Sound Emitter",
+    "zh": "声源发射器",
+    "domains": [
+      "audio-43"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "sound-emitter"
+  },
+  {
+    "en": "Interactive Music",
+    "zh": "交互音乐",
+    "domains": [
+      "audio-44"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "interactive-music"
+  },
+  {
+    "en": "Music Trigger",
+    "zh": "音乐触发器",
+    "domains": [
+      "audio-44",
+      "audio-45"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "music-trigger"
+  },
+  {
+    "en": "Music Cue",
+    "zh": "音乐提示段",
+    "domains": [
+      "audio-44"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "music-cue"
+  },
+  {
+    "en": "Transition Segment",
+    "zh": "过渡乐段",
+    "domains": [
+      "audio-44",
+      "audio-45"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "transition-segment"
+  },
+  {
+    "en": "Stinger",
+    "zh": "短促提示乐句",
+    "domains": [
+      "audio-44"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "stinger"
+  },
+  {
+    "en": "Beat Matching",
+    "zh": "节拍匹配",
+    "domains": [
+      "audio-44"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "beat-matching"
+  },
+  {
+    "en": "Beat Synchronization",
+    "zh": "节拍同步",
+    "domains": [
+      "audio-44"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "beat-synchronization"
+  },
+  {
+    "en": "Musical Quantization",
+    "zh": "节拍量化",
+    "domains": [
+      "audio-44"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "musical-quantization"
+  },
+  {
+    "en": "Loop Point",
+    "zh": "循环点",
+    "domains": [
+      "audio-44"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "loop-point"
+  },
+  {
+    "en": "Exit Cue",
+    "zh": "退出提示点",
+    "domains": [
+      "audio-44",
+      "audio-45"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "exit-cue"
+  },
+  {
+    "en": "Entry Cue",
+    "zh": "进入提示点",
+    "domains": [
+      "audio-44",
+      "audio-45"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "entry-cue"
+  },
+  {
+    "en": "Adaptive Music",
+    "zh": "自适应音乐",
+    "domains": [
+      "audio-45",
+      "gamedesign-38"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "concept",
+      "game-tag"
+    ],
+    "id": "adaptive-music"
+  },
+  {
+    "en": "Horizontal Resequencing",
+    "zh": "横向重组",
+    "domains": [
+      "audio-45"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "horizontal-resequencing"
+  },
+  {
+    "en": "Vertical Remixing",
+    "zh": "纵向混音",
+    "domains": [
+      "audio-45"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "vertical-remixing"
+  },
+  {
+    "en": "Branching Music",
+    "zh": "分支音乐",
+    "domains": [
+      "audio-45"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "branching-music"
+  },
+  {
+    "en": "Music State",
+    "zh": "音乐状态",
+    "domains": [
+      "audio-45"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "music-state"
+  },
+  {
+    "en": "Music Switch Container",
+    "zh": "音乐切换容器",
+    "domains": [
+      "audio-45"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "music-switch-container"
+  },
+  {
+    "en": "Music Playlist Container",
+    "zh": "音乐播放列表容器",
+    "domains": [
+      "audio-45"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "music-playlist-container"
+  },
+  {
+    "en": "Transition Rule",
+    "zh": "过渡规则",
+    "domains": [
+      "audio-45"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "transition-rule"
+  },
+  {
+    "en": "Real-Time Parameter Control",
+    "zh": "实时参数控制",
+    "domains": [
+      "audio-45"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "real-time-parameter-control"
+  },
+  {
+    "en": "Dynamic Music",
+    "zh": "动态音乐",
+    "domains": [
+      "audio-46",
+      "gamedesign-38"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "concept",
+      "game-tag"
+    ],
+    "id": "dynamic-music"
+  },
+  {
+    "en": "Generative Music",
+    "zh": "生成式音乐",
+    "domains": [
+      "audio-46"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "generative-music"
+  },
+  {
+    "en": "Procedural Music",
+    "zh": "程序化音乐",
+    "domains": [
+      "audio-46",
+      "gamedesign-38"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "concept",
+      "game-tag"
+    ],
+    "id": "procedural-music"
+  },
+  {
+    "en": "Algorithmic Composition",
+    "zh": "算法作曲",
+    "domains": [
+      "audio-46"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "algorithmic-composition"
+  },
+  {
+    "en": "Music Stem",
+    "zh": "音乐分轨",
+    "domains": [
+      "audio-46",
+      "audio-45"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "music-stem"
+  },
+  {
+    "en": "Music Loop",
+    "zh": "音乐循环片段",
+    "domains": [
+      "audio-46"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "music-loop"
+  },
+  {
+    "en": "Tempo Map",
+    "zh": "速度映射表",
+    "domains": [
+      "audio-46"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "tempo-map"
+  },
+  {
+    "en": "Nonlinear Music",
+    "zh": "非线性音乐",
+    "domains": [
+      "audio-46"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "nonlinear-music"
+  },
+  {
+    "en": "Random Container",
+    "zh": "随机容器",
+    "domains": [
+      "audio-46"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "random-container"
+  },
+  {
+    "en": "Sequence Container",
+    "zh": "序列容器",
+    "domains": [
+      "audio-46"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "sequence-container"
+  },
+  {
+    "en": "Reverb",
+    "zh": "混响",
+    "domains": [
+      "audio-47",
+      "acoustics"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "audio-effect"
+    ],
+    "id": "reverb"
+  },
+  {
+    "en": "Convolution Reverb",
+    "zh": "卷积混响",
+    "domains": [
+      "audio-47"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "audio-effect"
+    ],
+    "id": "convolution-reverb"
+  },
+  {
+    "en": "Plate Reverb",
+    "zh": "板式混响",
+    "domains": [
+      "audio-47"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "audio-effect"
+    ],
+    "id": "plate-reverb"
+  },
+  {
+    "en": "Spring Reverb",
+    "zh": "弹簧混响",
+    "domains": [
+      "audio-47"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "audio-effect"
+    ],
+    "id": "spring-reverb"
+  },
+  {
+    "en": "Delay",
+    "zh": "延迟效果",
+    "domains": [
+      "audio-47"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "audio-effect"
+    ],
+    "id": "delay"
+  },
+  {
+    "en": "Ping-Pong Delay",
+    "zh": "乒乓延迟",
+    "domains": [
+      "audio-47"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "audio-effect"
+    ],
+    "id": "ping-pong-delay"
+  },
+  {
+    "en": "Tape Echo",
+    "zh": "磁带回声",
+    "domains": [
+      "audio-47"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "audio-effect"
+    ],
+    "id": "tape-echo"
+  },
+  {
+    "en": "Chorus",
+    "zh": "合唱效果",
+    "domains": [
+      "audio-47"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "audio-effect"
+    ],
+    "id": "chorus"
+  },
+  {
+    "en": "Flanger",
+    "zh": "镶边效果",
+    "domains": [
+      "audio-47"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "audio-effect"
+    ],
+    "id": "flanger"
+  },
+  {
+    "en": "Phaser",
+    "zh": "移相效果",
+    "domains": [
+      "audio-47"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "audio-effect"
+    ],
+    "id": "phaser-2"
+  },
+  {
+    "en": "Distortion",
+    "zh": "失真",
+    "domains": [
+      "audio-47"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "audio-effect"
+    ],
+    "id": "distortion"
+  },
+  {
+    "en": "Overdrive",
+    "zh": "过载",
+    "domains": [
+      "audio-47"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "audio-effect"
+    ],
+    "id": "overdrive"
+  },
+  {
+    "en": "Saturation",
+    "zh": "饱和效果",
+    "domains": [
+      "audio-47"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "audio-effect"
+    ],
+    "id": "saturation-2"
+  },
+  {
+    "en": "Bitcrushing",
+    "zh": "位深削减",
+    "domains": [
+      "audio-47"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "audio-effect"
+    ],
+    "id": "bitcrushing"
+  },
+  {
+    "en": "Vocoder",
+    "zh": "声码器",
+    "domains": [
+      "audio-47"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "vocoder"
+  },
+  {
+    "en": "Noise Gate",
+    "zh": "噪声门",
+    "domains": [
+      "audio-47"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "audio-effect"
+    ],
+    "id": "noise-gate"
+  },
+  {
+    "en": "Low-Pass Filter",
+    "zh": "低通滤波器",
+    "domains": [
+      "audio-47",
+      "signal-processing"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "audio-effect"
+    ],
+    "id": "low-pass-filter"
+  },
+  {
+    "en": "High-Pass Filter",
+    "zh": "高通滤波器",
+    "domains": [
+      "audio-47",
+      "signal-processing"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "audio-effect"
+    ],
+    "id": "high-pass-filter"
+  },
+  {
+    "en": "Band-Pass Filter",
+    "zh": "带通滤波器",
+    "domains": [
+      "audio-47",
+      "signal-processing"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "audio-effect"
+    ],
+    "id": "band-pass-filter"
+  },
+  {
+    "en": "Notch Filter",
+    "zh": "陷波滤波器",
+    "domains": [
+      "audio-47"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "audio-effect"
+    ],
+    "id": "notch-filter"
+  },
+  {
+    "en": "Comb Filter",
+    "zh": "梳状滤波器",
+    "domains": [
+      "audio-47"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "audio-effect"
+    ],
+    "id": "comb-filter"
+  },
+  {
+    "en": "De-Essing",
+    "zh": "齿音消除",
+    "domains": [
+      "audio-47"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "audio-effect"
+    ],
+    "id": "de-essing"
+  },
+  {
+    "en": "Dynamic Range Compression",
+    "zh": "动态范围压缩",
+    "domains": [
+      "audio-47"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "audio-effect"
+    ],
+    "id": "dynamic-range-compression"
+  },
+  {
+    "en": "Limiting",
+    "zh": "限幅",
+    "domains": [
+      "audio-47"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "audio-effect"
+    ],
+    "id": "limiting"
+  },
+  {
+    "en": "Expansion",
+    "zh": "动态扩展",
+    "domains": [
+      "audio-47"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "audio-effect"
+    ],
+    "id": "expansion"
+  },
+  {
+    "en": "Gain Staging",
+    "zh": "增益分配",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "gain-staging"
+  },
+  {
+    "en": "Panning",
+    "zh": "声像调节",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "panning"
+  },
+  {
+    "en": "Equalization",
+    "zh": "均衡处理",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "equalization"
+  },
+  {
+    "en": "Sidechain Compression",
+    "zh": "侧链压缩",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "sidechain-compression"
+  },
+  {
+    "en": "Parallel Compression",
+    "zh": "并行压缩",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "parallel-compression"
+  },
+  {
+    "en": "Multiband Compression",
+    "zh": "多段压缩",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "multiband-compression"
+  },
+  {
+    "en": "Mid-Side Processing",
+    "zh": "中侧处理",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "mid-side-processing"
+  },
+  {
+    "en": "Stereo Widening",
+    "zh": "立体声拓宽",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "stereo-widening"
+  },
+  {
+    "en": "Volume Automation",
+    "zh": "音量自动化",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "volume-automation"
+  },
+  {
+    "en": "Bus Routing",
+    "zh": "总线路由",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "bus-routing"
+  },
+  {
+    "en": "Aux Send",
+    "zh": "辅助发送",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "aux-send"
+  },
+  {
+    "en": "Phase Alignment",
+    "zh": "相位对齐",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "phase-alignment"
+  },
+  {
+    "en": "Loudness Normalization",
+    "zh": "响度归一化",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "loudness-normalization"
+  }
+]

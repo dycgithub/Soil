@@ -1,0 +1,975 @@
+[
+  {
+    "en": "Payment Authorization",
+    "zh": "支付授权",
+    "domains": [
+      "industry-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "payment-authorization"
+  },
+  {
+    "en": "Payment Capture",
+    "zh": "款项扣收",
+    "domains": [
+      "industry-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "payment-capture"
+  },
+  {
+    "en": "Payment Failure",
+    "zh": "支付失败",
+    "domains": [
+      "industry-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "payment-failure"
+  },
+  {
+    "en": "Pending Purchase",
+    "zh": "待处理购买",
+    "domains": [
+      "industry-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "pending-purchase"
+  },
+  {
+    "en": "Deferred Purchase",
+    "zh": "延迟批准购买",
+    "domains": [
+      "industry-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "deferred-purchase"
+  },
+  {
+    "en": "Purchase Receipt",
+    "zh": "购买收据",
+    "domains": [
+      "industry-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "purchase-receipt"
+  },
+  {
+    "en": "Transaction Identifier",
+    "zh": "交易标识符",
+    "domains": [
+      "industry-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "transaction-identifier"
+  },
+  {
+    "en": "Transaction History",
+    "zh": "交易记录",
+    "domains": [
+      "industry-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "transaction-history"
+  },
+  {
+    "en": "Purchase Token",
+    "zh": "购买令牌",
+    "domains": [
+      "industry-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "purchase-token"
+  },
+  {
+    "en": "Entitlement",
+    "zh": "已购权益",
+    "domains": [
+      "industry-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "entitlement"
+  },
+  {
+    "en": "Order Fulfillment",
+    "zh": "订单履约",
+    "domains": [
+      "industry-21",
+      "software-5",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "order-fulfillment"
+  },
+  {
+    "en": "Redemption",
+    "zh": "兑换",
+    "domains": [
+      "industry-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "redemption"
+  },
+  {
+    "en": "Refund Request",
+    "zh": "退款申请",
+    "domains": [
+      "industry-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "refund-request"
+  },
+  {
+    "en": "Partial Refund",
+    "zh": "部分退款",
+    "domains": [
+      "industry-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "partial-refund"
+  },
+  {
+    "en": "Payment Dispute",
+    "zh": "付款争议",
+    "domains": [
+      "industry-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "payment-dispute"
+  },
+  {
+    "en": "Subscription Period",
+    "zh": "订阅周期",
+    "domains": [
+      "industry-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "subscription-period"
+  },
+  {
+    "en": "Subscription Group",
+    "zh": "订阅群组",
+    "domains": [
+      "industry-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "subscription-group"
+  },
+  {
+    "en": "Subscription Renewal",
+    "zh": "订阅续期",
+    "domains": [
+      "industry-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "subscription-renewal"
+  },
+  {
+    "en": "Billing Retry",
+    "zh": "扣款重试",
+    "domains": [
+      "industry-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "billing-retry"
+  },
+  {
+    "en": "Billing Grace Period",
+    "zh": "扣款宽限期",
+    "domains": [
+      "industry-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "billing-grace-period"
+  },
+  {
+    "en": "Account Hold",
+    "zh": "账号保留期",
+    "domains": [
+      "industry-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "account-hold"
+  },
+  {
+    "en": "Subscription Pause",
+    "zh": "暂停订阅",
+    "domains": [
+      "industry-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "subscription-pause"
+  },
+  {
+    "en": "Upgrade",
+    "zh": "升级套餐",
+    "domains": [
+      "industry-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "upgrade"
+  },
+  {
+    "en": "Downgrade",
+    "zh": "降级套餐",
+    "domains": [
+      "industry-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "downgrade"
+  },
+  {
+    "en": "Proration",
+    "zh": "按比例计费",
+    "domains": [
+      "industry-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "proration"
+  },
+  {
+    "en": "Introductory Offer",
+    "zh": "新客优惠",
+    "domains": [
+      "industry-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "introductory-offer"
+  },
+  {
+    "en": "Promotional Offer",
+    "zh": "促销优惠",
+    "domains": [
+      "industry-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "promotional-offer"
+  },
+  {
+    "en": "Win-back Offer",
+    "zh": "回流优惠",
+    "domains": [
+      "industry-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "win-back-offer"
+  },
+  {
+    "en": "Family Plan",
+    "zh": "家庭套餐",
+    "domains": [
+      "industry-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "family-plan"
+  },
+  {
+    "en": "Prepaid Plan",
+    "zh": "预付费方案",
+    "domains": [
+      "industry-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "prepaid-plan"
+  },
+  {
+    "en": "Gift Card",
+    "zh": "礼品卡",
+    "domains": [
+      "industry-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "gift-card"
+  },
+  {
+    "en": "Sandbox Purchase",
+    "zh": "沙盒购买",
+    "domains": [
+      "industry-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sandbox-purchase"
+  },
+  {
+    "en": "Display Advertising",
+    "zh": "展示广告",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "display-advertising"
+  },
+  {
+    "en": "Video Advertising",
+    "zh": "视频广告",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "video-advertising"
+  },
+  {
+    "en": "In-stream Ad",
+    "zh": "插播广告",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "in-stream-ad"
+  },
+  {
+    "en": "Pre-roll Ad",
+    "zh": "前贴片广告",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "pre-roll-ad"
+  },
+  {
+    "en": "Mid-roll Ad",
+    "zh": "中插广告",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "mid-roll-ad"
+  },
+  {
+    "en": "Post-roll Ad",
+    "zh": "后贴片广告",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "post-roll-ad"
+  },
+  {
+    "en": "Outstream Video",
+    "zh": "流外视频广告",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "outstream-video"
+  },
+  {
+    "en": "Rich Media Ad",
+    "zh": "富媒体广告",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "rich-media-ad"
+  },
+  {
+    "en": "Rewarded Interstitial",
+    "zh": "激励插屏广告",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "rewarded-interstitial"
+  },
+  {
+    "en": "Offerwall",
+    "zh": "积分墙",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "offerwall"
+  },
+  {
+    "en": "Skippable Ad",
+    "zh": "可跳过广告",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "skippable-ad"
+  },
+  {
+    "en": "Non-skippable Ad",
+    "zh": "不可跳过广告",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "non-skippable-ad"
+  },
+  {
+    "en": "Carousel Ad",
+    "zh": "轮播广告",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "carousel-ad"
+  },
+  {
+    "en": "Search Ad",
+    "zh": "搜索广告",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "search-ad"
+  },
+  {
+    "en": "Social Ad",
+    "zh": "社交广告",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "social-ad"
+  },
+  {
+    "en": "Sponsored Post",
+    "zh": "赞助帖子",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sponsored-post"
+  },
+  {
+    "en": "Contextual Advertising",
+    "zh": "情境广告",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "contextual-advertising"
+  },
+  {
+    "en": "Programmatic Advertising",
+    "zh": "程序化广告",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "programmatic-advertising"
+  },
+  {
+    "en": "Direct Deal",
+    "zh": "直接交易",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "direct-deal"
+  },
+  {
+    "en": "Private Marketplace",
+    "zh": "私有广告交易市场",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "private-marketplace"
+  },
+  {
+    "en": "Open Auction",
+    "zh": "公开竞价",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "open-auction"
+  },
+  {
+    "en": "First-price Auction",
+    "zh": "第一价格拍卖",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "first-price-auction"
+  },
+  {
+    "en": "Second-price Auction",
+    "zh": "第二价格拍卖",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "second-price-auction"
+  },
+  {
+    "en": "Header Bidding",
+    "zh": "头部竞价",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "header-bidding"
+  },
+  {
+    "en": "Bid Request",
+    "zh": "竞价请求",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bid-request"
+  },
+  {
+    "en": "Bid Response",
+    "zh": "竞价响应",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bid-response"
+  },
+  {
+    "en": "Bid Floor",
+    "zh": "竞价底价",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bid-floor"
+  },
+  {
+    "en": "Clearing Price",
+    "zh": "成交价",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "clearing-price"
+  },
+  {
+    "en": "Ad Inventory",
+    "zh": "广告库存",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ad-inventory"
+  },
+  {
+    "en": "Ad Unit",
+    "zh": "广告单元",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ad-unit"
+  },
+  {
+    "en": "Ad Exchange",
+    "zh": "广告交易平台",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ad-exchange"
+  },
+  {
+    "en": "Ad Network",
+    "zh": "广告网络",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ad-network"
+  },
+  {
+    "en": "Demand-side Platform",
+    "zh": "需求方平台",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "DSP"
+    ],
+    "id": "demand-side-platform"
+  },
+  {
+    "en": "Supply-side Platform",
+    "zh": "供应方平台",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "SSP"
+    ],
+    "id": "supply-side-platform"
+  },
+  {
+    "en": "Data Management Platform",
+    "zh": "数据管理平台",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "DMP"
+    ],
+    "id": "data-management-platform"
+  },
+  {
+    "en": "Ad Server",
+    "zh": "广告服务器",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "tool"
+    ],
+    "id": "ad-server"
+  },
+  {
+    "en": "Advertiser",
+    "zh": "广告主",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "advertiser"
+  },
+  {
+    "en": "Media Buyer",
+    "zh": "媒介采购员",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "media-buyer"
+  },
+  {
+    "en": "Media Buying",
+    "zh": "媒介采购",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "media-buying"
+  },
+  {
+    "en": "Ad Campaign",
+    "zh": "广告系列",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ad-campaign"
+  },
+  {
+    "en": "Ad Group",
+    "zh": "广告组",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ad-group"
+  },
+  {
+    "en": "Line Item",
+    "zh": "投放订单项",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "line-item"
+  },
+  {
+    "en": "Daily Budget",
+    "zh": "日预算",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "daily-budget"
+  },
+  {
+    "en": "Lifetime Budget",
+    "zh": "总投放预算",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "lifetime-budget"
+  },
+  {
+    "en": "Budget Pacing",
+    "zh": "预算消耗节奏",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "budget-pacing"
+  },
+  {
+    "en": "Ad Rotation",
+    "zh": "广告轮播",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "ad-rotation"
+  },
+  {
+    "en": "Ad Refresh",
+    "zh": "广告刷新",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ad-refresh"
+  },
+  {
+    "en": "No Fill",
+    "zh": "无广告填充",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "no-fill"
+  }
+]

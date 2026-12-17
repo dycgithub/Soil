@@ -1,0 +1,1126 @@
+[
+  {
+    "en": "Adhesion",
+    "zh": "附着力",
+    "domains": [
+      "animation-7"
+    ],
+    "technologies": [
+      "physics"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "adhesion"
+  },
+  {
+    "en": "Wettability",
+    "zh": "润湿性",
+    "domains": [
+      "animation-7"
+    ],
+    "technologies": [
+      "physics"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "wettability"
+  },
+  {
+    "en": "Contact Angle",
+    "zh": "接触角",
+    "domains": [
+      "animation-7"
+    ],
+    "technologies": [
+      "physics"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "contact-angle"
+  },
+  {
+    "en": "Density",
+    "zh": "密度",
+    "domains": [
+      "animation-7"
+    ],
+    "technologies": [
+      "physics"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "density"
+  },
+  {
+    "en": "Rest Density",
+    "zh": "静止密度",
+    "domains": [
+      "animation-7"
+    ],
+    "technologies": [
+      "physics"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "rest-density"
+  },
+  {
+    "en": "Pressure",
+    "zh": "压力",
+    "domains": [
+      "animation-7"
+    ],
+    "technologies": [
+      "physics"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "pressure"
+  },
+  {
+    "en": "Hydrostatic Pressure",
+    "zh": "静水压力",
+    "domains": [
+      "animation-7"
+    ],
+    "technologies": [
+      "physics"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "hydrostatic-pressure"
+  },
+  {
+    "en": "Velocity Field",
+    "zh": "速度场",
+    "domains": [
+      "animation-7"
+    ],
+    "technologies": [
+      "physics"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "velocity-field"
+  },
+  {
+    "en": "Particle Separation",
+    "zh": "粒子间距",
+    "domains": [
+      "animation-7"
+    ],
+    "technologies": [
+      "physics"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "particle-separation"
+  },
+  {
+    "en": "Smoothing Radius",
+    "zh": "平滑半径",
+    "domains": [
+      "animation-7"
+    ],
+    "technologies": [
+      "physics"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "smoothing-radius"
+  },
+  {
+    "en": "Grid Spacing",
+    "zh": "网格间距",
+    "domains": [
+      "animation-7"
+    ],
+    "technologies": [
+      "physics"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "grid-spacing"
+  },
+  {
+    "en": "Cell Size",
+    "zh": "单元尺寸",
+    "domains": [
+      "animation-7"
+    ],
+    "technologies": [
+      "physics"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "cell-size"
+  },
+  {
+    "en": "Courant Number",
+    "zh": "库朗数",
+    "domains": [
+      "animation-7"
+    ],
+    "technologies": [
+      "physics"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "courant-number"
+  },
+  {
+    "en": "Reynolds Number",
+    "zh": "雷诺数",
+    "domains": [
+      "animation-7",
+      "fluid-mechanics"
+    ],
+    "technologies": [
+      "physics"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "reynolds-number"
+  },
+  {
+    "en": "Froude Number",
+    "zh": "弗劳德数",
+    "domains": [
+      "animation-7"
+    ],
+    "technologies": [
+      "physics"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "froude-number"
+  },
+  {
+    "en": "Weber Number",
+    "zh": "韦伯数",
+    "domains": [
+      "animation-7"
+    ],
+    "technologies": [
+      "physics"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "weber-number"
+  },
+  {
+    "en": "Substeps",
+    "zh": "子步数",
+    "domains": [
+      "animation-7"
+    ],
+    "technologies": [
+      "physics"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "substeps"
+  },
+  {
+    "en": "Time Step",
+    "zh": "时间步长",
+    "domains": [
+      "animation-7"
+    ],
+    "technologies": [
+      "physics"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "time-step"
+  },
+  {
+    "en": "Wave Height",
+    "zh": "波高",
+    "domains": [
+      "animation-7"
+    ],
+    "technologies": [
+      "physics"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "wave-height"
+  },
+  {
+    "en": "Wave Steepness",
+    "zh": "波陡",
+    "domains": [
+      "animation-7"
+    ],
+    "technologies": [
+      "physics"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "wave-steepness"
+  },
+  {
+    "en": "Wave Period",
+    "zh": "波浪周期",
+    "domains": [
+      "animation-7"
+    ],
+    "technologies": [
+      "physics"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "wave-period"
+  },
+  {
+    "en": "Wind Fetch",
+    "zh": "风区长度",
+    "domains": [
+      "animation-7"
+    ],
+    "technologies": [
+      "physics"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "wind-fetch"
+  },
+  {
+    "en": "Choppiness",
+    "zh": "波面破碎度",
+    "domains": [
+      "animation-7"
+    ],
+    "technologies": [
+      "physics"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "choppiness"
+  },
+  {
+    "en": "Foam Coverage",
+    "zh": "泡沫覆盖率",
+    "domains": [
+      "animation-7"
+    ],
+    "technologies": [
+      "physics"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "foam-coverage"
+  },
+  {
+    "en": "Slip Boundary",
+    "zh": "滑移边界",
+    "domains": [
+      "animation-7"
+    ],
+    "technologies": [
+      "physics"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "slip-boundary"
+  },
+  {
+    "en": "No-Slip Boundary",
+    "zh": "无滑移边界",
+    "domains": [
+      "animation-7"
+    ],
+    "technologies": [
+      "physics"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "no-slip-boundary"
+  },
+  {
+    "en": "Fluid Domain",
+    "zh": "流体域",
+    "domains": [
+      "animation-7"
+    ],
+    "technologies": [
+      "physics"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "fluid-domain"
+  },
+  {
+    "en": "Fluid Source",
+    "zh": "流体源",
+    "domains": [
+      "animation-7"
+    ],
+    "technologies": [
+      "physics"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "fluid-source"
+  },
+  {
+    "en": "Fluid Sink",
+    "zh": "流体汇",
+    "domains": [
+      "animation-7"
+    ],
+    "technologies": [
+      "physics"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "fluid-sink"
+  },
+  {
+    "en": "Whitewater",
+    "zh": "白水",
+    "domains": [
+      "animation-7"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "whitewater"
+  },
+  {
+    "en": "Spindrift",
+    "zh": "浪尖飞沫",
+    "domains": [
+      "animation-7"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "spindrift"
+  },
+  {
+    "en": "Bow Wave",
+    "zh": "船首波",
+    "domains": [
+      "animation-7"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "bow-wave"
+  },
+  {
+    "en": "Kelvin Wake",
+    "zh": "开尔文尾迹",
+    "domains": [
+      "animation-7"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "kelvin-wake"
+  },
+  {
+    "en": "Breaking Wave",
+    "zh": "破碎波",
+    "domains": [
+      "animation-7"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "breaking-wave"
+  },
+  {
+    "en": "Tidal Bore",
+    "zh": "涌潮",
+    "domains": [
+      "animation-7"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "tidal-bore"
+  },
+  {
+    "en": "Capillary Wave",
+    "zh": "毛细波",
+    "domains": [
+      "animation-7"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "capillary-wave"
+  },
+  {
+    "en": "Standing Wave",
+    "zh": "驻波",
+    "domains": [
+      "animation-7",
+      "acoustics",
+      "waves"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "standing-wave"
+  },
+  {
+    "en": "Wave Crest",
+    "zh": "波峰",
+    "domains": [
+      "animation-7"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "wave-crest"
+  },
+  {
+    "en": "Wave Trough",
+    "zh": "波谷",
+    "domains": [
+      "animation-7"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "wave-trough"
+  },
+  {
+    "en": "Water Spout",
+    "zh": "水龙卷",
+    "domains": [
+      "animation-7"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "water-spout"
+  },
+  {
+    "en": "Water Jet",
+    "zh": "水柱喷射",
+    "domains": [
+      "animation-7"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "water-jet"
+  },
+  {
+    "en": "Water Droplet",
+    "zh": "水滴",
+    "domains": [
+      "animation-7"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "water-droplet"
+  },
+  {
+    "en": "Water Bead",
+    "zh": "水珠凝结",
+    "domains": [
+      "animation-7"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "water-bead"
+  },
+  {
+    "en": "Water Streak",
+    "zh": "水痕",
+    "domains": [
+      "animation-7"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "water-streak"
+  },
+  {
+    "en": "Foam Line",
+    "zh": "泡沫线",
+    "domains": [
+      "animation-7"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "foam-line"
+  },
+  {
+    "en": "Effervescence",
+    "zh": "冒泡",
+    "domains": [
+      "animation-7"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "effervescence"
+  },
+  {
+    "en": "Cavitation",
+    "zh": "空化",
+    "domains": [
+      "animation-7"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "cavitation"
+  },
+  {
+    "en": "Viscous Flow",
+    "zh": "黏性流动",
+    "domains": [
+      "animation-7"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "viscous-flow"
+  },
+  {
+    "en": "Sloshing",
+    "zh": "液体晃荡",
+    "domains": [
+      "animation-7"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "sloshing"
+  },
+  {
+    "en": "Seepage",
+    "zh": "渗流",
+    "domains": [
+      "animation-7"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "seepage"
+  },
+  {
+    "en": "Ooze",
+    "zh": "缓慢渗出",
+    "domains": [
+      "animation-7"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "ooze"
+  },
+  {
+    "en": "Ink Diffusion",
+    "zh": "墨水扩散",
+    "domains": [
+      "animation-7"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "ink-diffusion"
+  },
+  {
+    "en": "Water Caustics",
+    "zh": "水面焦散",
+    "domains": [
+      "animation-7"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "water-caustics"
+  },
+  {
+    "en": "Wet Map",
+    "zh": "湿润贴图",
+    "domains": [
+      "animation-7"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "wet-map"
+  },
+  {
+    "en": "Meniscus",
+    "zh": "弯月面",
+    "domains": [
+      "animation-7"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "meniscus"
+  },
+  {
+    "en": "Capillary Action",
+    "zh": "毛细作用",
+    "domains": [
+      "animation-7"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "capillary-action"
+  },
+  {
+    "en": "Bubble Burst",
+    "zh": "气泡破裂",
+    "domains": [
+      "animation-7"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "bubble-burst"
+  },
+  {
+    "en": "Liquid Bridge",
+    "zh": "液桥",
+    "domains": [
+      "animation-7"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "liquid-bridge"
+  },
+  {
+    "en": "Volumetric Smoke",
+    "zh": "体积烟雾",
+    "domains": [
+      "animation-8"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "volumetric-smoke"
+  },
+  {
+    "en": "Sparse Volume",
+    "zh": "稀疏体积",
+    "domains": [
+      "animation-8"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "sparse-volume"
+  },
+  {
+    "en": "Volume Rasterization",
+    "zh": "体积栅格化",
+    "domains": [
+      "animation-8"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "volume-rasterization"
+  },
+  {
+    "en": "Density Field",
+    "zh": "密度场",
+    "domains": [
+      "animation-8"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "density-field"
+  },
+  {
+    "en": "Temperature Field",
+    "zh": "温度场",
+    "domains": [
+      "animation-8"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "temperature-field"
+  },
+  {
+    "en": "Scalar Field",
+    "zh": "标量场",
+    "domains": [
+      "animation-8"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "scalar-field"
+  },
+  {
+    "en": "Vector Field",
+    "zh": "向量场",
+    "domains": [
+      "animation-8"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "vector-field"
+  },
+  {
+    "en": "Volume Advection",
+    "zh": "体积平流",
+    "domains": [
+      "animation-8"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "volume-advection"
+  },
+  {
+    "en": "Dissipation",
+    "zh": "消散",
+    "domains": [
+      "animation-8"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "dissipation"
+  },
+  {
+    "en": "Disturbance",
+    "zh": "扰动",
+    "domains": [
+      "animation-8"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "disturbance"
+  },
+  {
+    "en": "Shredding",
+    "zh": "撕裂细化",
+    "domains": [
+      "animation-8"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "shredding"
+  },
+  {
+    "en": "Vortex Shedding",
+    "zh": "涡脱落",
+    "domains": [
+      "animation-8"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "vortex-shedding"
+  },
+  {
+    "en": "Kelvin-Helmholtz Instability",
+    "zh": "开尔文亥姆霍兹不稳定性",
+    "domains": [
+      "animation-8"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "kelvin-helmholtz-instability"
+  },
+  {
+    "en": "Rayleigh-Taylor Instability",
+    "zh": "瑞利泰勒不稳定性",
+    "domains": [
+      "animation-8"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "rayleigh-taylor-instability"
+  },
+  {
+    "en": "Thermal Convection",
+    "zh": "热对流",
+    "domains": [
+      "animation-8"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "thermal-convection"
+  },
+  {
+    "en": "Convection Cell",
+    "zh": "对流单元",
+    "domains": [
+      "animation-8"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "convection-cell"
+  },
+  {
+    "en": "Entrainment",
+    "zh": "卷吸",
+    "domains": [
+      "animation-8"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "entrainment"
+  },
+  {
+    "en": "Vortex Ring",
+    "zh": "涡环",
+    "domains": [
+      "animation-8"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "vortex-ring"
+  },
+  {
+    "en": "Rolling Fog",
+    "zh": "翻滚雾气",
+    "domains": [
+      "animation-8"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "rolling-fog"
+  },
+  {
+    "en": "Dry Ice Fog",
+    "zh": "干冰雾",
+    "domains": [
+      "animation-8"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "dry-ice-fog"
+  },
+  {
+    "en": "Dust Devil",
+    "zh": "尘卷风",
+    "domains": [
+      "animation-8"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "dust-devil"
+  },
+  {
+    "en": "Condensation Trail",
+    "zh": "凝结尾迹",
+    "domains": [
+      "animation-8",
+      "animation-14"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "condensation-trail"
+  }
+]

@@ -1,0 +1,1131 @@
+[
+  {
+    "en": "Conversational Agent",
+    "zh": "对话智能体",
+    "domains": [
+      "ai-17"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "conversational-agent"
+  },
+  {
+    "en": "Retrieval-Based Dialogue",
+    "zh": "检索式对话",
+    "domains": [
+      "ai-17"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "retrieval-based-dialogue"
+  },
+  {
+    "en": "Generative Dialogue Model",
+    "zh": "生成式对话模型",
+    "domains": [
+      "ai-17"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "generative-dialogue-model"
+  },
+  {
+    "en": "Language Identification",
+    "zh": "语言识别",
+    "domains": [
+      "ai-17"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "language-identification"
+  },
+  {
+    "en": "Language Modeling",
+    "zh": "语言建模",
+    "domains": [
+      "ai-17"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "language-modeling"
+  },
+  {
+    "en": "Masked Language Modeling",
+    "zh": "掩码语言建模",
+    "domains": [
+      "ai-20"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "masked-language-modeling"
+  },
+  {
+    "en": "Causal Language Modeling",
+    "zh": "因果语言建模",
+    "domains": [
+      "ai-20"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "causal-language-modeling"
+  },
+  {
+    "en": "Next-Token Prediction",
+    "zh": "下一个词元预测",
+    "domains": [
+      "ai-20"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "next-token-prediction"
+  },
+  {
+    "en": "Encoder-Decoder Model",
+    "zh": "编码器-解码器模型",
+    "domains": [
+      "ai-20"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "encoder-decoder-model"
+  },
+  {
+    "en": "Bidirectional Encoder",
+    "zh": "双向编码器",
+    "domains": [
+      "ai-20"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "bidirectional-encoder"
+  },
+  {
+    "en": "Denoising Autoencoder",
+    "zh": "去噪自编码器",
+    "domains": [
+      "ai-20"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "denoising-autoencoder"
+  },
+  {
+    "en": "Transformer Encoder",
+    "zh": "Transformer编码器",
+    "domains": [
+      "ai-transformer",
+      "ai-transformer-2"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "transformer-encoder"
+  },
+  {
+    "en": "Transformer Decoder",
+    "zh": "Transformer解码器",
+    "domains": [
+      "ai-transformer",
+      "ai-transformer-2"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "transformer-decoder"
+  },
+  {
+    "en": "Encoder-Decoder Transformer",
+    "zh": "编码器-解码器Transformer",
+    "domains": [
+      "ai-transformer",
+      "ai-transformer-2"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "encoder-decoder-transformer"
+  },
+  {
+    "en": "Self-Attention",
+    "zh": "自注意力",
+    "domains": [
+      "ai-transformer",
+      "ai-56"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "self-attention"
+  },
+  {
+    "en": "Cross-Attention",
+    "zh": "交叉注意力",
+    "domains": [
+      "ai-transformer",
+      "ai-56"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "cross-attention"
+  },
+  {
+    "en": "Multi-Head Attention",
+    "zh": "多头注意力",
+    "domains": [
+      "ai-transformer",
+      "ai-56"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "multi-head-attention"
+  },
+  {
+    "en": "Scaled Dot-Product Attention",
+    "zh": "缩放点积注意力",
+    "domains": [
+      "ai-transformer",
+      "ai-56"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "scaled-dot-product-attention"
+  },
+  {
+    "en": "Grouped-Query Attention",
+    "zh": "分组查询注意力",
+    "domains": [
+      "ai-transformer",
+      "ai-56"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "grouped-query-attention"
+  },
+  {
+    "en": "Multi-Query Attention",
+    "zh": "多查询注意力",
+    "domains": [
+      "ai-transformer",
+      "ai-56"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "multi-query-attention"
+  },
+  {
+    "en": "Rotary Position Embedding",
+    "zh": "旋转位置嵌入",
+    "domains": [
+      "ai-transformer"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "rotary-position-embedding"
+  },
+  {
+    "en": "Relative Positional Encoding",
+    "zh": "相对位置编码",
+    "domains": [
+      "ai-transformer"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "relative-positional-encoding"
+  },
+  {
+    "en": "Sinusoidal Positional Encoding",
+    "zh": "正弦位置编码",
+    "domains": [
+      "ai-transformer"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "sinusoidal-positional-encoding"
+  },
+  {
+    "en": "Residual Connection",
+    "zh": "残差连接",
+    "domains": [
+      "ai-transformer"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "residual-connection"
+  },
+  {
+    "en": "Layer Normalization",
+    "zh": "层归一化",
+    "domains": [
+      "ai-transformer"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "layer-normalization"
+  },
+  {
+    "en": "RMS Normalization",
+    "zh": "均方根归一化",
+    "domains": [
+      "ai-transformer"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "rms-normalization"
+  },
+  {
+    "en": "Feedforward Network",
+    "zh": "前馈网络",
+    "domains": [
+      "ai-transformer"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "feedforward-network"
+  },
+  {
+    "en": "Gated Linear Unit",
+    "zh": "门控线性单元",
+    "domains": [
+      "ai-transformer"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "gated-linear-unit"
+  },
+  {
+    "en": "Mixture of Experts",
+    "zh": "专家混合模型",
+    "domains": [
+      "ai-20"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "mixture-of-experts"
+  },
+  {
+    "en": "Sparse Mixture of Experts",
+    "zh": "稀疏专家混合模型",
+    "domains": [
+      "ai-20"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "sparse-mixture-of-experts"
+  },
+  {
+    "en": "Router (Mixture of Experts)",
+    "zh": "专家路由器",
+    "domains": [
+      "ai-20"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "router-mixture-of-experts"
+  },
+  {
+    "en": "Vision-Language Model",
+    "zh": "视觉语言模型",
+    "domains": [
+      "ai-20"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "vision-language-model"
+  },
+  {
+    "en": "Multimodal Large Language Model",
+    "zh": "多模态大语言模型",
+    "domains": [
+      "ai-20"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "multimodal-large-language-model"
+  },
+  {
+    "en": "Large Language Model",
+    "zh": "大语言模型",
+    "domains": [
+      "ai-20"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "large-language-model"
+  },
+  {
+    "en": "Foundation Model",
+    "zh": "基础模型",
+    "domains": [
+      "ai-19"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "foundation-model"
+  },
+  {
+    "en": "Pretrained Language Model",
+    "zh": "预训练语言模型",
+    "domains": [
+      "ai-20"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "pretrained-language-model"
+  },
+  {
+    "en": "Instruction-Following Model",
+    "zh": "指令跟随模型",
+    "domains": [
+      "ai-20"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "instruction-following-model"
+  },
+  {
+    "en": "Chat Model",
+    "zh": "对话模型",
+    "domains": [
+      "ai-20"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "chat-model"
+  },
+  {
+    "en": "Open-Weight Model",
+    "zh": "开放权重模型",
+    "domains": [
+      "ai-20"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "open-weight-model"
+  },
+  {
+    "en": "Model Card",
+    "zh": "模型卡",
+    "domains": [
+      "ai-4"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "model-card"
+  },
+  {
+    "en": "Prompt Template",
+    "zh": "提示词模板",
+    "domains": [
+      "ai-22"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "prompt-template"
+  },
+  {
+    "en": "Prompt Injection",
+    "zh": "提示词注入",
+    "domains": [
+      "ai-19"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "prompt-injection"
+  },
+  {
+    "en": "Jailbreak Attack",
+    "zh": "越狱攻击",
+    "domains": [
+      "ai-19"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "jailbreak-attack"
+  },
+  {
+    "en": "Prompt Leakage",
+    "zh": "提示词泄露",
+    "domains": [
+      "ai-19"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "prompt-leakage"
+  },
+  {
+    "en": "Prompt Chaining",
+    "zh": "提示词链",
+    "domains": [
+      "ai-22"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "prompt-chaining"
+  },
+  {
+    "en": "Role Prompting",
+    "zh": "角色提示",
+    "domains": [
+      "ai-22"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "role-prompting"
+  },
+  {
+    "en": "Instruction Prompting",
+    "zh": "指令提示",
+    "domains": [
+      "ai-22"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "instruction-prompting"
+  },
+  {
+    "en": "Negative Prompt",
+    "zh": "负向提示词",
+    "domains": [
+      "ai-22"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "negative-prompt"
+  },
+  {
+    "en": "Prompt Optimization",
+    "zh": "提示词优化",
+    "domains": [
+      "ai-22"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "prompt-optimization"
+  },
+  {
+    "en": "Automatic Prompt Engineering",
+    "zh": "自动提示词工程",
+    "domains": [
+      "ai-22"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "automatic-prompt-engineering"
+  },
+  {
+    "en": "Retrieval-Augmented Language Model",
+    "zh": "检索增强语言模型",
+    "domains": [
+      "ai-rag"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "retrieval-augmented-language-model"
+  },
+  {
+    "en": "Knowledge-Intensive NLP",
+    "zh": "知识密集型自然语言处理",
+    "domains": [
+      "ai-rag"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "knowledge-intensive-nlp"
+  },
+  {
+    "en": "Retrieval-Augmented Question Answering",
+    "zh": "检索增强问答",
+    "domains": [
+      "ai-rag"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "retrieval-augmented-question-answering"
+  },
+  {
+    "en": "Multi-Hop Retrieval",
+    "zh": "多跳检索",
+    "domains": [
+      "ai-rag"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "multi-hop-retrieval"
+  },
+  {
+    "en": "Graph Retrieval-Augmented Generation",
+    "zh": "图检索增强生成",
+    "domains": [
+      "ai-rag"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "graph-retrieval-augmented-generation"
+  },
+  {
+    "en": "Corrective Retrieval-Augmented Generation",
+    "zh": "纠错式检索增强生成",
+    "domains": [
+      "ai-rag"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "corrective-retrieval-augmented-generation"
+  },
+  {
+    "en": "Adaptive Retrieval-Augmented Generation",
+    "zh": "自适应检索增强生成",
+    "domains": [
+      "ai-rag"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "adaptive-retrieval-augmented-generation"
+  },
+  {
+    "en": "Query Decomposition",
+    "zh": "查询分解",
+    "domains": [
+      "ai-rag"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "query-decomposition"
+  },
+  {
+    "en": "Query Routing",
+    "zh": "查询路由",
+    "domains": [
+      "ai-rag"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "query-routing"
+  },
+  {
+    "en": "Contextual Compression",
+    "zh": "上下文压缩",
+    "domains": [
+      "ai-rag"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "contextual-compression"
+  },
+  {
+    "en": "Context Reordering",
+    "zh": "上下文重排",
+    "domains": [
+      "ai-rag"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "context-reordering"
+  },
+  {
+    "en": "Retrieval Recall",
+    "zh": "检索召回率",
+    "domains": [
+      "ai-rag"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "retrieval-recall"
+  },
+  {
+    "en": "Hit Rate",
+    "zh": "命中率",
+    "domains": [
+      "ai-rag"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "hit-rate"
+  },
+  {
+    "en": "Mean Reciprocal Rank",
+    "zh": "平均倒数排名",
+    "domains": [
+      "ai-rag"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "mean-reciprocal-rank"
+  },
+  {
+    "en": "Normalized Discounted Cumulative Gain",
+    "zh": "归一化折损累计增益",
+    "domains": [
+      "ai-rag"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "normalized-discounted-cumulative-gain"
+  },
+  {
+    "en": "Faithfulness (RAG)",
+    "zh": "忠实度",
+    "domains": [
+      "ai-rag"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "faithfulness-rag"
+  },
+  {
+    "en": "Answer Relevance",
+    "zh": "答案相关性",
+    "domains": [
+      "ai-rag"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "answer-relevance"
+  },
+  {
+    "en": "Context Precision",
+    "zh": "上下文精确率",
+    "domains": [
+      "ai-rag"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "context-precision"
+  },
+  {
+    "en": "Context Recall",
+    "zh": "上下文召回率",
+    "domains": [
+      "ai-rag"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "context-recall"
+  },
+  {
+    "en": "Ground Truth",
+    "zh": "参考标准答案",
+    "domains": [
+      "ai-rag"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "ground-truth"
+  },
+  {
+    "en": "Citation Accuracy",
+    "zh": "引用准确率",
+    "domains": [
+      "ai-rag"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "citation-accuracy"
+  },
+  {
+    "en": "Hallucination",
+    "zh": "幻觉",
+    "domains": [
+      "ai-19"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "hallucination"
+  },
+  {
+    "en": "Grounding",
+    "zh": "生成依据绑定",
+    "domains": [
+      "ai-19"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "grounding"
+  },
+  {
+    "en": "Retrieval Corpus",
+    "zh": "检索语料库",
+    "domains": [
+      "ai-rag"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "retrieval-corpus"
+  },
+  {
+    "en": "Vector Index",
+    "zh": "向量索引",
+    "domains": [
+      "ai-23"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "vector-index"
+  },
+  {
+    "en": "Embedding Space",
+    "zh": "嵌入空间",
+    "domains": [
+      "ai-23"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "embedding-space"
+  },
+  {
+    "en": "Cosine Similarity",
+    "zh": "余弦相似度",
+    "domains": [
+      "ai-23"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "cosine-similarity"
+  },
+  {
+    "en": "Dot Product Similarity",
+    "zh": "点积相似度",
+    "domains": [
+      "ai-23"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "dot-product-similarity"
+  },
+  {
+    "en": "Inverted File Index",
+    "zh": "倒排文件索引",
+    "domains": [
+      "ai-23"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "inverted-file-index"
+  },
+  {
+    "en": "Hierarchical Navigable Small World",
+    "zh": "分层可导航小世界",
+    "domains": [
+      "ai-23"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "hierarchical-navigable-small-world"
+  }
+]

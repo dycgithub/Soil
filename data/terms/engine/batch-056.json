@@ -1,0 +1,1141 @@
+[
+  {
+    "en": "ModelImporterAvatarSetup",
+    "zh": "模型化身设置",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "modelimporteravatarsetup"
+  },
+  {
+    "en": "ModelImporterMaterialLocation",
+    "zh": "模型材质位置",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "modelimportermateriallocation"
+  },
+  {
+    "en": "ModelImporterMeshCompression",
+    "zh": "模型网格压缩",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "modelimportermeshcompression"
+  },
+  {
+    "en": "ModelImporterNormals",
+    "zh": "模型法线设置",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "modelimporternormals"
+  },
+  {
+    "en": "ModelImporterTangents",
+    "zh": "模型切线设置",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "modelimportertangents"
+  },
+  {
+    "en": "ModelImporterIndexFormat",
+    "zh": "模型索引格式",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "modelimporterindexformat"
+  },
+  {
+    "en": "ModelImporterOptimizeMesh",
+    "zh": "模型网格优化",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "modelimporteroptimizemesh"
+  },
+  {
+    "en": "ModelImporterWeldVertices",
+    "zh": "模型顶点焊接",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "modelimporterweldvertices"
+  },
+  {
+    "en": "ModelImporterGenerateMaterials",
+    "zh": "模型生成材质",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "modelimportergeneratematerials"
+  },
+  {
+    "en": "ModelImporterBakeAxisConversion",
+    "zh": "模型轴转换烘焙",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "modelimporterbakeaxisconversion"
+  },
+  {
+    "en": "ModelImporterPreserveHierarchy",
+    "zh": "模型保留层级",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "modelimporterpreservehierarchy"
+  },
+  {
+    "en": "ModelImporterAddCollider",
+    "zh": "模型添加碰撞器",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "modelimporteraddcollider"
+  },
+  {
+    "en": "ModelImporterImportVisibility",
+    "zh": "模型导入可见性",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "modelimporterimportvisibility"
+  },
+  {
+    "en": "ModelImporterImportCameras",
+    "zh": "模型导入摄像机",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "modelimporterimportcameras"
+  },
+  {
+    "en": "ModelImporterImportLights",
+    "zh": "模型导入灯光",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "modelimporterimportlights"
+  },
+  {
+    "en": "ModelImporterSearchAndRemap",
+    "zh": "材质搜索重映射",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "modelimportersearchandremap"
+  },
+  {
+    "en": "ModelImporterMaterialImportMode",
+    "zh": "材质导入模式",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "modelimportermaterialimportmode"
+  },
+  {
+    "en": "SRP Batcher",
+    "zh": "SRP批处理器",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unity",
+      "unreal-engine"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "srp-batcher"
+  },
+  {
+    "en": "LOD Fade",
+    "zh": "LOD淡出",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unity",
+      "unreal-engine"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "lod-fade"
+  },
+  {
+    "en": "HLOD",
+    "zh": "分层细节等级",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unity",
+      "unreal-engine"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "hlod"
+  },
+  {
+    "en": "Draw Call",
+    "zh": "绘制调用",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unity",
+      "unreal-engine"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "draw-call"
+  },
+  {
+    "en": "SetPass Call",
+    "zh": "SetPass调用",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unity",
+      "unreal-engine"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "setpass-call"
+  },
+  {
+    "en": "Batches",
+    "zh": "批次数",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unity",
+      "unreal-engine"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "batches"
+  },
+  {
+    "en": "Main Thread Stall",
+    "zh": "主线程停顿",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unity",
+      "unreal-engine"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "main-thread-stall"
+  },
+  {
+    "en": "GPU Profiler",
+    "zh": "GPU分析器",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unity",
+      "unreal-engine"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "gpu-profiler"
+  },
+  {
+    "en": "RenderDoc Capture",
+    "zh": "RenderDoc捕获",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unity",
+      "unreal-engine"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "renderdoc-capture"
+  },
+  {
+    "en": "Nsight Graphics Capture",
+    "zh": "Nsight图形捕获",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unity",
+      "unreal-engine"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "nsight-graphics-capture"
+  },
+  {
+    "en": "Shader Variant Stripping",
+    "zh": "着色器变体剥离",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unity",
+      "unreal-engine"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "shader-variant-stripping"
+  },
+  {
+    "en": "Shader Variant Log",
+    "zh": "着色器变体日志",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unity",
+      "unreal-engine"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "shader-variant-log"
+  },
+  {
+    "en": "Build Report Inspector",
+    "zh": "构建报告检视器",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unity",
+      "unreal-engine"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "build-report-inspector"
+  },
+  {
+    "en": "Native Memory",
+    "zh": "原生内存",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unity",
+      "unreal-engine"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "native-memory"
+  },
+  {
+    "en": "Managed Memory",
+    "zh": "托管内存",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unity",
+      "unreal-engine"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "managed-memory"
+  },
+  {
+    "en": "GC Allocation",
+    "zh": "垃圾回收分配",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unity",
+      "unreal-engine"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "gc-allocation"
+  },
+  {
+    "en": "Addressable Profile",
+    "zh": "可寻址配置",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unity",
+      "unreal-engine"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "addressable-profile"
+  },
+  {
+    "en": "Localization Table",
+    "zh": "本地化表",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unity",
+      "unreal-engine"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "localization-table"
+  },
+  {
+    "en": "Localization Asset",
+    "zh": "本地化资源",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unity",
+      "unreal-engine"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "localization-asset"
+  },
+  {
+    "en": "Collision Pair",
+    "zh": "碰撞对",
+    "domains": [
+      "engine-5"
+    ],
+    "technologies": [
+      "physics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "collision-pair"
+  },
+  {
+    "en": "Separation Distance",
+    "zh": "分离距离",
+    "domains": [
+      "engine-5"
+    ],
+    "technologies": [
+      "physics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "separation-distance"
+  },
+  {
+    "en": "Collision Shape",
+    "zh": "碰撞形状",
+    "domains": [
+      "engine-5"
+    ],
+    "technologies": [
+      "physics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "collision-shape"
+  },
+  {
+    "en": "Convex Shape",
+    "zh": "凸形状",
+    "domains": [
+      "engine-5"
+    ],
+    "technologies": [
+      "physics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "convex-shape"
+  },
+  {
+    "en": "Concave Shape",
+    "zh": "凹形状",
+    "domains": [
+      "engine-5"
+    ],
+    "technologies": [
+      "physics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "concave-shape"
+  },
+  {
+    "en": "Sweep Collision",
+    "zh": "扫掠碰撞",
+    "domains": [
+      "engine-5"
+    ],
+    "technologies": [
+      "physics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "sweep-collision"
+  },
+  {
+    "en": "Trigger Query",
+    "zh": "触发器查询",
+    "domains": [
+      "engine-5"
+    ],
+    "technologies": [
+      "physics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "trigger-query"
+  },
+  {
+    "en": "Collision Filter",
+    "zh": "碰撞过滤器",
+    "domains": [
+      "engine-5"
+    ],
+    "technologies": [
+      "physics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "collision-filter"
+  },
+  {
+    "en": "Collision Channel",
+    "zh": "碰撞通道",
+    "domains": [
+      "engine-5"
+    ],
+    "technologies": [
+      "physics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "collision-channel"
+  },
+  {
+    "en": "Collision Matrix",
+    "zh": "碰撞矩阵",
+    "domains": [
+      "engine-5"
+    ],
+    "technologies": [
+      "physics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "collision-matrix"
+  },
+  {
+    "en": "Continuous Sweep",
+    "zh": "连续扫掠",
+    "domains": [
+      "engine-5"
+    ],
+    "technologies": [
+      "physics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "continuous-sweep"
+  },
+  {
+    "en": "CCD Threshold",
+    "zh": "连续碰撞阈值",
+    "domains": [
+      "engine-5"
+    ],
+    "technologies": [
+      "physics"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "ccd-threshold"
+  },
+  {
+    "en": "Ragdoll",
+    "zh": "布娃娃",
+    "domains": [
+      "engine-4"
+    ],
+    "technologies": [
+      "physics"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "ragdoll"
+  },
+  {
+    "en": "Vehicle Dynamics",
+    "zh": "车辆动力学",
+    "domains": [
+      "engine-4"
+    ],
+    "technologies": [
+      "physics"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "vehicle-dynamics"
+  },
+  {
+    "en": "Wheel Suspension",
+    "zh": "车轮悬挂",
+    "domains": [
+      "engine-4"
+    ],
+    "technologies": [
+      "physics"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "wheel-suspension"
+  },
+  {
+    "en": "Particle Simulation",
+    "zh": "粒子模拟",
+    "domains": [
+      "engine-4"
+    ],
+    "technologies": [
+      "physics"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "particle-simulation"
+  },
+  {
+    "en": "Physics Island",
+    "zh": "物理岛",
+    "domains": [
+      "engine-4"
+    ],
+    "technologies": [
+      "physics"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "physics-island"
+  },
+  {
+    "en": "Mass Matrix",
+    "zh": "质量矩阵",
+    "domains": [
+      "engine-4"
+    ],
+    "technologies": [
+      "physics"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "mass-matrix"
+  },
+  {
+    "en": "Inverse Mass",
+    "zh": "逆质量",
+    "domains": [
+      "engine-4"
+    ],
+    "technologies": [
+      "physics"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "inverse-mass"
+  },
+  {
+    "en": "Friction Coefficient",
+    "zh": "摩擦系数",
+    "domains": [
+      "engine-4"
+    ],
+    "technologies": [
+      "physics"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "friction-coefficient"
+  },
+  {
+    "en": "Position Iteration",
+    "zh": "位置迭代",
+    "domains": [
+      "engine-4"
+    ],
+    "technologies": [
+      "physics"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "position-iteration"
+  },
+  {
+    "en": "Velocity Iteration",
+    "zh": "速度迭代",
+    "domains": [
+      "engine-4"
+    ],
+    "technologies": [
+      "physics"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "velocity-iteration"
+  },
+  {
+    "en": "Physics Substep",
+    "zh": "物理子步",
+    "domains": [
+      "engine-4"
+    ],
+    "technologies": [
+      "physics"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "physics-substep"
+  },
+  {
+    "en": "Joint Constraint",
+    "zh": "关节约束",
+    "domains": [
+      "engine-4"
+    ],
+    "technologies": [
+      "physics"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "joint-constraint"
+  },
+  {
+    "en": "Avatar Rig",
+    "zh": "化身绑定",
+    "domains": [
+      "engine-26"
+    ],
+    "technologies": [
+      "spatial-computing"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "avatar-rig"
+  },
+  {
+    "en": "Avatar Retargeting",
+    "zh": "化身重定向",
+    "domains": [
+      "engine-26"
+    ],
+    "technologies": [
+      "spatial-computing"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "avatar-retargeting"
+  },
+  {
+    "en": "Embodied Avatar",
+    "zh": "具身化身",
+    "domains": [
+      "engine-26"
+    ],
+    "technologies": [
+      "spatial-computing"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "embodied-avatar"
+  },
+  {
+    "en": "Expressive Avatar",
+    "zh": "表情化身",
+    "domains": [
+      "engine-26"
+    ],
+    "technologies": [
+      "spatial-computing"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "expressive-avatar"
+  },
+  {
+    "en": "Procedural Avatar",
+    "zh": "程序化化身",
+    "domains": [
+      "engine-26"
+    ],
+    "technologies": [
+      "spatial-computing"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "procedural-avatar"
+  },
+  {
+    "en": "Avatar Customization",
+    "zh": "化身定制",
+    "domains": [
+      "engine-26"
+    ],
+    "technologies": [
+      "spatial-computing"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "avatar-customization"
+  },
+  {
+    "en": "Avatar Locomotion",
+    "zh": "化身移动",
+    "domains": [
+      "engine-26"
+    ],
+    "technologies": [
+      "spatial-computing"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "avatar-locomotion"
+  },
+  {
+    "en": "Avatar Social Presence",
+    "zh": "化身社交临场感",
+    "domains": [
+      "engine-26"
+    ],
+    "technologies": [
+      "spatial-computing"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "avatar-social-presence"
+  },
+  {
+    "en": "Avatar Impersonation",
+    "zh": "化身拟态",
+    "domains": [
+      "engine-26"
+    ],
+    "technologies": [
+      "spatial-computing"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "avatar-impersonation"
+  },
+  {
+    "en": "Avatar Calibration",
+    "zh": "化身校准",
+    "domains": [
+      "engine-26"
+    ],
+    "technologies": [
+      "spatial-computing"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "avatar-calibration"
+  },
+  {
+    "en": "Presence Illusion",
+    "zh": "临场感幻觉",
+    "domains": [
+      "engine-24"
+    ],
+    "technologies": [
+      "spatial-computing"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "presence-illusion"
+  },
+  {
+    "en": "Place Illusion",
+    "zh": "场所幻觉",
+    "domains": [
+      "engine-24"
+    ],
+    "technologies": [
+      "spatial-computing"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "place-illusion"
+  },
+  {
+    "en": "Plausibility Illusion",
+    "zh": "可信度幻觉",
+    "domains": [
+      "engine-24"
+    ],
+    "technologies": [
+      "spatial-computing"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "plausibility-illusion"
+  },
+  {
+    "en": "Social Presence",
+    "zh": "社交临场感",
+    "domains": [
+      "engine-24"
+    ],
+    "technologies": [
+      "spatial-computing"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "social-presence"
+  },
+  {
+    "en": "Co-Presence",
+    "zh": "共在感",
+    "domains": [
+      "engine-24"
+    ],
+    "technologies": [
+      "spatial-computing"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "co-presence"
+  },
+  {
+    "en": "Agency Sense",
+    "zh": "能动性感",
+    "domains": [
+      "engine-24"
+    ],
+    "technologies": [
+      "spatial-computing"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "agency-sense"
+  },
+  {
+    "en": "Self-Location",
+    "zh": "自我定位感",
+    "domains": [
+      "engine-24"
+    ],
+    "technologies": [
+      "spatial-computing"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "self-location"
+  },
+  {
+    "en": "Telepresence",
+    "zh": "远程临场感",
+    "domains": [
+      "engine-24"
+    ],
+    "technologies": [
+      "spatial-computing"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "telepresence"
+  },
+  {
+    "en": "Gaze Interaction",
+    "zh": "注视交互",
+    "domains": [
+      "engine-34"
+    ],
+    "technologies": [
+      "spatial-computing"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "gaze-interaction"
+  },
+  {
+    "en": "Mid-Air Interaction",
+    "zh": "空中交互",
+    "domains": [
+      "engine-34"
+    ],
+    "technologies": [
+      "spatial-computing"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "mid-air-interaction"
+  }
+]

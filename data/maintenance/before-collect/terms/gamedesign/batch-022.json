@@ -1,0 +1,1184 @@
+[
+  {
+    "en": "Toggle Switch",
+    "zh": "切换开关",
+    "domains": [
+      "gamedesign-118",
+      "gamedesign-ui-2"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "mechanic",
+      "component"
+    ],
+    "id": "toggle-switch"
+  },
+  {
+    "en": "Timed Switch",
+    "zh": "限时开关",
+    "domains": [
+      "gamedesign-118"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "timed-switch"
+  },
+  {
+    "en": "Crumbling Platform",
+    "zh": "碎裂平台",
+    "domains": [
+      "gamedesign-118"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "crumbling-platform"
+  },
+  {
+    "en": "Conveyor Belt",
+    "zh": "传送带",
+    "domains": [
+      "gamedesign-118"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "conveyor-belt"
+  },
+  {
+    "en": "Bounce Pad",
+    "zh": "弹跳垫",
+    "domains": [
+      "gamedesign-118"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "bounce-pad"
+  },
+  {
+    "en": "Teleporter",
+    "zh": "传送装置",
+    "domains": [
+      "gamedesign-118"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "teleporter"
+  },
+  {
+    "en": "Rotating Platform",
+    "zh": "旋转平台",
+    "domains": [
+      "gamedesign-118"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "rotating-platform"
+  },
+  {
+    "en": "Spike Pit",
+    "zh": "尖刺坑",
+    "domains": [
+      "gamedesign-118"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "spike-pit"
+  },
+  {
+    "en": "Trapdoor",
+    "zh": "活板门",
+    "domains": [
+      "gamedesign-118",
+      "gamedesign-109"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "trapdoor"
+  },
+  {
+    "en": "Main Quest",
+    "zh": "主线任务",
+    "domains": [
+      "gamedesign-119"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "main-quest"
+  },
+  {
+    "en": "Side Quest",
+    "zh": "支线任务",
+    "domains": [
+      "gamedesign-119"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "side-quest"
+  },
+  {
+    "en": "Fetch Quest",
+    "zh": "收集交付任务",
+    "domains": [
+      "gamedesign-119"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "fetch-quest"
+  },
+  {
+    "en": "Escort Quest",
+    "zh": "护送任务",
+    "domains": [
+      "gamedesign-119"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "escort-quest"
+  },
+  {
+    "en": "Delivery Quest",
+    "zh": "运送任务",
+    "domains": [
+      "gamedesign-119"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "delivery-quest"
+  },
+  {
+    "en": "Bounty",
+    "zh": "悬赏任务",
+    "domains": [
+      "gamedesign-119"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "bounty"
+  },
+  {
+    "en": "Rescue Mission",
+    "zh": "救援任务",
+    "domains": [
+      "gamedesign-119"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "rescue-mission"
+  },
+  {
+    "en": "Reconnaissance Mission",
+    "zh": "侦察任务",
+    "domains": [
+      "gamedesign-119"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "reconnaissance-mission"
+  },
+  {
+    "en": "Repeatable Quest",
+    "zh": "可重复任务",
+    "domains": [
+      "gamedesign-119",
+      "gamedesign-138"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "repeatable-quest"
+  },
+  {
+    "en": "Hidden Quest",
+    "zh": "隐藏任务",
+    "domains": [
+      "gamedesign-119"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "hidden-quest"
+  },
+  {
+    "en": "Companion Quest",
+    "zh": "同伴任务",
+    "domains": [
+      "gamedesign-119"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "companion-quest"
+  },
+  {
+    "en": "Quest Chain",
+    "zh": "任务链",
+    "domains": [
+      "gamedesign-120",
+      "gamedesign-138"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern",
+      "mechanic"
+    ],
+    "id": "quest-chain"
+  },
+  {
+    "en": "Quest Hub",
+    "zh": "任务集散地",
+    "domains": [
+      "gamedesign-120"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "quest-hub"
+  },
+  {
+    "en": "Quest Giver",
+    "zh": "任务发布者",
+    "domains": [
+      "gamedesign-120",
+      "gamedesign-138",
+      "software-13"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern",
+      "mechanic",
+      "component"
+    ],
+    "id": "quest-giver"
+  },
+  {
+    "en": "Quest Prerequisite",
+    "zh": "任务前置条件",
+    "domains": [
+      "gamedesign-120",
+      "gamedesign-138",
+      "software-13"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern",
+      "mechanic",
+      "component"
+    ],
+    "id": "quest-prerequisite"
+  },
+  {
+    "en": "Branching Quest",
+    "zh": "分支任务",
+    "domains": [
+      "gamedesign-120"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern",
+      "concept"
+    ],
+    "aliases": [
+      "Quest Branch"
+    ],
+    "id": "branching-quest"
+  },
+  {
+    "en": "Mutually Exclusive Quests",
+    "zh": "互斥任务",
+    "domains": [
+      "gamedesign-120"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "mutually-exclusive-quests"
+  },
+  {
+    "en": "Quest Stage",
+    "zh": "任务阶段",
+    "domains": [
+      "gamedesign-120",
+      "software-13"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern",
+      "component"
+    ],
+    "id": "quest-stage"
+  },
+  {
+    "en": "Quest Turn-In",
+    "zh": "任务提交",
+    "domains": [
+      "gamedesign-120",
+      "gamedesign-138"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern",
+      "mechanic"
+    ],
+    "id": "quest-turn-in"
+  },
+  {
+    "en": "Wave Function Collapse",
+    "zh": "波函数坍缩算法",
+    "domains": [
+      "gamedesign-121",
+      "engine-10",
+      "gamedesign-122",
+      "cs-2",
+      "ai-31",
+      "cs-16"
+    ],
+    "technologies": [
+      "procedural-generation",
+      "map-generation",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "aliases": [
+      "WFC"
+    ],
+    "id": "wave-function-collapse"
+  },
+  {
+    "en": "Binary Space Partitioning",
+    "zh": "二叉空间分割",
+    "domains": [
+      "gamedesign-121",
+      "engine-10",
+      "gamedesign-122",
+      "cs-2",
+      "ai-31",
+      "cs-16"
+    ],
+    "technologies": [
+      "procedural-generation",
+      "map-generation",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "aliases": [
+      "BSP"
+    ],
+    "id": "binary-space-partitioning"
+  },
+  {
+    "en": "Cellular Automata",
+    "zh": "元胞自动机",
+    "domains": [
+      "gamedesign-121",
+      "graphics-17",
+      "math-2",
+      "engine-10",
+      "gamedesign-122",
+      "cs-2",
+      "ai-31",
+      "cs-16"
+    ],
+    "technologies": [
+      "procedural-generation",
+      "map-generation",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm",
+      "technique",
+      "mathematical-model"
+    ],
+    "aliases": [
+      "Cellular Automaton"
+    ],
+    "id": "cellular-automata"
+  },
+  {
+    "en": "Random Walk",
+    "zh": "随机游走",
+    "domains": [
+      "gamedesign-121",
+      "math-2",
+      "engine-10",
+      "gamedesign-122",
+      "cs-2",
+      "ai-31",
+      "cs-16"
+    ],
+    "technologies": [
+      "procedural-generation",
+      "map-generation",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm",
+      "mathematical-model"
+    ],
+    "aliases": [
+      "Drunkard's Walk"
+    ],
+    "id": "random-walk"
+  },
+  {
+    "en": "Poisson Disk Sampling",
+    "zh": "泊松盘采样",
+    "domains": [
+      "gamedesign-121",
+      "graphics-17",
+      "engine-10",
+      "gamedesign-122",
+      "cs-2",
+      "ai-31",
+      "cs-16",
+      "graphics-61"
+    ],
+    "technologies": [
+      "procedural-generation",
+      "map-generation",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm",
+      "technique"
+    ],
+    "id": "poisson-disk-sampling"
+  },
+  {
+    "en": "Delaunay Triangulation",
+    "zh": "德劳内三角剖分",
+    "domains": [
+      "gamedesign-121",
+      "graphics-6",
+      "gamedesign-122",
+      "graphics-25",
+      "cs-27",
+      "cs-16",
+      "graphics-35"
+    ],
+    "technologies": [
+      "procedural-generation",
+      "3d",
+      "computer-graphics",
+      "map-generation",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "delaunay-triangulation"
+  },
+  {
+    "en": "Voronoi Diagram",
+    "zh": "沃罗诺伊图",
+    "domains": [
+      "gamedesign-121",
+      "graphics-17",
+      "gamedesign-122",
+      "cs-2",
+      "cs-16",
+      "graphics-35"
+    ],
+    "technologies": [
+      "procedural-generation",
+      "map-generation",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm",
+      "technique"
+    ],
+    "id": "voronoi-diagram"
+  },
+  {
+    "en": "Recursive Backtracking",
+    "zh": "递归回溯",
+    "domains": [
+      "gamedesign-121",
+      "gamedesign-122",
+      "cs-2",
+      "cs-16"
+    ],
+    "technologies": [
+      "procedural-generation",
+      "map-generation",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "aliases": [
+      "Recursive Backtracker"
+    ],
+    "id": "recursive-backtracking"
+  },
+  {
+    "en": "Marching Squares",
+    "zh": "行进方格算法",
+    "domains": [
+      "gamedesign-121",
+      "graphics-6",
+      "engine-10",
+      "gamedesign-122",
+      "graphics-25",
+      "ai-31",
+      "cs-27",
+      "cs-16"
+    ],
+    "technologies": [
+      "procedural-generation",
+      "3d",
+      "computer-graphics",
+      "map-generation",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "marching-squares"
+  },
+  {
+    "en": "Graph Grammar",
+    "zh": "图文法",
+    "domains": [
+      "gamedesign-121",
+      "gamedesign-122",
+      "cs-2",
+      "cs-16"
+    ],
+    "technologies": [
+      "procedural-generation",
+      "map-generation",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "graph-grammar"
+  },
+  {
+    "en": "L-System",
+    "zh": "L系统",
+    "domains": [
+      "gamedesign-121",
+      "graphics-17",
+      "engine-10",
+      "gamedesign-122",
+      "cs-2",
+      "ai-31",
+      "cs-16"
+    ],
+    "technologies": [
+      "procedural-generation",
+      "map-generation",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm",
+      "technique"
+    ],
+    "aliases": [
+      "Lindenmayer System"
+    ],
+    "id": "l-system"
+  },
+  {
+    "en": "Space Colonization Algorithm",
+    "zh": "空间殖民算法",
+    "domains": [
+      "gamedesign-121",
+      "graphics-17",
+      "engine-10",
+      "gamedesign-122",
+      "cs-2",
+      "ai-31",
+      "cs-16"
+    ],
+    "technologies": [
+      "procedural-generation",
+      "map-generation",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm",
+      "technique"
+    ],
+    "id": "space-colonization-algorithm"
+  },
+  {
+    "en": "Pacing",
+    "zh": "节奏安排",
+    "domains": [
+      "gamedesign-123"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "pacing"
+  },
+  {
+    "en": "Intensity Curve",
+    "zh": "强度曲线",
+    "domains": [
+      "gamedesign-123"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "intensity-curve"
+  },
+  {
+    "en": "Breathing Room",
+    "zh": "喘息空间",
+    "domains": [
+      "gamedesign-123"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "breathing-room"
+  },
+  {
+    "en": "Rest Area",
+    "zh": "休息区",
+    "domains": [
+      "gamedesign-123"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "rest-area"
+  },
+  {
+    "en": "Set Piece",
+    "zh": "精心编排的场面",
+    "domains": [
+      "gamedesign-123"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "set-piece"
+  },
+  {
+    "en": "Tension and Release",
+    "zh": "张弛交替",
+    "domains": [
+      "gamedesign-123"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tension-and-release"
+  },
+  {
+    "en": "Quiet Moment",
+    "zh": "静谧时刻",
+    "domains": [
+      "gamedesign-123"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "quiet-moment"
+  },
+  {
+    "en": "Difficulty Spike",
+    "zh": "难度突增",
+    "domains": [
+      "gamedesign-123",
+      "gamedesign-144"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "difficulty-spike"
+  },
+  {
+    "en": "Skill Gating",
+    "zh": "技巧门槛控制",
+    "domains": [
+      "gamedesign-124"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "skill-gating"
+  },
+  {
+    "en": "Ability Gating",
+    "zh": "能力解锁门槛",
+    "domains": [
+      "gamedesign-124"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "ability-gating"
+  },
+  {
+    "en": "Soft Gate",
+    "zh": "软门槛",
+    "domains": [
+      "gamedesign-124"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "soft-gate"
+  },
+  {
+    "en": "Hard Gate",
+    "zh": "硬门槛",
+    "domains": [
+      "gamedesign-124"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "hard-gate"
+  },
+  {
+    "en": "Challenge Progression",
+    "zh": "挑战递进",
+    "domains": [
+      "gamedesign-124"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "challenge-progression"
+  },
+  {
+    "en": "Mechanic Introduction",
+    "zh": "机制引入",
+    "domains": [
+      "gamedesign-124"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "mechanic-introduction"
+  },
+  {
+    "en": "Difficulty Ramp",
+    "zh": "难度爬升",
+    "domains": [
+      "gamedesign-124"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "difficulty-ramp"
+  },
+  {
+    "en": "Skill Check",
+    "zh": "技巧考验",
+    "domains": [
+      "gamedesign-124",
+      "gamedesign-144"
+    ],
+    "technologies": [],
+    "types": [
+      "method",
+      "concept"
+    ],
+    "id": "skill-check"
+  },
+  {
+    "en": "Boomer Shooter",
+    "zh": "复古快节奏射击游戏",
+    "domains": [
+      "gamedesign-25",
+      "gamedesign-28"
+    ],
+    "technologies": [],
+    "types": [
+      "genre",
+      "game-tag"
+    ],
+    "id": "boomer-shooter"
+  },
+  {
+    "en": "Bullet Heaven",
+    "zh": "弹幕幸存游戏",
+    "domains": [
+      "gamedesign-25",
+      "gamedesign-28"
+    ],
+    "technologies": [],
+    "types": [
+      "genre",
+      "game-tag"
+    ],
+    "aliases": [
+      "Survivors-like"
+    ],
+    "id": "bullet-heaven"
+  },
+  {
+    "en": "Top-Down Shooter",
+    "zh": "俯视射击游戏",
+    "domains": [
+      "gamedesign-25",
+      "gamedesign-28"
+    ],
+    "technologies": [],
+    "types": [
+      "genre",
+      "game-tag"
+    ],
+    "id": "top-down-shooter"
+  },
+  {
+    "en": "Horizontal Scrolling Shooter",
+    "zh": "横版卷轴射击游戏",
+    "domains": [
+      "gamedesign-25",
+      "gamedesign-28"
+    ],
+    "technologies": [],
+    "types": [
+      "genre",
+      "game-tag"
+    ],
+    "id": "horizontal-scrolling-shooter"
+  },
+  {
+    "en": "Multidirectional Shooter",
+    "zh": "多方向射击游戏",
+    "domains": [
+      "gamedesign-25",
+      "gamedesign-28"
+    ],
+    "technologies": [],
+    "types": [
+      "genre",
+      "game-tag"
+    ],
+    "id": "multidirectional-shooter"
+  },
+  {
+    "en": "Tube Shooter",
+    "zh": "管道射击游戏",
+    "domains": [
+      "gamedesign-25",
+      "gamedesign-28"
+    ],
+    "technologies": [],
+    "types": [
+      "genre",
+      "game-tag"
+    ],
+    "id": "tube-shooter"
+  },
+  {
+    "en": "Gallery Shooter",
+    "zh": "打靶射击游戏",
+    "domains": [
+      "gamedesign-25",
+      "gamedesign-28"
+    ],
+    "technologies": [],
+    "types": [
+      "genre",
+      "game-tag"
+    ],
+    "id": "gallery-shooter"
+  },
+  {
+    "en": "Arena FPS",
+    "zh": "竞技场第一人称射击游戏",
+    "domains": [
+      "gamedesign-25",
+      "gamedesign-28"
+    ],
+    "technologies": [],
+    "types": [
+      "genre",
+      "game-tag"
+    ],
+    "id": "arena-fps"
+  },
+  {
+    "en": "Movement Shooter",
+    "zh": "机动射击游戏",
+    "domains": [
+      "gamedesign-25",
+      "gamedesign-28"
+    ],
+    "technologies": [],
+    "types": [
+      "genre",
+      "game-tag"
+    ],
+    "id": "movement-shooter"
+  },
+  {
+    "en": "Hero Brawler",
+    "zh": "英雄乱斗游戏",
+    "domains": [
+      "gamedesign-25",
+      "gamedesign-28"
+    ],
+    "technologies": [],
+    "types": [
+      "genre",
+      "game-tag"
+    ],
+    "id": "hero-brawler"
+  },
+  {
+    "en": "Character Action Game",
+    "zh": "角色动作游戏",
+    "domains": [
+      "gamedesign-25",
+      "gamedesign-28"
+    ],
+    "technologies": [],
+    "types": [
+      "genre",
+      "game-tag"
+    ],
+    "id": "character-action-game"
+  },
+  {
+    "en": "Musou",
+    "zh": "无双类游戏",
+    "domains": [
+      "gamedesign-25",
+      "gamedesign-28"
+    ],
+    "technologies": [],
+    "types": [
+      "genre",
+      "game-tag"
+    ],
+    "id": "musou"
+  },
+  {
+    "en": "Belt-Scrolling Beat 'Em Up",
+    "zh": "横版清关格斗游戏",
+    "domains": [
+      "gamedesign-25",
+      "gamedesign-28"
+    ],
+    "technologies": [],
+    "types": [
+      "genre",
+      "game-tag"
+    ],
+    "id": "belt-scrolling-beat-em-up"
+  },
+  {
+    "en": "2D Fighting Game",
+    "zh": "二维格斗游戏",
+    "domains": [
+      "gamedesign-25",
+      "gamedesign-28"
+    ],
+    "technologies": [],
+    "types": [
+      "genre",
+      "game-tag"
+    ],
+    "id": "2d-fighting-game"
+  },
+  {
+    "en": "Tag Team Fighter",
+    "zh": "组队换人格斗游戏",
+    "domains": [
+      "gamedesign-25",
+      "gamedesign-28"
+    ],
+    "technologies": [],
+    "types": [
+      "genre",
+      "game-tag"
+    ],
+    "id": "tag-team-fighter"
+  },
+  {
+    "en": "Anime Fighter",
+    "zh": "动漫格斗游戏",
+    "domains": [
+      "gamedesign-25",
+      "gamedesign-28"
+    ],
+    "technologies": [],
+    "types": [
+      "genre",
+      "game-tag"
+    ],
+    "id": "anime-fighter"
+  },
+  {
+    "en": "Sumo Game",
+    "zh": "相扑游戏",
+    "domains": [
+      "gamedesign-25",
+      "gamedesign-28"
+    ],
+    "technologies": [],
+    "types": [
+      "genre",
+      "game-tag"
+    ],
+    "id": "sumo-game"
+  },
+  {
+    "en": "Boxing Game",
+    "zh": "拳击游戏",
+    "domains": [
+      "gamedesign-25",
+      "gamedesign-28"
+    ],
+    "technologies": [],
+    "types": [
+      "genre",
+      "game-tag"
+    ],
+    "id": "boxing-game"
+  },
+  {
+    "en": "2D Platformer",
+    "zh": "二维平台跳跃游戏",
+    "domains": [
+      "gamedesign-25",
+      "gamedesign-28"
+    ],
+    "technologies": [],
+    "types": [
+      "genre",
+      "game-tag"
+    ],
+    "id": "2d-platformer"
+  },
+  {
+    "en": "3D Platformer",
+    "zh": "三维平台跳跃游戏",
+    "domains": [
+      "gamedesign-25",
+      "gamedesign-28"
+    ],
+    "technologies": [],
+    "types": [
+      "genre",
+      "game-tag"
+    ],
+    "id": "3d-platformer"
+  },
+  {
+    "en": "Bubble Shooter",
+    "zh": "泡泡射击消除游戏",
+    "domains": [
+      "gamedesign-25",
+      "gamedesign-28"
+    ],
+    "technologies": [],
+    "types": [
+      "genre",
+      "game-tag"
+    ],
+    "id": "bubble-shooter"
+  },
+  {
+    "en": "Collectathon",
+    "zh": "收集型平台游戏",
+    "domains": [
+      "gamedesign-25",
+      "gamedesign-30",
+      "gamedesign-28"
+    ],
+    "technologies": [],
+    "types": [
+      "genre",
+      "game-tag"
+    ],
+    "id": "collectathon"
+  },
+  {
+    "en": "Mascot Platformer",
+    "zh": "吉祥物平台游戏",
+    "domains": [
+      "gamedesign-25",
+      "gamedesign-28"
+    ],
+    "technologies": [],
+    "types": [
+      "genre",
+      "game-tag"
+    ],
+    "id": "mascot-platformer"
+  },
+  {
+    "en": "Physics Platformer",
+    "zh": "物理平台游戏",
+    "domains": [
+      "gamedesign-25",
+      "gamedesign-28"
+    ],
+    "technologies": [],
+    "types": [
+      "genre",
+      "game-tag"
+    ],
+    "id": "physics-platformer"
+  }
+]

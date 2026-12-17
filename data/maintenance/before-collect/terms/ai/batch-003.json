@@ -1,0 +1,1172 @@
+[
+  {
+    "en": "Behavior Tree Abort",
+    "zh": "行为树中断",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "action"
+    ],
+    "id": "behavior-tree-abort"
+  },
+  {
+    "en": "Behavior Tree Subtree",
+    "zh": "行为树子树",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "behavior-tree-subtree"
+  },
+  {
+    "en": "Behavior Tree Condition",
+    "zh": "行为树条件节点",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "behavior-tree-condition"
+  },
+  {
+    "en": "Behavior Tree Action Node",
+    "zh": "行为树动作节点",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "behavior-tree-action-node"
+  },
+  {
+    "en": "Behavior Tree Parallel Node",
+    "zh": "行为树并行节点",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "behavior-tree-parallel-node"
+  },
+  {
+    "en": "Behavior Tree Reactive Sequence",
+    "zh": "反应式顺序节点",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "behavior-tree-reactive-sequence"
+  },
+  {
+    "en": "Behavior Tree Reactive Selector",
+    "zh": "反应式选择节点",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "behavior-tree-reactive-selector"
+  },
+  {
+    "en": "Behavior Tree Planning Node",
+    "zh": "行为树规划节点",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "behavior-tree-planning-node"
+  },
+  {
+    "en": "Behavior Tree Utility Selector",
+    "zh": "行为树效用选择器",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "behavior-tree-utility-selector"
+  },
+  {
+    "en": "State Machine Guard",
+    "zh": "状态机守卫条件",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "state-machine-guard"
+  },
+  {
+    "en": "State Machine Hierarchy",
+    "zh": "状态机层级",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "state-machine-hierarchy"
+  },
+  {
+    "en": "Hierarchical Task Network Planner",
+    "zh": "分层任务网络规划器",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "hierarchical-task-network-planner"
+  },
+  {
+    "en": "GOAP Planner",
+    "zh": "GOAP规划器",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "goap-planner"
+  },
+  {
+    "en": "GOAP Action",
+    "zh": "GOAP行动",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "action"
+    ],
+    "id": "goap-action"
+  },
+  {
+    "en": "GOAP Goal",
+    "zh": "GOAP目标",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "goap-goal"
+  },
+  {
+    "en": "Precondition (GOAP)",
+    "zh": "GOAP前置条件",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "precondition-goap"
+  },
+  {
+    "en": "Effect (GOAP)",
+    "zh": "GOAP效果",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "effect-goap"
+  },
+  {
+    "en": "World State (Game AI)",
+    "zh": "游戏世界状态",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "world-state-game-ai"
+  },
+  {
+    "en": "Utility-Based Action Selection",
+    "zh": "基于效用的行动选择",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "utility-based-action-selection"
+  },
+  {
+    "en": "Consideration Function",
+    "zh": "考量函数",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "consideration-function"
+  },
+  {
+    "en": "Decision Curve",
+    "zh": "决策曲线",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "decision-curve"
+  },
+  {
+    "en": "Decision Making (Game AI)",
+    "zh": "游戏决策",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "decision-making-game-ai"
+  },
+  {
+    "en": "Decision Layer",
+    "zh": "决策层",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "decision-layer"
+  },
+  {
+    "en": "Reactive Behavior",
+    "zh": "反应式行为",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "action"
+    ],
+    "id": "reactive-behavior"
+  },
+  {
+    "en": "Behavior Arbitration",
+    "zh": "行为仲裁",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "behavior-arbitration"
+  },
+  {
+    "en": "Behavior Selection",
+    "zh": "行为选择",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "behavior-selection"
+  },
+  {
+    "en": "Behavior Composition",
+    "zh": "行为组合",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "behavior-composition"
+  },
+  {
+    "en": "Behavior Switching",
+    "zh": "行为切换",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "behavior-switching"
+  },
+  {
+    "en": "Interruptible Behavior",
+    "zh": "可中断行为",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "interruptible-behavior"
+  },
+  {
+    "en": "Goal-Oriented Behavior",
+    "zh": "目标导向行为",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "goal-oriented-behavior"
+  },
+  {
+    "en": "Event-Driven Behavior",
+    "zh": "事件驱动行为",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "event-driven-behavior"
+  },
+  {
+    "en": "Context Steering",
+    "zh": "上下文转向",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "context-steering"
+  },
+  {
+    "en": "Steering Acceleration",
+    "zh": "转向加速度",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "steering-acceleration"
+  },
+  {
+    "en": "Pathfinding Query",
+    "zh": "寻路查询",
+    "domains": [
+      "ai-29"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "pathfinding-query"
+  },
+  {
+    "en": "Pathfinding Agent",
+    "zh": "寻路智能体",
+    "domains": [
+      "ai-29"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "pathfinding-agent"
+  },
+  {
+    "en": "Pathfinding Cost",
+    "zh": "寻路代价",
+    "domains": [
+      "ai-29"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "pathfinding-cost"
+  },
+  {
+    "en": "Traversal Link",
+    "zh": "通行连接",
+    "domains": [
+      "ai-29"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "traversal-link"
+  },
+  {
+    "en": "Navmesh Recast",
+    "zh": "导航网格重构",
+    "domains": [
+      "ai-29"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "navmesh-recast"
+  },
+  {
+    "en": "Pathfinding Heuristic",
+    "zh": "寻路启发式",
+    "domains": [
+      "ai-29"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "pathfinding-heuristic"
+  },
+  {
+    "en": "Reservation Table (Pathfinding)",
+    "zh": "预留表",
+    "domains": [
+      "ai-29"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "reservation-table-pathfinding"
+  },
+  {
+    "en": "Time-Expanded Network",
+    "zh": "时间扩展网络",
+    "domains": [
+      "ai-29"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "time-expanded-network"
+  },
+  {
+    "en": "Deadlock Prevention (Pathfinding)",
+    "zh": "寻路死锁预防",
+    "domains": [
+      "ai-29"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "deadlock-prevention-pathfinding"
+  },
+  {
+    "en": "Deadlock Resolution (Pathfinding)",
+    "zh": "寻路死锁消解",
+    "domains": [
+      "ai-29"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "deadlock-resolution-pathfinding"
+  },
+  {
+    "en": "Dynamic Path Planning",
+    "zh": "动态路径规划",
+    "domains": [
+      "ai-29"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "dynamic-path-planning"
+  },
+  {
+    "en": "Incremental Pathfinding",
+    "zh": "增量式寻路",
+    "domains": [
+      "ai-29"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "incremental-pathfinding"
+  },
+  {
+    "en": "Any-Angle Pathfinding",
+    "zh": "任意角度寻路",
+    "domains": [
+      "ai-29"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "any-angle-pathfinding"
+  },
+  {
+    "en": "Navigation Volume",
+    "zh": "导航体积",
+    "domains": [
+      "ai-29"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "navigation-volume"
+  },
+  {
+    "en": "Obstacle Avoidance Radius",
+    "zh": "避障半径",
+    "domains": [
+      "ai-29"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "obstacle-avoidance-radius"
+  },
+  {
+    "en": "Crowd Agent Radius",
+    "zh": "人群智能体半径",
+    "domains": [
+      "ai-30"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "crowd-agent-radius"
+  },
+  {
+    "en": "Crowd Navigation",
+    "zh": "人群导航",
+    "domains": [
+      "ai-30"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "crowd-navigation"
+  },
+  {
+    "en": "Crowd LOD",
+    "zh": "人群细节层级",
+    "domains": [
+      "ai-30"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "crowd-lod"
+  },
+  {
+    "en": "Crowd Culling",
+    "zh": "人群剔除",
+    "domains": [
+      "ai-30"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "crowd-culling"
+  },
+  {
+    "en": "Flocking Cohesion",
+    "zh": "群集凝聚",
+    "domains": [
+      "ai-30"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "action"
+    ],
+    "id": "flocking-cohesion"
+  },
+  {
+    "en": "Flocking Alignment",
+    "zh": "群集对齐",
+    "domains": [
+      "ai-30"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "action"
+    ],
+    "id": "flocking-alignment"
+  },
+  {
+    "en": "Flocking Separation",
+    "zh": "群集分离",
+    "domains": [
+      "ai-30"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "action"
+    ],
+    "id": "flocking-separation"
+  },
+  {
+    "en": "Group Dispersion",
+    "zh": "群体离散",
+    "domains": [
+      "ai-30"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "group-dispersion"
+  },
+  {
+    "en": "Formation Slot",
+    "zh": "队形槽位",
+    "domains": [
+      "ai-30"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "formation-slot"
+  },
+  {
+    "en": "Formation Leader",
+    "zh": "队形领队",
+    "domains": [
+      "ai-30"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "formation-leader"
+  },
+  {
+    "en": "Formation Reassignment",
+    "zh": "队形重新分配",
+    "domains": [
+      "ai-30"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "formation-reassignment"
+  },
+  {
+    "en": "Squad Command System",
+    "zh": "小队指挥系统",
+    "domains": [
+      "ai-30"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "squad-command-system"
+  },
+  {
+    "en": "Squad Tactics",
+    "zh": "小队战术",
+    "domains": [
+      "ai-30"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "squad-tactics"
+  },
+  {
+    "en": "Tactical Decision Point",
+    "zh": "战术决策点",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "tactical-decision-point"
+  },
+  {
+    "en": "Threat Map",
+    "zh": "威胁地图",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "threat-map"
+  },
+  {
+    "en": "Influence Mapping",
+    "zh": "影响力映射",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "influence-mapping"
+  },
+  {
+    "en": "Influence Propagation",
+    "zh": "影响力传播",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "influence-propagation"
+  },
+  {
+    "en": "Influence Decay",
+    "zh": "影响力衰减",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "influence-decay"
+  },
+  {
+    "en": "Tactical Influence Map",
+    "zh": "战术影响力地图",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "tactical-influence-map"
+  },
+  {
+    "en": "Potential Field Navigation",
+    "zh": "势场导航",
+    "domains": [
+      "ai-29"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "potential-field-navigation"
+  },
+  {
+    "en": "Occupancy Map",
+    "zh": "占据栅格图",
+    "domains": [
+      "ai-29"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "occupancy-map"
+  },
+  {
+    "en": "Cover Selection Score",
+    "zh": "掩体选择评分",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "cover-selection-score"
+  },
+  {
+    "en": "Cover Quality",
+    "zh": "掩体质量",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "cover-quality"
+  },
+  {
+    "en": "Cover Reservation",
+    "zh": "掩体占用预约",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "cover-reservation"
+  },
+  {
+    "en": "Cover Node",
+    "zh": "掩体节点",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "cover-node"
+  },
+  {
+    "en": "Cover Network",
+    "zh": "掩体网络",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "cover-network"
+  },
+  {
+    "en": "Peek Behavior",
+    "zh": "探身观察行为",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "action"
+    ],
+    "id": "peek-behavior"
+  },
+  {
+    "en": "Suppression State",
+    "zh": "压制状态",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "suppression-state"
+  },
+  {
+    "en": "Combat Situation Assessment",
+    "zh": "战斗态势评估",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "combat-situation-assessment"
+  },
+  {
+    "en": "Threat Priority",
+    "zh": "威胁优先级",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "threat-priority"
+  },
+  {
+    "en": "Aim Prediction",
+    "zh": "瞄准预测",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "aim-prediction"
+  },
+  {
+    "en": "Combat Role",
+    "zh": "战斗定位",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "combat-role"
+  }
+]

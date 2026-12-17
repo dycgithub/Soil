@@ -1,0 +1,21 @@
+[
+{"id": "srp-batcher", "en": "SRP Batcher", "zh": "SRP批处理器", "domains": ["19技术美术工作流"], "types": ["tool"], "technologies": ["unity", "unreal-engine"]},
+{"id": "lod-fade", "en": "LOD Fade", "zh": "LOD淡出", "domains": ["19技术美术工作流"], "types": ["tool"], "technologies": ["unity", "unreal-engine"]},
+{"id": "hlod", "en": "HLOD", "zh": "分层细节等级", "domains": ["19技术美术工作流"], "types": ["tool"], "technologies": ["unity", "unreal-engine"]},
+{"id": "draw-call", "en": "Draw Call", "zh": "绘制调用", "domains": ["19技术美术工作流"], "types": ["tool"], "technologies": ["unity", "unreal-engine"]},
+{"id": "setpass-call", "en": "SetPass Call", "zh": "SetPass调用", "domains": ["19技术美术工作流"], "types": ["tool"], "technologies": ["unity", "unreal-engine"]},
+{"id": "batches", "en": "Batches", "zh": "批次数", "domains": ["19技术美术工作流"], "types": ["tool"], "technologies": ["unity", "unreal-engine"]},
+{"id": "main-thread-stall", "en": "Main Thread Stall", "zh": "主线程停顿", "domains": ["19技术美术工作流"], "types": ["tool"], "technologies": ["unity", "unreal-engine"]},
+{"id": "gpu-profiler", "en": "GPU Profiler", "zh": "GPU分析器", "domains": ["19技术美术工作流"], "types": ["tool"], "technologies": ["unity", "unreal-engine"]},
+{"id": "renderdoc-capture", "en": "RenderDoc Capture", "zh": "RenderDoc捕获", "domains": ["19技术美术工作流"], "types": ["tool"], "technologies": ["unity", "unreal-engine"]},
+{"id": "nsight-graphics-capture", "en": "Nsight Graphics Capture", "zh": "Nsight图形捕获", "domains": ["19技术美术工作流"], "types": ["tool"], "technologies": ["unity", "unreal-engine"]},
+{"id": "shader-variant-stripping", "en": "Shader Variant Stripping", "zh": "着色器变体剥离", "domains": ["19技术美术工作流"], "types": ["tool"], "technologies": ["unity", "unreal-engine"]},
+{"id": "shader-variant-log", "en": "Shader Variant Log", "zh": "着色器变体日志", "domains": ["19技术美术工作流"], "types": ["tool"], "technologies": ["unity", "unreal-engine"]},
+{"id": "build-report-inspector", "en": "Build Report Inspector", "zh": "构建报告检视器", "domains": ["19技术美术工作流"], "types": ["tool"], "technologies": ["unity", "unreal-engine"]},
+{"id": "native-memory", "en": "Native Memory", "zh": "原生内存", "domains": ["19技术美术工作流"], "types": ["tool"], "technologies": ["unity", "unreal-engine"]},
+{"id": "managed-memory", "en": "Managed Memory", "zh": "托管内存", "domains": ["19技术美术工作流"], "types": ["tool"], "technologies": ["unity", "unreal-engine"]},
+{"id": "gc-allocation", "en": "GC Allocation", "zh": "垃圾回收分配", "domains": ["19技术美术工作流"], "types": ["tool"], "technologies": ["unity", "unreal-engine"]},
+{"id": "addressable-profile", "en": "Addressable Profile", "zh": "可寻址配置", "domains": ["19技术美术工作流"], "types": ["tool"], "technologies": ["unity", "unreal-engine"]},
+{"id": "localization-table", "en": "Localization Table", "zh": "本地化表", "domains": ["19技术美术工作流"], "types": ["tool"], "technologies": ["unity", "unreal-engine"]},
+{"id": "localization-asset", "en": "Localization Asset", "zh": "本地化资源", "domains": ["19技术美术工作流"], "types": ["tool"], "technologies": ["unity", "unreal-engine"]}
+]

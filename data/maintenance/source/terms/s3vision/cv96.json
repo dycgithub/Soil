@@ -1,0 +1,11 @@
+[
+{"id": "instance-boundary", "en": "Instance Boundary", "zh": "实例边界", "domains": ["26实例分割"], "types": ["algorithm"], "technologies": ["computer-vision"]},
+{"id": "instance-proposal", "en": "Instance Proposal", "zh": "实例提议", "domains": ["26实例分割"], "types": ["algorithm"], "technologies": ["computer-vision"]},
+{"id": "instance-embedding", "en": "Instance Embedding", "zh": "实例嵌入", "domains": ["26实例分割"], "types": ["algorithm"], "technologies": ["computer-vision"]},
+{"id": "instance-center", "en": "Instance Center", "zh": "实例中心", "domains": ["26实例分割"], "types": ["algorithm"], "technologies": ["computer-vision"]},
+{"id": "instance-affinity", "en": "Instance Affinity", "zh": "实例亲和度", "domains": ["26实例分割"], "types": ["algorithm"], "technologies": ["computer-vision"]},
+{"id": "instance-aware-feature", "en": "Instance-Aware Feature", "zh": "实例感知特征", "domains": ["26实例分割"], "types": ["algorithm"], "technologies": ["computer-vision"]},
+{"id": "instance-segmentation-ap", "en": "Instance Segmentation AP", "zh": "实例分割平均精度", "domains": ["26实例分割"], "types": ["algorithm"], "technologies": ["computer-vision"]},
+{"id": "boundary-ap", "en": "Boundary AP", "zh": "边界平均精度", "domains": ["26实例分割"], "types": ["algorithm"], "technologies": ["computer-vision"]},
+{"id": "mask-boundary-f1", "en": "Mask Boundary F1", "zh": "掩码边界F1", "domains": ["26实例分割"], "types": ["algorithm"], "technologies": ["computer-vision"]}
+]

@@ -1,0 +1,1122 @@
+[
+  {
+    "en": "GPUAddressMode",
+    "zh": "GPU寻址模式",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gpuaddressmode"
+  },
+  {
+    "en": "GPUFilterMode",
+    "zh": "GPU过滤模式",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gpufiltermode"
+  },
+  {
+    "en": "GPUMipmapFilterMode",
+    "zh": "GPU多级过滤模式",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gpumipmapfiltermode"
+  },
+  {
+    "en": "GPUCompareFunction",
+    "zh": "GPU比较函数",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gpucomparefunction"
+  },
+  {
+    "en": "GPUCullMode",
+    "zh": "GPU剔除模式",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gpucullmode"
+  },
+  {
+    "en": "GPUFrontFace",
+    "zh": "GPU正面方向",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gpufrontface"
+  },
+  {
+    "en": "GPUPrimitiveTopology",
+    "zh": "GPU原语拓扑",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gpuprimitivetopology"
+  },
+  {
+    "en": "GPUIndexFormat",
+    "zh": "GPU索引格式",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gpuindexformat"
+  },
+  {
+    "en": "GPUVertexFormat",
+    "zh": "GPU顶点格式",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gpuvertexformat"
+  },
+  {
+    "en": "GPUVertexStepMode",
+    "zh": "GPU顶点步进模式",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gpuvertexstepmode"
+  },
+  {
+    "en": "GPUBlendFactor",
+    "zh": "GPU混合因子",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gpublendfactor"
+  },
+  {
+    "en": "GPUBlendOperation",
+    "zh": "GPU混合操作",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gpublendoperation"
+  },
+  {
+    "en": "GPUStencilOperation",
+    "zh": "GPU模板操作",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gpustenciloperation"
+  },
+  {
+    "en": "GPULoadOp",
+    "zh": "GPU加载操作",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gpuloadop"
+  },
+  {
+    "en": "GPUStoreOp",
+    "zh": "GPU存储操作",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gpustoreop"
+  },
+  {
+    "en": "GPUQueryType",
+    "zh": "GPU查询类型",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gpuquerytype"
+  },
+  {
+    "en": "GPUTextureDimension",
+    "zh": "GPU纹理维度",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gputexturedimension"
+  },
+  {
+    "en": "GPUTextureViewDimension",
+    "zh": "GPU纹理视图维度",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gputextureviewdimension"
+  },
+  {
+    "en": "GPUTextureAspect",
+    "zh": "GPU纹理面",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gputextureaspect"
+  },
+  {
+    "en": "GPUTextureSampleType",
+    "zh": "GPU纹理采样类型",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gputexturesampletype"
+  },
+  {
+    "en": "GPUStorageTextureAccess",
+    "zh": "GPU存储纹理访问",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gpustoragetextureaccess"
+  },
+  {
+    "en": "GPUBufferBindingType",
+    "zh": "GPU缓冲区绑定类型",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gpubufferbindingtype"
+  },
+  {
+    "en": "GPUSamplerBindingType",
+    "zh": "GPU采样器绑定类型",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gpusamplerbindingtype"
+  },
+  {
+    "en": "GPUHeapProperty",
+    "zh": "GPU堆属性",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gpuheapproperty"
+  },
+  {
+    "en": "GPUDepthStencilState",
+    "zh": "GPU深度模板状态",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gpudepthstencilstate"
+  },
+  {
+    "en": "GPUColorTargetState",
+    "zh": "GPU颜色目标状态",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gpucolortargetstate"
+  },
+  {
+    "en": "GPUFragmentState",
+    "zh": "GPU片元状态",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gpufragmentstate"
+  },
+  {
+    "en": "GPUVertexState",
+    "zh": "GPU顶点状态",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gpuvertexstate"
+  },
+  {
+    "en": "GPUPrimitiveState",
+    "zh": "GPU原语状态",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gpuprimitivestate"
+  },
+  {
+    "en": "GPUMultisampleState",
+    "zh": "GPU多重采样状态",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gpumultisamplestate"
+  },
+  {
+    "en": "GPURenderPassColorAttachment",
+    "zh": "GPU渲染通道颜色附件",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gpurenderpasscolorattachment"
+  },
+  {
+    "en": "GPURenderPassDepthStencilAttachment",
+    "zh": "GPU渲染通道深度模板附件",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gpurenderpassdepthstencilattachment"
+  },
+  {
+    "en": "GPURenderPassDescriptor",
+    "zh": "GPU渲染通道描述符",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gpurenderpassdescriptor"
+  },
+  {
+    "en": "GPUComputePassDescriptor",
+    "zh": "GPU计算通道描述符",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gpucomputepassdescriptor"
+  },
+  {
+    "en": "GPUCommandEncoderDescriptor",
+    "zh": "GPU命令编码器描述符",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gpucommandencoderdescriptor"
+  },
+  {
+    "en": "GPUBufferDescriptor",
+    "zh": "GPU缓冲区描述符",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gpubufferdescriptor"
+  },
+  {
+    "en": "GPUTextureDescriptor",
+    "zh": "GPU纹理描述符",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gputexturedescriptor"
+  },
+  {
+    "en": "GPUSamplerDescriptor",
+    "zh": "GPU采样器描述符",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gpusamplerdescriptor"
+  },
+  {
+    "en": "GPUShaderModuleDescriptor",
+    "zh": "GPU着色器模块描述符",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gpushadermoduledescriptor"
+  },
+  {
+    "en": "GPUPipelineLayoutDescriptor",
+    "zh": "GPU管线布局描述符",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gpupipelinelayoutdescriptor"
+  },
+  {
+    "en": "GPUBindGroupDescriptor",
+    "zh": "GPU绑定组描述符",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gpubindgroupdescriptor"
+  },
+  {
+    "en": "GPUBindGroupLayoutDescriptor",
+    "zh": "GPU绑定组布局描述符",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gpubindgrouplayoutdescriptor"
+  },
+  {
+    "en": "GPURenderPipelineDescriptor",
+    "zh": "GPU渲染管线描述符",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gpurenderpipelinedescriptor"
+  },
+  {
+    "en": "GPUComputePipelineDescriptor",
+    "zh": "GPU计算管线描述符",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gpucomputepipelinedescriptor"
+  },
+  {
+    "en": "GPUVertexBufferLayout",
+    "zh": "GPU顶点缓冲区布局",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gpuvertexbufferlayout"
+  },
+  {
+    "en": "GPUVertexAttribute",
+    "zh": "GPU顶点属性",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gpuvertexattribute"
+  },
+  {
+    "en": "GPUColor",
+    "zh": "GPU颜色结构",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gpucolor"
+  },
+  {
+    "en": "GPUOrigin3D",
+    "zh": "GPU三维原点",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gpuorigin3d"
+  },
+  {
+    "en": "GPUExtent3D",
+    "zh": "GPU三维范围",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gpuextent3d"
+  },
+  {
+    "en": "GPUImageCopyTexture",
+    "zh": "GPU纹理图像复制源",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gpuimagecopytexture"
+  },
+  {
+    "en": "GPUImageCopyBuffer",
+    "zh": "GPU缓冲区图像复制源",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gpuimagecopybuffer"
+  },
+  {
+    "en": "GPUImageDataLayout",
+    "zh": "GPU图像数据布局",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gpuimagedatalayout"
+  },
+  {
+    "en": "GPUBindGroupEntry",
+    "zh": "GPU绑定组条目",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gpubindgroupentry"
+  },
+  {
+    "en": "GPUBindGroupLayoutEntry",
+    "zh": "GPU绑定组布局条目",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gpubindgrouplayoutentry"
+  },
+  {
+    "en": "GPUExternalTextureBindingLayout",
+    "zh": "GPU外部纹理绑定布局",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gpuexternaltexturebindinglayout"
+  },
+  {
+    "en": "GPUStorageTextureBindingLayout",
+    "zh": "GPU存储纹理绑定布局",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gpustoragetexturebindinglayout"
+  },
+  {
+    "en": "GPUTextureBindingLayout",
+    "zh": "GPU纹理绑定布局",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gputexturebindinglayout"
+  },
+  {
+    "en": "GPUBufferBindingLayout",
+    "zh": "GPU缓冲区绑定布局",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gpubufferbindinglayout"
+  },
+  {
+    "en": "GPUSamplerBindingLayout",
+    "zh": "GPU采样器绑定布局",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gpusamplerbindinglayout"
+  },
+  {
+    "en": "GPUProgrammableStage",
+    "zh": "GPU可编程阶段",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gpuprogrammablestage"
+  },
+  {
+    "en": "GPUCanvasConfiguration",
+    "zh": "GPU画布配置",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gpucanvasconfiguration"
+  },
+  {
+    "en": "GPUCanvasAlphaMode",
+    "zh": "GPU画布Alpha模式",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gpucanvasalphamode"
+  },
+  {
+    "en": "GPUCanvasToneMapping",
+    "zh": "GPU画布色调映射",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gpucanvastonemapping"
+  },
+  {
+    "en": "GPURequestAdapterOptions",
+    "zh": "GPU适配器请求选项",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gpurequestadapteroptions"
+  },
+  {
+    "en": "GPUDeviceDescriptor",
+    "zh": "GPU设备描述符",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gpudevicedescriptor"
+  },
+  {
+    "en": "GPURequiredLimits",
+    "zh": "GPU所需限制",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gpurequiredlimits"
+  },
+  {
+    "en": "GPURequiredFeatures",
+    "zh": "GPU所需特性",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gpurequiredfeatures"
+  },
+  {
+    "en": "GPUUncapturedErrorEventHandler",
+    "zh": "GPU未捕获错误处理器",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gpuuncapturederroreventhandler"
+  },
+  {
+    "en": "GPUDeviceLostReason",
+    "zh": "GPU设备丢失原因",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gpudevicelostreason"
+  },
+  {
+    "en": "GPUErrorFilter",
+    "zh": "GPU错误过滤器",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gpuerrorfilter"
+  },
+  {
+    "en": "GPUTextureViewDescriptor",
+    "zh": "GPU纹理视图描述符",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gputextureviewdescriptor"
+  },
+  {
+    "en": "GPUCompilationMessageType",
+    "zh": "GPU编译消息类型",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gpucompilationmessagetype"
+  },
+  {
+    "en": "GPUOrigin2D",
+    "zh": "GPU二维原点",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gpuorigin2d"
+  },
+  {
+    "en": "GPUImageCopyExternalImage",
+    "zh": "GPU外部图像复制源",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gpuimagecopyexternalimage"
+  },
+  {
+    "en": "WGSL module",
+    "zh": "WGSL模块",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "wgsl-module"
+  },
+  {
+    "en": "WGSL entry point",
+    "zh": "WGSL入口点",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "wgsl-entry-point"
+  },
+  {
+    "en": "WGSL address space",
+    "zh": "WGSL地址空间",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "wgsl-address-space"
+  },
+  {
+    "en": "WGSL access mode",
+    "zh": "WGSL访问模式",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "wgsl-access-mode"
+  },
+  {
+    "en": "WGSL storage class",
+    "zh": "WGSL存储类",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "wgsl-storage-class"
+  },
+  {
+    "en": "WGSL override constant",
+    "zh": "WGSL覆盖常量",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "wgsl-override-constant"
+  }
+]

@@ -1,0 +1,986 @@
+[
+  {
+    "en": "Sign Test",
+    "zh": "符号检验",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sign-test"
+  },
+  {
+    "en": "Jackknife Estimator",
+    "zh": "刀切估计量",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "jackknife-estimator"
+  },
+  {
+    "en": "Hodges Lehmann Estimator",
+    "zh": "HodgesLehmann估计量",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "hodges-lehmann-estimator"
+  },
+  {
+    "en": "James Stein Estimator",
+    "zh": "JamesStein估计量",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "james-stein-estimator"
+  },
+  {
+    "en": "Huber Estimator",
+    "zh": "Huber估计量",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "huber-estimator"
+  },
+  {
+    "en": "Theil Sen Estimator",
+    "zh": "TheilSen估计量",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "theil-sen-estimator"
+  },
+  {
+    "en": "Nelson Aalen Estimator",
+    "zh": "NelsonAalen估计量",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "nelson-aalen-estimator"
+  },
+  {
+    "en": "Empirical Bayes Estimator",
+    "zh": "经验贝叶斯估计量",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "empirical-bayes-estimator"
+  },
+  {
+    "en": "Shrinkage Estimator",
+    "zh": "收缩估计量",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "shrinkage-estimator"
+  },
+  {
+    "en": "Robust Estimator",
+    "zh": "鲁棒估计量",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "robust-estimator"
+  },
+  {
+    "en": "Best Linear Unbiased Estimator",
+    "zh": "最佳线性无偏估计量",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "best-linear-unbiased-estimator"
+  },
+  {
+    "en": "Minimum Mean Square Estimator",
+    "zh": "最小均方估计量",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "minimum-mean-square-estimator"
+  },
+  {
+    "en": "Generalized Method Of Moments",
+    "zh": "广义矩估计",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "generalized-method-of-moments"
+  },
+  {
+    "en": "Quasi Maximum Likelihood",
+    "zh": "准最大似然",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "quasi-maximum-likelihood"
+  },
+  {
+    "en": "Profile Likelihood",
+    "zh": "轮廓似然",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "profile-likelihood"
+  },
+  {
+    "en": "Restricted Maximum Likelihood",
+    "zh": "限制最大似然",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "restricted-maximum-likelihood"
+  },
+  {
+    "en": "Composite Likelihood",
+    "zh": "复合似然",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "composite-likelihood"
+  },
+  {
+    "en": "Penalized Likelihood",
+    "zh": "惩罚似然",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "penalized-likelihood"
+  },
+  {
+    "en": "Conditional Likelihood",
+    "zh": "条件似然",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "conditional-likelihood"
+  },
+  {
+    "en": "Hotelling T Squared",
+    "zh": "Hotelling T平方",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "hotelling-t-squared-hotelling"
+  },
+  {
+    "en": "Wilks Lambda",
+    "zh": "Wilks统计量",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "wilks-lambda"
+  },
+  {
+    "en": "Pillai Trace",
+    "zh": "Pillai迹",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "pillai-trace"
+  },
+  {
+    "en": "Roy Largest Root",
+    "zh": "Roy最大根",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "roy-largest-root"
+  },
+  {
+    "en": "Canonical Correlation",
+    "zh": "典型相关",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "canonical-correlation"
+  },
+  {
+    "en": "Canonical Variate",
+    "zh": "典型变量",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "canonical-variate"
+  },
+  {
+    "en": "Discriminant Function",
+    "zh": "判别函数",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "discriminant-function"
+  },
+  {
+    "en": "Fisher Discriminant",
+    "zh": "Fisher判别",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "fisher-discriminant"
+  },
+  {
+    "en": "Quadratic Discriminant",
+    "zh": "二次判别",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "quadratic-discriminant"
+  },
+  {
+    "en": "Seemingly Unrelated Regression",
+    "zh": "表面无关回归",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "seemingly-unrelated-regression"
+  },
+  {
+    "en": "Partial Least Squares",
+    "zh": "偏最小二乘",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "partial-least-squares"
+  },
+  {
+    "en": "Principal Response Curve",
+    "zh": "主响应曲线",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "principal-response-curve"
+  },
+  {
+    "en": "Redundancy Analysis",
+    "zh": "冗余分析",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "redundancy-analysis"
+  },
+  {
+    "en": "Procrustes Analysis",
+    "zh": "Procrustes分析",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "procrustes-analysis"
+  },
+  {
+    "en": "Cophenetic Correlation",
+    "zh": "共表型相关",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cophenetic-correlation"
+  },
+  {
+    "en": "Distance Correlation",
+    "zh": "距离相关",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "distance-correlation"
+  },
+  {
+    "en": "Weierstrass Theorem",
+    "zh": "Weierstrass定理",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "weierstrass-theorem"
+  },
+  {
+    "en": "Extreme Value Theorem",
+    "zh": "极值定理",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "extreme-value-theorem"
+  },
+  {
+    "en": "Fermat Theorem",
+    "zh": "Fermat定理",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "fermat-theorem"
+  },
+  {
+    "en": "Mean Value Theorem",
+    "zh": "中值定理",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "mean-value-theorem"
+  },
+  {
+    "en": "Intermediate Value Theorem",
+    "zh": "介值定理",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "intermediate-value-theorem"
+  },
+  {
+    "en": "Taylor Theorem",
+    "zh": "Taylor定理",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "taylor-theorem"
+  },
+  {
+    "en": "Inverse Function Theorem",
+    "zh": "逆函数定理",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "inverse-function-theorem"
+  },
+  {
+    "en": "Implicit Function Theorem",
+    "zh": "隐函数定理",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "implicit-function-theorem"
+  },
+  {
+    "en": "Danskin Theorem",
+    "zh": "Danskin定理",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "danskin-theorem"
+  },
+  {
+    "en": "Farkas Lemma",
+    "zh": "Farkas引理",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "farkas-lemma"
+  },
+  {
+    "en": "Caratheodory Theorem",
+    "zh": "Caratheodory定理",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "caratheodory-theorem"
+  },
+  {
+    "en": "Radon Theorem",
+    "zh": "Radon定理",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "radon-theorem"
+  },
+  {
+    "en": "Helly Theorem",
+    "zh": "Helly定理",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "helly-theorem"
+  },
+  {
+    "en": "Krein Milman Theorem",
+    "zh": "KreinMilman定理",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "krein-milman-theorem"
+  },
+  {
+    "en": "Separating Hyperplane Theorem",
+    "zh": "分离超平面定理",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "separating-hyperplane-theorem"
+  },
+  {
+    "en": "Projection Theorem",
+    "zh": "投影定理",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "projection-theorem"
+  },
+  {
+    "en": "Brouwer Fixed Point",
+    "zh": "Brouwer不动点定理",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "brouwer-fixed-point"
+  },
+  {
+    "en": "Banach Fixed Point",
+    "zh": "Banach不动点定理",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "banach-fixed-point"
+  },
+  {
+    "en": "Schauder Fixed Point",
+    "zh": "Schauder不动点定理",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "schauder-fixed-point"
+  },
+  {
+    "en": "Danskin Envelope",
+    "zh": "Danskin包络",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "danskin-envelope"
+  },
+  {
+    "en": "Descent Lemma",
+    "zh": "下降引理",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "descent-lemma"
+  },
+  {
+    "en": "Polyak Lojasiewicz",
+    "zh": "PolyakLojasiewicz条件",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "polyak-lojasiewicz"
+  },
+  {
+    "en": "Kurdyka Lojasiewicz",
+    "zh": "KurdykaLojasiewicz不等式",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "kurdyka-lojasiewicz"
+  },
+  {
+    "en": "Coercivity",
+    "zh": "强制性",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "coercivity"
+  },
+  {
+    "en": "Constraint Qualification",
+    "zh": "约束资格条件",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "constraint-qualification"
+  },
+  {
+    "en": "Second Order Sufficiency",
+    "zh": "二阶充分条件",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "second-order-sufficiency"
+  },
+  {
+    "en": "First Order Necessity",
+    "zh": "一阶必要条件",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "first-order-necessity"
+  },
+  {
+    "en": "KKT Multiplier",
+    "zh": "KKT乘子",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "kkt-multiplier"
+  },
+  {
+    "en": "Dual Variable",
+    "zh": "对偶变量",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "dual-variable"
+  },
+  {
+    "en": "Dual Function",
+    "zh": "对偶函数",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "dual-function"
+  },
+  {
+    "en": "Zero Duality Gap",
+    "zh": "零对偶间隙",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "zero-duality-gap"
+  },
+  {
+    "en": "Complementary Slackness",
+    "zh": "互补松弛",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "complementary-slackness"
+  },
+  {
+    "en": "Primal Feasibility",
+    "zh": "原始可行性",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "primal-feasibility"
+  },
+  {
+    "en": "Truncation Error",
+    "zh": "截断误差",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "truncation-error"
+  },
+  {
+    "en": "Backward Error",
+    "zh": "后向误差",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "backward-error"
+  },
+  {
+    "en": "Forward Error",
+    "zh": "前向误差",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "forward-error"
+  },
+  {
+    "en": "Stability Analysis",
+    "zh": "稳定性分析",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "stability-analysis"
+  },
+  {
+    "en": "Row Space",
+    "zh": "行空间",
+    "domains": [
+      "math-8"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "row-space"
+  },
+  {
+    "en": "Independence",
+    "zh": "独立性",
+    "domains": [
+      "math-9"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "independence"
+  },
+  {
+    "en": "Interval Estimate",
+    "zh": "区间估计",
+    "domains": [
+      "math-10"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "interval-estimate"
+  },
+  {
+    "en": "Sufficient Statistic",
+    "zh": "充分统计量",
+    "domains": [
+      "math-10"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "sufficient-statistic"
+  },
+  {
+    "en": "Complete Statistic",
+    "zh": "完备统计量",
+    "domains": [
+      "math-10"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "complete-statistic"
+  },
+  {
+    "en": "Likelihood",
+    "zh": "Likelihood函数",
+    "domains": [
+      "math-10"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "likelihood"
+  },
+  {
+    "en": "Log Likelihood",
+    "zh": "对数似然",
+    "domains": [
+      "math-10"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "log-likelihood"
+  },
+  {
+    "en": "Maximum Likelihood",
+    "zh": "最大似然",
+    "domains": [
+      "math-10"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "maximum-likelihood"
+  }
+]

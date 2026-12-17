@@ -1,0 +1,1158 @@
+[
+  {
+    "en": "Full Fine-Tuning",
+    "zh": "全参数微调",
+    "domains": [
+      "ai-24"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "full-fine-tuning"
+  },
+  {
+    "en": "Continual Pretraining",
+    "zh": "持续预训练",
+    "domains": [
+      "ai-24"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "continual-pretraining"
+  },
+  {
+    "en": "Domain-Adaptive Pretraining",
+    "zh": "领域自适应预训练",
+    "domains": [
+      "ai-24"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "domain-adaptive-pretraining"
+  },
+  {
+    "en": "Task-Adaptive Pretraining",
+    "zh": "任务自适应预训练",
+    "domains": [
+      "ai-24"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "task-adaptive-pretraining"
+  },
+  {
+    "en": "Data Curation",
+    "zh": "数据整理",
+    "domains": [
+      "ai-24"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "data-curation"
+  },
+  {
+    "en": "Synthetic Training Data",
+    "zh": "合成训练数据",
+    "domains": [
+      "ai-24"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "synthetic-training-data"
+  },
+  {
+    "en": "Instruction Dataset",
+    "zh": "指令数据集",
+    "domains": [
+      "ai-24"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "instruction-dataset"
+  },
+  {
+    "en": "Preference Dataset",
+    "zh": "偏好数据集",
+    "domains": [
+      "ai-24"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "preference-dataset"
+  },
+  {
+    "en": "Pairwise Preference Data",
+    "zh": "成对偏好数据",
+    "domains": [
+      "ai-24"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "pairwise-preference-data"
+  },
+  {
+    "en": "Reward Model",
+    "zh": "奖励模型",
+    "domains": [
+      "ai-24"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "reward-model"
+  },
+  {
+    "en": "Reward Modeling",
+    "zh": "奖励建模",
+    "domains": [
+      "ai-24"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "reward-modeling"
+  },
+  {
+    "en": "Reward Hacking",
+    "zh": "奖励劫持",
+    "domains": [
+      "ai-24"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "reward-hacking"
+  },
+  {
+    "en": "Rejection Sampling Fine-Tuning",
+    "zh": "拒绝采样微调",
+    "domains": [
+      "ai-24"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "rejection-sampling-fine-tuning"
+  },
+  {
+    "en": "Online Preference Optimization",
+    "zh": "在线偏好优化",
+    "domains": [
+      "ai-24"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "online-preference-optimization"
+  },
+  {
+    "en": "Odds Ratio Preference Optimization",
+    "zh": "优势比偏好优化",
+    "domains": [
+      "ai-24"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "odds-ratio-preference-optimization"
+  },
+  {
+    "en": "KTO",
+    "zh": "Kahneman-Tversky优化",
+    "domains": [
+      "ai-24"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "kto"
+  },
+  {
+    "en": "ORPO",
+    "zh": "序列偏好优化",
+    "domains": [
+      "ai-24"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "orpo"
+  },
+  {
+    "en": "SimPO",
+    "zh": "简单偏好优化",
+    "domains": [
+      "ai-24"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "simpo"
+  },
+  {
+    "en": "Group Relative Policy Optimization",
+    "zh": "组相对策略优化",
+    "domains": [
+      "ai-24"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "group-relative-policy-optimization"
+  },
+  {
+    "en": "AI Feedback",
+    "zh": "人工智能反馈",
+    "domains": [
+      "ai-24"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "ai-feedback"
+  },
+  {
+    "en": "Constitutional Training",
+    "zh": "宪法式训练",
+    "domains": [
+      "ai-24"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "constitutional-training"
+  },
+  {
+    "en": "Red Teaming",
+    "zh": "红队测试",
+    "domains": [
+      "ai-19"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "red-teaming"
+  },
+  {
+    "en": "Model Evaluation",
+    "zh": "模型评估",
+    "domains": [
+      "ai-19"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "model-evaluation"
+  },
+  {
+    "en": "Language Model Evaluation Harness",
+    "zh": "语言模型评估框架",
+    "domains": [
+      "ai-19"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "language-model-evaluation-harness"
+  },
+  {
+    "en": "Benchmark Contamination",
+    "zh": "基准污染",
+    "domains": [
+      "ai-19"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "benchmark-contamination"
+  },
+  {
+    "en": "Evaluation Dataset",
+    "zh": "评测数据集",
+    "domains": [
+      "ai-19"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "evaluation-dataset"
+  },
+  {
+    "en": "Model Benchmark",
+    "zh": "模型基准测试",
+    "domains": [
+      "ai-19"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "model-benchmark"
+  },
+  {
+    "en": "Human Evaluation",
+    "zh": "人工评估",
+    "domains": [
+      "ai-19"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "human-evaluation"
+  },
+  {
+    "en": "Pairwise Preference Evaluation",
+    "zh": "成对偏好评估",
+    "domains": [
+      "ai-19"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "pairwise-preference-evaluation"
+  },
+  {
+    "en": "Arena-Based Evaluation",
+    "zh": "竞技场式评估",
+    "domains": [
+      "ai-19"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "arena-based-evaluation"
+  },
+  {
+    "en": "LLM-as-a-Judge",
+    "zh": "大语言模型裁判",
+    "domains": [
+      "ai-19"
+    ],
+    "technologies": [
+      "ai",
+      "llm"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "llm-as-a-judge"
+  },
+  {
+    "en": "Calibration (Language Model)",
+    "zh": "语言模型校准",
+    "domains": [
+      "ai-19"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "calibration-language-model"
+  },
+  {
+    "en": "Calibration Error",
+    "zh": "校准误差",
+    "domains": [
+      "ai-19"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "calibration-error"
+  },
+  {
+    "en": "Toxicity Detection",
+    "zh": "有害内容检测",
+    "domains": [
+      "ai-19"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "toxicity-detection"
+  },
+  {
+    "en": "Bias Evaluation",
+    "zh": "偏见评估",
+    "domains": [
+      "ai-19"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "bias-evaluation"
+  },
+  {
+    "en": "Factuality Evaluation",
+    "zh": "事实性评估",
+    "domains": [
+      "ai-19"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "factuality-evaluation"
+  },
+  {
+    "en": "Robustness Evaluation",
+    "zh": "鲁棒性评估",
+    "domains": [
+      "ai-19"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "robustness-evaluation"
+  },
+  {
+    "en": "Prompt Robustness",
+    "zh": "提示词鲁棒性",
+    "domains": [
+      "ai-19"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "prompt-robustness"
+  },
+  {
+    "en": "Jailbreak Evaluation",
+    "zh": "越狱评估",
+    "domains": [
+      "ai-19"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "jailbreak-evaluation"
+  },
+  {
+    "en": "Safety Benchmark",
+    "zh": "安全基准",
+    "domains": [
+      "ai-19"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "safety-benchmark"
+  },
+  {
+    "en": "Model Refusal",
+    "zh": "模型拒答",
+    "domains": [
+      "ai-19"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "model-refusal"
+  },
+  {
+    "en": "Over-Refusal",
+    "zh": "过度拒答",
+    "domains": [
+      "ai-19"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "over-refusal"
+  },
+  {
+    "en": "Under-Refusal",
+    "zh": "拒答不足",
+    "domains": [
+      "ai-19"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "under-refusal"
+  },
+  {
+    "en": "Content Moderation Model",
+    "zh": "内容审核模型",
+    "domains": [
+      "ai-19"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "content-moderation-model"
+  },
+  {
+    "en": "Guard Model",
+    "zh": "安全防护模型",
+    "domains": [
+      "ai-19"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "guard-model"
+  },
+  {
+    "en": "Input Guardrail",
+    "zh": "输入护栏",
+    "domains": [
+      "ai-19"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "input-guardrail"
+  },
+  {
+    "en": "Output Guardrail",
+    "zh": "输出护栏",
+    "domains": [
+      "ai-19"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "output-guardrail"
+  },
+  {
+    "en": "PII Redaction",
+    "zh": "个人身份信息脱敏",
+    "domains": [
+      "ai-19"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "pii-redaction"
+  },
+  {
+    "en": "Prompt Injection Defense",
+    "zh": "提示词注入防护",
+    "domains": [
+      "ai-19"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "prompt-injection-defense"
+  },
+  {
+    "en": "Indirect Prompt Injection",
+    "zh": "间接提示词注入",
+    "domains": [
+      "ai-19"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "indirect-prompt-injection"
+  },
+  {
+    "en": "Model Extraction Attack",
+    "zh": "模型提取攻击",
+    "domains": [
+      "ai-19"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "model-extraction-attack"
+  },
+  {
+    "en": "Data Poisoning",
+    "zh": "数据投毒",
+    "domains": [
+      "ai-24"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "data-poisoning"
+  },
+  {
+    "en": "Training Data Memorization",
+    "zh": "训练数据记忆",
+    "domains": [
+      "ai-24"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "training-data-memorization"
+  },
+  {
+    "en": "Membership Inference Attack",
+    "zh": "成员推断攻击",
+    "domains": [
+      "ai-19"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "membership-inference-attack"
+  },
+  {
+    "en": "Model Watermarking",
+    "zh": "模型水印",
+    "domains": [
+      "ai-19"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "model-watermarking"
+  },
+  {
+    "en": "AI Content Provenance",
+    "zh": "AI内容溯源",
+    "domains": [
+      "ai-19"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "ai-content-provenance"
+  },
+  {
+    "en": "Synthetic Data Detection",
+    "zh": "合成数据检测",
+    "domains": [
+      "ai-19"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "synthetic-data-detection"
+  },
+  {
+    "en": "Machine Learning",
+    "zh": "机器学习",
+    "domains": [
+      "ai-9",
+      "ai-32"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "machine-learning"
+  },
+  {
+    "en": "Inductive Bias",
+    "zh": "归纳偏置",
+    "domains": [
+      "ai-9",
+      "ai-32"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "inductive-bias"
+  },
+  {
+    "en": "Empirical Risk Minimization",
+    "zh": "经验风险最小化",
+    "domains": [
+      "ai-9",
+      "ai-32"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "empirical-risk-minimization"
+  },
+  {
+    "en": "Statistical Learning Theory",
+    "zh": "统计学习理论",
+    "domains": [
+      "ai-9",
+      "ai-32"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "statistical-learning-theory"
+  },
+  {
+    "en": "Deep Learning",
+    "zh": "深度学习",
+    "domains": [
+      "ai-10",
+      "ai-52"
+    ],
+    "technologies": [
+      "deep-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "deep-learning"
+  },
+  {
+    "en": "Deep Representation Learning",
+    "zh": "深度表示学习",
+    "domains": [
+      "ai-10",
+      "ai-52"
+    ],
+    "technologies": [
+      "deep-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "deep-representation-learning"
+  },
+  {
+    "en": "Layer-Wise Pretraining",
+    "zh": "逐层预训练",
+    "domains": [
+      "ai-10",
+      "ai-52"
+    ],
+    "technologies": [
+      "deep-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "layer-wise-pretraining"
+  },
+  {
+    "en": "Neural Network",
+    "zh": "神经网络",
+    "domains": [
+      "ai-11",
+      "ai-53"
+    ],
+    "technologies": [
+      "deep-learning"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "neural-network"
+  },
+  {
+    "en": "Multilayer Perceptron",
+    "zh": "多层感知机",
+    "domains": [
+      "ai-11",
+      "ai-53"
+    ],
+    "technologies": [
+      "deep-learning"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "multilayer-perceptron"
+  },
+  {
+    "en": "Radial Basis Function Network",
+    "zh": "径向基函数网络",
+    "domains": [
+      "ai-11",
+      "ai-53"
+    ],
+    "technologies": [
+      "deep-learning"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "radial-basis-function-network"
+  },
+  {
+    "en": "Hopfield Network",
+    "zh": "霍普菲尔德网络",
+    "domains": [
+      "ai-11",
+      "ai-53"
+    ],
+    "technologies": [
+      "deep-learning"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "hopfield-network"
+  },
+  {
+    "en": "Boltzmann Machine",
+    "zh": "玻尔兹曼机",
+    "domains": [
+      "ai-11",
+      "ai-53"
+    ],
+    "technologies": [
+      "deep-learning"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "boltzmann-machine"
+  },
+  {
+    "en": "Expected SARSA",
+    "zh": "期望SARSA",
+    "domains": [
+      "ai-12",
+      "ai-37"
+    ],
+    "technologies": [
+      "reinforcement-learning"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "expected-sarsa"
+  },
+  {
+    "en": "Double Q-Learning",
+    "zh": "双重Q学习",
+    "domains": [
+      "ai-12",
+      "ai-37"
+    ],
+    "technologies": [
+      "reinforcement-learning"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "double-q-learning"
+  },
+  {
+    "en": "Actor-Critic Algorithm",
+    "zh": "演员评论家算法",
+    "domains": [
+      "ai-12",
+      "ai-37"
+    ],
+    "technologies": [
+      "reinforcement-learning"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "actor-critic-algorithm"
+  },
+  {
+    "en": "Monte Carlo Control",
+    "zh": "蒙特卡洛控制",
+    "domains": [
+      "ai-12",
+      "ai-37"
+    ],
+    "technologies": [
+      "reinforcement-learning"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "monte-carlo-control"
+  },
+  {
+    "en": "Trust Region Policy Optimization",
+    "zh": "信赖域策略优化",
+    "domains": [
+      "ai-12",
+      "ai-37"
+    ],
+    "technologies": [
+      "reinforcement-learning"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "trust-region-policy-optimization"
+  },
+  {
+    "en": "Diffusion Model",
+    "zh": "扩散模型",
+    "domains": [
+      "ai-21",
+      "ai-58",
+      "ai-113"
+    ],
+    "technologies": [
+      "deep-learning"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "diffusion-model"
+  },
+  {
+    "en": "Denoising Diffusion Probabilistic Model",
+    "zh": "去噪扩散概率模型",
+    "domains": [
+      "ai-21",
+      "ai-58",
+      "ai-113"
+    ],
+    "technologies": [
+      "deep-learning"
+    ],
+    "types": [
+      "model"
+    ],
+    "aliases": [
+      "DDPM"
+    ],
+    "id": "denoising-diffusion-probabilistic-model"
+  },
+  {
+    "en": "Latent Diffusion Model",
+    "zh": "潜空间扩散模型",
+    "domains": [
+      "ai-21",
+      "ai-58",
+      "ai-113"
+    ],
+    "technologies": [
+      "deep-learning"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "latent-diffusion-model"
+  },
+  {
+    "en": "Denoising Diffusion Implicit Model",
+    "zh": "去噪扩散隐式模型",
+    "domains": [
+      "ai-21",
+      "ai-58",
+      "ai-113"
+    ],
+    "technologies": [
+      "deep-learning"
+    ],
+    "types": [
+      "model"
+    ],
+    "aliases": [
+      "DDIM"
+    ],
+    "id": "denoising-diffusion-implicit-model"
+  },
+  {
+    "en": "Cascaded Diffusion Model",
+    "zh": "级联扩散模型",
+    "domains": [
+      "ai-21",
+      "ai-58",
+      "ai-113"
+    ],
+    "technologies": [
+      "deep-learning"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "cascaded-diffusion-model"
+  },
+  {
+    "en": "Diffusion Transformer",
+    "zh": "扩散变换器",
+    "domains": [
+      "ai-21",
+      "ai-58",
+      "ai-113"
+    ],
+    "technologies": [
+      "deep-learning"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "diffusion-transformer"
+  }
+]

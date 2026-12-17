@@ -1,0 +1,962 @@
+[
+  {
+    "en": "Aggregate expenditure",
+    "zh": "总支出",
+    "domains": [
+      "econ-4"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "aggregate-expenditure"
+  },
+  {
+    "en": "Aggregate output",
+    "zh": "总产出",
+    "domains": [
+      "econ-4"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "aggregate-output"
+  },
+  {
+    "en": "Autonomous consumption",
+    "zh": "自主消费",
+    "domains": [
+      "econ-4"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "autonomous-consumption"
+  },
+  {
+    "en": "Autonomous investment",
+    "zh": "自主投资",
+    "domains": [
+      "econ-4"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "autonomous-investment"
+  },
+  {
+    "en": "Balanced budget",
+    "zh": "预算平衡",
+    "domains": [
+      "econ-4"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "balanced-budget"
+  },
+  {
+    "en": "Balanced budget multiplier",
+    "zh": "平衡预算乘数",
+    "domains": [
+      "econ-4"
+    ],
+    "technologies": [],
+    "types": [
+      "model"
+    ],
+    "id": "balanced-budget-multiplier"
+  },
+  {
+    "en": "Capacity output",
+    "zh": "潜在产出",
+    "domains": [
+      "econ-4"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "capacity-output"
+  },
+  {
+    "en": "Capital flight",
+    "zh": "资本外逃",
+    "domains": [
+      "econ-4"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "capital-flight"
+  },
+  {
+    "en": "Core inflation",
+    "zh": "核心通货膨胀",
+    "domains": [
+      "econ-4"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "core-inflation"
+  },
+  {
+    "en": "Cost-push inflation",
+    "zh": "成本推动型通货膨胀",
+    "domains": [
+      "econ-4"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cost-push-inflation"
+  },
+  {
+    "en": "Demand-pull inflation",
+    "zh": "需求拉动型通货膨胀",
+    "domains": [
+      "econ-4"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "demand-pull-inflation"
+  },
+  {
+    "en": "Cyclical unemployment",
+    "zh": "周期性失业",
+    "domains": [
+      "econ-4"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cyclical-unemployment"
+  },
+  {
+    "en": "Discouraged worker",
+    "zh": "灰心丧气的劳动者",
+    "domains": [
+      "econ-4"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "discouraged-worker"
+  },
+  {
+    "en": "Economic growth",
+    "zh": "经济增长",
+    "domains": [
+      "econ-4"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "economic-growth"
+  },
+  {
+    "en": "Employment rate",
+    "zh": "就业率",
+    "domains": [
+      "econ-4"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "employment-rate"
+  },
+  {
+    "en": "Equilibrium unemployment",
+    "zh": "均衡失业",
+    "domains": [
+      "econ-4"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "equilibrium-unemployment"
+  },
+  {
+    "en": "Expenditure approach",
+    "zh": "支出法",
+    "domains": [
+      "econ-4"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "expenditure-approach"
+  },
+  {
+    "en": "Fiscal deficit",
+    "zh": "财政赤字",
+    "domains": [
+      "econ-4"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "fiscal-deficit"
+  },
+  {
+    "en": "Fiscal drag",
+    "zh": "财政拖累",
+    "domains": [
+      "econ-4"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "fiscal-drag"
+  },
+  {
+    "en": "Fiscal impulse",
+    "zh": "财政脉冲",
+    "domains": [
+      "econ-4"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "fiscal-impulse"
+  },
+  {
+    "en": "Fiscal multiplier",
+    "zh": "财政乘数",
+    "domains": [
+      "econ-4"
+    ],
+    "technologies": [],
+    "types": [
+      "model"
+    ],
+    "id": "fiscal-multiplier"
+  },
+  {
+    "en": "Full employment",
+    "zh": "充分就业",
+    "domains": [
+      "econ-4"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "full-employment"
+  },
+  {
+    "en": "GDP deflator",
+    "zh": "国内生产总值平减指数",
+    "domains": [
+      "econ-4"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "gdp-deflator"
+  },
+  {
+    "en": "GDP gap",
+    "zh": "产出缺口",
+    "domains": [
+      "econ-4"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "gdp-gap"
+  },
+  {
+    "en": "Gross national income",
+    "zh": "国民总收入",
+    "domains": [
+      "econ-4"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "gross-national-income"
+  },
+  {
+    "en": "Gross national product",
+    "zh": "国民生产总值",
+    "domains": [
+      "econ-4"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "gross-national-product"
+  },
+  {
+    "en": "Human development index",
+    "zh": "人类发展指数",
+    "domains": [
+      "econ-4"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "human-development-index"
+  },
+  {
+    "en": "Income approach",
+    "zh": "收入法",
+    "domains": [
+      "econ-4"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "income-approach"
+  },
+  {
+    "en": "Inflation targeting",
+    "zh": "通货膨胀目标制",
+    "domains": [
+      "econ-4"
+    ],
+    "technologies": [],
+    "types": [
+      "system"
+    ],
+    "id": "inflation-targeting"
+  },
+  {
+    "en": "Input-output table",
+    "zh": "投入产出表",
+    "domains": [
+      "econ-4"
+    ],
+    "technologies": [],
+    "types": [
+      "model"
+    ],
+    "id": "input-output-table"
+  },
+  {
+    "en": "International investment position",
+    "zh": "国际投资头寸",
+    "domains": [
+      "econ-4"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "international-investment-position"
+  },
+  {
+    "en": "Labor force participation rate",
+    "zh": "劳动参与率",
+    "domains": [
+      "econ-4"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "labor-force-participation-rate"
+  },
+  {
+    "en": "Labor productivity growth",
+    "zh": "劳动生产率增长",
+    "domains": [
+      "econ-4"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "labor-productivity-growth"
+  },
+  {
+    "en": "Long-run aggregate supply",
+    "zh": "长期总供给",
+    "domains": [
+      "econ-4"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "long-run-aggregate-supply"
+  },
+  {
+    "en": "Marginal propensity to consume",
+    "zh": "边际消费倾向",
+    "domains": [
+      "econ-4"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "marginal-propensity-to-consume"
+  },
+  {
+    "en": "Marginal propensity to import",
+    "zh": "边际进口倾向",
+    "domains": [
+      "econ-4"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "marginal-propensity-to-import"
+  },
+  {
+    "en": "Marginal propensity to save",
+    "zh": "边际储蓄倾向",
+    "domains": [
+      "econ-4"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "marginal-propensity-to-save"
+  },
+  {
+    "en": "Natural rate of unemployment",
+    "zh": "自然失业率",
+    "domains": [
+      "econ-4"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "natural-rate-of-unemployment"
+  },
+  {
+    "en": "Nominal GDP",
+    "zh": "名义国内生产总值",
+    "domains": [
+      "econ-4"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "nominal-gdp"
+  },
+  {
+    "en": "Okun's law",
+    "zh": "奥肯定律",
+    "domains": [
+      "econ-4"
+    ],
+    "technologies": [],
+    "types": [
+      "law"
+    ],
+    "id": "okun-s-law"
+  },
+  {
+    "en": "Phillips curve",
+    "zh": "菲利普斯曲线",
+    "domains": [
+      "econ-4"
+    ],
+    "technologies": [],
+    "types": [
+      "model"
+    ],
+    "id": "phillips-curve"
+  },
+  {
+    "en": "Potential GDP",
+    "zh": "潜在国内生产总值",
+    "domains": [
+      "econ-4"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "potential-gdp"
+  },
+  {
+    "en": "Real GDP",
+    "zh": "实际国内生产总值",
+    "domains": [
+      "econ-4"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "real-gdp"
+  },
+  {
+    "en": "Real interest rate",
+    "zh": "实际利率",
+    "domains": [
+      "econ-4"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "real-interest-rate"
+  },
+  {
+    "en": "Recession",
+    "zh": "经济衰退",
+    "domains": [
+      "econ-4"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "recession"
+  },
+  {
+    "en": "Seasonal unemployment",
+    "zh": "季节性失业",
+    "domains": [
+      "econ-4"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "seasonal-unemployment"
+  },
+  {
+    "en": "Structural unemployment",
+    "zh": "结构性失业",
+    "domains": [
+      "econ-4"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "structural-unemployment"
+  },
+  {
+    "en": "Stagflation",
+    "zh": "滞胀",
+    "domains": [
+      "econ-4"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "stagflation"
+  },
+  {
+    "en": "Unemployment duration",
+    "zh": "失业持续时间",
+    "domains": [
+      "econ-4"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "unemployment-duration"
+  },
+  {
+    "en": "Unemployment rate",
+    "zh": "失业率",
+    "domains": [
+      "econ-4"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "unemployment-rate"
+  },
+  {
+    "en": "Wage-price spiral",
+    "zh": "工资价格螺旋",
+    "domains": [
+      "econ-4"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "wage-price-spiral"
+  },
+  {
+    "en": "Aggregate production function",
+    "zh": "总量生产函数",
+    "domains": [
+      "econ-4"
+    ],
+    "technologies": [],
+    "types": [
+      "model"
+    ],
+    "id": "aggregate-production-function"
+  },
+  {
+    "en": "Automatic stabilizer",
+    "zh": "自动稳定器",
+    "domains": [
+      "econ-4"
+    ],
+    "technologies": [],
+    "types": [
+      "system"
+    ],
+    "id": "automatic-stabilizer"
+  },
+  {
+    "en": "Debt-to-GDP ratio",
+    "zh": "债务与国内生产总值之比",
+    "domains": [
+      "econ-4"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "debt-to-gdp-ratio"
+  },
+  {
+    "en": "Effective lower bound",
+    "zh": "有效利率下限",
+    "domains": [
+      "econ-4"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "effective-lower-bound"
+  },
+  {
+    "en": "Fiscal consolidation",
+    "zh": "财政整顿",
+    "domains": [
+      "econ-4"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "fiscal-consolidation"
+  },
+  {
+    "en": "Fiscal federalism",
+    "zh": "财政联邦制",
+    "domains": [
+      "econ-4"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "fiscal-federalism"
+  },
+  {
+    "en": "Fiscal space",
+    "zh": "财政空间",
+    "domains": [
+      "econ-4"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "fiscal-space"
+  },
+  {
+    "en": "Government budget constraint",
+    "zh": "政府预算约束",
+    "domains": [
+      "econ-4"
+    ],
+    "technologies": [],
+    "types": [
+      "principle"
+    ],
+    "id": "government-budget-constraint"
+  },
+  {
+    "en": "Government spending multiplier",
+    "zh": "政府支出乘数",
+    "domains": [
+      "econ-4"
+    ],
+    "technologies": [],
+    "types": [
+      "model"
+    ],
+    "id": "government-spending-multiplier"
+  },
+  {
+    "en": "Inflation expectations",
+    "zh": "通胀预期",
+    "domains": [
+      "econ-4"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "inflation-expectations"
+  },
+  {
+    "en": "Intertemporal budget constraint",
+    "zh": "跨期预算约束",
+    "domains": [
+      "econ-4"
+    ],
+    "technologies": [],
+    "types": [
+      "principle"
+    ],
+    "id": "intertemporal-budget-constraint"
+  },
+  {
+    "en": "Liquidity trap",
+    "zh": "流动性陷阱",
+    "domains": [
+      "econ-4"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "liquidity-trap"
+  },
+  {
+    "en": "Monetary neutrality",
+    "zh": "货币中性",
+    "domains": [
+      "econ-4"
+    ],
+    "technologies": [],
+    "types": [
+      "principle"
+    ],
+    "id": "monetary-neutrality"
+  },
+  {
+    "en": "Monetary policy rule",
+    "zh": "货币政策规则",
+    "domains": [
+      "econ-4"
+    ],
+    "technologies": [],
+    "types": [
+      "system"
+    ],
+    "id": "monetary-policy-rule"
+  },
+  {
+    "en": "Open market operation",
+    "zh": "公开市场操作",
+    "domains": [
+      "econ-4"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "open-market-operation"
+  },
+  {
+    "en": "Quantitative easing",
+    "zh": "量化宽松",
+    "domains": [
+      "econ-4"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "quantitative-easing"
+  },
+  {
+    "en": "Quantitative tightening",
+    "zh": "量化紧缩",
+    "domains": [
+      "econ-4"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "quantitative-tightening"
+  },
+  {
+    "en": "Reserve requirement",
+    "zh": "存款准备金要求",
+    "domains": [
+      "econ-4"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "reserve-requirement"
+  },
+  {
+    "en": "Taylor rule",
+    "zh": "泰勒规则",
+    "domains": [
+      "econ-4"
+    ],
+    "technologies": [],
+    "types": [
+      "model"
+    ],
+    "id": "taylor-rule"
+  },
+  {
+    "en": "Time inconsistency",
+    "zh": "时间不一致性",
+    "domains": [
+      "econ-4"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "time-inconsistency"
+  },
+  {
+    "en": "Zero lower bound",
+    "zh": "零利率下限",
+    "domains": [
+      "econ-4"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "zero-lower-bound"
+  },
+  {
+    "en": "Allocative efficiency",
+    "zh": "配置效率",
+    "domains": [
+      "econ-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "allocative-efficiency"
+  },
+  {
+    "en": "Average revenue",
+    "zh": "平均收益",
+    "domains": [
+      "econ-3"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "average-revenue"
+  },
+  {
+    "en": "Average variable cost",
+    "zh": "平均可变成本",
+    "domains": [
+      "econ-3"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "average-variable-cost"
+  },
+  {
+    "en": "Compensating variation",
+    "zh": "补偿变差",
+    "domains": [
+      "econ-3"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "compensating-variation"
+  },
+  {
+    "en": "Cost function",
+    "zh": "成本函数",
+    "domains": [
+      "econ-3"
+    ],
+    "technologies": [],
+    "types": [
+      "model"
+    ],
+    "id": "cost-function"
+  },
+  {
+    "en": "Economic rent",
+    "zh": "经济租金",
+    "domains": [
+      "econ-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "economic-rent"
+  },
+  {
+    "en": "Efficient scale",
+    "zh": "有效规模",
+    "domains": [
+      "econ-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "efficient-scale"
+  },
+  {
+    "en": "Game theory",
+    "zh": "博弈论",
+    "domains": [
+      "econ-3"
+    ],
+    "technologies": [],
+    "types": [
+      "theory"
+    ],
+    "id": "game-theory"
+  }
+]

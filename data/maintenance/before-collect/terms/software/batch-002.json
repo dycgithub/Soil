@@ -1,0 +1,1223 @@
+[
+  {
+    "en": "Transactional Outbox",
+    "zh": "事务发件箱",
+    "domains": [
+      "software-7",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "transactional-outbox"
+  },
+  {
+    "en": "Circuit Breaker",
+    "zh": "熔断器",
+    "domains": [
+      "software-7",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "circuit-breaker"
+  },
+  {
+    "en": "Bulkhead Pattern",
+    "zh": "舱壁模式",
+    "domains": [
+      "software-7",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "bulkhead-pattern"
+  },
+  {
+    "en": "Cache-Aside",
+    "zh": "旁路缓存",
+    "domains": [
+      "software-7",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "cache-aside"
+  },
+  {
+    "en": "Read-Through Cache",
+    "zh": "读穿透缓存",
+    "domains": [
+      "software-7",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "read-through-cache"
+  },
+  {
+    "en": "Write-Through Cache",
+    "zh": "直写缓存",
+    "domains": [
+      "software-7",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "write-through-cache"
+  },
+  {
+    "en": "Write-Back Cache",
+    "zh": "回写缓存",
+    "domains": [
+      "software-7",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "write-back-cache"
+  },
+  {
+    "en": "Leader Election",
+    "zh": "主节点选举",
+    "domains": [
+      "software-7",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "leader-election"
+  },
+  {
+    "en": "Service Discovery",
+    "zh": "服务发现",
+    "domains": [
+      "software-7",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "service-discovery"
+  },
+  {
+    "en": "API Gateway",
+    "zh": "接口网关",
+    "domains": [
+      "software-7",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "api-gateway"
+  },
+  {
+    "en": "Load Balancer",
+    "zh": "负载均衡器",
+    "domains": [
+      "software-7",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "load-balancer"
+  },
+  {
+    "en": "Reverse Proxy",
+    "zh": "反向代理",
+    "domains": [
+      "software-7",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "reverse-proxy"
+  },
+  {
+    "en": "Session Affinity",
+    "zh": "会话保持",
+    "domains": [
+      "software-7",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "session-affinity"
+  },
+  {
+    "en": "Horizontal Scaling",
+    "zh": "水平扩展",
+    "domains": [
+      "software-7",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "horizontal-scaling"
+  },
+  {
+    "en": "Vertical Scaling",
+    "zh": "垂直扩展",
+    "domains": [
+      "software-7",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "vertical-scaling"
+  },
+  {
+    "en": "Auto Scaling",
+    "zh": "自动伸缩",
+    "domains": [
+      "software-7",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "auto-scaling"
+  },
+  {
+    "en": "Stateless Service",
+    "zh": "无状态服务",
+    "domains": [
+      "software-7",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "stateless-service"
+  },
+  {
+    "en": "Stateful Service",
+    "zh": "有状态服务",
+    "domains": [
+      "software-7",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "stateful-service"
+  },
+  {
+    "en": "Serverless Computing",
+    "zh": "无服务器计算",
+    "domains": [
+      "software-7",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "serverless-computing"
+  },
+  {
+    "en": "Distributed Cache",
+    "zh": "分布式缓存",
+    "domains": [
+      "software-7",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "distributed-cache"
+  },
+  {
+    "en": "Distributed Lock",
+    "zh": "分布式锁",
+    "domains": [
+      "software-7",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "distributed-lock"
+  },
+  {
+    "en": "Distributed Consensus",
+    "zh": "分布式共识",
+    "domains": [
+      "software-7",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "distributed-consensus"
+  },
+  {
+    "en": "Graceful Shutdown",
+    "zh": "优雅停机",
+    "domains": [
+      "software-7",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "graceful-shutdown"
+  },
+  {
+    "en": "High Availability",
+    "zh": "高可用性",
+    "domains": [
+      "software-7",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "high-availability"
+  },
+  {
+    "en": "Fault Tolerance",
+    "zh": "系统容错性",
+    "domains": [
+      "software-7",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "fault-tolerance"
+  },
+  {
+    "en": "Active-Active",
+    "zh": "双活架构",
+    "domains": [
+      "software-7",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "active-active"
+  },
+  {
+    "en": "Active-Passive",
+    "zh": "主备架构",
+    "domains": [
+      "software-7",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "active-passive"
+  },
+  {
+    "en": "Multi-Region Deployment",
+    "zh": "多区域部署",
+    "domains": [
+      "software-7",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "multi-region-deployment"
+  },
+  {
+    "en": "Hypertext Transfer Protocol",
+    "zh": "超文本传输协议",
+    "domains": [
+      "software-8",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "technology"
+    ],
+    "aliases": [
+      "HTTP"
+    ],
+    "id": "hypertext-transfer-protocol"
+  },
+  {
+    "en": "HTTP over TLS",
+    "zh": "安全超文本传输协议",
+    "domains": [
+      "software-8",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "technology"
+    ],
+    "aliases": [
+      "HTTPS"
+    ],
+    "id": "http-over-tls"
+  },
+  {
+    "en": "Representational State Transfer",
+    "zh": "表述性状态转移",
+    "domains": [
+      "software-8",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "technology"
+    ],
+    "aliases": [
+      "REST"
+    ],
+    "id": "representational-state-transfer"
+  },
+  {
+    "en": "gRPC",
+    "zh": "高性能远程过程调用框架",
+    "domains": [
+      "software-8",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "grpc"
+  },
+  {
+    "en": "GraphQL",
+    "zh": "图查询语言",
+    "domains": [
+      "software-8",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "graphql"
+  },
+  {
+    "en": "Server-Sent Events",
+    "zh": "服务器发送事件",
+    "domains": [
+      "software-8",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "technology"
+    ],
+    "aliases": [
+      "SSE"
+    ],
+    "id": "server-sent-events"
+  },
+  {
+    "en": "Webhook",
+    "zh": "网络回调",
+    "domains": [
+      "software-8",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "webhook"
+  },
+  {
+    "en": "Long Polling",
+    "zh": "长轮询",
+    "domains": [
+      "software-8",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "long-polling"
+  },
+  {
+    "en": "Event Stream",
+    "zh": "事件流",
+    "domains": [
+      "software-8",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "event-stream"
+  },
+  {
+    "en": "Message Topic",
+    "zh": "消息主题",
+    "domains": [
+      "software-8",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "message-topic"
+  },
+  {
+    "en": "Consumer Group",
+    "zh": "消费者组",
+    "domains": [
+      "software-8",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "consumer-group"
+  },
+  {
+    "en": "Dead Letter Queue",
+    "zh": "死信队列",
+    "domains": [
+      "software-8",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "dead-letter-queue"
+  },
+  {
+    "en": "Message Acknowledgment",
+    "zh": "消息确认",
+    "domains": [
+      "software-8",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "message-acknowledgment"
+  },
+  {
+    "en": "Message Deduplication",
+    "zh": "消息去重",
+    "domains": [
+      "software-8",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "message-deduplication"
+  },
+  {
+    "en": "At-Least-Once Delivery",
+    "zh": "至少一次投递",
+    "domains": [
+      "software-8",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "at-least-once-delivery"
+  },
+  {
+    "en": "At-Most-Once Delivery",
+    "zh": "至多一次投递",
+    "domains": [
+      "software-8",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "at-most-once-delivery"
+  },
+  {
+    "en": "Exactly-Once Delivery",
+    "zh": "恰好一次投递",
+    "domains": [
+      "software-8",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "exactly-once-delivery"
+  },
+  {
+    "en": "Backpressure",
+    "zh": "背压",
+    "domains": [
+      "software-8",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "backpressure"
+  },
+  {
+    "en": "Rate Limiting",
+    "zh": "限流",
+    "domains": [
+      "software-8",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "rate-limiting"
+  },
+  {
+    "en": "Request Throttling",
+    "zh": "请求节流",
+    "domains": [
+      "software-8",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "request-throttling"
+  },
+  {
+    "en": "Token Bucket",
+    "zh": "令牌桶",
+    "domains": [
+      "software-8",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "token-bucket"
+  },
+  {
+    "en": "Leaky Bucket",
+    "zh": "漏桶",
+    "domains": [
+      "software-8",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "leaky-bucket"
+  },
+  {
+    "en": "Exponential Backoff",
+    "zh": "指数退避",
+    "domains": [
+      "software-8",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "exponential-backoff"
+  },
+  {
+    "en": "Retry Budget",
+    "zh": "重试预算",
+    "domains": [
+      "software-8",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "retry-budget"
+  },
+  {
+    "en": "Connection Pool",
+    "zh": "连接池",
+    "domains": [
+      "software-8",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "connection-pool"
+  },
+  {
+    "en": "Binary Serialization",
+    "zh": "二进制序列化",
+    "domains": [
+      "software-8",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "binary-serialization"
+  },
+  {
+    "en": "Payload Compression",
+    "zh": "载荷压缩",
+    "domains": [
+      "software-8",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "payload-compression"
+  },
+  {
+    "en": "Schema Registry",
+    "zh": "模式注册表",
+    "domains": [
+      "software-8",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "schema-registry"
+  },
+  {
+    "en": "Container Image",
+    "zh": "容器镜像",
+    "domains": [
+      "software-9",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "container-image"
+  },
+  {
+    "en": "Container Orchestration",
+    "zh": "容器编排",
+    "domains": [
+      "software-9",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "container-orchestration"
+  },
+  {
+    "en": "Server Fleet",
+    "zh": "服务器组",
+    "domains": [
+      "software-9",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "server-fleet"
+  },
+  {
+    "en": "Fleet Capacity",
+    "zh": "服务器组容量",
+    "domains": [
+      "software-9",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "fleet-capacity"
+  },
+  {
+    "en": "Warm Pool",
+    "zh": "预热池",
+    "domains": [
+      "software-9",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "warm-pool"
+  },
+  {
+    "en": "Instance Type",
+    "zh": "实例类型",
+    "domains": [
+      "software-9",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "instance-type"
+  },
+  {
+    "en": "Health Check",
+    "zh": "健康检查",
+    "domains": [
+      "software-9",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "health-check"
+  },
+  {
+    "en": "Readiness Probe",
+    "zh": "就绪探针",
+    "domains": [
+      "software-9",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "readiness-probe"
+  },
+  {
+    "en": "Liveness Probe",
+    "zh": "存活探针",
+    "domains": [
+      "software-9",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "liveness-probe"
+  },
+  {
+    "en": "Traffic Splitting",
+    "zh": "流量分配",
+    "domains": [
+      "software-9",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "traffic-splitting"
+  },
+  {
+    "en": "Release Rollback",
+    "zh": "发布回滚",
+    "domains": [
+      "software-9",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "release-rollback"
+  },
+  {
+    "en": "Infrastructure as Code",
+    "zh": "基础设施即代码",
+    "domains": [
+      "software-9",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "IaC"
+    ],
+    "id": "infrastructure-as-code"
+  },
+  {
+    "en": "Distributed Tracing",
+    "zh": "分布式追踪",
+    "domains": [
+      "software-9",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "distributed-tracing"
+  },
+  {
+    "en": "Trace ID",
+    "zh": "追踪标识",
+    "domains": [
+      "software-9",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "trace-id"
+  },
+  {
+    "en": "Span",
+    "zh": "追踪区间",
+    "domains": [
+      "software-9",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "span-2"
+  },
+  {
+    "en": "Structured Logging",
+    "zh": "结构化日志",
+    "domains": [
+      "software-9",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "structured-logging"
+  },
+  {
+    "en": "Log Aggregation",
+    "zh": "日志聚合",
+    "domains": [
+      "software-9",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "log-aggregation"
+  },
+  {
+    "en": "Metrics Collection",
+    "zh": "指标采集",
+    "domains": [
+      "software-9",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "metrics-collection"
+  },
+  {
+    "en": "Alert Threshold",
+    "zh": "告警阈值",
+    "domains": [
+      "software-9",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "alert-threshold"
+  },
+  {
+    "en": "Service Level Indicator",
+    "zh": "服务等级指标",
+    "domains": [
+      "software-9",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "SLI"
+    ],
+    "id": "service-level-indicator"
+  },
+  {
+    "en": "Error Budget",
+    "zh": "错误预算",
+    "domains": [
+      "software-9",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "error-budget"
+  },
+  {
+    "en": "Capacity Planning",
+    "zh": "容量规划",
+    "domains": [
+      "software-9",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "capacity-planning-2"
+  },
+  {
+    "en": "Disaster Recovery",
+    "zh": "灾难恢复",
+    "domains": [
+      "software-9",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "disaster-recovery"
+  },
+  {
+    "en": "Recovery Time Objective",
+    "zh": "恢复时间目标",
+    "domains": [
+      "software-9",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "RTO"
+    ],
+    "id": "recovery-time-objective"
+  }
+]

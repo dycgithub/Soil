@@ -1,0 +1,979 @@
+[
+  {
+    "en": "Concept Sheet",
+    "zh": "概念设计稿",
+    "domains": [
+      "visual-39"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "concept-sheet"
+  },
+  {
+    "en": "Callout Sheet",
+    "zh": "细节说明图",
+    "domains": [
+      "visual-39"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "callout-sheet"
+  },
+  {
+    "en": "Orthographic Views",
+    "zh": "正投影视图",
+    "domains": [
+      "visual-39"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "orthographic-views"
+  },
+  {
+    "en": "Turnaround",
+    "zh": "转面图",
+    "domains": [
+      "visual-39"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "turnaround"
+  },
+  {
+    "en": "Model Sheet",
+    "zh": "标准造型表",
+    "domains": [
+      "visual-39",
+      "visual-35"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "model-sheet"
+  },
+  {
+    "en": "Keyframe Illustration",
+    "zh": "关键帧插画",
+    "domains": [
+      "visual-39"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "keyframe-illustration"
+  },
+  {
+    "en": "Exploded View",
+    "zh": "爆炸图",
+    "domains": [
+      "visual-39"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "exploded-view"
+  },
+  {
+    "en": "Scale Chart",
+    "zh": "比例对照表",
+    "domains": [
+      "visual-39"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "scale-chart"
+  },
+  {
+    "en": "Color Variant",
+    "zh": "配色变体",
+    "domains": [
+      "visual-39"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "color-variant"
+  },
+  {
+    "en": "Expression Sheet",
+    "zh": "表情表",
+    "domains": [
+      "visual-40"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "expression-sheet"
+  },
+  {
+    "en": "Pose Sheet",
+    "zh": "姿势表",
+    "domains": [
+      "visual-40"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "pose-sheet"
+  },
+  {
+    "en": "Character Lineup",
+    "zh": "角色阵容图",
+    "domains": [
+      "visual-40"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "character-lineup"
+  },
+  {
+    "en": "Costume Sheet",
+    "zh": "服装设定图",
+    "domains": [
+      "visual-40"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "costume-sheet"
+  },
+  {
+    "en": "Head Study",
+    "zh": "头像习作",
+    "domains": [
+      "visual-40"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "head-study"
+  },
+  {
+    "en": "Character Silhouette",
+    "zh": "角色剪影",
+    "domains": [
+      "visual-40",
+      "visual-35"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "character-silhouette"
+  },
+  {
+    "en": "Facial Proportions",
+    "zh": "面部比例",
+    "domains": [
+      "visual-40"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "facial-proportions"
+  },
+  {
+    "en": "Digitigrade",
+    "zh": "趾行性",
+    "domains": [
+      "visual-41"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "digitigrade"
+  },
+  {
+    "en": "Plantigrade",
+    "zh": "跖行性",
+    "domains": [
+      "visual-41"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "plantigrade"
+  },
+  {
+    "en": "Unguligrade",
+    "zh": "蹄行性",
+    "domains": [
+      "visual-41"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "unguligrade"
+  },
+  {
+    "en": "Bipedalism",
+    "zh": "双足行走",
+    "domains": [
+      "visual-41"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bipedalism"
+  },
+  {
+    "en": "Quadrupedalism",
+    "zh": "四足行走",
+    "domains": [
+      "visual-41"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "quadrupedalism"
+  },
+  {
+    "en": "Exoskeleton",
+    "zh": "外骨骼",
+    "domains": [
+      "visual-41"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "exoskeleton"
+  },
+  {
+    "en": "Endoskeleton",
+    "zh": "内骨骼",
+    "domains": [
+      "visual-41"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "endoskeleton"
+  },
+  {
+    "en": "Carapace",
+    "zh": "背甲",
+    "domains": [
+      "visual-41"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "carapace"
+  },
+  {
+    "en": "Prehensile Tail",
+    "zh": "缠握尾",
+    "domains": [
+      "visual-41"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "prehensile-tail"
+  },
+  {
+    "en": "Vestigial Limb",
+    "zh": "退化肢",
+    "domains": [
+      "visual-41"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "vestigial-limb"
+  },
+  {
+    "en": "Bioluminescence",
+    "zh": "生物发光",
+    "domains": [
+      "visual-41",
+      "descriptors-14"
+    ],
+    "technologies": [],
+    "types": [
+      "concept",
+      "descriptor"
+    ],
+    "aliases": [
+      "Bioluminescent"
+    ],
+    "id": "bioluminescence"
+  },
+  {
+    "en": "Mimicry",
+    "zh": "拟态",
+    "domains": [
+      "visual-41"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "mimicry"
+  },
+  {
+    "en": "Sexual Dimorphism",
+    "zh": "两性异形",
+    "domains": [
+      "visual-41"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sexual-dimorphism"
+  },
+  {
+    "en": "Frill",
+    "zh": "颈褶",
+    "domains": [
+      "visual-41"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "frill"
+  },
+  {
+    "en": "Patagium",
+    "zh": "翼膜",
+    "domains": [
+      "visual-41"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "patagium"
+  },
+  {
+    "en": "Mandible (Arthropod)",
+    "zh": "节肢动物大颚",
+    "domains": [
+      "visual-41"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "mandible-arthropod"
+  },
+  {
+    "en": "Chimera",
+    "zh": "奇美拉",
+    "domains": [
+      "visual-42"
+    ],
+    "technologies": [],
+    "types": [
+      "archetype"
+    ],
+    "id": "chimera"
+  },
+  {
+    "en": "Mimic",
+    "zh": "拟态怪",
+    "domains": [
+      "visual-42"
+    ],
+    "technologies": [],
+    "types": [
+      "archetype"
+    ],
+    "id": "mimic"
+  },
+  {
+    "en": "Slime",
+    "zh": "史莱姆",
+    "domains": [
+      "visual-42",
+      "gamedesign-34"
+    ],
+    "technologies": [],
+    "types": [
+      "archetype",
+      "game-tag"
+    ],
+    "aliases": [
+      "Slimes"
+    ],
+    "id": "slime"
+  },
+  {
+    "en": "Golem",
+    "zh": "魔像",
+    "domains": [
+      "visual-42"
+    ],
+    "technologies": [],
+    "types": [
+      "archetype"
+    ],
+    "id": "golem"
+  },
+  {
+    "en": "Lich",
+    "zh": "巫妖",
+    "domains": [
+      "visual-42"
+    ],
+    "technologies": [],
+    "types": [
+      "archetype"
+    ],
+    "id": "lich"
+  },
+  {
+    "en": "Wyvern",
+    "zh": "双足飞龙",
+    "domains": [
+      "visual-42"
+    ],
+    "technologies": [],
+    "types": [
+      "archetype"
+    ],
+    "id": "wyvern"
+  },
+  {
+    "en": "Basilisk",
+    "zh": "蛇怪",
+    "domains": [
+      "visual-42"
+    ],
+    "technologies": [],
+    "types": [
+      "archetype"
+    ],
+    "id": "basilisk"
+  },
+  {
+    "en": "Manticore",
+    "zh": "蝎尾狮",
+    "domains": [
+      "visual-42"
+    ],
+    "technologies": [],
+    "types": [
+      "archetype"
+    ],
+    "id": "manticore"
+  },
+  {
+    "en": "Chthonic Deity",
+    "zh": "冥界神祇",
+    "domains": [
+      "visual-42"
+    ],
+    "technologies": [],
+    "types": [
+      "archetype"
+    ],
+    "id": "chthonic-deity"
+  },
+  {
+    "en": "Doppelganger",
+    "zh": "二重身",
+    "domains": [
+      "visual-42"
+    ],
+    "technologies": [],
+    "types": [
+      "archetype"
+    ],
+    "id": "doppelganger"
+  },
+  {
+    "en": "Shapeshifter",
+    "zh": "变形者",
+    "domains": [
+      "visual-42",
+      "humanities-24"
+    ],
+    "technologies": [],
+    "types": [
+      "archetype"
+    ],
+    "id": "shapeshifter"
+  },
+  {
+    "en": "Griffin",
+    "zh": "狮鹫",
+    "domains": [
+      "visual-42"
+    ],
+    "technologies": [],
+    "types": [
+      "archetype"
+    ],
+    "id": "griffin"
+  },
+  {
+    "en": "Hero Prop",
+    "zh": "主角道具",
+    "domains": [
+      "visual-43"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "hero-prop"
+  },
+  {
+    "en": "Set Dressing",
+    "zh": "场景陈设",
+    "domains": [
+      "visual-43"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "set-dressing"
+  },
+  {
+    "en": "Breakable Prop",
+    "zh": "可破坏道具",
+    "domains": [
+      "visual-43"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "breakable-prop"
+  },
+  {
+    "en": "Pickup",
+    "zh": "可拾取物",
+    "domains": [
+      "visual-43"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "pickup"
+  },
+  {
+    "en": "Quest Item",
+    "zh": "任务物品",
+    "domains": [
+      "visual-43",
+      "gamedesign-136"
+    ],
+    "technologies": [],
+    "types": [
+      "asset",
+      "mechanic"
+    ],
+    "id": "quest-item"
+  },
+  {
+    "en": "Collectible",
+    "zh": "收藏品",
+    "domains": [
+      "visual-43",
+      "gamedesign-135"
+    ],
+    "technologies": [],
+    "types": [
+      "asset",
+      "mechanic"
+    ],
+    "id": "collectible"
+  },
+  {
+    "en": "Interactive Prop",
+    "zh": "交互道具",
+    "domains": [
+      "visual-43"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "interactive-prop"
+  },
+  {
+    "en": "Treasure Chest",
+    "zh": "宝箱",
+    "domains": [
+      "visual-43"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "treasure-chest"
+  },
+  {
+    "en": "Relic",
+    "zh": "遗物",
+    "domains": [
+      "visual-43"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "relic"
+  },
+  {
+    "en": "Amulet",
+    "zh": "护身符",
+    "domains": [
+      "visual-43"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "amulet"
+  },
+  {
+    "en": "Ornamentation",
+    "zh": "装饰纹样",
+    "domains": [
+      "visual-44"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "ornamentation"
+  },
+  {
+    "en": "Filigree",
+    "zh": "金银丝工艺",
+    "domains": [
+      "visual-44"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "filigree"
+  },
+  {
+    "en": "Damascening",
+    "zh": "金属错嵌",
+    "domains": [
+      "visual-44"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "damascening"
+  },
+  {
+    "en": "Chasing",
+    "zh": "錾花",
+    "domains": [
+      "visual-44"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "chasing"
+  },
+  {
+    "en": "Inlay",
+    "zh": "镶嵌",
+    "domains": [
+      "visual-44"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "inlay"
+  },
+  {
+    "en": "Engraving",
+    "zh": "雕刻纹饰",
+    "domains": [
+      "visual-44"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "engraving"
+  },
+  {
+    "en": "Gilding",
+    "zh": "贴金装饰",
+    "domains": [
+      "visual-44"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "gilding"
+  },
+  {
+    "en": "Wheelbase",
+    "zh": "轴距",
+    "domains": [
+      "visual-45"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "wheelbase"
+  },
+  {
+    "en": "Ground Clearance",
+    "zh": "离地间隙",
+    "domains": [
+      "visual-45"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ground-clearance"
+  },
+  {
+    "en": "Track Width",
+    "zh": "轮距",
+    "domains": [
+      "visual-45"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "track-width"
+  },
+  {
+    "en": "Overhang",
+    "zh": "车身悬长",
+    "domains": [
+      "visual-45"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "overhang"
+  },
+  {
+    "en": "Fairing",
+    "zh": "整流罩",
+    "domains": [
+      "visual-45"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "fairing"
+  },
+  {
+    "en": "Cockpit",
+    "zh": "驾驶舱",
+    "domains": [
+      "visual-45"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cockpit"
+  },
+  {
+    "en": "Canopy",
+    "zh": "座舱盖",
+    "domains": [
+      "visual-45"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "canopy"
+  },
+  {
+    "en": "Fuselage",
+    "zh": "机身",
+    "domains": [
+      "visual-45"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "fuselage"
+  },
+  {
+    "en": "Nacelle",
+    "zh": "短舱",
+    "domains": [
+      "visual-45"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "nacelle"
+  },
+  {
+    "en": "Hull",
+    "zh": "船体",
+    "domains": [
+      "visual-45"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "hull"
+  },
+  {
+    "en": "Outrigger",
+    "zh": "舷外浮架",
+    "domains": [
+      "visual-45"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "outrigger"
+  },
+  {
+    "en": "Hovercraft",
+    "zh": "气垫船",
+    "domains": [
+      "visual-45"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "hovercraft"
+  },
+  {
+    "en": "Greeble",
+    "zh": "机械细节件",
+    "domains": [
+      "visual-46"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "greeble"
+  },
+  {
+    "en": "Panel Line",
+    "zh": "分件线",
+    "domains": [
+      "visual-46"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "panel-line"
+  },
+  {
+    "en": "Articulated Joint",
+    "zh": "活动关节",
+    "domains": [
+      "visual-46"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "articulated-joint"
+  },
+  {
+    "en": "Piston",
+    "zh": "活塞",
+    "domains": [
+      "visual-46"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "piston"
+  },
+  {
+    "en": "Actuator",
+    "zh": "执行器",
+    "domains": [
+      "visual-46"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "actuator"
+  },
+  {
+    "en": "Linkage",
+    "zh": "连杆机构",
+    "domains": [
+      "visual-46"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "linkage"
+  },
+  {
+    "en": "Gear Train",
+    "zh": "齿轮系",
+    "domains": [
+      "visual-46"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "gear-train"
+  }
+]

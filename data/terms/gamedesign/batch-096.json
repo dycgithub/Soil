@@ -1,0 +1,1134 @@
+[
+  {
+    "en": "Player Arrow",
+    "zh": "玩家箭头",
+    "domains": [
+      "gamedesign-11"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "player-arrow"
+  },
+  {
+    "en": "Off-screen Indicator",
+    "zh": "屏外指示器",
+    "domains": [
+      "gamedesign-11"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "off-screen-indicator"
+  },
+  {
+    "en": "Map Filter",
+    "zh": "地图筛选器",
+    "domains": [
+      "gamedesign-11"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "map-filter"
+  },
+  {
+    "en": "Iconography",
+    "zh": "图标表达",
+    "domains": [
+      "gamedesign-12"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "iconography-2"
+  },
+  {
+    "en": "Conditional Formatting",
+    "zh": "条件格式",
+    "domains": [
+      "gamedesign-12"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "conditional-formatting"
+  },
+  {
+    "en": "Text Truncation",
+    "zh": "文本截断",
+    "domains": [
+      "gamedesign-12"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "text-truncation"
+  },
+  {
+    "en": "Information Chunking",
+    "zh": "信息分块",
+    "domains": [
+      "gamedesign-12"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "information-chunking"
+  },
+  {
+    "en": "Inline Validation",
+    "zh": "行内校验",
+    "domains": [
+      "gamedesign-12"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "inline-validation"
+  },
+  {
+    "en": "Small Multiples",
+    "zh": "小多图",
+    "domains": [
+      "gamedesign-12"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "small-multiples"
+  },
+  {
+    "en": "Data Aggregation",
+    "zh": "数据聚合",
+    "domains": [
+      "gamedesign-12"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "data-aggregation"
+  },
+  {
+    "en": "Semantic Zoom",
+    "zh": "语义缩放",
+    "domains": [
+      "gamedesign-12"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "semantic-zoom"
+  },
+  {
+    "en": "Highlighting",
+    "zh": "高亮显示",
+    "domains": [
+      "gamedesign-12"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "highlighting"
+  },
+  {
+    "en": "Breadcrumb Navigation",
+    "zh": "面包屑导航",
+    "domains": [
+      "gamedesign-13"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "breadcrumb-navigation"
+  },
+  {
+    "en": "Tab Navigation",
+    "zh": "选项卡导航",
+    "domains": [
+      "gamedesign-13"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "tab-navigation"
+  },
+  {
+    "en": "Bottom Navigation",
+    "zh": "底部导航",
+    "domains": [
+      "gamedesign-13"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "bottom-navigation"
+  },
+  {
+    "en": "Hub and Spoke Navigation",
+    "zh": "中心辐射式导航",
+    "domains": [
+      "gamedesign-13"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "hub-and-spoke-navigation"
+  },
+  {
+    "en": "Hierarchical Navigation",
+    "zh": "层级导航",
+    "domains": [
+      "gamedesign-13"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "hierarchical-navigation"
+  },
+  {
+    "en": "Linear Navigation",
+    "zh": "线性导航",
+    "domains": [
+      "gamedesign-13"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "linear-navigation"
+  },
+  {
+    "en": "Faceted Navigation",
+    "zh": "分面导航",
+    "domains": [
+      "gamedesign-13"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "faceted-navigation"
+  },
+  {
+    "en": "Navigation Rail",
+    "zh": "侧边导航栏",
+    "domains": [
+      "gamedesign-13"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "navigation-rail"
+  },
+  {
+    "en": "Sticky Navigation",
+    "zh": "吸顶导航",
+    "domains": [
+      "gamedesign-13"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "sticky-navigation"
+  },
+  {
+    "en": "Drill-down Navigation",
+    "zh": "下钻导航",
+    "domains": [
+      "gamedesign-13"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "drill-down-navigation"
+  },
+  {
+    "en": "Master-detail",
+    "zh": "主从视图",
+    "domains": [
+      "gamedesign-13"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "master-detail"
+  },
+  {
+    "en": "User-centered Design",
+    "zh": "以用户为中心的设计",
+    "domains": [
+      "gamedesign-ux"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "user-centered-design"
+  },
+  {
+    "en": "Human-centered Design",
+    "zh": "以人为本的设计",
+    "domains": [
+      "gamedesign-ux"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "human-centered-design"
+  },
+  {
+    "en": "Service Design",
+    "zh": "服务设计",
+    "domains": [
+      "gamedesign-ux",
+      "visual-5"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "service-design"
+  },
+  {
+    "en": "Emotional Design",
+    "zh": "情感化设计",
+    "domains": [
+      "gamedesign-ux",
+      "visual-3"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "method",
+      "framework"
+    ],
+    "id": "emotional-design"
+  },
+  {
+    "en": "Goal-directed Design",
+    "zh": "目标导向设计",
+    "domains": [
+      "gamedesign-ux"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "goal-directed-design"
+  },
+  {
+    "en": "Scenario-based Design",
+    "zh": "情境化设计",
+    "domains": [
+      "gamedesign-ux",
+      "visual-5"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "scenario-based-design"
+  },
+  {
+    "en": "User Journey Mapping",
+    "zh": "用户旅程绘制",
+    "domains": [
+      "gamedesign-ux"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "user-journey-mapping"
+  },
+  {
+    "en": "Empathy Mapping",
+    "zh": "共情图绘制",
+    "domains": [
+      "gamedesign-ux"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "empathy-mapping"
+  },
+  {
+    "en": "Experience Mapping",
+    "zh": "体验地图绘制",
+    "domains": [
+      "gamedesign-ux"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "experience-mapping"
+  },
+  {
+    "en": "Wireframing",
+    "zh": "线框图设计",
+    "domains": [
+      "gamedesign-ux"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "wireframing"
+  },
+  {
+    "en": "Task Analysis",
+    "zh": "任务分析",
+    "domains": [
+      "gamedesign-ux"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "task-analysis"
+  },
+  {
+    "en": "Semi-structured Interview",
+    "zh": "半结构化访谈",
+    "domains": [
+      "gamedesign-ux-2"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "semi-structured-interview"
+  },
+  {
+    "en": "Focus Group",
+    "zh": "焦点小组",
+    "domains": [
+      "gamedesign-ux-2"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "focus-group"
+  },
+  {
+    "en": "Card Sorting",
+    "zh": "卡片分类法",
+    "domains": [
+      "gamedesign-ux-2"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "card-sorting"
+  },
+  {
+    "en": "Tree Testing",
+    "zh": "树测试",
+    "domains": [
+      "gamedesign-ux-2"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "tree-testing"
+  },
+  {
+    "en": "First-click Testing",
+    "zh": "首次点击测试",
+    "domains": [
+      "gamedesign-ux-2"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "first-click-testing"
+  },
+  {
+    "en": "Eye Tracking",
+    "zh": "眼动追踪",
+    "domains": [
+      "gamedesign-ux-2",
+      "gamedesign-37",
+      "engine-28"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "method",
+      "game-tag"
+    ],
+    "id": "eye-tracking"
+  },
+  {
+    "en": "Preference Testing",
+    "zh": "偏好测试",
+    "domains": [
+      "gamedesign-ux-2"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "preference-testing"
+  },
+  {
+    "en": "Five-second Test",
+    "zh": "五秒测试",
+    "domains": [
+      "gamedesign-ux-2"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "five-second-test"
+  },
+  {
+    "en": "Intercept Survey",
+    "zh": "拦截式问卷",
+    "domains": [
+      "gamedesign-ux-2"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "intercept-survey"
+  },
+  {
+    "en": "Remote User Research",
+    "zh": "远程用户研究",
+    "domains": [
+      "gamedesign-ux-2"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "remote-user-research"
+  },
+  {
+    "en": "Microcopy",
+    "zh": "微文案",
+    "domains": [
+      "gamedesign-ux-3"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "microcopy"
+  },
+  {
+    "en": "Button Label",
+    "zh": "按钮文案",
+    "domains": [
+      "gamedesign-ux-3"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "button-label"
+  },
+  {
+    "en": "Placeholder Text",
+    "zh": "占位文本",
+    "domains": [
+      "gamedesign-ux-3"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "placeholder-text"
+  },
+  {
+    "en": "Helper Text",
+    "zh": "辅助文本",
+    "domains": [
+      "gamedesign-ux-3"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "helper-text"
+  },
+  {
+    "en": "Error Message",
+    "zh": "错误消息",
+    "domains": [
+      "gamedesign-ux-3"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "error-message"
+  },
+  {
+    "en": "Confirmation Message",
+    "zh": "确认消息",
+    "domains": [
+      "gamedesign-ux-3"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "confirmation-message"
+  },
+  {
+    "en": "Empty State Copy",
+    "zh": "空状态文案",
+    "domains": [
+      "gamedesign-ux-3"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "empty-state-copy"
+  },
+  {
+    "en": "Voice and Tone",
+    "zh": "品牌语态与语气",
+    "domains": [
+      "gamedesign-ux-3"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "voice-and-tone"
+  },
+  {
+    "en": "Sentence Case",
+    "zh": "句首字母大写格式",
+    "domains": [
+      "gamedesign-ux-3"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "sentence-case"
+  },
+  {
+    "en": "Title Case",
+    "zh": "标题式大写格式",
+    "domains": [
+      "gamedesign-ux-3"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "title-case"
+  },
+  {
+    "en": "Plain Language",
+    "zh": "简明语言",
+    "domains": [
+      "gamedesign-ux-3"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "plain-language"
+  },
+  {
+    "en": "Banner Blindness",
+    "zh": "横幅盲视",
+    "domains": [
+      "gamedesign-14"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "banner-blindness"
+  },
+  {
+    "en": "Inattentional Blindness",
+    "zh": "非注意盲视",
+    "domains": [
+      "gamedesign-14",
+      "psych-4"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "inattentional-blindness"
+  },
+  {
+    "en": "Change Blindness",
+    "zh": "变化盲视",
+    "domains": [
+      "gamedesign-14",
+      "psych-4"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "change-blindness"
+  },
+  {
+    "en": "Scanning",
+    "zh": "扫读",
+    "domains": [
+      "gamedesign-14"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "scanning"
+  },
+  {
+    "en": "F-shaped Reading Pattern",
+    "zh": "F 型阅读模式",
+    "domains": [
+      "gamedesign-14"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "f-shaped-reading-pattern"
+  },
+  {
+    "en": "Misclick",
+    "zh": "误点击",
+    "domains": [
+      "gamedesign-14"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "misclick"
+  },
+  {
+    "en": "Rage Click",
+    "zh": "愤怒点击",
+    "domains": [
+      "gamedesign-14"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "rage-click"
+  },
+  {
+    "en": "Dead Click",
+    "zh": "无效点击",
+    "domains": [
+      "gamedesign-14"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "dead-click"
+  },
+  {
+    "en": "Abandonment",
+    "zh": "中途放弃",
+    "domains": [
+      "gamedesign-14"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "abandonment"
+  },
+  {
+    "en": "Habituation",
+    "zh": "习惯化",
+    "domains": [
+      "gamedesign-14",
+      "psych-2"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "habituation"
+  },
+  {
+    "en": "Satisficing",
+    "zh": "满意化决策",
+    "domains": [
+      "gamedesign-14"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "satisficing"
+  },
+  {
+    "en": "Learned Helplessness",
+    "zh": "习得性无助",
+    "domains": [
+      "gamedesign-14",
+      "psych-2"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "learned-helplessness"
+  },
+  {
+    "en": "Direct Manipulation",
+    "zh": "直接操作",
+    "domains": [
+      "gamedesign-15"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "principle"
+    ],
+    "id": "direct-manipulation"
+  },
+  {
+    "en": "Natural Mapping",
+    "zh": "自然映射",
+    "domains": [
+      "gamedesign-15"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "principle"
+    ],
+    "id": "natural-mapping"
+  },
+  {
+    "en": "Error Prevention",
+    "zh": "错误预防",
+    "domains": [
+      "gamedesign-15"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "principle"
+    ],
+    "id": "error-prevention"
+  },
+  {
+    "en": "User Control and Freedom",
+    "zh": "用户控制与自由",
+    "domains": [
+      "gamedesign-15"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "principle"
+    ],
+    "id": "user-control-and-freedom"
+  },
+  {
+    "en": "Recognition Rather Than Recall",
+    "zh": "识别优于回忆",
+    "domains": [
+      "gamedesign-15"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "principle"
+    ],
+    "id": "recognition-rather-than-recall"
+  },
+  {
+    "en": "Visibility of System Status",
+    "zh": "系统状态可见性",
+    "domains": [
+      "gamedesign-15"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "principle"
+    ],
+    "id": "visibility-of-system-status"
+  },
+  {
+    "en": "Consistency and Standards",
+    "zh": "一致性与标准",
+    "domains": [
+      "gamedesign-15"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "principle"
+    ],
+    "id": "consistency-and-standards"
+  },
+  {
+    "en": "Reversibility",
+    "zh": "可逆性",
+    "domains": [
+      "gamedesign-15",
+      "visual-4"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "principle"
+    ],
+    "id": "reversibility"
+  },
+  {
+    "en": "Immediate Feedback",
+    "zh": "即时反馈",
+    "domains": [
+      "gamedesign-15"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "principle"
+    ],
+    "id": "immediate-feedback"
+  },
+  {
+    "en": "Discoverability",
+    "zh": "可发现性",
+    "domains": [
+      "gamedesign-15"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "principle"
+    ],
+    "id": "discoverability"
+  },
+  {
+    "en": "Drag and Drop",
+    "zh": "拖放",
+    "domains": [
+      "gamedesign-16"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "drag-and-drop"
+  },
+  {
+    "en": "Pull to Refresh",
+    "zh": "下拉刷新",
+    "domains": [
+      "gamedesign-16"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "pull-to-refresh"
+  },
+  {
+    "en": "Swipe to Delete",
+    "zh": "滑动删除",
+    "domains": [
+      "gamedesign-16"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "swipe-to-delete"
+  }
+]

@@ -1,0 +1,1166 @@
+[
+  {
+    "en": "Microkernel",
+    "zh": "微内核",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "microkernel"
+  },
+  {
+    "en": "Hybrid Kernel",
+    "zh": "混合内核",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "hybrid-kernel"
+  },
+  {
+    "en": "Loadable Kernel Module",
+    "zh": "可加载内核模块",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "loadable-kernel-module"
+  },
+  {
+    "en": "Kernel Space",
+    "zh": "内核空间",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "kernel-space"
+  },
+  {
+    "en": "User Space",
+    "zh": "用户空间",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "user-space"
+  },
+  {
+    "en": "Privilege Level",
+    "zh": "特权级",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "privilege-level"
+  },
+  {
+    "en": "Protection Ring",
+    "zh": "保护环",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "protection-ring"
+  },
+  {
+    "en": "Kernel Preemption",
+    "zh": "内核抢占",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "kernel-preemption"
+  },
+  {
+    "en": "Bootloader",
+    "zh": "引导加载程序",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "bootloader"
+  },
+  {
+    "en": "Boot Process",
+    "zh": "启动过程",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "boot-process"
+  },
+  {
+    "en": "Init System",
+    "zh": "初始化系统",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "init-system"
+  },
+  {
+    "en": "Service Manager",
+    "zh": "服务管理器",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "service-manager"
+  },
+  {
+    "en": "Shell",
+    "zh": "命令解释器",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "shell"
+  },
+  {
+    "en": "Root User",
+    "zh": "超级用户",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "root-user"
+  },
+  {
+    "en": "Group Identifier",
+    "zh": "组标识符",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "group-identifier"
+  },
+  {
+    "en": "Access Control",
+    "zh": "访问控制",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "access-control"
+  },
+  {
+    "en": "Capability-Based Security",
+    "zh": "基于能力的安全",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "capability-based-security"
+  },
+  {
+    "en": "Mandatory Access Control",
+    "zh": "强制访问控制",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "mandatory-access-control"
+  },
+  {
+    "en": "Security-Enhanced Linux",
+    "zh": "安全增强型Linux",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "security-enhanced-linux"
+  },
+  {
+    "en": "Namespace Isolation",
+    "zh": "命名空间隔离",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "namespace-isolation"
+  },
+  {
+    "en": "Virtualization",
+    "zh": "虚拟化",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "virtualization"
+  },
+  {
+    "en": "Hypervisor",
+    "zh": "虚拟机监控器",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "hypervisor"
+  },
+  {
+    "en": "Bare-Metal Hypervisor",
+    "zh": "裸机型虚拟机监控器",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "bare-metal-hypervisor"
+  },
+  {
+    "en": "Hosted Hypervisor",
+    "zh": "托管型虚拟机监控器",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "hosted-hypervisor"
+  },
+  {
+    "en": "Firmware",
+    "zh": "固件",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "firmware"
+  },
+  {
+    "en": "BIOS",
+    "zh": "基本输入输出系统",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "bios"
+  },
+  {
+    "en": "UEFI",
+    "zh": "统一可扩展固件接口",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "uefi"
+  },
+  {
+    "en": "Device Tree",
+    "zh": "设备树",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "device-tree"
+  },
+  {
+    "en": "Power Management",
+    "zh": "电源管理",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "power-management"
+  },
+  {
+    "en": "Idle State",
+    "zh": "空闲状态",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "idle-state"
+  },
+  {
+    "en": "Clock Tick",
+    "zh": "时钟节拍",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "clock-tick"
+  },
+  {
+    "en": "Monotonic Clock",
+    "zh": "单调时钟",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "monotonic-clock"
+  },
+  {
+    "en": "Real-Time Clock",
+    "zh": "实时时钟",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "real-time-clock"
+  },
+  {
+    "en": "Watchdog Timer",
+    "zh": "看门狗定时器",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "watchdog-timer"
+  },
+  {
+    "en": "Kernel Panic",
+    "zh": "内核崩溃",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "kernel-panic"
+  },
+  {
+    "en": "Kernel Oops",
+    "zh": "内核异常",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "kernel-oops"
+  },
+  {
+    "en": "Core Dump",
+    "zh": "核心转储",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "core-dump"
+  },
+  {
+    "en": "System Boot",
+    "zh": "系统引导",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "system-boot"
+  },
+  {
+    "en": "Shutdown",
+    "zh": "关机",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "action"
+    ],
+    "id": "shutdown"
+  },
+  {
+    "en": "Operating System",
+    "zh": "操作系统",
+    "domains": [
+      "cs-9",
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "OS"
+    ],
+    "id": "operating-system"
+  },
+  {
+    "en": "Static Array",
+    "zh": "静态数组",
+    "domains": [
+      "cs-17"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "static-array"
+  },
+  {
+    "en": "Jagged Array",
+    "zh": "交错数组",
+    "domains": [
+      "cs-17"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "jagged-array"
+  },
+  {
+    "en": "Circular Array",
+    "zh": "循环数组",
+    "domains": [
+      "cs-17"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "circular-array"
+  },
+  {
+    "en": "Sparse Array",
+    "zh": "稀疏数组",
+    "domains": [
+      "cs-17"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "sparse-array"
+  },
+  {
+    "en": "Bit Array",
+    "zh": "位数组",
+    "domains": [
+      "cs-17"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "bit-array"
+  },
+  {
+    "en": "Bitset",
+    "zh": "位集合",
+    "domains": [
+      "cs-17"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "bitset"
+  },
+  {
+    "en": "Bit Vector",
+    "zh": "位向量",
+    "domains": [
+      "cs-17"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "bit-vector"
+  },
+  {
+    "en": "Boolean Array",
+    "zh": "布尔数组",
+    "domains": [
+      "cs-17"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "boolean-array"
+  },
+  {
+    "en": "Matrix",
+    "zh": "矩阵",
+    "domains": [
+      "cs-17",
+      "graphics-29"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "matrix"
+  },
+  {
+    "en": "Call Stack",
+    "zh": "调用栈",
+    "domains": [
+      "cs-17"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "call-stack"
+  },
+  {
+    "en": "Monotonic Stack",
+    "zh": "单调栈",
+    "domains": [
+      "cs-17"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "monotonic-stack"
+  },
+  {
+    "en": "Min Stack",
+    "zh": "最小栈",
+    "domains": [
+      "cs-17"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "min-stack"
+  },
+  {
+    "en": "Max Stack",
+    "zh": "最大栈",
+    "domains": [
+      "cs-17"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "max-stack"
+  },
+  {
+    "en": "Circular Queue",
+    "zh": "循环队列",
+    "domains": [
+      "cs-17"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "circular-queue"
+  },
+  {
+    "en": "Monotonic Queue",
+    "zh": "单调队列",
+    "domains": [
+      "cs-17"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "monotonic-queue"
+  },
+  {
+    "en": "Blocking Queue",
+    "zh": "阻塞队列",
+    "domains": [
+      "cs-17"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "blocking-queue"
+  },
+  {
+    "en": "Work Queue",
+    "zh": "工作队列",
+    "domains": [
+      "cs-17"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "work-queue"
+  },
+  {
+    "en": "Bounded Buffer",
+    "zh": "有界缓冲区",
+    "domains": [
+      "cs-17"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "bounded-buffer"
+  },
+  {
+    "en": "Unbounded Buffer",
+    "zh": "无界缓冲区",
+    "domains": [
+      "cs-17"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "unbounded-buffer"
+  },
+  {
+    "en": "Unrolled Linked List",
+    "zh": "展开链表",
+    "domains": [
+      "cs-17"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "unrolled-linked-list"
+  },
+  {
+    "en": "Sentinel Node",
+    "zh": "哨兵节点",
+    "domains": [
+      "cs-17"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "sentinel-node"
+  },
+  {
+    "en": "Dummy Head Node",
+    "zh": "虚拟头节点",
+    "domains": [
+      "cs-17"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "dummy-head-node"
+  },
+  {
+    "en": "Tail Pointer",
+    "zh": "尾指针",
+    "domains": [
+      "cs-17"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "tail-pointer"
+  },
+  {
+    "en": "Pointer Reversal",
+    "zh": "指针反转",
+    "domains": [
+      "cs-17"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pointer-reversal"
+  },
+  {
+    "en": "List Splicing",
+    "zh": "链表拼接",
+    "domains": [
+      "cs-17"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "list-splicing"
+  },
+  {
+    "en": "List Partition",
+    "zh": "链表分区",
+    "domains": [
+      "cs-17"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "list-partition"
+  },
+  {
+    "en": "List Rotation",
+    "zh": "链表旋转",
+    "domains": [
+      "cs-17"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "list-rotation"
+  },
+  {
+    "en": "Out Of Place Algorithm",
+    "zh": "非原地算法",
+    "domains": [
+      "cs-17"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "out-of-place-algorithm"
+  },
+  {
+    "en": "Array Traversal",
+    "zh": "数组遍历",
+    "domains": [
+      "cs-17"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "array-traversal"
+  },
+  {
+    "en": "Linear Scan",
+    "zh": "线性扫描",
+    "domains": [
+      "cs-17"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "linear-scan"
+  },
+  {
+    "en": "Two Pointer Technique",
+    "zh": "双指针技巧",
+    "domains": [
+      "cs-17"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "two-pointer-technique"
+  },
+  {
+    "en": "Fast Slow Pointer",
+    "zh": "快慢指针",
+    "domains": [
+      "cs-17"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "fast-slow-pointer"
+  },
+  {
+    "en": "Fixed Window",
+    "zh": "固定窗口",
+    "domains": [
+      "cs-17"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "fixed-window"
+  },
+  {
+    "en": "Variable Window",
+    "zh": "可变窗口",
+    "domains": [
+      "cs-17"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "variable-window"
+  },
+  {
+    "en": "Difference Array",
+    "zh": "差分数组",
+    "domains": [
+      "cs-17"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "difference-array"
+  },
+  {
+    "en": "Prefix Sum",
+    "zh": "前缀和",
+    "domains": [
+      "cs-17"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "prefix-sum"
+  },
+  {
+    "en": "Two Dimensional Prefix Sum",
+    "zh": "二维前缀和",
+    "domains": [
+      "cs-17"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "two-dimensional-prefix-sum"
+  },
+  {
+    "en": "Range Sum",
+    "zh": "区间和",
+    "domains": [
+      "cs-17"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "range-sum"
+  },
+  {
+    "en": "Lazy Propagation",
+    "zh": "延迟传播",
+    "domains": [
+      "cs-17"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "lazy-propagation"
+  },
+  {
+    "en": "Range Update",
+    "zh": "区间更新",
+    "domains": [
+      "cs-17"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "range-update"
+  }
+]

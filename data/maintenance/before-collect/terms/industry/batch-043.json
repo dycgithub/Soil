@@ -1,0 +1,818 @@
+[
+  {
+    "en": "Critical Issue",
+    "zh": "关键问题",
+    "domains": [
+      "industry-46"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "critical-issue"
+  },
+  {
+    "en": "Major Issue",
+    "zh": "重大问题",
+    "domains": [
+      "industry-46"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "major-issue"
+  },
+  {
+    "en": "Minor Issue",
+    "zh": "次要问题",
+    "domains": [
+      "industry-46"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "minor-issue"
+  },
+  {
+    "en": "Issue Priority",
+    "zh": "问题优先级",
+    "domains": [
+      "industry-46"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "issue-priority"
+  },
+  {
+    "en": "Finding",
+    "zh": "评估发现",
+    "domains": [
+      "industry-46"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "finding"
+  },
+  {
+    "en": "Evidence",
+    "zh": "证据",
+    "domains": [
+      "industry-46"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "evidence"
+  },
+  {
+    "en": "Observation",
+    "zh": "观察",
+    "domains": [
+      "industry-46"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "observation"
+  },
+  {
+    "en": "Actionable Insight",
+    "zh": "可行动洞察",
+    "domains": [
+      "industry-46"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "actionable-insight"
+  },
+  {
+    "en": "Usability Debt",
+    "zh": "可用性债务",
+    "domains": [
+      "industry-46"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "usability-debt"
+  },
+  {
+    "en": "Accessibility Debt",
+    "zh": "无障碍债务",
+    "domains": [
+      "industry-46"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "accessibility-debt"
+  },
+  {
+    "en": "Evaluation Report",
+    "zh": "评估报告",
+    "domains": [
+      "industry-46"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "evaluation-report"
+  },
+  {
+    "en": "Review Session",
+    "zh": "评审会议",
+    "domains": [
+      "industry-46"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "review-session"
+  },
+  {
+    "en": "Critique Session",
+    "zh": "批评会议",
+    "domains": [
+      "industry-46"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "critique-session"
+  },
+  {
+    "en": "Design Signoff",
+    "zh": "设计签核",
+    "domains": [
+      "industry-46"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "design-signoff"
+  },
+  {
+    "en": "Approval Gate",
+    "zh": "审批门",
+    "domains": [
+      "industry-46"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "approval-gate"
+  },
+  {
+    "en": "Revision Request",
+    "zh": "修改请求",
+    "domains": [
+      "industry-46"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "revision-request"
+  },
+  {
+    "en": "Iteration Recommendation",
+    "zh": "迭代建议",
+    "domains": [
+      "industry-46"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "iteration-recommendation"
+  },
+  {
+    "en": "Follow Up Review",
+    "zh": "后续评审",
+    "domains": [
+      "industry-46"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "follow-up-review"
+  },
+  {
+    "en": "Vendor Due Diligence",
+    "zh": "供应商尽职调查",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "vendor-due-diligence"
+  },
+  {
+    "en": "Vendor Contract",
+    "zh": "供应商合同",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "vendor-contract"
+  },
+  {
+    "en": "Vendor Review",
+    "zh": "供应商审查",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "vendor-review"
+  },
+  {
+    "en": "Vendor Compliance",
+    "zh": "供应商合规",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "vendor-compliance"
+  },
+  {
+    "en": "Vendor Capacity",
+    "zh": "供应商产能",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "vendor-capacity"
+  },
+  {
+    "en": "Vendor Dependency",
+    "zh": "供应商依赖",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "vendor-dependency"
+  },
+  {
+    "en": "Master Service Agreement",
+    "zh": "主服务协议",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "master-service-agreement"
+  },
+  {
+    "en": "Change Order",
+    "zh": "变更单",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "change-order"
+  },
+  {
+    "en": "Milestone Acceptance",
+    "zh": "里程碑验收",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "milestone-acceptance"
+  },
+  {
+    "en": "Deliverable Acceptance",
+    "zh": "交付物验收",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "deliverable-acceptance"
+  },
+  {
+    "en": "Quality Agreement",
+    "zh": "质量协议",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "quality-agreement"
+  },
+  {
+    "en": "Defect Liability",
+    "zh": "缺陷责任",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "defect-liability"
+  },
+  {
+    "en": "Service Credit",
+    "zh": "服务抵扣",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "service-credit"
+  },
+  {
+    "en": "Performance Bond",
+    "zh": "履约保证金",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "performance-bond"
+  },
+  {
+    "en": "Payment Milestone",
+    "zh": "付款里程碑",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "payment-milestone"
+  },
+  {
+    "en": "Invoice Approval",
+    "zh": "发票审批",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "invoice-approval"
+  },
+  {
+    "en": "Procurement Process",
+    "zh": "采购流程",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "procurement-process"
+  },
+  {
+    "en": "Tender Evaluation",
+    "zh": "招标评估",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tender-evaluation"
+  },
+  {
+    "en": "Bid Evaluation",
+    "zh": "投标评估",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bid-evaluation"
+  },
+  {
+    "en": "Supplier Shortlist",
+    "zh": "供应商候选名单",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "supplier-shortlist"
+  },
+  {
+    "en": "Negotiation Strategy",
+    "zh": "谈判策略",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "negotiation-strategy"
+  },
+  {
+    "en": "Contract Termination",
+    "zh": "合同终止",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "contract-termination"
+  },
+  {
+    "en": "Offboarding",
+    "zh": "供应商退出",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "offboarding"
+  },
+  {
+    "en": "Handoff Plan",
+    "zh": "交接计划",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "handoff-plan"
+  },
+  {
+    "en": "Capacity Plan",
+    "zh": "产能计划",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "capacity-plan"
+  },
+  {
+    "en": "Headcount Plan",
+    "zh": "编制计划",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "headcount-plan"
+  },
+  {
+    "en": "Hiring Plan",
+    "zh": "招聘计划",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "hiring-plan"
+  },
+  {
+    "en": "Onboarding Plan",
+    "zh": "入职计划",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "onboarding-plan"
+  },
+  {
+    "en": "Succession Plan",
+    "zh": "继任计划",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "succession-plan"
+  },
+  {
+    "en": "Responsibility Assignment",
+    "zh": "职责分配",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "responsibility-assignment"
+  },
+  {
+    "en": "Decision Rights",
+    "zh": "决策权",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "decision-rights"
+  },
+  {
+    "en": "Approval Authority",
+    "zh": "审批权限",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "approval-authority"
+  },
+  {
+    "en": "Escalation Matrix",
+    "zh": "升级矩阵",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "escalation-matrix"
+  },
+  {
+    "en": "Communication Plan",
+    "zh": "沟通计划",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "communication-plan"
+  },
+  {
+    "en": "Meeting Cadence",
+    "zh": "会议节奏",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "meeting-cadence"
+  },
+  {
+    "en": "Status Cadence",
+    "zh": "状态节奏",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "status-cadence"
+  },
+  {
+    "en": "Cross Studio Collaboration",
+    "zh": "跨工作室协作",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cross-studio-collaboration"
+  },
+  {
+    "en": "Co Development Governance",
+    "zh": "联合开发治理",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "co-development-governance"
+  },
+  {
+    "en": "Partner Governance",
+    "zh": "合作伙伴治理",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "partner-governance"
+  },
+  {
+    "en": "Portfolio Governance",
+    "zh": "项目组合治理",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "portfolio-governance"
+  },
+  {
+    "en": "Portfolio Review",
+    "zh": "项目组合评审",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "portfolio-review"
+  },
+  {
+    "en": "Portfolio Prioritization",
+    "zh": "项目组合优先级",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "portfolio-prioritization"
+  },
+  {
+    "en": "Investment Allocation",
+    "zh": "投资分配",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "investment-allocation"
+  },
+  {
+    "en": "Project Selection",
+    "zh": "项目选择",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "project-selection"
+  },
+  {
+    "en": "Project Ranking",
+    "zh": "项目排序",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "project-ranking"
+  },
+  {
+    "en": "Project Scoring",
+    "zh": "项目评分",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "project-scoring"
+  },
+  {
+    "en": "Go No Go Gate",
+    "zh": "是否继续门",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "go-no-go-gate"
+  },
+  {
+    "en": "Kill Decision",
+    "zh": "终止决策",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "kill-decision"
+  },
+  {
+    "en": "Pivot Decision",
+    "zh": "转向决策",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "pivot-decision"
+  },
+  {
+    "en": "Portfolio Balance",
+    "zh": "项目组合平衡",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "portfolio-balance"
+  }
+]

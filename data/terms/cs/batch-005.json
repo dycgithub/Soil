@@ -1,0 +1,1223 @@
+[
+  {
+    "en": "Right Outer Join",
+    "zh": "右外连接",
+    "domains": [
+      "cs-sql",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "right-outer-join"
+  },
+  {
+    "en": "Full Outer Join",
+    "zh": "全外连接",
+    "domains": [
+      "cs-sql",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "full-outer-join"
+  },
+  {
+    "en": "Cross Join",
+    "zh": "交叉连接",
+    "domains": [
+      "cs-sql",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cross-join"
+  },
+  {
+    "en": "Self Join",
+    "zh": "自连接",
+    "domains": [
+      "cs-sql",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "self-join"
+  },
+  {
+    "en": "Natural Join",
+    "zh": "自然连接",
+    "domains": [
+      "cs-sql",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "natural-join"
+  },
+  {
+    "en": "Semi Join",
+    "zh": "半连接",
+    "domains": [
+      "cs-sql",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "semi-join"
+  },
+  {
+    "en": "Anti Join",
+    "zh": "反连接",
+    "domains": [
+      "cs-sql",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "anti-join"
+  },
+  {
+    "en": "Subquery",
+    "zh": "子查询",
+    "domains": [
+      "cs-sql",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "subquery"
+  },
+  {
+    "en": "Correlated Subquery",
+    "zh": "相关子查询",
+    "domains": [
+      "cs-sql",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "correlated-subquery"
+  },
+  {
+    "en": "Common Table Expression",
+    "zh": "公用表表达式",
+    "domains": [
+      "cs-sql",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "CTE"
+    ],
+    "id": "common-table-expression"
+  },
+  {
+    "en": "Recursive CTE",
+    "zh": "递归公用表表达式",
+    "domains": [
+      "cs-sql",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "recursive-cte"
+  },
+  {
+    "en": "Aggregate Function",
+    "zh": "聚合函数",
+    "domains": [
+      "cs-sql",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "aggregate-function"
+  },
+  {
+    "en": "Window Function",
+    "zh": "窗口函数",
+    "domains": [
+      "cs-sql",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "window-function"
+  },
+  {
+    "en": "Window Frame",
+    "zh": "窗口帧",
+    "domains": [
+      "cs-sql",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "window-frame"
+  },
+  {
+    "en": "Ranking Function",
+    "zh": "排名函数",
+    "domains": [
+      "cs-sql",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "ranking-function"
+  },
+  {
+    "en": "Set Intersection",
+    "zh": "集合交运算",
+    "domains": [
+      "cs-sql",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "set-intersection"
+  },
+  {
+    "en": "Stored Procedure",
+    "zh": "存储过程",
+    "domains": [
+      "cs-sql",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "stored-procedure"
+  },
+  {
+    "en": "Database Trigger",
+    "zh": "数据库触发器",
+    "domains": [
+      "cs-sql",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "database-trigger"
+  },
+  {
+    "en": "Prepared Statement",
+    "zh": "预处理语句",
+    "domains": [
+      "cs-sql",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "prepared-statement"
+  },
+  {
+    "en": "Query Parameter",
+    "zh": "查询参数",
+    "domains": [
+      "cs-sql",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "query-parameter"
+  },
+  {
+    "en": "Result Set",
+    "zh": "结果集",
+    "domains": [
+      "cs-sql",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "result-set"
+  },
+  {
+    "en": "Database Cursor",
+    "zh": "数据库游标",
+    "domains": [
+      "cs-sql",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "database-cursor"
+  },
+  {
+    "en": "Query Plan",
+    "zh": "查询执行计划",
+    "domains": [
+      "cs-sql",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "query-plan"
+  },
+  {
+    "en": "Query Optimizer",
+    "zh": "查询优化器",
+    "domains": [
+      "cs-sql",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "query-optimizer"
+  },
+  {
+    "en": "Cardinality Estimation",
+    "zh": "基数估计",
+    "domains": [
+      "cs-sql",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cardinality-estimation"
+  },
+  {
+    "en": "Full Table Scan",
+    "zh": "全表扫描",
+    "domains": [
+      "cs-sql",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "full-table-scan"
+  },
+  {
+    "en": "Index Scan",
+    "zh": "索引扫描",
+    "domains": [
+      "cs-sql",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "index-scan"
+  },
+  {
+    "en": "Index Seek",
+    "zh": "索引查找",
+    "domains": [
+      "cs-sql",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "index-seek"
+  },
+  {
+    "en": "Predicate Pushdown",
+    "zh": "谓词下推",
+    "domains": [
+      "cs-sql",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "predicate-pushdown"
+  },
+  {
+    "en": "Join Order",
+    "zh": "连接顺序",
+    "domains": [
+      "cs-sql",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "join-order"
+  },
+  {
+    "en": "Query Cache",
+    "zh": "查询缓存",
+    "domains": [
+      "cs-sql",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "query-cache"
+  },
+  {
+    "en": "N+1 Query Problem",
+    "zh": "N+1 查询问题",
+    "domains": [
+      "cs-sql",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "n-1-query-problem"
+  },
+  {
+    "en": "Hash Join",
+    "zh": "哈希连接",
+    "domains": [
+      "cs-sql",
+      "cs-2",
+      "cs-16",
+      "cs-34"
+    ],
+    "technologies": [
+      "database",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "hash-join"
+  },
+  {
+    "en": "Sort-Merge Join",
+    "zh": "排序合并连接",
+    "domains": [
+      "cs-sql",
+      "cs-2",
+      "cs-16",
+      "cs-34"
+    ],
+    "technologies": [
+      "database",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "sort-merge-join"
+  },
+  {
+    "en": "Nested Loop Join",
+    "zh": "嵌套循环连接",
+    "domains": [
+      "cs-sql",
+      "cs-2",
+      "cs-16",
+      "cs-34"
+    ],
+    "technologies": [
+      "database",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "nested-loop-join"
+  },
+  {
+    "en": "Keyset Pagination",
+    "zh": "键集分页",
+    "domains": [
+      "cs-sql",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "keyset-pagination"
+  },
+  {
+    "en": "Offset Pagination",
+    "zh": "偏移量分页",
+    "domains": [
+      "cs-sql",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "offset-pagination"
+  },
+  {
+    "en": "Batch Insert",
+    "zh": "批量插入",
+    "domains": [
+      "cs-sql",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "batch-insert"
+  },
+  {
+    "en": "Bulk Loading",
+    "zh": "批量装载",
+    "domains": [
+      "cs-sql",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "bulk-loading"
+  },
+  {
+    "en": "Parameterized Query",
+    "zh": "参数化查询",
+    "domains": [
+      "cs-sql",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "parameterized-query"
+  },
+  {
+    "en": "Query Rewriting",
+    "zh": "查询重写",
+    "domains": [
+      "cs-sql",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "query-rewriting"
+  },
+  {
+    "en": "Database Index",
+    "zh": "数据库索引",
+    "domains": [
+      "cs-12",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "database-index"
+  },
+  {
+    "en": "Clustered Index",
+    "zh": "聚簇索引",
+    "domains": [
+      "cs-12",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "clustered-index"
+  },
+  {
+    "en": "Nonclustered Index",
+    "zh": "非聚簇索引",
+    "domains": [
+      "cs-12",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "nonclustered-index"
+  },
+  {
+    "en": "Secondary Index",
+    "zh": "二级索引",
+    "domains": [
+      "cs-12",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "secondary-index"
+  },
+  {
+    "en": "Covering Index",
+    "zh": "覆盖索引",
+    "domains": [
+      "cs-12",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "covering-index"
+  },
+  {
+    "en": "Composite Index",
+    "zh": "复合索引",
+    "domains": [
+      "cs-12",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "composite-index"
+  },
+  {
+    "en": "Unique Index",
+    "zh": "唯一索引",
+    "domains": [
+      "cs-12",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "unique-index"
+  },
+  {
+    "en": "Partial Index",
+    "zh": "部分索引",
+    "domains": [
+      "cs-12",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "partial-index"
+  },
+  {
+    "en": "Bitmap Index",
+    "zh": "位图索引",
+    "domains": [
+      "cs-12",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "bitmap-index"
+  },
+  {
+    "en": "Inverted Index",
+    "zh": "倒排索引",
+    "domains": [
+      "cs-12",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "inverted-index"
+  },
+  {
+    "en": "Hash Index",
+    "zh": "哈希索引",
+    "domains": [
+      "cs-12",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "hash-index"
+  },
+  {
+    "en": "Spatial Index",
+    "zh": "空间索引",
+    "domains": [
+      "cs-12",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "spatial-index"
+  },
+  {
+    "en": "Expression Index",
+    "zh": "表达式索引",
+    "domains": [
+      "cs-12",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "expression-index"
+  },
+  {
+    "en": "Index Selectivity",
+    "zh": "索引选择性",
+    "domains": [
+      "cs-12",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "index-selectivity"
+  },
+  {
+    "en": "Leftmost Prefix Rule",
+    "zh": "最左前缀原则",
+    "domains": [
+      "cs-12",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "leftmost-prefix-rule"
+  },
+  {
+    "en": "Index Fragmentation",
+    "zh": "索引碎片",
+    "domains": [
+      "cs-12",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "index-fragmentation"
+  },
+  {
+    "en": "Table Partitioning",
+    "zh": "表分区",
+    "domains": [
+      "cs-12",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "table-partitioning"
+  },
+  {
+    "en": "Range Partitioning",
+    "zh": "范围分区",
+    "domains": [
+      "cs-12",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "range-partitioning"
+  },
+  {
+    "en": "List Partitioning",
+    "zh": "列表分区",
+    "domains": [
+      "cs-12",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "list-partitioning"
+  },
+  {
+    "en": "Hash Partitioning",
+    "zh": "哈希分区",
+    "domains": [
+      "cs-12",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "hash-partitioning"
+  },
+  {
+    "en": "Partition Pruning",
+    "zh": "分区裁剪",
+    "domains": [
+      "cs-12",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "partition-pruning"
+  },
+  {
+    "en": "Columnar Storage",
+    "zh": "列式存储",
+    "domains": [
+      "cs-12",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "columnar-storage"
+  },
+  {
+    "en": "Row-Oriented Storage",
+    "zh": "行式存储",
+    "domains": [
+      "cs-12",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "row-oriented-storage"
+  },
+  {
+    "en": "Storage Engine",
+    "zh": "存储引擎",
+    "domains": [
+      "cs-12",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "storage-engine"
+  },
+  {
+    "en": "Database Page",
+    "zh": "数据库页",
+    "domains": [
+      "cs-12",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "database-page"
+  },
+  {
+    "en": "Buffer Pool",
+    "zh": "缓冲池",
+    "domains": [
+      "cs-12",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "buffer-pool"
+  },
+  {
+    "en": "Dirty Page",
+    "zh": "脏页",
+    "domains": [
+      "cs-12",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "dirty-page"
+  },
+  {
+    "en": "Page Split",
+    "zh": "页分裂",
+    "domains": [
+      "cs-12",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "page-split"
+  },
+  {
+    "en": "Log-Structured Merge Tree",
+    "zh": "日志结构合并树",
+    "domains": [
+      "cs-12",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "LSM Tree"
+    ],
+    "id": "log-structured-merge-tree"
+  },
+  {
+    "en": "Sorted String Table",
+    "zh": "有序字符串表",
+    "domains": [
+      "cs-12",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "SSTable"
+    ],
+    "id": "sorted-string-table"
+  },
+  {
+    "en": "Memtable",
+    "zh": "内存表",
+    "domains": [
+      "cs-12",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "memtable"
+  },
+  {
+    "en": "Tombstone",
+    "zh": "删除标记",
+    "domains": [
+      "cs-12",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "tombstone"
+  },
+  {
+    "en": "Write Amplification",
+    "zh": "写放大",
+    "domains": [
+      "cs-12",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "write-amplification"
+  },
+  {
+    "en": "Read Amplification",
+    "zh": "读放大",
+    "domains": [
+      "cs-12",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "read-amplification"
+  },
+  {
+    "en": "Space Amplification",
+    "zh": "存储空间放大",
+    "domains": [
+      "cs-12",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "space-amplification"
+  },
+  {
+    "en": "Compaction",
+    "zh": "数据压实",
+    "domains": [
+      "cs-12",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "compaction"
+  },
+  {
+    "en": "Write-Ahead Logging",
+    "zh": "预写日志",
+    "domains": [
+      "cs-12",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "WAL"
+    ],
+    "id": "write-ahead-logging"
+  },
+  {
+    "en": "Redo Log",
+    "zh": "重做日志",
+    "domains": [
+      "cs-12",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "redo-log"
+  },
+  {
+    "en": "Undo Log",
+    "zh": "回滚日志",
+    "domains": [
+      "cs-12",
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "undo-log"
+  }
+]

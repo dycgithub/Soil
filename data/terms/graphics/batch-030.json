@@ -1,0 +1,1126 @@
+[
+  {
+    "en": "D3D12 sampler descriptor",
+    "zh": "D3D12采样器描述符",
+    "domains": [
+      "graphics-directx"
+    ],
+    "technologies": [
+      "directx"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "d3d12-sampler-descriptor"
+  },
+  {
+    "en": "D3D12 indirect command signature",
+    "zh": "D3D12间接命令签名",
+    "domains": [
+      "graphics-directx"
+    ],
+    "technologies": [
+      "directx"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "d3d12-indirect-command-signature"
+  },
+  {
+    "en": "D3D12 mesh shader",
+    "zh": "D3D12网格着色器",
+    "domains": [
+      "graphics-directx"
+    ],
+    "technologies": [
+      "directx"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "d3d12-mesh-shader"
+  },
+  {
+    "en": "D3D12 amplification shader",
+    "zh": "D3D12放大着色器",
+    "domains": [
+      "graphics-directx"
+    ],
+    "technologies": [
+      "directx"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "d3d12-amplification-shader"
+  },
+  {
+    "en": "D3D12 raytracing pipeline",
+    "zh": "D3D12光线追踪管线",
+    "domains": [
+      "graphics-directx"
+    ],
+    "technologies": [
+      "directx"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "d3d12-raytracing-pipeline"
+  },
+  {
+    "en": "D3D12 acceleration structure",
+    "zh": "D3D12加速结构",
+    "domains": [
+      "graphics-directx"
+    ],
+    "technologies": [
+      "directx"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "d3d12-acceleration-structure"
+  },
+  {
+    "en": "D3D12 shader table",
+    "zh": "D3D12着色器表",
+    "domains": [
+      "graphics-directx"
+    ],
+    "technologies": [
+      "directx"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "d3d12-shader-table"
+  },
+  {
+    "en": "D3D12 bottom-level AS",
+    "zh": "D3D12底层加速结构",
+    "domains": [
+      "graphics-directx"
+    ],
+    "technologies": [
+      "directx"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "d3d12-bottom-level-as"
+  },
+  {
+    "en": "D3D12 top-level AS",
+    "zh": "D3D12顶层加速结构",
+    "domains": [
+      "graphics-directx"
+    ],
+    "technologies": [
+      "directx"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "d3d12-top-level-as"
+  },
+  {
+    "en": "DXGI swap chain",
+    "zh": "DXGI交换链",
+    "domains": [
+      "graphics-directx"
+    ],
+    "technologies": [
+      "directx"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "dxgi-swap-chain"
+  },
+  {
+    "en": "DXGI adapter",
+    "zh": "DXGI适配器",
+    "domains": [
+      "graphics-directx"
+    ],
+    "technologies": [
+      "directx"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "dxgi-adapter"
+  },
+  {
+    "en": "DXGI factory",
+    "zh": "DXGI工厂",
+    "domains": [
+      "graphics-directx"
+    ],
+    "technologies": [
+      "directx"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "dxgi-factory"
+  },
+  {
+    "en": "DXGI format",
+    "zh": "DXGI格式",
+    "domains": [
+      "graphics-directx"
+    ],
+    "technologies": [
+      "directx"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "dxgi-format"
+  },
+  {
+    "en": "DXGI present",
+    "zh": "DXGI呈现",
+    "domains": [
+      "graphics-directx"
+    ],
+    "technologies": [
+      "directx"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "dxgi-present"
+  },
+  {
+    "en": "HLSL root constant",
+    "zh": "HLSL根常量",
+    "domains": [
+      "graphics-directx"
+    ],
+    "technologies": [
+      "directx"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "hlsl-root-constant"
+  },
+  {
+    "en": "HLSL register space",
+    "zh": "HLSL寄存器空间",
+    "domains": [
+      "graphics-directx"
+    ],
+    "technologies": [
+      "directx"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "hlsl-register-space"
+  },
+  {
+    "en": "HLSL semantics",
+    "zh": "HLSL语义",
+    "domains": [
+      "graphics-directx"
+    ],
+    "technologies": [
+      "directx"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "hlsl-semantics"
+  },
+  {
+    "en": "HLSL wave operation",
+    "zh": "HLSL波操作",
+    "domains": [
+      "graphics-directx"
+    ],
+    "technologies": [
+      "directx"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "hlsl-wave-operation"
+  },
+  {
+    "en": "HLSL mesh output",
+    "zh": "HLSL网格输出",
+    "domains": [
+      "graphics-directx"
+    ],
+    "technologies": [
+      "directx"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "hlsl-mesh-output"
+  },
+  {
+    "en": "HLSL payload",
+    "zh": "HLSL载荷",
+    "domains": [
+      "graphics-directx"
+    ],
+    "technologies": [
+      "directx"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "hlsl-payload"
+  },
+  {
+    "en": "HLSL intersection attribute",
+    "zh": "HLSL相交属性",
+    "domains": [
+      "graphics-directx"
+    ],
+    "technologies": [
+      "directx"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "hlsl-intersection-attribute"
+  },
+  {
+    "en": "HLSL ray query",
+    "zh": "HLSL射线查询",
+    "domains": [
+      "graphics-directx"
+    ],
+    "technologies": [
+      "directx"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "hlsl-ray-query"
+  },
+  {
+    "en": "HLSL ray payload",
+    "zh": "HLSL射线载荷",
+    "domains": [
+      "graphics-directx"
+    ],
+    "technologies": [
+      "directx"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "hlsl-ray-payload"
+  },
+  {
+    "en": "D3DCompile",
+    "zh": "D3D编译",
+    "domains": [
+      "graphics-directx"
+    ],
+    "technologies": [
+      "directx"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "d3dcompile"
+  },
+  {
+    "en": "DXC compiler",
+    "zh": "DXC编译器",
+    "domains": [
+      "graphics-directx"
+    ],
+    "technologies": [
+      "directx"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "dxc-compiler"
+  },
+  {
+    "en": "PIX capture",
+    "zh": "PIX捕获",
+    "domains": [
+      "graphics-directx"
+    ],
+    "technologies": [
+      "directx"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "pix-capture"
+  },
+  {
+    "en": "DRED device removal",
+    "zh": "DRED设备移除",
+    "domains": [
+      "graphics-directx"
+    ],
+    "technologies": [
+      "directx"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "dred-device-removal"
+  },
+  {
+    "en": "GPU-based validation",
+    "zh": "GPU验证",
+    "domains": [
+      "graphics-directx"
+    ],
+    "technologies": [
+      "directx"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "gpu-based-validation"
+  },
+  {
+    "en": "residency management",
+    "zh": "驻留管理",
+    "domains": [
+      "graphics-directx"
+    ],
+    "technologies": [
+      "directx"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "residency-management"
+  },
+  {
+    "en": "video memory budget",
+    "zh": "视频内存预算",
+    "domains": [
+      "graphics-directx"
+    ],
+    "technologies": [
+      "directx"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "video-memory-budget"
+  },
+  {
+    "en": "D3D feature level",
+    "zh": "D3D特性级别",
+    "domains": [
+      "graphics-directx"
+    ],
+    "technologies": [
+      "directx"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "d3d-feature-level"
+  },
+  {
+    "en": "D3D resource binding",
+    "zh": "D3D资源绑定",
+    "domains": [
+      "graphics-directx"
+    ],
+    "technologies": [
+      "directx"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "d3d-resource-binding"
+  },
+  {
+    "en": "Euclidean geometry",
+    "zh": "欧氏几何",
+    "domains": [
+      "graphics-37",
+      "geometry"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "euclidean-geometry"
+  },
+  {
+    "en": "projective geometry",
+    "zh": "射影几何",
+    "domains": [
+      "graphics-37",
+      "geometry"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "projective-geometry"
+  },
+  {
+    "en": "affine geometry",
+    "zh": "仿射几何",
+    "domains": [
+      "graphics-37",
+      "geometry"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "affine-geometry"
+  },
+  {
+    "en": "analytic geometry",
+    "zh": "解析几何",
+    "domains": [
+      "graphics-37"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "analytic-geometry"
+  },
+  {
+    "en": "solid geometry",
+    "zh": "立体几何",
+    "domains": [
+      "graphics-37"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "solid-geometry"
+  },
+  {
+    "en": "spherical geometry",
+    "zh": "球面几何",
+    "domains": [
+      "graphics-37"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "spherical-geometry"
+  },
+  {
+    "en": "mesh geometry",
+    "zh": "网格几何",
+    "domains": [
+      "graphics-37"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "mesh-geometry"
+  },
+  {
+    "en": "manifold mesh",
+    "zh": "流形网格",
+    "domains": [
+      "graphics-37"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "manifold-mesh"
+  },
+  {
+    "en": "non-manifold mesh",
+    "zh": "非流形网格",
+    "domains": [
+      "graphics-37"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "non-manifold-mesh"
+  },
+  {
+    "en": "oriented manifold",
+    "zh": "定向流形",
+    "domains": [
+      "graphics-37"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "oriented-manifold"
+  },
+  {
+    "en": "half-edge structure",
+    "zh": "半边结构",
+    "domains": [
+      "graphics-37"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "half-edge-structure"
+  },
+  {
+    "en": "corner table",
+    "zh": "角表",
+    "domains": [
+      "graphics-37"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "corner-table"
+  },
+  {
+    "en": "corner normal",
+    "zh": "角法线",
+    "domains": [
+      "graphics-37"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "corner-normal"
+  },
+  {
+    "en": "backface orientation",
+    "zh": "背面朝向",
+    "domains": [
+      "graphics-37"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "backface-orientation"
+  },
+  {
+    "en": "polygon winding",
+    "zh": "多边形绕序",
+    "domains": [
+      "graphics-37"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "polygon-winding"
+  },
+  {
+    "en": "signed volume",
+    "zh": "有向体积",
+    "domains": [
+      "graphics-37"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "signed-volume"
+  },
+  {
+    "en": "Wachspress coordinates",
+    "zh": "Wachspress坐标",
+    "domains": [
+      "graphics-37"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "wachspress-coordinates"
+  },
+  {
+    "en": "natural neighbor coordinates",
+    "zh": "自然邻域坐标",
+    "domains": [
+      "graphics-37"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "natural-neighbor-coordinates"
+  },
+  {
+    "en": "Chaikin subdivision",
+    "zh": "Chaikin细分",
+    "domains": [
+      "graphics-37"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "chaikin-subdivision"
+  },
+  {
+    "en": "geodesic dome",
+    "zh": "测地穹顶",
+    "domains": [
+      "graphics-37"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "geodesic-dome"
+  },
+  {
+    "en": "discrete curvature",
+    "zh": "离散曲率",
+    "domains": [
+      "graphics-37"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "discrete-curvature"
+  },
+  {
+    "en": "Weingarten map",
+    "zh": "Weingarten映射",
+    "domains": [
+      "graphics-37"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "weingarten-map"
+  },
+  {
+    "en": "Betti number",
+    "zh": "Betti数",
+    "domains": [
+      "graphics-37",
+      "computational-topology"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "betti-number"
+  },
+  {
+    "en": "intersection test",
+    "zh": "相交测试",
+    "domains": [
+      "graphics-37"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "intersection-test"
+  },
+  {
+    "en": "line intersection",
+    "zh": "直线相交",
+    "domains": [
+      "graphics-37"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "line-intersection"
+  },
+  {
+    "en": "plane intersection",
+    "zh": "平面相交",
+    "domains": [
+      "graphics-37"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "plane-intersection"
+  },
+  {
+    "en": "triangle intersection",
+    "zh": "三角形相交",
+    "domains": [
+      "graphics-37"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "triangle-intersection"
+  },
+  {
+    "en": "polygon intersection",
+    "zh": "多边形相交",
+    "domains": [
+      "graphics-37"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "polygon-intersection"
+  },
+  {
+    "en": "boolean geometry",
+    "zh": "几何布尔运算",
+    "domains": [
+      "graphics-37"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "boolean-geometry"
+  },
+  {
+    "en": "loft surface",
+    "zh": "放样曲面",
+    "domains": [
+      "graphics-37"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "loft-surface"
+  },
+  {
+    "en": "uniform sampling",
+    "zh": "均匀采样",
+    "domains": [
+      "graphics-37"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "uniform-sampling"
+  },
+  {
+    "en": "GPU architecture",
+    "zh": "GPU架构",
+    "domains": [
+      "graphics-gpu"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gpu-architecture"
+  },
+  {
+    "en": "GPU microarchitecture",
+    "zh": "GPU微架构",
+    "domains": [
+      "graphics-gpu"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gpu-microarchitecture"
+  },
+  {
+    "en": "streaming multiprocessor",
+    "zh": "流式多处理器",
+    "domains": [
+      "graphics-gpu"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "streaming-multiprocessor"
+  },
+  {
+    "en": "compute unit",
+    "zh": "计算单元",
+    "domains": [
+      "graphics-gpu"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "compute-unit"
+  },
+  {
+    "en": "shader core",
+    "zh": "着色器核心",
+    "domains": [
+      "graphics-gpu"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "shader-core"
+  },
+  {
+    "en": "scalar core",
+    "zh": "标量核心",
+    "domains": [
+      "graphics-gpu"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "scalar-core"
+  },
+  {
+    "en": "vector ALU",
+    "zh": "向量算术逻辑单元",
+    "domains": [
+      "graphics-gpu"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "vector-alu"
+  },
+  {
+    "en": "scalar ALU",
+    "zh": "标量算术逻辑单元",
+    "domains": [
+      "graphics-gpu"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "scalar-alu"
+  },
+  {
+    "en": "texture processing unit",
+    "zh": "纹理处理单元",
+    "domains": [
+      "graphics-gpu"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "texture-processing-unit"
+  },
+  {
+    "en": "render output unit",
+    "zh": "渲染输出单元",
+    "domains": [
+      "graphics-gpu"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "render-output-unit"
+  },
+  {
+    "en": "raster operations pipeline",
+    "zh": "光栅操作管线",
+    "domains": [
+      "graphics-gpu"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "raster-operations-pipeline"
+  },
+  {
+    "en": "fixed-function unit",
+    "zh": "固定功能单元",
+    "domains": [
+      "graphics-gpu"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "fixed-function-unit"
+  },
+  {
+    "en": "programmable stage",
+    "zh": "可编程阶段",
+    "domains": [
+      "graphics-gpu"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "programmable-stage"
+  },
+  {
+    "en": "command processor",
+    "zh": "命令处理器",
+    "domains": [
+      "graphics-gpu"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "command-processor"
+  },
+  {
+    "en": "front end",
+    "zh": "前端",
+    "domains": [
+      "graphics-gpu"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "front-end"
+  },
+  {
+    "en": "geometry engine",
+    "zh": "几何引擎",
+    "domains": [
+      "graphics-gpu"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "geometry-engine"
+  },
+  {
+    "en": "index fetch",
+    "zh": "索引获取",
+    "domains": [
+      "graphics-gpu"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "index-fetch"
+  }
+]

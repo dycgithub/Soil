@@ -1,0 +1,1122 @@
+[
+  {
+    "en": "World Partition Cell",
+    "zh": "世界分区单元",
+    "domains": [
+      "engine-world-partition"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "world-partition-cell"
+  },
+  {
+    "en": "World Partition Data Layer",
+    "zh": "世界分区数据层",
+    "domains": [
+      "engine-world-partition"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "world-partition-data-layer"
+  },
+  {
+    "en": "World Partition HLOD",
+    "zh": "世界分区分层细节",
+    "domains": [
+      "engine-world-partition"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "world-partition-hlod"
+  },
+  {
+    "en": "World Partition Streaming Source",
+    "zh": "世界分区流式源",
+    "domains": [
+      "engine-world-partition"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "world-partition-streaming-source"
+  },
+  {
+    "en": "World Partition Builder",
+    "zh": "世界分区构建器",
+    "domains": [
+      "engine-world-partition"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "world-partition-builder"
+  },
+  {
+    "en": "World Partition Editor",
+    "zh": "世界分区编辑器",
+    "domains": [
+      "engine-world-partition"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "world-partition-editor"
+  },
+  {
+    "en": "World Partition Runtime Data Layer",
+    "zh": "世界分区运行时数据层",
+    "domains": [
+      "engine-world-partition"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "world-partition-runtime-data-layer"
+  },
+  {
+    "en": "World Partition One File Per Actor",
+    "zh": "世界分区单演员文件",
+    "domains": [
+      "engine-world-partition"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "world-partition-one-file-per-actor"
+  },
+  {
+    "en": "Control Rig Blueprint",
+    "zh": "控制绑定蓝图",
+    "domains": [
+      "engine-control-rig"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "control-rig-blueprint"
+  },
+  {
+    "en": "Control Rig Construction Event",
+    "zh": "控制绑定构造事件",
+    "domains": [
+      "engine-control-rig"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "control-rig-construction-event"
+  },
+  {
+    "en": "Control Rig Forwards Solve",
+    "zh": "控制绑定正向求解",
+    "domains": [
+      "engine-control-rig"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "control-rig-forwards-solve"
+  },
+  {
+    "en": "Control Rig Backwards Solve",
+    "zh": "控制绑定反向求解",
+    "domains": [
+      "engine-control-rig"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "control-rig-backwards-solve"
+  },
+  {
+    "en": "RigVM Template",
+    "zh": "RigVM模板",
+    "domains": [
+      "engine-control-rig"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "rigvm-template"
+  },
+  {
+    "en": "RigVM Execute Context",
+    "zh": "RigVM执行上下文",
+    "domains": [
+      "engine-control-rig"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "rigvm-execute-context"
+  },
+  {
+    "en": "RigVM Pin",
+    "zh": "RigVM引脚",
+    "domains": [
+      "engine-control-rig"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "rigvm-pin"
+  },
+  {
+    "en": "RigVM Memory",
+    "zh": "RigVM内存",
+    "domains": [
+      "engine-control-rig"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "rigvm-memory"
+  },
+  {
+    "en": "Control Rig Pose Cache",
+    "zh": "控制绑定姿势缓存",
+    "domains": [
+      "engine-control-rig"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "control-rig-pose-cache"
+  },
+  {
+    "en": "Control Rig Draw Interface",
+    "zh": "控制绑定绘制接口",
+    "domains": [
+      "engine-control-rig"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "control-rig-draw-interface"
+  },
+  {
+    "en": "Control Rig Debug",
+    "zh": "控制绑定调试",
+    "domains": [
+      "engine-control-rig"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "control-rig-debug"
+  },
+  {
+    "en": "EntityCommandBuffer.ParallelWriter",
+    "zh": "实体命令缓冲并行写入器",
+    "domains": [
+      "engine-ecs"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "entitycommandbuffer-parallelwriter"
+  },
+  {
+    "en": "EntityQuery.CalculateEntityCount",
+    "zh": "实体查询计数",
+    "domains": [
+      "engine-ecs"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "entityquery-calculateentitycount"
+  },
+  {
+    "en": "EntityQuery.ToEntityArray",
+    "zh": "实体查询实体数组",
+    "domains": [
+      "engine-ecs"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "entityquery-toentityarray"
+  },
+  {
+    "en": "EntityQuery.ToComponentDataArray",
+    "zh": "实体查询组件数组",
+    "domains": [
+      "engine-ecs"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "entityquery-tocomponentdataarray"
+  },
+  {
+    "en": "EntityManager.CreateEntity",
+    "zh": "实体管理器创建实体",
+    "domains": [
+      "engine-ecs"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "entitymanager-createentity"
+  },
+  {
+    "en": "EntityManager.Instantiate",
+    "zh": "实体管理器实例化",
+    "domains": [
+      "engine-ecs"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "entitymanager-instantiate"
+  },
+  {
+    "en": "EntityManager.DestroyEntity",
+    "zh": "实体管理器销毁",
+    "domains": [
+      "engine-ecs"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "entitymanager-destroyentity"
+  },
+  {
+    "en": "EntityManager.AddComponent",
+    "zh": "实体管理器添加组件",
+    "domains": [
+      "engine-ecs"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "entitymanager-addcomponent"
+  },
+  {
+    "en": "EntityManager.SetComponentData",
+    "zh": "实体管理器设置组件",
+    "domains": [
+      "engine-ecs"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "entitymanager-setcomponentdata"
+  },
+  {
+    "en": "EntityManager.GetComponentData",
+    "zh": "实体管理器获取组件",
+    "domains": [
+      "engine-ecs"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "entitymanager-getcomponentdata"
+  },
+  {
+    "en": "ISerializationCallbackReceiver",
+    "zh": "序列化回调接口",
+    "domains": [
+      "engine-scriptableobject"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "iserializationcallbackreceiver"
+  },
+  {
+    "en": "EditorUtility.SetDirty",
+    "zh": "标记编辑器对象已修改",
+    "domains": [
+      "engine-scriptableobject"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "editorutility-setdirty"
+  },
+  {
+    "en": "EditorJsonUtility.ToJson",
+    "zh": "编辑器对象转JSON",
+    "domains": [
+      "engine-scriptableobject"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "editorjsonutility-tojson"
+  },
+  {
+    "en": "ScriptableObjectWithEditor",
+    "zh": "脚本化对象编辑器",
+    "domains": [
+      "engine-scriptableobject"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "scriptableobjectwitheditor"
+  },
+  {
+    "en": "ScriptableObjectImporter",
+    "zh": "脚本化对象导入器",
+    "domains": [
+      "engine-scriptableobject"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "scriptableobjectimporter"
+  },
+  {
+    "en": "ScriptableObjectSerialization",
+    "zh": "脚本化对象序列化",
+    "domains": [
+      "engine-scriptableobject"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "scriptableobjectserialization"
+  },
+  {
+    "en": "Timeline Track",
+    "zh": "时间线轨道",
+    "domains": [
+      "engine-timeline"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "timeline-track"
+  },
+  {
+    "en": "Timeline Marker Track",
+    "zh": "时间线标记轨道",
+    "domains": [
+      "engine-timeline"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "timeline-marker-track"
+  },
+  {
+    "en": "Timeline Mixer",
+    "zh": "时间线混合器",
+    "domains": [
+      "engine-timeline"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "timeline-mixer"
+  },
+  {
+    "en": "Timeline Exposed Reference",
+    "zh": "时间线暴露引用",
+    "domains": [
+      "engine-timeline"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "timeline-exposed-reference"
+  },
+  {
+    "en": "Timeline Clip Asset",
+    "zh": "时间线片段资源",
+    "domains": [
+      "engine-timeline"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "timeline-clip-asset"
+  },
+  {
+    "en": "Playable Track Asset",
+    "zh": "可播放轨道资源",
+    "domains": [
+      "engine-timeline"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "playable-track-asset"
+  },
+  {
+    "en": "AnimationPlayableAsset",
+    "zh": "动画可播放资源",
+    "domains": [
+      "engine-timeline"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "animationplayableasset"
+  },
+  {
+    "en": "AudioPlayableAsset",
+    "zh": "音频可播放资源",
+    "domains": [
+      "engine-timeline"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "audioplayableasset"
+  },
+  {
+    "en": "ActivationPlayableAsset",
+    "zh": "激活可播放资源",
+    "domains": [
+      "engine-timeline"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "activationplayableasset"
+  },
+  {
+    "en": "ControlPlayableAsset",
+    "zh": "控制可播放资源",
+    "domains": [
+      "engine-timeline"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "controlplayableasset"
+  },
+  {
+    "en": "SignalEmitterAsset",
+    "zh": "信号发射资源",
+    "domains": [
+      "engine-timeline"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "signalemitterasset"
+  },
+  {
+    "en": "SignalReceiverAsset",
+    "zh": "信号接收资源",
+    "domains": [
+      "engine-timeline"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "signalreceiverasset"
+  },
+  {
+    "en": "Marker Drawer",
+    "zh": "标记绘制器",
+    "domains": [
+      "engine-timeline"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "marker-drawer"
+  },
+  {
+    "en": "Custom Timeline Track",
+    "zh": "自定义时间线轨道",
+    "domains": [
+      "engine-timeline"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "custom-timeline-track"
+  },
+  {
+    "en": "Custom Timeline Clip",
+    "zh": "自定义时间线片段",
+    "domains": [
+      "engine-timeline"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "custom-timeline-clip"
+  },
+  {
+    "en": "Custom Timeline Mixer",
+    "zh": "自定义时间线混合器",
+    "domains": [
+      "engine-timeline"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "custom-timeline-mixer"
+  },
+  {
+    "en": "Track Binding",
+    "zh": "轨道绑定",
+    "domains": [
+      "engine-timeline"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "track-binding"
+  },
+  {
+    "en": "Track Muting",
+    "zh": "轨道静音",
+    "domains": [
+      "engine-timeline"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "track-muting"
+  },
+  {
+    "en": "Track Recording",
+    "zh": "轨道录制",
+    "domains": [
+      "engine-timeline"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "track-recording"
+  },
+  {
+    "en": "Clip Extrapolation",
+    "zh": "片段外推",
+    "domains": [
+      "engine-timeline"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "clip-extrapolation"
+  },
+  {
+    "en": "Hold Extrapolation",
+    "zh": "保持外推",
+    "domains": [
+      "engine-timeline"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "hold-extrapolation"
+  },
+  {
+    "en": "Continue Extrapolation",
+    "zh": "连续外推",
+    "domains": [
+      "engine-timeline"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "continue-extrapolation"
+  },
+  {
+    "en": "Clip Ease In",
+    "zh": "片段淡入",
+    "domains": [
+      "engine-timeline"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "clip-ease-in"
+  },
+  {
+    "en": "Clip Ease Out",
+    "zh": "片段淡出",
+    "domains": [
+      "engine-timeline"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "clip-ease-out"
+  },
+  {
+    "en": "Clip Blend",
+    "zh": "片段混合",
+    "domains": [
+      "engine-timeline"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "clip-blend"
+  },
+  {
+    "en": "Clip Gap",
+    "zh": "片段间隔",
+    "domains": [
+      "engine-timeline"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "clip-gap"
+  },
+  {
+    "en": "Clip Duration",
+    "zh": "片段时长",
+    "domains": [
+      "engine-timeline"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "clip-duration"
+  },
+  {
+    "en": "Clip Start",
+    "zh": "片段开始",
+    "domains": [
+      "engine-timeline"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "clip-start"
+  },
+  {
+    "en": "Clip End",
+    "zh": "片段结束",
+    "domains": [
+      "engine-timeline"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "clip-end"
+  },
+  {
+    "en": "Timeline Director",
+    "zh": "时间线导演",
+    "domains": [
+      "engine-timeline"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "timeline-director"
+  },
+  {
+    "en": "Timeline Editor",
+    "zh": "时间线编辑器",
+    "domains": [
+      "engine-timeline"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "timeline-editor"
+  },
+  {
+    "en": "Timeline Window",
+    "zh": "时间线窗口",
+    "domains": [
+      "engine-timeline"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "timeline-window"
+  },
+  {
+    "en": "Timeline Signal",
+    "zh": "时间线信号",
+    "domains": [
+      "engine-timeline"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "timeline-signal"
+  },
+  {
+    "en": "Signal Event",
+    "zh": "信号事件",
+    "domains": [
+      "engine-timeline"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "signal-event"
+  },
+  {
+    "en": "Time Notification",
+    "zh": "时间通知",
+    "domains": [
+      "engine-timeline"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "time-notification"
+  },
+  {
+    "en": "Notification Marker",
+    "zh": "通知标记",
+    "domains": [
+      "engine-timeline"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "notification-marker"
+  },
+  {
+    "en": "Marker Track Asset",
+    "zh": "标记轨道资源",
+    "domains": [
+      "engine-timeline"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "marker-track-asset"
+  },
+  {
+    "en": "Time Field",
+    "zh": "时间字段",
+    "domains": [
+      "engine-timeline"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "time-field"
+  },
+  {
+    "en": "Playable Director Wrap Mode",
+    "zh": "可播放导演循环模式",
+    "domains": [
+      "engine-timeline"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "playable-director-wrap-mode"
+  },
+  {
+    "en": "Playable Director Initial State",
+    "zh": "可播放导演初始状态",
+    "domains": [
+      "engine-timeline"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "playable-director-initial-state"
+  },
+  {
+    "en": "Playable Director Extrapolation",
+    "zh": "可播放导演外推",
+    "domains": [
+      "engine-timeline"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "playable-director-extrapolation"
+  },
+  {
+    "en": "Playable Director Graph",
+    "zh": "可播放导演图",
+    "domains": [
+      "engine-timeline"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "playable-director-graph"
+  },
+  {
+    "en": "HDRP Volume",
+    "zh": "HDRP体积",
+    "domains": [
+      "engine-hdrp"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "hdrp-volume"
+  },
+  {
+    "en": "HDRP Custom Pass",
+    "zh": "HDRP自定义通道",
+    "domains": [
+      "engine-hdrp"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "hdrp-custom-pass"
+  },
+  {
+    "en": "HDRP Custom Pass Volume",
+    "zh": "HDRP自定义通道体积",
+    "domains": [
+      "engine-hdrp"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "hdrp-custom-pass-volume"
+  }
+]

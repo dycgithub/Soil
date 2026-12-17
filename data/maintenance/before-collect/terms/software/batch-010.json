@@ -1,0 +1,1187 @@
+[
+  {
+    "en": "Export",
+    "zh": "导出",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "export"
+  },
+  {
+    "en": "Application Binary Interface",
+    "zh": "应用程序二进制接口",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "application-binary-interface"
+  },
+  {
+    "en": "Application Programming Interface",
+    "zh": "应用程序编程接口",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "application-programming-interface"
+  },
+  {
+    "en": "Ownership",
+    "zh": "所有权",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "ownership"
+  },
+  {
+    "en": "Borrowing",
+    "zh": "借用",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "borrowing"
+  },
+  {
+    "en": "Lifetime",
+    "zh": "生命周期",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "lifetime"
+  },
+  {
+    "en": "Pointer",
+    "zh": "指针",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pointer"
+  },
+  {
+    "en": "Reference",
+    "zh": "引用",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "reference"
+  },
+  {
+    "en": "Dangling Pointer",
+    "zh": "悬垂指针",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "dangling-pointer"
+  },
+  {
+    "en": "Use-After-Free",
+    "zh": "释放后使用",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "use-after-free"
+  },
+  {
+    "en": "Double Free",
+    "zh": "重复释放",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "double-free"
+  },
+  {
+    "en": "Heap Allocation",
+    "zh": "堆分配",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "heap-allocation"
+  },
+  {
+    "en": "Arena Allocation",
+    "zh": "区域分配",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "arena-allocation"
+  },
+  {
+    "en": "Object Pool",
+    "zh": "对象池",
+    "domains": [
+      "software-3",
+      "software-23",
+      "software-28"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "object-pool"
+  },
+  {
+    "en": "Memory Pool",
+    "zh": "内存池",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "memory-pool"
+  },
+  {
+    "en": "Data Locality",
+    "zh": "数据局部性",
+    "domains": [
+      "software-3",
+      "cs-14",
+      "software-23",
+      "cs-34"
+    ],
+    "technologies": [
+      "programming",
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "data-locality"
+  },
+  {
+    "en": "Copy Semantics",
+    "zh": "复制语义",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "copy-semantics"
+  },
+  {
+    "en": "Move Semantics",
+    "zh": "移动语义",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "move-semantics"
+  },
+  {
+    "en": "Copy-on-Write",
+    "zh": "写时复制",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "copy-on-write"
+  },
+  {
+    "en": "Deep Copy",
+    "zh": "深拷贝",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "deep-copy"
+  },
+  {
+    "en": "Iterator Pattern",
+    "zh": "迭代器模式",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "iterator-pattern"
+  },
+  {
+    "en": "Memento Pattern",
+    "zh": "备忘录模式",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "memento-pattern"
+  },
+  {
+    "en": "Template Method",
+    "zh": "模板方法模式",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "template-method"
+  },
+  {
+    "en": "Visitor Pattern",
+    "zh": "访问者模式",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "visitor-pattern"
+  },
+  {
+    "en": "Model-View-Presenter",
+    "zh": "模型-视图-表示器",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "model-view-presenter"
+  },
+  {
+    "en": "Hexagonal Architecture",
+    "zh": "六边形架构",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "hexagonal-architecture"
+  },
+  {
+    "en": "Clean Architecture",
+    "zh": "整洁架构",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "clean-architecture"
+  },
+  {
+    "en": "Layered Architecture",
+    "zh": "分层架构",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "layered-architecture"
+  },
+  {
+    "en": "Microkernel Architecture",
+    "zh": "微内核架构",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "microkernel-architecture"
+  },
+  {
+    "en": "Pipes and Filters",
+    "zh": "管道与过滤器",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "pipes-and-filters"
+  },
+  {
+    "en": "Dependency Cycle",
+    "zh": "依赖环",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "anti-pattern"
+    ],
+    "id": "dependency-cycle"
+  },
+  {
+    "en": "Big Ball of Mud",
+    "zh": "大泥球",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "anti-pattern"
+    ],
+    "id": "big-ball-of-mud"
+  },
+  {
+    "en": "Separation of Interface and Implementation",
+    "zh": "接口与实现分离",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "principle"
+    ],
+    "id": "separation-of-interface-and-implementation"
+  },
+  {
+    "en": "Encapsulation Boundary",
+    "zh": "封装边界",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "encapsulation-boundary"
+  },
+  {
+    "en": "Stable Abstraction Principle",
+    "zh": "稳定抽象原则",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "principle"
+    ],
+    "aliases": [
+      "Stable Abstractions Principle"
+    ],
+    "id": "stable-abstraction-principle"
+  },
+  {
+    "en": "Common Closure Principle",
+    "zh": "共同封闭原则",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "principle"
+    ],
+    "id": "common-closure-principle"
+  },
+  {
+    "en": "Common Reuse Principle",
+    "zh": "共同复用原则",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "principle"
+    ],
+    "id": "common-reuse-principle"
+  },
+  {
+    "en": "Acyclic Dependencies Principle",
+    "zh": "无环依赖原则",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "principle"
+    ],
+    "id": "acyclic-dependencies-principle"
+  },
+  {
+    "en": "Stable Dependencies Principle",
+    "zh": "稳定依赖原则",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "principle"
+    ],
+    "id": "stable-dependencies-principle"
+  },
+  {
+    "en": "Tell, Don't Ask",
+    "zh": "告诉而非询问",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "principle"
+    ],
+    "id": "tell-don-t-ask"
+  },
+  {
+    "en": "Keep It Simple, Stupid",
+    "zh": "保持简单",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "principle"
+    ],
+    "id": "keep-it-simple-stupid"
+  },
+  {
+    "en": "Big Design Up Front",
+    "zh": "前期大设计",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "anti-pattern"
+    ],
+    "id": "big-design-up-front"
+  },
+  {
+    "en": "Golden Path",
+    "zh": "推荐路径",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "golden-path-2"
+  },
+  {
+    "en": "Happy Path",
+    "zh": "正常流程",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "happy-path"
+  },
+  {
+    "en": "Edge Case",
+    "zh": "边界情况",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "edge-case"
+  },
+  {
+    "en": "Corner Case",
+    "zh": "极端边界情况",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "corner-case"
+  },
+  {
+    "en": "Undefined State",
+    "zh": "未定义状态",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "undefined-state"
+  },
+  {
+    "en": "State Machine",
+    "zh": "状态机",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "state-machine"
+  },
+  {
+    "en": "Finite-State Transducer",
+    "zh": "有限状态转换器",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "finite-state-transducer"
+  },
+  {
+    "en": "Protocol",
+    "zh": "协议",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "protocol"
+  },
+  {
+    "en": "Handshake",
+    "zh": "握手",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "handshake"
+  },
+  {
+    "en": "Control-Flow Graph",
+    "zh": "控制流图",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "control-flow-graph"
+  },
+  {
+    "en": "Program Analysis",
+    "zh": "程序分析",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "program-analysis"
+  },
+  {
+    "en": "Program Verification",
+    "zh": "程序验证",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "program-verification"
+  },
+  {
+    "en": "Formal Methods",
+    "zh": "形式化方法",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "formal-methods"
+  },
+  {
+    "en": "Model Checking",
+    "zh": "模型检测",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "model-checking"
+  },
+  {
+    "en": "Hoare Logic",
+    "zh": "霍尔逻辑",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "hoare-logic"
+  },
+  {
+    "en": "Proof of Correctness",
+    "zh": "正确性证明",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "proof-of-correctness"
+  },
+  {
+    "en": "List Comprehension",
+    "zh": "列表推导式",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "list-comprehension"
+  },
+  {
+    "en": "Generator Expression",
+    "zh": "生成器表达式",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "generator-expression"
+  },
+  {
+    "en": "Dictionary Comprehension",
+    "zh": "字典推导式",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "dictionary-comprehension"
+  },
+  {
+    "en": "Set Comprehension",
+    "zh": "集合推导式",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "set-comprehension"
+  },
+  {
+    "en": "Generator Iterator",
+    "zh": "生成器迭代器",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "generator-iterator"
+  },
+  {
+    "en": "Iterator Protocol",
+    "zh": "迭代器协议",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "iterator-protocol"
+  },
+  {
+    "en": "Iterable Protocol",
+    "zh": "可迭代协议",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "iterable-protocol"
+  },
+  {
+    "en": "Context Manager",
+    "zh": "上下文管理器",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "context-manager"
+  },
+  {
+    "en": "Decorator",
+    "zh": "装饰器",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "decorator"
+  },
+  {
+    "en": "Class Decorator",
+    "zh": "类装饰器",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "class-decorator"
+  },
+  {
+    "en": "Function Decorator",
+    "zh": "函数装饰器",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "function-decorator"
+  },
+  {
+    "en": "Property Decorator",
+    "zh": "属性装饰器",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "property-decorator"
+  },
+  {
+    "en": "Dataclass",
+    "zh": "数据类",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "dataclass"
+  },
+  {
+    "en": "NamedTuple",
+    "zh": "命名元组",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "namedtuple"
+  },
+  {
+    "en": "TypedDict",
+    "zh": "类型字典",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "typeddict"
+  },
+  {
+    "en": "Protocol Type",
+    "zh": "协议类型",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "protocol-type"
+  },
+  {
+    "en": "Type Alias",
+    "zh": "类型别名",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "type-alias"
+  },
+  {
+    "en": "TypeVar",
+    "zh": "类型变量",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "typevar"
+  },
+  {
+    "en": "ParamSpec",
+    "zh": "参数规范",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "paramspec"
+  },
+  {
+    "en": "Concatenate Type",
+    "zh": "连接类型",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "concatenate-type"
+  },
+  {
+    "en": "Literal Type",
+    "zh": "字面量类型",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "literal-type"
+  },
+  {
+    "en": "Final Qualifier",
+    "zh": "限定符",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "final-qualifier-final"
+  }
+]

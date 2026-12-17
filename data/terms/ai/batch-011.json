@@ -1,0 +1,1125 @@
+[
+  {
+    "en": "Dual Encoder Retrieval",
+    "zh": "双编码器检索",
+    "domains": [
+      "ai-rag"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "dual-encoder-retrieval"
+  },
+  {
+    "en": "Retrieval-Augmented Fine-Tuning",
+    "zh": "检索增强微调",
+    "domains": [
+      "ai-rag"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "retrieval-augmented-fine-tuning"
+  },
+  {
+    "en": "Grounded Question Answering",
+    "zh": "基于依据的问答",
+    "domains": [
+      "ai-rag"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "grounded-question-answering"
+  },
+  {
+    "en": "Citation Generation",
+    "zh": "引用生成",
+    "domains": [
+      "ai-rag"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "citation-generation"
+  },
+  {
+    "en": "Answer Attribution",
+    "zh": "答案归因",
+    "domains": [
+      "ai-rag"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "answer-attribution"
+  },
+  {
+    "en": "Retrieval Evaluation",
+    "zh": "检索评估",
+    "domains": [
+      "ai-rag"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "retrieval-evaluation"
+  },
+  {
+    "en": "RAGAS",
+    "zh": "RAGAS评测框架",
+    "domains": [
+      "ai-rag"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "framework"
+    ],
+    "id": "ragas"
+  },
+  {
+    "en": "Recall@k",
+    "zh": "前k项召回率",
+    "domains": [
+      "ai-rag"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "recall-k"
+  },
+  {
+    "en": "Precision@k",
+    "zh": "前k项精确率",
+    "domains": [
+      "ai-rag"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "precision-k"
+  },
+  {
+    "en": "Expected Reciprocal Rank",
+    "zh": "期望倒数排名",
+    "domains": [
+      "ai-rag"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "expected-reciprocal-rank"
+  },
+  {
+    "en": "Answer Exact Match",
+    "zh": "答案完全匹配率",
+    "domains": [
+      "ai-rag"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "answer-exact-match"
+  },
+  {
+    "en": "Answer F1 Score",
+    "zh": "答案F1分数",
+    "domains": [
+      "ai-rag"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "answer-f1-score"
+  },
+  {
+    "en": "Retrieval Augmentation",
+    "zh": "检索增强",
+    "domains": [
+      "ai-rag"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "retrieval-augmentation"
+  },
+  {
+    "en": "Knowledge Cutoff",
+    "zh": "知识截止日期",
+    "domains": [
+      "ai-20"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "knowledge-cutoff"
+  },
+  {
+    "en": "Prompt Token",
+    "zh": "提示词词元",
+    "domains": [
+      "ai-20"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "prompt-token"
+  },
+  {
+    "en": "Completion Token",
+    "zh": "生成词元",
+    "domains": [
+      "ai-20"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "completion-token"
+  },
+  {
+    "en": "Token Budget",
+    "zh": "词元预算",
+    "domains": [
+      "ai-20"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "token-budget"
+  },
+  {
+    "en": "Maximum Sequence Length",
+    "zh": "最大序列长度",
+    "domains": [
+      "ai-20"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "maximum-sequence-length"
+  },
+  {
+    "en": "Stop Sequence",
+    "zh": "停止序列",
+    "domains": [
+      "ai-25"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "stop-sequence"
+  },
+  {
+    "en": "Repetition Penalty",
+    "zh": "重复惩罚",
+    "domains": [
+      "ai-25"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "repetition-penalty"
+  },
+  {
+    "en": "Frequency Penalty",
+    "zh": "频率惩罚",
+    "domains": [
+      "ai-25"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "frequency-penalty"
+  },
+  {
+    "en": "Presence Penalty",
+    "zh": "存在惩罚",
+    "domains": [
+      "ai-25"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "presence-penalty"
+  },
+  {
+    "en": "Logit Bias",
+    "zh": "Logit偏置",
+    "domains": [
+      "ai-25"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "logit-bias"
+  },
+  {
+    "en": "Log Probability",
+    "zh": "对数概率",
+    "domains": [
+      "ai-25"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "log-probability"
+  },
+  {
+    "en": "Greedy Decoding",
+    "zh": "贪心解码",
+    "domains": [
+      "ai-25"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "greedy-decoding"
+  },
+  {
+    "en": "Contrastive Search",
+    "zh": "对比搜索解码",
+    "domains": [
+      "ai-25"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "contrastive-search"
+  },
+  {
+    "en": "Typical Sampling",
+    "zh": "典型采样",
+    "domains": [
+      "ai-25"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "typical-sampling"
+  },
+  {
+    "en": "Min-p Sampling",
+    "zh": "Min-p采样",
+    "domains": [
+      "ai-25"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "min-p-sampling"
+  },
+  {
+    "en": "Nucleus Sampling",
+    "zh": "核采样",
+    "domains": [
+      "ai-25"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "nucleus-sampling"
+  },
+  {
+    "en": "Length Normalization",
+    "zh": "长度归一化",
+    "domains": [
+      "ai-25"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "length-normalization"
+  },
+  {
+    "en": "Constrained Beam Search",
+    "zh": "约束束搜索",
+    "domains": [
+      "ai-25"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "constrained-beam-search"
+  },
+  {
+    "en": "Grammar-Constrained Decoding",
+    "zh": "文法约束解码",
+    "domains": [
+      "ai-25"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "grammar-constrained-decoding"
+  },
+  {
+    "en": "JSON Mode",
+    "zh": "JSON模式",
+    "domains": [
+      "ai-25"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "json-mode"
+  },
+  {
+    "en": "Streaming Generation",
+    "zh": "流式生成",
+    "domains": [
+      "ai-25"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "streaming-generation"
+  },
+  {
+    "en": "Batch Inference",
+    "zh": "批量推理",
+    "domains": [
+      "ai-25"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "batch-inference"
+  },
+  {
+    "en": "Online Inference",
+    "zh": "在线推理",
+    "domains": [
+      "ai-25"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "online-inference"
+  },
+  {
+    "en": "Offline Inference",
+    "zh": "离线推理",
+    "domains": [
+      "ai-25"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "offline-inference"
+  },
+  {
+    "en": "Inference Server",
+    "zh": "推理服务器",
+    "domains": [
+      "ai-25"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "inference-server"
+  },
+  {
+    "en": "Model Serving",
+    "zh": "模型服务",
+    "domains": [
+      "ai-25"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "model-serving"
+  },
+  {
+    "en": "Inference Endpoint",
+    "zh": "推理端点",
+    "domains": [
+      "ai-25"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "inference-endpoint"
+  },
+  {
+    "en": "Time to First Token",
+    "zh": "首词元延迟",
+    "domains": [
+      "ai-25"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "time-to-first-token"
+  },
+  {
+    "en": "Inter-Token Latency",
+    "zh": "词元间延迟",
+    "domains": [
+      "ai-25"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "inter-token-latency"
+  },
+  {
+    "en": "Tokens per Second",
+    "zh": "每秒词元数",
+    "domains": [
+      "ai-25"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "tokens-per-second"
+  },
+  {
+    "en": "Continuous Prefill",
+    "zh": "连续预填充",
+    "domains": [
+      "ai-25"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "continuous-prefill"
+  },
+  {
+    "en": "Prefill Phase",
+    "zh": "预填充阶段",
+    "domains": [
+      "ai-25"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "prefill-phase"
+  },
+  {
+    "en": "Decode Phase",
+    "zh": "解码阶段",
+    "domains": [
+      "ai-25"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "decode-phase"
+  },
+  {
+    "en": "Prompt Caching",
+    "zh": "提示词缓存",
+    "domains": [
+      "ai-25"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "prompt-caching"
+  },
+  {
+    "en": "Prefix Caching",
+    "zh": "前缀缓存",
+    "domains": [
+      "ai-25"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "prefix-caching"
+  },
+  {
+    "en": "Attention Cache",
+    "zh": "注意力缓存",
+    "domains": [
+      "ai-25",
+      "ai-56"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "attention-cache"
+  },
+  {
+    "en": "Model Parallelism",
+    "zh": "模型并行",
+    "domains": [
+      "ai-25"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "model-parallelism"
+  },
+  {
+    "en": "Tensor Parallelism",
+    "zh": "张量并行",
+    "domains": [
+      "ai-25"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "tensor-parallelism"
+  },
+  {
+    "en": "Pipeline Parallelism",
+    "zh": "流水线并行",
+    "domains": [
+      "ai-25"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "pipeline-parallelism"
+  },
+  {
+    "en": "Expert Parallelism",
+    "zh": "专家并行",
+    "domains": [
+      "ai-25"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "expert-parallelism"
+  },
+  {
+    "en": "Sequence Parallelism",
+    "zh": "序列并行",
+    "domains": [
+      "ai-25"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "sequence-parallelism"
+  },
+  {
+    "en": "Paged KV Cache",
+    "zh": "分页键值缓存",
+    "domains": [
+      "ai-25"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "paged-kv-cache"
+  },
+  {
+    "en": "FlashAttention",
+    "zh": "FlashAttention注意力算法",
+    "domains": [
+      "ai-25",
+      "ai-56"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "flashattention"
+  },
+  {
+    "en": "FlashDecoding",
+    "zh": "FlashDecoding解码算法",
+    "domains": [
+      "ai-25"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "flashdecoding"
+  },
+  {
+    "en": "Inference Quantization",
+    "zh": "推理量化",
+    "domains": [
+      "ai-26"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "inference-quantization"
+  },
+  {
+    "en": "Weight Quantization",
+    "zh": "权重量化",
+    "domains": [
+      "ai-26"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "weight-quantization"
+  },
+  {
+    "en": "Activation Quantization",
+    "zh": "激活量化",
+    "domains": [
+      "ai-26"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "activation-quantization"
+  },
+  {
+    "en": "GPTQ",
+    "zh": "GPTQ量化方法",
+    "domains": [
+      "ai-26"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "gptq"
+  },
+  {
+    "en": "AWQ",
+    "zh": "激活感知权重量化",
+    "domains": [
+      "ai-26"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "awq"
+  },
+  {
+    "en": "GGUF",
+    "zh": "GGUF模型格式",
+    "domains": [
+      "ai-26"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "gguf"
+  },
+  {
+    "en": "Structured Pruning",
+    "zh": "结构化剪枝",
+    "domains": [
+      "ai-26"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "structured-pruning"
+  },
+  {
+    "en": "Unstructured Pruning",
+    "zh": "非结构化剪枝",
+    "domains": [
+      "ai-26"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "unstructured-pruning"
+  },
+  {
+    "en": "Knowledge Distillation for LLMs",
+    "zh": "大语言模型知识蒸馏",
+    "domains": [
+      "ai-26"
+    ],
+    "technologies": [
+      "ai",
+      "llm"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "knowledge-distillation-for-llms"
+  },
+  {
+    "en": "Speculative Sampling",
+    "zh": "推测采样",
+    "domains": [
+      "ai-25"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "speculative-sampling"
+  },
+  {
+    "en": "Draft Model",
+    "zh": "草稿模型",
+    "domains": [
+      "ai-25"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "draft-model"
+  },
+  {
+    "en": "Target Model",
+    "zh": "目标模型",
+    "domains": [
+      "ai-25"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "target-model"
+  },
+  {
+    "en": "Medusa Decoding",
+    "zh": "Medusa解码",
+    "domains": [
+      "ai-25"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "medusa-decoding"
+  },
+  {
+    "en": "Self-Speculative Decoding",
+    "zh": "自推测解码",
+    "domains": [
+      "ai-25"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "self-speculative-decoding"
+  },
+  {
+    "en": "Adapter Tuning",
+    "zh": "适配器微调",
+    "domains": [
+      "ai-24"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "adapter-tuning"
+  },
+  {
+    "en": "Parameter-Efficient Fine-Tuning",
+    "zh": "参数高效微调",
+    "domains": [
+      "ai-24"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "parameter-efficient-fine-tuning"
+  },
+  {
+    "en": "Prefix Tuning",
+    "zh": "前缀微调",
+    "domains": [
+      "ai-24"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "prefix-tuning"
+  },
+  {
+    "en": "Prompt Tuning",
+    "zh": "提示微调",
+    "domains": [
+      "ai-24"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "prompt-tuning"
+  },
+  {
+    "en": "P-Tuning",
+    "zh": "P-Tuning微调",
+    "domains": [
+      "ai-24"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "p-tuning"
+  },
+  {
+    "en": "IA3",
+    "zh": "IA3微调方法",
+    "domains": [
+      "ai-24"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "ia3"
+  },
+  {
+    "en": "Adapter Layer",
+    "zh": "适配器层",
+    "domains": [
+      "ai-24"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "adapter-layer"
+  },
+  {
+    "en": "Low-Rank Adaptation Rank",
+    "zh": "低秩适配秩",
+    "domains": [
+      "ai-24"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "low-rank-adaptation-rank"
+  },
+  {
+    "en": "QLoRA",
+    "zh": "量化低秩适配",
+    "domains": [
+      "ai-24"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "qlora"
+  }
+]

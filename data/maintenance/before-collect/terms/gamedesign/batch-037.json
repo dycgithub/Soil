@@ -1,0 +1,968 @@
+[
+  {
+    "en": "Fail State",
+    "zh": "失败状态",
+    "domains": [
+      "gamedesign-120"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "fail-state"
+  },
+  {
+    "en": "Point of Entry",
+    "zh": "进入点",
+    "domains": [
+      "gamedesign-120"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "point-of-entry"
+  },
+  {
+    "en": "Exit Condition",
+    "zh": "退出条件",
+    "domains": [
+      "gamedesign-120"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "exit-condition"
+  },
+  {
+    "en": "Time Window",
+    "zh": "有效时间窗口",
+    "domains": [
+      "gamedesign-120"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "time-window"
+  },
+  {
+    "en": "Countdown",
+    "zh": "倒计时",
+    "domains": [
+      "gamedesign-120"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "countdown"
+  },
+  {
+    "en": "Mission Timer",
+    "zh": "任务计时器",
+    "domains": [
+      "gamedesign-120"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "mission-timer"
+  },
+  {
+    "en": "Kill Count",
+    "zh": "击败数",
+    "domains": [
+      "gamedesign-120"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "kill-count"
+  },
+  {
+    "en": "Collectible Count",
+    "zh": "收集品计数",
+    "domains": [
+      "gamedesign-120"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "collectible-count"
+  },
+  {
+    "en": "Objective Counter",
+    "zh": "目标计数器",
+    "domains": [
+      "gamedesign-120"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "objective-counter"
+  },
+  {
+    "en": "Return to Base",
+    "zh": "返回基地",
+    "domains": [
+      "gamedesign-120"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "return-to-base"
+  },
+  {
+    "en": "Return to Sender",
+    "zh": "原路退回",
+    "domains": [
+      "gamedesign-120"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "return-to-sender"
+  },
+  {
+    "en": "Checkpoint Restart",
+    "zh": "从检查点重试",
+    "domains": [
+      "gamedesign-120"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "checkpoint-restart"
+  },
+  {
+    "en": "Mission Replay",
+    "zh": "任务重玩",
+    "domains": [
+      "gamedesign-120"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "mission-replay"
+  },
+  {
+    "en": "Combat Encounter",
+    "zh": "战斗遭遇",
+    "domains": [
+      "gamedesign-110"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "combat-encounter"
+  },
+  {
+    "en": "Social Encounter",
+    "zh": "社交遭遇",
+    "domains": [
+      "gamedesign-110"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "social-encounter"
+  },
+  {
+    "en": "Environmental Hazard",
+    "zh": "环境危害",
+    "domains": [
+      "gamedesign-110"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "environmental-hazard"
+  },
+  {
+    "en": "Boss Encounter",
+    "zh": "首领遭遇战",
+    "domains": [
+      "gamedesign-110",
+      "gamedesign-boss"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "boss-encounter"
+  },
+  {
+    "en": "Elite Encounter",
+    "zh": "精英遭遇战",
+    "domains": [
+      "gamedesign-110"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "elite-encounter"
+  },
+  {
+    "en": "Wandering Monster",
+    "zh": "游荡怪物",
+    "domains": [
+      "gamedesign-110"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "wandering-monster"
+  },
+  {
+    "en": "Roaming Boss",
+    "zh": "巡游首领",
+    "domains": [
+      "gamedesign-110",
+      "gamedesign-98",
+      "gamedesign-boss"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "roaming-boss"
+  },
+  {
+    "en": "Encounter Table",
+    "zh": "遭遇表",
+    "domains": [
+      "gamedesign-110"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "encounter-table"
+  },
+  {
+    "en": "Encounter Rate",
+    "zh": "遭遇率",
+    "domains": [
+      "gamedesign-110"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "encounter-rate"
+  },
+  {
+    "en": "Encounter Distance",
+    "zh": "遭遇距离",
+    "domains": [
+      "gamedesign-110"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "encounter-distance"
+  },
+  {
+    "en": "Random Event Table",
+    "zh": "随机事件表",
+    "domains": [
+      "gamedesign-110"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "random-event-table"
+  },
+  {
+    "en": "Wandering Monster Check",
+    "zh": "游荡怪物检定",
+    "domains": [
+      "gamedesign-110"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "wandering-monster-check"
+  },
+  {
+    "en": "Surprise Round",
+    "zh": "突袭轮",
+    "domains": [
+      "gamedesign-110"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "surprise-round"
+  },
+  {
+    "en": "Initiative Roll",
+    "zh": "先攻检定",
+    "domains": [
+      "gamedesign-110"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "initiative-roll"
+  },
+  {
+    "en": "Preemptive Strike",
+    "zh": "先制攻击",
+    "domains": [
+      "gamedesign-110"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "preemptive-strike"
+  },
+  {
+    "en": "Mechanic Check",
+    "zh": "机制检验",
+    "domains": [
+      "gamedesign-110"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "mechanic-check"
+  },
+  {
+    "en": "Soft Enrage",
+    "zh": "软狂暴",
+    "domains": [
+      "gamedesign-110"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "soft-enrage"
+  },
+  {
+    "en": "Hard Enrage",
+    "zh": "硬狂暴",
+    "domains": [
+      "gamedesign-110"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "hard-enrage"
+  },
+  {
+    "en": "Add Phase",
+    "zh": "小怪阶段",
+    "domains": [
+      "gamedesign-110"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "add-phase"
+  },
+  {
+    "en": "Burn Phase",
+    "zh": "集中输出阶段",
+    "domains": [
+      "gamedesign-110"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "burn-phase"
+  },
+  {
+    "en": "Intermission Phase",
+    "zh": "转场阶段",
+    "domains": [
+      "gamedesign-110"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "intermission-phase"
+  },
+  {
+    "en": "Damage Phase",
+    "zh": "输出阶段",
+    "domains": [
+      "gamedesign-110"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "damage-phase"
+  },
+  {
+    "en": "Invulnerability Phase",
+    "zh": "无敌阶段",
+    "domains": [
+      "gamedesign-110"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "invulnerability-phase"
+  },
+  {
+    "en": "Double Boss",
+    "zh": "双首领战",
+    "domains": [
+      "gamedesign-110",
+      "gamedesign-boss"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "double-boss"
+  },
+  {
+    "en": "Boss Rematch",
+    "zh": "首领再战",
+    "domains": [
+      "gamedesign-110"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "boss-rematch"
+  },
+  {
+    "en": "Mirror Match",
+    "zh": "镜像对战",
+    "domains": [
+      "gamedesign-110"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "mirror-match"
+  },
+  {
+    "en": "Arena Lockdown",
+    "zh": "战斗区域封锁",
+    "domains": [
+      "gamedesign-110"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "arena-lockdown"
+  },
+  {
+    "en": "Endless Wave",
+    "zh": "无尽波次",
+    "domains": [
+      "gamedesign-110"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "endless-wave"
+  },
+  {
+    "en": "Reinforcement Wave",
+    "zh": "增援波次",
+    "domains": [
+      "gamedesign-110"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "reinforcement-wave"
+  },
+  {
+    "en": "Wave Interval",
+    "zh": "波次间隔",
+    "domains": [
+      "gamedesign-110"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "wave-interval"
+  },
+  {
+    "en": "Boss Wave",
+    "zh": "首领波次",
+    "domains": [
+      "gamedesign-110"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "boss-wave"
+  },
+  {
+    "en": "Enemy Wave",
+    "zh": "敌人波次",
+    "domains": [
+      "gamedesign-110"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "enemy-wave"
+  },
+  {
+    "en": "Threat Level",
+    "zh": "威胁等级",
+    "domains": [
+      "gamedesign-110"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "threat-level"
+  },
+  {
+    "en": "Threat Budget",
+    "zh": "威胁预算",
+    "domains": [
+      "gamedesign-110"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "threat-budget"
+  },
+  {
+    "en": "Encounter Trigger",
+    "zh": "遭遇触发器",
+    "domains": [
+      "gamedesign-110"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "encounter-trigger"
+  },
+  {
+    "en": "Threat Escalation",
+    "zh": "威胁升级",
+    "domains": [
+      "gamedesign-110"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "threat-escalation"
+  },
+  {
+    "en": "Random Encounter Zone",
+    "zh": "随机遇敌区",
+    "domains": [
+      "gamedesign-110"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "random-encounter-zone"
+  },
+  {
+    "en": "Spawn Area",
+    "zh": "生成区域",
+    "domains": [
+      "gamedesign-117"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "spawn-area"
+  },
+  {
+    "en": "Spawn Volume",
+    "zh": "生成体积",
+    "domains": [
+      "gamedesign-117"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "spawn-volume"
+  },
+  {
+    "en": "Spawn Radius",
+    "zh": "生成半径",
+    "domains": [
+      "gamedesign-117"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "spawn-radius"
+  },
+  {
+    "en": "Spawn Distance",
+    "zh": "生成距离",
+    "domains": [
+      "gamedesign-117"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "spawn-distance"
+  },
+  {
+    "en": "Spawn Rate",
+    "zh": "生成速率",
+    "domains": [
+      "gamedesign-117"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "spawn-rate"
+  },
+  {
+    "en": "Spawn Interval",
+    "zh": "生成间隔",
+    "domains": [
+      "gamedesign-117"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "spawn-interval"
+  },
+  {
+    "en": "Spawn Cap",
+    "zh": "生成数量上限",
+    "domains": [
+      "gamedesign-117"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "spawn-cap"
+  },
+  {
+    "en": "Spawn Weight",
+    "zh": "生成权重",
+    "domains": [
+      "gamedesign-117"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "spawn-weight"
+  },
+  {
+    "en": "Spawn Table",
+    "zh": "生成表",
+    "domains": [
+      "gamedesign-117"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "spawn-table"
+  },
+  {
+    "en": "Respawn Timer",
+    "zh": "重生计时器",
+    "domains": [
+      "gamedesign-117"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "respawn-timer"
+  },
+  {
+    "en": "Respawn Delay",
+    "zh": "重生延迟",
+    "domains": [
+      "gamedesign-117"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "respawn-delay"
+  },
+  {
+    "en": "Respawn Anchor",
+    "zh": "重生锚点",
+    "domains": [
+      "gamedesign-117"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "respawn-anchor"
+  },
+  {
+    "en": "Spawn Protection",
+    "zh": "出生保护",
+    "domains": [
+      "gamedesign-117"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "spawn-protection"
+  },
+  {
+    "en": "Despawn",
+    "zh": "自动移除实体",
+    "domains": [
+      "gamedesign-117"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "despawn"
+  },
+  {
+    "en": "Despawn Distance",
+    "zh": "实体移除距离",
+    "domains": [
+      "gamedesign-117"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "despawn-distance"
+  },
+  {
+    "en": "Population Cap",
+    "zh": "人口上限",
+    "domains": [
+      "gamedesign-117"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "population-cap"
+  },
+  {
+    "en": "Patrol Path",
+    "zh": "巡逻路径",
+    "domains": [
+      "gamedesign-117"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "patrol-path"
+  },
+  {
+    "en": "Patrol Loop",
+    "zh": "循环巡逻",
+    "domains": [
+      "gamedesign-117"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "patrol-loop"
+  },
+  {
+    "en": "Roaming Radius",
+    "zh": "游荡半径",
+    "domains": [
+      "gamedesign-117"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "roaming-radius"
+  },
+  {
+    "en": "Guard Zone",
+    "zh": "警戒区",
+    "domains": [
+      "gamedesign-117",
+      "gamedesign-98"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "guard-zone"
+  },
+  {
+    "en": "Detection Radius",
+    "zh": "侦测半径",
+    "domains": [
+      "gamedesign-117"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "detection-radius"
+  },
+  {
+    "en": "Detection Cone",
+    "zh": "侦测锥",
+    "domains": [
+      "gamedesign-117"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "detection-cone"
+  },
+  {
+    "en": "Hearing Range",
+    "zh": "听觉范围",
+    "domains": [
+      "gamedesign-117"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "hearing-range"
+  },
+  {
+    "en": "Alert State",
+    "zh": "警戒状态",
+    "domains": [
+      "gamedesign-117"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "alert-state"
+  },
+  {
+    "en": "Suspicion Meter",
+    "zh": "怀疑度计量条",
+    "domains": [
+      "gamedesign-117"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "suspicion-meter"
+  },
+  {
+    "en": "Reinforcement Call",
+    "zh": "呼叫增援",
+    "domains": [
+      "gamedesign-117"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "reinforcement-call"
+  },
+  {
+    "en": "Enemy Group",
+    "zh": "敌群",
+    "domains": [
+      "gamedesign-117",
+      "gamedesign-98"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "enemy-group"
+  },
+  {
+    "en": "Pack Size",
+    "zh": "群体规模",
+    "domains": [
+      "gamedesign-117"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "pack-size"
+  },
+  {
+    "en": "Spawn Pool",
+    "zh": "生成池",
+    "domains": [
+      "gamedesign-117"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "spawn-pool"
+  },
+  {
+    "en": "Gathering Spot",
+    "zh": "采集点",
+    "domains": [
+      "gamedesign-116"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "gathering-spot"
+  }
+]

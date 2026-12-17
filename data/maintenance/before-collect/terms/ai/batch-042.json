@@ -1,0 +1,1462 @@
+[
+  {
+    "en": "Theta*",
+    "zh": "任意角启发式寻路算法",
+    "domains": [
+      "ai-ai",
+      "cs-6",
+      "ai-ai-2",
+      "cs-22",
+      "cs-16"
+    ],
+    "technologies": [
+      "ai",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "theta"
+  },
+  {
+    "en": "Lifelong Planning A-Star",
+    "zh": "终身规划启发式搜索",
+    "domains": [
+      "ai-ai",
+      "cs-6",
+      "ai-ai-2",
+      "cs-22",
+      "cs-16"
+    ],
+    "technologies": [
+      "ai",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "aliases": [
+      "LPA*"
+    ],
+    "id": "lifelong-planning-a-star"
+  },
+  {
+    "en": "D* Lite",
+    "zh": "轻量级动态启发式搜索",
+    "domains": [
+      "ai-ai",
+      "cs-2",
+      "ai-ai-2",
+      "cs-16"
+    ],
+    "technologies": [
+      "ai",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "d-lite"
+  },
+  {
+    "en": "Fringe Search",
+    "zh": "边缘搜索",
+    "domains": [
+      "ai-ai",
+      "cs-2",
+      "ai-ai-2",
+      "cs-16"
+    ],
+    "technologies": [
+      "ai",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "fringe-search"
+  },
+  {
+    "en": "Cooperative Pathfinding",
+    "zh": "协作寻路",
+    "domains": [
+      "ai-ai",
+      "ai-npc-ai",
+      "cs-6",
+      "ai-ai-2",
+      "ai-npc",
+      "cs-22",
+      "cs-16"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "cooperative-pathfinding"
+  },
+  {
+    "en": "Conflict-based Search",
+    "zh": "冲突搜索",
+    "domains": [
+      "ai-ai",
+      "cs-2",
+      "ai-ai-2",
+      "cs-16"
+    ],
+    "technologies": [
+      "ai",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "conflict-based-search"
+  },
+  {
+    "en": "Prioritized Planning",
+    "zh": "优先级规划",
+    "domains": [
+      "ai-ai",
+      "cs-2",
+      "ai-ai-2",
+      "cs-16"
+    ],
+    "technologies": [
+      "ai",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "prioritized-planning"
+  },
+  {
+    "en": "Multi-agent Pathfinding",
+    "zh": "多智能体寻路",
+    "domains": [
+      "ai-ai",
+      "ai-npc-ai",
+      "cs-6",
+      "ai-ai-2",
+      "ai-npc",
+      "cs-22",
+      "cs-16"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "aliases": [
+      "MAPF"
+    ],
+    "id": "multi-agent-pathfinding"
+  },
+  {
+    "en": "Any-angle Path Planning",
+    "zh": "任意角路径规划",
+    "domains": [
+      "ai-ai",
+      "ai-npc-ai",
+      "cs-2",
+      "ai-ai-2",
+      "ai-npc",
+      "cs-16"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "any-angle-path-planning"
+  },
+  {
+    "en": "Visibility Graph",
+    "zh": "可视图",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "visibility-graph"
+  },
+  {
+    "en": "Probabilistic Roadmap",
+    "zh": "概率路线图",
+    "domains": [
+      "ai-ai",
+      "cs-2",
+      "ai-ai-2",
+      "cs-16"
+    ],
+    "technologies": [
+      "ai",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "aliases": [
+      "PRM"
+    ],
+    "id": "probabilistic-roadmap"
+  },
+  {
+    "en": "Rapidly-exploring Random Tree",
+    "zh": "快速探索随机树",
+    "domains": [
+      "ai-ai",
+      "cs-2",
+      "ai-ai-2",
+      "cs-16"
+    ],
+    "technologies": [
+      "ai",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "aliases": [
+      "RRT"
+    ],
+    "id": "rapidly-exploring-random-tree"
+  },
+  {
+    "en": "Artificial Potential Field",
+    "zh": "人工势场",
+    "domains": [
+      "ai-ai",
+      "cs-2",
+      "ai-ai-2",
+      "cs-16"
+    ],
+    "technologies": [
+      "ai",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "artificial-potential-field"
+  },
+  {
+    "en": "Velocity Obstacle",
+    "zh": "速度障碍",
+    "domains": [
+      "ai-ai",
+      "ai-npc-ai",
+      "ai-ai-2",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "velocity-obstacle"
+  },
+  {
+    "en": "Optimal Reciprocal Collision Avoidance",
+    "zh": "最优互惠避碰",
+    "domains": [
+      "ai-ai",
+      "ai-npc-ai",
+      "cs-2",
+      "ai-ai-2",
+      "ai-npc",
+      "cs-16"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "aliases": [
+      "ORCA"
+    ],
+    "id": "optimal-reciprocal-collision-avoidance"
+  },
+  {
+    "en": "Path Smoothing",
+    "zh": "路径平滑",
+    "domains": [
+      "ai-ai",
+      "ai-npc-ai",
+      "cs-2",
+      "ai-ai-2",
+      "ai-npc",
+      "cs-16"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "path-smoothing"
+  },
+  {
+    "en": "Path Pruning",
+    "zh": "路径剪枝",
+    "domains": [
+      "ai-ai",
+      "ai-npc-ai",
+      "cs-2",
+      "ai-ai-2",
+      "ai-npc",
+      "cs-16"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "path-pruning"
+  },
+  {
+    "en": "Path Replanning",
+    "zh": "路径重规划",
+    "domains": [
+      "ai-ai",
+      "ai-npc-ai",
+      "cs-2",
+      "ai-ai-2",
+      "ai-npc",
+      "cs-16"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "path-replanning"
+  },
+  {
+    "en": "Path Caching",
+    "zh": "路径缓存",
+    "domains": [
+      "ai-ai",
+      "ai-npc-ai",
+      "cs-2",
+      "ai-ai-2",
+      "ai-npc",
+      "cs-16"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "path-caching"
+  },
+  {
+    "en": "Waypoint Graph",
+    "zh": "路径点图",
+    "domains": [
+      "ai-ai",
+      "ai-npc-ai",
+      "ai-ai-2",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "waypoint-graph"
+  },
+  {
+    "en": "Grid-based Pathfinding",
+    "zh": "基于网格的寻路",
+    "domains": [
+      "ai-ai",
+      "ai-npc-ai",
+      "cs-6",
+      "ai-ai-2",
+      "ai-npc",
+      "cs-22",
+      "cs-16"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "grid-based-pathfinding"
+  },
+  {
+    "en": "Floyd-Warshall Algorithm",
+    "zh": "弗洛伊德全源最短路径算法",
+    "domains": [
+      "ai-ai",
+      "cs-6",
+      "ai-ai-2",
+      "cs-22",
+      "cs-16"
+    ],
+    "technologies": [
+      "ai",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "floyd-warshall-algorithm"
+  },
+  {
+    "en": "Bellman-Ford Algorithm",
+    "zh": "贝尔曼福特算法",
+    "domains": [
+      "ai-ai",
+      "cs-6",
+      "ai-ai-2",
+      "cs-22",
+      "cs-16"
+    ],
+    "technologies": [
+      "ai",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "bellman-ford-algorithm"
+  },
+  {
+    "en": "Topological Sort",
+    "zh": "拓扑排序",
+    "domains": [
+      "ai-ai",
+      "cs-6",
+      "ai-ai-2",
+      "cs-22",
+      "cs-16"
+    ],
+    "technologies": [
+      "ai",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "topological-sort"
+  },
+  {
+    "en": "Prim's Algorithm",
+    "zh": "普里姆算法",
+    "domains": [
+      "ai-ai",
+      "cs-6",
+      "ai-ai-2",
+      "cs-22",
+      "cs-16"
+    ],
+    "technologies": [
+      "ai",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "prim-s-algorithm"
+  },
+  {
+    "en": "Kruskal's Algorithm",
+    "zh": "克鲁斯卡尔算法",
+    "domains": [
+      "ai-ai",
+      "cs-6",
+      "ai-ai-2",
+      "cs-22",
+      "cs-16"
+    ],
+    "technologies": [
+      "ai",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "kruskal-s-algorithm"
+  },
+  {
+    "en": "Open Set",
+    "zh": "开放集",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "open-set"
+  },
+  {
+    "en": "Search Frontier",
+    "zh": "搜索边界",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "search-frontier"
+  },
+  {
+    "en": "Search Tree",
+    "zh": "搜索树",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "search-tree"
+  },
+  {
+    "en": "Search Depth",
+    "zh": "搜索深度",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "search-depth"
+  },
+  {
+    "en": "Admissible Heuristic",
+    "zh": "可采纳启发函数",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "admissible-heuristic"
+  },
+  {
+    "en": "Consistent Heuristic",
+    "zh": "一致启发函数",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "consistent-heuristic"
+  },
+  {
+    "en": "Path Cost",
+    "zh": "路径代价",
+    "domains": [
+      "ai-ai",
+      "ai-npc-ai",
+      "ai-ai-2",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "path-cost"
+  },
+  {
+    "en": "Edge Weight",
+    "zh": "边权",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "edge-weight"
+  },
+  {
+    "en": "Cost Map",
+    "zh": "代价地图",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cost-map"
+  },
+  {
+    "en": "Occupancy Grid",
+    "zh": "占据栅格",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "occupancy-grid"
+  },
+  {
+    "en": "Navigation Polygon",
+    "zh": "导航多边形",
+    "domains": [
+      "ai-ai",
+      "ai-npc-ai",
+      "ai-ai-2",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "navigation-polygon"
+  },
+  {
+    "en": "Navigation Area",
+    "zh": "导航区域",
+    "domains": [
+      "ai-ai",
+      "ai-npc-ai",
+      "ai-ai-2",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "navigation-area"
+  },
+  {
+    "en": "Navigation Link",
+    "zh": "导航连接",
+    "domains": [
+      "ai-ai",
+      "ai-npc-ai",
+      "ai-ai-2",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "navigation-link"
+  },
+  {
+    "en": "Off-mesh Link",
+    "zh": "网格外连接",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "off-mesh-link"
+  },
+  {
+    "en": "Navigation Modifier",
+    "zh": "导航修改器",
+    "domains": [
+      "ai-ai",
+      "ai-npc-ai",
+      "ai-ai-2",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "navigation-modifier"
+  },
+  {
+    "en": "NavMesh Carving",
+    "zh": "导航网格挖孔",
+    "domains": [
+      "ai-ai",
+      "ai-npc-ai",
+      "ai-ai-2",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "navmesh-carving"
+  },
+  {
+    "en": "NavMesh Baking",
+    "zh": "导航网格烘焙",
+    "domains": [
+      "ai-ai",
+      "ai-npc-ai",
+      "gamedesign-122",
+      "ai-ai-2",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai",
+      "map-generation"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "navmesh-baking"
+  },
+  {
+    "en": "Agent Radius",
+    "zh": "智能体半径",
+    "domains": [
+      "ai-ai",
+      "ai-npc-ai",
+      "ai-ai-2",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "agent-radius"
+  },
+  {
+    "en": "Agent Height",
+    "zh": "智能体高度",
+    "domains": [
+      "ai-ai",
+      "ai-npc-ai",
+      "ai-ai-2",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "agent-height"
+  },
+  {
+    "en": "Step Height",
+    "zh": "跨步高度",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "step-height"
+  },
+  {
+    "en": "Maximum Slope",
+    "zh": "最大坡度",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "maximum-slope"
+  },
+  {
+    "en": "Stopping Distance",
+    "zh": "停止距离",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "stopping-distance"
+  },
+  {
+    "en": "Avoidance Priority",
+    "zh": "避障优先级",
+    "domains": [
+      "ai-ai",
+      "ai-npc-ai",
+      "ai-ai-2",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "avoidance-priority"
+  },
+  {
+    "en": "Path Corridor",
+    "zh": "路径走廊",
+    "domains": [
+      "ai-ai",
+      "ai-npc-ai",
+      "ai-ai-2",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "path-corridor"
+  },
+  {
+    "en": "Partial Path",
+    "zh": "部分路径",
+    "domains": [
+      "ai-ai",
+      "ai-npc-ai",
+      "ai-ai-2",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "partial-path"
+  },
+  {
+    "en": "Steering Target",
+    "zh": "转向目标",
+    "domains": [
+      "ai-ai",
+      "ai-npc-ai",
+      "ai-ai-2",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "steering-target"
+  },
+  {
+    "en": "Desired Velocity",
+    "zh": "期望速度",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "desired-velocity"
+  },
+  {
+    "en": "Local Avoidance",
+    "zh": "局部避障",
+    "domains": [
+      "ai-ai",
+      "ai-npc-ai",
+      "ai-ai-2",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "local-avoidance"
+  },
+  {
+    "en": "Formation Movement",
+    "zh": "编队移动",
+    "domains": [
+      "ai-ai",
+      "ai-npc-ai",
+      "ai-ai-2",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "formation-movement"
+  },
+  {
+    "en": "Group Steering",
+    "zh": "群体转向",
+    "domains": [
+      "ai-ai",
+      "ai-npc-ai",
+      "ai-ai-2",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "group-steering"
+  },
+  {
+    "en": "Seek Behavior",
+    "zh": "趋近行为",
+    "domains": [
+      "ai-ai",
+      "ai-npc-ai",
+      "ai-ai-2",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "seek-behavior"
+  },
+  {
+    "en": "Flee Behavior",
+    "zh": "逃离行为",
+    "domains": [
+      "ai-ai",
+      "ai-npc-ai",
+      "ai-ai-2",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "flee-behavior"
+  },
+  {
+    "en": "Arrive Behavior",
+    "zh": "抵达行为",
+    "domains": [
+      "ai-ai",
+      "ai-npc-ai",
+      "ai-ai-2",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "concept",
+      "technique"
+    ],
+    "aliases": [
+      "Arrival Steering"
+    ],
+    "id": "arrive-behavior"
+  },
+  {
+    "en": "Pursuit Behavior",
+    "zh": "追逐行为",
+    "domains": [
+      "ai-ai",
+      "ai-npc-ai",
+      "ai-ai-2",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "concept",
+      "technique"
+    ],
+    "aliases": [
+      "Pursuit Steering"
+    ],
+    "id": "pursuit-behavior"
+  },
+  {
+    "en": "Evade Behavior",
+    "zh": "躲避行为",
+    "domains": [
+      "ai-ai",
+      "ai-npc-ai",
+      "ai-ai-2",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "concept",
+      "technique"
+    ],
+    "aliases": [
+      "Evade Steering"
+    ],
+    "id": "evade-behavior"
+  },
+  {
+    "en": "Wander Behavior",
+    "zh": "游荡行为",
+    "domains": [
+      "ai-ai",
+      "ai-npc-ai",
+      "ai-ai-2",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "concept",
+      "technique"
+    ],
+    "aliases": [
+      "Wander Steering"
+    ],
+    "id": "wander-behavior"
+  },
+  {
+    "en": "Interpose Behavior",
+    "zh": "插入行为",
+    "domains": [
+      "ai-ai",
+      "ai-npc-ai",
+      "ai-ai-2",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "interpose-behavior"
+  },
+  {
+    "en": "Wall Following",
+    "zh": "沿墙移动",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "wall-following"
+  },
+  {
+    "en": "Offset Pursuit",
+    "zh": "偏移追逐",
+    "domains": [
+      "ai-ai",
+      "ai-npc-ai",
+      "ai-ai-2",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "offset-pursuit"
+  },
+  {
+    "en": "Leader Following",
+    "zh": "跟随领队",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "leader-following"
+  },
+  {
+    "en": "Queueing Behavior",
+    "zh": "排队行为",
+    "domains": [
+      "ai-ai",
+      "ai-npc-ai",
+      "ai-ai-2",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "queueing-behavior"
+  },
+  {
+    "en": "Flocking",
+    "zh": "群集运动",
+    "domains": [
+      "ai-ai",
+      "ai-npc-ai",
+      "ai-ai-2",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "flocking"
+  },
+  {
+    "en": "Vision Cone",
+    "zh": "视锥范围",
+    "domains": [
+      "ai-ai",
+      "ai-npc-ai",
+      "ai-ai-2",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "Visual Sensor Cone"
+    ],
+    "id": "vision-cone"
+  },
+  {
+    "en": "Hearing Radius",
+    "zh": "听觉半径",
+    "domains": [
+      "ai-ai",
+      "ai-npc-ai",
+      "ai-ai-2",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "hearing-radius"
+  },
+  {
+    "en": "Perception System",
+    "zh": "感知系统",
+    "domains": [
+      "ai-ai",
+      "ai-npc-ai",
+      "ai-ai-2",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "perception-system"
+  },
+  {
+    "en": "Stimulus",
+    "zh": "刺激源",
+    "domains": [
+      "ai-ai",
+      "ai-npc-ai",
+      "ai-ai-2",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "stimulus"
+  },
+  {
+    "en": "Last Known Position",
+    "zh": "最后已知位置",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "last-known-position"
+  },
+  {
+    "en": "Threat Table",
+    "zh": "威胁表",
+    "domains": [
+      "ai-ai",
+      "ai-npc-ai",
+      "ai-ai-2",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "threat-table"
+  },
+  {
+    "en": "Target Selection",
+    "zh": "目标选择",
+    "domains": [
+      "ai-ai",
+      "ai-npc-ai",
+      "ai-ai-2",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "target-selection"
+  },
+  {
+    "en": "Target Prioritization",
+    "zh": "目标优先级排序",
+    "domains": [
+      "ai-ai",
+      "ai-npc-ai",
+      "ai-ai-2",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "concept",
+      "method"
+    ],
+    "aliases": [
+      "Goal Prioritization"
+    ],
+    "id": "target-prioritization"
+  },
+  {
+    "en": "Blackboard Key",
+    "zh": "黑板键",
+    "domains": [
+      "ai-ai",
+      "ai-npc-ai",
+      "ai-ai-2",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "blackboard-key"
+  },
+  {
+    "en": "Environment Query System",
+    "zh": "环境查询系统",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "EQS"
+    ],
+    "id": "environment-query-system"
+  },
+  {
+    "en": "Smart Object",
+    "zh": "智能对象",
+    "domains": [
+      "ai-ai",
+      "ai-npc-ai",
+      "ai-ai-2",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "smart-object"
+  },
+  {
+    "en": "Consideration",
+    "zh": "效用考量因素",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "consideration"
+  }
+]

@@ -1,0 +1,1141 @@
+[
+  {
+    "en": "Oxidized Copper",
+    "zh": "氧化铜",
+    "domains": [
+      "visual-62"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "material"
+    ],
+    "id": "oxidized-copper"
+  },
+  {
+    "en": "Polished Brass",
+    "zh": "抛光黄铜",
+    "domains": [
+      "visual-62"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "material"
+    ],
+    "id": "polished-brass"
+  },
+  {
+    "en": "Frosted Glass",
+    "zh": "磨砂玻璃",
+    "domains": [
+      "visual-62",
+      "graphics-shader-effects"
+    ],
+    "technologies": [
+      "3d",
+      "shader"
+    ],
+    "types": [
+      "material",
+      "visual-effect"
+    ],
+    "id": "frosted-glass"
+  },
+  {
+    "en": "Stained Glass",
+    "zh": "彩绘玻璃",
+    "domains": [
+      "visual-62"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "material"
+    ],
+    "id": "stained-glass"
+  },
+  {
+    "en": "Glazed Ceramic",
+    "zh": "釉面陶瓷",
+    "domains": [
+      "visual-62"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "material"
+    ],
+    "id": "glazed-ceramic"
+  },
+  {
+    "en": "Porcelain",
+    "zh": "瓷器",
+    "domains": [
+      "visual-62"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "material"
+    ],
+    "id": "porcelain"
+  },
+  {
+    "en": "Terracotta",
+    "zh": "赤陶",
+    "domains": [
+      "visual-62"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "material"
+    ],
+    "id": "terracotta"
+  },
+  {
+    "en": "Slate",
+    "zh": "板岩",
+    "domains": [
+      "visual-62"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "material"
+    ],
+    "id": "slate"
+  },
+  {
+    "en": "Travertine",
+    "zh": "洞石",
+    "domains": [
+      "visual-62"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "material"
+    ],
+    "id": "travertine"
+  },
+  {
+    "en": "Granite",
+    "zh": "花岗岩",
+    "domains": [
+      "visual-62"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "material"
+    ],
+    "id": "granite"
+  },
+  {
+    "en": "Basalt",
+    "zh": "玄武岩",
+    "domains": [
+      "visual-62"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "material"
+    ],
+    "id": "basalt"
+  },
+  {
+    "en": "Obsidian",
+    "zh": "黑曜石",
+    "domains": [
+      "visual-62"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "material"
+    ],
+    "id": "obsidian"
+  },
+  {
+    "en": "Sandstone",
+    "zh": "砂岩",
+    "domains": [
+      "visual-62"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "material"
+    ],
+    "id": "sandstone"
+  },
+  {
+    "en": "Velvet",
+    "zh": "天鹅绒",
+    "domains": [
+      "visual-62"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "material"
+    ],
+    "id": "velvet"
+  },
+  {
+    "en": "Suede",
+    "zh": "绒面革",
+    "domains": [
+      "visual-62"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "material"
+    ],
+    "id": "suede"
+  },
+  {
+    "en": "Patent Leather",
+    "zh": "漆皮",
+    "domains": [
+      "visual-62"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "material"
+    ],
+    "id": "patent-leather"
+  },
+  {
+    "en": "Carbon Fiber",
+    "zh": "碳纤维",
+    "domains": [
+      "visual-62"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "material"
+    ],
+    "id": "carbon-fiber"
+  },
+  {
+    "en": "Three-Point Lighting",
+    "zh": "三点布光",
+    "domains": [
+      "visual-63",
+      "audio-8"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "concept",
+      "technique"
+    ],
+    "id": "three-point-lighting"
+  },
+  {
+    "en": "Key Light",
+    "zh": "主光",
+    "domains": [
+      "visual-63"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "key-light"
+  },
+  {
+    "en": "Fill Light",
+    "zh": "补光",
+    "domains": [
+      "visual-63"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "fill-light"
+  },
+  {
+    "en": "Backlight",
+    "zh": "背光",
+    "domains": [
+      "visual-63"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "backlight"
+  },
+  {
+    "en": "Bounce Light",
+    "zh": "反弹光",
+    "domains": [
+      "visual-63"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "bounce-light"
+  },
+  {
+    "en": "Practical Light",
+    "zh": "实景光源",
+    "domains": [
+      "visual-63"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "practical-light"
+  },
+  {
+    "en": "Light Probe",
+    "zh": "光照探针",
+    "domains": [
+      "visual-63",
+      "graphics-13",
+      "graphics-59"
+    ],
+    "technologies": [
+      "3d",
+      "rendering"
+    ],
+    "types": [
+      "concept",
+      "technique"
+    ],
+    "id": "light-probe"
+  },
+  {
+    "en": "Reflection Probe",
+    "zh": "反射探针",
+    "domains": [
+      "visual-63",
+      "graphics-11"
+    ],
+    "technologies": [
+      "3d",
+      "rendering"
+    ],
+    "types": [
+      "concept",
+      "technique"
+    ],
+    "id": "reflection-probe"
+  },
+  {
+    "en": "Light Baking",
+    "zh": "光照烘焙",
+    "domains": [
+      "visual-63",
+      "graphics-13",
+      "graphics-59"
+    ],
+    "technologies": [
+      "3d",
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "light-baking"
+  },
+  {
+    "en": "Light Linking",
+    "zh": "灯光链接",
+    "domains": [
+      "visual-63"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "light-linking"
+  },
+  {
+    "en": "Light Cookie",
+    "zh": "灯光投影纹理",
+    "domains": [
+      "visual-63",
+      "graphics-9",
+      "graphics-58"
+    ],
+    "technologies": [
+      "3d",
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "light-cookie"
+  },
+  {
+    "en": "Armature",
+    "zh": "骨架",
+    "domains": [
+      "visual-64"
+    ],
+    "technologies": [
+      "3d",
+      "animation"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "armature"
+  },
+  {
+    "en": "Root Bone",
+    "zh": "根骨骼",
+    "domains": [
+      "visual-64"
+    ],
+    "technologies": [
+      "3d",
+      "animation"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "root-bone"
+  },
+  {
+    "en": "Deform Bone",
+    "zh": "变形骨骼",
+    "domains": [
+      "visual-64"
+    ],
+    "technologies": [
+      "3d",
+      "animation"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "deform-bone"
+  },
+  {
+    "en": "Control Bone",
+    "zh": "控制骨骼",
+    "domains": [
+      "visual-64"
+    ],
+    "technologies": [
+      "3d",
+      "animation"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "control-bone"
+  },
+  {
+    "en": "Twist Bone",
+    "zh": "扭转骨骼",
+    "domains": [
+      "visual-64",
+      "animation-23"
+    ],
+    "technologies": [
+      "3d",
+      "animation"
+    ],
+    "types": [
+      "component",
+      "technique"
+    ],
+    "id": "twist-bone"
+  },
+  {
+    "en": "Bone Chain",
+    "zh": "骨骼链",
+    "domains": [
+      "visual-64",
+      "animation-23"
+    ],
+    "technologies": [
+      "3d",
+      "animation"
+    ],
+    "types": [
+      "component",
+      "technique"
+    ],
+    "id": "bone-chain"
+  },
+  {
+    "en": "Pole Target",
+    "zh": "极向目标",
+    "domains": [
+      "visual-64"
+    ],
+    "technologies": [
+      "3d",
+      "animation"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "pole-target"
+  },
+  {
+    "en": "Bone Roll",
+    "zh": "骨骼滚转角",
+    "domains": [
+      "visual-64"
+    ],
+    "technologies": [
+      "3d",
+      "animation"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "bone-roll"
+  },
+  {
+    "en": "Rest Pose",
+    "zh": "静置姿势",
+    "domains": [
+      "visual-64"
+    ],
+    "technologies": [
+      "3d",
+      "animation"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "rest-pose"
+  },
+  {
+    "en": "Bind Pose",
+    "zh": "绑定姿势",
+    "domains": [
+      "visual-64"
+    ],
+    "technologies": [
+      "3d",
+      "animation"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "bind-pose"
+  },
+  {
+    "en": "Rig Controller",
+    "zh": "绑定控制器",
+    "domains": [
+      "visual-64"
+    ],
+    "technologies": [
+      "3d",
+      "animation"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "rig-controller"
+  },
+  {
+    "en": "Linear Blend Skinning",
+    "zh": "线性混合蒙皮",
+    "domains": [
+      "visual-65"
+    ],
+    "technologies": [
+      "3d",
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "linear-blend-skinning"
+  },
+  {
+    "en": "Dual Quaternion Skinning",
+    "zh": "双四元数蒙皮",
+    "domains": [
+      "visual-65"
+    ],
+    "technologies": [
+      "3d",
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "dual-quaternion-skinning"
+  },
+  {
+    "en": "Weight Painting",
+    "zh": "权重绘制",
+    "domains": [
+      "visual-65"
+    ],
+    "technologies": [
+      "3d",
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "weight-painting"
+  },
+  {
+    "en": "Automatic Weights",
+    "zh": "自动权重",
+    "domains": [
+      "visual-65"
+    ],
+    "technologies": [
+      "3d",
+      "animation"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "automatic-weights"
+  },
+  {
+    "en": "Weight Normalization",
+    "zh": "权重归一化",
+    "domains": [
+      "visual-65"
+    ],
+    "technologies": [
+      "3d",
+      "animation"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "weight-normalization"
+  },
+  {
+    "en": "Weight Transfer",
+    "zh": "权重传递",
+    "domains": [
+      "visual-65",
+      "animation-23"
+    ],
+    "technologies": [
+      "3d",
+      "animation"
+    ],
+    "types": [
+      "concept",
+      "technique"
+    ],
+    "aliases": [
+      "Transfer Weights"
+    ],
+    "id": "weight-transfer"
+  },
+  {
+    "en": "Bone Envelope",
+    "zh": "骨骼包络",
+    "domains": [
+      "visual-65"
+    ],
+    "technologies": [
+      "3d",
+      "animation"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "bone-envelope"
+  },
+  {
+    "en": "Vertex Group",
+    "zh": "顶点组",
+    "domains": [
+      "visual-65"
+    ],
+    "technologies": [
+      "3d",
+      "animation"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "vertex-group"
+  },
+  {
+    "en": "Corrective Blendshape",
+    "zh": "校正混合形状",
+    "domains": [
+      "visual-65"
+    ],
+    "technologies": [
+      "3d",
+      "animation"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "corrective-blendshape"
+  },
+  {
+    "en": "Photogrammetry",
+    "zh": "摄影测量",
+    "domains": [
+      "visual-66"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "photogrammetry"
+  },
+  {
+    "en": "Texture Baking",
+    "zh": "纹理烘焙",
+    "domains": [
+      "visual-66"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "texture-baking"
+  },
+  {
+    "en": "Normal Baking",
+    "zh": "法线烘焙",
+    "domains": [
+      "visual-66"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "normal-baking"
+  },
+  {
+    "en": "Baking Cage",
+    "zh": "烘焙笼",
+    "domains": [
+      "visual-66"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "baking-cage"
+  },
+  {
+    "en": "Channel Packing",
+    "zh": "通道打包",
+    "domains": [
+      "visual-66",
+      "engine-2",
+      "engine-20"
+    ],
+    "technologies": [
+      "3d",
+      "shader"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "channel-packing"
+  },
+  {
+    "en": "Mesh Cleanup",
+    "zh": "网格清理",
+    "domains": [
+      "visual-66"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "mesh-cleanup"
+  },
+  {
+    "en": "Level of Detail",
+    "zh": "细节层次",
+    "domains": [
+      "visual-66",
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "3d",
+      "rendering"
+    ],
+    "types": [
+      "concept",
+      "technique"
+    ],
+    "aliases": [
+      "LOD"
+    ],
+    "id": "level-of-detail"
+  },
+  {
+    "en": "Billboard",
+    "zh": "广告牌面片",
+    "domains": [
+      "visual-66",
+      "animation-18"
+    ],
+    "technologies": [
+      "3d",
+      "particle-system"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "billboard"
+  },
+  {
+    "en": "Impostor",
+    "zh": "替身模型",
+    "domains": [
+      "visual-66"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "impostor"
+  },
+  {
+    "en": "Collision Mesh",
+    "zh": "碰撞网格",
+    "domains": [
+      "visual-66"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "collision-mesh"
+  },
+  {
+    "en": "Pivot Point",
+    "zh": "轴心点",
+    "domains": [
+      "visual-66"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pivot-point"
+  },
+  {
+    "en": "Asset Instancing",
+    "zh": "资产实例化",
+    "domains": [
+      "visual-66"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "asset-instancing"
+  },
+  {
+    "en": "Section Drawing",
+    "zh": "剖面图",
+    "domains": [
+      "visual-49"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "section-drawing"
+  },
+  {
+    "en": "Site Plan",
+    "zh": "总平面图",
+    "domains": [
+      "visual-49"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "site-plan"
+  },
+  {
+    "en": "Reflected Ceiling Plan",
+    "zh": "天花反射平面图",
+    "domains": [
+      "visual-49"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "reflected-ceiling-plan"
+  },
+  {
+    "en": "Massing",
+    "zh": "建筑体量设计",
+    "domains": [
+      "visual-49"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "massing"
+  },
+  {
+    "en": "Building Envelope",
+    "zh": "建筑围护结构",
+    "domains": [
+      "visual-49"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "building-envelope"
+  },
+  {
+    "en": "Facade",
+    "zh": "建筑立面",
+    "domains": [
+      "visual-49"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "facade"
+  },
+  {
+    "en": "Bay",
+    "zh": "开间",
+    "domains": [
+      "visual-49"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bay"
+  },
+  {
+    "en": "Span",
+    "zh": "跨度",
+    "domains": [
+      "visual-49"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "span"
+  },
+  {
+    "en": "Clear Height",
+    "zh": "净高",
+    "domains": [
+      "visual-49"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "clear-height"
+  },
+  {
+    "en": "Floor-to-Floor Height",
+    "zh": "层高",
+    "domains": [
+      "visual-49"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "floor-to-floor-height"
+  },
+  {
+    "en": "Setback",
+    "zh": "建筑退界",
+    "domains": [
+      "visual-49"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "setback"
+  },
+  {
+    "en": "Cantilever",
+    "zh": "悬臂",
+    "domains": [
+      "visual-49"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cantilever"
+  },
+  {
+    "en": "Load-Bearing Wall",
+    "zh": "承重墙",
+    "domains": [
+      "visual-49"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "load-bearing-wall"
+  },
+  {
+    "en": "Shear Wall",
+    "zh": "剪力墙",
+    "domains": [
+      "visual-49"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "shear-wall"
+  },
+  {
+    "en": "Curtain Wall",
+    "zh": "幕墙",
+    "domains": [
+      "visual-49"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "curtain-wall"
+  },
+  {
+    "en": "Party Wall",
+    "zh": "共用墙",
+    "domains": [
+      "visual-49"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "party-wall"
+  },
+  {
+    "en": "Cavity Wall",
+    "zh": "空腔墙",
+    "domains": [
+      "visual-49"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cavity-wall"
+  },
+  {
+    "en": "Cladding",
+    "zh": "外墙覆层",
+    "domains": [
+      "visual-49"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cladding"
+  },
+  {
+    "en": "Wainscot",
+    "zh": "护墙板",
+    "domains": [
+      "visual-49"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "wainscot"
+  },
+  {
+    "en": "Skirting Board",
+    "zh": "踢脚线",
+    "domains": [
+      "visual-49"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "skirting-board"
+  }
+]

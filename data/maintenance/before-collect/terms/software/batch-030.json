@@ -1,0 +1,1224 @@
+[
+  {
+    "en": "State Explosion",
+    "zh": "状态爆炸",
+    "domains": [
+      "software-17"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "state-explosion"
+  },
+  {
+    "en": "Entity Component System",
+    "zh": "实体组件系统",
+    "domains": [
+      "software-18",
+      "software-3",
+      "software-27",
+      "software-23",
+      "engine-ecs"
+    ],
+    "technologies": [
+      "programming",
+      "game-engine",
+      "unity"
+    ],
+    "types": [
+      "pattern",
+      "concept"
+    ],
+    "aliases": [
+      "ECS"
+    ],
+    "id": "entity-component-system"
+  },
+  {
+    "en": "Component Pattern",
+    "zh": "组件模式",
+    "domains": [
+      "software-18",
+      "software-27"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "component-pattern"
+  },
+  {
+    "en": "Game Loop",
+    "zh": "游戏循环",
+    "domains": [
+      "software-18",
+      "software-27"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "game-loop"
+  },
+  {
+    "en": "Update Method",
+    "zh": "更新方法模式",
+    "domains": [
+      "software-18",
+      "software-27"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "update-method"
+  },
+  {
+    "en": "Command Pattern",
+    "zh": "命令模式",
+    "domains": [
+      "software-18",
+      "software-27",
+      "software-28"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "command-pattern"
+  },
+  {
+    "en": "State Pattern",
+    "zh": "状态模式",
+    "domains": [
+      "software-18",
+      "software-27"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "state-pattern"
+  },
+  {
+    "en": "Strategy Pattern",
+    "zh": "策略模式",
+    "domains": [
+      "software-18",
+      "software-27",
+      "software-28"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "strategy-pattern"
+  },
+  {
+    "en": "Factory Method",
+    "zh": "工厂方法",
+    "domains": [
+      "software-18",
+      "software-27",
+      "software-28"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "factory-method"
+  },
+  {
+    "en": "Abstract Factory",
+    "zh": "抽象工厂",
+    "domains": [
+      "software-18",
+      "software-27",
+      "software-28"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "abstract-factory"
+  },
+  {
+    "en": "Singleton Pattern",
+    "zh": "单例模式",
+    "domains": [
+      "software-18",
+      "software-27"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "singleton-pattern"
+  },
+  {
+    "en": "Prototype Pattern",
+    "zh": "原型模式",
+    "domains": [
+      "software-18",
+      "software-27"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "prototype-pattern"
+  },
+  {
+    "en": "Flyweight Pattern",
+    "zh": "享元模式",
+    "domains": [
+      "software-18",
+      "software-27"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "flyweight-pattern"
+  },
+  {
+    "en": "Service Locator",
+    "zh": "服务定位器",
+    "domains": [
+      "software-18",
+      "software-27"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "service-locator"
+  },
+  {
+    "en": "Dependency Injection",
+    "zh": "依赖注入",
+    "domains": [
+      "software-18",
+      "software-27"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "dependency-injection"
+  },
+  {
+    "en": "Type Object",
+    "zh": "类型对象模式",
+    "domains": [
+      "software-18",
+      "software-27"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "type-object"
+  },
+  {
+    "en": "Dirty Flag",
+    "zh": "脏标记",
+    "domains": [
+      "software-18",
+      "software-27"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "dirty-flag"
+  },
+  {
+    "en": "Model-View-Controller",
+    "zh": "模型视图控制器",
+    "domains": [
+      "software-18",
+      "software-3",
+      "software-27",
+      "software-23"
+    ],
+    "technologies": [
+      "programming",
+      "game-engine"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "aliases": [
+      "MVC"
+    ],
+    "id": "model-view-controller"
+  },
+  {
+    "en": "Model-View-ViewModel",
+    "zh": "模型视图视图模型",
+    "domains": [
+      "software-18",
+      "software-3",
+      "software-27",
+      "software-23"
+    ],
+    "technologies": [
+      "programming",
+      "game-engine"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "aliases": [
+      "MVVM"
+    ],
+    "id": "model-view-viewmodel"
+  },
+  {
+    "en": "Data-oriented Design",
+    "zh": "面向数据设计",
+    "domains": [
+      "software-18",
+      "software-3",
+      "software-27",
+      "software-23"
+    ],
+    "technologies": [
+      "programming",
+      "game-engine"
+    ],
+    "types": [
+      "pattern",
+      "concept"
+    ],
+    "id": "data-oriented-design"
+  },
+  {
+    "en": "God Object",
+    "zh": "上帝对象",
+    "domains": [
+      "software-18",
+      "software-3",
+      "software-27",
+      "software-23",
+      "software-29"
+    ],
+    "technologies": [
+      "programming",
+      "game-engine"
+    ],
+    "types": [
+      "anti-pattern"
+    ],
+    "id": "god-object"
+  },
+  {
+    "en": "Spaghetti Code",
+    "zh": "意大利面条式代码",
+    "domains": [
+      "software-18",
+      "software-3",
+      "software-27",
+      "software-23",
+      "software-29"
+    ],
+    "technologies": [
+      "programming",
+      "game-engine"
+    ],
+    "types": [
+      "anti-pattern"
+    ],
+    "id": "spaghetti-code"
+  },
+  {
+    "en": "Golden Hammer",
+    "zh": "金锤子",
+    "domains": [
+      "software-18",
+      "software-27"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "anti-pattern"
+    ],
+    "id": "golden-hammer"
+  },
+  {
+    "en": "Shotgun Surgery",
+    "zh": "霰弹式修改",
+    "domains": [
+      "software-18",
+      "software-3",
+      "software-27",
+      "software-23"
+    ],
+    "technologies": [
+      "programming",
+      "game-engine"
+    ],
+    "types": [
+      "anti-pattern"
+    ],
+    "id": "shotgun-surgery"
+  },
+  {
+    "en": "Feature Envy",
+    "zh": "依恋情结",
+    "domains": [
+      "software-18",
+      "software-3",
+      "software-27",
+      "software-23"
+    ],
+    "technologies": [
+      "programming",
+      "game-engine"
+    ],
+    "types": [
+      "anti-pattern"
+    ],
+    "id": "feature-envy"
+  },
+  {
+    "en": "Primitive Obsession",
+    "zh": "基本类型偏执",
+    "domains": [
+      "software-18",
+      "software-3",
+      "software-27",
+      "software-23"
+    ],
+    "technologies": [
+      "programming",
+      "game-engine"
+    ],
+    "types": [
+      "anti-pattern"
+    ],
+    "id": "primitive-obsession"
+  },
+  {
+    "en": "Client-side Prediction",
+    "zh": "客户端预测",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "client-side-prediction"
+  },
+  {
+    "en": "Server Reconciliation",
+    "zh": "服务器校正",
+    "domains": [
+      "software-19",
+      "software-4",
+      "cs-33",
+      "engine-14"
+    ],
+    "technologies": [
+      "networking",
+      "game-backend"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "server-reconciliation"
+  },
+  {
+    "en": "Entity Interpolation",
+    "zh": "实体插值",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "entity-interpolation"
+  },
+  {
+    "en": "Extrapolation",
+    "zh": "外推",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "extrapolation"
+  },
+  {
+    "en": "Lag Compensation",
+    "zh": "延迟补偿",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "lag-compensation"
+  },
+  {
+    "en": "Rollback Netcode",
+    "zh": "回滚式网络同步",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "rollback-netcode"
+  },
+  {
+    "en": "Deterministic Lockstep",
+    "zh": "确定性锁步",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "deterministic-lockstep"
+  },
+  {
+    "en": "State Synchronization",
+    "zh": "状态同步",
+    "domains": [
+      "software-19",
+      "software-4",
+      "cs-33",
+      "engine-14"
+    ],
+    "technologies": [
+      "networking",
+      "game-backend"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "state-synchronization"
+  },
+  {
+    "en": "Snapshot Interpolation",
+    "zh": "快照插值",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "snapshot-interpolation"
+  },
+  {
+    "en": "Delta Compression",
+    "zh": "增量压缩",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "delta-compression"
+  },
+  {
+    "en": "Interest Management",
+    "zh": "兴趣管理",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "interest-management"
+  },
+  {
+    "en": "Network Replication",
+    "zh": "网络复制",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "network-replication"
+  },
+  {
+    "en": "Host Migration",
+    "zh": "主机迁移",
+    "domains": [
+      "software-19",
+      "software-4",
+      "cs-33",
+      "engine-14"
+    ],
+    "technologies": [
+      "networking",
+      "game-backend"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "host-migration"
+  },
+  {
+    "en": "Network Quantization",
+    "zh": "网络量化",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "network-quantization"
+  },
+  {
+    "en": "Packet Bundling",
+    "zh": "数据包合并",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "packet-bundling"
+  },
+  {
+    "en": "Remote Procedure Call",
+    "zh": "远程过程调用",
+    "domains": [
+      "software-19",
+      "software-4",
+      "cs-33",
+      "engine-14"
+    ],
+    "technologies": [
+      "networking",
+      "game-backend"
+    ],
+    "types": [
+      "technique"
+    ],
+    "aliases": [
+      "RPC"
+    ],
+    "id": "remote-procedure-call"
+  },
+  {
+    "en": "Dead Reckoning",
+    "zh": "航位推算",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "dead-reckoning"
+  },
+  {
+    "en": "Round-trip Time",
+    "zh": "往返时间",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "metric"
+    ],
+    "aliases": [
+      "RTT"
+    ],
+    "id": "round-trip-time"
+  },
+  {
+    "en": "Packet Loss Rate",
+    "zh": "丢包率",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "packet-loss-rate"
+  },
+  {
+    "en": "Jitter",
+    "zh": "网络抖动",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "jitter"
+  },
+  {
+    "en": "Tick Rate",
+    "zh": "服务器更新频率",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "tick-rate"
+  },
+  {
+    "en": "Bandwidth",
+    "zh": "带宽",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "bandwidth"
+  },
+  {
+    "en": "Network Latency",
+    "zh": "网络延迟",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "network-latency"
+  },
+  {
+    "en": "Object Pooling",
+    "zh": "对象池化",
+    "domains": [
+      "software-20",
+      "software-32"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "object-pooling"
+  },
+  {
+    "en": "Memory Pooling",
+    "zh": "内存池化",
+    "domains": [
+      "software-20",
+      "software-32"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "memory-pooling"
+  },
+  {
+    "en": "Cache Locality",
+    "zh": "缓存局部性",
+    "domains": [
+      "software-20",
+      "software-3",
+      "software-32",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "technique",
+      "concept"
+    ],
+    "id": "cache-locality"
+  },
+  {
+    "en": "Vectorization",
+    "zh": "向量化",
+    "domains": [
+      "software-20",
+      "software-32"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "vectorization"
+  },
+  {
+    "en": "Multithreading",
+    "zh": "多线程",
+    "domains": [
+      "software-20",
+      "software-32"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "multithreading"
+  },
+  {
+    "en": "Task Parallelism",
+    "zh": "任务并行",
+    "domains": [
+      "software-20",
+      "software-32"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "task-parallelism"
+  },
+  {
+    "en": "Data Parallelism",
+    "zh": "数据并行",
+    "domains": [
+      "software-20",
+      "software-32"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "data-parallelism"
+  },
+  {
+    "en": "Time Slicing",
+    "zh": "时间分片",
+    "domains": [
+      "software-20",
+      "software-32"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "time-slicing"
+  },
+  {
+    "en": "Memoization",
+    "zh": "记忆化",
+    "domains": [
+      "software-20",
+      "software-3",
+      "software-32",
+      "software-23",
+      "cs-24"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "memoization"
+  },
+  {
+    "en": "Structure of Arrays",
+    "zh": "数组组成的结构体",
+    "domains": [
+      "software-20",
+      "software-32"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "aliases": [
+      "SoA"
+    ],
+    "id": "structure-of-arrays"
+  },
+  {
+    "en": "Array of Structures",
+    "zh": "结构体数组布局",
+    "domains": [
+      "software-20",
+      "software-32"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "aliases": [
+      "AoS"
+    ],
+    "id": "array-of-structures"
+  },
+  {
+    "en": "Lock-free Programming",
+    "zh": "无锁编程",
+    "domains": [
+      "software-20",
+      "software-32"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "lock-free-programming"
+  },
+  {
+    "en": "Incremental Garbage Collection",
+    "zh": "增量垃圾回收",
+    "domains": [
+      "software-20",
+      "software-32"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "incremental-garbage-collection"
+  },
+  {
+    "en": "Stack Allocation",
+    "zh": "栈分配",
+    "domains": [
+      "software-20",
+      "software-c-2",
+      "software-3",
+      "software-32",
+      "software-c-5",
+      "software-23"
+    ],
+    "technologies": [
+      "csharp",
+      "programming"
+    ],
+    "types": [
+      "technique",
+      "concept"
+    ],
+    "aliases": [
+      "stackalloc"
+    ],
+    "id": "stack-allocation"
+  },
+  {
+    "en": "Work Stealing",
+    "zh": "工作窃取",
+    "domains": [
+      "software-20",
+      "software-32"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "work-stealing"
+  },
+  {
+    "en": "Frame Time",
+    "zh": "帧耗时",
+    "domains": [
+      "software-20",
+      "software-32"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "frame-time"
+  },
+  {
+    "en": "Frames Per Second",
+    "zh": "每秒帧数",
+    "domains": [
+      "software-20",
+      "software-32"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "aliases": [
+      "FPS"
+    ],
+    "id": "frames-per-second"
+  },
+  {
+    "en": "Memory Footprint",
+    "zh": "内存占用",
+    "domains": [
+      "software-20",
+      "software-32"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "memory-footprint"
+  },
+  {
+    "en": "CPU Utilization",
+    "zh": "处理器利用率",
+    "domains": [
+      "software-20",
+      "software-32"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "cpu-utilization"
+  },
+  {
+    "en": "Allocation Rate",
+    "zh": "内存分配速率",
+    "domains": [
+      "software-20",
+      "software-32"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "allocation-rate"
+  },
+  {
+    "en": "Garbage Collection Pause",
+    "zh": "垃圾回收暂停时间",
+    "domains": [
+      "software-20",
+      "software-32"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "garbage-collection-pause"
+  },
+  {
+    "en": "Frame Budget",
+    "zh": "帧时间预算",
+    "domains": [
+      "software-20",
+      "software-32"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "frame-budget"
+  },
+  {
+    "en": "Debugger",
+    "zh": "调试器",
+    "domains": [
+      "software-21"
+    ],
+    "technologies": [],
+    "types": [
+      "tool"
+    ],
+    "id": "debugger"
+  },
+  {
+    "en": "Profiler",
+    "zh": "性能分析器",
+    "domains": [
+      "software-21"
+    ],
+    "technologies": [],
+    "types": [
+      "tool"
+    ],
+    "id": "profiler"
+  },
+  {
+    "en": "Frame Debugger",
+    "zh": "帧调试器",
+    "domains": [
+      "software-21"
+    ],
+    "technologies": [],
+    "types": [
+      "tool"
+    ],
+    "id": "frame-debugger"
+  },
+  {
+    "en": "Memory Profiler",
+    "zh": "内存分析器",
+    "domains": [
+      "software-21"
+    ],
+    "technologies": [],
+    "types": [
+      "tool"
+    ],
+    "id": "memory-profiler"
+  },
+  {
+    "en": "Level Editor",
+    "zh": "关卡编辑器",
+    "domains": [
+      "software-21",
+      "gamedesign-30"
+    ],
+    "technologies": [],
+    "types": [
+      "tool",
+      "game-tag"
+    ],
+    "id": "level-editor"
+  },
+  {
+    "en": "Scene Editor",
+    "zh": "场景编辑器",
+    "domains": [
+      "software-21"
+    ],
+    "technologies": [],
+    "types": [
+      "tool"
+    ],
+    "id": "scene-editor"
+  },
+  {
+    "en": "Inspector",
+    "zh": "检查器",
+    "domains": [
+      "software-21"
+    ],
+    "technologies": [],
+    "types": [
+      "tool"
+    ],
+    "id": "inspector"
+  },
+  {
+    "en": "Developer Console",
+    "zh": "开发者控制台",
+    "domains": [
+      "software-21"
+    ],
+    "technologies": [],
+    "types": [
+      "tool"
+    ],
+    "id": "developer-console"
+  },
+  {
+    "en": "Asset Importer",
+    "zh": "资源导入器",
+    "domains": [
+      "software-21"
+    ],
+    "technologies": [],
+    "types": [
+      "tool"
+    ],
+    "id": "asset-importer"
+  }
+]

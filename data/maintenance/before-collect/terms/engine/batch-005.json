@@ -1,0 +1,1157 @@
+[
+  {
+    "en": "Packed Mask Map",
+    "zh": "打包遮罩贴图",
+    "domains": [
+      "engine-2",
+      "engine-20"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "packed-mask-map"
+  },
+  {
+    "en": "Detail Normal Map",
+    "zh": "细节法线贴图",
+    "domains": [
+      "engine-2",
+      "engine-20"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "detail-normal-map"
+  },
+  {
+    "en": "Dissolve Mask",
+    "zh": "溶解遮罩",
+    "domains": [
+      "engine-2",
+      "engine-20"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "dissolve-mask"
+  },
+  {
+    "en": "Vector Displacement Map",
+    "zh": "矢量置换贴图",
+    "domains": [
+      "engine-2",
+      "engine-20"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "vector-displacement-map"
+  },
+  {
+    "en": "Signed Normalized Format",
+    "zh": "有符号归一化格式",
+    "domains": [
+      "engine-2",
+      "engine-20"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "signed-normalized-format"
+  },
+  {
+    "en": "Unsigned Normalized Format",
+    "zh": "无符号归一化格式",
+    "domains": [
+      "engine-2",
+      "engine-20"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "unsigned-normalized-format"
+  },
+  {
+    "en": "Procedural Content Generation",
+    "zh": "程序化内容生成",
+    "domains": [
+      "engine-10",
+      "ai-31"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "procedural-content-generation"
+  },
+  {
+    "en": "AI-Assisted Content Generation",
+    "zh": "AI辅助内容生成",
+    "domains": [
+      "engine-10",
+      "ai-31"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "ai-assisted-content-generation"
+  },
+  {
+    "en": "Procedural Quest Generation",
+    "zh": "程序化任务生成",
+    "domains": [
+      "engine-10",
+      "ai-31"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "procedural-quest-generation"
+  },
+  {
+    "en": "Procedural Narrative Generation",
+    "zh": "程序化叙事生成",
+    "domains": [
+      "engine-10",
+      "ai-31"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "procedural-narrative-generation"
+  },
+  {
+    "en": "Procedural Dungeon Generation",
+    "zh": "程序化地牢生成",
+    "domains": [
+      "engine-10",
+      "ai-31"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "procedural-dungeon-generation"
+  },
+  {
+    "en": "Generative Grammar",
+    "zh": "生成文法",
+    "domains": [
+      "engine-10",
+      "ai-31"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "generative-grammar"
+  },
+  {
+    "en": "Search-Based Procedural Content Generation",
+    "zh": "基于搜索的程序化内容生成",
+    "domains": [
+      "engine-10",
+      "ai-31"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "search-based-procedural-content-generation"
+  },
+  {
+    "en": "Quality-Diversity Algorithm",
+    "zh": "质量多样性算法",
+    "domains": [
+      "engine-10",
+      "ai-31"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "quality-diversity-algorithm"
+  },
+  {
+    "en": "Novelty Search",
+    "zh": "新颖性搜索",
+    "domains": [
+      "engine-10",
+      "ai-31"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "novelty-search"
+  },
+  {
+    "en": "Interactive Evolutionary Computation",
+    "zh": "交互式进化计算",
+    "domains": [
+      "engine-10",
+      "ai-31"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "interactive-evolutionary-computation"
+  },
+  {
+    "en": "Arc Teleportation",
+    "zh": "弧线传送",
+    "domains": [
+      "engine-36"
+    ],
+    "technologies": [
+      "vr"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "arc-teleportation"
+  },
+  {
+    "en": "Blink Teleportation",
+    "zh": "闪现传送",
+    "domains": [
+      "engine-36"
+    ],
+    "technologies": [
+      "vr"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "blink-teleportation"
+  },
+  {
+    "en": "Teleport Anchor",
+    "zh": "传送锚点",
+    "domains": [
+      "engine-36"
+    ],
+    "technologies": [
+      "vr"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "teleport-anchor"
+  },
+  {
+    "en": "Teleportation Area",
+    "zh": "传送区域",
+    "domains": [
+      "engine-36"
+    ],
+    "technologies": [
+      "vr"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "teleportation-area"
+  },
+  {
+    "en": "Teleport Reticle",
+    "zh": "传送准星",
+    "domains": [
+      "engine-36"
+    ],
+    "technologies": [
+      "vr"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "teleport-reticle"
+  },
+  {
+    "en": "Head-Tracked Binaural Audio",
+    "zh": "头部追踪双耳音频",
+    "domains": [
+      "engine-42"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "head-tracked-binaural-audio"
+  },
+  {
+    "en": "Higher-Order Ambisonics",
+    "zh": "高阶全景声",
+    "domains": [
+      "engine-42"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "higher-order-ambisonics"
+  },
+  {
+    "en": "Binaural Room Impulse Response",
+    "zh": "双耳房间脉冲响应",
+    "domains": [
+      "engine-42"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "binaural-room-impulse-response"
+  },
+  {
+    "en": "Near-Field Compensation",
+    "zh": "近场补偿",
+    "domains": [
+      "engine-42"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "near-field-compensation"
+  },
+  {
+    "en": "Soundfield Rotation",
+    "zh": "声场旋转",
+    "domains": [
+      "engine-42"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "soundfield-rotation"
+  },
+  {
+    "en": "Full Body Illusion",
+    "zh": "全身错觉",
+    "domains": [
+      "engine-25"
+    ],
+    "technologies": [
+      "vr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "full-body-illusion"
+  },
+  {
+    "en": "Visuotactile Synchrony",
+    "zh": "视触觉同步",
+    "domains": [
+      "engine-25"
+    ],
+    "technologies": [
+      "vr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "visuotactile-synchrony"
+  },
+  {
+    "en": "Visuomotor Synchrony",
+    "zh": "视动同步",
+    "domains": [
+      "engine-25"
+    ],
+    "technologies": [
+      "vr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "visuomotor-synchrony"
+  },
+  {
+    "en": "Body Ownership Illusion",
+    "zh": "身体所有权错觉",
+    "domains": [
+      "engine-25"
+    ],
+    "technologies": [
+      "vr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "body-ownership-illusion"
+  },
+  {
+    "en": "Simulator Sickness Questionnaire",
+    "zh": "模拟器晕动症问卷",
+    "domains": [
+      "engine-37"
+    ],
+    "technologies": [
+      "vr"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "simulator-sickness-questionnaire"
+  },
+  {
+    "en": "Fast Motion Sickness Scale",
+    "zh": "快速晕动症量表",
+    "domains": [
+      "engine-37"
+    ],
+    "technologies": [
+      "vr"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "fast-motion-sickness-scale"
+  },
+  {
+    "en": "Virtual Reality Sickness Questionnaire",
+    "zh": "虚拟现实晕动症问卷",
+    "domains": [
+      "engine-37"
+    ],
+    "technologies": [
+      "vr"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "virtual-reality-sickness-questionnaire"
+  },
+  {
+    "en": "Cinemachine Confiner 2D",
+    "zh": "二维摄像机限制器",
+    "domains": [
+      "engine-cinemachine"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "cinemachine-confiner-2d"
+  },
+  {
+    "en": "Cinemachine Deoccluder",
+    "zh": "摄像机遮挡消除器",
+    "domains": [
+      "engine-cinemachine"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "cinemachine-deoccluder"
+  },
+  {
+    "en": "Timeline Clip",
+    "zh": "时间轴片段",
+    "domains": [
+      "engine-timeline"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "timeline-clip"
+  },
+  {
+    "en": "Rig Hierarchy",
+    "zh": "绑定层级",
+    "domains": [
+      "engine-control-rig"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "animation"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "rig-hierarchy"
+  },
+  {
+    "en": "Rig Unit",
+    "zh": "绑定单元",
+    "domains": [
+      "engine-control-rig"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "rig-unit"
+  },
+  {
+    "en": "Control Rig Component",
+    "zh": "控制绑定组件",
+    "domains": [
+      "engine-control-rig"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "control-rig-component"
+  },
+  {
+    "en": "Backwards Solve",
+    "zh": "反向解算",
+    "domains": [
+      "engine-control-rig"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "backwards-solve"
+  },
+  {
+    "en": "Forwards Solve",
+    "zh": "正向解算",
+    "domains": [
+      "engine-control-rig"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "forwards-solve"
+  },
+  {
+    "en": "Nanite Virtualized Geometry",
+    "zh": "Nanite虚拟几何体",
+    "domains": [
+      "engine-nanite"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "3d"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "nanite-virtualized-geometry"
+  },
+  {
+    "en": "Nanite Fallback Mesh",
+    "zh": "Nanite回退网格",
+    "domains": [
+      "engine-nanite"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "nanite-fallback-mesh"
+  },
+  {
+    "en": "Nanite Cluster",
+    "zh": "Nanite簇",
+    "domains": [
+      "engine-nanite"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "nanite-cluster"
+  },
+  {
+    "en": "Nanite Streaming Pool",
+    "zh": "Nanite流送池",
+    "domains": [
+      "engine-nanite"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "nanite-streaming-pool"
+  },
+  {
+    "en": "Nanite Displaced Mesh",
+    "zh": "Nanite置换网格",
+    "domains": [
+      "engine-nanite"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "nanite-displaced-mesh"
+  },
+  {
+    "en": "Lumen Global Illumination",
+    "zh": "Lumen全局光照",
+    "domains": [
+      "engine-lumen"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "lumen-global-illumination"
+  },
+  {
+    "en": "Lumen Reflections",
+    "zh": "Lumen反射",
+    "domains": [
+      "engine-lumen"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "lumen-reflections"
+  },
+  {
+    "en": "Lumen Scene",
+    "zh": "Lumen场景",
+    "domains": [
+      "engine-lumen"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "lumen-scene"
+  },
+  {
+    "en": "Lumen Surface Cache",
+    "zh": "Lumen表面缓存",
+    "domains": [
+      "engine-lumen"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "lumen-surface-cache"
+  },
+  {
+    "en": "Lumen Card",
+    "zh": "Lumen卡片",
+    "domains": [
+      "engine-lumen"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "lumen-card"
+  },
+  {
+    "en": "Lumen Screen Probe Gather",
+    "zh": "Lumen屏幕探针收集",
+    "domains": [
+      "engine-lumen"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "lumen-screen-probe-gather"
+  },
+  {
+    "en": "Texture Map",
+    "zh": "贴图",
+    "domains": [
+      "engine-18",
+      "visual-61",
+      "visual-60",
+      "graphics-62"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "asset"
+    ],
+    "aliases": [
+      "Texture",
+      "纹理"
+    ],
+    "id": "texture-map"
+  },
+  {
+    "en": "Resource",
+    "zh": "资源基类",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "resource"
+  },
+  {
+    "en": "RefCounted",
+    "zh": "引用计数对象",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "refcounted"
+  },
+  {
+    "en": "Object",
+    "zh": "对象基类",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "object"
+  },
+  {
+    "en": "Engine",
+    "zh": "引擎单例",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "engine"
+  },
+  {
+    "en": "DisplayServer",
+    "zh": "显示服务器",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "displayserver"
+  },
+  {
+    "en": "RenderingServer",
+    "zh": "渲染服务器",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "renderingserver"
+  },
+  {
+    "en": "PhysicsServer3D",
+    "zh": "三维物理服务器",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "physicsserver3d"
+  },
+  {
+    "en": "PhysicsServer2D",
+    "zh": "二维物理服务器",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "physicsserver2d"
+  },
+  {
+    "en": "AudioServer",
+    "zh": "音频服务器",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "audioserver"
+  },
+  {
+    "en": "InputEventMouseButton",
+    "zh": "鼠标按键事件",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "inputeventmousebutton"
+  },
+  {
+    "en": "InputEventJoypadButton",
+    "zh": "手柄按键事件",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "inputeventjoypadbutton"
+  },
+  {
+    "en": "InputEventJoypadMotion",
+    "zh": "手柄轴事件",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "inputeventjoypadmotion"
+  },
+  {
+    "en": "Timer",
+    "zh": "计时器节点",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "timer"
+  },
+  {
+    "en": "HTTPRequest",
+    "zh": "HTTP 请求节点",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "httprequest"
+  },
+  {
+    "en": "WebSocketPeer",
+    "zh": "WebSocket 对等端",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "websocketpeer"
+  },
+  {
+    "en": "TCPServer",
+    "zh": "TCP 服务器",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "tcpserver"
+  },
+  {
+    "en": "TCPStream",
+    "zh": "TCP 数据流",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "tcpstream"
+  },
+  {
+    "en": "UDPServer",
+    "zh": "UDP 服务器",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "udpserver"
+  },
+  {
+    "en": "PacketPeerUDP",
+    "zh": "UDP 数据包对等端",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "packetpeerudp"
+  },
+  {
+    "en": "MultiplayerAPI",
+    "zh": "多人游戏 API",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "multiplayerapi"
+  },
+  {
+    "en": "ENetMultiplayerPeer",
+    "zh": "ENet 多人对等端",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "enetmultiplayerpeer"
+  },
+  {
+    "en": "SceneMultiplayer",
+    "zh": "场景多人管理器",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "scenemultiplayer"
+  },
+  {
+    "en": "AnimationPlayer",
+    "zh": "动画播放器",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "animationplayer"
+  },
+  {
+    "en": "AnimationMixer",
+    "zh": "动画混合器",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "animationmixer"
+  },
+  {
+    "en": "AnimationNode",
+    "zh": "动画节点基类",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "animationnode"
+  },
+  {
+    "en": "AnimationNodeBlendTree",
+    "zh": "动画混合树",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "animationnodeblendtree"
+  },
+  {
+    "en": "AnimationNodeStateMachine",
+    "zh": "动画状态机节点",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "animationnodestatemachine"
+  }
+]

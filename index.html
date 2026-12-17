@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>土壤</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<script defer src="i18n.js"></script>
+<script defer src="app.js"></script>
+<body>
+<nav aria-label="浏览方式">
+<button>知识领域</button><button>技术栈</button><button>A–Z</button><button>类型</button><button>随机</button>
+<div class="search" role="search">
+<select id="scope" aria-label="搜索范围"><option value="all">全库</option><option value="current">当前分类</option></select>
+<input type="search" id="query" placeholder="搜索中英文、别名或缩写" aria-label="搜索术语" autocomplete="off" spellcheck="false">
+<kbd>Ctrl K</kbd>
+</div>
+</nav>
+<aside aria-label="分类"></aside>
+<main>
+<header>
+<div class="line"><h1>载入中…</h1><span id="count" aria-live="polite"></span><button id="again" hidden>重新随机</button>
+<div class="space"></div><button id="stars">☆ 仅收藏</button><button id="theme"></button></div>
+<div class="line">
+<div class="group" id="layout"><button>列表</button><button>标签</button></div>
+<div class="group" id="lang"><button>中英</button><button>中文</button><button>English</button></div>
+<select id="size" aria-label="每页数量"><option value="100">100 / 页</option><option value="200">200 / 页</option><option value="500">500 / 页</option></select>
+<div class="space"></div>
+<button id="copy">复制本页</button>
+<select id="export" aria-label="导出当前结果"><option value="">导出当前结果</option><option>JSON</option><option>CSV</option><option>Markdown</option></select>
+</div>
+</header>
+<section></section>
+<div id="pages" aria-label="分页"></div>
+</main>
+</body></html>

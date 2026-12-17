@@ -1,0 +1,1122 @@
+[
+  {
+    "en": "ETag",
+    "zh": "ETag标记",
+    "domains": [
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "etag"
+  },
+  {
+    "en": "Conditional Request",
+    "zh": "条件请求",
+    "domains": [
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "conditional-request"
+  },
+  {
+    "en": "HTTP/2 Stream",
+    "zh": "HTTP2流",
+    "domains": [
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "http-2-stream"
+  },
+  {
+    "en": "HTTP/2 Multiplexing",
+    "zh": "HTTP2多路复用",
+    "domains": [
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "http-2-multiplexing"
+  },
+  {
+    "en": "HTTP/3",
+    "zh": "HTTP3协议",
+    "domains": [
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "http-3"
+  },
+  {
+    "en": "QUIC Stream",
+    "zh": "QUIC流",
+    "domains": [
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "quic-stream"
+  },
+  {
+    "en": "Task Graph",
+    "zh": "任务图",
+    "domains": [
+      "cs-36"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "task-graph"
+  },
+  {
+    "en": "Parallel Region",
+    "zh": "并行区域",
+    "domains": [
+      "cs-36"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "parallel-region"
+  },
+  {
+    "en": "Barrier Elimination",
+    "zh": "屏障消除",
+    "domains": [
+      "cs-36"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "barrier-elimination"
+  },
+  {
+    "en": "Reduction Operation",
+    "zh": "归约操作",
+    "domains": [
+      "cs-36"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "reduction-operation"
+  },
+  {
+    "en": "Prefix Scan",
+    "zh": "前缀扫描",
+    "domains": [
+      "cs-36"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "prefix-scan"
+  },
+  {
+    "en": "Map Operation",
+    "zh": "映射操作",
+    "domains": [
+      "cs-36"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "map-operation"
+  },
+  {
+    "en": "Stencil Computation",
+    "zh": "模板计算",
+    "domains": [
+      "cs-36"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "stencil-computation"
+  },
+  {
+    "en": "Embarrassingly Parallel",
+    "zh": "易并行问题",
+    "domains": [
+      "cs-36"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "embarrassingly-parallel"
+  },
+  {
+    "en": "Leveled Compaction",
+    "zh": "分层压实",
+    "domains": [
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "leveled-compaction"
+  },
+  {
+    "en": "Tiered Compaction",
+    "zh": "分级压实",
+    "domains": [
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "tiered-compaction"
+  },
+  {
+    "en": "Write Buffer",
+    "zh": "写缓冲",
+    "domains": [
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "write-buffer"
+  },
+  {
+    "en": "WAL Segment",
+    "zh": "WAL段",
+    "domains": [
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "wal-segment"
+  },
+  {
+    "en": "Log Sequence Number",
+    "zh": "日志序列号",
+    "domains": [
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "log-sequence-number"
+  },
+  {
+    "en": "Checkpoint Record",
+    "zh": "检查点记录",
+    "domains": [
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "checkpoint-record"
+  },
+  {
+    "en": "MVCC Version",
+    "zh": "多版本版本",
+    "domains": [
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "mvcc-version"
+  },
+  {
+    "en": "Transaction ID",
+    "zh": "事务标识",
+    "domains": [
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "transaction-id"
+  },
+  {
+    "en": "Visibility Snapshot",
+    "zh": "可见性快照",
+    "domains": [
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "visibility-snapshot"
+  },
+  {
+    "en": "Vacuum Process",
+    "zh": "清理进程",
+    "domains": [
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "vacuum-process"
+  },
+  {
+    "en": "Tuple Version",
+    "zh": "元组版本",
+    "domains": [
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "tuple-version"
+  },
+  {
+    "en": "Table Bloat",
+    "zh": "表膨胀",
+    "domains": [
+      "cs-34"
+    ],
+    "technologies": [
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "table-bloat"
+  },
+  {
+    "en": "Distributed Commit",
+    "zh": "分布式提交",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "distributed-commit"
+  },
+  {
+    "en": "Coordinator Recovery",
+    "zh": "协调者恢复",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "coordinator-recovery"
+  },
+  {
+    "en": "Transaction Timeout",
+    "zh": "事务超时",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "transaction-timeout"
+  },
+  {
+    "en": "Transaction Retry",
+    "zh": "事务重试",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "transaction-retry"
+  },
+  {
+    "en": "Commit Record",
+    "zh": "提交记录",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "commit-record"
+  },
+  {
+    "en": "Prepare Record",
+    "zh": "准备记录",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "prepare-record"
+  },
+  {
+    "en": "Heuristic Commit",
+    "zh": "启发式提交",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "heuristic-commit"
+  },
+  {
+    "en": "Heuristic Rollback",
+    "zh": "启发式回滚",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "heuristic-rollback"
+  },
+  {
+    "en": "Global Transaction",
+    "zh": "全局事务",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "global-transaction"
+  },
+  {
+    "en": "Distributed Deadlock",
+    "zh": "分布式死锁",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "distributed-deadlock"
+  },
+  {
+    "en": "Lock Manager",
+    "zh": "锁管理器",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "lock-manager"
+  },
+  {
+    "en": "Lease Based Lock",
+    "zh": "租约锁",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "lease-based-lock"
+  },
+  {
+    "en": "Fencing Lease",
+    "zh": "栅栏租约",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "fencing-lease"
+  },
+  {
+    "en": "Transaction Saga",
+    "zh": "事务Saga",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "transaction-saga"
+  },
+  {
+    "en": "Compensation Action",
+    "zh": "补偿动作",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "compensation-action"
+  },
+  {
+    "en": "Retryable Operation",
+    "zh": "可重试操作",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "retryable-operation"
+  },
+  {
+    "en": "Idempotent Operation",
+    "zh": "幂等操作",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "idempotent-operation"
+  },
+  {
+    "en": "Atomic Commit",
+    "zh": "原子提交",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "atomic-commit"
+  },
+  {
+    "en": "Recovery Coordinator",
+    "zh": "恢复协调器",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "recovery-coordinator"
+  },
+  {
+    "en": "Forward Proxy",
+    "zh": "正向代理",
+    "domains": [
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "forward-proxy"
+  },
+  {
+    "en": "Transparent Proxy",
+    "zh": "透明代理",
+    "domains": [
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "transparent-proxy"
+  },
+  {
+    "en": "Proxy Protocol",
+    "zh": "代理协议",
+    "domains": [
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "proxy-protocol"
+  },
+  {
+    "en": "Connection Draining",
+    "zh": "连接排空",
+    "domains": [
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "connection-draining"
+  },
+  {
+    "en": "Keepalive Timeout",
+    "zh": "保活超时",
+    "domains": [
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "keepalive-timeout"
+  },
+  {
+    "en": "Idle Timeout",
+    "zh": "空闲超时",
+    "domains": [
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "idle-timeout"
+  },
+  {
+    "en": "Request Routing",
+    "zh": "请求路由",
+    "domains": [
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "request-routing"
+  },
+  {
+    "en": "Header Routing",
+    "zh": "请求头路由",
+    "domains": [
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "header-routing"
+  },
+  {
+    "en": "Path Routing",
+    "zh": "路径路由",
+    "domains": [
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "path-routing"
+  },
+  {
+    "en": "Process Supervisor",
+    "zh": "进程监管器",
+    "domains": [
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "process-supervisor"
+  },
+  {
+    "en": "Service Unit",
+    "zh": "服务单元",
+    "domains": [
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "service-unit"
+  },
+  {
+    "en": "Unit Dependency",
+    "zh": "单元依赖",
+    "domains": [
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "unit-dependency"
+  },
+  {
+    "en": "Restart Policy",
+    "zh": "重启策略",
+    "domains": [
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "restart-policy"
+  },
+  {
+    "en": "Resource Limit",
+    "zh": "资源限制",
+    "domains": [
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "resource-limit"
+  },
+  {
+    "en": "File Descriptor Limit",
+    "zh": "文件描述符限制",
+    "domains": [
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "file-descriptor-limit"
+  },
+  {
+    "en": "Core Limit",
+    "zh": "核心转储限制",
+    "domains": [
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "core-limit"
+  },
+  {
+    "en": "Process Priority",
+    "zh": "进程优先级",
+    "domains": [
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "process-priority"
+  },
+  {
+    "en": "CPU Quota",
+    "zh": "CPU配额",
+    "domains": [
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cpu-quota"
+  },
+  {
+    "en": "IEEE 754",
+    "zh": "IEEE 754 浮点数标准",
+    "domains": [
+      "cs-31"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "ieee-754"
+  },
+  {
+    "en": "MapReduce",
+    "zh": "映射归约",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "framework"
+    ],
+    "id": "mapreduce"
+  },
+  {
+    "en": "SIMD lane",
+    "zh": "SIMD 通道",
+    "domains": [
+      "cs-31"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "simd-lane"
+  },
+  {
+    "en": "ELF",
+    "zh": "ELF 可执行与可链接格式",
+    "domains": [
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "elf"
+  },
+  {
+    "en": "Mach-O",
+    "zh": "Mach-O 文件格式",
+    "domains": [
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "mach-o"
+  },
+  {
+    "en": "Portable Executable",
+    "zh": "PE 可移植可执行文件格式",
+    "domains": [
+      "cs-30"
+    ],
+    "technologies": [
+      "operating-system"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "portable-executable"
+  },
+  {
+    "en": "WebAssembly",
+    "zh": "网页汇编",
+    "domains": [
+      "cs-32"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "webassembly"
+  },
+  {
+    "en": "Pratt parser",
+    "zh": "Pratt 分析器",
+    "domains": [
+      "cs-32"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "pratt-parser"
+  },
+  {
+    "en": "LL parser",
+    "zh": "LL 分析器",
+    "domains": [
+      "cs-32"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "ll-parser"
+  },
+  {
+    "en": "LR parser",
+    "zh": "LR 分析器",
+    "domains": [
+      "cs-32"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "lr-parser"
+  },
+  {
+    "en": "LALR parser",
+    "zh": "LALR 分析器",
+    "domains": [
+      "cs-32"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "lalr-parser"
+  },
+  {
+    "en": "packrat parser",
+    "zh": "Packrat 分析器",
+    "domains": [
+      "cs-32"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "packrat-parser"
+  },
+  {
+    "en": "Central Processing Unit",
+    "zh": "中央处理器",
+    "domains": [
+      "cs-31"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "central-processing-unit"
+  },
+  {
+    "en": "Reduced Instruction Set Computer",
+    "zh": "精简指令集计算机",
+    "domains": [
+      "cs-31"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "reduced-instruction-set-computer"
+  },
+  {
+    "en": "Complex Instruction Set Computer",
+    "zh": "复杂指令集计算机",
+    "domains": [
+      "cs-31"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "complex-instruction-set-computer"
+  },
+  {
+    "en": "Very Long Instruction Word",
+    "zh": "超长指令字",
+    "domains": [
+      "cs-31"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "very-long-instruction-word"
+  },
+  {
+    "en": "Single Instruction Multiple Data",
+    "zh": "单指令多数据",
+    "domains": [
+      "cs-31"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "single-instruction-multiple-data"
+  }
+]

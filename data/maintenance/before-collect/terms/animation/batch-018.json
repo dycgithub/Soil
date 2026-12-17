@@ -1,0 +1,962 @@
+[
+  {
+    "en": "Nose Deformation",
+    "zh": "鼻部形变",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "nose-deformation"
+  },
+  {
+    "en": "Brow Deformation",
+    "zh": "眉部形变",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "brow-deformation"
+  },
+  {
+    "en": "Corrective Pose",
+    "zh": "校正姿态",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "corrective-pose"
+  },
+  {
+    "en": "Pose Driver",
+    "zh": "姿态驱动",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "pose-driver"
+  },
+  {
+    "en": "Driver Shape",
+    "zh": "驱动形状",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "driver-shape"
+  },
+  {
+    "en": "Blendshape Range",
+    "zh": "混合形状范围",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "blendshape-range"
+  },
+  {
+    "en": "Deformation Weight",
+    "zh": "形变权重",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "deformation-weight"
+  },
+  {
+    "en": "Procedural Motion",
+    "zh": "程序化运动",
+    "domains": [
+      "animation-24"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "procedural-motion"
+  },
+  {
+    "en": "Procedural Walk",
+    "zh": "程序化行走",
+    "domains": [
+      "animation-24"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "procedural-walk"
+  },
+  {
+    "en": "Procedural Locomotion",
+    "zh": "程序化移动",
+    "domains": [
+      "animation-24"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "procedural-locomotion"
+  },
+  {
+    "en": "Procedural Pose",
+    "zh": "程序化姿态",
+    "domains": [
+      "animation-24"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "procedural-pose"
+  },
+  {
+    "en": "Procedural Gesture",
+    "zh": "程序化手势",
+    "domains": [
+      "animation-24"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "procedural-gesture"
+  },
+  {
+    "en": "Procedural Look At",
+    "zh": "程序化注视",
+    "domains": [
+      "animation-24"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "procedural-look-at"
+  },
+  {
+    "en": "Procedural Aim",
+    "zh": "程序化瞄准",
+    "domains": [
+      "animation-24"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "procedural-aim"
+  },
+  {
+    "en": "Procedural Recoil",
+    "zh": "程序化后坐",
+    "domains": [
+      "animation-24"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "procedural-recoil"
+  },
+  {
+    "en": "Procedural Shake",
+    "zh": "程序化震动",
+    "domains": [
+      "animation-24"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "procedural-shake"
+  },
+  {
+    "en": "Procedural Sway",
+    "zh": "程序化摇曳",
+    "domains": [
+      "animation-24"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "procedural-sway"
+  },
+  {
+    "en": "Procedural Secondary Motion",
+    "zh": "程序化次级运动",
+    "domains": [
+      "animation-24"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "procedural-secondary-motion"
+  },
+  {
+    "en": "Noise Motion",
+    "zh": "噪声运动",
+    "domains": [
+      "animation-24"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "noise-motion"
+  },
+  {
+    "en": "Perlin Motion",
+    "zh": "柏林噪声运动",
+    "domains": [
+      "animation-24"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "perlin-motion"
+  },
+  {
+    "en": "Fractal Motion",
+    "zh": "分形运动",
+    "domains": [
+      "animation-24"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "fractal-motion"
+  },
+  {
+    "en": "Randomized Motion",
+    "zh": "随机化运动",
+    "domains": [
+      "animation-24"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "randomized-motion"
+  },
+  {
+    "en": "Constraint Motion",
+    "zh": "约束运动",
+    "domains": [
+      "animation-24"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "constraint-motion"
+  },
+  {
+    "en": "Target Motion",
+    "zh": "目标运动",
+    "domains": [
+      "animation-24"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "target-motion"
+  },
+  {
+    "en": "Spline Following",
+    "zh": "样条跟随",
+    "domains": [
+      "animation-24"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "spline-following"
+  },
+  {
+    "en": "Waypoint Motion",
+    "zh": "路点运动",
+    "domains": [
+      "animation-24"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "waypoint-motion"
+  },
+  {
+    "en": "Formation Motion",
+    "zh": "编队运动",
+    "domains": [
+      "animation-24"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "formation-motion"
+  },
+  {
+    "en": "Crowd Motion",
+    "zh": "群体运动",
+    "domains": [
+      "animation-24"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "crowd-motion"
+  },
+  {
+    "en": "Agent Motion",
+    "zh": "智能体运动",
+    "domains": [
+      "animation-24"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "agent-motion"
+  },
+  {
+    "en": "Velocity Matching",
+    "zh": "速度匹配",
+    "domains": [
+      "animation-24"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "velocity-matching"
+  },
+  {
+    "en": "Position Matching",
+    "zh": "位置匹配",
+    "domains": [
+      "animation-24"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "position-matching"
+  },
+  {
+    "en": "Orientation Matching",
+    "zh": "朝向匹配",
+    "domains": [
+      "animation-24"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "orientation-matching"
+  },
+  {
+    "en": "Lookahead Steering",
+    "zh": "前视转向",
+    "domains": [
+      "animation-24"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "lookahead-steering"
+  },
+  {
+    "en": "Acceleration Limit",
+    "zh": "加速度限制",
+    "domains": [
+      "animation-24"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "acceleration-limit"
+  },
+  {
+    "en": "Speed Limit",
+    "zh": "速度限制",
+    "domains": [
+      "animation-24"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "speed-limit"
+  },
+  {
+    "en": "Banking",
+    "zh": "倾侧转弯",
+    "domains": [
+      "animation-24"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "banking"
+  },
+  {
+    "en": "Ground Alignment",
+    "zh": "地面对齐",
+    "domains": [
+      "animation-24"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ground-alignment"
+  },
+  {
+    "en": "Slope Alignment",
+    "zh": "坡面对齐",
+    "domains": [
+      "animation-24"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "slope-alignment"
+  },
+  {
+    "en": "CCD IK",
+    "zh": "循环坐标下降逆解",
+    "domains": [
+      "animation-24"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ccd-ik"
+  },
+  {
+    "en": "FABRIK IK",
+    "zh": "FABRIK逆解",
+    "domains": [
+      "animation-24"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "fabrik-ik"
+  },
+  {
+    "en": "Constraint Rigging",
+    "zh": "约束绑定",
+    "domains": [
+      "animation-24"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "constraint-rigging"
+  },
+  {
+    "en": "Runtime Retargeting",
+    "zh": "运行时重定向",
+    "domains": [
+      "animation-24"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "runtime-retargeting"
+  },
+  {
+    "en": "Motion Retargeting",
+    "zh": "动作重定向",
+    "domains": [
+      "animation-24"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "motion-retargeting"
+  },
+  {
+    "en": "Pose Retargeting",
+    "zh": "姿态重定向",
+    "domains": [
+      "animation-24"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "pose-retargeting"
+  },
+  {
+    "en": "Animation Warping",
+    "zh": "动画扭曲",
+    "domains": [
+      "animation-24"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "animation-warping"
+  },
+  {
+    "en": "Turbulence Field",
+    "zh": "湍流场",
+    "domains": [
+      "animation-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "turbulence-field"
+  },
+  {
+    "en": "Gravity Field",
+    "zh": "重力场",
+    "domains": [
+      "animation-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "gravity-field"
+  },
+  {
+    "en": "Repulsor",
+    "zh": "排斥子",
+    "domains": [
+      "animation-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "repulsor"
+  },
+  {
+    "en": "Turbulent Force",
+    "zh": "湍动力",
+    "domains": [
+      "animation-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "turbulent-force"
+  },
+  {
+    "en": "Centripetal Force",
+    "zh": "向心力",
+    "domains": [
+      "animation-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "centripetal-force"
+  },
+  {
+    "en": "Centrifugal Force",
+    "zh": "离心力",
+    "domains": [
+      "animation-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "centrifugal-force"
+  },
+  {
+    "en": "Magnetic Force",
+    "zh": "磁力",
+    "domains": [
+      "animation-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "magnetic-force"
+  },
+  {
+    "en": "Electric Force",
+    "zh": "电力",
+    "domains": [
+      "animation-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "electric-force"
+  },
+  {
+    "en": "Bounce",
+    "zh": "反弹",
+    "domains": [
+      "animation-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bounce"
+  },
+  {
+    "en": "Stick",
+    "zh": "粘附",
+    "domains": [
+      "animation-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "stick"
+  },
+  {
+    "en": "Temperature",
+    "zh": "温度",
+    "domains": [
+      "animation-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "temperature"
+  },
+  {
+    "en": "Acceleration Field",
+    "zh": "加速度场",
+    "domains": [
+      "animation-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "acceleration-field"
+  },
+  {
+    "en": "Advection",
+    "zh": "平流",
+    "domains": [
+      "animation-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "advection"
+  },
+  {
+    "en": "Pressure Solve",
+    "zh": "压力求解",
+    "domains": [
+      "animation-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "pressure-solve"
+  },
+  {
+    "en": "Grid Simulation",
+    "zh": "网格模拟",
+    "domains": [
+      "animation-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "grid-simulation"
+  },
+  {
+    "en": "Smoke Simulation",
+    "zh": "烟雾模拟",
+    "domains": [
+      "animation-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "smoke-simulation"
+  },
+  {
+    "en": "Fire Simulation",
+    "zh": "火焰模拟",
+    "domains": [
+      "animation-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "fire-simulation"
+  },
+  {
+    "en": "Destruction Simulation",
+    "zh": "破坏模拟",
+    "domains": [
+      "animation-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "destruction-simulation"
+  },
+  {
+    "en": "Euler Integration",
+    "zh": "欧拉积分",
+    "domains": [
+      "animation-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "euler-integration"
+  },
+  {
+    "en": "Substep",
+    "zh": "子步",
+    "domains": [
+      "animation-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "substep"
+  },
+  {
+    "en": "Simulation Cache",
+    "zh": "模拟缓存",
+    "domains": [
+      "animation-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "simulation-cache"
+  },
+  {
+    "en": "Bake Cache",
+    "zh": "烘焙缓存",
+    "domains": [
+      "animation-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bake-cache"
+  },
+  {
+    "en": "Gesture",
+    "zh": "姿态动作",
+    "domains": [
+      "animation-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "gesture"
+  },
+  {
+    "en": "Pose",
+    "zh": "姿势",
+    "domains": [
+      "animation-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "pose"
+  },
+  {
+    "en": "Posture",
+    "zh": "体态",
+    "domains": [
+      "animation-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "posture"
+  },
+  {
+    "en": "Stance",
+    "zh": "站姿",
+    "domains": [
+      "animation-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "stance"
+  },
+  {
+    "en": "Attitude",
+    "zh": "姿态",
+    "domains": [
+      "animation-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "attitude"
+  },
+  {
+    "en": "Spinal Twist",
+    "zh": "脊柱扭转",
+    "domains": [
+      "animation-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "spinal-twist"
+  },
+  {
+    "en": "Torso Lean",
+    "zh": "躯干倾斜",
+    "domains": [
+      "animation-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "torso-lean"
+  },
+  {
+    "en": "Hip Shift",
+    "zh": "髋部偏移",
+    "domains": [
+      "animation-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "hip-shift"
+  },
+  {
+    "en": "Shoulder Tilt",
+    "zh": "肩部倾斜",
+    "domains": [
+      "animation-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "shoulder-tilt"
+  },
+  {
+    "en": "Head Tilt",
+    "zh": "头部倾斜",
+    "domains": [
+      "animation-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "head-tilt"
+  },
+  {
+    "en": "Neck Extension",
+    "zh": "颈部伸展",
+    "domains": [
+      "animation-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "neck-extension"
+  },
+  {
+    "en": "Chest Expansion",
+    "zh": "胸腔扩张",
+    "domains": [
+      "animation-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "chest-expansion"
+  },
+  {
+    "en": "Ribcage Shift",
+    "zh": "胸廓偏移",
+    "domains": [
+      "animation-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ribcage-shift"
+  }
+]

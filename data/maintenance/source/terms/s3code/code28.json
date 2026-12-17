@@ -1,0 +1,17 @@
+[
+{"id": "performance-profiling", "en": "Performance Profiling", "zh": "性能剖析", "domains": ["18性能优化"], "types": ["concept"], "technologies": ["c"]},
+{"id": "cpu-profiler", "en": "CPU Profiler", "zh": "CPU剖析器", "domains": ["18性能优化"], "types": ["concept"], "technologies": ["c"]},
+{"id": "sampling-profiler", "en": "Sampling Profiler", "zh": "采样剖析器", "domains": ["18性能优化"], "types": ["concept"], "technologies": ["c"]},
+{"id": "instrumentation-profiler", "en": "Instrumentation Profiler", "zh": "插桩剖析器", "domains": ["18性能优化"], "types": ["concept"], "technologies": ["c"]},
+{"id": "flame-graph", "en": "Flame Graph", "zh": "火焰图", "domains": ["18性能优化"], "types": ["concept"], "technologies": ["c"]},
+{"id": "hot-path", "en": "Hot Path", "zh": "热路径", "domains": ["18性能优化"], "types": ["concept"], "technologies": ["c"]},
+{"id": "throughput-benchmark", "en": "Throughput Benchmark", "zh": "吞吐基准", "domains": ["18性能优化"], "types": ["concept"], "technologies": ["c"]},
+{"id": "latency-benchmark", "en": "Latency Benchmark", "zh": "延迟基准", "domains": ["18性能优化"], "types": ["concept"], "technologies": ["c"]},
+{"id": "microbenchmark", "en": "Microbenchmark", "zh": "微基准", "domains": ["18性能优化"], "types": ["concept"], "technologies": ["c"]},
+{"id": "soak-test", "en": "Soak Test", "zh": "浸泡测试", "domains": ["18性能优化"], "types": ["concept"], "technologies": ["c"]},
+{"id": "regression-benchmark", "en": "Regression Benchmark", "zh": "回归基准", "domains": ["18性能优化"], "types": ["concept"], "technologies": ["c"]},
+{"id": "performance-counter", "en": "Performance Counter", "zh": "性能计数器", "domains": ["18性能优化"], "types": ["concept"], "technologies": ["c"]},
+{"id": "hardware-counter", "en": "Hardware Counter", "zh": "硬件计数器", "domains": ["18性能优化"], "types": ["concept"], "technologies": ["c"]},
+{"id": "cache-miss-rate", "en": "Cache Miss Rate", "zh": "缓存失效率", "domains": ["18性能优化"], "types": ["concept"], "technologies": ["c"]},
+{"id": "branch-miss-rate", "en": "Branch Miss Rate", "zh": "分支失效率", "domains": ["18性能优化"], "types": ["concept"], "technologies": ["c"]}
+]

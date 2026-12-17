@@ -1,0 +1,962 @@
+[
+  {
+    "en": "Utopian",
+    "zh": "乌托邦式",
+    "domains": [
+      "descriptors-20"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "utopian"
+  },
+  {
+    "en": "Dystopian",
+    "zh": "反乌托邦式",
+    "domains": [
+      "descriptors-20"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "dystopian"
+  },
+  {
+    "en": "Nightmarish",
+    "zh": "噩梦感",
+    "domains": [
+      "descriptors-20"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "nightmarish"
+  },
+  {
+    "en": "Mystical",
+    "zh": "神秘",
+    "domains": [
+      "descriptors-20"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "mystical"
+  },
+  {
+    "en": "Tactile",
+    "zh": "触感化",
+    "domains": [
+      "descriptors-20"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tactile"
+  },
+  {
+    "en": "Tangible",
+    "zh": "可触化",
+    "domains": [
+      "descriptors-20"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tangible"
+  },
+  {
+    "en": "Diegetic",
+    "zh": "世界内",
+    "domains": [
+      "descriptors-20"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "diegetic"
+  },
+  {
+    "en": "Moody",
+    "zh": "情绪化",
+    "domains": [
+      "descriptors-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "moody"
+  },
+  {
+    "en": "Sinister",
+    "zh": "邪异",
+    "domains": [
+      "descriptors-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sinister"
+  },
+  {
+    "en": "Dramatic",
+    "zh": "戏剧性",
+    "domains": [
+      "descriptors-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "dramatic"
+  },
+  {
+    "en": "Grand",
+    "zh": "庄严",
+    "domains": [
+      "descriptors-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "grand"
+  },
+  {
+    "en": "Peaceful",
+    "zh": "和平",
+    "domains": [
+      "descriptors-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "peaceful"
+  },
+  {
+    "en": "Nostalgic",
+    "zh": "怀旧",
+    "domains": [
+      "descriptors-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "nostalgic"
+  },
+  {
+    "en": "Sensual",
+    "zh": "感官",
+    "domains": [
+      "descriptors-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sensual"
+  },
+  {
+    "en": "Inviting",
+    "zh": "亲切",
+    "domains": [
+      "descriptors-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "inviting"
+  },
+  {
+    "en": "Vibrant",
+    "zh": "鲜活",
+    "domains": [
+      "descriptors-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "vibrant"
+  },
+  {
+    "en": "Volatile",
+    "zh": "易变",
+    "domains": [
+      "descriptors-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "volatile"
+  },
+  {
+    "en": "Alien",
+    "zh": "异星感",
+    "domains": [
+      "descriptors-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "alien"
+  },
+  {
+    "en": "Cosmic",
+    "zh": "宇宙感",
+    "domains": [
+      "descriptors-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cosmic"
+  },
+  {
+    "en": "Surrealistic",
+    "zh": "超现实氛围",
+    "domains": [
+      "descriptors-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "surrealistic"
+  },
+  {
+    "en": "Swerve",
+    "zh": "急转",
+    "domains": [
+      "descriptors-23"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "swerve"
+  },
+  {
+    "en": "Bolt",
+    "zh": "飞奔",
+    "domains": [
+      "descriptors-23"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bolt"
+  },
+  {
+    "en": "Slither",
+    "zh": "蠕行",
+    "domains": [
+      "descriptors-23"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "slither"
+  },
+  {
+    "en": "Lurk",
+    "zh": "潜伏",
+    "domains": [
+      "descriptors-23"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "lurk"
+  },
+  {
+    "en": "Scramble",
+    "zh": "攀登",
+    "domains": [
+      "descriptors-23"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "scramble"
+  },
+  {
+    "en": "Cling",
+    "zh": "攀附",
+    "domains": [
+      "descriptors-23"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cling"
+  },
+  {
+    "en": "Rock",
+    "zh": "摇动",
+    "domains": [
+      "descriptors-23"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "rock"
+  },
+  {
+    "en": "Bob",
+    "zh": "点动",
+    "domains": [
+      "descriptors-23"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bob"
+  },
+  {
+    "en": "Tremble",
+    "zh": "颤抖",
+    "domains": [
+      "descriptors-23"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tremble"
+  },
+  {
+    "en": "Quiver",
+    "zh": "战栗",
+    "domains": [
+      "descriptors-23"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "quiver"
+  },
+  {
+    "en": "Shudder",
+    "zh": "发抖",
+    "domains": [
+      "descriptors-23"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "shudder"
+  },
+  {
+    "en": "Jerk",
+    "zh": "猛抽",
+    "domains": [
+      "descriptors-23"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "jerk"
+  },
+  {
+    "en": "Smash",
+    "zh": "猛击",
+    "domains": [
+      "descriptors-23"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "smash"
+  },
+  {
+    "en": "Slam",
+    "zh": "重击",
+    "domains": [
+      "descriptors-23"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "slam"
+  },
+  {
+    "en": "Pummel",
+    "zh": "连打",
+    "domains": [
+      "descriptors-23"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "pummel"
+  },
+  {
+    "en": "Heavy",
+    "zh": "沉重",
+    "domains": [
+      "descriptors-24"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "heavy"
+  },
+  {
+    "en": "Grounded",
+    "zh": "扎根感",
+    "domains": [
+      "descriptors-24"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "grounded"
+  },
+  {
+    "en": "Kinetic",
+    "zh": "动能感",
+    "domains": [
+      "descriptors-24"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "kinetic"
+  },
+  {
+    "en": "Dynamic",
+    "zh": "动态",
+    "domains": [
+      "descriptors-24"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "dynamic"
+  },
+  {
+    "en": "Static",
+    "zh": "静态",
+    "domains": [
+      "descriptors-24"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "static"
+  },
+  {
+    "en": "Stationary",
+    "zh": "静止",
+    "domains": [
+      "descriptors-24"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "stationary"
+  },
+  {
+    "en": "Mobile",
+    "zh": "可移动",
+    "domains": [
+      "descriptors-24"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "mobile"
+  },
+  {
+    "en": "Curvilinear",
+    "zh": "曲线",
+    "domains": [
+      "descriptors-24"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "curvilinear"
+  },
+  {
+    "en": "Circular",
+    "zh": "圆周",
+    "domains": [
+      "descriptors-24"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "circular"
+  },
+  {
+    "en": "Orbital",
+    "zh": "轨道",
+    "domains": [
+      "descriptors-24"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "orbital"
+  },
+  {
+    "en": "Periodic",
+    "zh": "周期",
+    "domains": [
+      "descriptors-24"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "periodic"
+  },
+  {
+    "en": "Aperiodic",
+    "zh": "非周期",
+    "domains": [
+      "descriptors-24"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "aperiodic"
+  },
+  {
+    "en": "Cyclic",
+    "zh": "循环",
+    "domains": [
+      "descriptors-24"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cyclic"
+  },
+  {
+    "en": "Continuous",
+    "zh": "连续",
+    "domains": [
+      "descriptors-24"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "continuous"
+  },
+  {
+    "en": "Discontinuous",
+    "zh": "非连续",
+    "domains": [
+      "descriptors-24"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "discontinuous"
+  },
+  {
+    "en": "Abrupt",
+    "zh": "突然",
+    "domains": [
+      "descriptors-24"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "abrupt"
+  },
+  {
+    "en": "Gradual",
+    "zh": "渐进",
+    "domains": [
+      "descriptors-24"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "gradual"
+  },
+  {
+    "en": "Languid",
+    "zh": "慵懒",
+    "domains": [
+      "descriptors-24"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "languid"
+  },
+  {
+    "en": "Lively",
+    "zh": "活泼",
+    "domains": [
+      "descriptors-24"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "lively"
+  },
+  {
+    "en": "Arrhythmic",
+    "zh": "无节奏",
+    "domains": [
+      "descriptors-24"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "arrhythmic"
+  },
+  {
+    "en": "Asynchronous",
+    "zh": "异步",
+    "domains": [
+      "descriptors-24"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "asynchronous"
+  },
+  {
+    "en": "Coordinated",
+    "zh": "协调",
+    "domains": [
+      "descriptors-24"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "coordinated"
+  },
+  {
+    "en": "Uncoordinated",
+    "zh": "失调",
+    "domains": [
+      "descriptors-24"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "uncoordinated"
+  },
+  {
+    "en": "Convergent",
+    "zh": "汇聚",
+    "domains": [
+      "descriptors-24"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "convergent"
+  },
+  {
+    "en": "Divergent",
+    "zh": "发散",
+    "domains": [
+      "descriptors-24"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "divergent"
+  },
+  {
+    "en": "Attractive",
+    "zh": "吸引",
+    "domains": [
+      "descriptors-24"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "attractive"
+  },
+  {
+    "en": "Repulsive",
+    "zh": "排斥",
+    "domains": [
+      "descriptors-24"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "repulsive"
+  },
+  {
+    "en": "Pursuing",
+    "zh": "追逐",
+    "domains": [
+      "descriptors-24"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "pursuing"
+  },
+  {
+    "en": "Animation Take",
+    "zh": "动画段",
+    "domains": [
+      "descriptors-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "animation-take"
+  },
+  {
+    "en": "Animation Cycle",
+    "zh": "动画循环",
+    "domains": [
+      "descriptors-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "animation-cycle"
+  },
+  {
+    "en": "Ping-Pong",
+    "zh": "往返循环",
+    "domains": [
+      "descriptors-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ping-pong"
+  },
+  {
+    "en": "One-Shot",
+    "zh": "单次动画",
+    "domains": [
+      "descriptors-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "one-shot"
+  },
+  {
+    "en": "Blend",
+    "zh": "混合",
+    "domains": [
+      "descriptors-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "blend"
+  },
+  {
+    "en": "Transition",
+    "zh": "过渡",
+    "domains": [
+      "descriptors-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "transition"
+  },
+  {
+    "en": "Layer Weight",
+    "zh": "层权重",
+    "domains": [
+      "descriptors-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "layer-weight"
+  },
+  {
+    "en": "Bone",
+    "zh": "骨骼",
+    "domains": [
+      "descriptors-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bone"
+  },
+  {
+    "en": "Bone Weight",
+    "zh": "骨骼权重",
+    "domains": [
+      "descriptors-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bone-weight"
+  },
+  {
+    "en": "Target Bone",
+    "zh": "目标骨骼",
+    "domains": [
+      "descriptors-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "target-bone"
+  },
+  {
+    "en": "Copy Transform",
+    "zh": "复制变换",
+    "domains": [
+      "descriptors-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "copy-transform"
+  },
+  {
+    "en": "Transform Override",
+    "zh": "变换覆盖",
+    "domains": [
+      "descriptors-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "transform-override"
+  },
+  {
+    "en": "Magical",
+    "zh": "魔法感",
+    "domains": [
+      "descriptors-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "magical"
+  },
+  {
+    "en": "Arcane",
+    "zh": "奥术感",
+    "domains": [
+      "descriptors-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "arcane"
+  },
+  {
+    "en": "Elemental",
+    "zh": "元素感",
+    "domains": [
+      "descriptors-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "elemental"
+  },
+  {
+    "en": "Pyrokinetic",
+    "zh": "火焰操控感",
+    "domains": [
+      "descriptors-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "pyrokinetic"
+  },
+  {
+    "en": "Cryokinetic",
+    "zh": "冰霜操控感",
+    "domains": [
+      "descriptors-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cryokinetic"
+  }
+]

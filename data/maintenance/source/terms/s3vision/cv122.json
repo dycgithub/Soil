@@ -1,0 +1,12 @@
+[
+{"id": "cv-cvtcolor", "en": "cv::cvtColor", "zh": "颜色空间转换函数", "domains": ["26OpenCV"], "types": ["method"], "technologies": ["opencv"]},
+{"id": "cv-resize", "en": "cv::resize", "zh": "图像缩放函数", "domains": ["26OpenCV"], "types": ["method"], "technologies": ["opencv"]},
+{"id": "cv-warpaffine", "en": "cv::warpAffine", "zh": "仿射变换函数", "domains": ["26OpenCV"], "types": ["method"], "technologies": ["opencv"]},
+{"id": "cv-warpperspective", "en": "cv::warpPerspective", "zh": "透视变换函数", "domains": ["26OpenCV"], "types": ["method"], "technologies": ["opencv"]},
+{"id": "cv-remap", "en": "cv::remap", "zh": "重映射函数", "domains": ["26OpenCV"], "types": ["method"], "technologies": ["opencv"]},
+{"id": "cv-threshold", "en": "cv::threshold", "zh": "阈值函数", "domains": ["26OpenCV"], "types": ["method"], "technologies": ["opencv"]},
+{"id": "cv-adaptivethreshold", "en": "cv::adaptiveThreshold", "zh": "自适应阈值函数", "domains": ["26OpenCV"], "types": ["method"], "technologies": ["opencv"]},
+{"id": "cv-connectedcomponents", "en": "cv::connectedComponents", "zh": "连通组件函数", "domains": ["26OpenCV"], "types": ["method"], "technologies": ["opencv"]},
+{"id": "cv-findcontours", "en": "cv::findContours", "zh": "轮廓查找函数", "domains": ["26OpenCV"], "types": ["method"], "technologies": ["opencv"]},
+{"id": "cv-drawcontours", "en": "cv::drawContours", "zh": "轮廓绘制函数", "domains": ["26OpenCV"], "types": ["method"], "technologies": ["opencv"]}
+]

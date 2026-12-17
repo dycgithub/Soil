@@ -1,0 +1,122 @@
+<!doctype html><meta charset="utf-8"><pre id="report">running</pre>
+<iframe src="../" width="1280" height="800"></iframe>
+<script>
+const frame=document.querySelector('iframe')
+frame.onload=async()=>{
+ const helper=frame.contentDocument.createElement('script')
+ helper.textContent='window.withinScope=()=>result.every(r=>current.rows.includes(r));window.scopeLength=()=>current.rows.length'
+ frame.contentDocument.body.append(helper)
+ const doc=frame.contentDocument,w=frame.contentWindow
+ const $=s=>doc.querySelector(s), all=s=>Array.from(doc.querySelectorAll(s))
+ const out=document.querySelector('pre')
+ const wait=()=>new Promise(r=>setTimeout(r,50))
+ const test=(condition,name)=>{if(!condition)throw Error(name);out.textContent+='\nOK '+name}
+ const click=async s=>{$(s).click();await wait()}
+ const change=async(s,value)=>{const el=$(s);el.value=value;el.dispatchEvent(new Event('change'));await wait()}
+ const errors=[]
+ w.addEventListener('error',e=>errors.push(e.message))
+ w.addEventListener('unhandledrejection',e=>errors.push(e.reason))
+ const saved=[localStorage.prefs,localStorage.stars]
+ try{
+  for(let i=0;i<100&&!$('.term');i++)await wait()
+  test($('.term'),'startup')
+  const node=name=>all('aside .node').find(b=>b.textContent===name)
+  const verifyCategory=async name=>{
+   const b=node(name)
+   b.click()
+   await wait()
+   test($('h1').textContent===name&&w.scopeLength()===Number(b.dataset.count.replace(/[^0-9]/g,'')),'nested category total '+name)
+  }
+  await verifyCategory('游戏标签')
+  await verifyCategory('题材与世界')
+  await verifyCategory('游戏类型')
+  await change('#size',100)
+  await click('#lang button')
+  await click('#layout button')
+  const search=async value=>{
+   $('#query').value=value
+   $('#query').dispatchEvent(new Event('input'))
+   await new Promise(r=>setTimeout(r,220))
+  }
+  doc.dispatchEvent(new w.KeyboardEvent('keydown',{key:'k',ctrlKey:true}))
+  test(doc.activeElement===$('#query'),'Ctrl K')
+  await search('HiT FReeZe')
+  test($('.term span')?.textContent==='Hit Stop','alias')
+  await search('贴图')
+  test($('.term')?.innerText.includes('贴图'),'Chinese')
+  await search('normal map')
+  test($('.term span')?.textContent==='Normal Map','exact first')
+  await search('C++')
+  test($('.term span')?.textContent==='C++','preserve punctuation')
+  await change('#scope','current')
+  test(!$('.term'),'category scope')
+  await search('role playing')
+  test($('.term') && w.withinScope(),'multi-word and category')
+  await change('#scope','all')
+  doc.dispatchEvent(new w.KeyboardEvent('keydown',{key:'Escape'}))
+  await wait()
+  test(!$('#query').value && $('h1').textContent==='游戏类型','escape')
+  const original=$('.term').innerText
+  await click('#pages button:nth-child(3)')
+  test($('.term').innerText!==original,'pagination')
+  await click('.arrow')
+  test(all('.node').length>17,'tree')
+  for(let i=1;i<=5;i++){
+   await click('nav button:nth-child('+i+')')
+   test(all('.term').length>0,'mode '+i)
+  }
+  const rows=()=>all('.term').map(el=>el.innerText)
+  test(new Set(rows()).size===100,'sample')
+  const first=rows().join()
+  await click('#again')
+  test(first!==rows().join(),'resample')
+  await click('aside .branch:last-child button')
+  test(w.withinScope(),'scope')
+  await click('#layout button:last-child')
+  await click('#lang button:nth-child(2)')
+  test($('.tags')&&all('.term:first-child span').length===1,'tags and language')
+  const theme=doc.documentElement.className
+  await click('#theme')
+  test(theme!==doc.documentElement.className,'theme')
+  await click('nav button:first-child')
+  const star=$('.term button')
+  if(star.textContent==='☆')star.click()
+  await click('#stars')
+  test($('.term button').textContent==='★','favorite')
+  await search($('.term span').textContent)
+  test($('.term') && all('.term button').every(b=>b.textContent==='★'),'favorite search')
+  await search('')
+  await click('#stars')
+  let clipboard,blob
+  Object.defineProperty(w.navigator,'clipboard',{value:{writeText:s=>clipboard=s}})
+  w.HTMLAnchorElement.prototype.click=function(){blob=fetch(this.href).then(r=>r.text())}
+  await click('#copy')
+  test(clipboard.split('\n').length===100,'copy payload')
+  for(const format of ['JSON','CSV','Markdown']){
+   await change('#export',format)
+   const body=await blob
+   test(format==='JSON'?JSON.parse(body).length>100:body.split('\n').length>100,format)
+  }
+  await change('#size',200)
+  test(rows().length===200,'200 rows')
+  await click('nav button:nth-child(3)')
+  await click('aside .branch:last-child button')
+  test(rows().length>0&&all('.term span').length===rows().length,'symbol category')
+  await click('aside .branch:nth-child(19) button')
+  await click('#lang button:last-child')
+  test(all('.term span').every(el=>/^S/i.test(el.textContent)),'English and letter')
+  await change('#size',500)
+  test(rows().length===500,'full 500 rows')
+  test(!errors.length,'no runtime errors')
+  test(rows().length===Math.min(500,w.scopeLength()),'500 setting')
+  const testData={categories:['a','b'],rows:Array.from({length:200000},(_,i)=>['A'+i,''+i,0,i,[0,1],[],[]])}
+  const root={id:'root',children:[{id:'a'},{id:'b'}]}
+  const t=performance.now()
+  w.indexTree([root],0,testData)
+  test(root.rows.length===200000&&new Set(w.sample(root.rows)).size===100,'200k index and sample '+(performance.now()-t)+'ms')
+  out.textContent+='\nPASS'
+ }catch(e){out.textContent+='\nFAIL '+e.stack}
+ finally{['prefs','stars'].forEach((k,i)=>saved[i]==null?localStorage.removeItem(k):localStorage.setItem(k,saved[i]))}
+}
+</script>
+

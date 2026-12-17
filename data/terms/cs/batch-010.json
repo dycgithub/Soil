@@ -1,0 +1,1122 @@
+[
+  {
+    "en": "Range Query",
+    "zh": "区间查询",
+    "domains": [
+      "cs-17"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "range-query"
+  },
+  {
+    "en": "Sparse Table",
+    "zh": "稀疏表",
+    "domains": [
+      "cs-17"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "sparse-table"
+  },
+  {
+    "en": "Path Compression",
+    "zh": "路径压缩",
+    "domains": [
+      "cs-17"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "path-compression"
+  },
+  {
+    "en": "Union By Rank",
+    "zh": "按秩合并",
+    "domains": [
+      "cs-17"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "union-by-rank"
+  },
+  {
+    "en": "Union By Size",
+    "zh": "按大小合并",
+    "domains": [
+      "cs-17"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "union-by-size"
+  },
+  {
+    "en": "Adversary Argument",
+    "zh": "对手论证",
+    "domains": [
+      "cs-17"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "adversary-argument"
+  },
+  {
+    "en": "Potential Method",
+    "zh": "势能方法",
+    "domains": [
+      "cs-17"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "potential-method"
+  },
+  {
+    "en": "Aggregate Method",
+    "zh": "聚合法",
+    "domains": [
+      "cs-17"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "aggregate-method"
+  },
+  {
+    "en": "Accounting Method",
+    "zh": "会计法",
+    "domains": [
+      "cs-17"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "accounting-method"
+  },
+  {
+    "en": "Random Access",
+    "zh": "随机访问",
+    "domains": [
+      "cs-17"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "random-access"
+  },
+  {
+    "en": "Sequential Access",
+    "zh": "顺序访问",
+    "domains": [
+      "cs-17"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "sequential-access"
+  },
+  {
+    "en": "Cache Aware Algorithm",
+    "zh": "缓存感知算法",
+    "domains": [
+      "cs-17"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cache-aware-algorithm"
+  },
+  {
+    "en": "External Memory Algorithm",
+    "zh": "外存算法",
+    "domains": [
+      "cs-17"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "external-memory-algorithm"
+  },
+  {
+    "en": "In Place Stable Algorithm",
+    "zh": "原地稳定算法",
+    "domains": [
+      "cs-17"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "in-place-stable-algorithm"
+  },
+  {
+    "en": "Auxiliary Space",
+    "zh": "辅助空间",
+    "domains": [
+      "cs-17"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "auxiliary-space"
+  },
+  {
+    "en": "Worst Case",
+    "zh": "最坏情况",
+    "domains": [
+      "cs-17"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "worst-case"
+  },
+  {
+    "en": "Average Case",
+    "zh": "平均情况",
+    "domains": [
+      "cs-17"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "average-case"
+  },
+  {
+    "en": "Best Case",
+    "zh": "最好情况",
+    "domains": [
+      "cs-17"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "best-case"
+  },
+  {
+    "en": "Big Omega Notation",
+    "zh": "大Omega表示法",
+    "domains": [
+      "cs-17"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "big-omega-notation"
+  },
+  {
+    "en": "Big Theta Notation",
+    "zh": "大Theta表示法",
+    "domains": [
+      "cs-17"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "big-theta-notation"
+  },
+  {
+    "en": "Little O Notation",
+    "zh": "小o表示法",
+    "domains": [
+      "cs-17"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "little-o-notation"
+  },
+  {
+    "en": "Little Omega Notation",
+    "zh": "小Omega表示法",
+    "domains": [
+      "cs-17"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "little-omega-notation"
+  },
+  {
+    "en": "Lower Bound",
+    "zh": "下界",
+    "domains": [
+      "cs-17"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "lower-bound"
+  },
+  {
+    "en": "Upper Bound",
+    "zh": "上界",
+    "domains": [
+      "cs-17"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "upper-bound"
+  },
+  {
+    "en": "Tight Bound",
+    "zh": "紧确界",
+    "domains": [
+      "cs-17"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "tight-bound"
+  },
+  {
+    "en": "Binary Insertion Sort",
+    "zh": "二分插入排序",
+    "domains": [
+      "cs-20"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "binary-insertion-sort"
+  },
+  {
+    "en": "Three Way Quick Sort",
+    "zh": "三路快速排序",
+    "domains": [
+      "cs-20"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "three-way-quick-sort"
+  },
+  {
+    "en": "Dual Pivot Quick Sort",
+    "zh": "双轴快速排序",
+    "domains": [
+      "cs-20"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "dual-pivot-quick-sort"
+  },
+  {
+    "en": "Bottom Up Merge Sort",
+    "zh": "自底向上归并排序",
+    "domains": [
+      "cs-20"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "bottom-up-merge-sort"
+  },
+  {
+    "en": "Natural Merge Sort",
+    "zh": "自然归并排序",
+    "domains": [
+      "cs-20"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "natural-merge-sort"
+  },
+  {
+    "en": "Pattern Defeating Quicksort",
+    "zh": "模式规避快速排序",
+    "domains": [
+      "cs-20"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pattern-defeating-quicksort"
+  },
+  {
+    "en": "Tree Sort",
+    "zh": "树排序",
+    "domains": [
+      "cs-20"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "tree-sort"
+  },
+  {
+    "en": "Bogo Sort",
+    "zh": "随机排序",
+    "domains": [
+      "cs-20"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "bogo-sort"
+  },
+  {
+    "en": "LSD Radix Sort",
+    "zh": "低位优先基数排序",
+    "domains": [
+      "cs-20"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "lsd-radix-sort"
+  },
+  {
+    "en": "MSD Radix Sort",
+    "zh": "高位优先基数排序",
+    "domains": [
+      "cs-20"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "msd-radix-sort"
+  },
+  {
+    "en": "American Flag Sort",
+    "zh": "美国国旗排序",
+    "domains": [
+      "cs-20"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "american-flag-sort"
+  },
+  {
+    "en": "Bead Sort",
+    "zh": "珠排序",
+    "domains": [
+      "cs-20"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "bead-sort"
+  },
+  {
+    "en": "External Sort",
+    "zh": "外部排序",
+    "domains": [
+      "cs-20"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "external-sort"
+  },
+  {
+    "en": "K Way Merge",
+    "zh": "K路归并",
+    "domains": [
+      "cs-20"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "k-way-merge"
+  },
+  {
+    "en": "Natural Merge",
+    "zh": "自然归并",
+    "domains": [
+      "cs-20"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "natural-merge"
+  },
+  {
+    "en": "In Place Merge",
+    "zh": "原地归并",
+    "domains": [
+      "cs-20"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "in-place-merge"
+  },
+  {
+    "en": "Unstable Sort",
+    "zh": "不稳定排序",
+    "domains": [
+      "cs-20"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "unstable-sort"
+  },
+  {
+    "en": "Non Comparison Sort",
+    "zh": "非比较排序",
+    "domains": [
+      "cs-20"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "non-comparison-sort"
+  },
+  {
+    "en": "Adaptive Sort",
+    "zh": "自适应排序",
+    "domains": [
+      "cs-20"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "adaptive-sort"
+  },
+  {
+    "en": "Online Sorting",
+    "zh": "在线排序",
+    "domains": [
+      "cs-20"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "online-sorting"
+  },
+  {
+    "en": "Partial Sorting",
+    "zh": "部分排序",
+    "domains": [
+      "cs-20"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "partial-sorting"
+  },
+  {
+    "en": "Partial Selection",
+    "zh": "部分选择",
+    "domains": [
+      "cs-20"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "partial-selection"
+  },
+  {
+    "en": "Kth Element",
+    "zh": "第K小元素",
+    "domains": [
+      "cs-20"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "kth-element"
+  },
+  {
+    "en": "Nth Element",
+    "zh": "第N元素",
+    "domains": [
+      "cs-20"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "nth-element"
+  },
+  {
+    "en": "Median Finding",
+    "zh": "中位数查找",
+    "domains": [
+      "cs-20"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "median-finding"
+  },
+  {
+    "en": "Heap Selection",
+    "zh": "堆选择",
+    "domains": [
+      "cs-20"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "heap-selection"
+  },
+  {
+    "en": "Tournament Method",
+    "zh": "锦标赛方法",
+    "domains": [
+      "cs-20"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "tournament-method"
+  },
+  {
+    "en": "Tournament Tree",
+    "zh": "锦标赛树",
+    "domains": [
+      "cs-20"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "tournament-tree"
+  },
+  {
+    "en": "Loser Tree",
+    "zh": "败者树",
+    "domains": [
+      "cs-20"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "loser-tree"
+  },
+  {
+    "en": "Winner Tree",
+    "zh": "胜者树",
+    "domains": [
+      "cs-20"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "winner-tree"
+  },
+  {
+    "en": "Odd Even Sort",
+    "zh": "奇偶排序",
+    "domains": [
+      "cs-20"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "odd-even-sort"
+  },
+  {
+    "en": "Zero One Principle",
+    "zh": "零一原则",
+    "domains": [
+      "cs-20"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "zero-one-principle"
+  },
+  {
+    "en": "Comparator Network",
+    "zh": "比较器网络",
+    "domains": [
+      "cs-20"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "comparator-network"
+  },
+  {
+    "en": "Batcher Network",
+    "zh": "Batcher网络",
+    "domains": [
+      "cs-20"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "batcher-network"
+  },
+  {
+    "en": "Enumeration Sort",
+    "zh": "枚举排序",
+    "domains": [
+      "cs-20"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "enumeration-sort"
+  },
+  {
+    "en": "Permutation Sort",
+    "zh": "排列排序",
+    "domains": [
+      "cs-20"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "permutation-sort"
+  },
+  {
+    "en": "Block Sort",
+    "zh": "块排序",
+    "domains": [
+      "cs-20"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "block-sort"
+  },
+  {
+    "en": "Grail Sort",
+    "zh": "Grail排序",
+    "domains": [
+      "cs-20"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "grail-sort"
+  },
+  {
+    "en": "WikiSort",
+    "zh": "Wiki排序",
+    "domains": [
+      "cs-20"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "wikisort"
+  },
+  {
+    "en": "Sleep Sort",
+    "zh": "睡眠排序",
+    "domains": [
+      "cs-20"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "sleep-sort"
+  },
+  {
+    "en": "External Merge",
+    "zh": "外部归并",
+    "domains": [
+      "cs-20"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "external-merge"
+  },
+  {
+    "en": "Run Generation",
+    "zh": "归并段生成",
+    "domains": [
+      "cs-20"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "run-generation"
+  },
+  {
+    "en": "Natural Run",
+    "zh": "自然归并段",
+    "domains": [
+      "cs-20"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "natural-run"
+  },
+  {
+    "en": "Sorted Run",
+    "zh": "有序运行段",
+    "domains": [
+      "cs-20"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "sorted-run"
+  },
+  {
+    "en": "Permutation Inversion",
+    "zh": "排列逆序",
+    "domains": [
+      "cs-20"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "permutation-inversion"
+  },
+  {
+    "en": "Stable Partition",
+    "zh": "稳定分区",
+    "domains": [
+      "cs-20"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "stable-partition"
+  },
+  {
+    "en": "Three Way Partition",
+    "zh": "三路分区",
+    "domains": [
+      "cs-20"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "three-way-partition"
+  },
+  {
+    "en": "Dutch National Flag",
+    "zh": "荷兰国旗问题",
+    "domains": [
+      "cs-20"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "dutch-national-flag"
+  },
+  {
+    "en": "Lomuto Partition",
+    "zh": "Lomuto分区",
+    "domains": [
+      "cs-20"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "lomuto-partition"
+  },
+  {
+    "en": "Hoare Partition",
+    "zh": "Hoare分区",
+    "domains": [
+      "cs-20"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "hoare-partition"
+  },
+  {
+    "en": "Median Pivot",
+    "zh": "中位数枢轴",
+    "domains": [
+      "cs-20"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "median-pivot"
+  },
+  {
+    "en": "Random Pivot",
+    "zh": "随机枢轴",
+    "domains": [
+      "cs-20"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "random-pivot"
+  },
+  {
+    "en": "Pivot Selection",
+    "zh": "枢轴选择",
+    "domains": [
+      "cs-20"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pivot-selection"
+  },
+  {
+    "en": "Tail Recursion Elimination",
+    "zh": "尾递归消除",
+    "domains": [
+      "cs-20"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "tail-recursion-elimination"
+  },
+  {
+    "en": "Introspective Sorting",
+    "zh": "内省排序策略",
+    "domains": [
+      "cs-20"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "introspective-sorting"
+  }
+]

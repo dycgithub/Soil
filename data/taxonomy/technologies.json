@@ -1,0 +1,324 @@
+[
+  {
+    "id": "programming",
+    "name": "程序设计",
+    "children": [
+      {
+        "id": "cpp",
+        "name": "C++"
+      },
+      {
+        "id": "csharp",
+        "name": "C#"
+      },
+      {
+        "id": "c",
+        "name": "C"
+      },
+      {
+        "id": "python",
+        "name": "Python"
+      },
+      {
+        "id": "lua",
+        "name": "Lua"
+      },
+      {
+        "id": "rust",
+        "name": "Rust"
+      },
+      {
+        "id": "javascript",
+        "name": "JavaScript"
+      }
+    ]
+  },
+  {
+    "id": "algorithms",
+    "name": "数据结构与算法"
+  },
+  {
+    "id": "game-engine",
+    "name": "游戏引擎",
+    "children": [
+      {
+        "id": "unity",
+        "name": "Unity"
+      },
+      {
+        "id": "unreal-engine",
+        "name": "Unreal Engine"
+      },
+      {
+        "id": "godot",
+        "name": "Godot"
+      },
+      {
+        "id": "cocos",
+        "name": "Cocos"
+      },
+      {
+        "id": "gamemaker",
+        "name": "GameMaker"
+      }
+    ]
+  },
+  {
+    "id": "operating-system",
+    "name": "操作系统"
+  },
+  {
+    "id": "database",
+    "name": "数据库"
+  },
+  {
+    "id": "game-backend",
+    "name": "游戏后端"
+  },
+  {
+    "id": "2d",
+    "name": "2D"
+  },
+  {
+    "id": "3d",
+    "name": "3D"
+  },
+  {
+    "id": "computer-graphics",
+    "name": "Computer Graphics"
+  },
+  {
+    "id": "rendering",
+    "name": "Rendering",
+    "children": [
+      {
+        "id": "shader",
+        "name": "Shader"
+      },
+      {
+        "id": "hlsl",
+        "name": "HLSL"
+      },
+      {
+        "id": "glsl",
+        "name": "GLSL"
+      },
+      {
+        "id": "urp",
+        "name": "URP"
+      },
+      {
+        "id": "hdrp",
+        "name": "HDRP"
+      },
+      {
+        "id": "pbr",
+        "name": "PBR"
+      },
+      {
+        "id": "directx",
+        "name": "DirectX"
+      },
+      {
+        "id": "vulkan",
+        "name": "Vulkan"
+      },
+      {
+        "id": "metal",
+        "name": "Metal"
+      },
+      {
+        "id": "opengl",
+        "name": "OpenGL"
+      },
+      {
+        "id": "webgl",
+        "name": "WebGL"
+      },
+      {
+        "id": "webgpu",
+        "name": "WebGPU"
+      }
+    ]
+  },
+  {
+    "id": "vfx",
+    "name": "VFX"
+  },
+  {
+    "id": "particle-system",
+    "name": "Particle System"
+  },
+  {
+    "id": "animation",
+    "name": "Animation"
+  },
+  {
+    "id": "physics",
+    "name": "Physics",
+    "children": [
+      {
+        "id": "physics-engine",
+        "name": "物理引擎",
+        "children": [
+          {
+            "id": "physx",
+            "name": "PhysX"
+          },
+          {
+            "id": "box2d",
+            "name": "Box2D"
+          },
+          {
+            "id": "jolt",
+            "name": "Jolt"
+          },
+          {
+            "id": "bullet",
+            "name": "Bullet"
+          },
+          {
+            "id": "chaos",
+            "name": "Chaos"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "camera",
+    "name": "Camera"
+  },
+  {
+    "id": "audio",
+    "name": "Audio"
+  },
+  {
+    "id": "ui",
+    "name": "UI"
+  },
+  {
+    "id": "ai",
+    "name": "AI",
+    "children": [
+      {
+        "id": "npc-ai",
+        "name": "NPC AI"
+      },
+      {
+        "id": "machine-learning",
+        "name": "Machine Learning"
+      },
+      {
+        "id": "deep-learning",
+        "name": "Deep Learning"
+      },
+      {
+        "id": "reinforcement-learning",
+        "name": "Reinforcement Learning"
+      },
+      {
+        "id": "llm",
+        "name": "LLM"
+      },
+      {
+        "id": "ai-agent",
+        "name": "AI Agent"
+      },
+      {
+        "id": "game-ai",
+        "name": "Game AI"
+      },
+      {
+        "id": "computer-vision",
+        "name": "Computer Vision"
+      },
+      {
+        "id": "opencv",
+        "name": "OpenCV"
+      }
+    ]
+  },
+  {
+    "id": "networking",
+    "name": "Networking"
+  },
+  {
+    "id": "procedural-generation",
+    "name": "Procedural Generation",
+    "children": [
+      {
+        "id": "map-generation",
+        "name": "地图生成"
+      }
+    ]
+  },
+  {
+    "id": "blender",
+    "name": "Blender"
+  },
+  {
+    "id": "houdini",
+    "name": "Houdini"
+  },
+  {
+    "id": "time-control",
+    "name": "Time Control"
+  },
+  {
+    "id": "visual-scripting",
+    "name": "Visual Scripting",
+    "children": [
+      {
+        "id": "blueprint",
+        "name": "Blueprint"
+      },
+      {
+        "id": "shader-graph",
+        "name": "Shader Graph"
+      },
+      {
+        "id": "material-editor",
+        "name": "Material Editor"
+      },
+      {
+        "id": "geometry-nodes",
+        "name": "Geometry Nodes"
+      },
+      {
+        "id": "vfx-graph",
+        "name": "VFX Graph"
+      },
+      {
+        "id": "niagara",
+        "name": "Niagara"
+      }
+    ]
+  },
+  {
+    "id": "spatial-computing",
+    "name": "Spatial Computing",
+    "children": [
+      {
+        "id": "vr",
+        "name": "VR"
+      },
+      {
+        "id": "ar",
+        "name": "AR"
+      },
+      {
+        "id": "mr",
+        "name": "MR"
+      },
+      {
+        "id": "xr",
+        "name": "XR"
+      },
+      {
+        "id": "openxr",
+        "name": "OpenXR"
+      }
+    ]
+  }
+]

@@ -1,0 +1,1122 @@
+[
+  {
+    "en": "Image Georeferencing",
+    "zh": "影像地理配准",
+    "domains": [
+      "ai-108"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "image-georeferencing"
+  },
+  {
+    "en": "Interior Orientation",
+    "zh": "内定向",
+    "domains": [
+      "ai-108"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "interior-orientation"
+  },
+  {
+    "en": "Exterior Orientation",
+    "zh": "外定向",
+    "domains": [
+      "ai-108"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "exterior-orientation"
+  },
+  {
+    "en": "Aerial Image",
+    "zh": "空中影像",
+    "domains": [
+      "ai-108"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "aerial-image"
+  },
+  {
+    "en": "Overlap Ratio",
+    "zh": "重叠率",
+    "domains": [
+      "ai-108"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "overlap-ratio"
+  },
+  {
+    "en": "Sidelap Ratio",
+    "zh": "旁向重叠率",
+    "domains": [
+      "ai-108"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "sidelap-ratio"
+  },
+  {
+    "en": "TV-L1 Optical Flow",
+    "zh": "TV-L1光流",
+    "domains": [
+      "ai-100"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "tv-l1-optical-flow"
+  },
+  {
+    "en": "RAFT Optical Flow",
+    "zh": "RAFT光流",
+    "domains": [
+      "ai-100"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "raft-optical-flow"
+  },
+  {
+    "en": "FlowNet",
+    "zh": "FlowNet光流网络",
+    "domains": [
+      "ai-100"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "flownet"
+  },
+  {
+    "en": "PWC-Net",
+    "zh": "PWC-Net光流网络",
+    "domains": [
+      "ai-100"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "pwc-net"
+  },
+  {
+    "en": "GMA Optical Flow",
+    "zh": "GMA光流",
+    "domains": [
+      "ai-100"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "gma-optical-flow"
+  },
+  {
+    "en": "FlowNet2",
+    "zh": "FlowNet2光流网络",
+    "domains": [
+      "ai-100"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "flownet2"
+  },
+  {
+    "en": "Translational Motion",
+    "zh": "平移运动",
+    "domains": [
+      "ai-100"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "translational-motion"
+  },
+  {
+    "en": "Rotational Motion",
+    "zh": "旋转运动",
+    "domains": [
+      "ai-100"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "rotational-motion"
+  },
+  {
+    "en": "Affine Motion",
+    "zh": "仿射运动",
+    "domains": [
+      "ai-100"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "affine-motion"
+  },
+  {
+    "en": "Projective Motion",
+    "zh": "射影运动",
+    "domains": [
+      "ai-100"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "projective-motion"
+  },
+  {
+    "en": "Rigid Motion",
+    "zh": "刚体运动",
+    "domains": [
+      "ai-100"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "rigid-motion"
+  },
+  {
+    "en": "Non-Rigid Motion",
+    "zh": "非刚体运动",
+    "domains": [
+      "ai-100"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "non-rigid-motion"
+  },
+  {
+    "en": "Articulated Motion",
+    "zh": "关节运动",
+    "domains": [
+      "ai-100"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "articulated-motion"
+  },
+  {
+    "en": "Periodic Motion",
+    "zh": "周期运动",
+    "domains": [
+      "ai-100"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "periodic-motion"
+  },
+  {
+    "en": "Camera-Induced Motion",
+    "zh": "相机诱导运动",
+    "domains": [
+      "ai-100"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "camera-induced-motion"
+  },
+  {
+    "en": "Object-Induced Motion",
+    "zh": "目标诱导运动",
+    "domains": [
+      "ai-100"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "object-induced-motion"
+  },
+  {
+    "en": "Extended Kalman Filter",
+    "zh": "扩展卡尔曼滤波器",
+    "domains": [
+      "ai-74"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "extended-kalman-filter"
+  },
+  {
+    "en": "Unscented Kalman Filter",
+    "zh": "无迹卡尔曼滤波器",
+    "domains": [
+      "ai-74"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "unscented-kalman-filter"
+  },
+  {
+    "en": "Recursive Filter",
+    "zh": "递归滤波器",
+    "domains": [
+      "ai-74"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "recursive-filter"
+  },
+  {
+    "en": "Domain Transform Filter",
+    "zh": "域变换滤波器",
+    "domains": [
+      "ai-74"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "domain-transform-filter"
+  },
+  {
+    "en": "Rolling Guidance Filter",
+    "zh": "滚动引导滤波器",
+    "domains": [
+      "ai-74"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "rolling-guidance-filter"
+  },
+  {
+    "en": "Light Field",
+    "zh": "光场",
+    "domains": [
+      "ai-72"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "light-field"
+  },
+  {
+    "en": "Plenoptic Function",
+    "zh": "全光函数",
+    "domains": [
+      "ai-72"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "plenoptic-function"
+  },
+  {
+    "en": "Light Field Camera",
+    "zh": "光场相机",
+    "domains": [
+      "ai-72"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "light-field-camera"
+  },
+  {
+    "en": "Integral Volume",
+    "zh": "积分体",
+    "domains": [
+      "ai-72"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "integral-volume"
+  },
+  {
+    "en": "Image Pyramid Level",
+    "zh": "图像金字塔层",
+    "domains": [
+      "ai-72"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "image-pyramid-level"
+  },
+  {
+    "en": "Color Channel",
+    "zh": "颜色通道",
+    "domains": [
+      "ai-72"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "color-channel"
+  },
+  {
+    "en": "Luminance Channel",
+    "zh": "亮度通道",
+    "domains": [
+      "ai-72"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "luminance-channel"
+  },
+  {
+    "en": "Chrominance Channel",
+    "zh": "色度通道",
+    "domains": [
+      "ai-72"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "chrominance-channel"
+  },
+  {
+    "en": "True Positive",
+    "zh": "真阳性",
+    "domains": [
+      "ai-119"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "true-positive"
+  },
+  {
+    "en": "True Negative",
+    "zh": "真阴性",
+    "domains": [
+      "ai-119"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "true-negative"
+  },
+  {
+    "en": "False Positive",
+    "zh": "假阳性",
+    "domains": [
+      "ai-119"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "false-positive"
+  },
+  {
+    "en": "False Negative",
+    "zh": "假阴性",
+    "domains": [
+      "ai-119"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "false-negative"
+  },
+  {
+    "en": "Balanced Accuracy",
+    "zh": "平衡准确率",
+    "domains": [
+      "ai-119"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "balanced-accuracy"
+  },
+  {
+    "en": "Remote Sensing Scene",
+    "zh": "遥感场景",
+    "domains": [
+      "ai-111"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "remote-sensing-scene"
+  },
+  {
+    "en": "Land Cover Classification",
+    "zh": "土地覆盖分类",
+    "domains": [
+      "ai-111"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "land-cover-classification"
+  },
+  {
+    "en": "Land Use Classification",
+    "zh": "土地利用分类",
+    "domains": [
+      "ai-111"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "land-use-classification"
+  },
+  {
+    "en": "Urban Mapping",
+    "zh": "城市制图",
+    "domains": [
+      "ai-111"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "urban-mapping"
+  },
+  {
+    "en": "Crop Mapping",
+    "zh": "作物制图",
+    "domains": [
+      "ai-111"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "crop-mapping"
+  },
+  {
+    "en": "Forest Mapping",
+    "zh": "森林制图",
+    "domains": [
+      "ai-111"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "forest-mapping"
+  },
+  {
+    "en": "Water Body Extraction",
+    "zh": "水体提取",
+    "domains": [
+      "ai-111"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "water-body-extraction"
+  },
+  {
+    "en": "Building Footprint",
+    "zh": "建筑物轮廓",
+    "domains": [
+      "ai-111"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "building-footprint"
+  },
+  {
+    "en": "Road Extraction",
+    "zh": "道路提取",
+    "domains": [
+      "ai-111"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "road-extraction"
+  },
+  {
+    "en": "Flood Mapping",
+    "zh": "洪水制图",
+    "domains": [
+      "ai-111"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "flood-mapping"
+  },
+  {
+    "en": "Spectral Response",
+    "zh": "光谱响应",
+    "domains": [
+      "ai-72"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "spectral-response"
+  },
+  {
+    "en": "Spectral Resolution",
+    "zh": "光谱分辨率",
+    "domains": [
+      "ai-72"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "spectral-resolution"
+  },
+  {
+    "en": "Angular Resolution",
+    "zh": "角分辨率",
+    "domains": [
+      "ai-72"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "angular-resolution"
+  },
+  {
+    "en": "Swath Width",
+    "zh": "刈幅宽度",
+    "domains": [
+      "ai-72"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "swath-width"
+  },
+  {
+    "en": "Ground Track",
+    "zh": "地面轨迹",
+    "domains": [
+      "ai-72"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "ground-track"
+  },
+  {
+    "en": "Scene Product",
+    "zh": "场景产品",
+    "domains": [
+      "ai-72"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "scene-product"
+  },
+  {
+    "en": "Structural Similarity",
+    "zh": "结构相似性",
+    "domains": [
+      "ai-119"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "structural-similarity"
+  },
+  {
+    "en": "Universal Quality Index",
+    "zh": "通用质量指数",
+    "domains": [
+      "ai-119"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "universal-quality-index"
+  },
+  {
+    "en": "Visual Quality Index",
+    "zh": "视觉质量指数",
+    "domains": [
+      "ai-119"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "visual-quality-index"
+  },
+  {
+    "en": "Image Fidelity",
+    "zh": "图像保真度",
+    "domains": [
+      "ai-119"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "image-fidelity"
+  },
+  {
+    "en": "Perceptual Quality",
+    "zh": "感知质量",
+    "domains": [
+      "ai-119"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "perceptual-quality"
+  },
+  {
+    "en": "Bitrate",
+    "zh": "比特率",
+    "domains": [
+      "ai-119"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "bitrate"
+  },
+  {
+    "en": "Quality Factor",
+    "zh": "质量因子",
+    "domains": [
+      "ai-119"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "quality-factor"
+  },
+  {
+    "en": "SORT Tracker",
+    "zh": "SORT跟踪器",
+    "domains": [
+      "ai-87"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "sort-tracker"
+  },
+  {
+    "en": "FairMOT",
+    "zh": "FairMOT跟踪器",
+    "domains": [
+      "ai-87"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "fairmot"
+  },
+  {
+    "en": "OC-SORT",
+    "zh": "OC-SORT跟踪器",
+    "domains": [
+      "ai-87"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "oc-sort"
+  },
+  {
+    "en": "StrongSORT",
+    "zh": "StrongSORT跟踪器",
+    "domains": [
+      "ai-87"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "strongsort"
+  },
+  {
+    "en": "MOTDT",
+    "zh": "MOTDT跟踪器",
+    "domains": [
+      "ai-87"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "motdt"
+  },
+  {
+    "en": "JDE Tracker",
+    "zh": "JDE跟踪器",
+    "domains": [
+      "ai-87"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "jde-tracker"
+  },
+  {
+    "en": "Tracktor",
+    "zh": "Tracktor跟踪器",
+    "domains": [
+      "ai-87"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "tracktor"
+  },
+  {
+    "en": "CenterTrack",
+    "zh": "CenterTrack跟踪器",
+    "domains": [
+      "ai-87"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "centertrack"
+  },
+  {
+    "en": "Scene Graph Generation",
+    "zh": "场景图生成",
+    "domains": [
+      "ai-111"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "scene-graph-generation"
+  },
+  {
+    "en": "Visual Relationship Detection",
+    "zh": "视觉关系检测",
+    "domains": [
+      "ai-111"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "visual-relationship-detection"
+  },
+  {
+    "en": "Predicate Classification",
+    "zh": "谓词分类",
+    "domains": [
+      "ai-111"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "predicate-classification"
+  },
+  {
+    "en": "Relationship Proposal",
+    "zh": "关系提议",
+    "domains": [
+      "ai-111"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "relationship-proposal"
+  },
+  {
+    "en": "Object Context",
+    "zh": "目标上下文",
+    "domains": [
+      "ai-111"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "object-context"
+  },
+  {
+    "en": "Contextual Reasoning",
+    "zh": "上下文推理",
+    "domains": [
+      "ai-111"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "contextual-reasoning"
+  },
+  {
+    "en": "Holistic Scene Understanding",
+    "zh": "整体场景理解",
+    "domains": [
+      "ai-111"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "holistic-scene-understanding"
+  },
+  {
+    "en": "Scene Parsing",
+    "zh": "场景解析",
+    "domains": [
+      "ai-111"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "scene-parsing"
+  },
+  {
+    "en": "Visual Semantics",
+    "zh": "视觉语义",
+    "domains": [
+      "ai-111"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "visual-semantics"
+  }
+]

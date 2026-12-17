@@ -1,0 +1,962 @@
+[
+  {
+    "en": "Economy Tuning",
+    "zh": "经济调优",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "economy-tuning"
+  },
+  {
+    "en": "Economy Balancing",
+    "zh": "经济平衡",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "economy-balancing"
+  },
+  {
+    "en": "Economy Telemetry",
+    "zh": "经济遥测",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "economy-telemetry"
+  },
+  {
+    "en": "Economic Dashboard",
+    "zh": "经济仪表盘",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "economic-dashboard"
+  },
+  {
+    "en": "Economic KPI",
+    "zh": "经济关键绩效指标",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "economic-kpi"
+  },
+  {
+    "en": "Currency Sink Rate",
+    "zh": "货币消耗率",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "currency-sink-rate"
+  },
+  {
+    "en": "Currency Faucet Rate",
+    "zh": "货币产出率",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "currency-faucet-rate"
+  },
+  {
+    "en": "Net Currency Flow",
+    "zh": "货币净流量",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "net-currency-flow"
+  },
+  {
+    "en": "Money Supply Growth",
+    "zh": "货币供给增长",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "money-supply-growth"
+  },
+  {
+    "en": "Average Wallet Balance",
+    "zh": "平均钱包余额",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "average-wallet-balance"
+  },
+  {
+    "en": "Median Wallet Balance",
+    "zh": "钱包余额中位数",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "median-wallet-balance"
+  },
+  {
+    "en": "Gini Of Wealth",
+    "zh": "财富基尼系数",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "gini-of-wealth"
+  },
+  {
+    "en": "Income Sink",
+    "zh": "收入消耗口",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "income-sink"
+  },
+  {
+    "en": "Spending Pattern",
+    "zh": "消费模式",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "spending-pattern"
+  },
+  {
+    "en": "Purchase Conversion",
+    "zh": "购买转化",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "purchase-conversion"
+  },
+  {
+    "en": "Monetization",
+    "zh": "变现",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "monetization"
+  },
+  {
+    "en": "Monetization Design",
+    "zh": "变现设计",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "monetization-design"
+  },
+  {
+    "en": "Premium Model",
+    "zh": "买断模式",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "premium-model"
+  },
+  {
+    "en": "DLC Revenue",
+    "zh": "DLC收入",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "dlc-revenue"
+  },
+  {
+    "en": "Virtual Item Sale",
+    "zh": "虚拟物品销售",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "virtual-item-sale"
+  },
+  {
+    "en": "Pay To Progress",
+    "zh": "付费加速",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "pay-to-progress"
+  },
+  {
+    "en": "Pay To Skip",
+    "zh": "付费跳过",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "pay-to-skip"
+  },
+  {
+    "en": "Pay To Convenience",
+    "zh": "付费便利",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "pay-to-convenience"
+  },
+  {
+    "en": "Minnow",
+    "zh": "小鱼用户",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "minnow"
+  },
+  {
+    "en": "Spender Segment",
+    "zh": "付费者分群",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "spender-segment"
+  },
+  {
+    "en": "ARPU",
+    "zh": "每用户平均收入",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "arpu"
+  },
+  {
+    "en": "ARPPU",
+    "zh": "每付费用户平均收入",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "arppu"
+  },
+  {
+    "en": "CAC",
+    "zh": "用户获取成本",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cac"
+  },
+  {
+    "en": "Retention",
+    "zh": "留存",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "retention"
+  },
+  {
+    "en": "Churn",
+    "zh": "流失",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "churn"
+  },
+  {
+    "en": "DAU",
+    "zh": "日活跃用户",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "dau"
+  },
+  {
+    "en": "MAU",
+    "zh": "月活跃用户",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "mau"
+  },
+  {
+    "en": "ARPDAU",
+    "zh": "每日活跃用户平均收入",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "arpdau"
+  },
+  {
+    "en": "Basket Size",
+    "zh": "客单价",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "basket-size"
+  },
+  {
+    "en": "Dynamic Offer",
+    "zh": "动态优惠",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "dynamic-offer"
+  },
+  {
+    "en": "Personalized Offer",
+    "zh": "个性化优惠",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "personalized-offer"
+  },
+  {
+    "en": "Discount",
+    "zh": "消折扣",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "discount"
+  },
+  {
+    "en": "Bundle",
+    "zh": "捆绑包",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bundle"
+  },
+  {
+    "en": "Value Pack",
+    "zh": "价值礼包",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "value-pack"
+  },
+  {
+    "en": "Virtual Labor",
+    "zh": "虚拟劳动",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "virtual-labor"
+  },
+  {
+    "en": "Gold Farming",
+    "zh": "打金",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "gold-farming"
+  },
+  {
+    "en": "Bot Farming",
+    "zh": "机器人打金",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bot-farming"
+  },
+  {
+    "en": "Real Money Trading",
+    "zh": "现实货币交易",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "real-money-trading"
+  },
+  {
+    "en": "Account Trading",
+    "zh": "账号交易",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "account-trading"
+  },
+  {
+    "en": "Item Duping",
+    "zh": "物品复制",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "item-duping"
+  },
+  {
+    "en": "Exploit Abuse",
+    "zh": "利用漏洞",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "exploit-abuse"
+  },
+  {
+    "en": "Economy Abuse",
+    "zh": "经济滥用",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "economy-abuse"
+  },
+  {
+    "en": "Fraud Detection",
+    "zh": "欺诈检测",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "fraud-detection"
+  },
+  {
+    "en": "Account Penalty",
+    "zh": "账号处罚",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "account-penalty"
+  },
+  {
+    "en": "Binding Period",
+    "zh": "绑定期",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "binding-period"
+  },
+  {
+    "en": "Market Moderation",
+    "zh": "市场监管",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "market-moderation"
+  },
+  {
+    "en": "Anti Inflation",
+    "zh": "通胀抑制",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "anti-inflation"
+  },
+  {
+    "en": "Premium Exchange",
+    "zh": "高级货币兑换",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "premium-exchange"
+  },
+  {
+    "en": "Exchange Fee",
+    "zh": "兑换费",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "exchange-fee"
+  },
+  {
+    "en": "Cross Currency Exchange",
+    "zh": "跨货币兑换",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cross-currency-exchange"
+  },
+  {
+    "en": "Economy Governance",
+    "zh": "经济治理",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "economy-governance"
+  },
+  {
+    "en": "Economic Policy",
+    "zh": "经济政策",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "economic-policy"
+  },
+  {
+    "en": "Economy Audit",
+    "zh": "经济审计",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "economy-audit"
+  },
+  {
+    "en": "Economy Health",
+    "zh": "经济健康",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "economy-health"
+  },
+  {
+    "en": "Economic Shock",
+    "zh": "经济冲击",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "economic-shock"
+  },
+  {
+    "en": "Economic Recovery",
+    "zh": "经济复苏",
+    "domains": [
+      "econ-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "economic-recovery"
+  },
+  {
+    "en": "Game Economy",
+    "zh": "游戏经济",
+    "domains": [
+      "econ-33"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "game-economy"
+  },
+  {
+    "en": "Game Economy Model",
+    "zh": "游戏经济模型",
+    "domains": [
+      "econ-33"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "game-economy-model"
+  },
+  {
+    "en": "Economy Designer",
+    "zh": "经济设计师",
+    "domains": [
+      "econ-33"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "economy-designer"
+  },
+  {
+    "en": "Economic Design",
+    "zh": "经济设计",
+    "domains": [
+      "econ-33"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "economic-design"
+  },
+  {
+    "en": "Progression Economy",
+    "zh": "成长经济",
+    "domains": [
+      "econ-33"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "progression-economy"
+  },
+  {
+    "en": "Level Curve",
+    "zh": "等级曲线",
+    "domains": [
+      "econ-33"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "level-curve"
+  },
+  {
+    "en": "XP Gain",
+    "zh": "经验获取",
+    "domains": [
+      "econ-33"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "xp-gain"
+  },
+  {
+    "en": "XP Requirement",
+    "zh": "经验需求",
+    "domains": [
+      "econ-33"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "xp-requirement"
+  },
+  {
+    "en": "Prestige",
+    "zh": "转生",
+    "domains": [
+      "econ-33"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "prestige"
+  },
+  {
+    "en": "Stat Point",
+    "zh": "属性点",
+    "domains": [
+      "econ-33"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "stat-point"
+  },
+  {
+    "en": "Upgrade Cost",
+    "zh": "升级成本",
+    "domains": [
+      "econ-33"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "upgrade-cost"
+  },
+  {
+    "en": "Upgrade Probability",
+    "zh": "升级概率",
+    "domains": [
+      "econ-33"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "upgrade-probability"
+  },
+  {
+    "en": "Enhancement",
+    "zh": "强化",
+    "domains": [
+      "econ-33"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "enhancement"
+  },
+  {
+    "en": "Stat Reroll",
+    "zh": "属性重铸",
+    "domains": [
+      "econ-33"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "stat-reroll"
+  },
+  {
+    "en": "Itemization",
+    "zh": "物品化",
+    "domains": [
+      "econ-33"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "itemization"
+  },
+  {
+    "en": "Loot Progression",
+    "zh": "战利品成长",
+    "domains": [
+      "econ-33"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "loot-progression"
+  },
+  {
+    "en": "Loot Economy",
+    "zh": "战利品经济",
+    "domains": [
+      "econ-33"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "loot-economy"
+  },
+  {
+    "en": "Reward Curve",
+    "zh": "奖励曲线",
+    "domains": [
+      "econ-33"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "reward-curve"
+  },
+  {
+    "en": "Reward Table",
+    "zh": "奖励表",
+    "domains": [
+      "econ-33"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "reward-table"
+  }
+]

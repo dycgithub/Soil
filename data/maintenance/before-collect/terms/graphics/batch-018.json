@@ -1,0 +1,1291 @@
+[
+  {
+    "en": "Top-Level Acceleration Structure",
+    "zh": "顶层加速结构",
+    "domains": [
+      "graphics-8",
+      "graphics-52"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "TLAS"
+    ],
+    "id": "top-level-acceleration-structure"
+  },
+  {
+    "en": "Bottom-Level Acceleration Structure",
+    "zh": "底层加速结构",
+    "domains": [
+      "graphics-8",
+      "graphics-52"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "BLAS"
+    ],
+    "id": "bottom-level-acceleration-structure"
+  },
+  {
+    "en": "Ray Tracing Pipeline",
+    "zh": "光追管线",
+    "domains": [
+      "graphics-8",
+      "graphics-52"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "ray-tracing-pipeline"
+  },
+  {
+    "en": "Ray Recursion Depth",
+    "zh": "射线递归深度",
+    "domains": [
+      "graphics-8",
+      "graphics-52"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "ray-recursion-depth"
+  },
+  {
+    "en": "Path Guiding",
+    "zh": "路径引导",
+    "domains": [
+      "graphics-8",
+      "graphics-26",
+      "graphics-52",
+      "cs-16"
+    ],
+    "technologies": [
+      "rendering",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "path-guiding"
+  },
+  {
+    "en": "Photon Tracing",
+    "zh": "光子追踪",
+    "domains": [
+      "graphics-8",
+      "graphics-26",
+      "graphics-52",
+      "cs-16"
+    ],
+    "technologies": [
+      "rendering",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "photon-tracing"
+  },
+  {
+    "en": "Photon Beams",
+    "zh": "光子束",
+    "domains": [
+      "graphics-8",
+      "graphics-52"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "photon-beams"
+  },
+  {
+    "en": "Stochastic Progressive Photon Mapping",
+    "zh": "随机渐进光子映射",
+    "domains": [
+      "graphics-8",
+      "graphics-26",
+      "graphics-52",
+      "cs-16"
+    ],
+    "technologies": [
+      "rendering",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "stochastic-progressive-photon-mapping"
+  },
+  {
+    "en": "Vertex Connection and Merging",
+    "zh": "顶点连接与合并",
+    "domains": [
+      "graphics-8",
+      "graphics-26",
+      "graphics-52",
+      "cs-16"
+    ],
+    "technologies": [
+      "rendering",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "aliases": [
+      "VCM"
+    ],
+    "id": "vertex-connection-and-merging"
+  },
+  {
+    "en": "Energy Redistribution Path Tracing",
+    "zh": "能量再分配路径追踪",
+    "domains": [
+      "graphics-8",
+      "graphics-26",
+      "graphics-52",
+      "cs-16"
+    ],
+    "technologies": [
+      "rendering",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "energy-redistribution-path-tracing"
+  },
+  {
+    "en": "Primary Sample Space Metropolis Light Transport",
+    "zh": "主样本空间梅特罗波利斯光传输",
+    "domains": [
+      "graphics-8",
+      "graphics-26",
+      "graphics-52",
+      "cs-16"
+    ],
+    "technologies": [
+      "rendering",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "primary-sample-space-metropolis-light-transport"
+  },
+  {
+    "en": "Manifold Exploration",
+    "zh": "流形探索",
+    "domains": [
+      "graphics-8",
+      "graphics-26",
+      "graphics-52",
+      "cs-16"
+    ],
+    "technologies": [
+      "rendering",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "manifold-exploration"
+  },
+  {
+    "en": "Specular Manifold Sampling",
+    "zh": "镜面流形采样",
+    "domains": [
+      "graphics-8",
+      "graphics-26",
+      "graphics-52",
+      "cs-16"
+    ],
+    "technologies": [
+      "rendering",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "specular-manifold-sampling"
+  },
+  {
+    "en": "Gradient-Domain Path Tracing",
+    "zh": "梯度域路径追踪",
+    "domains": [
+      "graphics-8",
+      "graphics-26",
+      "graphics-52",
+      "cs-16"
+    ],
+    "technologies": [
+      "rendering",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "gradient-domain-path-tracing"
+  },
+  {
+    "en": "Wavefront Path Tracing",
+    "zh": "波前路径追踪",
+    "domains": [
+      "graphics-8",
+      "graphics-26",
+      "graphics-52",
+      "cs-16"
+    ],
+    "technologies": [
+      "rendering",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "wavefront-path-tracing"
+  },
+  {
+    "en": "Lightcuts",
+    "zh": "光源树裁剪算法",
+    "domains": [
+      "graphics-8",
+      "graphics-26",
+      "graphics-52",
+      "cs-16"
+    ],
+    "technologies": [
+      "rendering",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "lightcuts"
+  },
+  {
+    "en": "Resampled Importance Sampling",
+    "zh": "重采样重要性采样",
+    "domains": [
+      "graphics-8",
+      "graphics-26",
+      "graphics-52",
+      "cs-16"
+    ],
+    "technologies": [
+      "rendering",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "resampled-importance-sampling"
+  },
+  {
+    "en": "Spatiotemporal Reservoir Resampling",
+    "zh": "时空蓄水池重采样",
+    "domains": [
+      "graphics-8",
+      "graphics-26",
+      "graphics-52",
+      "cs-16"
+    ],
+    "technologies": [
+      "rendering",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "aliases": [
+      "ReSTIR"
+    ],
+    "id": "spatiotemporal-reservoir-resampling"
+  },
+  {
+    "en": "Ratio Tracking",
+    "zh": "比率追踪",
+    "domains": [
+      "graphics-8",
+      "graphics-26",
+      "graphics-52",
+      "cs-16"
+    ],
+    "technologies": [
+      "rendering",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "ratio-tracking"
+  },
+  {
+    "en": "Residual Ratio Tracking",
+    "zh": "残差比率追踪",
+    "domains": [
+      "graphics-8",
+      "graphics-26",
+      "graphics-52",
+      "cs-16"
+    ],
+    "technologies": [
+      "rendering",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "residual-ratio-tracking"
+  },
+  {
+    "en": "Ray Splitting",
+    "zh": "射线分裂",
+    "domains": [
+      "graphics-8",
+      "graphics-26",
+      "graphics-52",
+      "cs-16"
+    ],
+    "technologies": [
+      "rendering",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "ray-splitting"
+  },
+  {
+    "en": "Ray Sorting",
+    "zh": "射线排序",
+    "domains": [
+      "graphics-8",
+      "graphics-52"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "ray-sorting"
+  },
+  {
+    "en": "Packet Tracing",
+    "zh": "射线包追踪",
+    "domains": [
+      "graphics-8",
+      "graphics-26",
+      "graphics-52",
+      "cs-16"
+    ],
+    "technologies": [
+      "rendering",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "packet-tracing"
+  },
+  {
+    "en": "Stackless Traversal",
+    "zh": "无栈遍历",
+    "domains": [
+      "graphics-8",
+      "graphics-26",
+      "graphics-52",
+      "cs-16"
+    ],
+    "technologies": [
+      "rendering",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "stackless-traversal"
+  },
+  {
+    "en": "BVH Refitting",
+    "zh": "包围体层次结构重拟合",
+    "domains": [
+      "graphics-8",
+      "graphics-26",
+      "graphics-52",
+      "cs-16"
+    ],
+    "technologies": [
+      "rendering",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "bvh-refitting"
+  },
+  {
+    "en": "Linear BVH",
+    "zh": "线性包围体层次结构",
+    "domains": [
+      "graphics-8",
+      "graphics-26",
+      "graphics-52",
+      "cs-16"
+    ],
+    "technologies": [
+      "rendering",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "aliases": [
+      "LBVH"
+    ],
+    "id": "linear-bvh"
+  },
+  {
+    "en": "Spatial Split BVH",
+    "zh": "空间分割包围体层次结构",
+    "domains": [
+      "graphics-8",
+      "graphics-26",
+      "graphics-52",
+      "cs-16"
+    ],
+    "technologies": [
+      "rendering",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "spatial-split-bvh"
+  },
+  {
+    "en": "Slab Method",
+    "zh": "平板求交法",
+    "domains": [
+      "graphics-8",
+      "graphics-26",
+      "graphics-52",
+      "cs-16"
+    ],
+    "technologies": [
+      "rendering",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "slab-method"
+  },
+  {
+    "en": "Ray-Sphere Intersection",
+    "zh": "射线与球体求交",
+    "domains": [
+      "graphics-8",
+      "graphics-26",
+      "graphics-52",
+      "cs-16"
+    ],
+    "technologies": [
+      "rendering",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "ray-sphere-intersection"
+  },
+  {
+    "en": "Ray-Plane Intersection",
+    "zh": "射线与平面求交",
+    "domains": [
+      "graphics-8",
+      "graphics-26",
+      "graphics-52",
+      "cs-16"
+    ],
+    "technologies": [
+      "rendering",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "ray-plane-intersection"
+  },
+  {
+    "en": "Ray-Box Intersection",
+    "zh": "射线与包围盒求交",
+    "domains": [
+      "graphics-8",
+      "graphics-26",
+      "graphics-52",
+      "cs-16"
+    ],
+    "technologies": [
+      "rendering",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "ray-box-intersection"
+  },
+  {
+    "en": "Watertight Ray-Triangle Intersection",
+    "zh": "水密射线三角形求交",
+    "domains": [
+      "graphics-8",
+      "graphics-26",
+      "graphics-52",
+      "cs-16"
+    ],
+    "technologies": [
+      "rendering",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "watertight-ray-triangle-intersection"
+  },
+  {
+    "en": "Amanatides-Woo Algorithm",
+    "zh": "阿马纳蒂德斯–吴体素遍历算法",
+    "domains": [
+      "graphics-8",
+      "graphics-26",
+      "graphics-52",
+      "cs-16"
+    ],
+    "technologies": [
+      "rendering",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "amanatides-woo-algorithm"
+  },
+  {
+    "en": "Ray Origin Offset",
+    "zh": "射线起点偏移",
+    "domains": [
+      "graphics-8",
+      "graphics-52"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "ray-origin-offset"
+  },
+  {
+    "en": "Final Gathering",
+    "zh": "最终聚集",
+    "domains": [
+      "graphics-13",
+      "graphics-59"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "final-gathering"
+  },
+  {
+    "en": "Instant Radiosity",
+    "zh": "即时辐射度法",
+    "domains": [
+      "graphics-13",
+      "graphics-59"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "instant-radiosity"
+  },
+  {
+    "en": "Virtual Point Light",
+    "zh": "虚拟点光源",
+    "domains": [
+      "graphics-13",
+      "graphics-59"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "virtual-point-light"
+  },
+  {
+    "en": "Hierarchical Radiosity",
+    "zh": "层次辐射度法",
+    "domains": [
+      "graphics-13",
+      "graphics-59"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "hierarchical-radiosity"
+  },
+  {
+    "en": "Progressive Refinement Radiosity",
+    "zh": "渐进细化辐射度法",
+    "domains": [
+      "graphics-13",
+      "graphics-59"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "progressive-refinement-radiosity"
+  },
+  {
+    "en": "Hemicube Method",
+    "zh": "半立方体法",
+    "domains": [
+      "graphics-13",
+      "graphics-59"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "hemicube-method"
+  },
+  {
+    "en": "Irradiance Gradient",
+    "zh": "辐照度梯度",
+    "domains": [
+      "graphics-13",
+      "graphics-59"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "irradiance-gradient"
+  },
+  {
+    "en": "Radiance Transfer",
+    "zh": "辐射传输",
+    "domains": [
+      "graphics-13",
+      "graphics-59"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "radiance-transfer"
+  },
+  {
+    "en": "Spherical Harmonics",
+    "zh": "球谐函数",
+    "domains": [
+      "graphics-13",
+      "graphics-59"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "spherical-harmonics"
+  },
+  {
+    "en": "Spherical Gaussian",
+    "zh": "球面高斯函数",
+    "domains": [
+      "graphics-13",
+      "graphics-59"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "spherical-gaussian"
+  },
+  {
+    "en": "Surface Cache",
+    "zh": "表面缓存",
+    "domains": [
+      "graphics-13",
+      "graphics-59"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "surface-cache"
+  },
+  {
+    "en": "Radiance Cascade",
+    "zh": "辐亮度级联",
+    "domains": [
+      "graphics-13",
+      "graphics-59"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "radiance-cascade"
+  },
+  {
+    "en": "Sparse Voxel Octree",
+    "zh": "稀疏体素八叉树",
+    "domains": [
+      "graphics-13",
+      "graphics-59",
+      "graphics-44"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "sparse-voxel-octree"
+  },
+  {
+    "en": "Probe Grid",
+    "zh": "探针网格",
+    "domains": [
+      "graphics-13",
+      "graphics-59"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "probe-grid"
+  },
+  {
+    "en": "Probe Interpolation",
+    "zh": "探针插值",
+    "domains": [
+      "graphics-13",
+      "graphics-59"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "probe-interpolation"
+  },
+  {
+    "en": "Probe Relocation",
+    "zh": "探针重定位",
+    "domains": [
+      "graphics-13",
+      "graphics-59"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "probe-relocation"
+  },
+  {
+    "en": "Light Probe Proxy Volume",
+    "zh": "光照探针代理体",
+    "domains": [
+      "graphics-13",
+      "graphics-59"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "light-probe-proxy-volume"
+  },
+  {
+    "en": "Adaptive Probe Volume",
+    "zh": "自适应探针体积",
+    "domains": [
+      "graphics-13",
+      "graphics-59"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "adaptive-probe-volume"
+  },
+  {
+    "en": "Volumetric Lightmap",
+    "zh": "体积光照贴图",
+    "domains": [
+      "graphics-13",
+      "graphics-59"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "volumetric-lightmap"
+  },
+  {
+    "en": "Indirect Lighting Cache",
+    "zh": "间接光照缓存",
+    "domains": [
+      "graphics-13",
+      "graphics-59"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "indirect-lighting-cache"
+  },
+  {
+    "en": "Baked Global Illumination",
+    "zh": "烘焙全局光照",
+    "domains": [
+      "graphics-13",
+      "graphics-59"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "baked-global-illumination"
+  },
+  {
+    "en": "Mixed Lighting",
+    "zh": "混合光照",
+    "domains": [
+      "graphics-13",
+      "graphics-59"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "mixed-lighting"
+  },
+  {
+    "en": "Subtractive Lighting",
+    "zh": "减法光照",
+    "domains": [
+      "graphics-13",
+      "graphics-59"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "subtractive-lighting"
+  },
+  {
+    "en": "Lightmap Texel Density",
+    "zh": "光照贴图纹素密度",
+    "domains": [
+      "graphics-13",
+      "graphics-59"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "lightmap-texel-density"
+  },
+  {
+    "en": "Lightmap Stitching",
+    "zh": "光照贴图接缝缝合",
+    "domains": [
+      "graphics-13",
+      "graphics-59"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "lightmap-stitching"
+  },
+  {
+    "en": "Lightmap Dilation",
+    "zh": "光照贴图边缘扩张",
+    "domains": [
+      "graphics-13",
+      "graphics-59"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "lightmap-dilation"
+  },
+  {
+    "en": "Ambient Cube",
+    "zh": "环境光立方体",
+    "domains": [
+      "graphics-13",
+      "graphics-59"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "ambient-cube"
+  },
+  {
+    "en": "Radiance Probe",
+    "zh": "辐亮度探针",
+    "domains": [
+      "graphics-13",
+      "graphics-59"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "radiance-probe"
+  },
+  {
+    "en": "Neural Radiance Caching",
+    "zh": "神经辐亮度缓存",
+    "domains": [
+      "graphics-13",
+      "graphics-59"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "neural-radiance-caching"
+  },
+  {
+    "en": "Neural Radiance Field",
+    "zh": "神经辐射场",
+    "domains": [
+      "graphics-13",
+      "graphics-59",
+      "graphics-72"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "mathematical-model"
+    ],
+    "aliases": [
+      "NeRF"
+    ],
+    "id": "neural-radiance-field"
+  },
+  {
+    "en": "3D Gaussian Splatting",
+    "zh": "三维高斯泼溅",
+    "domains": [
+      "graphics-13",
+      "graphics-59"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "aliases": [
+      "3DGS"
+    ],
+    "id": "3d-gaussian-splatting"
+  },
+  {
+    "en": "Summed-Area Variance Shadow Maps",
+    "zh": "积分图方差阴影映射",
+    "domains": [
+      "graphics-10"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "summed-area-variance-shadow-maps"
+  },
+  {
+    "en": "Layered Variance Shadow Maps",
+    "zh": "分层方差阴影映射",
+    "domains": [
+      "graphics-10"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "layered-variance-shadow-maps"
+  },
+  {
+    "en": "Light Space Perspective Shadow Maps",
+    "zh": "光源空间透视阴影映射",
+    "domains": [
+      "graphics-10"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "light-space-perspective-shadow-maps"
+  },
+  {
+    "en": "Trapezoidal Shadow Maps",
+    "zh": "梯形阴影映射",
+    "domains": [
+      "graphics-10"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "trapezoidal-shadow-maps"
+  },
+  {
+    "en": "Cube Shadow Maps",
+    "zh": "立方体阴影映射",
+    "domains": [
+      "graphics-10"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "cube-shadow-maps"
+  },
+  {
+    "en": "Dual-Paraboloid Shadow Mapping",
+    "zh": "双抛物面阴影映射",
+    "domains": [
+      "graphics-10"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "dual-paraboloid-shadow-mapping"
+  },
+  {
+    "en": "Adaptive Shadow Maps",
+    "zh": "自适应阴影映射",
+    "domains": [
+      "graphics-10"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "adaptive-shadow-maps"
+  },
+  {
+    "en": "Convolution Shadow Maps",
+    "zh": "卷积阴影映射",
+    "domains": [
+      "graphics-10"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "convolution-shadow-maps"
+  },
+  {
+    "en": "Screen-Space Shadows",
+    "zh": "屏幕空间阴影",
+    "domains": [
+      "graphics-10"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "screen-space-shadows"
+  },
+  {
+    "en": "Ray-Traced Shadows",
+    "zh": "光追阴影",
+    "domains": [
+      "graphics-10"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "ray-traced-shadows"
+  },
+  {
+    "en": "Stochastic Transparency",
+    "zh": "随机透明",
+    "domains": [
+      "graphics-10"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "stochastic-transparency"
+  },
+  {
+    "en": "Translucent Shadows",
+    "zh": "半透明阴影",
+    "domains": [
+      "graphics-10"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "translucent-shadows"
+  },
+  {
+    "en": "Percentage-Closer Filtering Kernel",
+    "zh": "百分比渐近过滤核",
+    "domains": [
+      "graphics-10"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "percentage-closer-filtering-kernel"
+  },
+  {
+    "en": "Blocker Search",
+    "zh": "遮挡物搜索",
+    "domains": [
+      "graphics-10"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "blocker-search"
+  },
+  {
+    "en": "Penumbra Estimation",
+    "zh": "半影估计",
+    "domains": [
+      "graphics-10"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "penumbra-estimation"
+  }
+]

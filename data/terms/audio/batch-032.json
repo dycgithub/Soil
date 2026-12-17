@@ -1,0 +1,962 @@
+[
+  {
+    "en": "Diesis",
+    "zh": "微小音差",
+    "domains": [
+      "audio-31"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "diesis"
+  },
+  {
+    "en": "Scale Fragment",
+    "zh": "音阶片段",
+    "domains": [
+      "audio-31"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "scale-fragment"
+  },
+  {
+    "en": "Tetrachord",
+    "zh": "四音列",
+    "domains": [
+      "audio-31"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tetrachord"
+  },
+  {
+    "en": "Pentachord",
+    "zh": "五音列",
+    "domains": [
+      "audio-31"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "pentachord"
+  },
+  {
+    "en": "Hexachord",
+    "zh": "六音列",
+    "domains": [
+      "audio-31"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "hexachord"
+  },
+  {
+    "en": "Pulse",
+    "zh": "脉冲",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "pulse"
+  },
+  {
+    "en": "Bar",
+    "zh": "小节",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bar"
+  },
+  {
+    "en": "Simple Meter",
+    "zh": "单拍子",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "simple-meter"
+  },
+  {
+    "en": "Additive Meter",
+    "zh": "加法节拍",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "additive-meter"
+  },
+  {
+    "en": "Quadruplet",
+    "zh": "四连音",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "quadruplet"
+  },
+  {
+    "en": "Cross-Meter",
+    "zh": "交叉节拍",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cross-meter"
+  },
+  {
+    "en": "Anticipated Syncopation",
+    "zh": "预期切分",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "anticipated-syncopation"
+  },
+  {
+    "en": "Delayed Syncopation",
+    "zh": "延迟切分",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "delayed-syncopation"
+  },
+  {
+    "en": "Tied Syncopation",
+    "zh": "连结切分",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tied-syncopation"
+  },
+  {
+    "en": "Rests",
+    "zh": "休止",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "rests"
+  },
+  {
+    "en": "Whole Rest",
+    "zh": "全休止",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "whole-rest"
+  },
+  {
+    "en": "Half Rest",
+    "zh": "二分休止",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "half-rest"
+  },
+  {
+    "en": "Quarter Rest",
+    "zh": "四分休止",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "quarter-rest"
+  },
+  {
+    "en": "Eighth Rest",
+    "zh": "八分休止",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "eighth-rest"
+  },
+  {
+    "en": "Sixteenth Rest",
+    "zh": "十六分休止",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sixteenth-rest"
+  },
+  {
+    "en": "Dotted Rest",
+    "zh": "附点休止",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "dotted-rest"
+  },
+  {
+    "en": "Measured Tremolo",
+    "zh": "计量震音",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "measured-tremolo"
+  },
+  {
+    "en": "Unmeasured Tremolo",
+    "zh": "非计量震音",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "unmeasured-tremolo"
+  },
+  {
+    "en": "Broken Chord",
+    "zh": "分解和弦",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "broken-chord"
+  },
+  {
+    "en": "Alberti Bass",
+    "zh": "阿尔贝蒂低音",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "alberti-bass"
+  },
+  {
+    "en": "Boogie Bass",
+    "zh": "布吉低音",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "boogie-bass"
+  },
+  {
+    "en": "Rhythmic Ostinato",
+    "zh": "节奏固定音型",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "rhythmic-ostinato"
+  },
+  {
+    "en": "Bass Ostinato",
+    "zh": "低音固定音型",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bass-ostinato"
+  },
+  {
+    "en": "Drum Pattern",
+    "zh": "鼓组节奏型",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "drum-pattern"
+  },
+  {
+    "en": "Rhythm Section",
+    "zh": "节奏组",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "rhythm-section"
+  },
+  {
+    "en": "Time Feel",
+    "zh": "时间感觉",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "time-feel"
+  },
+  {
+    "en": "Pocket",
+    "zh": "律动槽",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "pocket"
+  },
+  {
+    "en": "Microtiming",
+    "zh": "微观时值",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "microtiming"
+  },
+  {
+    "en": "Straight Feel",
+    "zh": "直拍感觉",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "straight-feel"
+  },
+  {
+    "en": "Alla Breve",
+    "zh": "二二拍记号",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "alla-breve"
+  },
+  {
+    "en": "Tempo Rubato",
+    "zh": "速度弹性",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tempo-rubato"
+  },
+  {
+    "en": "Tempo Giusto",
+    "zh": "严格速度",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tempo-giusto"
+  },
+  {
+    "en": "West African Drumming",
+    "zh": "西非鼓乐",
+    "domains": [
+      "audio-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "west-african-drumming"
+  },
+  {
+    "en": "Djembe Ensemble",
+    "zh": "非洲鼓合奏",
+    "domains": [
+      "audio-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "djembe-ensemble"
+  },
+  {
+    "en": "Ewe Drumming",
+    "zh": "埃维鼓乐",
+    "domains": [
+      "audio-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ewe-drumming"
+  },
+  {
+    "en": "Yoruba Bata Drumming",
+    "zh": "约鲁巴巴塔鼓乐",
+    "domains": [
+      "audio-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "yoruba-bata-drumming"
+  },
+  {
+    "en": "Gnawa Music",
+    "zh": "格纳瓦音乐",
+    "domains": [
+      "audio-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "gnawa-music"
+  },
+  {
+    "en": "Highlife Music",
+    "zh": "海莱夫音乐",
+    "domains": [
+      "audio-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "highlife-music"
+  },
+  {
+    "en": "Mbalax",
+    "zh": "姆巴拉克斯",
+    "domains": [
+      "audio-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "mbalax"
+  },
+  {
+    "en": "Soukous",
+    "zh": "苏库斯",
+    "domains": [
+      "audio-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "soukous"
+  },
+  {
+    "en": "Mbube Music",
+    "zh": "姆布贝音乐",
+    "domains": [
+      "audio-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "mbube-music"
+  },
+  {
+    "en": "Choro",
+    "zh": "肖罗",
+    "domains": [
+      "audio-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "choro"
+  },
+  {
+    "en": "Forro",
+    "zh": "福罗",
+    "domains": [
+      "audio-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "forro"
+  },
+  {
+    "en": "Frevo",
+    "zh": "弗雷沃",
+    "domains": [
+      "audio-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "frevo"
+  },
+  {
+    "en": "Milonga",
+    "zh": "米隆加",
+    "domains": [
+      "audio-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "milonga"
+  },
+  {
+    "en": "Cueca",
+    "zh": "奎卡",
+    "domains": [
+      "audio-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cueca"
+  },
+  {
+    "en": "Vallenato",
+    "zh": "瓦耶纳托",
+    "domains": [
+      "audio-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "vallenato"
+  },
+  {
+    "en": "Son Cubano",
+    "zh": "古巴松",
+    "domains": [
+      "audio-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "son-cubano"
+  },
+  {
+    "en": "Rumba Cubana",
+    "zh": "古巴伦巴",
+    "domains": [
+      "audio-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "rumba-cubana"
+  },
+  {
+    "en": "Ranchera",
+    "zh": "兰切拉",
+    "domains": [
+      "audio-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ranchera"
+  },
+  {
+    "en": "Andean Music",
+    "zh": "安第斯音乐",
+    "domains": [
+      "audio-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "andean-music"
+  },
+  {
+    "en": "Huayno",
+    "zh": "瓦伊诺",
+    "domains": [
+      "audio-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "huayno"
+  },
+  {
+    "en": "Rebetiko",
+    "zh": "雷贝蒂卡",
+    "domains": [
+      "audio-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "rebetiko"
+  },
+  {
+    "en": "Yiddish Music",
+    "zh": "意第绪音乐",
+    "domains": [
+      "audio-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "yiddish-music"
+  },
+  {
+    "en": "Balkan Brass",
+    "zh": "巴尔干铜管乐",
+    "domains": [
+      "audio-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "balkan-brass"
+  },
+  {
+    "en": "Tarantella",
+    "zh": "塔兰泰拉",
+    "domains": [
+      "audio-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tarantella"
+  },
+  {
+    "en": "Celtic Music",
+    "zh": "凯尔特音乐",
+    "domains": [
+      "audio-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "celtic-music"
+  },
+  {
+    "en": "Irish Traditional Music",
+    "zh": "爱尔兰传统音乐",
+    "domains": [
+      "audio-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "irish-traditional-music"
+  },
+  {
+    "en": "Scottish Folk Music",
+    "zh": "苏格兰民间音乐",
+    "domains": [
+      "audio-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "scottish-folk-music"
+  },
+  {
+    "en": "Welsh Folk Music",
+    "zh": "威尔士民间音乐",
+    "domains": [
+      "audio-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "welsh-folk-music"
+  },
+  {
+    "en": "Nordic Folk Music",
+    "zh": "北欧民间音乐",
+    "domains": [
+      "audio-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "nordic-folk-music"
+  },
+  {
+    "en": "Joik",
+    "zh": "约伊克",
+    "domains": [
+      "audio-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "joik"
+  },
+  {
+    "en": "Javanese Gamelan",
+    "zh": "爪哇甘美兰",
+    "domains": [
+      "audio-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "javanese-gamelan"
+  },
+  {
+    "en": "Balinese Gamelan",
+    "zh": "巴厘甘美兰",
+    "domains": [
+      "audio-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "balinese-gamelan"
+  },
+  {
+    "en": "Wayang Kulit",
+    "zh": "皮影戏音乐",
+    "domains": [
+      "audio-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "wayang-kulit"
+  },
+  {
+    "en": "Noh Music",
+    "zh": "能乐音乐",
+    "domains": [
+      "audio-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "noh-music"
+  },
+  {
+    "en": "Kabuki Music",
+    "zh": "歌舞伎音乐",
+    "domains": [
+      "audio-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "kabuki-music"
+  },
+  {
+    "en": "Shakuhachi Music",
+    "zh": "尺八音乐",
+    "domains": [
+      "audio-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "shakuhachi-music"
+  },
+  {
+    "en": "Hindustani Classical Music",
+    "zh": "北印度古典音乐",
+    "domains": [
+      "audio-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "hindustani-classical-music"
+  },
+  {
+    "en": "Carnatic Music",
+    "zh": "南印度古典音乐",
+    "domains": [
+      "audio-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "carnatic-music"
+  },
+  {
+    "en": "Dhrupad",
+    "zh": "德鲁帕德",
+    "domains": [
+      "audio-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "dhrupad"
+  },
+  {
+    "en": "Khyal",
+    "zh": "卡雅尔",
+    "domains": [
+      "audio-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "khyal"
+  },
+  {
+    "en": "Thumri",
+    "zh": "图姆里",
+    "domains": [
+      "audio-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "thumri"
+  },
+  {
+    "en": "Dadra",
+    "zh": "达德拉",
+    "domains": [
+      "audio-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "dadra"
+  },
+  {
+    "en": "Baul Music",
+    "zh": "巴乌尔音乐",
+    "domains": [
+      "audio-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "baul-music"
+  }
+]

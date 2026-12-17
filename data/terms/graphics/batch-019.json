@@ -1,0 +1,1155 @@
+[
+  {
+    "en": "Receiver Plane Depth Bias",
+    "zh": "接收面深度偏移",
+    "domains": [
+      "graphics-10"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "receiver-plane-depth-bias"
+  },
+  {
+    "en": "Shadow Pancaking",
+    "zh": "阴影深度范围压缩",
+    "domains": [
+      "graphics-10"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "shadow-pancaking"
+  },
+  {
+    "en": "Cascade Blending",
+    "zh": "级联混合",
+    "domains": [
+      "graphics-10"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "cascade-blending"
+  },
+  {
+    "en": "Texel Snapping",
+    "zh": "纹素对齐",
+    "domains": [
+      "graphics-10"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "texel-snapping"
+  },
+  {
+    "en": "Shadow Caching",
+    "zh": "阴影缓存",
+    "domains": [
+      "graphics-10"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "shadow-caching"
+  },
+  {
+    "en": "Shadow Culling",
+    "zh": "阴影剔除",
+    "domains": [
+      "graphics-10"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "shadow-culling"
+  },
+  {
+    "en": "Shadow Catcher",
+    "zh": "阴影捕捉器",
+    "domains": [
+      "graphics-10"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "shadow-catcher"
+  },
+  {
+    "en": "Shadow Terminator",
+    "zh": "阴影明暗交界线",
+    "domains": [
+      "graphics-10"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "shadow-terminator"
+  },
+  {
+    "en": "Z-Fail Algorithm",
+    "zh": "深度测试失败计数法",
+    "domains": [
+      "graphics-10",
+      "cs-2",
+      "cs-16"
+    ],
+    "technologies": [
+      "rendering",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "aliases": [
+      "Carmack's Reverse"
+    ],
+    "id": "z-fail-algorithm"
+  },
+  {
+    "en": "Z-Pass Algorithm",
+    "zh": "深度测试通过计数法",
+    "domains": [
+      "graphics-10",
+      "cs-2",
+      "cs-16"
+    ],
+    "technologies": [
+      "rendering",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "z-pass-algorithm"
+  },
+  {
+    "en": "Silhouette Edge",
+    "zh": "剪影边",
+    "domains": [
+      "graphics-10"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "silhouette-edge"
+  },
+  {
+    "en": "Umbra Volume",
+    "zh": "本影体",
+    "domains": [
+      "graphics-10"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "umbra-volume"
+  },
+  {
+    "en": "Shadow Frustum",
+    "zh": "阴影视锥",
+    "domains": [
+      "graphics-10"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "shadow-frustum"
+  },
+  {
+    "en": "Shadow Cascade Split",
+    "zh": "阴影级联分割",
+    "domains": [
+      "graphics-10"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "shadow-cascade-split"
+  },
+  {
+    "en": "Shadow Distance",
+    "zh": "阴影距离",
+    "domains": [
+      "graphics-10"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "shadow-distance"
+  },
+  {
+    "en": "Shadow Strength",
+    "zh": "阴影强度",
+    "domains": [
+      "graphics-10"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "shadow-strength"
+  },
+  {
+    "en": "Shadow Resolution",
+    "zh": "阴影分辨率",
+    "domains": [
+      "graphics-10"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "shadow-resolution"
+  },
+  {
+    "en": "Light Bleeding Reduction",
+    "zh": "阴影漏光抑制",
+    "domains": [
+      "graphics-10"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "light-bleeding-reduction"
+  },
+  {
+    "en": "Perspective Aliasing",
+    "zh": "透视走样",
+    "domains": [
+      "graphics-10"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "perspective-aliasing"
+  },
+  {
+    "en": "Projective Aliasing",
+    "zh": "投影走样",
+    "domains": [
+      "graphics-10"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "projective-aliasing"
+  },
+  {
+    "en": "Shadow Swimming",
+    "zh": "阴影游移",
+    "domains": [
+      "graphics-10"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "shadow-swimming"
+  },
+  {
+    "en": "Scalable Ambient Obscurance",
+    "zh": "可扩展环境遮蔽",
+    "domains": [
+      "graphics-14"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "scalable-ambient-obscurance"
+  },
+  {
+    "en": "Combined Adaptive Compute Ambient Occlusion",
+    "zh": "组合自适应计算环境光遮蔽",
+    "domains": [
+      "graphics-14"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "aliases": [
+      "CACAO"
+    ],
+    "id": "combined-adaptive-compute-ambient-occlusion"
+  },
+  {
+    "en": "Screen-Space Directional Occlusion",
+    "zh": "屏幕空间方向性遮蔽",
+    "domains": [
+      "graphics-14"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "screen-space-directional-occlusion"
+  },
+  {
+    "en": "Horizon Angle",
+    "zh": "地平线夹角",
+    "domains": [
+      "graphics-14"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "horizon-angle"
+  },
+  {
+    "en": "Directional Occlusion",
+    "zh": "方向性遮蔽",
+    "domains": [
+      "graphics-14"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "directional-occlusion"
+  },
+  {
+    "en": "Bent Cone",
+    "zh": "弯曲锥",
+    "domains": [
+      "graphics-14"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "bent-cone"
+  },
+  {
+    "en": "Ambient Visibility",
+    "zh": "环境可见度",
+    "domains": [
+      "graphics-14"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "ambient-visibility"
+  },
+  {
+    "en": "Multi-Bounce Ambient Occlusion",
+    "zh": "多次反弹环境光遮蔽",
+    "domains": [
+      "graphics-14"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "multi-bounce-ambient-occlusion"
+  },
+  {
+    "en": "Ground Truth Specular Occlusion",
+    "zh": "真实值镜面遮蔽",
+    "domains": [
+      "graphics-14"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "ground-truth-specular-occlusion"
+  },
+  {
+    "en": "Occlusion Radius",
+    "zh": "遮蔽半径",
+    "domains": [
+      "graphics-14"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "occlusion-radius"
+  },
+  {
+    "en": "Occlusion Falloff",
+    "zh": "遮蔽衰减",
+    "domains": [
+      "graphics-14"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "occlusion-falloff"
+  },
+  {
+    "en": "Normal Reconstruction",
+    "zh": "法线重建",
+    "domains": [
+      "graphics-14"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "normal-reconstruction"
+  },
+  {
+    "en": "Depth-Aware Upsampling",
+    "zh": "深度感知上采样",
+    "domains": [
+      "graphics-14"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "depth-aware-upsampling"
+  },
+  {
+    "en": "Depth Discontinuity",
+    "zh": "深度不连续",
+    "domains": [
+      "graphics-14"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "depth-discontinuity"
+  },
+  {
+    "en": "Sample Kernel",
+    "zh": "采样核",
+    "domains": [
+      "graphics-14"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "sample-kernel"
+  },
+  {
+    "en": "Hierarchical Screen-Space Ray Tracing",
+    "zh": "分层屏幕空间射线追踪",
+    "domains": [
+      "graphics-11"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "hierarchical-screen-space-ray-tracing"
+  },
+  {
+    "en": "Screen-Space Ray Marching",
+    "zh": "屏幕空间射线步进",
+    "domains": [
+      "graphics-11"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "screen-space-ray-marching"
+  },
+  {
+    "en": "Binary Search Refinement",
+    "zh": "二分细化",
+    "domains": [
+      "graphics-11"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "binary-search-refinement"
+  },
+  {
+    "en": "Thickness Test",
+    "zh": "厚度测试",
+    "domains": [
+      "graphics-11"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "thickness-test"
+  },
+  {
+    "en": "Reflection Probe Blending",
+    "zh": "反射探针混合",
+    "domains": [
+      "graphics-11"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "reflection-probe-blending"
+  },
+  {
+    "en": "Local Cubemap",
+    "zh": "局部立方体贴图",
+    "domains": [
+      "graphics-11"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "local-cubemap"
+  },
+  {
+    "en": "Environment Map Convolution",
+    "zh": "环境贴图卷积",
+    "domains": [
+      "graphics-11"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "environment-map-convolution"
+  },
+  {
+    "en": "Equirectangular Projection",
+    "zh": "等距柱状投影",
+    "domains": [
+      "graphics-11"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "equirectangular-projection"
+  },
+  {
+    "en": "Latitude-Longitude Mapping",
+    "zh": "经纬度映射",
+    "domains": [
+      "graphics-11"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "latitude-longitude-mapping"
+  },
+  {
+    "en": "Mirror Ball Projection",
+    "zh": "镜面球投影",
+    "domains": [
+      "graphics-11"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "mirror-ball-projection"
+  },
+  {
+    "en": "Cube Map Seam Fixup",
+    "zh": "立方体贴图接缝修复",
+    "domains": [
+      "graphics-11"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "cube-map-seam-fixup"
+  },
+  {
+    "en": "Seamless Cubemap Filtering",
+    "zh": "无缝立方体贴图过滤",
+    "domains": [
+      "graphics-11"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "seamless-cubemap-filtering"
+  },
+  {
+    "en": "Oblique Near-Plane Clipping",
+    "zh": "斜近裁剪面裁剪",
+    "domains": [
+      "graphics-11"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "oblique-near-plane-clipping"
+  },
+  {
+    "en": "Reflection Matrix",
+    "zh": "反射矩阵",
+    "domains": [
+      "graphics-11"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "reflection-matrix"
+  },
+  {
+    "en": "Planar Reflection Probe",
+    "zh": "平面反射探针",
+    "domains": [
+      "graphics-11"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "planar-reflection-probe"
+  },
+  {
+    "en": "Roughness Cutoff",
+    "zh": "粗糙度截止值",
+    "domains": [
+      "graphics-11"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "roughness-cutoff"
+  },
+  {
+    "en": "Screen Edge Fading",
+    "zh": "屏幕边缘淡出",
+    "domains": [
+      "graphics-11"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "screen-edge-fading"
+  },
+  {
+    "en": "Euclidean Distance Transform",
+    "zh": "欧氏距离变换",
+    "domains": [
+      "graphics-19",
+      "cs-2",
+      "cs-16"
+    ],
+    "technologies": [
+      "shader",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "euclidean-distance-transform"
+  },
+  {
+    "en": "Chamfer Distance Transform",
+    "zh": "倒角距离变换",
+    "domains": [
+      "graphics-19",
+      "cs-2",
+      "cs-16"
+    ],
+    "technologies": [
+      "shader",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "chamfer-distance-transform"
+  },
+  {
+    "en": "Fast Sweeping Method",
+    "zh": "快速扫描法",
+    "domains": [
+      "graphics-19",
+      "cs-2",
+      "cs-16"
+    ],
+    "technologies": [
+      "shader",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "fast-sweeping-method"
+  },
+  {
+    "en": "Eikonal Equation",
+    "zh": "程函方程",
+    "domains": [
+      "graphics-19"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "eikonal-equation"
+  },
+  {
+    "en": "Distance Bound",
+    "zh": "距离界",
+    "domains": [
+      "graphics-19"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "distance-bound"
+  },
+  {
+    "en": "Lipschitz Constant",
+    "zh": "利普希茨常数",
+    "domains": [
+      "graphics-19"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "lipschitz-constant"
+  },
+  {
+    "en": "Closest Point Transform",
+    "zh": "最近点变换",
+    "domains": [
+      "graphics-19"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "closest-point-transform"
+  },
+  {
+    "en": "Narrow Band",
+    "zh": "窄带",
+    "domains": [
+      "graphics-19"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "narrow-band"
+  },
+  {
+    "en": "Domain Repetition",
+    "zh": "坐标域重复",
+    "domains": [
+      "graphics-19"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "domain-repetition"
+  },
+  {
+    "en": "Space Folding",
+    "zh": "空间折叠",
+    "domains": [
+      "graphics-19"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "space-folding"
+  },
+  {
+    "en": "Onion Operation",
+    "zh": "壳层操作",
+    "domains": [
+      "graphics-19"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "onion-operation"
+  },
+  {
+    "en": "Distance Field Font",
+    "zh": "距离场字体",
+    "domains": [
+      "graphics-19"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "distance-field-font"
+  },
+  {
+    "en": "Multi-Channel True Signed Distance Field",
+    "zh": "多通道真实有符号距离场",
+    "domains": [
+      "graphics-19"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "technique"
+    ],
+    "aliases": [
+      "MTSDF"
+    ],
+    "id": "multi-channel-true-signed-distance-field"
+  },
+  {
+    "en": "Sphere Tracing Step Size",
+    "zh": "球体追踪步长",
+    "domains": [
+      "graphics-19"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "sphere-tracing-step-size"
+  },
+  {
+    "en": "Hit Threshold",
+    "zh": "命中阈值",
+    "domains": [
+      "graphics-19"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "hit-threshold"
+  },
+  {
+    "en": "Normal Estimation by Finite Differences",
+    "zh": "有限差分法线估计",
+    "domains": [
+      "graphics-19"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "normal-estimation-by-finite-differences"
+  },
+  {
+    "en": "Tetrahedral Normal Estimation",
+    "zh": "四面体采样法线估计",
+    "domains": [
+      "graphics-19"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "tetrahedral-normal-estimation"
+  },
+  {
+    "en": "Rotated Grid Supersampling",
+    "zh": "旋转网格超采样",
+    "domains": [
+      "graphics-15"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "rotated-grid-supersampling"
+  },
+  {
+    "en": "Ordered Grid Supersampling",
+    "zh": "规则网格超采样",
+    "domains": [
+      "graphics-15"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "ordered-grid-supersampling"
+  },
+  {
+    "en": "Quincunx Anti-Aliasing",
+    "zh": "梅花形抗锯齿",
+    "domains": [
+      "graphics-15"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "quincunx-anti-aliasing"
+  },
+  {
+    "en": "Enhanced Quality Anti-Aliasing",
+    "zh": "增强质量抗锯齿",
+    "domains": [
+      "graphics-15"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "aliases": [
+      "EQAA"
+    ],
+    "id": "enhanced-quality-anti-aliasing"
+  },
+  {
+    "en": "Conservative Morphological Anti-Aliasing",
+    "zh": "保守形态学抗锯齿",
+    "domains": [
+      "graphics-15"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "aliases": [
+      "CMAA"
+    ],
+    "id": "conservative-morphological-anti-aliasing"
+  },
+  {
+    "en": "Temporal Super Resolution",
+    "zh": "时序超分辨率",
+    "domains": [
+      "graphics-15",
+      "cs-2",
+      "cs-16"
+    ],
+    "technologies": [
+      "rendering",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "temporal-super-resolution"
+  },
+  {
+    "en": "Analytic Anti-Aliasing",
+    "zh": "解析抗锯齿",
+    "domains": [
+      "graphics-15"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "analytic-anti-aliasing"
+  },
+  {
+    "en": "Coverage Modulation",
+    "zh": "覆盖率调制",
+    "domains": [
+      "graphics-15"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "coverage-modulation"
+  },
+  {
+    "en": "Multisample Resolve",
+    "zh": "多重采样解析",
+    "domains": [
+      "graphics-15"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "multisample-resolve"
+  },
+  {
+    "en": "Sample Shading",
+    "zh": "逐样本着色",
+    "domains": [
+      "graphics-15"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "sample-shading"
+  }
+]

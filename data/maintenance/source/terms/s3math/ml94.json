@@ -1,0 +1,18 @@
+[
+{"id": "constraint-variable", "en": "Constraint variable", "zh": "约束变量", "domains": ["21搜索与规划"], "types": ["concept"], "technologies": []},
+{"id": "constraint-domain", "en": "Constraint domain", "zh": "约束域", "domains": ["21搜索与规划"], "types": ["concept"], "technologies": []},
+{"id": "unary-constraint", "en": "Unary constraint", "zh": "一元约束", "domains": ["21搜索与规划"], "types": ["concept"], "technologies": []},
+{"id": "binary-constraint", "en": "Binary constraint", "zh": "二元约束", "domains": ["21搜索与规划"], "types": ["concept"], "technologies": []},
+{"id": "global-constraint", "en": "Global constraint", "zh": "全局约束", "domains": ["21搜索与规划"], "types": ["concept"], "technologies": []},
+{"id": "extensional-constraint", "en": "Extensional constraint", "zh": "外延约束", "domains": ["21搜索与规划"], "types": ["concept"], "technologies": []},
+{"id": "intensional-constraint", "en": "Intensional constraint", "zh": "内涵约束", "domains": ["21搜索与规划"], "types": ["concept"], "technologies": []},
+{"id": "all-different-constraint", "en": "All different constraint", "zh": "全异约束", "domains": ["21搜索与规划"], "types": ["concept"], "technologies": []},
+{"id": "cumulative-constraint", "en": "Cumulative constraint", "zh": "累积约束", "domains": ["21搜索与规划"], "types": ["concept"], "technologies": []},
+{"id": "global-cardinality-constraint", "en": "Global cardinality constraint", "zh": "全局基数约束", "domains": ["21搜索与规划"], "types": ["concept"], "technologies": []},
+{"id": "node-consistency", "en": "Node consistency", "zh": "节点一致性", "domains": ["21搜索与规划"], "types": ["concept"], "technologies": []},
+{"id": "path-consistency", "en": "Path consistency", "zh": "路径一致性", "domains": ["21搜索与规划"], "types": ["concept"], "technologies": []},
+{"id": "bounds-consistency", "en": "Bounds consistency", "zh": "界一致性", "domains": ["21搜索与规划"], "types": ["concept"], "technologies": []},
+{"id": "generalized-arc-consistency", "en": "Generalized arc consistency", "zh": "广义弧一致性", "domains": ["21搜索与规划"], "types": ["concept"], "technologies": []},
+{"id": "conflict-directed-backjumping", "en": "Conflict directed backjumping", "zh": "冲突导向回跳", "domains": ["21搜索与规划"], "types": ["concept"], "technologies": []},
+{"id": "min-conflicts-heuristic", "en": "Min conflicts heuristic", "zh": "最小冲突启发式", "domains": ["21搜索与规划"], "types": ["concept"], "technologies": []}
+]

@@ -1,0 +1,971 @@
+[
+  {
+    "en": "Minimum Moves",
+    "zh": "最少步数",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "minimum-moves"
+  },
+  {
+    "en": "Parity",
+    "zh": "奇偶性",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "parity"
+  },
+  {
+    "en": "Inversion Count",
+    "zh": "逆序数",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "inversion-count"
+  },
+  {
+    "en": "Permutation Cycle",
+    "zh": "置换循环",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "permutation-cycle"
+  },
+  {
+    "en": "Candidate Number",
+    "zh": "候选数",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "candidate-number"
+  },
+  {
+    "en": "Given Digit",
+    "zh": "提示数",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "given-digit"
+  },
+  {
+    "en": "Sudoku Box",
+    "zh": "数独宫",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sudoku-box"
+  },
+  {
+    "en": "Sudoku Band",
+    "zh": "数独大行",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sudoku-band"
+  },
+  {
+    "en": "Sudoku Stack",
+    "zh": "数独大列",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sudoku-stack"
+  },
+  {
+    "en": "Sudoku Cage",
+    "zh": "数独笼",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sudoku-cage"
+  },
+  {
+    "en": "Pencil Marks",
+    "zh": "候选数标记",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "pencil-marks"
+  },
+  {
+    "en": "Clue",
+    "zh": "线索",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "clue"
+  },
+  {
+    "en": "Hint System",
+    "zh": "提示系统",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "hint-system"
+  },
+  {
+    "en": "Puzzle Dependency Chart",
+    "zh": "谜题依赖图",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "puzzle-dependency-chart"
+  },
+  {
+    "en": "Meta Puzzle",
+    "zh": "元谜题",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "meta-puzzle"
+  },
+  {
+    "en": "Puzzle Hunt",
+    "zh": "解谜寻宝",
+    "domains": [
+      "gamedesign-56",
+      "gamedesign-25",
+      "gamedesign-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept",
+      "genre",
+      "game-tag"
+    ],
+    "id": "puzzle-hunt"
+  },
+  {
+    "en": "Answer Extraction",
+    "zh": "谜底提取",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "answer-extraction"
+  },
+  {
+    "en": "Substitution Cipher",
+    "zh": "替换密码",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "substitution-cipher"
+  },
+  {
+    "en": "Transposition Cipher",
+    "zh": "换位密码",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "transposition-cipher"
+  },
+  {
+    "en": "Caesar Cipher",
+    "zh": "凯撒密码",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "caesar-cipher"
+  },
+  {
+    "en": "Vigenère Cipher",
+    "zh": "维吉尼亚密码",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "vigenere-cipher"
+  },
+  {
+    "en": "Atbash Cipher",
+    "zh": "阿特巴什密码",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "atbash-cipher"
+  },
+  {
+    "en": "Pigpen Cipher",
+    "zh": "猪圈密码",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "pigpen-cipher"
+  },
+  {
+    "en": "Rail Fence Cipher",
+    "zh": "栅栏密码",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "rail-fence-cipher"
+  },
+  {
+    "en": "Morse Code",
+    "zh": "摩尔斯电码",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "morse-code"
+  },
+  {
+    "en": "Braille",
+    "zh": "盲文",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "braille"
+  },
+  {
+    "en": "Semaphore Flags",
+    "zh": "旗语",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "semaphore-flags"
+  },
+  {
+    "en": "Frequency Analysis",
+    "zh": "频率分析",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "frequency-analysis"
+  },
+  {
+    "en": "Acrostic",
+    "zh": "藏头诗",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "acrostic"
+  },
+  {
+    "en": "Mirror Writing",
+    "zh": "镜像书写",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "mirror-writing"
+  },
+  {
+    "en": "Steganography",
+    "zh": "隐写术",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "steganography"
+  },
+  {
+    "en": "Scytale",
+    "zh": "置换棒",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "scytale"
+  },
+  {
+    "en": "Polybius Square",
+    "zh": "波利比奥斯方阵",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "polybius-square"
+  },
+  {
+    "en": "Cipher Disk",
+    "zh": "密码盘",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cipher-disk"
+  },
+  {
+    "en": "Process of Elimination",
+    "zh": "排除法",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "process-of-elimination"
+  },
+  {
+    "en": "Working Backwards",
+    "zh": "逆推法",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "working-backwards"
+  },
+  {
+    "en": "Proof by Contradiction",
+    "zh": "反证法",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "proof-by-contradiction"
+  },
+  {
+    "en": "Case Analysis",
+    "zh": "分类讨论",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "case-analysis"
+  },
+  {
+    "en": "Trial and Error",
+    "zh": "试错法",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "trial-and-error"
+  },
+  {
+    "en": "Divide and Conquer",
+    "zh": "分治法",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "divide-and-conquer"
+  },
+  {
+    "en": "Pattern Matching",
+    "zh": "模式匹配",
+    "domains": [
+      "gamedesign-56",
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "method",
+      "technique"
+    ],
+    "id": "pattern-matching"
+  },
+  {
+    "en": "Forward Checking",
+    "zh": "前向检查",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "forward-checking"
+  },
+  {
+    "en": "Arc Consistency",
+    "zh": "弧一致性",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "arc-consistency"
+  },
+  {
+    "en": "Backtracking Search",
+    "zh": "回溯搜索",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "backtracking-search"
+  },
+  {
+    "en": "Iterative Deepening",
+    "zh": "迭代加深",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "iterative-deepening"
+  },
+  {
+    "en": "Bidirectional Search",
+    "zh": "双向搜索",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "bidirectional-search"
+  },
+  {
+    "en": "Dancing Links",
+    "zh": "舞蹈链",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "dancing-links"
+  },
+  {
+    "en": "Algorithm X",
+    "zh": "X算法",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "algorithm-x"
+  },
+  {
+    "en": "Naked Single",
+    "zh": "唯余法",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "naked-single"
+  },
+  {
+    "en": "Hidden Single",
+    "zh": "排除法唯一数",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "hidden-single"
+  },
+  {
+    "en": "Naked Pair",
+    "zh": "显性数对",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "naked-pair"
+  },
+  {
+    "en": "Hidden Pair",
+    "zh": "隐性数对",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "hidden-pair"
+  },
+  {
+    "en": "Naked Triple",
+    "zh": "显性三数组",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "naked-triple"
+  },
+  {
+    "en": "Hidden Triple",
+    "zh": "隐性三数组",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "hidden-triple"
+  },
+  {
+    "en": "Pointing Pair",
+    "zh": "指向数对",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "pointing-pair"
+  },
+  {
+    "en": "Box-Line Reduction",
+    "zh": "宫线删减法",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "box-line-reduction"
+  },
+  {
+    "en": "X-Wing",
+    "zh": "矩形顶点法",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "x-wing"
+  },
+  {
+    "en": "Swordfish",
+    "zh": "剑鱼法",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "swordfish"
+  },
+  {
+    "en": "Jellyfish",
+    "zh": "水母法",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "jellyfish"
+  },
+  {
+    "en": "XY-Wing",
+    "zh": "XY翼",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "xy-wing"
+  },
+  {
+    "en": "XYZ-Wing",
+    "zh": "XYZ翼",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "xyz-wing"
+  },
+  {
+    "en": "Unique Rectangle",
+    "zh": "唯一矩形",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "unique-rectangle"
+  },
+  {
+    "en": "Forcing Chain",
+    "zh": "强制链",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "forcing-chain"
+  },
+  {
+    "en": "Simple Coloring",
+    "zh": "简单染色法",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "simple-coloring"
+  },
+  {
+    "en": "Floor Switch",
+    "zh": "地板开关",
+    "domains": [
+      "gamedesign-118"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "floor-switch"
+  },
+  {
+    "en": "Rotary Switch",
+    "zh": "旋转开关",
+    "domains": [
+      "gamedesign-118"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "rotary-switch"
+  },
+  {
+    "en": "Dial Lock",
+    "zh": "转盘锁",
+    "domains": [
+      "gamedesign-118"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "dial-lock"
+  },
+  {
+    "en": "Keypad Lock",
+    "zh": "键盘密码锁",
+    "domains": [
+      "gamedesign-118"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "keypad-lock"
+  },
+  {
+    "en": "Keycard Reader",
+    "zh": "门卡读取器",
+    "domains": [
+      "gamedesign-118"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "keycard-reader"
+  },
+  {
+    "en": "Magnetic Lock",
+    "zh": "磁力锁",
+    "domains": [
+      "gamedesign-118"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "magnetic-lock"
+  },
+  {
+    "en": "Tripwire",
+    "zh": "触发绊线",
+    "domains": [
+      "gamedesign-118"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "tripwire"
+  },
+  {
+    "en": "Motion Sensor",
+    "zh": "运动感应器",
+    "domains": [
+      "gamedesign-118"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "motion-sensor"
+  },
+  {
+    "en": "Proximity Trigger",
+    "zh": "接近触发器",
+    "domains": [
+      "gamedesign-118"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "proximity-trigger"
+  },
+  {
+    "en": "Light Sensor",
+    "zh": "光照感应器",
+    "domains": [
+      "gamedesign-118"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "light-sensor"
+  },
+  {
+    "en": "Counterweight",
+    "zh": "配重块",
+    "domains": [
+      "gamedesign-118"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "counterweight"
+  },
+  {
+    "en": "Winch",
+    "zh": "绞盘",
+    "domains": [
+      "gamedesign-118"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "winch"
+  },
+  {
+    "en": "Crank",
+    "zh": "曲柄摇把",
+    "domains": [
+      "gamedesign-118"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "crank"
+  },
+  {
+    "en": "Handwheel",
+    "zh": "手轮",
+    "domains": [
+      "gamedesign-118"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "handwheel"
+  },
+  {
+    "en": "Valve",
+    "zh": "阀门",
+    "domains": [
+      "gamedesign-118"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "valve"
+  },
+  {
+    "en": "Sluice Gate",
+    "zh": "水闸",
+    "domains": [
+      "gamedesign-118"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "sluice-gate"
+  }
+]

@@ -1,0 +1,1261 @@
+[
+  {
+    "en": "LineEdit",
+    "zh": "单行编辑框",
+    "domains": [
+      "engine-7",
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "lineedit"
+  },
+  {
+    "en": "TextEdit",
+    "zh": "多行编辑器",
+    "domains": [
+      "engine-7",
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "textedit"
+  },
+  {
+    "en": "ItemList",
+    "zh": "项目列表",
+    "domains": [
+      "engine-7",
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "itemlist"
+  },
+  {
+    "en": "MenuButton",
+    "zh": "菜单按钮",
+    "domains": [
+      "engine-7",
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "menubutton"
+  },
+  {
+    "en": "OptionButton",
+    "zh": "选项按钮",
+    "domains": [
+      "engine-7",
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "optionbutton"
+  },
+  {
+    "en": "TextureButton",
+    "zh": "纹理按钮",
+    "domains": [
+      "engine-7",
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "texturebutton"
+  },
+  {
+    "en": "TextureProgressBar",
+    "zh": "纹理进度条",
+    "domains": [
+      "engine-7",
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "textureprogressbar"
+  },
+  {
+    "en": "TouchScreenButton",
+    "zh": "触屏按钮",
+    "domains": [
+      "engine-7",
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "touchscreenbutton"
+  },
+  {
+    "en": "CanvasModulate",
+    "zh": "画布调色节点",
+    "domains": [
+      "engine-7",
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "canvasmodulate"
+  },
+  {
+    "en": "Marker2D",
+    "zh": "二维标记节点",
+    "domains": [
+      "engine-7",
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "marker2d"
+  },
+  {
+    "en": "RemoteTransform2D",
+    "zh": "二维远程变换节点",
+    "domains": [
+      "engine-7",
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "remotetransform2d"
+  },
+  {
+    "en": "Path2D",
+    "zh": "二维路径节点",
+    "domains": [
+      "engine-7",
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "path2d"
+  },
+  {
+    "en": "PathFollow2D",
+    "zh": "二维路径跟随节点",
+    "domains": [
+      "engine-7",
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "pathfollow2d"
+  },
+  {
+    "en": "Line2D",
+    "zh": "二维线条节点",
+    "domains": [
+      "engine-7",
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "line2d"
+  },
+  {
+    "en": "Polygon2D",
+    "zh": "二维多边形节点",
+    "domains": [
+      "engine-7",
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "polygon2d"
+  },
+  {
+    "en": "Area2D",
+    "zh": "二维区域节点",
+    "domains": [
+      "engine-7",
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "area2d"
+  },
+  {
+    "en": "CollisionShape2D",
+    "zh": "二维碰撞形状节点",
+    "domains": [
+      "engine-7",
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "collisionshape2d"
+  },
+  {
+    "en": "CollisionPolygon2D",
+    "zh": "二维碰撞多边形节点",
+    "domains": [
+      "engine-7",
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "collisionpolygon2d"
+  },
+  {
+    "en": "StaticBody2D",
+    "zh": "二维静态物体节点",
+    "domains": [
+      "engine-7",
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "staticbody2d"
+  },
+  {
+    "en": "RigidBody2D",
+    "zh": "二维刚体节点",
+    "domains": [
+      "engine-7",
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "rigidbody2d"
+  },
+  {
+    "en": "AnimatableBody2D",
+    "zh": "二维可动画物体节点",
+    "domains": [
+      "engine-7",
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "animatablebody2d"
+  },
+  {
+    "en": "NavigationAgent2D",
+    "zh": "二维导航代理",
+    "domains": [
+      "engine-7",
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "navigationagent2d"
+  },
+  {
+    "en": "NavigationRegion2D",
+    "zh": "二维导航区域",
+    "domains": [
+      "engine-7",
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "navigationregion2d"
+  },
+  {
+    "en": "NavigationLink2D",
+    "zh": "二维导航连接",
+    "domains": [
+      "engine-7",
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "navigationlink2d"
+  },
+  {
+    "en": "NavigationObstacle2D",
+    "zh": "二维导航障碍物",
+    "domains": [
+      "engine-7",
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "navigationobstacle2d"
+  },
+  {
+    "en": "RayCast2D",
+    "zh": "二维射线检测节点",
+    "domains": [
+      "engine-7",
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "raycast2d"
+  },
+  {
+    "en": "ShapeCast2D",
+    "zh": "二维形状扫掠节点",
+    "domains": [
+      "engine-7",
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "shapecast2d"
+  },
+  {
+    "en": "MultiplayerSpawner",
+    "zh": "多人游戏生成器",
+    "domains": [
+      "engine-7",
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "multiplayerspawner"
+  },
+  {
+    "en": "MultiplayerSynchronizer",
+    "zh": "多人游戏同步器",
+    "domains": [
+      "engine-7",
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "multiplayersynchronizer"
+  },
+  {
+    "en": "ResourceLoader",
+    "zh": "资源加载器",
+    "domains": [
+      "engine-7",
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "resourceloader"
+  },
+  {
+    "en": "ResourceSaver",
+    "zh": "资源保存器",
+    "domains": [
+      "engine-7",
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "resourcesaver"
+  },
+  {
+    "en": "ResourcePreloader",
+    "zh": "资源预加载器",
+    "domains": [
+      "engine-7",
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "resourcepreloader"
+  },
+  {
+    "en": "SceneTreeTimer",
+    "zh": "场景树计时器",
+    "domains": [
+      "engine-7",
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "scenetreetimer"
+  },
+  {
+    "en": "InputMap",
+    "zh": "输入映射表",
+    "domains": [
+      "engine-7",
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "inputmap"
+  },
+  {
+    "en": "InputEventAction",
+    "zh": "输入动作事件",
+    "domains": [
+      "engine-7",
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "inputeventaction"
+  },
+  {
+    "en": "InputEventKey",
+    "zh": "键盘按键事件",
+    "domains": [
+      "engine-7",
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "inputeventkey"
+  },
+  {
+    "en": "InputEventMouseMotion",
+    "zh": "鼠标移动事件",
+    "domains": [
+      "engine-7",
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "inputeventmousemotion"
+  },
+  {
+    "en": "InputEventScreenTouch",
+    "zh": "屏幕触摸事件",
+    "domains": [
+      "engine-7",
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "inputeventscreentouch"
+  },
+  {
+    "en": "InputEventScreenDrag",
+    "zh": "屏幕拖动事件",
+    "domains": [
+      "engine-7",
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "inputeventscreendrag"
+  },
+  {
+    "en": "Node Graph",
+    "zh": "节点图",
+    "domains": [
+      "engine-6",
+      "engine-15"
+    ],
+    "technologies": [],
+    "types": [
+      "component"
+    ],
+    "id": "node-graph"
+  },
+  {
+    "en": "Flow Graph",
+    "zh": "流程图",
+    "domains": [
+      "engine-6",
+      "engine-15"
+    ],
+    "technologies": [],
+    "types": [
+      "component"
+    ],
+    "id": "flow-graph"
+  },
+  {
+    "en": "Execution Pin",
+    "zh": "执行引脚",
+    "domains": [
+      "engine-6",
+      "engine-15"
+    ],
+    "technologies": [],
+    "types": [
+      "component"
+    ],
+    "id": "execution-pin"
+  },
+  {
+    "en": "Data Pin",
+    "zh": "数据引脚",
+    "domains": [
+      "engine-6",
+      "engine-15"
+    ],
+    "technologies": [],
+    "types": [
+      "component"
+    ],
+    "id": "data-pin"
+  },
+  {
+    "en": "Branch Node",
+    "zh": "分支节点",
+    "domains": [
+      "engine-6",
+      "engine-15"
+    ],
+    "technologies": [],
+    "types": [
+      "component"
+    ],
+    "id": "branch-node"
+  },
+  {
+    "en": "Sequence Node",
+    "zh": "序列节点",
+    "domains": [
+      "engine-6",
+      "ai-2",
+      "ai-npc-ai",
+      "engine-15",
+      "ai-28",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "sequence-node"
+  },
+  {
+    "en": "Event Node",
+    "zh": "事件节点",
+    "domains": [
+      "engine-6",
+      "engine-15"
+    ],
+    "technologies": [],
+    "types": [
+      "component"
+    ],
+    "id": "event-node"
+  },
+  {
+    "en": "Subgraph",
+    "zh": "子图",
+    "domains": [
+      "engine-6",
+      "graphics-shader-programming",
+      "engine-15",
+      "graphics-gpu-2",
+      "engine-unity"
+    ],
+    "technologies": [
+      "shader-graph",
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "aliases": [
+      "Sub Graph"
+    ],
+    "id": "subgraph"
+  },
+  {
+    "en": "Macro Node",
+    "zh": "宏节点",
+    "domains": [
+      "engine-6",
+      "engine-15"
+    ],
+    "technologies": [],
+    "types": [
+      "component"
+    ],
+    "id": "macro-node"
+  },
+  {
+    "en": "Reroute Node",
+    "zh": "重定向节点",
+    "domains": [
+      "engine-6",
+      "engine-15"
+    ],
+    "technologies": [],
+    "types": [
+      "component"
+    ],
+    "id": "reroute-node"
+  },
+  {
+    "en": "Gate Node",
+    "zh": "门控节点",
+    "domains": [
+      "engine-6",
+      "engine-15"
+    ],
+    "technologies": [],
+    "types": [
+      "component"
+    ],
+    "id": "gate-node"
+  },
+  {
+    "en": "For Each Loop",
+    "zh": "逐项循环",
+    "domains": [
+      "engine-6",
+      "engine-15"
+    ],
+    "technologies": [],
+    "types": [
+      "component"
+    ],
+    "id": "for-each-loop"
+  },
+  {
+    "en": "Comment Box",
+    "zh": "注释框",
+    "domains": [
+      "engine-6",
+      "engine-15"
+    ],
+    "technologies": [],
+    "types": [
+      "component"
+    ],
+    "id": "comment-box"
+  },
+  {
+    "en": "Variable Node",
+    "zh": "变量节点",
+    "domains": [
+      "engine-6",
+      "engine-15"
+    ],
+    "technologies": [],
+    "types": [
+      "component"
+    ],
+    "id": "variable-node"
+  },
+  {
+    "en": "Blueprint Visual Scripting",
+    "zh": "蓝图可视化脚本",
+    "domains": [
+      "engine-6",
+      "engine-15",
+      "engine-unreal-engine",
+      "engine-blueprint"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "blueprint",
+      "visual-scripting"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "blueprint-visual-scripting"
+  },
+  {
+    "en": "Level Blueprint",
+    "zh": "关卡蓝图",
+    "domains": [
+      "engine-6",
+      "engine-15",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "level-blueprint"
+  },
+  {
+    "en": "Blueprint Class",
+    "zh": "蓝图类",
+    "domains": [
+      "engine-6",
+      "engine-15",
+      "engine-unreal-engine",
+      "engine-blueprint"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "blueprint"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "blueprint-class"
+  },
+  {
+    "en": "Blueprint Function Library",
+    "zh": "蓝图函数库",
+    "domains": [
+      "engine-6",
+      "engine-15",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "blueprint-function-library"
+  },
+  {
+    "en": "Blueprint Interface",
+    "zh": "蓝图接口",
+    "domains": [
+      "engine-6",
+      "engine-15",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "blueprint-interface"
+  },
+  {
+    "en": "Rigid Body",
+    "zh": "刚体",
+    "domains": [
+      "engine-4",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics",
+      "physics-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "rigid-body"
+  },
+  {
+    "en": "Soft Body",
+    "zh": "软体",
+    "domains": [
+      "engine-4",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics",
+      "physics-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "soft-body"
+  },
+  {
+    "en": "Kinematic Body",
+    "zh": "运动学物体",
+    "domains": [
+      "engine-4",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics",
+      "physics-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "kinematic-body"
+  },
+  {
+    "en": "Static Body",
+    "zh": "静态物体",
+    "domains": [
+      "engine-4",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics",
+      "physics-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "static-body"
+  },
+  {
+    "en": "Center of Mass",
+    "zh": "质心",
+    "domains": [
+      "engine-4",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics",
+      "physics-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "center-of-mass"
+  },
+  {
+    "en": "Moment of Inertia",
+    "zh": "转动惯量",
+    "domains": [
+      "engine-4",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics",
+      "physics-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "moment-of-inertia"
+  },
+  {
+    "en": "Inertia Tensor",
+    "zh": "惯性张量",
+    "domains": [
+      "engine-4",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics",
+      "physics-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "inertia-tensor"
+  },
+  {
+    "en": "Angular Momentum",
+    "zh": "角动量",
+    "domains": [
+      "engine-4",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics",
+      "physics-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "angular-momentum"
+  },
+  {
+    "en": "Linear Velocity",
+    "zh": "线速度",
+    "domains": [
+      "engine-4",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics",
+      "physics-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "linear-velocity"
+  },
+  {
+    "en": "Impulse",
+    "zh": "冲量",
+    "domains": [
+      "engine-4",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics",
+      "physics-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "impulse"
+  },
+  {
+    "en": "Torque",
+    "zh": "力矩",
+    "domains": [
+      "engine-4",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics",
+      "physics-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "torque"
+  },
+  {
+    "en": "Linear Damping",
+    "zh": "线性阻尼",
+    "domains": [
+      "engine-4",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics",
+      "physics-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "linear-damping"
+  },
+  {
+    "en": "Angular Damping",
+    "zh": "角阻尼",
+    "domains": [
+      "engine-4",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics",
+      "physics-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "angular-damping"
+  },
+  {
+    "en": "Coefficient of Restitution",
+    "zh": "恢复系数",
+    "domains": [
+      "engine-4",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics",
+      "physics-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "coefficient-of-restitution"
+  },
+  {
+    "en": "Static Friction",
+    "zh": "静摩擦",
+    "domains": [
+      "engine-4",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics",
+      "physics-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "static-friction"
+  },
+  {
+    "en": "Dynamic Friction",
+    "zh": "动摩擦",
+    "domains": [
+      "engine-4",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics",
+      "physics-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "dynamic-friction"
+  },
+  {
+    "en": "Buoyancy",
+    "zh": "浮力",
+    "domains": [
+      "engine-4",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics",
+      "physics-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "buoyancy"
+  },
+  {
+    "en": "Constraint Solver",
+    "zh": "约束求解器",
+    "domains": [
+      "engine-4",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics",
+      "physics-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "constraint-solver"
+  },
+  {
+    "en": "Physics Substepping",
+    "zh": "物理子步进",
+    "domains": [
+      "engine-4",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics",
+      "physics-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "physics-substepping"
+  },
+  {
+    "en": "Hinge Joint",
+    "zh": "铰链关节",
+    "domains": [
+      "engine-4",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics",
+      "physics-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "hinge-joint"
+  },
+  {
+    "en": "Spring Joint",
+    "zh": "弹簧关节",
+    "domains": [
+      "engine-4",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics",
+      "physics-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "spring-joint"
+  },
+  {
+    "en": "Fixed Joint",
+    "zh": "固定关节",
+    "domains": [
+      "engine-4",
+      "engine-13"
+    ],
+    "technologies": [
+      "physics",
+      "physics-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "fixed-joint"
+  }
+]

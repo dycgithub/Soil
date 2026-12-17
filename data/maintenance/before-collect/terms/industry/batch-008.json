@@ -1,0 +1,987 @@
+[
+  {
+    "en": "Learning Effect",
+    "zh": "学习效应",
+    "domains": [
+      "industry-43"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "learning-effect"
+  },
+  {
+    "en": "Order Effect",
+    "zh": "顺序效应",
+    "domains": [
+      "industry-43"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "order-effect"
+  },
+  {
+    "en": "Blind Playtest",
+    "zh": "盲测试玩",
+    "domains": [
+      "industry-playtesting"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "blind-playtest"
+  },
+  {
+    "en": "Moderated Playtest",
+    "zh": "主持式试玩",
+    "domains": [
+      "industry-playtesting"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "moderated-playtest"
+  },
+  {
+    "en": "Unmoderated Playtest",
+    "zh": "无主持试玩",
+    "domains": [
+      "industry-playtesting"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "unmoderated-playtest"
+  },
+  {
+    "en": "Remote Playtest",
+    "zh": "远程试玩",
+    "domains": [
+      "industry-playtesting"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "remote-playtest"
+  },
+  {
+    "en": "Internal Playtest",
+    "zh": "内部试玩",
+    "domains": [
+      "industry-playtesting"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "internal-playtest"
+  },
+  {
+    "en": "External Playtest",
+    "zh": "外部试玩",
+    "domains": [
+      "industry-playtesting"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "external-playtest"
+  },
+  {
+    "en": "First-time User Experience Test",
+    "zh": "首次用户体验测试",
+    "domains": [
+      "industry-playtesting"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "first-time-user-experience-test"
+  },
+  {
+    "en": "Think-aloud Protocol",
+    "zh": "出声思考法",
+    "domains": [
+      "industry-playtesting",
+      "gamedesign-ux-2"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "method"
+    ],
+    "aliases": [
+      "Think Aloud"
+    ],
+    "id": "think-aloud-protocol"
+  },
+  {
+    "en": "Retrospective Think-aloud",
+    "zh": "回溯式出声思考法",
+    "domains": [
+      "industry-playtesting"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "retrospective-think-aloud"
+  },
+  {
+    "en": "Post-play Interview",
+    "zh": "试玩后访谈",
+    "domains": [
+      "industry-playtesting"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "post-play-interview"
+  },
+  {
+    "en": "Session Recording",
+    "zh": "试玩过程录像",
+    "domains": [
+      "industry-playtesting"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "session-recording"
+  },
+  {
+    "en": "Gameplay Observation",
+    "zh": "玩法观察",
+    "domains": [
+      "industry-playtesting"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "gameplay-observation"
+  },
+  {
+    "en": "Closed Beta",
+    "zh": "封闭测试",
+    "domains": [
+      "industry-playtesting"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "closed-beta"
+  },
+  {
+    "en": "Open Beta",
+    "zh": "公开测试",
+    "domains": [
+      "industry-playtesting"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "open-beta"
+  },
+  {
+    "en": "Dogfooding",
+    "zh": "内部试用",
+    "domains": [
+      "industry-playtesting"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "dogfooding"
+  },
+  {
+    "en": "Competitive Analysis",
+    "zh": "竞品分析",
+    "domains": [
+      "industry-44"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "competitive-analysis"
+  },
+  {
+    "en": "Competitive Benchmarking",
+    "zh": "竞品对标",
+    "domains": [
+      "industry-44"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "competitive-benchmarking"
+  },
+  {
+    "en": "Feature Comparison",
+    "zh": "功能对比",
+    "domains": [
+      "industry-44"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "feature-comparison"
+  },
+  {
+    "en": "Gap Analysis",
+    "zh": "差距分析",
+    "domains": [
+      "industry-44"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "gap-analysis"
+  },
+  {
+    "en": "Competitive Landscape Analysis",
+    "zh": "竞争格局分析",
+    "domains": [
+      "industry-44"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "competitive-landscape-analysis"
+  },
+  {
+    "en": "Review Mining",
+    "zh": "评论挖掘",
+    "domains": [
+      "industry-44"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "review-mining"
+  },
+  {
+    "en": "Competitive Positioning",
+    "zh": "竞争定位",
+    "domains": [
+      "industry-44"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "competitive-positioning"
+  },
+  {
+    "en": "Feature Matrix",
+    "zh": "功能矩阵",
+    "domains": [
+      "industry-44"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "feature-matrix"
+  },
+  {
+    "en": "Price Benchmarking",
+    "zh": "价格对标",
+    "domains": [
+      "industry-44"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "price-benchmarking"
+  },
+  {
+    "en": "Game Teardown",
+    "zh": "游戏拆解",
+    "domains": [
+      "industry-45"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "game-teardown"
+  },
+  {
+    "en": "Core Loop Analysis",
+    "zh": "核心循环分析",
+    "domains": [
+      "industry-45"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "core-loop-analysis"
+  },
+  {
+    "en": "Economy Mapping",
+    "zh": "经济系统映射",
+    "domains": [
+      "industry-45"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "economy-mapping"
+  },
+  {
+    "en": "Progression Analysis",
+    "zh": "成长进程分析",
+    "domains": [
+      "industry-45"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "progression-analysis"
+  },
+  {
+    "en": "Mechanics Analysis",
+    "zh": "机制分析",
+    "domains": [
+      "industry-45"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "mechanics-analysis"
+  },
+  {
+    "en": "Level Breakdown",
+    "zh": "关卡拆解",
+    "domains": [
+      "industry-45"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "level-breakdown"
+  },
+  {
+    "en": "Frame-by-frame Analysis",
+    "zh": "逐帧分析",
+    "domains": [
+      "industry-45"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "frame-by-frame-analysis"
+  },
+  {
+    "en": "Close Reading",
+    "zh": "细读",
+    "domains": [
+      "industry-45"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "close-reading"
+  },
+  {
+    "en": "Formal Analysis",
+    "zh": "形式分析",
+    "domains": [
+      "industry-45"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "formal-analysis"
+  },
+  {
+    "en": "Systems Analysis",
+    "zh": "系统分析",
+    "domains": [
+      "industry-45"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "systems-analysis"
+  },
+  {
+    "en": "Design Critique",
+    "zh": "设计评议",
+    "domains": [
+      "industry-46",
+      "visual-2"
+    ],
+    "technologies": [],
+    "types": [
+      "method",
+      "concept"
+    ],
+    "id": "design-critique"
+  },
+  {
+    "en": "Peer Review",
+    "zh": "同行评审",
+    "domains": [
+      "industry-46"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "peer-review"
+  },
+  {
+    "en": "Expert Review",
+    "zh": "专家评审",
+    "domains": [
+      "industry-46"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "expert-review"
+  },
+  {
+    "en": "Heuristic Evaluation",
+    "zh": "启发式评估",
+    "domains": [
+      "industry-46"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "heuristic-evaluation"
+  },
+  {
+    "en": "Cognitive Walkthrough",
+    "zh": "认知走查",
+    "domains": [
+      "industry-46"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "cognitive-walkthrough"
+  },
+  {
+    "en": "Pluralistic Walkthrough",
+    "zh": "多元走查",
+    "domains": [
+      "industry-46"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "pluralistic-walkthrough"
+  },
+  {
+    "en": "Cost-benefit Analysis",
+    "zh": "成本效益分析",
+    "domains": [
+      "industry-46",
+      "gamedesign-151"
+    ],
+    "technologies": [],
+    "types": [
+      "method",
+      "concept"
+    ],
+    "aliases": [
+      "Cost–Benefit Analysis"
+    ],
+    "id": "cost-benefit-analysis"
+  },
+  {
+    "en": "Decision Matrix",
+    "zh": "决策矩阵",
+    "domains": [
+      "industry-46"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "decision-matrix"
+  },
+  {
+    "en": "Weighted Scoring",
+    "zh": "加权评分",
+    "domains": [
+      "industry-46"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "weighted-scoring"
+  },
+  {
+    "en": "Trade-off Analysis",
+    "zh": "权衡分析",
+    "domains": [
+      "industry-46"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "trade-off-analysis"
+  },
+  {
+    "en": "Design Review",
+    "zh": "设计评审",
+    "domains": [
+      "industry-46"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "design-review"
+  },
+  {
+    "en": "Hypothesis",
+    "zh": "假设",
+    "domains": [
+      "industry-47"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "hypothesis"
+  },
+  {
+    "en": "Null Hypothesis",
+    "zh": "零假设",
+    "domains": [
+      "industry-47"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "null-hypothesis"
+  },
+  {
+    "en": "Alternative Hypothesis",
+    "zh": "备择假设",
+    "domains": [
+      "industry-47"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "alternative-hypothesis"
+  },
+  {
+    "en": "Falsifiability",
+    "zh": "可证伪性",
+    "domains": [
+      "industry-47"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "falsifiability"
+  },
+  {
+    "en": "Operational Definition",
+    "zh": "操作性定义",
+    "domains": [
+      "industry-47"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "operational-definition"
+  },
+  {
+    "en": "Independent Variable",
+    "zh": "自变量",
+    "domains": [
+      "industry-47"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "independent-variable"
+  },
+  {
+    "en": "Dependent Variable",
+    "zh": "因变量",
+    "domains": [
+      "industry-47"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "dependent-variable"
+  },
+  {
+    "en": "Confounding Variable",
+    "zh": "混杂变量",
+    "domains": [
+      "industry-47"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "confounding-variable"
+  },
+  {
+    "en": "Control Variable",
+    "zh": "控制变量",
+    "domains": [
+      "industry-47"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "control-variable"
+  },
+  {
+    "en": "Success Criteria",
+    "zh": "成功标准",
+    "domains": [
+      "industry-47"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "success-criteria"
+  },
+  {
+    "en": "Minimum Detectable Effect",
+    "zh": "最小可检测效应",
+    "domains": [
+      "industry-47"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "minimum-detectable-effect"
+  },
+  {
+    "en": "Causal Inference",
+    "zh": "因果推断",
+    "domains": [
+      "industry-47"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "causal-inference"
+  },
+  {
+    "en": "A/B Testing",
+    "zh": "A/B 测试",
+    "domains": [
+      "industry-48"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "a-b-testing"
+  },
+  {
+    "en": "Multivariate Testing",
+    "zh": "多变量测试",
+    "domains": [
+      "industry-48"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "multivariate-testing"
+  },
+  {
+    "en": "Randomized Controlled Trial",
+    "zh": "随机对照试验",
+    "domains": [
+      "industry-48"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "randomized-controlled-trial"
+  },
+  {
+    "en": "Between-subjects Design",
+    "zh": "被试间设计",
+    "domains": [
+      "industry-48"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "between-subjects-design"
+  },
+  {
+    "en": "Within-subjects Design",
+    "zh": "被试内设计",
+    "domains": [
+      "industry-48"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "within-subjects-design"
+  },
+  {
+    "en": "Factorial Design",
+    "zh": "析因设计",
+    "domains": [
+      "industry-48"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "factorial-design"
+  },
+  {
+    "en": "Counterbalancing",
+    "zh": "顺序平衡法",
+    "domains": [
+      "industry-48"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "counterbalancing"
+  },
+  {
+    "en": "Random Assignment",
+    "zh": "随机分配",
+    "domains": [
+      "industry-48"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "random-assignment"
+  },
+  {
+    "en": "Stratified Sampling",
+    "zh": "分层抽样",
+    "domains": [
+      "industry-48",
+      "graphics-8",
+      "math-5",
+      "graphics-26",
+      "graphics-52",
+      "cs-16",
+      "graphics-61"
+    ],
+    "technologies": [
+      "rendering",
+      "algorithms"
+    ],
+    "types": [
+      "method",
+      "algorithm"
+    ],
+    "id": "stratified-sampling"
+  },
+  {
+    "en": "Cluster Sampling",
+    "zh": "整群抽样",
+    "domains": [
+      "industry-48"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "cluster-sampling"
+  },
+  {
+    "en": "Convenience Sampling",
+    "zh": "便利抽样",
+    "domains": [
+      "industry-48"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "convenience-sampling"
+  },
+  {
+    "en": "Pilot Study",
+    "zh": "预研究",
+    "domains": [
+      "industry-48"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "pilot-study"
+  },
+  {
+    "en": "Longitudinal Study",
+    "zh": "纵向研究",
+    "domains": [
+      "industry-48",
+      "humanities-7"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "longitudinal-study"
+  },
+  {
+    "en": "Cross-sectional Study",
+    "zh": "横断面研究",
+    "domains": [
+      "industry-48",
+      "humanities-7"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "cross-sectional-study"
+  },
+  {
+    "en": "Quasi-experiment",
+    "zh": "准实验",
+    "domains": [
+      "industry-48"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "quasi-experiment"
+  },
+  {
+    "en": "Power Analysis",
+    "zh": "统计功效分析",
+    "domains": [
+      "industry-48"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "power-analysis"
+  },
+  {
+    "en": "Double-blind Experiment",
+    "zh": "双盲实验",
+    "domains": [
+      "industry-48"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "double-blind-experiment"
+  },
+  {
+    "en": "Control Group",
+    "zh": "对照组",
+    "domains": [
+      "industry-48"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "control-group"
+  },
+  {
+    "en": "Treatment Group",
+    "zh": "实验组",
+    "domains": [
+      "industry-48"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "treatment-group"
+  },
+  {
+    "en": "Data Cleaning",
+    "zh": "数据清洗",
+    "domains": [
+      "industry-49"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "data-cleaning"
+  },
+  {
+    "en": "Outlier Detection",
+    "zh": "离群值检测",
+    "domains": [
+      "industry-49"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "outlier-detection"
+  }
+]

@@ -1,0 +1,16 @@
+[
+{"id": "inertial-measurement-unit", "en": "Inertial Measurement Unit", "zh": "惯性测量单元", "domains": ["22空间定位"], "types": ["concept"], "technologies": ["xr"]},
+{"id": "accelerometer", "en": "Accelerometer", "zh": "加速度计", "domains": ["22空间定位"], "types": ["concept"], "technologies": ["xr"]},
+{"id": "gyroscope", "en": "Gyroscope", "zh": "陀螺仪", "domains": ["22空间定位"], "types": ["concept"], "technologies": ["xr"]},
+{"id": "magnetometer", "en": "Magnetometer", "zh": "磁力计", "domains": ["22空间定位"], "types": ["concept"], "technologies": ["xr"]},
+{"id": "loop-closure", "en": "Loop Closure", "zh": "闭环检测", "domains": ["22空间定位"], "types": ["concept"], "technologies": ["xr"]},
+{"id": "map-tracking", "en": "Map Tracking", "zh": "地图追踪", "domains": ["22空间定位"], "types": ["concept"], "technologies": ["xr"]},
+{"id": "drift-estimation", "en": "Drift Estimation", "zh": "漂移估计", "domains": ["22空间定位"], "types": ["concept"], "technologies": ["xr"]},
+{"id": "drift-compensation", "en": "Drift Compensation", "zh": "漂移补偿", "domains": ["22空间定位"], "types": ["concept"], "technologies": ["xr"]},
+{"id": "anchor-tracking", "en": "Anchor Tracking", "zh": "锚点追踪", "domains": ["22空间定位"], "types": ["concept"], "technologies": ["xr"]},
+{"id": "persistent-anchor", "en": "Persistent Anchor", "zh": "持久锚点", "domains": ["22空间定位"], "types": ["concept"], "technologies": ["xr"]},
+{"id": "shared-anchor", "en": "Shared Anchor", "zh": "共享锚点", "domains": ["22空间定位"], "types": ["concept"], "technologies": ["xr"]},
+{"id": "cloud-anchor", "en": "Cloud Anchor", "zh": "云锚点", "domains": ["22空间定位"], "types": ["concept"], "technologies": ["xr"]},
+{"id": "local-anchor", "en": "Local Anchor", "zh": "本地锚点", "domains": ["22空间定位"], "types": ["concept"], "technologies": ["xr"]},
+{"id": "tracking-reference", "en": "Tracking Reference", "zh": "追踪参考", "domains": ["22空间定位"], "types": ["concept"], "technologies": ["xr"]}
+]

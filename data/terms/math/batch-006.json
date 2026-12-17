@@ -1,0 +1,1123 @@
+[
+  {
+    "en": "Mean field variational inference",
+    "zh": "平均场变分推断",
+    "domains": [
+      "math-9"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "mean-field-variational-inference"
+  },
+  {
+    "en": "Black box variational inference",
+    "zh": "黑盒变分推断",
+    "domains": [
+      "math-9"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "black-box-variational-inference"
+  },
+  {
+    "en": "Amortized inference",
+    "zh": "摊销推断",
+    "domains": [
+      "math-9"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "amortized-inference"
+  },
+  {
+    "en": "Laplace approximation",
+    "zh": "拉普拉斯近似",
+    "domains": [
+      "math-9"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "laplace-approximation"
+  },
+  {
+    "en": "Expectation propagation",
+    "zh": "期望传播",
+    "domains": [
+      "math-9"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "expectation-propagation"
+  },
+  {
+    "en": "Bayesian linear regression",
+    "zh": "贝叶斯线性回归",
+    "domains": [
+      "math-9"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "bayesian-linear-regression"
+  },
+  {
+    "en": "Bayesian logistic regression",
+    "zh": "贝叶斯逻辑回归",
+    "domains": [
+      "math-9"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "bayesian-logistic-regression"
+  },
+  {
+    "en": "Bayesian model selection",
+    "zh": "贝叶斯模型选择",
+    "domains": [
+      "math-9"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "bayesian-model-selection"
+  },
+  {
+    "en": "Bayesian model averaging",
+    "zh": "贝叶斯模型平均",
+    "domains": [
+      "math-9"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "bayesian-model-averaging"
+  },
+  {
+    "en": "Bayesian hierarchical model",
+    "zh": "贝叶斯层次模型",
+    "domains": [
+      "math-9"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "bayesian-hierarchical-model"
+  },
+  {
+    "en": "Empirical Bayes",
+    "zh": "经验贝叶斯",
+    "domains": [
+      "math-9",
+      "bayesian-statistics"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "empirical-bayes"
+  },
+  {
+    "en": "Nonparametric Bayes",
+    "zh": "非参数贝叶斯",
+    "domains": [
+      "math-9"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "nonparametric-bayes"
+  },
+  {
+    "en": "Bayesian posterior predictive",
+    "zh": "贝叶斯后验预测",
+    "domains": [
+      "math-9"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "bayesian-posterior-predictive"
+  },
+  {
+    "en": "Prior predictive",
+    "zh": "先验预测",
+    "domains": [
+      "math-9"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "prior-predictive"
+  },
+  {
+    "en": "Conjugate model",
+    "zh": "共轭模型",
+    "domains": [
+      "math-9"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "conjugate-model"
+  },
+  {
+    "en": "Hyperprior",
+    "zh": "超先验",
+    "domains": [
+      "math-9"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "hyperprior"
+  },
+  {
+    "en": "Bayes factor",
+    "zh": "贝叶斯因子",
+    "domains": [
+      "math-9"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "bayes-factor"
+  },
+  {
+    "en": "Posterior odds",
+    "zh": "后验优势比",
+    "domains": [
+      "math-9"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "posterior-odds"
+  },
+  {
+    "en": "Credible region",
+    "zh": "可信域",
+    "domains": [
+      "math-9"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "credible-region"
+  },
+  {
+    "en": "Causal graph",
+    "zh": "因果图",
+    "domains": [
+      "math-10"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "causal-graph"
+  },
+  {
+    "en": "Structural causal model",
+    "zh": "结构因果模型",
+    "domains": [
+      "math-10"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "structural-causal-model"
+  },
+  {
+    "en": "Structural equation model",
+    "zh": "结构方程模型",
+    "domains": [
+      "math-10"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "structural-equation-model"
+  },
+  {
+    "en": "Causal diagram",
+    "zh": "因果图示",
+    "domains": [
+      "math-10"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "causal-diagram"
+  },
+  {
+    "en": "Causal effect",
+    "zh": "因果效应",
+    "domains": [
+      "math-10"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "causal-effect"
+  },
+  {
+    "en": "Average treatment effect",
+    "zh": "平均处理效应",
+    "domains": [
+      "math-10"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "average-treatment-effect"
+  },
+  {
+    "en": "Conditional average treatment effect",
+    "zh": "条件平均处理效应",
+    "domains": [
+      "math-10"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "conditional-average-treatment-effect"
+  },
+  {
+    "en": "Individual treatment effect",
+    "zh": "个体处理效应",
+    "domains": [
+      "math-10"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "individual-treatment-effect"
+  },
+  {
+    "en": "Treatment effect heterogeneity",
+    "zh": "处理效应异质性",
+    "domains": [
+      "math-10"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "treatment-effect-heterogeneity"
+  },
+  {
+    "en": "Potential outcomes",
+    "zh": "潜在结果",
+    "domains": [
+      "math-10"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "potential-outcomes"
+  },
+  {
+    "en": "Counterfactual",
+    "zh": "反事实",
+    "domains": [
+      "math-10"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "counterfactual"
+  },
+  {
+    "en": "Counterfactual inference",
+    "zh": "反事实推断",
+    "domains": [
+      "math-10"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "counterfactual-inference"
+  },
+  {
+    "en": "Treatment assignment",
+    "zh": "处理分配",
+    "domains": [
+      "math-10"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "treatment-assignment"
+  },
+  {
+    "en": "Confounding",
+    "zh": "混杂",
+    "domains": [
+      "math-10"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "confounding"
+  },
+  {
+    "en": "Mediation",
+    "zh": "中介分析",
+    "domains": [
+      "math-10"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "mediation"
+  },
+  {
+    "en": "Moderation",
+    "zh": "调节效应",
+    "domains": [
+      "math-10"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "moderation"
+  },
+  {
+    "en": "Instrumental variable",
+    "zh": "工具变量",
+    "domains": [
+      "math-10",
+      "econometrics"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "instrumental-variable"
+  },
+  {
+    "en": "Instrumental variable estimation",
+    "zh": "工具变量估计",
+    "domains": [
+      "math-10"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "instrumental-variable-estimation"
+  },
+  {
+    "en": "Propensity score",
+    "zh": "倾向得分",
+    "domains": [
+      "math-10"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "propensity-score"
+  },
+  {
+    "en": "Propensity score matching",
+    "zh": "倾向得分匹配",
+    "domains": [
+      "math-10"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "propensity-score-matching"
+  },
+  {
+    "en": "Inverse probability weighting",
+    "zh": "逆概率加权",
+    "domains": [
+      "math-10"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "inverse-probability-weighting"
+  },
+  {
+    "en": "Doubly robust estimation",
+    "zh": "双重稳健估计",
+    "domains": [
+      "math-10"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "doubly-robust-estimation"
+  },
+  {
+    "en": "Regression discontinuity",
+    "zh": "回归不连续",
+    "domains": [
+      "math-10"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "regression-discontinuity"
+  },
+  {
+    "en": "Difference in differences",
+    "zh": "双重差分",
+    "domains": [
+      "math-10"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "difference-in-differences"
+  },
+  {
+    "en": "Synthetic control",
+    "zh": "合成控制",
+    "domains": [
+      "math-10"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "synthetic-control"
+  },
+  {
+    "en": "Causal discovery",
+    "zh": "因果发现",
+    "domains": [
+      "math-10"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "causal-discovery"
+  },
+  {
+    "en": "Constraint based discovery",
+    "zh": "基于约束的因果发现",
+    "domains": [
+      "math-10"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "constraint-based-discovery"
+  },
+  {
+    "en": "Score based discovery",
+    "zh": "基于评分的因果发现",
+    "domains": [
+      "math-10"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "score-based-discovery"
+  },
+  {
+    "en": "Additive noise model",
+    "zh": "加性噪声模型",
+    "domains": [
+      "math-10"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "additive-noise-model"
+  },
+  {
+    "en": "Do calculus",
+    "zh": "do演算",
+    "domains": [
+      "math-10"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "do-calculus"
+  },
+  {
+    "en": "Backdoor criterion",
+    "zh": "后门准则",
+    "domains": [
+      "math-10"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "backdoor-criterion"
+  },
+  {
+    "en": "Front door criterion",
+    "zh": "前门准则",
+    "domains": [
+      "math-10"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "front-door-criterion"
+  },
+  {
+    "en": "Causal identification",
+    "zh": "因果识别",
+    "domains": [
+      "math-10"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "causal-identification"
+  },
+  {
+    "en": "Causal transportability",
+    "zh": "因果可迁移性",
+    "domains": [
+      "math-10"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "causal-transportability"
+  },
+  {
+    "en": "Causal estimator",
+    "zh": "因果估计量",
+    "domains": [
+      "math-10"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "causal-estimator"
+  },
+  {
+    "en": "Treatment effect estimator",
+    "zh": "处理效应估计量",
+    "domains": [
+      "math-10"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "treatment-effect-estimator"
+  },
+  {
+    "en": "Average treatment effect estimator",
+    "zh": "平均处理效应估计量",
+    "domains": [
+      "math-10"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "average-treatment-effect-estimator"
+  },
+  {
+    "en": "Propensity score estimator",
+    "zh": "倾向得分估计量",
+    "domains": [
+      "math-10"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "propensity-score-estimator"
+  },
+  {
+    "en": "Inverse probability estimator",
+    "zh": "逆概率估计量",
+    "domains": [
+      "math-10"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "inverse-probability-estimator"
+  },
+  {
+    "en": "Doubly robust estimator",
+    "zh": "双重稳健估计量",
+    "domains": [
+      "math-10"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "doubly-robust-estimator"
+  },
+  {
+    "en": "Matching estimator",
+    "zh": "匹配估计量",
+    "domains": [
+      "math-10"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "matching-estimator"
+  },
+  {
+    "en": "Synthetic control estimator",
+    "zh": "合成控制估计量",
+    "domains": [
+      "math-10"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "synthetic-control-estimator"
+  },
+  {
+    "en": "Regression discontinuity estimator",
+    "zh": "回归不连续估计量",
+    "domains": [
+      "math-10"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "regression-discontinuity-estimator"
+  },
+  {
+    "en": "Difference in differences estimator",
+    "zh": "双重差分估计量",
+    "domains": [
+      "math-10"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "difference-in-differences-estimator"
+  },
+  {
+    "en": "Mediation effect",
+    "zh": "中介效应",
+    "domains": [
+      "math-10"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "mediation-effect"
+  },
+  {
+    "en": "Direct effect",
+    "zh": "直接效应",
+    "domains": [
+      "math-10"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "direct-effect"
+  },
+  {
+    "en": "Indirect effect",
+    "zh": "间接效应",
+    "domains": [
+      "math-10"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "indirect-effect"
+  },
+  {
+    "en": "Total effect",
+    "zh": "总效应",
+    "domains": [
+      "math-10"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "total-effect"
+  },
+  {
+    "en": "Natural direct effect",
+    "zh": "自然直接效应",
+    "domains": [
+      "math-10"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "natural-direct-effect"
+  },
+  {
+    "en": "Natural indirect effect",
+    "zh": "自然间接效应",
+    "domains": [
+      "math-10"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "natural-indirect-effect"
+  },
+  {
+    "en": "Unmeasured confounding",
+    "zh": "未测混杂",
+    "domains": [
+      "math-10"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "unmeasured-confounding"
+  },
+  {
+    "en": "Selection on observables",
+    "zh": "可观测选择",
+    "domains": [
+      "math-10"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "selection-on-observables"
+  },
+  {
+    "en": "Causal confidence interval",
+    "zh": "因果置信区间",
+    "domains": [
+      "math-10"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "causal-confidence-interval"
+  },
+  {
+    "en": "Markov Chain",
+    "zh": "马尔可夫链",
+    "domains": [
+      "math-2",
+      "stochastic-processes"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "markov-chain"
+  },
+  {
+    "en": "Markov Decision Process",
+    "zh": "马尔可夫决策过程",
+    "domains": [
+      "math-2"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "aliases": [
+      "MDP"
+    ],
+    "id": "markov-decision-process"
+  },
+  {
+    "en": "Hidden Markov Model",
+    "zh": "隐马尔可夫模型",
+    "domains": [
+      "math-2",
+      "stochastic-processes"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "aliases": [
+      "HMM"
+    ],
+    "id": "hidden-markov-model"
+  },
+  {
+    "en": "Poisson Process",
+    "zh": "泊松过程",
+    "domains": [
+      "math-2",
+      "stochastic-processes",
+      "queueing-theory"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "poisson-process"
+  },
+  {
+    "en": "Birth–Death Process",
+    "zh": "生灭过程",
+    "domains": [
+      "math-2",
+      "stochastic-processes",
+      "queueing-theory"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "birthdeath-process"
+  },
+  {
+    "en": "Queueing Model",
+    "zh": "排队模型",
+    "domains": [
+      "math-2"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "queueing-model"
+  },
+  {
+    "en": "Agent-Based Model",
+    "zh": "基于主体的模型",
+    "domains": [
+      "math-2",
+      "humanities-6",
+      "complex-systems"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model",
+      "model"
+    ],
+    "id": "agent-based-model"
+  },
+  {
+    "en": "Difference Equation",
+    "zh": "差分方程",
+    "domains": [
+      "math-2"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "difference-equation"
+  }
+]

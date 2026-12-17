@@ -1,0 +1,962 @@
+[
+  {
+    "en": "Stack Trace",
+    "zh": "堆栈跟踪",
+    "domains": [
+      "industry-42"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "stack-trace"
+  },
+  {
+    "en": "Crash Log",
+    "zh": "崩溃日志",
+    "domains": [
+      "industry-42"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "crash-log"
+  },
+  {
+    "en": "Hang",
+    "zh": "程序挂起",
+    "domains": [
+      "industry-42"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "hang"
+  },
+  {
+    "en": "Save Corruption",
+    "zh": "存档损坏",
+    "domains": [
+      "industry-42"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "save-corruption"
+  },
+  {
+    "en": "Progression Blocker",
+    "zh": "流程阻断问题",
+    "domains": [
+      "industry-42"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "progression-blocker"
+  },
+  {
+    "en": "Missing Texture",
+    "zh": "纹理缺失",
+    "domains": [
+      "industry-42"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "missing-texture"
+  },
+  {
+    "en": "Placeholder Mismatch",
+    "zh": "占位符不匹配",
+    "domains": [
+      "industry-42"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "placeholder-mismatch"
+  },
+  {
+    "en": "Clipping Issue",
+    "zh": "穿模问题",
+    "domains": [
+      "industry-42"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "clipping-issue"
+  },
+  {
+    "en": "Audio Dropout",
+    "zh": "音频中断",
+    "domains": [
+      "industry-42"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "audio-dropout"
+  },
+  {
+    "en": "Frame Drop",
+    "zh": "掉帧",
+    "domains": [
+      "industry-42"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "frame-drop"
+  },
+  {
+    "en": "Cannot Reproduce",
+    "zh": "无法复现",
+    "domains": [
+      "industry-42"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cannot-reproduce"
+  },
+  {
+    "en": "Works as Designed",
+    "zh": "符合设计",
+    "domains": [
+      "industry-42"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "works-as-designed"
+  },
+  {
+    "en": "Won't Fix",
+    "zh": "不予修复",
+    "domains": [
+      "industry-42"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "won-t-fix"
+  },
+  {
+    "en": "Duplicate Bug",
+    "zh": "重复缺陷",
+    "domains": [
+      "industry-42"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "duplicate-bug"
+  },
+  {
+    "en": "Reopened Bug",
+    "zh": "重新打开的缺陷",
+    "domains": [
+      "industry-42"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "reopened-bug"
+  },
+  {
+    "en": "Root Cause",
+    "zh": "根本原因",
+    "domains": [
+      "industry-42"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "root-cause"
+  },
+  {
+    "en": "Defect Density",
+    "zh": "缺陷密度",
+    "domains": [
+      "industry-42"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "defect-density"
+  },
+  {
+    "en": "Defect Removal Efficiency",
+    "zh": "缺陷移除效率",
+    "domains": [
+      "industry-42"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "defect-removal-efficiency"
+  },
+  {
+    "en": "Defect Escape Rate",
+    "zh": "缺陷逃逸率",
+    "domains": [
+      "industry-42"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "defect-escape-rate"
+  },
+  {
+    "en": "Bug Reopen Rate",
+    "zh": "缺陷重开率",
+    "domains": [
+      "industry-42"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "bug-reopen-rate"
+  },
+  {
+    "en": "Test Pass Rate",
+    "zh": "测试通过率",
+    "domains": [
+      "industry-42"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "test-pass-rate"
+  },
+  {
+    "en": "Code Coverage",
+    "zh": "代码覆盖率",
+    "domains": [
+      "industry-42"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "code-coverage"
+  },
+  {
+    "en": "Branch Coverage",
+    "zh": "分支覆盖率",
+    "domains": [
+      "industry-42"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "branch-coverage"
+  },
+  {
+    "en": "Statement Coverage",
+    "zh": "语句覆盖率",
+    "domains": [
+      "industry-42"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "statement-coverage"
+  },
+  {
+    "en": "Path Coverage",
+    "zh": "路径覆盖率",
+    "domains": [
+      "industry-42"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "path-coverage"
+  },
+  {
+    "en": "Requirements Coverage",
+    "zh": "需求覆盖率",
+    "domains": [
+      "industry-42"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "requirements-coverage"
+  },
+  {
+    "en": "Crash Rate",
+    "zh": "崩溃率",
+    "domains": [
+      "industry-42"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "crash-rate"
+  },
+  {
+    "en": "Peak Memory Usage",
+    "zh": "峰值内存占用",
+    "domains": [
+      "industry-42"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "peak-memory-usage"
+  },
+  {
+    "en": "Load Time",
+    "zh": "加载时间",
+    "domains": [
+      "industry-42"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "load-time"
+  },
+  {
+    "en": "Participant Pool",
+    "zh": "参与者样本库",
+    "domains": [
+      "industry-43"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "participant-pool"
+  },
+  {
+    "en": "Inclusion Criteria",
+    "zh": "纳入标准",
+    "domains": [
+      "industry-43"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "inclusion-criteria"
+  },
+  {
+    "en": "Exclusion Criteria",
+    "zh": "排除标准",
+    "domains": [
+      "industry-43"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "exclusion-criteria"
+  },
+  {
+    "en": "Test Session",
+    "zh": "测试场次",
+    "domains": [
+      "industry-43"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "test-session"
+  },
+  {
+    "en": "Participant Briefing",
+    "zh": "受试者说明",
+    "domains": [
+      "industry-43"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "participant-briefing"
+  },
+  {
+    "en": "Moderator Guide",
+    "zh": "主持人指南",
+    "domains": [
+      "industry-43"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "moderator-guide"
+  },
+  {
+    "en": "Consent Form",
+    "zh": "知情同意书",
+    "domains": [
+      "industry-43"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "consent-form"
+  },
+  {
+    "en": "Confidentiality",
+    "zh": "保密性",
+    "domains": [
+      "industry-43"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "confidentiality"
+  },
+  {
+    "en": "Participant Anonymity",
+    "zh": "参与者匿名性",
+    "domains": [
+      "industry-43"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "participant-anonymity"
+  },
+  {
+    "en": "Participant Withdrawal",
+    "zh": "参与者退出",
+    "domains": [
+      "industry-43"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "participant-withdrawal"
+  },
+  {
+    "en": "Recruitment Bias",
+    "zh": "招募偏差",
+    "domains": [
+      "industry-43"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "recruitment-bias"
+  },
+  {
+    "en": "Attrition Bias",
+    "zh": "流失偏差",
+    "domains": [
+      "industry-43"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "attrition-bias"
+  },
+  {
+    "en": "Experimenter Expectancy Effect",
+    "zh": "实验者期望效应",
+    "domains": [
+      "industry-43"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "experimenter-expectancy-effect"
+  },
+  {
+    "en": "Central Tendency Bias",
+    "zh": "居中倾向偏差",
+    "domains": [
+      "industry-43"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "central-tendency-bias"
+  },
+  {
+    "en": "Fatigue Effect",
+    "zh": "疲劳效应",
+    "domains": [
+      "industry-43"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "fatigue-effect"
+  },
+  {
+    "en": "Carryover Effect",
+    "zh": "延续效应",
+    "domains": [
+      "industry-43"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "carryover-effect"
+  },
+  {
+    "en": "Lab Study",
+    "zh": "实验室研究",
+    "domains": [
+      "industry-playtesting"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "lab-study"
+  },
+  {
+    "en": "In-home Playtest",
+    "zh": "居家试玩",
+    "domains": [
+      "industry-playtesting"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "in-home-playtest"
+  },
+  {
+    "en": "Longitudinal Playtest",
+    "zh": "长期跟踪试玩",
+    "domains": [
+      "industry-playtesting"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "longitudinal-playtest"
+  },
+  {
+    "en": "Comparative Playtest",
+    "zh": "对比试玩",
+    "domains": [
+      "industry-playtesting"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "comparative-playtest"
+  },
+  {
+    "en": "Free Play",
+    "zh": "自由游玩",
+    "domains": [
+      "industry-playtesting"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "free-play"
+  },
+  {
+    "en": "Task-based Testing",
+    "zh": "任务式测试",
+    "domains": [
+      "industry-playtesting"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "task-based-testing"
+  },
+  {
+    "en": "Paired Playtesting",
+    "zh": "双人结对试玩",
+    "domains": [
+      "industry-playtesting"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "paired-playtesting"
+  },
+  {
+    "en": "Silent Observation",
+    "zh": "静默观察",
+    "domains": [
+      "industry-playtesting"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "silent-observation"
+  },
+  {
+    "en": "Behavioral Coding",
+    "zh": "行为编码",
+    "domains": [
+      "industry-playtesting"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "behavioral-coding"
+  },
+  {
+    "en": "Video Coding",
+    "zh": "视频编码",
+    "domains": [
+      "industry-playtesting"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "video-coding"
+  },
+  {
+    "en": "Stimulated Recall",
+    "zh": "刺激回忆法",
+    "domains": [
+      "industry-playtesting"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "stimulated-recall"
+  },
+  {
+    "en": "Retrospective Interview",
+    "zh": "回顾式访谈",
+    "domains": [
+      "industry-playtesting"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "retrospective-interview"
+  },
+  {
+    "en": "Post-session Questionnaire",
+    "zh": "场次结束问卷",
+    "domains": [
+      "industry-playtesting"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "post-session-questionnaire"
+  },
+  {
+    "en": "Player Diary",
+    "zh": "玩家日记",
+    "domains": [
+      "industry-playtesting"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "player-diary"
+  },
+  {
+    "en": "Critical Incident Logging",
+    "zh": "关键事件记录",
+    "domains": [
+      "industry-playtesting"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "critical-incident-logging"
+  },
+  {
+    "en": "Competitive Set",
+    "zh": "竞品集合",
+    "domains": [
+      "industry-44"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "competitive-set"
+  },
+  {
+    "en": "Comparable Title",
+    "zh": "对标游戏",
+    "domains": [
+      "industry-44"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "comparable-title"
+  },
+  {
+    "en": "Competitive Audit",
+    "zh": "竞品审查",
+    "domains": [
+      "industry-44"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "competitive-audit"
+  },
+  {
+    "en": "Feature Gap",
+    "zh": "功能差距",
+    "domains": [
+      "industry-44"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "feature-gap"
+  },
+  {
+    "en": "Parity Feature",
+    "zh": "对标功能",
+    "domains": [
+      "industry-44"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "parity-feature"
+  },
+  {
+    "en": "Market Benchmark",
+    "zh": "市场基准",
+    "domains": [
+      "industry-44"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "market-benchmark"
+  },
+  {
+    "en": "Best in Class",
+    "zh": "同类最优",
+    "domains": [
+      "industry-44"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "best-in-class"
+  },
+  {
+    "en": "Reviewer Bias",
+    "zh": "评测者偏差",
+    "domains": [
+      "industry-44"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "reviewer-bias"
+  },
+  {
+    "en": "Onboarding Flow",
+    "zh": "新手引导流程",
+    "domains": [
+      "industry-45"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "onboarding-flow"
+  },
+  {
+    "en": "Feature Breakdown",
+    "zh": "功能拆解",
+    "domains": [
+      "industry-45"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "feature-breakdown"
+  },
+  {
+    "en": "Interaction Flow",
+    "zh": "交互流程",
+    "domains": [
+      "industry-45"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "interaction-flow"
+  },
+  {
+    "en": "Player Journey",
+    "zh": "玩家历程",
+    "domains": [
+      "industry-45"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "player-journey"
+  },
+  {
+    "en": "Reward Schedule",
+    "zh": "奖励安排",
+    "domains": [
+      "industry-45"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "reward-schedule"
+  },
+  {
+    "en": "Economy Simulation",
+    "zh": "经济模拟",
+    "domains": [
+      "industry-45"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "economy-simulation"
+  },
+  {
+    "en": "Level Flow",
+    "zh": "关卡流程",
+    "domains": [
+      "industry-45"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "level-flow"
+  },
+  {
+    "en": "Encounter Timeline",
+    "zh": "遭遇战时间线",
+    "domains": [
+      "industry-45"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "encounter-timeline"
+  },
+  {
+    "en": "Evaluation Criteria",
+    "zh": "评价标准",
+    "domains": [
+      "industry-46"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "evaluation-criteria"
+  },
+  {
+    "en": "Scoring Rubric",
+    "zh": "评分量规",
+    "domains": [
+      "industry-46"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "scoring-rubric"
+  },
+  {
+    "en": "Rating Scale",
+    "zh": "评定量表",
+    "domains": [
+      "industry-46"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "rating-scale"
+  },
+  {
+    "en": "Bipolar Scale",
+    "zh": "双极量表",
+    "domains": [
+      "industry-46"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bipolar-scale"
+  }
+]

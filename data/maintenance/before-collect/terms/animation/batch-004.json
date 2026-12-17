@@ -1,0 +1,1147 @@
+[
+  {
+    "en": "Body Mechanics",
+    "zh": "身体力学",
+    "domains": [
+      "animation-26"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "body-mechanics"
+  },
+  {
+    "en": "Smear Frame",
+    "zh": "拉伸帧",
+    "domains": [
+      "animation-27"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "smear-frame"
+  },
+  {
+    "en": "Impact Frame",
+    "zh": "冲击帧",
+    "domains": [
+      "animation-27",
+      "gamedesign-69",
+      "gamedesign-70",
+      "gamedesign-73",
+      "animation-11",
+      "animation-12"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "impact-frame"
+  },
+  {
+    "en": "Hold Pose",
+    "zh": "保持姿势",
+    "domains": [
+      "animation-27",
+      "animation-28"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "hold-pose"
+  },
+  {
+    "en": "Moving Hold",
+    "zh": "动态停顿",
+    "domains": [
+      "animation-27"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "moving-hold"
+  },
+  {
+    "en": "Overshoot",
+    "zh": "过冲",
+    "domains": [
+      "animation-27"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "overshoot-2"
+  },
+  {
+    "en": "Settle",
+    "zh": "回稳",
+    "domains": [
+      "animation-27"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "settle"
+  },
+  {
+    "en": "Counteraction",
+    "zh": "反向动作",
+    "domains": [
+      "animation-27"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "counteraction"
+  },
+  {
+    "en": "Spacing",
+    "zh": "帧间距",
+    "domains": [
+      "animation-27"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "spacing"
+  },
+  {
+    "en": "Drag and Follow",
+    "zh": "拖拽与跟随",
+    "domains": [
+      "animation-27"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "drag-and-follow"
+  },
+  {
+    "en": "Time Remapping",
+    "zh": "时间重映射",
+    "domains": [
+      "animation-28"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "time-remapping"
+  },
+  {
+    "en": "Speed Ramp",
+    "zh": "速度渐变",
+    "domains": [
+      "animation-28"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "speed-ramp"
+  },
+  {
+    "en": "Freeze Frame",
+    "zh": "定格",
+    "domains": [
+      "animation-28",
+      "audio-22",
+      "gamedesign-73"
+    ],
+    "technologies": [
+      "animation",
+      "time-control"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "freeze-frame"
+  },
+  {
+    "en": "Slow Motion",
+    "zh": "慢动作",
+    "domains": [
+      "animation-28",
+      "gamedesign-73"
+    ],
+    "technologies": [
+      "animation",
+      "time-control"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "slow-motion"
+  },
+  {
+    "en": "Time Stretching",
+    "zh": "时间拉伸",
+    "domains": [
+      "animation-28",
+      "audio-36"
+    ],
+    "technologies": [
+      "animation",
+      "audio"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "time-stretching"
+  },
+  {
+    "en": "Frame Stepping",
+    "zh": "逐帧步进",
+    "domains": [
+      "animation-28"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "frame-stepping"
+  },
+  {
+    "en": "On Twos",
+    "zh": "一拍二",
+    "domains": [
+      "animation-28"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "on-twos"
+  },
+  {
+    "en": "On Ones",
+    "zh": "一拍一",
+    "domains": [
+      "animation-28"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "on-ones"
+  },
+  {
+    "en": "Time Offset",
+    "zh": "时间偏移",
+    "domains": [
+      "animation-28"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "time-offset"
+  },
+  {
+    "en": "Playback Speed",
+    "zh": "播放速度",
+    "domains": [
+      "animation-28"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "playback-speed"
+  },
+  {
+    "en": "Linear Interpolation",
+    "zh": "线性插值",
+    "domains": [
+      "animation-29",
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "animation",
+      "shader"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "linear-interpolation"
+  },
+  {
+    "en": "Ease In",
+    "zh": "缓入",
+    "domains": [
+      "animation-29"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "ease-in"
+  },
+  {
+    "en": "Ease Out",
+    "zh": "缓出",
+    "domains": [
+      "animation-29"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "ease-out"
+  },
+  {
+    "en": "Ease In Out",
+    "zh": "缓入缓出",
+    "domains": [
+      "animation-29"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "ease-in-out"
+  },
+  {
+    "en": "Quadratic Easing",
+    "zh": "二次缓动",
+    "domains": [
+      "animation-29"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "quadratic-easing"
+  },
+  {
+    "en": "Cubic Easing",
+    "zh": "三次缓动",
+    "domains": [
+      "animation-29"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "cubic-easing"
+  },
+  {
+    "en": "Quartic Easing",
+    "zh": "四次缓动",
+    "domains": [
+      "animation-29"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "quartic-easing"
+  },
+  {
+    "en": "Quintic Easing",
+    "zh": "五次缓动",
+    "domains": [
+      "animation-29"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "quintic-easing"
+  },
+  {
+    "en": "Sinusoidal Easing",
+    "zh": "正弦缓动",
+    "domains": [
+      "animation-29"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "sinusoidal-easing"
+  },
+  {
+    "en": "Exponential Easing",
+    "zh": "指数缓动",
+    "domains": [
+      "animation-29"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "exponential-easing"
+  },
+  {
+    "en": "Circular Easing",
+    "zh": "圆形缓动",
+    "domains": [
+      "animation-29"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "circular-easing"
+  },
+  {
+    "en": "Elastic Easing",
+    "zh": "弹性缓动",
+    "domains": [
+      "animation-29"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "elastic-easing"
+  },
+  {
+    "en": "Back Easing",
+    "zh": "回退缓动",
+    "domains": [
+      "animation-29"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "back-easing"
+  },
+  {
+    "en": "Bounce Easing",
+    "zh": "弹跳缓动",
+    "domains": [
+      "animation-29"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "bounce-easing"
+  },
+  {
+    "en": "Cel Animation",
+    "zh": "赛璐珞动画",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "cel-animation"
+  },
+  {
+    "en": "Drawn Animation",
+    "zh": "手绘动画",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "drawn-animation"
+  },
+  {
+    "en": "Stop Motion",
+    "zh": "定格动画",
+    "domains": [
+      "animation-22",
+      "gamedesign-32"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique",
+      "game-tag"
+    ],
+    "id": "stop-motion"
+  },
+  {
+    "en": "Clay Animation",
+    "zh": "黏土动画",
+    "domains": [
+      "animation-22",
+      "gamedesign-32"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique",
+      "game-tag"
+    ],
+    "aliases": [
+      "Claymation"
+    ],
+    "id": "clay-animation"
+  },
+  {
+    "en": "Pixilation",
+    "zh": "真人逐格动画",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "pixilation"
+  },
+  {
+    "en": "Puppet Animation",
+    "zh": "偶动画",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "puppet-animation"
+  },
+  {
+    "en": "Sand Animation",
+    "zh": "沙动画",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "sand-animation"
+  },
+  {
+    "en": "Paint-on-Glass Animation",
+    "zh": "玻璃油画动画",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "paint-on-glass-animation"
+  },
+  {
+    "en": "Silhouette Animation",
+    "zh": "剪影动画",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "silhouette-animation"
+  },
+  {
+    "en": "Pinscreen Animation",
+    "zh": "针幕动画",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "pinscreen-animation"
+  },
+  {
+    "en": "Direct Animation",
+    "zh": "胶片直接动画",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "direct-animation"
+  },
+  {
+    "en": "Object Animation",
+    "zh": "实物动画",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "object-animation"
+  },
+  {
+    "en": "Rotoscoping",
+    "zh": "转描",
+    "domains": [
+      "animation-22",
+      "gamedesign-32"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique",
+      "game-tag"
+    ],
+    "id": "rotoscoping"
+  },
+  {
+    "en": "Limited Animation",
+    "zh": "有限动画",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "limited-animation"
+  },
+  {
+    "en": "Full Animation",
+    "zh": "全动画",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "full-animation"
+  },
+  {
+    "en": "Rubber Hose Animation",
+    "zh": "橡皮管动画",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "rubber-hose-animation"
+  },
+  {
+    "en": "Replacement Animation",
+    "zh": "替换动画",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "replacement-animation"
+  },
+  {
+    "en": "Strata-Cut Animation",
+    "zh": "分层切片动画",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "strata-cut-animation"
+  },
+  {
+    "en": "Frame-by-Frame Animation",
+    "zh": "逐帧动画",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "frame-by-frame-animation"
+  },
+  {
+    "en": "Chalk Animation",
+    "zh": "粉笔动画",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "chalk-animation"
+  },
+  {
+    "en": "Model Animation",
+    "zh": "模型动画",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "model-animation"
+  },
+  {
+    "en": "Go Motion",
+    "zh": "运动模糊定格动画",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "go-motion"
+  },
+  {
+    "en": "Shadow Puppetry",
+    "zh": "皮影戏",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "shadow-puppetry"
+  },
+  {
+    "en": "Multiplane Camera",
+    "zh": "多平面摄影机",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "multiplane-camera"
+  },
+  {
+    "en": "Digital Ink and Paint",
+    "zh": "数字描线上色",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "digital-ink-and-paint"
+  },
+  {
+    "en": "Exposure Sheet",
+    "zh": "摄影表",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "exposure-sheet"
+  },
+  {
+    "en": "Animation Cel",
+    "zh": "动画赛璐珞片",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "animation-cel"
+  },
+  {
+    "en": "Animation Disc",
+    "zh": "动画定位盘",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "animation-disc"
+  },
+  {
+    "en": "Peg Bar",
+    "zh": "定位尺",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "peg-bar"
+  },
+  {
+    "en": "Light Table",
+    "zh": "透写台",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "light-table"
+  },
+  {
+    "en": "Mouth Chart",
+    "zh": "口型表",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "mouth-chart"
+  },
+  {
+    "en": "Color Model",
+    "zh": "色指定图",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "color-model"
+  },
+  {
+    "en": "Rough Animation",
+    "zh": "动画草稿",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "rough-animation"
+  },
+  {
+    "en": "Pencil Test",
+    "zh": "铅笔试拍",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "pencil-test"
+  },
+  {
+    "en": "Layout Drawing",
+    "zh": "布局原画",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "layout-drawing"
+  },
+  {
+    "en": "Background Plate",
+    "zh": "背景底片",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "background-plate"
+  },
+  {
+    "en": "Field Guide",
+    "zh": "动画画幅规",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "field-guide"
+  },
+  {
+    "en": "Timing Chart",
+    "zh": "动画时间标尺",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "timing-chart"
+  },
+  {
+    "en": "Animation Clip",
+    "zh": "动画片段",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "animation-clip"
+  },
+  {
+    "en": "Animation Reel",
+    "zh": "动画作品集",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "animation-reel"
+  },
+  {
+    "en": "Locomotion Set",
+    "zh": "移动动画集",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "locomotion-set"
+  },
+  {
+    "en": "Reference Footage",
+    "zh": "动作参考录像",
+    "domains": [
+      "animation-22"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "reference-footage"
+  },
+  {
+    "en": "Persistence of Vision",
+    "zh": "视觉暂留",
+    "domains": [
+      "animation-21"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "persistence-of-vision"
+  },
+  {
+    "en": "Beta Movement",
+    "zh": "贝塔运动",
+    "domains": [
+      "animation-21"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "beta-movement"
+  },
+  {
+    "en": "Phi Phenomenon",
+    "zh": "似动错觉",
+    "domains": [
+      "animation-21"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "phi-phenomenon"
+  },
+  {
+    "en": "Visual Rhythm",
+    "zh": "视觉节奏",
+    "domains": [
+      "animation-21"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "visual-rhythm"
+  }
+]

@@ -1,0 +1,1131 @@
+[
+  {
+    "en": "Invulnerability Flash",
+    "zh": "无敌闪烁",
+    "domains": [
+      "gamedesign-70"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "invulnerability-flash"
+  },
+  {
+    "en": "Surface-Based Footsteps",
+    "zh": "材质脚步声",
+    "domains": [
+      "gamedesign-75"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "surface-based-footsteps"
+  },
+  {
+    "en": "Cooldown Cue",
+    "zh": "冷却完成提示音",
+    "domains": [
+      "gamedesign-75"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "cooldown-cue"
+  },
+  {
+    "en": "Victory Fanfare",
+    "zh": "胜利号角",
+    "domains": [
+      "gamedesign-75"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "victory-fanfare"
+  },
+  {
+    "en": "Defeat Stinger",
+    "zh": "失败短乐句",
+    "domains": [
+      "gamedesign-75"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "defeat-stinger"
+  },
+  {
+    "en": "Combo Announcer",
+    "zh": "连击播报",
+    "domains": [
+      "gamedesign-75"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "combo-announcer"
+  },
+  {
+    "en": "Combat Bark",
+    "zh": "战斗短语音",
+    "domains": [
+      "gamedesign-75"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "combat-bark"
+  },
+  {
+    "en": "Effort Grunt",
+    "zh": "发力声",
+    "domains": [
+      "gamedesign-75"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "effort-grunt"
+  },
+  {
+    "en": "Death Cry",
+    "zh": "死亡呼喊",
+    "domains": [
+      "gamedesign-75"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "death-cry"
+  },
+  {
+    "en": "Breathing Sound",
+    "zh": "呼吸声",
+    "domains": [
+      "gamedesign-75"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "breathing-sound"
+  },
+  {
+    "en": "Tinnitus Effect",
+    "zh": "耳鸣效果",
+    "domains": [
+      "gamedesign-75"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "tinnitus-effect"
+  },
+  {
+    "en": "Muffled Hearing",
+    "zh": "听觉闷化",
+    "domains": [
+      "gamedesign-75"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "muffled-hearing"
+  },
+  {
+    "en": "Occlusion Filter",
+    "zh": "遮挡滤波",
+    "domains": [
+      "gamedesign-75"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "occlusion-filter"
+  },
+  {
+    "en": "Sound Priority",
+    "zh": "声音优先级",
+    "domains": [
+      "gamedesign-75"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "sound-priority"
+  },
+  {
+    "en": "Voice Stealing",
+    "zh": "声部抢占",
+    "domains": [
+      "gamedesign-75"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "voice-stealing"
+  },
+  {
+    "en": "Switch Container",
+    "zh": "切换容器",
+    "domains": [
+      "gamedesign-75"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "switch-container"
+  },
+  {
+    "en": "Audio Variation",
+    "zh": "音效变奏",
+    "domains": [
+      "gamedesign-75"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "audio-variation"
+  },
+  {
+    "en": "No-Repeat Random",
+    "zh": "无连续重复随机",
+    "domains": [
+      "gamedesign-75"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "no-repeat-random"
+  },
+  {
+    "en": "Adaptive Mixing",
+    "zh": "自适应混音",
+    "domains": [
+      "gamedesign-75"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "adaptive-mixing"
+  },
+  {
+    "en": "First-Person Camera",
+    "zh": "第一人称相机",
+    "domains": [
+      "gamedesign-2"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "first-person-camera"
+  },
+  {
+    "en": "Third-Person Camera",
+    "zh": "第三人称相机",
+    "domains": [
+      "gamedesign-2"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "third-person-camera"
+  },
+  {
+    "en": "Fixed Camera",
+    "zh": "固定相机",
+    "domains": [
+      "gamedesign-2",
+      "gamedesign-31"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "system",
+      "game-tag"
+    ],
+    "id": "fixed-camera"
+  },
+  {
+    "en": "Orbit Camera",
+    "zh": "环绕相机",
+    "domains": [
+      "gamedesign-2"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "orbit-camera"
+  },
+  {
+    "en": "Chase Camera",
+    "zh": "追尾相机",
+    "domains": [
+      "gamedesign-2"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "chase-camera"
+  },
+  {
+    "en": "Free Camera",
+    "zh": "自由相机",
+    "domains": [
+      "gamedesign-2",
+      "gamedesign-31"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "system",
+      "game-tag"
+    ],
+    "id": "free-camera"
+  },
+  {
+    "en": "Isometric Camera",
+    "zh": "等距相机",
+    "domains": [
+      "gamedesign-2"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "isometric-camera"
+  },
+  {
+    "en": "Top-Down Camera",
+    "zh": "俯视相机",
+    "domains": [
+      "gamedesign-2"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "top-down-camera"
+  },
+  {
+    "en": "Spectator Camera",
+    "zh": "观战相机",
+    "domains": [
+      "gamedesign-2"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "spectator-camera"
+  },
+  {
+    "en": "Kill Cam",
+    "zh": "击杀回放镜头",
+    "domains": [
+      "gamedesign-2"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "kill-cam"
+  },
+  {
+    "en": "Cinematic Camera",
+    "zh": "电影相机",
+    "domains": [
+      "gamedesign-2"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "cinematic-camera"
+  },
+  {
+    "en": "Virtual Camera",
+    "zh": "虚拟相机",
+    "domains": [
+      "gamedesign-2"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "virtual-camera"
+  },
+  {
+    "en": "Field of View",
+    "zh": "视野角",
+    "domains": [
+      "gamedesign-3"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "field-of-view"
+  },
+  {
+    "en": "Camera Sensitivity",
+    "zh": "镜头灵敏度",
+    "domains": [
+      "gamedesign-3"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "camera-sensitivity"
+  },
+  {
+    "en": "Camera Pitch",
+    "zh": "相机俯仰角",
+    "domains": [
+      "gamedesign-3"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "camera-pitch"
+  },
+  {
+    "en": "Camera Yaw",
+    "zh": "相机偏航角",
+    "domains": [
+      "gamedesign-3"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "camera-yaw"
+  },
+  {
+    "en": "Camera Pivot",
+    "zh": "相机枢轴",
+    "domains": [
+      "gamedesign-3"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "camera-pivot"
+  },
+  {
+    "en": "Camera Distance",
+    "zh": "相机距离",
+    "domains": [
+      "gamedesign-3"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "camera-distance"
+  },
+  {
+    "en": "Camera Priority",
+    "zh": "相机优先级",
+    "domains": [
+      "gamedesign-3"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "camera-priority"
+  },
+  {
+    "en": "Blend Duration",
+    "zh": "混合时长",
+    "domains": [
+      "gamedesign-3"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "blend-duration"
+  },
+  {
+    "en": "Camera Damping",
+    "zh": "相机阻尼",
+    "domains": [
+      "gamedesign-4"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "camera-damping"
+  },
+  {
+    "en": "Lookahead",
+    "zh": "前瞻跟随",
+    "domains": [
+      "gamedesign-4"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "lookahead"
+  },
+  {
+    "en": "Follow Offset",
+    "zh": "跟随偏移",
+    "domains": [
+      "gamedesign-4"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "follow-offset"
+  },
+  {
+    "en": "Spring Arm",
+    "zh": "弹簧臂",
+    "domains": [
+      "gamedesign-4"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "spring-arm"
+  },
+  {
+    "en": "Target Tracking",
+    "zh": "目标跟踪",
+    "domains": [
+      "gamedesign-4"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "target-tracking"
+  },
+  {
+    "en": "Camera Recentering",
+    "zh": "相机自动回正",
+    "domains": [
+      "gamedesign-4"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "camera-recentering"
+  },
+  {
+    "en": "Shoulder Swap",
+    "zh": "切换肩位",
+    "domains": [
+      "gamedesign-4"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "shoulder-swap"
+  },
+  {
+    "en": "Camera Collision",
+    "zh": "相机碰撞",
+    "domains": [
+      "gamedesign-5"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "camera-collision"
+  },
+  {
+    "en": "Camera Bounds",
+    "zh": "相机边界",
+    "domains": [
+      "gamedesign-5"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "camera-bounds"
+  },
+  {
+    "en": "Pitch Limit",
+    "zh": "俯仰限制",
+    "domains": [
+      "gamedesign-5"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pitch-limit"
+  },
+  {
+    "en": "Yaw Limit",
+    "zh": "偏航限制",
+    "domains": [
+      "gamedesign-5"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "yaw-limit"
+  },
+  {
+    "en": "Axis Lock",
+    "zh": "轴向锁定",
+    "domains": [
+      "gamedesign-5"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "axis-lock"
+  },
+  {
+    "en": "Camera Occlusion",
+    "zh": "相机遮挡",
+    "domains": [
+      "gamedesign-5"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "camera-occlusion"
+  },
+  {
+    "en": "Line of Sight",
+    "zh": "视线",
+    "domains": [
+      "gamedesign-5",
+      "gamedesign-55"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "concept",
+      "mechanic"
+    ],
+    "aliases": [
+      "LOS"
+    ],
+    "id": "line-of-sight"
+  },
+  {
+    "en": "Camera Rail",
+    "zh": "相机轨道",
+    "domains": [
+      "gamedesign-5"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "camera-rail"
+  },
+  {
+    "en": "Dead Zone",
+    "zh": "构图死区",
+    "domains": [
+      "gamedesign-6"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "dead-zone"
+  },
+  {
+    "en": "Soft Zone",
+    "zh": "构图缓冲区",
+    "domains": [
+      "gamedesign-6"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "soft-zone"
+  },
+  {
+    "en": "Target Group",
+    "zh": "目标组",
+    "domains": [
+      "gamedesign-6"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "target-group"
+  },
+  {
+    "en": "Group Framing",
+    "zh": "群组构图",
+    "domains": [
+      "gamedesign-6"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "group-framing"
+  },
+  {
+    "en": "Screen Position",
+    "zh": "屏幕位置",
+    "domains": [
+      "gamedesign-6"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "screen-position"
+  },
+  {
+    "en": "Framing Size",
+    "zh": "构图占比",
+    "domains": [
+      "gamedesign-6"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "framing-size"
+  },
+  {
+    "en": "Look-At Target",
+    "zh": "注视目标",
+    "domains": [
+      "gamedesign-6"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "look-at-target"
+  },
+  {
+    "en": "Safe Frame",
+    "zh": "安全画框",
+    "domains": [
+      "gamedesign-6"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "safe-frame"
+  },
+  {
+    "en": "Main Camera",
+    "zh": "主相机",
+    "domains": [
+      "gamedesign-2"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "main-camera"
+  },
+  {
+    "en": "Scene Camera",
+    "zh": "场景相机",
+    "domains": [
+      "gamedesign-2"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "scene-camera"
+  },
+  {
+    "en": "Debug Camera",
+    "zh": "调试相机",
+    "domains": [
+      "gamedesign-2"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "debug-camera"
+  },
+  {
+    "en": "Player Camera",
+    "zh": "玩家相机",
+    "domains": [
+      "gamedesign-2"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "player-camera"
+  },
+  {
+    "en": "Minimap Camera",
+    "zh": "小地图相机",
+    "domains": [
+      "gamedesign-2"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "minimap-camera"
+  },
+  {
+    "en": "Orthographic Camera",
+    "zh": "正交相机",
+    "domains": [
+      "gamedesign-2"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "orthographic-camera"
+  },
+  {
+    "en": "Perspective Camera",
+    "zh": "透视相机",
+    "domains": [
+      "gamedesign-2"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "perspective-camera"
+  },
+  {
+    "en": "Physical Camera",
+    "zh": "物理相机",
+    "domains": [
+      "gamedesign-2"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "physical-camera"
+  },
+  {
+    "en": "Split-Screen Camera",
+    "zh": "分屏相机",
+    "domains": [
+      "gamedesign-2"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "split-screen-camera"
+  },
+  {
+    "en": "Stereo Camera",
+    "zh": "立体相机",
+    "domains": [
+      "gamedesign-2"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "stereo-camera"
+  },
+  {
+    "en": "Panoramic Camera",
+    "zh": "全景相机",
+    "domains": [
+      "gamedesign-2"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "panoramic-camera"
+  },
+  {
+    "en": "Rail Camera",
+    "zh": "轨道路径相机",
+    "domains": [
+      "gamedesign-2"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "rail-camera"
+  },
+  {
+    "en": "Side-Scrolling Camera",
+    "zh": "横版卷轴相机",
+    "domains": [
+      "gamedesign-2"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "side-scrolling-camera"
+  },
+  {
+    "en": "Over-the-Shoulder Camera",
+    "zh": "越肩相机",
+    "domains": [
+      "gamedesign-2",
+      "gamedesign-31"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "component",
+      "game-tag"
+    ],
+    "id": "over-the-shoulder-camera"
+  },
+  {
+    "en": "First-Person Viewmodel",
+    "zh": "第一人称手持模型",
+    "domains": [
+      "gamedesign-2"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "first-person-viewmodel"
+  },
+  {
+    "en": "Camera Manager",
+    "zh": "相机管理器",
+    "domains": [
+      "gamedesign-2"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "camera-manager"
+  },
+  {
+    "en": "Camera Stack",
+    "zh": "相机堆栈",
+    "domains": [
+      "gamedesign-2"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "camera-stack"
+  },
+  {
+    "en": "Base Camera",
+    "zh": "基础相机",
+    "domains": [
+      "gamedesign-2"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "base-camera"
+  }
+]

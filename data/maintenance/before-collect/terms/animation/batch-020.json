@@ -1,0 +1,962 @@
+[
+  {
+    "en": "Contact Detection",
+    "zh": "接触检测",
+    "domains": [
+      "animation-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "contact-detection"
+  },
+  {
+    "en": "Foot Contact",
+    "zh": "脚部接触",
+    "domains": [
+      "animation-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "foot-contact"
+  },
+  {
+    "en": "Hand Contact",
+    "zh": "手部接触",
+    "domains": [
+      "animation-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "hand-contact"
+  },
+  {
+    "en": "Motion Denoising",
+    "zh": "动作去噪",
+    "domains": [
+      "animation-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "motion-denoising"
+  },
+  {
+    "en": "Motion Cutting",
+    "zh": "动作剪切",
+    "domains": [
+      "animation-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "motion-cutting"
+  },
+  {
+    "en": "Motion Splicing",
+    "zh": "动作拼接",
+    "domains": [
+      "animation-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "motion-splicing"
+  },
+  {
+    "en": "Motion Blending",
+    "zh": "动作混合",
+    "domains": [
+      "animation-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "motion-blending"
+  },
+  {
+    "en": "Motion Search",
+    "zh": "动作搜索",
+    "domains": [
+      "animation-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "motion-search"
+  },
+  {
+    "en": "Motion Fragment",
+    "zh": "动作片段",
+    "domains": [
+      "animation-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "motion-fragment"
+  },
+  {
+    "en": "Motion Segment",
+    "zh": "动作段",
+    "domains": [
+      "animation-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "motion-segment"
+  },
+  {
+    "en": "Motion Annotation",
+    "zh": "动作标注",
+    "domains": [
+      "animation-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "motion-annotation"
+  },
+  {
+    "en": "Motion Tag",
+    "zh": "动作标签",
+    "domains": [
+      "animation-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "motion-tag"
+  },
+  {
+    "en": "Motion Query",
+    "zh": "动作查询",
+    "domains": [
+      "animation-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "motion-query"
+  },
+  {
+    "en": "Motion Feature",
+    "zh": "动作特征",
+    "domains": [
+      "animation-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "motion-feature"
+  },
+  {
+    "en": "Contact Feature",
+    "zh": "接触特征",
+    "domains": [
+      "animation-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "contact-feature"
+  },
+  {
+    "en": "Trajectory Feature",
+    "zh": "轨迹特征",
+    "domains": [
+      "animation-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "trajectory-feature"
+  },
+  {
+    "en": "Motion Phase",
+    "zh": "动作相位",
+    "domains": [
+      "animation-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "motion-phase"
+  },
+  {
+    "en": "Motion Rhythm",
+    "zh": "动作节律",
+    "domains": [
+      "animation-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "motion-rhythm"
+  },
+  {
+    "en": "Motion Style",
+    "zh": "动作风格",
+    "domains": [
+      "animation-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "motion-style"
+  },
+  {
+    "en": "Style Transfer",
+    "zh": "风格迁移",
+    "domains": [
+      "animation-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "style-transfer"
+  },
+  {
+    "en": "Facial Morph",
+    "zh": "面部变形",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "facial-morph"
+  },
+  {
+    "en": "FACS Action Unit",
+    "zh": "FACS动作单元",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "facs-action-unit"
+  },
+  {
+    "en": "Brow Lowerer",
+    "zh": "眉毛下压单元",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "brow-lowerer"
+  },
+  {
+    "en": "Brow Raiser",
+    "zh": "眉毛抬升单元",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "brow-raiser"
+  },
+  {
+    "en": "Eye Closure",
+    "zh": "眼睑闭合",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "eye-closure"
+  },
+  {
+    "en": "Eye Widening",
+    "zh": "睁眼",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "eye-widening"
+  },
+  {
+    "en": "Cheek Raiser",
+    "zh": "面颊抬升",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cheek-raiser"
+  },
+  {
+    "en": "Nose Wrinkler",
+    "zh": "鼻部皱缩",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "nose-wrinkler"
+  },
+  {
+    "en": "Upper Lip Raiser",
+    "zh": "上唇抬升",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "upper-lip-raiser"
+  },
+  {
+    "en": "Lip Corner Puller",
+    "zh": "嘴角拉升",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "lip-corner-puller"
+  },
+  {
+    "en": "Lip Corner Depressor",
+    "zh": "嘴角下压",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "lip-corner-depressor"
+  },
+  {
+    "en": "Jaw Drop",
+    "zh": "下颌下落",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "jaw-drop"
+  },
+  {
+    "en": "Jaw Thrust",
+    "zh": "下颌前伸",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "jaw-thrust"
+  },
+  {
+    "en": "Jaw Sideways",
+    "zh": "下颌侧移",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "jaw-sideways"
+  },
+  {
+    "en": "Mouth Open",
+    "zh": "嘴部张开",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "mouth-open"
+  },
+  {
+    "en": "Mouth Close",
+    "zh": "嘴部闭合",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "mouth-close"
+  },
+  {
+    "en": "Tongue Pose",
+    "zh": "舌头姿态",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tongue-pose"
+  },
+  {
+    "en": "Phoneme Pose",
+    "zh": "音素姿态",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "phoneme-pose"
+  },
+  {
+    "en": "Lip Sync Target",
+    "zh": "口型同步目标",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "lip-sync-target"
+  },
+  {
+    "en": "Facial Corrective",
+    "zh": "校正面部形状",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "facial-corrective"
+  },
+  {
+    "en": "Expression Set",
+    "zh": "表情集合",
+    "domains": [
+      "animation-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "expression-set"
+  },
+  {
+    "en": "Emotional Beat",
+    "zh": "情绪节拍",
+    "domains": [
+      "animation-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "emotional-beat"
+  },
+  {
+    "en": "Objective",
+    "zh": "目标",
+    "domains": [
+      "animation-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "objective"
+  },
+  {
+    "en": "Inner Action",
+    "zh": "内在动作",
+    "domains": [
+      "animation-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "inner-action"
+  },
+  {
+    "en": "Outer Action",
+    "zh": "外在动作",
+    "domains": [
+      "animation-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "outer-action"
+  },
+  {
+    "en": "Listening Pose",
+    "zh": "倾听姿态",
+    "domains": [
+      "animation-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "listening-pose"
+  },
+  {
+    "en": "Thinking Pose",
+    "zh": "思考姿态",
+    "domains": [
+      "animation-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "thinking-pose"
+  },
+  {
+    "en": "Reaction Pose",
+    "zh": "反应姿态",
+    "domains": [
+      "animation-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "reaction-pose"
+  },
+  {
+    "en": "Emphasis Gesture",
+    "zh": "强调手势",
+    "domains": [
+      "animation-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "emphasis-gesture"
+  },
+  {
+    "en": "Illustrative Gesture",
+    "zh": "描述手势",
+    "domains": [
+      "animation-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "illustrative-gesture"
+  },
+  {
+    "en": "Deictic Gesture",
+    "zh": "指示手势",
+    "domains": [
+      "animation-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "deictic-gesture"
+  },
+  {
+    "en": "Beat Gesture",
+    "zh": "节拍手势",
+    "domains": [
+      "animation-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "beat-gesture"
+  },
+  {
+    "en": "Regulator Gesture",
+    "zh": "调节手势",
+    "domains": [
+      "animation-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "regulator-gesture"
+  },
+  {
+    "en": "Adaptor Gesture",
+    "zh": "适应手势",
+    "domains": [
+      "animation-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "adaptor-gesture"
+  },
+  {
+    "en": "Stage Crossing",
+    "zh": "舞台穿行",
+    "domains": [
+      "animation-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "stage-crossing"
+  },
+  {
+    "en": "Business Gesture",
+    "zh": "伴随动作",
+    "domains": [
+      "animation-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "business-gesture"
+  },
+  {
+    "en": "Prop Interaction",
+    "zh": "道具交互",
+    "domains": [
+      "animation-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "prop-interaction"
+  },
+  {
+    "en": "Posture Shift",
+    "zh": "姿态转移",
+    "domains": [
+      "animation-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "posture-shift"
+  },
+  {
+    "en": "Transition Graph",
+    "zh": "转换图",
+    "domains": [
+      "animation-24"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "transition-graph"
+  },
+  {
+    "en": "1D Blend Tree",
+    "zh": "一维混合树",
+    "domains": [
+      "animation-24"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "1d-blend-tree"
+  },
+  {
+    "en": "2D Blend Tree",
+    "zh": "二维混合树",
+    "domains": [
+      "animation-24"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "2d-blend-tree"
+  },
+  {
+    "en": "Freeform Blend Tree",
+    "zh": "自由混合树",
+    "domains": [
+      "animation-24"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "freeform-blend-tree"
+  },
+  {
+    "en": "Additive Layer",
+    "zh": "叠加层",
+    "domains": [
+      "animation-24"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "additive-layer"
+  },
+  {
+    "en": "Override Layer",
+    "zh": "覆盖层",
+    "domains": [
+      "animation-24"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "override-layer"
+  },
+  {
+    "en": "Float Curve",
+    "zh": "浮点曲线",
+    "domains": [
+      "animation-24"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "float-curve"
+  },
+  {
+    "en": "Quaternion Curve",
+    "zh": "四元数曲线",
+    "domains": [
+      "animation-24"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "quaternion-curve"
+  },
+  {
+    "en": "Motion Extraction",
+    "zh": "运动提取",
+    "domains": [
+      "animation-24"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "motion-extraction"
+  },
+  {
+    "en": "Motion In Place",
+    "zh": "原地化动作",
+    "domains": [
+      "animation-24"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "motion-in-place"
+  },
+  {
+    "en": "Pose Match",
+    "zh": "姿态匹配",
+    "domains": [
+      "animation-24"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "pose-match"
+  },
+  {
+    "en": "Motion Synthesis",
+    "zh": "动作合成",
+    "domains": [
+      "animation-24"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "motion-synthesis"
+  },
+  {
+    "en": "Skeleton Mapping",
+    "zh": "骨架映射",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "skeleton-mapping"
+  },
+  {
+    "en": "Bone Mapping",
+    "zh": "骨骼映射",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bone-mapping"
+  },
+  {
+    "en": "Humanoid Rig",
+    "zh": "人形绑定",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "humanoid-rig"
+  },
+  {
+    "en": "Biped Skeleton",
+    "zh": "双足骨架",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "biped-skeleton"
+  },
+  {
+    "en": "Quadruped Skeleton",
+    "zh": "四足骨架",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "quadruped-skeleton"
+  },
+  {
+    "en": "Tail Rig",
+    "zh": "尾部绑定",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tail-rig"
+  },
+  {
+    "en": "Wing Rig",
+    "zh": "翼部绑定",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "wing-rig"
+  },
+  {
+    "en": "Claw Rig",
+    "zh": "爪部绑定",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "claw-rig"
+  },
+  {
+    "en": "Tentacle Rig",
+    "zh": "触手绑定",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tentacle-rig"
+  },
+  {
+    "en": "Eye Rig",
+    "zh": "眼部绑定",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "eye-rig"
+  }
+]

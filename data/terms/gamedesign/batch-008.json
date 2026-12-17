@@ -1,0 +1,967 @@
+[
+  {
+    "en": "Stance Character",
+    "zh": "架势型角色",
+    "domains": [
+      "gamedesign-85"
+    ],
+    "technologies": [],
+    "types": [
+      "archetype"
+    ],
+    "id": "stance-character"
+  },
+  {
+    "en": "Charge Character",
+    "zh": "蓄力型角色",
+    "domains": [
+      "gamedesign-85"
+    ],
+    "technologies": [],
+    "types": [
+      "archetype"
+    ],
+    "id": "charge-character"
+  },
+  {
+    "en": "Mix-Up Character",
+    "zh": "择攻型角色",
+    "domains": [
+      "gamedesign-85"
+    ],
+    "technologies": [],
+    "types": [
+      "archetype"
+    ],
+    "id": "mix-up-character"
+  },
+  {
+    "en": "Big Body",
+    "zh": "大体型角色",
+    "domains": [
+      "gamedesign-85"
+    ],
+    "technologies": [],
+    "types": [
+      "archetype"
+    ],
+    "id": "big-body"
+  },
+  {
+    "en": "Assist",
+    "zh": "援护",
+    "domains": [
+      "gamedesign-85"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "assist"
+  },
+  {
+    "en": "Tag In",
+    "zh": "换人上场",
+    "domains": [
+      "gamedesign-85"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "tag-in"
+  },
+  {
+    "en": "Tag Out",
+    "zh": "换人下场",
+    "domains": [
+      "gamedesign-85"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "tag-out"
+  },
+  {
+    "en": "Snapback",
+    "zh": "强制换人",
+    "domains": [
+      "gamedesign-85"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "snapback"
+  },
+  {
+    "en": "Happy Birthday",
+    "zh": "同时命中多名角色",
+    "domains": [
+      "gamedesign-85"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "happy-birthday"
+  },
+  {
+    "en": "Point Character",
+    "zh": "先发角色",
+    "domains": [
+      "gamedesign-85"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "point-character"
+  },
+  {
+    "en": "Anchor",
+    "zh": "压轴角色",
+    "domains": [
+      "gamedesign-85"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "anchor"
+  },
+  {
+    "en": "Team Hyper Combo",
+    "zh": "团队超必杀",
+    "domains": [
+      "gamedesign-85"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "team-hyper-combo"
+  },
+  {
+    "en": "Duo Attack",
+    "zh": "双人合击",
+    "domains": [
+      "gamedesign-85"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "duo-attack"
+  },
+  {
+    "en": "Wall Bounce",
+    "zh": "墙壁反弹",
+    "domains": [
+      "gamedesign-85"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "wall-bounce"
+  },
+  {
+    "en": "Off the Ground",
+    "zh": "倒地追击",
+    "domains": [
+      "gamedesign-85"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "off-the-ground"
+  },
+  {
+    "en": "Meteor Smash",
+    "zh": "陨石击飞",
+    "domains": [
+      "gamedesign-85"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "meteor-smash"
+  },
+  {
+    "en": "Tech Chase",
+    "zh": "受身追击",
+    "domains": [
+      "gamedesign-85"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "tech-chase"
+  },
+  {
+    "en": "Pop-Up",
+    "zh": "小浮空",
+    "domains": [
+      "gamedesign-85"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "pop-up"
+  },
+  {
+    "en": "Re-Launch",
+    "zh": "再次击飞",
+    "domains": [
+      "gamedesign-85"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "re-launch"
+  },
+  {
+    "en": "Juggle Limit",
+    "zh": "浮空上限",
+    "domains": [
+      "gamedesign-85"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "juggle-limit"
+  },
+  {
+    "en": "Juggle Decay",
+    "zh": "浮空衰减",
+    "domains": [
+      "gamedesign-85"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "juggle-decay"
+  },
+  {
+    "en": "Gravity Scaling",
+    "zh": "重力修正",
+    "domains": [
+      "gamedesign-85"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "gravity-scaling"
+  },
+  {
+    "en": "Hitstun Decay",
+    "zh": "受击硬直衰减",
+    "domains": [
+      "gamedesign-85"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "hitstun-decay"
+  },
+  {
+    "en": "Damage Scaling",
+    "zh": "伤害修正",
+    "domains": [
+      "gamedesign-85"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "damage-scaling"
+  },
+  {
+    "en": "Minimum Damage",
+    "zh": "最低伤害",
+    "domains": [
+      "gamedesign-85"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "minimum-damage"
+  },
+  {
+    "en": "Combo Starter",
+    "zh": "连段起手",
+    "domains": [
+      "gamedesign-85"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "combo-starter"
+  },
+  {
+    "en": "Combo Ender",
+    "zh": "连段收尾",
+    "domains": [
+      "gamedesign-85"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "combo-ender"
+  },
+  {
+    "en": "Bread and Butter",
+    "zh": "常用基础连段",
+    "domains": [
+      "gamedesign-85"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "bread-and-butter"
+  },
+  {
+    "en": "Link",
+    "zh": "目押连接",
+    "domains": [
+      "gamedesign-85"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "link"
+  },
+  {
+    "en": "Chain",
+    "zh": "连锁取消",
+    "domains": [
+      "gamedesign-85"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "chain"
+  },
+  {
+    "en": "Cancel",
+    "zh": "取消",
+    "domains": [
+      "gamedesign-85"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "cancel"
+  },
+  {
+    "en": "Special Cancel",
+    "zh": "必杀技取消",
+    "domains": [
+      "gamedesign-85"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "special-cancel"
+  },
+  {
+    "en": "Super Cancel",
+    "zh": "超必杀取消",
+    "domains": [
+      "gamedesign-85"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "super-cancel"
+  },
+  {
+    "en": "Kara Cancel",
+    "zh": "空取消",
+    "domains": [
+      "gamedesign-85"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "kara-cancel"
+  },
+  {
+    "en": "Whiff Cancel",
+    "zh": "挥空取消",
+    "domains": [
+      "gamedesign-85"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "whiff-cancel"
+  },
+  {
+    "en": "Rapid Cancel",
+    "zh": "快速取消",
+    "domains": [
+      "gamedesign-85"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "rapid-cancel"
+  },
+  {
+    "en": "Roman Cancel",
+    "zh": "罗曼取消",
+    "domains": [
+      "gamedesign-85"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "roman-cancel"
+  },
+  {
+    "en": "Focus Attack",
+    "zh": "集中攻击",
+    "domains": [
+      "gamedesign-85"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "focus-attack"
+  },
+  {
+    "en": "Drive Rush",
+    "zh": "斗气冲刺",
+    "domains": [
+      "gamedesign-85",
+      "gamedesign-79"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "drive-rush"
+  },
+  {
+    "en": "Drive Impact",
+    "zh": "斗气迸放",
+    "domains": [
+      "gamedesign-85"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "drive-impact"
+  },
+  {
+    "en": "Stance Cancel",
+    "zh": "架势取消",
+    "domains": [
+      "gamedesign-85"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "stance-cancel"
+  },
+  {
+    "en": "Charge Partitioning",
+    "zh": "蓄力分割",
+    "domains": [
+      "gamedesign-85",
+      "gamedesign-94"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "charge-partitioning"
+  },
+  {
+    "en": "Charge Storage",
+    "zh": "蓄力保留",
+    "domains": [
+      "gamedesign-85",
+      "gamedesign-94"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "charge-storage"
+  },
+  {
+    "en": "Quarter Circle Forward",
+    "zh": "下前四分之一圈输入",
+    "domains": [
+      "gamedesign-67"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "quarter-circle-forward"
+  },
+  {
+    "en": "Quarter Circle Back",
+    "zh": "下后四分之一圈输入",
+    "domains": [
+      "gamedesign-67"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "quarter-circle-back"
+  },
+  {
+    "en": "Half Circle Forward",
+    "zh": "后至前半圈输入",
+    "domains": [
+      "gamedesign-67"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "half-circle-forward"
+  },
+  {
+    "en": "Half Circle Back",
+    "zh": "前至后半圈输入",
+    "domains": [
+      "gamedesign-67"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "half-circle-back"
+  },
+  {
+    "en": "Dragon Punch Motion",
+    "zh": "升龙指令",
+    "domains": [
+      "gamedesign-67"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "dragon-punch-motion"
+  },
+  {
+    "en": "Full Circle Motion",
+    "zh": "摇杆整圈输入",
+    "domains": [
+      "gamedesign-67"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "full-circle-motion"
+  },
+  {
+    "en": "Double Quarter Circle",
+    "zh": "双四分之一圈输入",
+    "domains": [
+      "gamedesign-67"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "double-quarter-circle"
+  },
+  {
+    "en": "Charge Input",
+    "zh": "蓄力输入",
+    "domains": [
+      "gamedesign-67",
+      "gamedesign-94"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "charge-input"
+  },
+  {
+    "en": "Piano Input",
+    "zh": "钢琴式输入",
+    "domains": [
+      "gamedesign-67"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "piano-input"
+  },
+  {
+    "en": "Negative Edge",
+    "zh": "松键触发",
+    "domains": [
+      "gamedesign-67"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "negative-edge"
+  },
+  {
+    "en": "Positive Edge",
+    "zh": "按下触发",
+    "domains": [
+      "gamedesign-67"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "positive-edge"
+  },
+  {
+    "en": "Plinking",
+    "zh": "优先级连按",
+    "domains": [
+      "gamedesign-67"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "plinking"
+  },
+  {
+    "en": "Mashing",
+    "zh": "快速乱按",
+    "domains": [
+      "gamedesign-67"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "mashing"
+  },
+  {
+    "en": "Button Chord",
+    "zh": "组合按键",
+    "domains": [
+      "gamedesign-67"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "button-chord"
+  },
+  {
+    "en": "Simultaneous Opposite Cardinal Directions",
+    "zh": "相反方向同时输入",
+    "domains": [
+      "gamedesign-67"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "simultaneous-opposite-cardinal-directions"
+  },
+  {
+    "en": "Input Leniency",
+    "zh": "输入宽容度",
+    "domains": [
+      "gamedesign-67"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "input-leniency"
+  },
+  {
+    "en": "Input Display",
+    "zh": "输入显示",
+    "domains": [
+      "gamedesign-67"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "input-display"
+  },
+  {
+    "en": "Input History",
+    "zh": "输入记录",
+    "domains": [
+      "gamedesign-67"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "input-history"
+  },
+  {
+    "en": "Input Window",
+    "zh": "输入窗口",
+    "domains": [
+      "gamedesign-67"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "input-window"
+  },
+  {
+    "en": "Input Shortcut",
+    "zh": "简化指令",
+    "domains": [
+      "gamedesign-67"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "input-shortcut"
+  },
+  {
+    "en": "Command List",
+    "zh": "出招表",
+    "domains": [
+      "gamedesign-67"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "command-list"
+  },
+  {
+    "en": "Numpad Notation",
+    "zh": "数字键位标记法",
+    "domains": [
+      "gamedesign-67"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "numpad-notation"
+  },
+  {
+    "en": "Just Frame",
+    "zh": "精确帧输入",
+    "domains": [
+      "gamedesign-67"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "just-frame"
+  },
+  {
+    "en": "One-Frame Link",
+    "zh": "单帧目押",
+    "domains": [
+      "gamedesign-67"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "one-frame-link"
+  },
+  {
+    "en": "Hurtbox",
+    "zh": "受击框",
+    "domains": [
+      "gamedesign-67"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "hurtbox"
+  },
+  {
+    "en": "Pushbox",
+    "zh": "推挤框",
+    "domains": [
+      "gamedesign-67"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "pushbox"
+  },
+  {
+    "en": "Throw Box",
+    "zh": "投技判定框",
+    "domains": [
+      "gamedesign-67"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "throw-box"
+  },
+  {
+    "en": "Collision Box",
+    "zh": "碰撞框",
+    "domains": [
+      "gamedesign-67"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "collision-box"
+  },
+  {
+    "en": "Disjointed Hitbox",
+    "zh": "脱离本体的攻击框",
+    "domains": [
+      "gamedesign-67"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "disjointed-hitbox"
+  },
+  {
+    "en": "Lingering Hitbox",
+    "zh": "持续攻击框",
+    "domains": [
+      "gamedesign-67"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "lingering-hitbox"
+  },
+  {
+    "en": "Sweet Spot",
+    "zh": "最佳命中区",
+    "domains": [
+      "gamedesign-67"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "sweet-spot"
+  },
+  {
+    "en": "Sour Spot",
+    "zh": "弱判定区",
+    "domains": [
+      "gamedesign-67"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "sour-spot"
+  },
+  {
+    "en": "Wake-Up Invulnerability",
+    "zh": "起身无敌",
+    "domains": [
+      "gamedesign-88"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "wake-up-invulnerability"
+  },
+  {
+    "en": "Strike Invulnerability",
+    "zh": "打击无敌",
+    "domains": [
+      "gamedesign-88"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "strike-invulnerability"
+  },
+  {
+    "en": "Projectile Invulnerability",
+    "zh": "飞行道具无敌",
+    "domains": [
+      "gamedesign-88",
+      "gamedesign-82"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "projectile-invulnerability"
+  },
+  {
+    "en": "Full Invulnerability",
+    "zh": "完全无敌",
+    "domains": [
+      "gamedesign-88"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "full-invulnerability"
+  },
+  {
+    "en": "Armor Frame",
+    "zh": "霸体帧",
+    "domains": [
+      "gamedesign-88"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "armor-frame"
+  }
+]

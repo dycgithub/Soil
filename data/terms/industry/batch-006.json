@@ -1,0 +1,978 @@
+[
+  {
+    "en": "Story Point",
+    "zh": "故事点",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "story-point"
+  },
+  {
+    "en": "Epic",
+    "zh": "史诗级用户故事",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "epic"
+  },
+  {
+    "en": "Task Dependency",
+    "zh": "任务依赖",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "task-dependency"
+  },
+  {
+    "en": "Critical Path",
+    "zh": "关键路径",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "critical-path"
+  },
+  {
+    "en": "Risk Register",
+    "zh": "风险登记册",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "risk-register"
+  },
+  {
+    "en": "Gantt Chart",
+    "zh": "甘特图",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "gantt-chart"
+  },
+  {
+    "en": "Burndown Chart",
+    "zh": "燃尽图",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "burndown-chart"
+  },
+  {
+    "en": "Burnup Chart",
+    "zh": "燃起图",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "burnup-chart"
+  },
+  {
+    "en": "Definition of Done",
+    "zh": "完成定义",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "definition-of-done"
+  },
+  {
+    "en": "Acceptance Criteria",
+    "zh": "验收标准",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "acceptance-criteria"
+  },
+  {
+    "en": "Work in Progress",
+    "zh": "在制工作",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "work-in-progress"
+  },
+  {
+    "en": "Blocker",
+    "zh": "阻塞项",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "blocker"
+  },
+  {
+    "en": "Technical Debt",
+    "zh": "技术债务",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "technical-debt"
+  },
+  {
+    "en": "Sprint Planning",
+    "zh": "冲刺计划会",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "sprint-planning"
+  },
+  {
+    "en": "Daily Stand-up",
+    "zh": "每日站会",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "daily-stand-up"
+  },
+  {
+    "en": "Sprint Review",
+    "zh": "冲刺评审",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "sprint-review"
+  },
+  {
+    "en": "Sprint Retrospective",
+    "zh": "冲刺回顾",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "sprint-retrospective"
+  },
+  {
+    "en": "Planning Poker",
+    "zh": "计划扑克",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "planning-poker"
+  },
+  {
+    "en": "Backlog Refinement",
+    "zh": "待办列表梳理",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "backlog-refinement"
+  },
+  {
+    "en": "Capacity Planning",
+    "zh": "产能规划",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "capacity-planning"
+  },
+  {
+    "en": "Risk Assessment",
+    "zh": "风险评估",
+    "domains": [
+      "industry-34",
+      "gamedesign-57"
+    ],
+    "technologies": [],
+    "types": [
+      "method",
+      "concept"
+    ],
+    "id": "risk-assessment"
+  },
+  {
+    "en": "Resource Allocation",
+    "zh": "资源分配",
+    "domains": [
+      "industry-34",
+      "gamedesign-146"
+    ],
+    "technologies": [],
+    "types": [
+      "method",
+      "concept"
+    ],
+    "id": "resource-allocation"
+  },
+  {
+    "en": "Timeboxing",
+    "zh": "时间盒管理",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "timeboxing"
+  },
+  {
+    "en": "Three-point Estimation",
+    "zh": "三点估算法",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "three-point-estimation"
+  },
+  {
+    "en": "Alpha Build",
+    "zh": "阿尔法构建版",
+    "domains": [
+      "industry-35"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "alpha-build"
+  },
+  {
+    "en": "Beta Build",
+    "zh": "贝塔构建版",
+    "domains": [
+      "industry-35"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "beta-build"
+  },
+  {
+    "en": "Feature Complete",
+    "zh": "功能完成",
+    "domains": [
+      "industry-35"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "feature-complete"
+  },
+  {
+    "en": "Content Complete",
+    "zh": "内容完成",
+    "domains": [
+      "industry-35"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "content-complete"
+  },
+  {
+    "en": "Code Freeze",
+    "zh": "代码冻结",
+    "domains": [
+      "industry-35"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "code-freeze"
+  },
+  {
+    "en": "Feature Freeze",
+    "zh": "功能冻结",
+    "domains": [
+      "industry-35"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "feature-freeze"
+  },
+  {
+    "en": "Content Lock",
+    "zh": "内容锁定",
+    "domains": [
+      "industry-35"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "content-lock"
+  },
+  {
+    "en": "Release Branch",
+    "zh": "发布分支",
+    "domains": [
+      "industry-35"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "release-branch"
+  },
+  {
+    "en": "Nightly Build",
+    "zh": "每夜构建",
+    "domains": [
+      "industry-35"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "nightly-build"
+  },
+  {
+    "en": "Build Pipeline",
+    "zh": "构建管线",
+    "domains": [
+      "industry-35"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "build-pipeline"
+  },
+  {
+    "en": "Sign-off",
+    "zh": "最终签核",
+    "domains": [
+      "industry-35"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sign-off"
+  },
+  {
+    "en": "Quality Gate",
+    "zh": "质量门槛",
+    "domains": [
+      "industry-35"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "quality-gate"
+  },
+  {
+    "en": "Postmortem",
+    "zh": "项目复盘",
+    "domains": [
+      "industry-35"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "postmortem"
+  },
+  {
+    "en": "Continuous Integration",
+    "zh": "持续集成",
+    "domains": [
+      "industry-35"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "continuous-integration"
+  },
+  {
+    "en": "Continuous Delivery",
+    "zh": "持续交付",
+    "domains": [
+      "industry-35"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "continuous-delivery"
+  },
+  {
+    "en": "Continuous Deployment",
+    "zh": "持续部署",
+    "domains": [
+      "industry-35"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "continuous-deployment"
+  },
+  {
+    "en": "Code Review",
+    "zh": "代码审查",
+    "domains": [
+      "industry-35",
+      "software-30"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "code-review"
+  },
+  {
+    "en": "Version Control",
+    "zh": "版本控制",
+    "domains": [
+      "industry-35",
+      "software-30"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "version-control"
+  },
+  {
+    "en": "Branching Strategy",
+    "zh": "分支策略",
+    "domains": [
+      "industry-35"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "branching-strategy"
+  },
+  {
+    "en": "Trunk-based Development",
+    "zh": "主干开发",
+    "domains": [
+      "industry-35"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "trunk-based-development"
+  },
+  {
+    "en": "Build Automation",
+    "zh": "构建自动化",
+    "domains": [
+      "industry-35"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "build-automation"
+  },
+  {
+    "en": "Change Management",
+    "zh": "变更管理",
+    "domains": [
+      "industry-35"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "change-management"
+  },
+  {
+    "en": "Content Authoring",
+    "zh": "内容创作",
+    "domains": [
+      "industry-36"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "content-authoring"
+  },
+  {
+    "en": "Data-driven Design",
+    "zh": "数据驱动设计",
+    "domains": [
+      "industry-36"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "data-driven-design"
+  },
+  {
+    "en": "Schema Validation",
+    "zh": "模式校验",
+    "domains": [
+      "industry-36"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "schema-validation"
+  },
+  {
+    "en": "Content Review",
+    "zh": "内容审核",
+    "domains": [
+      "industry-36"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "content-review"
+  },
+  {
+    "en": "String Extraction",
+    "zh": "字符串提取",
+    "domains": [
+      "industry-36"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "string-extraction"
+  },
+  {
+    "en": "Translation Memory",
+    "zh": "翻译记忆库",
+    "domains": [
+      "industry-36",
+      "humanities-37"
+    ],
+    "technologies": [],
+    "types": [
+      "technique",
+      "concept"
+    ],
+    "id": "translation-memory"
+  },
+  {
+    "en": "Pseudolocalization",
+    "zh": "伪本地化",
+    "domains": [
+      "industry-36",
+      "humanities-37"
+    ],
+    "technologies": [],
+    "types": [
+      "technique",
+      "concept"
+    ],
+    "id": "pseudolocalization"
+  },
+  {
+    "en": "String Freeze",
+    "zh": "文本冻结",
+    "domains": [
+      "industry-36"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "string-freeze"
+  },
+  {
+    "en": "Localization Kit",
+    "zh": "本地化资源包",
+    "domains": [
+      "industry-36"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "localization-kit"
+  },
+  {
+    "en": "Content Migration",
+    "zh": "内容迁移",
+    "domains": [
+      "industry-36"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "content-migration"
+  },
+  {
+    "en": "Batch Processing",
+    "zh": "批处理",
+    "domains": [
+      "industry-36"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "batch-processing"
+  },
+  {
+    "en": "Asset Import",
+    "zh": "资产导入",
+    "domains": [
+      "industry-37"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "asset-import"
+  },
+  {
+    "en": "Asset Export",
+    "zh": "资产导出",
+    "domains": [
+      "industry-37"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "asset-export"
+  },
+  {
+    "en": "Asset Validation",
+    "zh": "资产校验",
+    "domains": [
+      "industry-37"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "asset-validation"
+  },
+  {
+    "en": "Asset Naming Convention",
+    "zh": "资产命名规范",
+    "domains": [
+      "industry-37"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "asset-naming-convention"
+  },
+  {
+    "en": "Asset Tracking",
+    "zh": "资产追踪",
+    "domains": [
+      "industry-37"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "asset-tracking"
+  },
+  {
+    "en": "Dependency Tracking",
+    "zh": "依赖追踪",
+    "domains": [
+      "industry-37"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "dependency-tracking"
+  },
+  {
+    "en": "Asset Bundling",
+    "zh": "资产打包",
+    "domains": [
+      "industry-37"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "asset-bundling"
+  },
+  {
+    "en": "Asset Cooking",
+    "zh": "资产烘焙转换",
+    "domains": [
+      "industry-37"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "asset-cooking"
+  },
+  {
+    "en": "Incremental Build",
+    "zh": "增量构建",
+    "domains": [
+      "industry-37"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "incremental-build"
+  },
+  {
+    "en": "File Locking",
+    "zh": "文件锁定",
+    "domains": [
+      "industry-37"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "file-locking"
+  },
+  {
+    "en": "Source Asset",
+    "zh": "源资产",
+    "domains": [
+      "industry-37"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "source-asset"
+  },
+  {
+    "en": "Derived Data Cache",
+    "zh": "派生数据缓存",
+    "domains": [
+      "industry-37"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "derived-data-cache"
+  },
+  {
+    "en": "Asset Registry",
+    "zh": "资产注册表",
+    "domains": [
+      "industry-37",
+      "engine-8"
+    ],
+    "technologies": [],
+    "types": [
+      "technique",
+      "concept"
+    ],
+    "id": "asset-registry"
+  },
+  {
+    "en": "Digital Asset Management",
+    "zh": "数字资产管理",
+    "domains": [
+      "industry-37"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "digital-asset-management"
+  },
+  {
+    "en": "Proof of Concept",
+    "zh": "概念验证",
+    "domains": [
+      "industry-38"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "proof-of-concept"
+  },
+  {
+    "en": "Feasibility Study",
+    "zh": "可行性研究",
+    "domains": [
+      "industry-38"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "feasibility-study"
+  },
+  {
+    "en": "Technical Spike",
+    "zh": "技术探索",
+    "domains": [
+      "industry-38"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "technical-spike"
+  },
+  {
+    "en": "Risk Mitigation",
+    "zh": "风险缓解",
+    "domains": [
+      "industry-38"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "risk-mitigation"
+  },
+  {
+    "en": "Assumption Mapping",
+    "zh": "假设映射",
+    "domains": [
+      "industry-38"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "assumption-mapping"
+  },
+  {
+    "en": "Smoke Test",
+    "zh": "冒烟测试",
+    "domains": [
+      "industry-38",
+      "software-22"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "aliases": [
+      "Smoke Testing"
+    ],
+    "id": "smoke-test"
+  },
+  {
+    "en": "Technology Demonstrator",
+    "zh": "技术演示样机",
+    "domains": [
+      "industry-38"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "technology-demonstrator"
+  },
+  {
+    "en": "Proof of Technology",
+    "zh": "技术可行性验证",
+    "domains": [
+      "industry-38"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "proof-of-technology"
+  },
+  {
+    "en": "Rapid Prototyping",
+    "zh": "快速原型设计",
+    "domains": [
+      "industry-39"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "rapid-prototyping"
+  }
+]

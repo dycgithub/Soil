@@ -1,0 +1,962 @@
+[
+  {
+    "en": "Allocation Planning",
+    "zh": "分配计划",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "allocation-planning"
+  },
+  {
+    "en": "Deployment Planning",
+    "zh": "部署计划",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "deployment-planning"
+  },
+  {
+    "en": "Capable To Promise",
+    "zh": "可生产承诺量",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "capable-to-promise"
+  },
+  {
+    "en": "Allocation Rule",
+    "zh": "分配规则",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "allocation-rule"
+  },
+  {
+    "en": "Fair Share Allocation",
+    "zh": "公平份额分配",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "fair-share-allocation"
+  },
+  {
+    "en": "Available To Sell",
+    "zh": "可售库存",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "available-to-sell"
+  },
+  {
+    "en": "Weighted Average Cost",
+    "zh": "加权平均成本",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "weighted-average-cost"
+  },
+  {
+    "en": "Specific Identification",
+    "zh": "个别计价法",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "specific-identification"
+  },
+  {
+    "en": "Lower Of Cost Or Market",
+    "zh": "成本与市价孰低",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "lower-of-cost-or-market"
+  },
+  {
+    "en": "Net Realizable Value",
+    "zh": "可变现净值",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "net-realizable-value"
+  },
+  {
+    "en": "Inventory Write Down",
+    "zh": "存货减记",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "inventory-write-down"
+  },
+  {
+    "en": "Inventory Provision",
+    "zh": "存货跌价准备",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "inventory-provision"
+  },
+  {
+    "en": "Inventory Reserve",
+    "zh": "存货准备",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "inventory-reserve"
+  },
+  {
+    "en": "Cycle Stock Ratio",
+    "zh": "周期库存比",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cycle-stock-ratio"
+  },
+  {
+    "en": "Safety Stock Ratio",
+    "zh": "安全库存比",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "safety-stock-ratio"
+  },
+  {
+    "en": "Inventory Turns",
+    "zh": "库存周转次数",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "inventory-turns"
+  },
+  {
+    "en": "Cash Conversion Cycle",
+    "zh": "现金转换周期",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cash-conversion-cycle"
+  },
+  {
+    "en": "Inventory Conversion Period",
+    "zh": "存货转换期",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "inventory-conversion-period"
+  },
+  {
+    "en": "Supply Chain Strategy",
+    "zh": "供应链战略",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "supply-chain-strategy"
+  },
+  {
+    "en": "Supply Network Design",
+    "zh": "供应网络设计",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "supply-network-design"
+  },
+  {
+    "en": "Supply Chain Coordination",
+    "zh": "供应链协调",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "supply-chain-coordination"
+  },
+  {
+    "en": "Supply Chain Integration",
+    "zh": "供应链整合",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "supply-chain-integration"
+  },
+  {
+    "en": "Supply Chain Collaboration",
+    "zh": "供应链协同",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "supply-chain-collaboration"
+  },
+  {
+    "en": "Supply Chain Visibility",
+    "zh": "供应链可视性",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "supply-chain-visibility"
+  },
+  {
+    "en": "Supply Chain Resilience",
+    "zh": "供应链韧性",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "supply-chain-resilience"
+  },
+  {
+    "en": "Supply Chain Agility",
+    "zh": "供应链敏捷性",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "supply-chain-agility"
+  },
+  {
+    "en": "Supply Chain Flexibility",
+    "zh": "供应链柔性",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "supply-chain-flexibility"
+  },
+  {
+    "en": "Supply Chain Responsiveness",
+    "zh": "供应链响应性",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "supply-chain-responsiveness"
+  },
+  {
+    "en": "Supply Chain Disruption",
+    "zh": "供应链中断",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "supply-chain-disruption"
+  },
+  {
+    "en": "Supply Chain Continuity",
+    "zh": "供应链连续性",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "supply-chain-continuity"
+  },
+  {
+    "en": "Supply Chain Mapping",
+    "zh": "供应链映射",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "supply-chain-mapping"
+  },
+  {
+    "en": "Supply Chain Analytics",
+    "zh": "供应链分析",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "supply-chain-analytics"
+  },
+  {
+    "en": "Supply Chain Control Tower",
+    "zh": "供应链控制塔",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "supply-chain-control-tower"
+  },
+  {
+    "en": "Supply Chain Orchestration",
+    "zh": "供应链编排",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "supply-chain-orchestration"
+  },
+  {
+    "en": "Digital Supply Chain",
+    "zh": "数字供应链",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "digital-supply-chain"
+  },
+  {
+    "en": "Intelligent Supply Chain",
+    "zh": "智能供应链",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "intelligent-supply-chain"
+  },
+  {
+    "en": "Circular Supply Chain",
+    "zh": "循环供应链",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "circular-supply-chain"
+  },
+  {
+    "en": "Green Supply Chain",
+    "zh": "绿色供应链",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "green-supply-chain"
+  },
+  {
+    "en": "Sustainable Supply Chain",
+    "zh": "可持续供应链",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sustainable-supply-chain"
+  },
+  {
+    "en": "Ethical Supply Chain",
+    "zh": "道德供应链",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ethical-supply-chain"
+  },
+  {
+    "en": "Responsible Sourcing",
+    "zh": "负责任采购",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "responsible-sourcing"
+  },
+  {
+    "en": "Sustainable Procurement",
+    "zh": "可持续采购",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sustainable-procurement"
+  },
+  {
+    "en": "Supply Chain Carbon",
+    "zh": "供应链碳排放",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "supply-chain-carbon"
+  },
+  {
+    "en": "Carbon Footprint",
+    "zh": "碳足迹",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "carbon-footprint"
+  },
+  {
+    "en": "Reverse Supply Chain",
+    "zh": "逆向供应链",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "reverse-supply-chain"
+  },
+  {
+    "en": "Industrial Symbiosis",
+    "zh": "工业共生",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "industrial-symbiosis"
+  },
+  {
+    "en": "Tier One Supplier",
+    "zh": "一级供应商",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tier-one-supplier"
+  },
+  {
+    "en": "Tier Two Supplier",
+    "zh": "二级供应商",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tier-two-supplier"
+  },
+  {
+    "en": "Tier Three Supplier",
+    "zh": "三级供应商",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tier-three-supplier"
+  },
+  {
+    "en": "Strategic Supplier",
+    "zh": "战略供应商",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "strategic-supplier"
+  },
+  {
+    "en": "Sole Source Supplier",
+    "zh": "单一来源供应商",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sole-source-supplier"
+  },
+  {
+    "en": "Dual Source",
+    "zh": "双来源",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "dual-source"
+  },
+  {
+    "en": "Multiple Sourcing",
+    "zh": "多源采购",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "multiple-sourcing"
+  },
+  {
+    "en": "Global Sourcing",
+    "zh": "全球采购",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "global-sourcing"
+  },
+  {
+    "en": "Local Sourcing",
+    "zh": "本地采购",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "local-sourcing"
+  },
+  {
+    "en": "Nearshore Sourcing",
+    "zh": "近岸采购",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "nearshore-sourcing"
+  },
+  {
+    "en": "Offshore Sourcing",
+    "zh": "离岸采购",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "offshore-sourcing"
+  },
+  {
+    "en": "Supplier Selection",
+    "zh": "供应商选择",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "supplier-selection"
+  },
+  {
+    "en": "Supplier Evaluation",
+    "zh": "供应商评估",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "supplier-evaluation"
+  },
+  {
+    "en": "Supplier Qualification",
+    "zh": "供应商资格审查",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "supplier-qualification"
+  },
+  {
+    "en": "Supplier Development",
+    "zh": "供应商开发",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "supplier-development"
+  },
+  {
+    "en": "Supplier Relationship Management",
+    "zh": "供应商关系管理",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "supplier-relationship-management"
+  },
+  {
+    "en": "Supplier Scorecard",
+    "zh": "供应商评分卡",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "supplier-scorecard"
+  },
+  {
+    "en": "Supplier Performance",
+    "zh": "供应商绩效",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "supplier-performance"
+  },
+  {
+    "en": "Supplier Risk",
+    "zh": "供应商风险",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "supplier-risk"
+  },
+  {
+    "en": "Supplier Audit",
+    "zh": "供应商审核",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "supplier-audit"
+  },
+  {
+    "en": "Supplier Diversity",
+    "zh": "供应商多样性",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "supplier-diversity"
+  },
+  {
+    "en": "Supplier Onboarding",
+    "zh": "供应商入驻",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "supplier-onboarding"
+  },
+  {
+    "en": "Strategic Procurement",
+    "zh": "战略采购",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "strategic-procurement"
+  },
+  {
+    "en": "Tactical Procurement",
+    "zh": "战术采购",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tactical-procurement"
+  },
+  {
+    "en": "Direct Procurement",
+    "zh": "直接采购",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "direct-procurement"
+  },
+  {
+    "en": "Indirect Procurement",
+    "zh": "间接采购",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "indirect-procurement"
+  },
+  {
+    "en": "Procure To Pay",
+    "zh": "采购到付款",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "procure-to-pay"
+  },
+  {
+    "en": "Source To Pay",
+    "zh": "寻源到付款",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "source-to-pay"
+  },
+  {
+    "en": "Source To Contract",
+    "zh": "寻源到合同",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "source-to-contract"
+  },
+  {
+    "en": "Purchase Requisition",
+    "zh": "采购申请",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "purchase-requisition"
+  },
+  {
+    "en": "Request For Information",
+    "zh": "信息请求",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "request-for-information"
+  },
+  {
+    "en": "Competitive Bidding",
+    "zh": "竞争性投标",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "competitive-bidding"
+  },
+  {
+    "en": "Electronic Procurement",
+    "zh": "电子采购",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "electronic-procurement"
+  },
+  {
+    "en": "Spend Analysis",
+    "zh": "支出分析",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "spend-analysis"
+  }
+]

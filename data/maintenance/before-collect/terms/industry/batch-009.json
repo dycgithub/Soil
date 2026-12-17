@@ -1,0 +1,971 @@
+[
+  {
+    "en": "Missing Data Imputation",
+    "zh": "缺失值插补",
+    "domains": [
+      "industry-49"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "missing-data-imputation"
+  },
+  {
+    "en": "Cross-validation",
+    "zh": "交叉验证",
+    "domains": [
+      "industry-49"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "cross-validation"
+  },
+  {
+    "en": "Hypothesis Testing",
+    "zh": "假设检验",
+    "domains": [
+      "industry-49"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "hypothesis-testing"
+  },
+  {
+    "en": "Significance Testing",
+    "zh": "显著性检验",
+    "domains": [
+      "industry-49"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "significance-testing"
+  },
+  {
+    "en": "Chi-square Test",
+    "zh": "卡方检验",
+    "domains": [
+      "industry-49"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "chi-square-test"
+  },
+  {
+    "en": "Student's t-test",
+    "zh": "学生 t 检验",
+    "domains": [
+      "industry-49"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "student-s-t-test"
+  },
+  {
+    "en": "Analysis of Variance",
+    "zh": "方差分析",
+    "domains": [
+      "industry-49"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "analysis-of-variance"
+  },
+  {
+    "en": "Mann-Whitney U Test",
+    "zh": "曼–惠特尼 U 检验",
+    "domains": [
+      "industry-49",
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "method",
+      "concept"
+    ],
+    "id": "mann-whitney-u-test"
+  },
+  {
+    "en": "Bootstrap Resampling",
+    "zh": "自助重抽样",
+    "domains": [
+      "industry-49"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "bootstrap-resampling"
+  },
+  {
+    "en": "Sensitivity Analysis",
+    "zh": "敏感性分析",
+    "domains": [
+      "industry-49"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "sensitivity-analysis"
+  },
+  {
+    "en": "Triangulation",
+    "zh": "三角验证",
+    "domains": [
+      "industry-49",
+      "humanities-7"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "triangulation-2"
+  },
+  {
+    "en": "Multiple Testing Correction",
+    "zh": "多重检验校正",
+    "domains": [
+      "industry-49"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "multiple-testing-correction"
+  },
+  {
+    "en": "Sample Ratio Mismatch",
+    "zh": "样本比例失配",
+    "domains": [
+      "industry-49"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "sample-ratio-mismatch"
+  },
+  {
+    "en": "Confidence Interval",
+    "zh": "置信区间",
+    "domains": [
+      "industry-49",
+      "math-3"
+    ],
+    "technologies": [],
+    "types": [
+      "metric",
+      "concept"
+    ],
+    "id": "confidence-interval"
+  },
+  {
+    "en": "Effect Size",
+    "zh": "效应量",
+    "domains": [
+      "industry-49"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "effect-size"
+  },
+  {
+    "en": "Statistical Power",
+    "zh": "统计功效",
+    "domains": [
+      "industry-49"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "statistical-power"
+  },
+  {
+    "en": "Statistical Significance",
+    "zh": "统计显著性",
+    "domains": [
+      "industry-49"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "statistical-significance"
+  },
+  {
+    "en": "p-value",
+    "zh": "显著性概率",
+    "domains": [
+      "industry-49"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "p-value"
+  },
+  {
+    "en": "Standard Error",
+    "zh": "标准误",
+    "domains": [
+      "industry-49"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "standard-error"
+  },
+  {
+    "en": "Margin of Error",
+    "zh": "误差范围",
+    "domains": [
+      "industry-49"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "margin-of-error"
+  },
+  {
+    "en": "Sample Size",
+    "zh": "样本量",
+    "domains": [
+      "industry-49",
+      "math-3"
+    ],
+    "technologies": [],
+    "types": [
+      "metric",
+      "concept"
+    ],
+    "id": "sample-size"
+  },
+  {
+    "en": "Inter-rater Reliability",
+    "zh": "评分者间信度",
+    "domains": [
+      "industry-49"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "inter-rater-reliability"
+  },
+  {
+    "en": "Internal Consistency",
+    "zh": "内部一致性",
+    "domains": [
+      "industry-49"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "internal-consistency"
+  },
+  {
+    "en": "Construct Validity",
+    "zh": "构念效度",
+    "domains": [
+      "industry-49"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "construct-validity"
+  },
+  {
+    "en": "External Validity",
+    "zh": "外部效度",
+    "domains": [
+      "industry-49"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "external-validity"
+  },
+  {
+    "en": "Internal Validity",
+    "zh": "内部效度",
+    "domains": [
+      "industry-49"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "internal-validity"
+  },
+  {
+    "en": "False Positive Rate",
+    "zh": "假阳性率",
+    "domains": [
+      "industry-49"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "false-positive-rate"
+  },
+  {
+    "en": "False Negative Rate",
+    "zh": "假阴性率",
+    "domains": [
+      "industry-49"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "false-negative-rate"
+  },
+  {
+    "en": "Iterative Design",
+    "zh": "迭代设计",
+    "domains": [
+      "industry-50"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "iterative-design"
+  },
+  {
+    "en": "Rapid Iteration",
+    "zh": "快速迭代",
+    "domains": [
+      "industry-50"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "rapid-iteration"
+  },
+  {
+    "en": "Build-Measure-Learn",
+    "zh": "构建衡量学习循环",
+    "domains": [
+      "industry-50"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "build-measure-learn"
+  },
+  {
+    "en": "Design Sprint",
+    "zh": "设计冲刺",
+    "domains": [
+      "industry-50",
+      "visual-5"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "design-sprint"
+  },
+  {
+    "en": "Root Cause Analysis",
+    "zh": "根因分析",
+    "domains": [
+      "industry-50"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "root-cause-analysis"
+  },
+  {
+    "en": "Five Whys",
+    "zh": "五问法",
+    "domains": [
+      "industry-50"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "five-whys"
+  },
+  {
+    "en": "Feedback Loop",
+    "zh": "反馈循环",
+    "domains": [
+      "industry-50"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "feedback-loop"
+  },
+  {
+    "en": "Continuous Improvement",
+    "zh": "持续改进",
+    "domains": [
+      "industry-50"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "continuous-improvement"
+  },
+  {
+    "en": "Incremental Development",
+    "zh": "增量开发",
+    "domains": [
+      "industry-50"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "incremental-development"
+  },
+  {
+    "en": "Refactoring",
+    "zh": "重构",
+    "domains": [
+      "industry-50",
+      "software-30"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "refactoring"
+  },
+  {
+    "en": "Plan-Do-Check-Act",
+    "zh": "计划执行检查改进循环",
+    "domains": [
+      "industry-50"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "plan-do-check-act"
+  },
+  {
+    "en": "Scope Creep",
+    "zh": "范围蔓延",
+    "domains": [
+      "industry-51"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "scope-creep"
+  },
+  {
+    "en": "Feature Creep",
+    "zh": "功能蔓延",
+    "domains": [
+      "industry-51"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "feature-creep"
+  },
+  {
+    "en": "Gold Plating",
+    "zh": "过度交付",
+    "domains": [
+      "industry-51"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "gold-plating"
+  },
+  {
+    "en": "Minimum Viable Product",
+    "zh": "最小可行产品",
+    "domains": [
+      "industry-51"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "minimum-viable-product"
+  },
+  {
+    "en": "Scope Baseline",
+    "zh": "范围基准",
+    "domains": [
+      "industry-51"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "scope-baseline"
+  },
+  {
+    "en": "Change Request",
+    "zh": "变更请求",
+    "domains": [
+      "industry-51"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "change-request"
+  },
+  {
+    "en": "Out of Scope",
+    "zh": "范围之外",
+    "domains": [
+      "industry-51"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "out-of-scope"
+  },
+  {
+    "en": "Cut Content",
+    "zh": "删减内容",
+    "domains": [
+      "industry-51"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cut-content"
+  },
+  {
+    "en": "Iron Triangle",
+    "zh": "项目管理铁三角",
+    "domains": [
+      "industry-51"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "iron-triangle"
+  },
+  {
+    "en": "Contingency Reserve",
+    "zh": "应急储备",
+    "domains": [
+      "industry-51"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "contingency-reserve"
+  },
+  {
+    "en": "MoSCoW Prioritization",
+    "zh": "MoSCoW 优先级排序法",
+    "domains": [
+      "industry-51"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "moscow-prioritization"
+  },
+  {
+    "en": "Impact-Effort Matrix",
+    "zh": "影响投入矩阵",
+    "domains": [
+      "industry-51"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "impact-effort-matrix"
+  },
+  {
+    "en": "Scope Reduction",
+    "zh": "范围缩减",
+    "domains": [
+      "industry-51"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "scope-reduction"
+  },
+  {
+    "en": "Change Control",
+    "zh": "变更控制",
+    "domains": [
+      "industry-51"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "change-control"
+  },
+  {
+    "en": "Feature Prioritization",
+    "zh": "功能优先级排序",
+    "domains": [
+      "industry-51"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "feature-prioritization"
+  },
+  {
+    "en": "Resource Leveling",
+    "zh": "资源平衡",
+    "domains": [
+      "industry-51"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "resource-leveling"
+  },
+  {
+    "en": "Schedule Compression",
+    "zh": "工期压缩",
+    "domains": [
+      "industry-51"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "schedule-compression"
+  },
+  {
+    "en": "Fast Tracking",
+    "zh": "快速跟进",
+    "domains": [
+      "industry-51"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "fast-tracking"
+  },
+  {
+    "en": "Crashing",
+    "zh": "赶工",
+    "domains": [
+      "industry-51"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "crashing"
+  },
+  {
+    "en": "Experiment-driven Development",
+    "zh": "实验驱动开发",
+    "domains": [
+      "industry-50"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "experiment-driven-development"
+  },
+  {
+    "en": "Hypothesis-driven Development",
+    "zh": "假设驱动开发",
+    "domains": [
+      "industry-50"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "hypothesis-driven-development"
+  },
+  {
+    "en": "Evolutionary Design",
+    "zh": "演化式设计",
+    "domains": [
+      "industry-50"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "evolutionary-design"
+  },
+  {
+    "en": "Progressive Elaboration",
+    "zh": "渐进明细",
+    "domains": [
+      "industry-50"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "progressive-elaboration"
+  },
+  {
+    "en": "Rapid Experimentation",
+    "zh": "快速实验",
+    "domains": [
+      "industry-50"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "rapid-experimentation"
+  },
+  {
+    "en": "Continuous Discovery",
+    "zh": "持续探索",
+    "domains": [
+      "industry-50"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "continuous-discovery"
+  },
+  {
+    "en": "Double-loop Learning",
+    "zh": "双环学习",
+    "domains": [
+      "industry-50"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "double-loop-learning"
+  },
+  {
+    "en": "Single-loop Learning",
+    "zh": "单环学习",
+    "domains": [
+      "industry-50"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "single-loop-learning"
+  },
+  {
+    "en": "After-action Review",
+    "zh": "行动后复盘",
+    "domains": [
+      "industry-50"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "after-action-review"
+  },
+  {
+    "en": "Sailboat Retrospective",
+    "zh": "帆船回顾法",
+    "domains": [
+      "industry-50"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "sailboat-retrospective"
+  },
+  {
+    "en": "Feedback Grid",
+    "zh": "反馈网格",
+    "domains": [
+      "industry-50"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "feedback-grid"
+  },
+  {
+    "en": "Dot Voting",
+    "zh": "点投票",
+    "domains": [
+      "industry-50"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "dot-voting"
+  },
+  {
+    "en": "Assumption Testing",
+    "zh": "假设验证",
+    "domains": [
+      "industry-50"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "assumption-testing"
+  },
+  {
+    "en": "Validated Learning",
+    "zh": "经验证的学习",
+    "domains": [
+      "industry-50"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "validated-learning"
+  },
+  {
+    "en": "Design by Committee",
+    "zh": "委员会式设计",
+    "domains": [
+      "industry-50"
+    ],
+    "technologies": [],
+    "types": [
+      "anti-pattern"
+    ],
+    "id": "design-by-committee"
+  },
+  {
+    "en": "Iteration Cadence",
+    "zh": "迭代节奏",
+    "domains": [
+      "industry-50"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "iteration-cadence"
+  },
+  {
+    "en": "Iteration Planning",
+    "zh": "迭代规划",
+    "domains": [
+      "industry-50"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "iteration-planning"
+  },
+  {
+    "en": "Design Alternative",
+    "zh": "备选设计方案",
+    "domains": [
+      "industry-50"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "design-alternative"
+  },
+  {
+    "en": "Design Revision",
+    "zh": "设计修订",
+    "domains": [
+      "industry-50"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "design-revision"
+  },
+  {
+    "en": "Design Decision",
+    "zh": "设计决策",
+    "domains": [
+      "industry-50"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "design-decision"
+  },
+  {
+    "en": "Rework",
+    "zh": "返工",
+    "domains": [
+      "industry-50"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "rework"
+  },
+  {
+    "en": "Learning Cycle",
+    "zh": "学习周期",
+    "domains": [
+      "industry-50"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "learning-cycle"
+  }
+]

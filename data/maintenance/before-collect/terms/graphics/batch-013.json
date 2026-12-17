@@ -1,0 +1,1224 @@
+[
+  {
+    "en": "Block Matching",
+    "zh": "块匹配",
+    "domains": [
+      "graphics-16"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "block-matching"
+  },
+  {
+    "en": "Phase Correlation",
+    "zh": "相位相关",
+    "domains": [
+      "graphics-16"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "phase-correlation"
+  },
+  {
+    "en": "Template Matching",
+    "zh": "模板匹配",
+    "domains": [
+      "graphics-16"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "template-matching"
+  },
+  {
+    "en": "Feature Matching",
+    "zh": "特征匹配",
+    "domains": [
+      "graphics-16"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "feature-matching"
+  },
+  {
+    "en": "Multiresolution Analysis",
+    "zh": "多分辨率分析",
+    "domains": [
+      "graphics-16"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "multiresolution-analysis"
+  },
+  {
+    "en": "Pyramid Blending",
+    "zh": "金字塔混合",
+    "domains": [
+      "graphics-16"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "pyramid-blending"
+  },
+  {
+    "en": "Poisson Image Editing",
+    "zh": "泊松图像编辑",
+    "domains": [
+      "graphics-16"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "poisson-image-editing"
+  },
+  {
+    "en": "Seamless Cloning",
+    "zh": "无缝克隆",
+    "domains": [
+      "graphics-16"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "seamless-cloning"
+  },
+  {
+    "en": "Seam Carving",
+    "zh": "接缝裁剪",
+    "domains": [
+      "graphics-16"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "seam-carving"
+  },
+  {
+    "en": "Compressed Sensing",
+    "zh": "压缩感知",
+    "domains": [
+      "graphics-16"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "compressed-sensing"
+  },
+  {
+    "en": "Sparse Coding",
+    "zh": "稀疏编码",
+    "domains": [
+      "graphics-16"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "sparse-coding"
+  },
+  {
+    "en": "Subpixel Reconstruction",
+    "zh": "亚像素重建",
+    "domains": [
+      "graphics-16"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "subpixel-reconstruction"
+  },
+  {
+    "en": "Wiener Filter",
+    "zh": "维纳滤波",
+    "domains": [
+      "graphics-16",
+      "graphics-26",
+      "cs-16"
+    ],
+    "technologies": [
+      "computer-graphics",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "wiener-filter"
+  },
+  {
+    "en": "Richardson-Lucy Deconvolution",
+    "zh": "理查森–露西反卷积",
+    "domains": [
+      "graphics-16",
+      "graphics-26",
+      "cs-16"
+    ],
+    "technologies": [
+      "computer-graphics",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "richardson-lucy-deconvolution"
+  },
+  {
+    "en": "Tikhonov Regularization",
+    "zh": "吉洪诺夫正则化",
+    "domains": [
+      "graphics-16",
+      "graphics-26",
+      "cs-16"
+    ],
+    "technologies": [
+      "computer-graphics",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "tikhonov-regularization"
+  },
+  {
+    "en": "Block-Matching and 3D Filtering",
+    "zh": "块匹配三维滤波",
+    "domains": [
+      "graphics-16",
+      "graphics-26",
+      "cs-16"
+    ],
+    "technologies": [
+      "computer-graphics",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "aliases": [
+      "BM3D"
+    ],
+    "id": "block-matching-and-3d-filtering"
+  },
+  {
+    "en": "PatchMatch",
+    "zh": "随机图像块匹配",
+    "domains": [
+      "graphics-16",
+      "graphics-26",
+      "cs-16"
+    ],
+    "technologies": [
+      "computer-graphics",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "patchmatch"
+  },
+  {
+    "en": "À-Trous Wavelet Transform",
+    "zh": "空洞小波变换",
+    "domains": [
+      "graphics-16",
+      "graphics-26",
+      "cs-16"
+    ],
+    "technologies": [
+      "computer-graphics",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "a-trous-wavelet-transform"
+  },
+  {
+    "en": "Savitzky-Golay Filter",
+    "zh": "萨维茨基–戈莱滤波",
+    "domains": [
+      "graphics-16",
+      "graphics-26",
+      "cs-16"
+    ],
+    "technologies": [
+      "computer-graphics",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "savitzky-golay-filter"
+  },
+  {
+    "en": "Perona-Malik Diffusion",
+    "zh": "佩罗纳–马利克扩散",
+    "domains": [
+      "graphics-16",
+      "graphics-26",
+      "cs-16"
+    ],
+    "technologies": [
+      "computer-graphics",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "perona-malik-diffusion"
+  },
+  {
+    "en": "Lucas-Kanade Method",
+    "zh": "卢卡斯–卡纳德光流法",
+    "domains": [
+      "graphics-16",
+      "graphics-26",
+      "cs-16"
+    ],
+    "technologies": [
+      "computer-graphics",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "lucas-kanade-method"
+  },
+  {
+    "en": "Horn-Schunck Method",
+    "zh": "霍恩–施恩克光流法",
+    "domains": [
+      "graphics-16",
+      "graphics-26",
+      "cs-16"
+    ],
+    "technologies": [
+      "computer-graphics",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "horn-schunck-method"
+  },
+  {
+    "en": "Farnebäck Optical Flow",
+    "zh": "法恩贝克光流",
+    "domains": [
+      "graphics-16",
+      "graphics-26",
+      "cs-16"
+    ],
+    "technologies": [
+      "computer-graphics",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "farneback-optical-flow"
+  },
+  {
+    "en": "Cooley-Tukey Algorithm",
+    "zh": "库利–图基算法",
+    "domains": [
+      "graphics-16",
+      "graphics-26",
+      "cs-16"
+    ],
+    "technologies": [
+      "computer-graphics",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "cooley-tukey-algorithm"
+  },
+  {
+    "en": "Gerchberg-Saxton Algorithm",
+    "zh": "格希伯格–萨克斯顿算法",
+    "domains": [
+      "graphics-16",
+      "graphics-26",
+      "cs-16"
+    ],
+    "technologies": [
+      "computer-graphics",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "gerchberg-saxton-algorithm"
+  },
+  {
+    "en": "Peak Signal-to-Noise Ratio",
+    "zh": "峰值信噪比",
+    "domains": [
+      "graphics-16"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "metric"
+    ],
+    "aliases": [
+      "PSNR"
+    ],
+    "id": "peak-signal-to-noise-ratio"
+  },
+  {
+    "en": "Structural Similarity Index",
+    "zh": "结构相似性指数",
+    "domains": [
+      "graphics-16"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "metric"
+    ],
+    "aliases": [
+      "SSIM"
+    ],
+    "id": "structural-similarity-index"
+  },
+  {
+    "en": "Multi-Scale Structural Similarity",
+    "zh": "多尺度结构相似性",
+    "domains": [
+      "graphics-16"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "metric"
+    ],
+    "aliases": [
+      "MS-SSIM"
+    ],
+    "id": "multi-scale-structural-similarity"
+  },
+  {
+    "en": "Mean Squared Error",
+    "zh": "均方误差",
+    "domains": [
+      "graphics-16"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "metric"
+    ],
+    "aliases": [
+      "MSE"
+    ],
+    "id": "mean-squared-error"
+  },
+  {
+    "en": "Root Mean Square Error",
+    "zh": "均方根误差",
+    "domains": [
+      "graphics-16"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "metric"
+    ],
+    "aliases": [
+      "RMSE"
+    ],
+    "id": "root-mean-square-error"
+  },
+  {
+    "en": "Mean Absolute Error",
+    "zh": "平均绝对误差",
+    "domains": [
+      "graphics-16"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "metric"
+    ],
+    "aliases": [
+      "MAE"
+    ],
+    "id": "mean-absolute-error"
+  },
+  {
+    "en": "Normalized Cross-Correlation",
+    "zh": "归一化互相关",
+    "domains": [
+      "graphics-16"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "normalized-cross-correlation"
+  },
+  {
+    "en": "Sum of Absolute Differences",
+    "zh": "绝对差之和",
+    "domains": [
+      "graphics-16"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "sum-of-absolute-differences"
+  },
+  {
+    "en": "Sum of Squared Differences",
+    "zh": "平方差之和",
+    "domains": [
+      "graphics-16"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "sum-of-squared-differences"
+  },
+  {
+    "en": "Mutual Information",
+    "zh": "互信息",
+    "domains": [
+      "graphics-16"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "mutual-information"
+  },
+  {
+    "en": "Learned Perceptual Image Patch Similarity",
+    "zh": "学习式感知图像块相似度",
+    "domains": [
+      "graphics-16"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "metric"
+    ],
+    "aliases": [
+      "LPIPS"
+    ],
+    "id": "learned-perceptual-image-patch-similarity"
+  },
+  {
+    "en": "Bits Per Pixel",
+    "zh": "每像素位数",
+    "domains": [
+      "graphics-16"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "metric"
+    ],
+    "aliases": [
+      "BPP"
+    ],
+    "id": "bits-per-pixel"
+  },
+  {
+    "en": "Image Segmentation",
+    "zh": "图像分割",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "image-segmentation"
+  },
+  {
+    "en": "Thresholding",
+    "zh": "阈值分割",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "thresholding"
+  },
+  {
+    "en": "Adaptive Thresholding",
+    "zh": "自适应阈值分割",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "adaptive-thresholding"
+  },
+  {
+    "en": "Otsu's Method",
+    "zh": "大津法",
+    "domains": [
+      "graphics-23",
+      "graphics-26",
+      "cs-16"
+    ],
+    "technologies": [
+      "computer-graphics",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "otsu-s-method"
+  },
+  {
+    "en": "Binary Image",
+    "zh": "二值图像",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "binary-image"
+  },
+  {
+    "en": "Mathematical Morphology",
+    "zh": "数学形态学",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "mathematical-morphology"
+  },
+  {
+    "en": "Dilation",
+    "zh": "膨胀",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "dilation"
+  },
+  {
+    "en": "Morphological Opening",
+    "zh": "形态学开运算",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "morphological-opening"
+  },
+  {
+    "en": "Morphological Closing",
+    "zh": "形态学闭运算",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "morphological-closing"
+  },
+  {
+    "en": "Morphological Gradient",
+    "zh": "形态学梯度",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "morphological-gradient"
+  },
+  {
+    "en": "Top-Hat Transform",
+    "zh": "顶帽变换",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "top-hat-transform"
+  },
+  {
+    "en": "Black-Hat Transform",
+    "zh": "黑帽变换",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "black-hat-transform"
+  },
+  {
+    "en": "Hit-or-Miss Transform",
+    "zh": "击中击不中变换",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "hit-or-miss-transform"
+  },
+  {
+    "en": "Skeletonization",
+    "zh": "骨架化",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "skeletonization"
+  },
+  {
+    "en": "Morphological Reconstruction",
+    "zh": "形态学重建",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "morphological-reconstruction"
+  },
+  {
+    "en": "Structuring Element",
+    "zh": "结构元素",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "structuring-element"
+  },
+  {
+    "en": "Connected Component Labeling",
+    "zh": "连通分量标记",
+    "domains": [
+      "graphics-23",
+      "graphics-26",
+      "cs-16"
+    ],
+    "technologies": [
+      "computer-graphics",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "connected-component-labeling"
+  },
+  {
+    "en": "Flood Fill",
+    "zh": "洪水填充",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "flood-fill"
+  },
+  {
+    "en": "Watershed Transform",
+    "zh": "分水岭变换",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "watershed-transform"
+  },
+  {
+    "en": "Region Growing",
+    "zh": "区域生长",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "region-growing"
+  },
+  {
+    "en": "Graph Cut",
+    "zh": "图割",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "graph-cut"
+  },
+  {
+    "en": "GrabCut",
+    "zh": "交互式图割分割",
+    "domains": [
+      "graphics-23",
+      "graphics-26",
+      "cs-16"
+    ],
+    "technologies": [
+      "computer-graphics",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "grabcut"
+  },
+  {
+    "en": "Contour Tracing",
+    "zh": "轮廓追踪",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "contour-tracing"
+  },
+  {
+    "en": "Chain Code",
+    "zh": "链码",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "chain-code"
+  },
+  {
+    "en": "Image Moments",
+    "zh": "图像矩",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "image-moments"
+  },
+  {
+    "en": "Hu Moments",
+    "zh": "胡不变矩",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "hu-moments"
+  },
+  {
+    "en": "Hough Transform",
+    "zh": "霍夫变换",
+    "domains": [
+      "graphics-23",
+      "graphics-26",
+      "cs-16"
+    ],
+    "technologies": [
+      "computer-graphics",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "hough-transform"
+  },
+  {
+    "en": "Probabilistic Hough Transform",
+    "zh": "概率霍夫变换",
+    "domains": [
+      "graphics-23",
+      "graphics-26",
+      "cs-16"
+    ],
+    "technologies": [
+      "computer-graphics",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "probabilistic-hough-transform"
+  },
+  {
+    "en": "Corner Detection",
+    "zh": "角点检测",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "corner-detection"
+  },
+  {
+    "en": "Harris Corner Detector",
+    "zh": "哈里斯角点检测器",
+    "domains": [
+      "graphics-23",
+      "graphics-26",
+      "cs-16"
+    ],
+    "technologies": [
+      "computer-graphics",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "harris-corner-detector"
+  },
+  {
+    "en": "Shi-Tomasi Corner Detector",
+    "zh": "史–托马西角点检测器",
+    "domains": [
+      "graphics-23",
+      "graphics-26",
+      "cs-16"
+    ],
+    "technologies": [
+      "computer-graphics",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "shi-tomasi-corner-detector"
+  },
+  {
+    "en": "Scale-Invariant Feature Transform",
+    "zh": "尺度不变特征变换",
+    "domains": [
+      "graphics-23",
+      "graphics-26",
+      "cs-16"
+    ],
+    "technologies": [
+      "computer-graphics",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "aliases": [
+      "SIFT"
+    ],
+    "id": "scale-invariant-feature-transform"
+  },
+  {
+    "en": "Difference of Gaussians",
+    "zh": "高斯差分",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technique"
+    ],
+    "aliases": [
+      "DoG"
+    ],
+    "id": "difference-of-gaussians"
+  },
+  {
+    "en": "Laplacian of Gaussian",
+    "zh": "高斯拉普拉斯算子",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technique"
+    ],
+    "aliases": [
+      "LoG"
+    ],
+    "id": "laplacian-of-gaussian"
+  },
+  {
+    "en": "Scharr Operator",
+    "zh": "沙尔算子",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "scharr-operator"
+  },
+  {
+    "en": "Prewitt Operator",
+    "zh": "普雷维特算子",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "prewitt-operator"
+  },
+  {
+    "en": "Roberts Cross Operator",
+    "zh": "罗伯茨交叉算子",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "roberts-cross-operator"
+  },
+  {
+    "en": "Zero Crossing",
+    "zh": "过零检测",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "zero-crossing"
+  },
+  {
+    "en": "Non-Maximum Suppression",
+    "zh": "非极大值抑制",
+    "domains": [
+      "graphics-23",
+      "graphics-26",
+      "cs-16"
+    ],
+    "technologies": [
+      "computer-graphics",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "non-maximum-suppression"
+  },
+  {
+    "en": "Hysteresis Thresholding",
+    "zh": "滞后阈值法",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "hysteresis-thresholding"
+  },
+  {
+    "en": "Contrast Stretching",
+    "zh": "对比度拉伸",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "contrast-stretching"
+  },
+  {
+    "en": "Histogram Equalization",
+    "zh": "直方图均衡化",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "histogram-equalization"
+  },
+  {
+    "en": "Adaptive Histogram Equalization",
+    "zh": "自适应直方图均衡化",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "adaptive-histogram-equalization"
+  }
+]

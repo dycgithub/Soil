@@ -1,0 +1,1122 @@
+[
+  {
+    "en": "Subtyping",
+    "zh": "子类型",
+    "domains": [
+      "software-24"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "subtyping"
+  },
+  {
+    "en": "Subtype Polymorphism",
+    "zh": "子类型多态",
+    "domains": [
+      "software-24"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "subtype-polymorphism"
+  },
+  {
+    "en": "Ranked Polymorphism",
+    "zh": "分级多态",
+    "domains": [
+      "software-24"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "ranked-polymorphism"
+  },
+  {
+    "en": "Universal Quantification",
+    "zh": "全称量化",
+    "domains": [
+      "software-24"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "universal-quantification"
+  },
+  {
+    "en": "Existential Type",
+    "zh": "存在类型",
+    "domains": [
+      "software-24"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "existential-type"
+  },
+  {
+    "en": "Dependent Type",
+    "zh": "依赖类型",
+    "domains": [
+      "software-24"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "dependent-type"
+  },
+  {
+    "en": "Refinement Type",
+    "zh": "精化类型",
+    "domains": [
+      "software-24"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "refinement-type"
+  },
+  {
+    "en": "Intersection Type",
+    "zh": "交集类型",
+    "domains": [
+      "software-24"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "intersection-type"
+  },
+  {
+    "en": "Union Type",
+    "zh": "联合类型",
+    "domains": [
+      "software-24"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "union-type"
+  },
+  {
+    "en": "Discriminated Union",
+    "zh": "判别联合",
+    "domains": [
+      "software-24"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "discriminated-union"
+  },
+  {
+    "en": "Tagged Union",
+    "zh": "标签联合",
+    "domains": [
+      "software-24"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "tagged-union"
+  },
+  {
+    "en": "Abstract Type",
+    "zh": "抽象类型",
+    "domains": [
+      "software-24"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "abstract-type"
+  },
+  {
+    "en": "Recursive Type",
+    "zh": "递归类型",
+    "domains": [
+      "software-24"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "recursive-type"
+  },
+  {
+    "en": "Self Referential Type",
+    "zh": "自引用类型",
+    "domains": [
+      "software-24"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "self-referential-type"
+  },
+  {
+    "en": "Nullable Type",
+    "zh": "可空类型",
+    "domains": [
+      "software-24"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "nullable-type"
+  },
+  {
+    "en": "Bottom Type",
+    "zh": "底类型",
+    "domains": [
+      "software-24"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "bottom-type"
+  },
+  {
+    "en": "Top Type",
+    "zh": "顶类型",
+    "domains": [
+      "software-24"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "top-type"
+  },
+  {
+    "en": "Unit Type",
+    "zh": "单位类型",
+    "domains": [
+      "software-24"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "unit-type"
+  },
+  {
+    "en": "Void Type",
+    "zh": "Void类型",
+    "domains": [
+      "software-24"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "void-type"
+  },
+  {
+    "en": "Primitive Type",
+    "zh": "原始类型",
+    "domains": [
+      "software-24"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "primitive-type"
+  },
+  {
+    "en": "Composite Type",
+    "zh": "复合类型",
+    "domains": [
+      "software-24"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "composite-type"
+  },
+  {
+    "en": "Function Type",
+    "zh": "函数类型",
+    "domains": [
+      "software-24"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "function-type"
+  },
+  {
+    "en": "Array Type",
+    "zh": "数组类型",
+    "domains": [
+      "software-24"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "array-type"
+  },
+  {
+    "en": "Record Type",
+    "zh": "记录类型",
+    "domains": [
+      "software-24"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "record-type"
+  },
+  {
+    "en": "Map Type",
+    "zh": "映射类型",
+    "domains": [
+      "software-24"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "map-type"
+  },
+  {
+    "en": "Set Type",
+    "zh": "集合类型",
+    "domains": [
+      "software-24"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "set-type"
+  },
+  {
+    "en": "Higher Kinded Type",
+    "zh": "高阶类型",
+    "domains": [
+      "software-24"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "higher-kinded-type"
+  },
+  {
+    "en": "Type Constructor",
+    "zh": "类型构造器",
+    "domains": [
+      "software-24"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "type-constructor"
+  },
+  {
+    "en": "Type Operator",
+    "zh": "类型运算符",
+    "domains": [
+      "software-24"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "type-operator"
+  },
+  {
+    "en": "Type Application",
+    "zh": "类型应用",
+    "domains": [
+      "software-24"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "type-application"
+  },
+  {
+    "en": "Type Argument",
+    "zh": "类型实参",
+    "domains": [
+      "software-24"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "type-argument"
+  },
+  {
+    "en": "Type Constraint",
+    "zh": "类型约束",
+    "domains": [
+      "software-24"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "type-constraint"
+  },
+  {
+    "en": "Type Bound",
+    "zh": "类型界限",
+    "domains": [
+      "software-24"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "type-bound"
+  },
+  {
+    "en": "Phantom Type",
+    "zh": "幻影类型",
+    "domains": [
+      "software-24"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "phantom-type"
+  },
+  {
+    "en": "Marker Type",
+    "zh": "标记类型",
+    "domains": [
+      "software-24"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "marker-type"
+  },
+  {
+    "en": "Runtime Type Information",
+    "zh": "运行时类型信息",
+    "domains": [
+      "software-24"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "runtime-type-information"
+  },
+  {
+    "en": "Typeclass",
+    "zh": "类型类",
+    "domains": [
+      "software-24"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "typeclass"
+  },
+  {
+    "en": "Instance Resolution",
+    "zh": "实例解析",
+    "domains": [
+      "software-24"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "instance-resolution"
+  },
+  {
+    "en": "Widening Conversion",
+    "zh": "宽化转换",
+    "domains": [
+      "software-24"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "widening-conversion"
+  },
+  {
+    "en": "Cast Expression",
+    "zh": "类型转换表达式",
+    "domains": [
+      "software-24"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cast-expression"
+  },
+  {
+    "en": "Type Assertion",
+    "zh": "类型断言",
+    "domains": [
+      "software-24"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "type-assertion"
+  },
+  {
+    "en": "Type Guard",
+    "zh": "类型守卫",
+    "domains": [
+      "software-24"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "type-guard"
+  },
+  {
+    "en": "Type Predicate",
+    "zh": "类型谓词",
+    "domains": [
+      "software-24"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "type-predicate"
+  },
+  {
+    "en": "Null Safety",
+    "zh": "空值安全",
+    "domains": [
+      "software-24"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "null-safety"
+  },
+  {
+    "en": "Option Monad",
+    "zh": "Option单子",
+    "domains": [
+      "software-24"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "option-monad"
+  },
+  {
+    "en": "Result Monad",
+    "zh": "Result单子",
+    "domains": [
+      "software-24"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "result-monad"
+  },
+  {
+    "en": "Applicative",
+    "zh": "Applicative应用函子",
+    "domains": [
+      "software-24"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "applicative"
+  },
+  {
+    "en": "Phantom Parameter",
+    "zh": "幻影参数",
+    "domains": [
+      "software-24"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "phantom-parameter"
+  },
+  {
+    "en": "Kind System",
+    "zh": "Kind系统",
+    "domains": [
+      "software-24"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "kind-system"
+  },
+  {
+    "en": "Type Level Computation",
+    "zh": "类型级计算",
+    "domains": [
+      "software-24"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "type-level-computation"
+  },
+  {
+    "en": "Type Level Programming",
+    "zh": "类型级编程",
+    "domains": [
+      "software-24"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "type-level-programming"
+  },
+  {
+    "en": "Type Family",
+    "zh": "类型族",
+    "domains": [
+      "software-24"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "type-family"
+  },
+  {
+    "en": "GADT",
+    "zh": "广义代数数据类型",
+    "domains": [
+      "software-24"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gadt"
+  },
+  {
+    "en": "HKTS",
+    "zh": "高阶类型系统",
+    "domains": [
+      "software-24"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "hkts"
+  },
+  {
+    "en": "Existential Quantifier",
+    "zh": "存在量词",
+    "domains": [
+      "software-24"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "existential-quantifier"
+  },
+  {
+    "en": "Universal Type",
+    "zh": "全称类型",
+    "domains": [
+      "software-24"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "universal-type"
+  },
+  {
+    "en": "Static Allocation",
+    "zh": "静态分配",
+    "domains": [
+      "software-26"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "static-allocation"
+  },
+  {
+    "en": "Pool Allocation",
+    "zh": "池分配",
+    "domains": [
+      "software-26"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pool-allocation"
+  },
+  {
+    "en": "Slab Allocation",
+    "zh": "Slab分配",
+    "domains": [
+      "software-26"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "slab-allocation"
+  },
+  {
+    "en": "Memory Arena",
+    "zh": "内存区域",
+    "domains": [
+      "software-26"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "memory-arena"
+  },
+  {
+    "en": "Bump Allocator",
+    "zh": "指针递增分配器",
+    "domains": [
+      "software-26"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "bump-allocator"
+  },
+  {
+    "en": "Free List Allocator",
+    "zh": "空闲链表分配器",
+    "domains": [
+      "software-26"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "free-list-allocator"
+  },
+  {
+    "en": "Buddy Allocator",
+    "zh": "伙伴分配器",
+    "domains": [
+      "software-26"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "buddy-allocator"
+  },
+  {
+    "en": "Segregated Fit",
+    "zh": "分离适配分配",
+    "domains": [
+      "software-26"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "segregated-fit"
+  },
+  {
+    "en": "First Fit",
+    "zh": "首次适配",
+    "domains": [
+      "software-26"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "first-fit"
+  },
+  {
+    "en": "Best Fit",
+    "zh": "最佳适配",
+    "domains": [
+      "software-26"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "best-fit"
+  },
+  {
+    "en": "Worst Fit",
+    "zh": "最差适配",
+    "domains": [
+      "software-26"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "worst-fit"
+  },
+  {
+    "en": "Next Fit",
+    "zh": "下次适配",
+    "domains": [
+      "software-26"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "next-fit"
+  },
+  {
+    "en": "Memory Leak",
+    "zh": "内存泄漏",
+    "domains": [
+      "software-26"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "memory-leak"
+  },
+  {
+    "en": "Wild Pointer",
+    "zh": "野指针",
+    "domains": [
+      "software-26"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "wild-pointer"
+  },
+  {
+    "en": "Null Pointer",
+    "zh": "空指针",
+    "domains": [
+      "software-26"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "null-pointer"
+  },
+  {
+    "en": "Pointer Arithmetic",
+    "zh": "指针运算",
+    "domains": [
+      "software-26"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pointer-arithmetic"
+  },
+  {
+    "en": "Memory Safety",
+    "zh": "内存安全",
+    "domains": [
+      "software-26"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "memory-safety"
+  },
+  {
+    "en": "Bounds Checking",
+    "zh": "边界检查",
+    "domains": [
+      "software-26"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "bounds-checking"
+  },
+  {
+    "en": "Tracing Collector",
+    "zh": "追踪式收集器",
+    "domains": [
+      "software-26"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "tracing-collector"
+  },
+  {
+    "en": "Mark Sweep",
+    "zh": "标记清除",
+    "domains": [
+      "software-26"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "mark-sweep"
+  },
+  {
+    "en": "Mark Compact",
+    "zh": "标记整理",
+    "domains": [
+      "software-26"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "mark-compact"
+  },
+  {
+    "en": "Copying Collector",
+    "zh": "复制式收集器",
+    "domains": [
+      "software-26"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "copying-collector"
+  },
+  {
+    "en": "Generational GC",
+    "zh": "分代垃圾回收",
+    "domains": [
+      "software-26"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "generational-gc"
+  },
+  {
+    "en": "Parallel GC",
+    "zh": "并行垃圾回收",
+    "domains": [
+      "software-26"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "parallel-gc"
+  }
+]

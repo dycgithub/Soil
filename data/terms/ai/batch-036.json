@@ -1,0 +1,1122 @@
+[
+  {
+    "en": "Point Cloud Alignment",
+    "zh": "点云对齐",
+    "domains": [
+      "ai-110"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "point-cloud-alignment"
+  },
+  {
+    "en": "Point Cloud Correspondence",
+    "zh": "点云对应",
+    "domains": [
+      "ai-110"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "point-cloud-correspondence"
+  },
+  {
+    "en": "Colored ICP",
+    "zh": "彩色迭代最近点",
+    "domains": [
+      "ai-110"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "colored-icp"
+  },
+  {
+    "en": "Morphological Skeleton",
+    "zh": "形态学骨架",
+    "domains": [
+      "ai-78"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "morphological-skeleton"
+  },
+  {
+    "en": "Morphological Thinning",
+    "zh": "形态学细化",
+    "domains": [
+      "ai-78"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "morphological-thinning"
+  },
+  {
+    "en": "Morphological Thickening",
+    "zh": "形态学粗化",
+    "domains": [
+      "ai-78"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "morphological-thickening"
+  },
+  {
+    "en": "Morphological Pruning",
+    "zh": "形态学修剪",
+    "domains": [
+      "ai-78"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "morphological-pruning"
+  },
+  {
+    "en": "Convexity Defect",
+    "zh": "凸性缺陷",
+    "domains": [
+      "ai-78"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "convexity-defect"
+  },
+  {
+    "en": "Contour Hierarchy",
+    "zh": "轮廓层级",
+    "domains": [
+      "ai-78"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "contour-hierarchy"
+  },
+  {
+    "en": "Contour Retrieval",
+    "zh": "轮廓检索",
+    "domains": [
+      "ai-78"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "contour-retrieval"
+  },
+  {
+    "en": "Contour Approximation",
+    "zh": "轮廓近似",
+    "domains": [
+      "ai-78"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "contour-approximation"
+  },
+  {
+    "en": "Polygonal Approximation",
+    "zh": "多边形近似",
+    "domains": [
+      "ai-78"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "polygonal-approximation"
+  },
+  {
+    "en": "Ternary Image",
+    "zh": "三值图像",
+    "domains": [
+      "ai-72"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "ternary-image"
+  },
+  {
+    "en": "Indexed Color Image",
+    "zh": "索引色图像",
+    "domains": [
+      "ai-72"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "indexed-color-image"
+  },
+  {
+    "en": "Premultiplied Image",
+    "zh": "预乘图像",
+    "domains": [
+      "ai-72"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "premultiplied-image"
+  },
+  {
+    "en": "Planar Image",
+    "zh": "平面图像",
+    "domains": [
+      "ai-72"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "planar-image"
+  },
+  {
+    "en": "Interleaved Image",
+    "zh": "交错图像",
+    "domains": [
+      "ai-72"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "interleaved-image"
+  },
+  {
+    "en": "Multichannel Image",
+    "zh": "多通道图像",
+    "domains": [
+      "ai-72"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "multichannel-image"
+  },
+  {
+    "en": "Volumetric Image",
+    "zh": "体图像",
+    "domains": [
+      "ai-72"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "volumetric-image"
+  },
+  {
+    "en": "Image Tensor",
+    "zh": "图像张量",
+    "domains": [
+      "ai-72"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "image-tensor"
+  },
+  {
+    "en": "Image Pyramid Representation",
+    "zh": "图像金字塔表示",
+    "domains": [
+      "ai-72"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "image-pyramid-representation"
+  },
+  {
+    "en": "Image Bitrate",
+    "zh": "图像比特率",
+    "domains": [
+      "ai-71"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "image-bitrate"
+  },
+  {
+    "en": "Pixel Addressing",
+    "zh": "像素寻址",
+    "domains": [
+      "ai-71"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pixel-addressing"
+  },
+  {
+    "en": "Coordinate Convention",
+    "zh": "坐标约定",
+    "domains": [
+      "ai-71"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "coordinate-convention"
+  },
+  {
+    "en": "Image Origin",
+    "zh": "图像原点",
+    "domains": [
+      "ai-71"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "image-origin"
+  },
+  {
+    "en": "Raster Scan",
+    "zh": "光栅扫描",
+    "domains": [
+      "ai-71"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "raster-scan"
+  },
+  {
+    "en": "Monocular Depth Network",
+    "zh": "单目深度网络",
+    "domains": [
+      "ai-101"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "monocular-depth-network"
+  },
+  {
+    "en": "Depth Prediction",
+    "zh": "深度预测",
+    "domains": [
+      "ai-101"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "depth-prediction"
+  },
+  {
+    "en": "Depth Decoder",
+    "zh": "深度解码器",
+    "domains": [
+      "ai-101"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "depth-decoder"
+  },
+  {
+    "en": "Depth Uncertainty Estimation",
+    "zh": "深度不确定性估计",
+    "domains": [
+      "ai-101"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "depth-uncertainty-estimation"
+  },
+  {
+    "en": "Depth Boundary",
+    "zh": "深度边界",
+    "domains": [
+      "ai-101"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "depth-boundary"
+  },
+  {
+    "en": "Depth Edge-Aware Loss",
+    "zh": "深度边缘感知损失",
+    "domains": [
+      "ai-101"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "depth-edge-aware-loss"
+  },
+  {
+    "en": "Depth Scale Recovery",
+    "zh": "深度尺度恢复",
+    "domains": [
+      "ai-101"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "depth-scale-recovery"
+  },
+  {
+    "en": "Depth Normal Consistency",
+    "zh": "深度法线一致性",
+    "domains": [
+      "ai-101"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "depth-normal-consistency"
+  },
+  {
+    "en": "Depth Distillation",
+    "zh": "深度蒸馏",
+    "domains": [
+      "ai-101"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "depth-distillation"
+  },
+  {
+    "en": "Depth Domain Generalization",
+    "zh": "深度域泛化",
+    "domains": [
+      "ai-101"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "depth-domain-generalization"
+  },
+  {
+    "en": "Rigid Image Registration",
+    "zh": "刚性图像配准",
+    "domains": [
+      "ai-71"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "rigid-image-registration"
+  },
+  {
+    "en": "Affine Image Registration",
+    "zh": "仿射图像配准",
+    "domains": [
+      "ai-71"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "affine-image-registration"
+  },
+  {
+    "en": "Deformable Registration",
+    "zh": "可变形配准",
+    "domains": [
+      "ai-71"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "deformable-registration"
+  },
+  {
+    "en": "Intensity-Based Registration",
+    "zh": "基于强度的配准",
+    "domains": [
+      "ai-71"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "intensity-based-registration"
+  },
+  {
+    "en": "Feature-Based Registration",
+    "zh": "基于特征的配准",
+    "domains": [
+      "ai-71"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "feature-based-registration"
+  },
+  {
+    "en": "Multimodal Registration",
+    "zh": "多模态配准",
+    "domains": [
+      "ai-71"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "multimodal-registration"
+  },
+  {
+    "en": "Registration Pyramid",
+    "zh": "配准金字塔",
+    "domains": [
+      "ai-71"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "registration-pyramid"
+  },
+  {
+    "en": "Registration Metric",
+    "zh": "配准指标",
+    "domains": [
+      "ai-71"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "registration-metric"
+  },
+  {
+    "en": "Registration Optimizer",
+    "zh": "配准优化器",
+    "domains": [
+      "ai-71"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "registration-optimizer"
+  },
+  {
+    "en": "Retinex Decomposition",
+    "zh": "Retinex分解",
+    "domains": [
+      "ai-75"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "retinex-decomposition"
+  },
+  {
+    "en": "Color Restoration",
+    "zh": "色彩恢复",
+    "domains": [
+      "ai-75"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "color-restoration"
+  },
+  {
+    "en": "Reflectance Estimation",
+    "zh": "反射率估计",
+    "domains": [
+      "ai-75"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "reflectance-estimation"
+  },
+  {
+    "en": "Low-Light Enhancement",
+    "zh": "低照度增强",
+    "domains": [
+      "ai-75"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "low-light-enhancement"
+  },
+  {
+    "en": "Nighttime Enhancement",
+    "zh": "夜间增强",
+    "domains": [
+      "ai-75"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "nighttime-enhancement"
+  },
+  {
+    "en": "Underexposure Correction",
+    "zh": "欠曝光校正",
+    "domains": [
+      "ai-75"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "underexposure-correction"
+  },
+  {
+    "en": "Exposure Correction",
+    "zh": "曝光校正",
+    "domains": [
+      "ai-75"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "exposure-correction"
+  },
+  {
+    "en": "Affine Warp",
+    "zh": "仿射变形",
+    "domains": [
+      "ai-73"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "affine-warp"
+  },
+  {
+    "en": "Perspective Warp",
+    "zh": "透视变形",
+    "domains": [
+      "ai-73"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "perspective-warp"
+  },
+  {
+    "en": "Elastic Transformation",
+    "zh": "弹性变换",
+    "domains": [
+      "ai-73"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "elastic-transformation"
+  },
+  {
+    "en": "Piecewise Affine Warp",
+    "zh": "分段仿射变形",
+    "domains": [
+      "ai-73"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "piecewise-affine-warp"
+  },
+  {
+    "en": "Mesh Warp",
+    "zh": "网格变形",
+    "domains": [
+      "ai-73"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "mesh-warp"
+  },
+  {
+    "en": "Spatial Transformer",
+    "zh": "空间变换器",
+    "domains": [
+      "ai-73"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "spatial-transformer"
+  },
+  {
+    "en": "Industrial Inspection",
+    "zh": "工业检测",
+    "domains": [
+      "ai-86"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "industrial-inspection"
+  },
+  {
+    "en": "Visual Inspection",
+    "zh": "视觉检测",
+    "domains": [
+      "ai-86"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "visual-inspection"
+  },
+  {
+    "en": "Surface Defect Detection",
+    "zh": "表面缺陷检测",
+    "domains": [
+      "ai-86"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "surface-defect-detection"
+  },
+  {
+    "en": "Crack Detection",
+    "zh": "裂纹检测",
+    "domains": [
+      "ai-86"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "crack-detection"
+  },
+  {
+    "en": "Scratch Detection",
+    "zh": "划痕检测",
+    "domains": [
+      "ai-86"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "scratch-detection"
+  },
+  {
+    "en": "Blob Analysis",
+    "zh": "斑点分析",
+    "domains": [
+      "ai-86"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "blob-analysis"
+  },
+  {
+    "en": "Inspection Region",
+    "zh": "检测区域",
+    "domains": [
+      "ai-86"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "inspection-region"
+  },
+  {
+    "en": "Gradient Image",
+    "zh": "梯度图像",
+    "domains": [
+      "ai-72"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "gradient-image"
+  },
+  {
+    "en": "Integral Channel",
+    "zh": "积分通道",
+    "domains": [
+      "ai-72"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "integral-channel"
+  },
+  {
+    "en": "Response Map",
+    "zh": "响应图",
+    "domains": [
+      "ai-72"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "response-map"
+  },
+  {
+    "en": "Feature Map",
+    "zh": "特征图",
+    "domains": [
+      "ai-72"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "feature-map"
+  },
+  {
+    "en": "Activation Map",
+    "zh": "激活图",
+    "domains": [
+      "ai-72"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "activation-map"
+  },
+  {
+    "en": "Attention Map",
+    "zh": "注意力图",
+    "domains": [
+      "ai-72"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "attention-map"
+  },
+  {
+    "en": "Confidence Map",
+    "zh": "置信度图",
+    "domains": [
+      "ai-72"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "confidence-map"
+  },
+  {
+    "en": "Probability Map",
+    "zh": "概率图",
+    "domains": [
+      "ai-72"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "probability-map"
+  },
+  {
+    "en": "Distance Map",
+    "zh": "距离图",
+    "domains": [
+      "ai-72"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "distance-map"
+  },
+  {
+    "en": "Signed Distance Map",
+    "zh": "有符号距离图",
+    "domains": [
+      "ai-72"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "signed-distance-map"
+  },
+  {
+    "en": "Point Cloud Denoising",
+    "zh": "点云去噪",
+    "domains": [
+      "ai-110"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "point-cloud-denoising"
+  },
+  {
+    "en": "Point Cloud Downsampling",
+    "zh": "点云下采样",
+    "domains": [
+      "ai-110"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "point-cloud-downsampling"
+  },
+  {
+    "en": "Point Cloud Upsampling",
+    "zh": "点云上采样",
+    "domains": [
+      "ai-110"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "point-cloud-upsampling"
+  },
+  {
+    "en": "Point Cloud Completion",
+    "zh": "点云补全",
+    "domains": [
+      "ai-110"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "point-cloud-completion"
+  },
+  {
+    "en": "Point Cloud Reconstruction",
+    "zh": "点云重建",
+    "domains": [
+      "ai-110"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "point-cloud-reconstruction"
+  }
+]

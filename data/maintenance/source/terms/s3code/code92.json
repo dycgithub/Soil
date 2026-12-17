@@ -1,0 +1,11 @@
+[
+{"id": "wal-segment", "en": "WAL Segment", "zh": "WAL段", "domains": ["18数据库"], "types": ["concept"], "technologies": ["database"]},
+{"id": "log-sequence-number", "en": "Log Sequence Number", "zh": "日志序列号", "domains": ["18数据库"], "types": ["concept"], "technologies": ["database"]},
+{"id": "checkpoint-record", "en": "Checkpoint Record", "zh": "检查点记录", "domains": ["18数据库"], "types": ["concept"], "technologies": ["database"]},
+{"id": "mvcc-version", "en": "MVCC Version", "zh": "多版本版本", "domains": ["18数据库"], "types": ["concept"], "technologies": ["database"]},
+{"id": "transaction-id", "en": "Transaction ID", "zh": "事务标识", "domains": ["18数据库"], "types": ["concept"], "technologies": ["database"]},
+{"id": "visibility-snapshot", "en": "Visibility Snapshot", "zh": "可见性快照", "domains": ["18数据库"], "types": ["concept"], "technologies": ["database"]},
+{"id": "vacuum-process", "en": "Vacuum Process", "zh": "清理进程", "domains": ["18数据库"], "types": ["concept"], "technologies": ["database"]},
+{"id": "tuple-version", "en": "Tuple Version", "zh": "元组版本", "domains": ["18数据库"], "types": ["concept"], "technologies": ["database"]},
+{"id": "table-bloat", "en": "Table Bloat", "zh": "表膨胀", "domains": ["18数据库"], "types": ["concept"], "technologies": ["database"]}
+]

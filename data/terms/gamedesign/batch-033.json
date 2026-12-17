@@ -1,0 +1,973 @@
+[
+  {
+    "en": "Bearing",
+    "zh": "方位角",
+    "domains": [
+      "gamedesign-106"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bearing"
+  },
+  {
+    "en": "Map Extent",
+    "zh": "地图范围",
+    "domains": [
+      "gamedesign-106"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "map-extent"
+  },
+  {
+    "en": "Map Orientation",
+    "zh": "地图朝向",
+    "domains": [
+      "gamedesign-106"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "map-orientation"
+  },
+  {
+    "en": "North-Up Map",
+    "zh": "北向上地图",
+    "domains": [
+      "gamedesign-106"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "north-up-map"
+  },
+  {
+    "en": "Heading-Up Map",
+    "zh": "航向向上地图",
+    "domains": [
+      "gamedesign-106"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "heading-up-map"
+  },
+  {
+    "en": "Topographic Map",
+    "zh": "地形图",
+    "domains": [
+      "gamedesign-106"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "topographic-map"
+  },
+  {
+    "en": "Plan View",
+    "zh": "平面视图",
+    "domains": [
+      "gamedesign-106"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "plan-view"
+  },
+  {
+    "en": "Isometric Map",
+    "zh": "等距地图",
+    "domains": [
+      "gamedesign-106"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "isometric-map"
+  },
+  {
+    "en": "Hex Map",
+    "zh": "六边格地图",
+    "domains": [
+      "gamedesign-106"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "hex-map"
+  },
+  {
+    "en": "Square Grid",
+    "zh": "方格网",
+    "domains": [
+      "gamedesign-106"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "square-grid"
+  },
+  {
+    "en": "Point-to-Point Movement",
+    "zh": "点对点移动",
+    "domains": [
+      "gamedesign-106"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "point-to-point-movement"
+  },
+  {
+    "en": "Hex Coordinates",
+    "zh": "六边格坐标",
+    "domains": [
+      "gamedesign-106"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "hex-coordinates"
+  },
+  {
+    "en": "Axial Coordinates",
+    "zh": "轴向坐标",
+    "domains": [
+      "gamedesign-106"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "axial-coordinates"
+  },
+  {
+    "en": "Cube Coordinates",
+    "zh": "立方坐标",
+    "domains": [
+      "gamedesign-106"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cube-coordinates"
+  },
+  {
+    "en": "Offset Coordinates",
+    "zh": "偏移坐标",
+    "domains": [
+      "gamedesign-106"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "offset-coordinates"
+  },
+  {
+    "en": "Area Movement",
+    "zh": "区域移动",
+    "domains": [
+      "gamedesign-106"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "area-movement"
+  },
+  {
+    "en": "Orthogonal Movement",
+    "zh": "正交移动",
+    "domains": [
+      "gamedesign-106"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "orthogonal-movement"
+  },
+  {
+    "en": "Diagonal Movement",
+    "zh": "对角移动",
+    "domains": [
+      "gamedesign-106"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "diagonal-movement"
+  },
+  {
+    "en": "Grid Movement",
+    "zh": "网格移动",
+    "domains": [
+      "gamedesign-106",
+      "gamedesign-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept",
+      "game-tag"
+    ],
+    "aliases": [
+      "Grid-Based Movement"
+    ],
+    "id": "grid-movement"
+  },
+  {
+    "en": "World Map",
+    "zh": "世界地图",
+    "domains": [
+      "gamedesign-106"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "world-map"
+  },
+  {
+    "en": "Dungeon Map",
+    "zh": "地牢地图",
+    "domains": [
+      "gamedesign-106"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "dungeon-map"
+  },
+  {
+    "en": "Automap",
+    "zh": "自动绘制地图",
+    "domains": [
+      "gamedesign-106"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "automap"
+  },
+  {
+    "en": "Map Annotation",
+    "zh": "地图标注",
+    "domains": [
+      "gamedesign-106"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "map-annotation"
+  },
+  {
+    "en": "Layered Map",
+    "zh": "分层地图",
+    "domains": [
+      "gamedesign-106"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "layered-map"
+  },
+  {
+    "en": "Map Overlay",
+    "zh": "地图叠层",
+    "domains": [
+      "gamedesign-106"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "map-overlay"
+  },
+  {
+    "en": "Crossword",
+    "zh": "纵横填字",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "crossword"
+  },
+  {
+    "en": "Cryptic Crossword",
+    "zh": "隐晦式填字",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "cryptic-crossword"
+  },
+  {
+    "en": "Acrostic Puzzle",
+    "zh": "离合诗字谜",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "acrostic-puzzle"
+  },
+  {
+    "en": "Word Search",
+    "zh": "寻字游戏",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "word-search"
+  },
+  {
+    "en": "Word Ladder",
+    "zh": "单词接龙梯",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "word-ladder"
+  },
+  {
+    "en": "Anagram",
+    "zh": "字母重排",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "anagram"
+  },
+  {
+    "en": "Charade",
+    "zh": "动作猜词",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "charade"
+  },
+  {
+    "en": "Riddle",
+    "zh": "谜语",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "riddle"
+  },
+  {
+    "en": "Lateral Thinking Puzzle",
+    "zh": "水平思考谜题",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "lateral-thinking-puzzle"
+  },
+  {
+    "en": "Situation Puzzle",
+    "zh": "情境推理谜题",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "situation-puzzle"
+  },
+  {
+    "en": "Cryptogram",
+    "zh": "密码字谜",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "cryptogram"
+  },
+  {
+    "en": "Cipher Crossword",
+    "zh": "密码填字",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "cipher-crossword"
+  },
+  {
+    "en": "Drop Quote",
+    "zh": "落字引语谜题",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "drop-quote"
+  },
+  {
+    "en": "Double Acrostic",
+    "zh": "双重离合字谜",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "double-acrostic"
+  },
+  {
+    "en": "Word Square",
+    "zh": "单词方阵",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "word-square"
+  },
+  {
+    "en": "Palindromic Number",
+    "zh": "回文数",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "palindromic-number"
+  },
+  {
+    "en": "Spoonerism",
+    "zh": "首音互换",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "spoonerism"
+  },
+  {
+    "en": "Homophone",
+    "zh": "同音词",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "homophone"
+  },
+  {
+    "en": "Hidden Word",
+    "zh": "藏词",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "hidden-word"
+  },
+  {
+    "en": "Missing Letter",
+    "zh": "缺失字母",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "missing-letter"
+  },
+  {
+    "en": "Spot the Difference",
+    "zh": "找不同",
+    "domains": [
+      "gamedesign-56",
+      "gamedesign-25",
+      "gamedesign-28"
+    ],
+    "technologies": [],
+    "types": [
+      "genre",
+      "game-tag"
+    ],
+    "id": "spot-the-difference"
+  },
+  {
+    "en": "Odd One Out",
+    "zh": "异类辨识",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "odd-one-out"
+  },
+  {
+    "en": "Hidden Picture",
+    "zh": "藏图谜题",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "hidden-picture"
+  },
+  {
+    "en": "Connect the Dots",
+    "zh": "连点成图",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "connect-the-dots"
+  },
+  {
+    "en": "Picture Completion",
+    "zh": "补全图形",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "picture-completion"
+  },
+  {
+    "en": "Jigsaw Puzzle",
+    "zh": "拼图",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "jigsaw-puzzle"
+  },
+  {
+    "en": "Dissection Puzzle",
+    "zh": "分割拼合谜题",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "dissection-puzzle"
+  },
+  {
+    "en": "Packing Puzzle",
+    "zh": "装填谜题",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "packing-puzzle"
+  },
+  {
+    "en": "Tiling Puzzle",
+    "zh": "铺砖谜题",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "tiling-puzzle"
+  },
+  {
+    "en": "Edge-Matching Puzzle",
+    "zh": "边缘匹配谜题",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "edge-matching-puzzle"
+  },
+  {
+    "en": "Mechanical Puzzle",
+    "zh": "机械谜题",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "mechanical-puzzle"
+  },
+  {
+    "en": "Disentanglement Puzzle",
+    "zh": "解环谜题",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "disentanglement-puzzle"
+  },
+  {
+    "en": "Burr Puzzle",
+    "zh": "孔明锁",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "burr-puzzle"
+  },
+  {
+    "en": "Puzzle Box",
+    "zh": "机关盒",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "puzzle-box"
+  },
+  {
+    "en": "Combination Puzzle",
+    "zh": "组合旋转谜题",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "combination-puzzle"
+  },
+  {
+    "en": "Sequential Movement Puzzle",
+    "zh": "顺序移动谜题",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "sequential-movement-puzzle"
+  },
+  {
+    "en": "Assembly Puzzle",
+    "zh": "组装谜题",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "assembly-puzzle"
+  },
+  {
+    "en": "Take-Apart Puzzle",
+    "zh": "拆卸谜题",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "take-apart-puzzle"
+  },
+  {
+    "en": "Maze",
+    "zh": "迷宫",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "maze"
+  },
+  {
+    "en": "Logic Maze",
+    "zh": "逻辑迷宫",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "logic-maze"
+  },
+  {
+    "en": "Labyrinth",
+    "zh": "单径迷宫",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "labyrinth"
+  },
+  {
+    "en": "Mirror Maze",
+    "zh": "镜子迷宫",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "mirror-maze"
+  },
+  {
+    "en": "Blind Maze",
+    "zh": "盲走迷宫",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "blind-maze"
+  },
+  {
+    "en": "Hedge Maze",
+    "zh": "树篱迷宫",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "hedge-maze"
+  },
+  {
+    "en": "Sudoku",
+    "zh": "数独",
+    "domains": [
+      "gamedesign-56",
+      "gamedesign-25",
+      "gamedesign-28"
+    ],
+    "technologies": [],
+    "types": [
+      "genre",
+      "game-tag"
+    ],
+    "id": "sudoku"
+  },
+  {
+    "en": "Killer Sudoku",
+    "zh": "杀手数独",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "killer-sudoku"
+  },
+  {
+    "en": "Jigsaw Sudoku",
+    "zh": "不规则数独",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "jigsaw-sudoku"
+  },
+  {
+    "en": "Diagonal Sudoku",
+    "zh": "对角线数独",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "diagonal-sudoku"
+  },
+  {
+    "en": "Hyper Sudoku",
+    "zh": "窗口数独",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "hyper-sudoku"
+  },
+  {
+    "en": "Samurai Sudoku",
+    "zh": "武士数独",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "samurai-sudoku"
+  },
+  {
+    "en": "Thermo Sudoku",
+    "zh": "温度计数独",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "thermo-sudoku"
+  },
+  {
+    "en": "Arrow Sudoku",
+    "zh": "箭头数独",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "arrow-sudoku"
+  },
+  {
+    "en": "Sandwich Sudoku",
+    "zh": "三明治数独",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "sandwich-sudoku"
+  },
+  {
+    "en": "Anti-Knight Sudoku",
+    "zh": "无马步数独",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "anti-knight-sudoku"
+  },
+  {
+    "en": "Anti-King Sudoku",
+    "zh": "无王步数独",
+    "domains": [
+      "gamedesign-56"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "anti-king-sudoku"
+  }
+]

@@ -1,0 +1,962 @@
+[
+  {
+    "en": "Heijunka",
+    "zh": "生产均衡化",
+    "domains": [
+      "econ-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "heijunka"
+  },
+  {
+    "en": "Poka Yoke",
+    "zh": "防错",
+    "domains": [
+      "econ-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "poka-yoke"
+  },
+  {
+    "en": "Kaizen",
+    "zh": "改善",
+    "domains": [
+      "econ-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "kaizen"
+  },
+  {
+    "en": "One Piece Flow",
+    "zh": "单件流",
+    "domains": [
+      "econ-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "one-piece-flow"
+  },
+  {
+    "en": "Standard Work",
+    "zh": "标准作业",
+    "domains": [
+      "econ-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "standard-work"
+  },
+  {
+    "en": "Time Study",
+    "zh": "时间研究",
+    "domains": [
+      "econ-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "time-study"
+  },
+  {
+    "en": "Motion Study",
+    "zh": "动作研究",
+    "domains": [
+      "econ-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "motion-study"
+  },
+  {
+    "en": "Line Balancing",
+    "zh": "生产线平衡",
+    "domains": [
+      "econ-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "line-balancing"
+  },
+  {
+    "en": "Takt Based Planning",
+    "zh": "节拍计划",
+    "domains": [
+      "econ-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "takt-based-planning"
+  },
+  {
+    "en": "Engineer To Order",
+    "zh": "按订单设计",
+    "domains": [
+      "econ-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "engineer-to-order"
+  },
+  {
+    "en": "Assemble To Order",
+    "zh": "按订单装配",
+    "domains": [
+      "econ-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "assemble-to-order"
+  },
+  {
+    "en": "Auction Reserve Optimization",
+    "zh": "拍卖保留价优化",
+    "domains": [
+      "econ-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "auction-reserve-optimization"
+  },
+  {
+    "en": "Bidder Entry Model",
+    "zh": "竞买人进入模型",
+    "domains": [
+      "econ-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bidder-entry-model"
+  },
+  {
+    "en": "Auction Entry Cost",
+    "zh": "拍卖进入成本",
+    "domains": [
+      "econ-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "auction-entry-cost"
+  },
+  {
+    "en": "Auction Participation",
+    "zh": "拍卖参与",
+    "domains": [
+      "econ-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "auction-participation"
+  },
+  {
+    "en": "Bidder Heterogeneity",
+    "zh": "竞买人异质性",
+    "domains": [
+      "econ-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bidder-heterogeneity"
+  },
+  {
+    "en": "Asymmetric Auction",
+    "zh": "非对称拍卖",
+    "domains": [
+      "econ-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "asymmetric-auction"
+  },
+  {
+    "en": "Affiliated Values Model",
+    "zh": "关联价值模型",
+    "domains": [
+      "econ-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "affiliated-values-model"
+  },
+  {
+    "en": "Auction Revenue Equivalence",
+    "zh": "拍卖收益等价",
+    "domains": [
+      "econ-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "auction-revenue-equivalence"
+  },
+  {
+    "en": "Auction Identification",
+    "zh": "拍卖识别",
+    "domains": [
+      "econ-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "auction-identification"
+  },
+  {
+    "en": "Auction Structural Estimation",
+    "zh": "拍卖结构估计",
+    "domains": [
+      "econ-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "auction-structural-estimation"
+  },
+  {
+    "en": "Bid Function Estimation",
+    "zh": "投标函数估计",
+    "domains": [
+      "econ-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bid-function-estimation"
+  },
+  {
+    "en": "Auction Counterfactual",
+    "zh": "拍卖反事实",
+    "domains": [
+      "econ-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "auction-counterfactual"
+  },
+  {
+    "en": "Auction Mechanism Comparison",
+    "zh": "拍卖机制比较",
+    "domains": [
+      "econ-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "auction-mechanism-comparison"
+  },
+  {
+    "en": "Auction Market Design",
+    "zh": "拍卖市场设计",
+    "domains": [
+      "econ-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "auction-market-design"
+  },
+  {
+    "en": "Procurement Bid Ceiling",
+    "zh": "采购报价上限",
+    "domains": [
+      "econ-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "procurement-bid-ceiling"
+  },
+  {
+    "en": "Mechanism Implementation",
+    "zh": "机制实施",
+    "domains": [
+      "econ-23"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "mechanism-implementation"
+  },
+  {
+    "en": "Coalition Proofness",
+    "zh": "联盟无关性",
+    "domains": [
+      "econ-23"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "coalition-proofness"
+  },
+  {
+    "en": "False Name Proofness",
+    "zh": "防伪名性",
+    "domains": [
+      "econ-23"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "false-name-proofness"
+  },
+  {
+    "en": "Sybil Proofness",
+    "zh": "防女巫性",
+    "domains": [
+      "econ-23"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sybil-proofness"
+  },
+  {
+    "en": "Bribe Proofness",
+    "zh": "防贿赂性",
+    "domains": [
+      "econ-23"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bribe-proofness"
+  },
+  {
+    "en": "Frugality",
+    "zh": "节俭性",
+    "domains": [
+      "econ-23"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "frugality"
+  },
+  {
+    "en": "Approximate Truthfulness",
+    "zh": "近似真实性",
+    "domains": [
+      "econ-23"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "approximate-truthfulness"
+  },
+  {
+    "en": "Resource Economics",
+    "zh": "资源经济学",
+    "domains": [
+      "econ-31"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "resource-economics"
+  },
+  {
+    "en": "Natural Resource Economics",
+    "zh": "自然资源经济学",
+    "domains": [
+      "econ-31"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "natural-resource-economics"
+  },
+  {
+    "en": "Environmental Economics",
+    "zh": "环境经济学",
+    "domains": [
+      "econ-31"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "environmental-economics"
+  },
+  {
+    "en": "Open Access Resource",
+    "zh": "开放获取资源",
+    "domains": [
+      "econ-31"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "open-access-resource"
+  },
+  {
+    "en": "Hotelling Rule",
+    "zh": "霍特林规则",
+    "domains": [
+      "econ-31"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "hotelling-rule"
+  },
+  {
+    "en": "Hartwick Rule",
+    "zh": "哈特维克规则",
+    "domains": [
+      "econ-31"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "hartwick-rule"
+  },
+  {
+    "en": "User Cost",
+    "zh": "使用者成本",
+    "domains": [
+      "econ-31"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "user-cost"
+  },
+  {
+    "en": "Depletion Rate",
+    "zh": "耗竭率",
+    "domains": [
+      "econ-31"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "depletion-rate"
+  },
+  {
+    "en": "Extraction Path",
+    "zh": "开采路径",
+    "domains": [
+      "econ-31"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "extraction-path"
+  },
+  {
+    "en": "Optimal Extraction",
+    "zh": "最优开采",
+    "domains": [
+      "econ-31"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "optimal-extraction"
+  },
+  {
+    "en": "Resource Stock",
+    "zh": "资源存量",
+    "domains": [
+      "econ-31"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "resource-stock"
+  },
+  {
+    "en": "Reserve Resource",
+    "zh": "储量资源",
+    "domains": [
+      "econ-31"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "reserve-resource"
+  },
+  {
+    "en": "Proved Reserve",
+    "zh": "探明储量",
+    "domains": [
+      "econ-31"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "proved-reserve"
+  },
+  {
+    "en": "Resource Discovery",
+    "zh": "资源发现",
+    "domains": [
+      "econ-31"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "resource-discovery"
+  },
+  {
+    "en": "Backstop Technology",
+    "zh": "后备技术",
+    "domains": [
+      "econ-31"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "backstop-technology"
+  },
+  {
+    "en": "Open Access",
+    "zh": "开放获取",
+    "domains": [
+      "econ-31"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "open-access"
+  },
+  {
+    "en": "Tradable Permit",
+    "zh": "可交易许可",
+    "domains": [
+      "econ-31"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tradable-permit"
+  },
+  {
+    "en": "Cap And Trade",
+    "zh": "总量管制与交易",
+    "domains": [
+      "econ-31"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cap-and-trade"
+  },
+  {
+    "en": "Emission Trading",
+    "zh": "排放交易",
+    "domains": [
+      "econ-31"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "emission-trading"
+  },
+  {
+    "en": "Carbon Tax",
+    "zh": "碳税",
+    "domains": [
+      "econ-31"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "carbon-tax"
+  },
+  {
+    "en": "Pollution Abatement",
+    "zh": "污染减排",
+    "domains": [
+      "econ-31"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "pollution-abatement"
+  },
+  {
+    "en": "Abatement Cost",
+    "zh": "减排成本",
+    "domains": [
+      "econ-31"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "abatement-cost"
+  },
+  {
+    "en": "Social Cost Of Carbon",
+    "zh": "碳社会成本",
+    "domains": [
+      "econ-31"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "social-cost-of-carbon"
+  },
+  {
+    "en": "Environmental Externality",
+    "zh": "环境外部性",
+    "domains": [
+      "econ-31"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "environmental-externality"
+  },
+  {
+    "en": "Ecological Economics",
+    "zh": "生态经济学",
+    "domains": [
+      "econ-31"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ecological-economics"
+  },
+  {
+    "en": "Green Accounting",
+    "zh": "绿色核算",
+    "domains": [
+      "econ-31"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "green-accounting"
+  },
+  {
+    "en": "Genuine Savings",
+    "zh": "真实储蓄",
+    "domains": [
+      "econ-31"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "genuine-savings"
+  },
+  {
+    "en": "Adjusted Net Savings",
+    "zh": "调整后净储蓄",
+    "domains": [
+      "econ-31"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "adjusted-net-savings"
+  },
+  {
+    "en": "Sustainable Yield",
+    "zh": "可持续产量",
+    "domains": [
+      "econ-31"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sustainable-yield"
+  },
+  {
+    "en": "Fisheries Economics",
+    "zh": "渔业经济学",
+    "domains": [
+      "econ-31"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "fisheries-economics"
+  },
+  {
+    "en": "Forestry Economics",
+    "zh": "林业经济学",
+    "domains": [
+      "econ-31"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "forestry-economics"
+  },
+  {
+    "en": "Energy Economics",
+    "zh": "能源经济学",
+    "domains": [
+      "econ-31"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "energy-economics"
+  },
+  {
+    "en": "Water Economics",
+    "zh": "水资源经济学",
+    "domains": [
+      "econ-31"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "water-economics"
+  },
+  {
+    "en": "Land Economics",
+    "zh": "土地经济学",
+    "domains": [
+      "econ-31"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "land-economics"
+  },
+  {
+    "en": "Mineral Economics",
+    "zh": "矿产经济学",
+    "domains": [
+      "econ-31"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "mineral-economics"
+  },
+  {
+    "en": "Organizational Economics",
+    "zh": "组织经济学",
+    "domains": [
+      "econ-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "organizational-economics"
+  },
+  {
+    "en": "Labor Economics",
+    "zh": "劳动经济学",
+    "domains": [
+      "econ-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "labor-economics"
+  },
+  {
+    "en": "Personnel Economics",
+    "zh": "人事经济学",
+    "domains": [
+      "econ-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "personnel-economics"
+  },
+  {
+    "en": "Human Capital Theory",
+    "zh": "人力资本理论",
+    "domains": [
+      "econ-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "human-capital-theory"
+  },
+  {
+    "en": "Tournament Theory",
+    "zh": "锦标赛理论",
+    "domains": [
+      "econ-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tournament-theory"
+  },
+  {
+    "en": "Insider Outsider Theory",
+    "zh": "内部人外部人理论",
+    "domains": [
+      "econ-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "insider-outsider-theory"
+  },
+  {
+    "en": "Search And Matching",
+    "zh": "搜索与匹配",
+    "domains": [
+      "econ-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "search-and-matching"
+  },
+  {
+    "en": "Job Search Theory",
+    "zh": "工作搜寻理论",
+    "domains": [
+      "econ-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "job-search-theory"
+  },
+  {
+    "en": "Wage Posting",
+    "zh": "工资公布",
+    "domains": [
+      "econ-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "wage-posting"
+  },
+  {
+    "en": "Compensating Differential",
+    "zh": "补偿性工资差异",
+    "domains": [
+      "econ-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "compensating-differential"
+  },
+  {
+    "en": "Hedonic Wage",
+    "zh": "工资特征",
+    "domains": [
+      "econ-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "hedonic-wage"
+  },
+  {
+    "en": "Deferred Compensation",
+    "zh": "延期补偿",
+    "domains": [
+      "econ-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "deferred-compensation"
+  }
+]

@@ -1,0 +1,968 @@
+[
+  {
+    "en": "Remake",
+    "zh": "重制",
+    "domains": [
+      "industry-15",
+      "gamedesign-39"
+    ],
+    "technologies": [],
+    "types": [
+      "method",
+      "game-tag"
+    ],
+    "id": "remake"
+  },
+  {
+    "en": "Reboot",
+    "zh": "系列重启",
+    "domains": [
+      "industry-15",
+      "gamedesign-39"
+    ],
+    "technologies": [],
+    "types": [
+      "method",
+      "game-tag"
+    ],
+    "id": "reboot"
+  },
+  {
+    "en": "Definitive Edition",
+    "zh": "终极版",
+    "domains": [
+      "industry-15"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "definitive-edition"
+  },
+  {
+    "en": "Deluxe Edition",
+    "zh": "豪华版",
+    "domains": [
+      "industry-15"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "deluxe-edition"
+  },
+  {
+    "en": "Collector's Edition",
+    "zh": "典藏版",
+    "domains": [
+      "industry-15"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "collector-s-edition"
+  },
+  {
+    "en": "Game of the Year Edition",
+    "zh": "年度版",
+    "domains": [
+      "industry-15"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "game-of-the-year-edition"
+  },
+  {
+    "en": "Standard Edition",
+    "zh": "标准版",
+    "domains": [
+      "industry-15"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "standard-edition"
+  },
+  {
+    "en": "Founder's Pack",
+    "zh": "创始人礼包",
+    "domains": [
+      "industry-15"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "founder-s-pack"
+  },
+  {
+    "en": "Demo Release",
+    "zh": "试玩版发布",
+    "domains": [
+      "industry-15"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "demo-release"
+  },
+  {
+    "en": "Playable Teaser",
+    "zh": "可玩预告",
+    "domains": [
+      "industry-15"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "playable-teaser"
+  },
+  {
+    "en": "Prologue",
+    "zh": "序章",
+    "domains": [
+      "industry-15",
+      "gamedesign-39"
+    ],
+    "technologies": [],
+    "types": [
+      "concept",
+      "game-tag"
+    ],
+    "id": "prologue"
+  },
+  {
+    "en": "Public Test Server",
+    "zh": "公共测试服",
+    "domains": [
+      "industry-15"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "public-test-server"
+  },
+  {
+    "en": "Open Development",
+    "zh": "开放式开发",
+    "domains": [
+      "industry-15"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "open-development"
+  },
+  {
+    "en": "Crowdsourced Localization",
+    "zh": "众包本地化",
+    "domains": [
+      "industry-15"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "crowdsourced-localization"
+  },
+  {
+    "en": "Day-one Availability",
+    "zh": "首日可用",
+    "domains": [
+      "industry-15"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "day-one-availability"
+  },
+  {
+    "en": "Pre-order Bonus",
+    "zh": "预购奖励",
+    "domains": [
+      "industry-15"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "pre-order-bonus"
+  },
+  {
+    "en": "Rolling Launch",
+    "zh": "滚动上线",
+    "domains": [
+      "industry-15"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "rolling-launch"
+  },
+  {
+    "en": "Windowing",
+    "zh": "分窗口发行",
+    "domains": [
+      "industry-15"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "windowing"
+  },
+  {
+    "en": "Primary Research",
+    "zh": "一手研究",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "primary-research"
+  },
+  {
+    "en": "Market Intelligence",
+    "zh": "市场情报",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "market-intelligence"
+  },
+  {
+    "en": "Consumer Insight",
+    "zh": "消费者洞察",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "consumer-insight"
+  },
+  {
+    "en": "Market Potential",
+    "zh": "市场潜力",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "market-potential"
+  },
+  {
+    "en": "Market Growth",
+    "zh": "市场增长",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "market-growth"
+  },
+  {
+    "en": "Market Concentration",
+    "zh": "市场集中度",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "market-concentration"
+  },
+  {
+    "en": "Market Leader",
+    "zh": "市场领导者",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "market-leader"
+  },
+  {
+    "en": "Market Challenger",
+    "zh": "市场挑战者",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "market-challenger"
+  },
+  {
+    "en": "Market Opportunity",
+    "zh": "市场机会",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "market-opportunity"
+  },
+  {
+    "en": "Addressable Audience",
+    "zh": "可触达受众",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "addressable-audience"
+  },
+  {
+    "en": "Demographics",
+    "zh": "人口统计特征",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "demographics"
+  },
+  {
+    "en": "Psychographics",
+    "zh": "心理特征",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "psychographics"
+  },
+  {
+    "en": "Behavioral Segmentation",
+    "zh": "行为细分",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "behavioral-segmentation"
+  },
+  {
+    "en": "Geographic Segmentation",
+    "zh": "地理细分",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "geographic-segmentation"
+  },
+  {
+    "en": "Demographic Segmentation",
+    "zh": "人口统计细分",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "demographic-segmentation"
+  },
+  {
+    "en": "Psychographic Segmentation",
+    "zh": "心理细分",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "psychographic-segmentation"
+  },
+  {
+    "en": "Early Adopter",
+    "zh": "早期采用者",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "early-adopter"
+  },
+  {
+    "en": "Early Majority",
+    "zh": "早期大众",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "early-majority"
+  },
+  {
+    "en": "Late Majority",
+    "zh": "晚期大众",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "late-majority"
+  },
+  {
+    "en": "Laggard",
+    "zh": "滞后采用者",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "laggard"
+  },
+  {
+    "en": "Adoption Curve",
+    "zh": "采用曲线",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "adoption-curve"
+  },
+  {
+    "en": "Purchase Intent",
+    "zh": "购买意向",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "purchase-intent"
+  },
+  {
+    "en": "Willingness to Pay",
+    "zh": "支付意愿",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "willingness-to-pay"
+  },
+  {
+    "en": "Brand Preference",
+    "zh": "品牌偏好",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "brand-preference"
+  },
+  {
+    "en": "Customer Need",
+    "zh": "客户需求",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "customer-need"
+  },
+  {
+    "en": "Customer Pain Point",
+    "zh": "客户痛点",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "customer-pain-point"
+  },
+  {
+    "en": "Switching Cost",
+    "zh": "转换成本",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "switching-cost"
+  },
+  {
+    "en": "Barrier to Entry",
+    "zh": "进入壁垒",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "barrier-to-entry"
+  },
+  {
+    "en": "Market Cannibalization",
+    "zh": "市场蚕食",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "market-cannibalization"
+  },
+  {
+    "en": "Product Substitute",
+    "zh": "替代产品",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "product-substitute"
+  },
+  {
+    "en": "Direct Competitor",
+    "zh": "直接竞争对手",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "direct-competitor"
+  },
+  {
+    "en": "Indirect Competitor",
+    "zh": "间接竞争对手",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "indirect-competitor"
+  },
+  {
+    "en": "Reference Class",
+    "zh": "参照类别",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "reference-class"
+  },
+  {
+    "en": "Top-down Market Sizing",
+    "zh": "自上而下市场规模估算",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "top-down-market-sizing"
+  },
+  {
+    "en": "Bottom-up Market Sizing",
+    "zh": "自下而上市场规模估算",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "bottom-up-market-sizing"
+  },
+  {
+    "en": "PEST Analysis",
+    "zh": "宏观环境分析",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "pest-analysis"
+  },
+  {
+    "en": "PESTLE Analysis",
+    "zh": "宏观环境六因素分析",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "pestle-analysis"
+  },
+  {
+    "en": "Cluster Analysis",
+    "zh": "聚类分析",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "cluster-analysis"
+  },
+  {
+    "en": "Factor Analysis",
+    "zh": "因子分析",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "factor-analysis"
+  },
+  {
+    "en": "Discriminant Analysis",
+    "zh": "判别分析",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "discriminant-analysis"
+  },
+  {
+    "en": "Correspondence Analysis",
+    "zh": "对应分析",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "correspondence-analysis"
+  },
+  {
+    "en": "Multidimensional Scaling",
+    "zh": "多维尺度分析",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "multidimensional-scaling"
+  },
+  {
+    "en": "MaxDiff Analysis",
+    "zh": "最大差异分析",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "maxdiff-analysis"
+  },
+  {
+    "en": "Choice-based Conjoint Analysis",
+    "zh": "选择型联合分析",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "choice-based-conjoint-analysis"
+  },
+  {
+    "en": "Discrete Choice Experiment",
+    "zh": "离散选择实验",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "discrete-choice-experiment"
+  },
+  {
+    "en": "Gabor-Granger Method",
+    "zh": "加博尔–格兰杰定价法",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "gabor-granger-method"
+  },
+  {
+    "en": "Monadic Testing",
+    "zh": "单概念测试",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "monadic-testing"
+  },
+  {
+    "en": "Sequential Monadic Testing",
+    "zh": "顺序单概念测试",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "sequential-monadic-testing"
+  },
+  {
+    "en": "Purchase Funnel",
+    "zh": "购买漏斗",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "purchase-funnel"
+  },
+  {
+    "en": "Brand Tracking",
+    "zh": "品牌追踪",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "brand-tracking"
+  },
+  {
+    "en": "Demand Estimation",
+    "zh": "需求估计",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "demand-estimation"
+  },
+  {
+    "en": "Benchmark Study",
+    "zh": "基准研究",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "benchmark-study"
+  },
+  {
+    "en": "Customer Survey",
+    "zh": "客户调查",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "customer-survey"
+  },
+  {
+    "en": "Panel Survey",
+    "zh": "固定样本调查",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "panel-survey"
+  },
+  {
+    "en": "Omnibus Survey",
+    "zh": "综合调查",
+    "domains": [
+      "industry-16"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "omnibus-survey"
+  },
+  {
+    "en": "Target Market",
+    "zh": "目标市场",
+    "domains": [
+      "industry-17"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "target-market"
+  },
+  {
+    "en": "Ideal Customer Profile",
+    "zh": "理想客户画像",
+    "domains": [
+      "industry-17"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ideal-customer-profile"
+  },
+  {
+    "en": "Buyer Persona",
+    "zh": "购买者画像",
+    "domains": [
+      "industry-17"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "buyer-persona"
+  },
+  {
+    "en": "Customer Segment",
+    "zh": "客户细分群体",
+    "domains": [
+      "industry-17"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "customer-segment"
+  },
+  {
+    "en": "Customer Value",
+    "zh": "客户价值",
+    "domains": [
+      "industry-17"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "customer-value"
+  },
+  {
+    "en": "Points of Parity",
+    "zh": "品牌共同点",
+    "domains": [
+      "industry-17"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "points-of-parity"
+  },
+  {
+    "en": "Points of Difference",
+    "zh": "品牌差异点",
+    "domains": [
+      "industry-17"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "points-of-difference"
+  }
+]

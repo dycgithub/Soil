@@ -1,0 +1,1122 @@
+[
+  {
+    "en": "RepPoints",
+    "zh": "RepPoints检测器",
+    "domains": [
+      "ai-86"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "reppoints"
+  },
+  {
+    "en": "EfficientDet",
+    "zh": "EfficientDet检测器",
+    "domains": [
+      "ai-86"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "efficientdet"
+  },
+  {
+    "en": "YOLO Anchor",
+    "zh": "锚框YOLO",
+    "domains": [
+      "ai-86"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "yolo-anchor"
+  },
+  {
+    "en": "Single-Shot Detector",
+    "zh": "单次检测器",
+    "domains": [
+      "ai-86"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "single-shot-detector"
+  },
+  {
+    "en": "Dense Detector",
+    "zh": "密集检测器",
+    "domains": [
+      "ai-86"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "dense-detector"
+  },
+  {
+    "en": "Open-Set Detection",
+    "zh": "开放集检测",
+    "domains": [
+      "ai-86"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "open-set-detection"
+  },
+  {
+    "en": "Few-Shot Detection",
+    "zh": "小样本检测",
+    "domains": [
+      "ai-86"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "few-shot-detection"
+  },
+  {
+    "en": "Zero-Shot Detection",
+    "zh": "零样本检测",
+    "domains": [
+      "ai-86"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "zero-shot-detection"
+  },
+  {
+    "en": "Weakly Supervised Detection",
+    "zh": "弱监督检测",
+    "domains": [
+      "ai-86"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "weakly-supervised-detection"
+  },
+  {
+    "en": "Semi-Supervised Detection",
+    "zh": "半监督检测",
+    "domains": [
+      "ai-86"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "semi-supervised-detection"
+  },
+  {
+    "en": "Unsupervised Detection",
+    "zh": "无监督检测",
+    "domains": [
+      "ai-86"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "unsupervised-detection"
+  },
+  {
+    "en": "Domain Adaptive Detection",
+    "zh": "域自适应检测",
+    "domains": [
+      "ai-86"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "domain-adaptive-detection"
+  },
+  {
+    "en": "Crowd Detection",
+    "zh": "人群检测",
+    "domains": [
+      "ai-86"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "crowd-detection"
+  },
+  {
+    "en": "Long-Tailed Detection",
+    "zh": "长尾检测",
+    "domains": [
+      "ai-86"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "long-tailed-detection"
+  },
+  {
+    "en": "Multi-Scale Detection",
+    "zh": "多尺度检测",
+    "domains": [
+      "ai-86"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "multi-scale-detection"
+  },
+  {
+    "en": "Context-Aware Detection",
+    "zh": "上下文感知检测",
+    "domains": [
+      "ai-86"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "context-aware-detection"
+  },
+  {
+    "en": "Video Object Detection",
+    "zh": "视频目标检测",
+    "domains": [
+      "ai-86"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "video-object-detection"
+  },
+  {
+    "en": "Monocular Object Detection",
+    "zh": "单目目标检测",
+    "domains": [
+      "ai-86"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "monocular-object-detection"
+  },
+  {
+    "en": "3D Object Detection",
+    "zh": "三维目标检测",
+    "domains": [
+      "ai-86"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "3d-object-detection"
+  },
+  {
+    "en": "LiDAR Object Detection",
+    "zh": "激光雷达目标检测",
+    "domains": [
+      "ai-86"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "lidar-object-detection"
+  },
+  {
+    "en": "Point Cloud Detection",
+    "zh": "点云目标检测",
+    "domains": [
+      "ai-86"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "point-cloud-detection"
+  },
+  {
+    "en": "RGB-D Detection",
+    "zh": "RGB-D目标检测",
+    "domains": [
+      "ai-86"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "rgb-d-detection"
+  },
+  {
+    "en": "Radar Object Detection",
+    "zh": "雷达目标检测",
+    "domains": [
+      "ai-86"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "radar-object-detection"
+  },
+  {
+    "en": "Amodal Detection",
+    "zh": "非模态检测",
+    "domains": [
+      "ai-86"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "amodal-detection"
+  },
+  {
+    "en": "Part-Based Detection",
+    "zh": "基于部件的检测",
+    "domains": [
+      "ai-86"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "part-based-detection"
+  },
+  {
+    "en": "Scene Text Detection",
+    "zh": "场景文本检测",
+    "domains": [
+      "ai-86"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "scene-text-detection"
+  },
+  {
+    "en": "Oriented Text Detection",
+    "zh": "定向文本检测",
+    "domains": [
+      "ai-86"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "oriented-text-detection"
+  },
+  {
+    "en": "Table Detection",
+    "zh": "表格检测",
+    "domains": [
+      "ai-86"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "table-detection"
+  },
+  {
+    "en": "Logo Detection",
+    "zh": "标志检测",
+    "domains": [
+      "ai-86"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "logo-detection"
+  },
+  {
+    "en": "Salient Object Detection",
+    "zh": "显著目标检测",
+    "domains": [
+      "ai-86"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "salient-object-detection"
+  },
+  {
+    "en": "Camouflaged Object Detection",
+    "zh": "伪装目标检测",
+    "domains": [
+      "ai-86"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "camouflaged-object-detection"
+  },
+  {
+    "en": "Defect Detection",
+    "zh": "缺陷检测",
+    "domains": [
+      "ai-86"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "defect-detection"
+  },
+  {
+    "en": "Change Detection",
+    "zh": "变化检测",
+    "domains": [
+      "ai-86"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "change-detection"
+  },
+  {
+    "en": "Motion Detection",
+    "zh": "运动检测算法",
+    "domains": [
+      "ai-86"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "motion-detection"
+  },
+  {
+    "en": "Fire Detection",
+    "zh": "火焰检测",
+    "domains": [
+      "ai-86"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "fire-detection"
+  },
+  {
+    "en": "Smoke Detection",
+    "zh": "烟雾检测",
+    "domains": [
+      "ai-86"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "smoke-detection"
+  },
+  {
+    "en": "Face Landmark Detection",
+    "zh": "人脸标志点检测",
+    "domains": [
+      "ai-86"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "face-landmark-detection"
+  },
+  {
+    "en": "Object Counting",
+    "zh": "目标计数",
+    "domains": [
+      "ai-86"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "object-counting"
+  },
+  {
+    "en": "Crowd Counting",
+    "zh": "人群计数",
+    "domains": [
+      "ai-86"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "crowd-counting"
+  },
+  {
+    "en": "Detection Score",
+    "zh": "检测分数",
+    "domains": [
+      "ai-86"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "detection-score"
+  },
+  {
+    "en": "Confidence Score",
+    "zh": "置信度分数",
+    "domains": [
+      "ai-86"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "confidence-score"
+  },
+  {
+    "en": "Generalized IoU",
+    "zh": "广义交并比",
+    "domains": [
+      "ai-86"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "generalized-iou"
+  },
+  {
+    "en": "Complete IoU",
+    "zh": "完整交并比",
+    "domains": [
+      "ai-86"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "complete-iou"
+  },
+  {
+    "en": "Distance IoU",
+    "zh": "距离交并比",
+    "domains": [
+      "ai-86"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "distance-iou"
+  },
+  {
+    "en": "Localization Loss",
+    "zh": "定位损失",
+    "domains": [
+      "ai-86"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "localization-loss"
+  },
+  {
+    "en": "GIoU Loss",
+    "zh": "GIoU损失",
+    "domains": [
+      "ai-86"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "giou-loss"
+  },
+  {
+    "en": "DIoU Loss",
+    "zh": "DIoU损失",
+    "domains": [
+      "ai-86"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "diou-loss"
+  },
+  {
+    "en": "CIoU Loss",
+    "zh": "CIoU损失",
+    "domains": [
+      "ai-86"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "ciou-loss"
+  },
+  {
+    "en": "Objectness Loss",
+    "zh": "目标性损失",
+    "domains": [
+      "ai-86"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "objectness-loss"
+  },
+  {
+    "en": "Classification Loss",
+    "zh": "分类损失",
+    "domains": [
+      "ai-86"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "classification-loss"
+  },
+  {
+    "en": "Recall at K",
+    "zh": "K值召回率",
+    "domains": [
+      "ai-86"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "recall-at-k"
+  },
+  {
+    "en": "Free-Response ROC",
+    "zh": "自由响应ROC曲线",
+    "domains": [
+      "ai-86"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "free-response-roc"
+  },
+  {
+    "en": "Detection Threshold",
+    "zh": "检测阈值",
+    "domains": [
+      "ai-86"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "detection-threshold"
+  },
+  {
+    "en": "Confidence Calibration",
+    "zh": "置信度校准",
+    "domains": [
+      "ai-86"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "confidence-calibration"
+  },
+  {
+    "en": "Hard Negative Mining",
+    "zh": "难负样本挖掘",
+    "domains": [
+      "ai-86"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "hard-negative-mining"
+  },
+  {
+    "en": "Online Hard Example Mining",
+    "zh": "在线难例挖掘",
+    "domains": [
+      "ai-86"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "online-hard-example-mining"
+  },
+  {
+    "en": "Test-Time Augmentation",
+    "zh": "测试时增强",
+    "domains": [
+      "ai-86"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "test-time-augmentation"
+  },
+  {
+    "en": "Multi-Scale Testing",
+    "zh": "多尺度测试",
+    "domains": [
+      "ai-86"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "multi-scale-testing"
+  },
+  {
+    "en": "NMS Threshold",
+    "zh": "NMS阈值",
+    "domains": [
+      "ai-86"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "nms-threshold"
+  },
+  {
+    "en": "Orthographic Camera Model",
+    "zh": "正交相机模型",
+    "domains": [
+      "ai-105"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "orthographic-camera-model"
+  },
+  {
+    "en": "Weak Perspective Model",
+    "zh": "弱透视模型",
+    "domains": [
+      "ai-105"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "weak-perspective-model"
+  },
+  {
+    "en": "Affine Camera Model",
+    "zh": "仿射相机模型",
+    "domains": [
+      "ai-105"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "affine-camera-model"
+  },
+  {
+    "en": "Catadioptric Camera Model",
+    "zh": "折反射相机模型",
+    "domains": [
+      "ai-105"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "catadioptric-camera-model"
+  },
+  {
+    "en": "Omnidirectional Camera",
+    "zh": "全向相机",
+    "domains": [
+      "ai-105"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "omnidirectional-camera"
+  },
+  {
+    "en": "Rolling Shutter Camera",
+    "zh": "滚动快门相机",
+    "domains": [
+      "ai-105"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "rolling-shutter-camera"
+  },
+  {
+    "en": "Global Shutter Camera",
+    "zh": "全局快门相机",
+    "domains": [
+      "ai-105"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "global-shutter-camera"
+  },
+  {
+    "en": "Event Camera",
+    "zh": "事件相机",
+    "domains": [
+      "ai-105"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "event-camera"
+  },
+  {
+    "en": "ToF Camera",
+    "zh": "飞行时间相机",
+    "domains": [
+      "ai-105"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "tof-camera"
+  },
+  {
+    "en": "RGB-D Camera",
+    "zh": "RGB-D相机",
+    "domains": [
+      "ai-105"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "rgb-d-camera"
+  },
+  {
+    "en": "Intrinsic Matrix",
+    "zh": "内参矩阵",
+    "domains": [
+      "ai-105"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "intrinsic-matrix"
+  },
+  {
+    "en": "Extrinsic Matrix",
+    "zh": "外参矩阵",
+    "domains": [
+      "ai-105"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "extrinsic-matrix"
+  },
+  {
+    "en": "Calibration Matrix",
+    "zh": "标定矩阵",
+    "domains": [
+      "ai-105"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "calibration-matrix"
+  },
+  {
+    "en": "Distortion Coefficient",
+    "zh": "畸变系数",
+    "domains": [
+      "ai-105"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "distortion-coefficient"
+  },
+  {
+    "en": "Thin Prism Distortion",
+    "zh": "薄棱镜畸变",
+    "domains": [
+      "ai-105"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "thin-prism-distortion"
+  },
+  {
+    "en": "Rational Distortion",
+    "zh": "有理畸变",
+    "domains": [
+      "ai-105"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "rational-distortion"
+  },
+  {
+    "en": "Principal Point",
+    "zh": "主点",
+    "domains": [
+      "ai-105"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "principal-point"
+  },
+  {
+    "en": "Optical Center",
+    "zh": "光心",
+    "domains": [
+      "ai-105"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "optical-center"
+  },
+  {
+    "en": "Skew Parameter",
+    "zh": "斜切参数",
+    "domains": [
+      "ai-105"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "skew-parameter"
+  },
+  {
+    "en": "Camera Position",
+    "zh": "相机位置",
+    "domains": [
+      "ai-105"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "camera-position"
+  },
+  {
+    "en": "Camera Orientation",
+    "zh": "相机朝向",
+    "domains": [
+      "ai-105"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "camera-orientation"
+  }
+]

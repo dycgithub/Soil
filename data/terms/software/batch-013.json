@@ -1,0 +1,1122 @@
+[
+  {
+    "en": "Stop The World",
+    "zh": "全局暂停",
+    "domains": [
+      "software-26"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "stop-the-world"
+  },
+  {
+    "en": "Write Barrier",
+    "zh": "写屏障",
+    "domains": [
+      "software-26"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "write-barrier"
+  },
+  {
+    "en": "Read Barrier",
+    "zh": "读屏障",
+    "domains": [
+      "software-26"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "read-barrier"
+  },
+  {
+    "en": "Card Marking",
+    "zh": "卡表标记",
+    "domains": [
+      "software-26"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "card-marking"
+  },
+  {
+    "en": "Remembered Set",
+    "zh": "记忆集",
+    "domains": [
+      "software-26"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "remembered-set"
+  },
+  {
+    "en": "Root Set",
+    "zh": "根集合",
+    "domains": [
+      "software-26"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "root-set"
+  },
+  {
+    "en": "Soft Reference",
+    "zh": "软引用",
+    "domains": [
+      "software-26"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "soft-reference"
+  },
+  {
+    "en": "Phantom Reference",
+    "zh": "虚引用",
+    "domains": [
+      "software-26"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "phantom-reference"
+  },
+  {
+    "en": "Reference Queue",
+    "zh": "引用队列",
+    "domains": [
+      "software-26"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "reference-queue"
+  },
+  {
+    "en": "Atomic Reference Counting",
+    "zh": "原子引用计数",
+    "domains": [
+      "software-26"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "atomic-reference-counting"
+  },
+  {
+    "en": "Cycle Detection",
+    "zh": "环检测",
+    "domains": [
+      "software-26"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cycle-detection"
+  },
+  {
+    "en": "Ownership Model",
+    "zh": "所有权模型",
+    "domains": [
+      "software-26"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "ownership-model"
+  },
+  {
+    "en": "Deterministic Destruction",
+    "zh": "确定性析构",
+    "domains": [
+      "software-26"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "deterministic-destruction"
+  },
+  {
+    "en": "Resource Lifetime",
+    "zh": "资源生命周期",
+    "domains": [
+      "software-26"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "resource-lifetime"
+  },
+  {
+    "en": "Escape Analysis",
+    "zh": "逃逸分析",
+    "domains": [
+      "software-26"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "escape-analysis"
+  },
+  {
+    "en": "Stack Escape",
+    "zh": "栈逃逸",
+    "domains": [
+      "software-26"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "stack-escape"
+  },
+  {
+    "en": "Heap Escape",
+    "zh": "堆逃逸",
+    "domains": [
+      "software-26"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "heap-escape"
+  },
+  {
+    "en": "Memory Reclamation",
+    "zh": "内存回收",
+    "domains": [
+      "software-26"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "memory-reclamation"
+  },
+  {
+    "en": "Epoch Reclamation",
+    "zh": "纪元回收",
+    "domains": [
+      "software-26"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "epoch-reclamation"
+  },
+  {
+    "en": "Hazard Pointer",
+    "zh": "危险指针",
+    "domains": [
+      "software-26"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "hazard-pointer"
+  },
+  {
+    "en": "Quiescent State RCU",
+    "zh": "静默状态RCU",
+    "domains": [
+      "software-26"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "quiescent-state-rcu"
+  },
+  {
+    "en": "Read Copy Update",
+    "zh": "读复制更新",
+    "domains": [
+      "software-26"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "read-copy-update"
+  },
+  {
+    "en": "Deferred Reclamation",
+    "zh": "延迟回收",
+    "domains": [
+      "software-26"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "deferred-reclamation"
+  },
+  {
+    "en": "Lock Free Reclamation",
+    "zh": "无锁回收",
+    "domains": [
+      "software-26"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "lock-free-reclamation"
+  },
+  {
+    "en": "Thread Local Heap",
+    "zh": "线程本地堆",
+    "domains": [
+      "software-26"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "thread-local-heap"
+  },
+  {
+    "en": "Thread Local Storage",
+    "zh": "线程本地存储",
+    "domains": [
+      "software-26"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "thread-local-storage"
+  },
+  {
+    "en": "Packed Struct",
+    "zh": "紧凑结构体",
+    "domains": [
+      "software-26"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "packed-struct"
+  },
+  {
+    "en": "False Sharing",
+    "zh": "伪共享",
+    "domains": [
+      "software-26"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "false-sharing"
+  },
+  {
+    "en": "Memory Locality",
+    "zh": "内存局部性",
+    "domains": [
+      "software-26"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "memory-locality"
+  },
+  {
+    "en": "Temporal Locality",
+    "zh": "时间局部性",
+    "domains": [
+      "software-26"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "temporal-locality"
+  },
+  {
+    "en": "Spatial Locality",
+    "zh": "空间局部性",
+    "domains": [
+      "software-26"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "spatial-locality"
+  },
+  {
+    "en": "Memory Protection",
+    "zh": "内存保护",
+    "domains": [
+      "software-26"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "memory-protection"
+  },
+  {
+    "en": "Stack Overflow",
+    "zh": "栈溢出",
+    "domains": [
+      "software-26"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "stack-overflow"
+  },
+  {
+    "en": "Player Data Service",
+    "zh": "玩家数据服务",
+    "domains": [
+      "software-4"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "player-data-service"
+  },
+  {
+    "en": "Progression State",
+    "zh": "成长状态",
+    "domains": [
+      "software-4"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "progression-state"
+  },
+  {
+    "en": "Entitlement Check",
+    "zh": "权益检查",
+    "domains": [
+      "software-4"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "entitlement-check"
+  },
+  {
+    "en": "Inventory Reservation",
+    "zh": "背包预留",
+    "domains": [
+      "software-4"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "inventory-reservation"
+  },
+  {
+    "en": "Anti Fraud Rule",
+    "zh": "反欺诈规则",
+    "domains": [
+      "software-4"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "anti-fraud-rule"
+  },
+  {
+    "en": "Ban Enforcement",
+    "zh": "封禁执行",
+    "domains": [
+      "software-4"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "ban-enforcement"
+  },
+  {
+    "en": "Player Data Export",
+    "zh": "玩家数据导出",
+    "domains": [
+      "software-4"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "player-data-export"
+  },
+  {
+    "en": "Game Session Affinity",
+    "zh": "游戏会话亲和性",
+    "domains": [
+      "software-4"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "game-session-affinity"
+  },
+  {
+    "en": "Session Handoff",
+    "zh": "会话交接",
+    "domains": [
+      "software-4"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "session-handoff"
+  },
+  {
+    "en": "Reconnect Token",
+    "zh": "重连令牌",
+    "domains": [
+      "software-4"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "reconnect-token"
+  },
+  {
+    "en": "Spectator Session",
+    "zh": "观战会话",
+    "domains": [
+      "software-4"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "spectator-session"
+  },
+  {
+    "en": "Party Service",
+    "zh": "队伍服务",
+    "domains": [
+      "software-4"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "party-service"
+  },
+  {
+    "en": "Friend Service",
+    "zh": "好友服务",
+    "domains": [
+      "software-4"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "friend-service"
+  },
+  {
+    "en": "Presence Heartbeat",
+    "zh": "在线心跳",
+    "domains": [
+      "software-4"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "presence-heartbeat"
+  },
+  {
+    "en": "Metric Definition",
+    "zh": "指标定义",
+    "domains": [
+      "software-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "metric-definition"
+  },
+  {
+    "en": "Counter Metric",
+    "zh": "计数器指标",
+    "domains": [
+      "software-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "counter-metric"
+  },
+  {
+    "en": "Gauge Metric",
+    "zh": "仪表指标",
+    "domains": [
+      "software-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gauge-metric"
+  },
+  {
+    "en": "Histogram Metric",
+    "zh": "直方图指标",
+    "domains": [
+      "software-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "histogram-metric"
+  },
+  {
+    "en": "Summary Metric",
+    "zh": "摘要指标",
+    "domains": [
+      "software-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "summary-metric"
+  },
+  {
+    "en": "Label Cardinality",
+    "zh": "标签基数",
+    "domains": [
+      "software-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "label-cardinality"
+  },
+  {
+    "en": "Metric Scrape",
+    "zh": "指标抓取",
+    "domains": [
+      "software-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "metric-scrape"
+  },
+  {
+    "en": "Metric Exporter",
+    "zh": "指标导出器",
+    "domains": [
+      "software-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "metric-exporter"
+  },
+  {
+    "en": "Recording Rule",
+    "zh": "记录规则",
+    "domains": [
+      "software-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "recording-rule"
+  },
+  {
+    "en": "Alert Rule",
+    "zh": "告警规则",
+    "domains": [
+      "software-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "alert-rule"
+  },
+  {
+    "en": "P50 Latency",
+    "zh": "P50延迟",
+    "domains": [
+      "software-32"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "p50-latency"
+  },
+  {
+    "en": "P95 Latency",
+    "zh": "P95延迟",
+    "domains": [
+      "software-32"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "p95-latency"
+  },
+  {
+    "en": "P99 Latency",
+    "zh": "P99延迟",
+    "domains": [
+      "software-32"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "p99-latency"
+  },
+  {
+    "en": "CPU Saturation",
+    "zh": "CPU饱和度",
+    "domains": [
+      "software-32"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cpu-saturation"
+  },
+  {
+    "en": "Memory Pressure",
+    "zh": "内存压力",
+    "domains": [
+      "software-32"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "memory-pressure"
+  },
+  {
+    "en": "Apdex Score",
+    "zh": "应用性能指数",
+    "domains": [
+      "software-32"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "apdex-score"
+  },
+  {
+    "en": "Golden Signals",
+    "zh": "黄金信号",
+    "domains": [
+      "software-32"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "golden-signals"
+  },
+  {
+    "en": "Preprocessing Token",
+    "zh": "预处理记号",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "preprocessing-token"
+  },
+  {
+    "en": "Trigraph",
+    "zh": "三字符组",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "trigraph"
+  },
+  {
+    "en": "Digraph",
+    "zh": "双字符组",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "digraph"
+  },
+  {
+    "en": "Header Guard",
+    "zh": "头文件保护",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "header-guard"
+  },
+  {
+    "en": "Precompiled Header",
+    "zh": "预编译头",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "precompiled-header"
+  },
+  {
+    "en": "Function Like Macro",
+    "zh": "函数式宏",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "function-like-macro"
+  },
+  {
+    "en": "Conditional Inclusion",
+    "zh": "条件包含",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "conditional-inclusion"
+  },
+  {
+    "en": "Pragma Directive",
+    "zh": "pragma指令",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pragma-directive"
+  },
+  {
+    "en": "Line Directive",
+    "zh": "line指令",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "line-directive"
+  },
+  {
+    "en": "Variably Modified Type",
+    "zh": "可变修改类型",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "variably-modified-type"
+  },
+  {
+    "en": "Incomplete Type",
+    "zh": "不完整类型",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "incomplete-type"
+  },
+  {
+    "en": "Compatible Type",
+    "zh": "兼容类型",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "compatible-type"
+  },
+  {
+    "en": "Qualified Type",
+    "zh": "限定类型",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "qualified-type"
+  },
+  {
+    "en": "Restrict Qualifier",
+    "zh": "restrict限定符",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "restrict-qualifier"
+  },
+  {
+    "en": "Volatile Qualifier",
+    "zh": "volatile限定符",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "volatile-qualifier"
+  },
+  {
+    "en": "_Atomic Qualifier",
+    "zh": "atomic限定符",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "atomic-qualifier"
+  }
+]

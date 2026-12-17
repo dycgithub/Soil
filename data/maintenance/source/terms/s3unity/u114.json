@@ -1,0 +1,9 @@
+[
+{"id": "ijobentity", "en": "IJobEntity", "zh": "作业实体接口", "domains": ["19ECS"], "types": ["component"], "technologies": ["unity"]},
+{"id": "ijobchunk", "en": "IJobChunk", "zh": "作业块接口", "domains": ["19ECS"], "types": ["component"], "technologies": ["unity"]},
+{"id": "ijobforeach", "en": "IJobForEach", "zh": "作业遍历接口", "domains": ["19ECS"], "types": ["component"], "technologies": ["unity"]},
+{"id": "ijobparallelforbatch", "en": "IJobParallelForBatch", "zh": "作业并行批处理接口", "domains": ["19ECS"], "types": ["component"], "technologies": ["unity"]},
+{"id": "jobhandle", "en": "JobHandle", "zh": "作业句柄", "domains": ["19ECS"], "types": ["component"], "technologies": ["unity"]},
+{"id": "jobhandle-combinedependencies", "en": "JobHandle.CombineDependencies", "zh": "作业句柄合并", "domains": ["19ECS"], "types": ["component"], "technologies": ["unity"]},
+{"id": "scheduleparallel", "en": "ScheduleParallel", "zh": "并行调度", "domains": ["19ECS"], "types": ["component"], "technologies": ["unity"]}
+]

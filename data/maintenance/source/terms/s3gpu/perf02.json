@@ -1,0 +1,13 @@
+[
+{"id": "draw-call-batching", "en": "draw call batching", "zh": "绘制调用批处理", "domains": ["25图形性能优化"], "types": ["technique"], "technologies": ["computer-graphics"]},
+{"id": "front-to-back-sorting", "en": "front-to-back sorting", "zh": "前到后排序", "domains": ["25图形性能优化"], "types": ["technique"], "technologies": ["computer-graphics"]},
+{"id": "hierarchical-culling", "en": "hierarchical culling", "zh": "层级剔除", "domains": ["25图形性能优化"], "types": ["technique"], "technologies": ["computer-graphics"]},
+{"id": "continuous-lod", "en": "continuous LOD", "zh": "连续细节层次", "domains": ["25图形性能优化"], "types": ["technique"], "technologies": ["computer-graphics"]},
+{"id": "geometric-morphing", "en": "geometric morphing", "zh": "几何渐变", "domains": ["25图形性能优化"], "types": ["technique"], "technologies": ["computer-graphics"]},
+{"id": "instance-culling", "en": "instance culling", "zh": "实例剔除", "domains": ["25图形性能优化"], "types": ["technique"], "technologies": ["computer-graphics"]},
+{"id": "indirect-rendering", "en": "indirect rendering", "zh": "间接渲染", "domains": ["25图形性能优化"], "types": ["technique"], "technologies": ["computer-graphics"]},
+{"id": "early-depth-test", "en": "early depth test", "zh": "早期深度测试", "domains": ["25图形性能优化"], "types": ["technique"], "technologies": ["computer-graphics"]},
+{"id": "shader-permutation-cache", "en": "shader permutation cache", "zh": "着色器变体缓存", "domains": ["25图形性能优化"], "types": ["technique"], "technologies": ["computer-graphics"]},
+{"id": "sparse-texture-streaming", "en": "sparse texture streaming", "zh": "稀疏纹理流送", "domains": ["25图形性能优化"], "types": ["technique"], "technologies": ["computer-graphics"]},
+{"id": "geometry-streaming", "en": "geometry streaming", "zh": "几何流送", "domains": ["25图形性能优化"], "types": ["technique"], "technologies": ["computer-graphics"]}
+]

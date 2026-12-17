@@ -1,0 +1,983 @@
+[
+  {
+    "en": "Underworld",
+    "zh": "地下世界",
+    "domains": [
+      "gamedesign-107"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "underworld"
+  },
+  {
+    "en": "Region",
+    "zh": "区域",
+    "domains": [
+      "gamedesign-107"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "region"
+  },
+  {
+    "en": "World Boundary",
+    "zh": "世界边界",
+    "domains": [
+      "gamedesign-107"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "world-boundary"
+  },
+  {
+    "en": "Seamless World",
+    "zh": "无缝世界",
+    "domains": [
+      "gamedesign-107"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "seamless-world"
+  },
+  {
+    "en": "Instanced Zone",
+    "zh": "实例化区域",
+    "domains": [
+      "gamedesign-107"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "instanced-zone"
+  },
+  {
+    "en": "World Scale",
+    "zh": "世界尺度",
+    "domains": [
+      "gamedesign-107"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "world-scale"
+  },
+  {
+    "en": "Fast Travel",
+    "zh": "快速旅行",
+    "domains": [
+      "gamedesign-108"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "fast-travel"
+  },
+  {
+    "en": "Point of Interest",
+    "zh": "兴趣点",
+    "domains": [
+      "gamedesign-108"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "aliases": [
+      "POI"
+    ],
+    "id": "point-of-interest"
+  },
+  {
+    "en": "Map Reveal",
+    "zh": "地图揭示",
+    "domains": [
+      "gamedesign-108"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "map-reveal"
+  },
+  {
+    "en": "World Event",
+    "zh": "世界事件",
+    "domains": [
+      "gamedesign-108"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "world-event"
+  },
+  {
+    "en": "Dynamic Encounter",
+    "zh": "动态遭遇",
+    "domains": [
+      "gamedesign-108"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "dynamic-encounter"
+  },
+  {
+    "en": "Ambient Activity",
+    "zh": "环境活动",
+    "domains": [
+      "gamedesign-108"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "ambient-activity"
+  },
+  {
+    "en": "Exploration Reward",
+    "zh": "探索奖励",
+    "domains": [
+      "gamedesign-108"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "exploration-reward"
+  },
+  {
+    "en": "Outpost Capture",
+    "zh": "据点占领",
+    "domains": [
+      "gamedesign-108"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "outpost-capture"
+  },
+  {
+    "en": "Dungeon Floor",
+    "zh": "地牢楼层",
+    "domains": [
+      "gamedesign-109"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "dungeon-floor"
+  },
+  {
+    "en": "Treasure Room",
+    "zh": "宝箱房",
+    "domains": [
+      "gamedesign-109"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "treasure-room"
+  },
+  {
+    "en": "Trap Room",
+    "zh": "陷阱房",
+    "domains": [
+      "gamedesign-109"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "trap-room"
+  },
+  {
+    "en": "Puzzle Room",
+    "zh": "解谜房",
+    "domains": [
+      "gamedesign-109"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "puzzle-room"
+  },
+  {
+    "en": "Locked Door",
+    "zh": "上锁的门",
+    "domains": [
+      "gamedesign-109"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "locked-door"
+  },
+  {
+    "en": "Key and Lock",
+    "zh": "钥匙与锁",
+    "domains": [
+      "gamedesign-109"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "key-and-lock"
+  },
+  {
+    "en": "Dungeon Branch",
+    "zh": "地牢分支",
+    "domains": [
+      "gamedesign-109"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "dungeon-branch"
+  },
+  {
+    "en": "Hidden Entrance",
+    "zh": "隐藏入口",
+    "domains": [
+      "gamedesign-109"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "hidden-entrance"
+  },
+  {
+    "en": "Scripted Encounter",
+    "zh": "脚本遭遇",
+    "domains": [
+      "gamedesign-110"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "scripted-encounter"
+  },
+  {
+    "en": "Random Encounter",
+    "zh": "随机遭遇",
+    "domains": [
+      "gamedesign-110",
+      "math-5",
+      "gamedesign-64"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern",
+      "mechanic"
+    ],
+    "id": "random-encounter"
+  },
+  {
+    "en": "Wave Defense",
+    "zh": "波次防守",
+    "domains": [
+      "gamedesign-110"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "wave-defense"
+  },
+  {
+    "en": "Gauntlet",
+    "zh": "连续闯关",
+    "domains": [
+      "gamedesign-110"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "gauntlet"
+  },
+  {
+    "en": "Survival Encounter",
+    "zh": "生存遭遇战",
+    "domains": [
+      "gamedesign-110"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "survival-encounter"
+  },
+  {
+    "en": "Miniboss",
+    "zh": "小首领",
+    "domains": [
+      "gamedesign-110",
+      "gamedesign-98",
+      "gamedesign-boss"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "miniboss"
+  },
+  {
+    "en": "Reinforcement",
+    "zh": "增援",
+    "domains": [
+      "gamedesign-110"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "reinforcement"
+  },
+  {
+    "en": "Enemy Composition",
+    "zh": "敌人组合",
+    "domains": [
+      "gamedesign-110"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "enemy-composition"
+  },
+  {
+    "en": "Encounter Budget",
+    "zh": "遭遇预算",
+    "domains": [
+      "gamedesign-110"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "encounter-budget"
+  },
+  {
+    "en": "Obstacle Course",
+    "zh": "障碍赛道",
+    "domains": [
+      "gamedesign-111"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "obstacle-course"
+  },
+  {
+    "en": "No-Hit Challenge",
+    "zh": "无伤挑战",
+    "domains": [
+      "gamedesign-111"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "no-hit-challenge"
+  },
+  {
+    "en": "Stealth Section",
+    "zh": "潜行段落",
+    "domains": [
+      "gamedesign-111"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "stealth-section"
+  },
+  {
+    "en": "Chase Sequence",
+    "zh": "追逐段落",
+    "domains": [
+      "gamedesign-111"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "chase-sequence"
+  },
+  {
+    "en": "Escape Sequence",
+    "zh": "逃脱段落",
+    "domains": [
+      "gamedesign-111"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "escape-sequence"
+  },
+  {
+    "en": "Endurance Challenge",
+    "zh": "耐力挑战",
+    "domains": [
+      "gamedesign-111"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "endurance-challenge"
+  },
+  {
+    "en": "Precision Jump",
+    "zh": "精准跳跃",
+    "domains": [
+      "gamedesign-111"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "precision-jump"
+  },
+  {
+    "en": "Scaffolding",
+    "zh": "支架式教学",
+    "domains": [
+      "gamedesign-112"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "scaffolding"
+  },
+  {
+    "en": "Learning by Doing",
+    "zh": "做中学",
+    "domains": [
+      "gamedesign-112"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "learning-by-doing"
+  },
+  {
+    "en": "Guided Practice",
+    "zh": "引导练习",
+    "domains": [
+      "gamedesign-112"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "guided-practice"
+  },
+  {
+    "en": "Worked Example",
+    "zh": "示范例题",
+    "domains": [
+      "gamedesign-112"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "worked-example"
+  },
+  {
+    "en": "Progressive Disclosure",
+    "zh": "渐进披露",
+    "domains": [
+      "gamedesign-112",
+      "gamedesign-ui"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "method",
+      "concept"
+    ],
+    "id": "progressive-disclosure"
+  },
+  {
+    "en": "Just-in-Time Tutorial",
+    "zh": "即时教学",
+    "domains": [
+      "gamedesign-112"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "just-in-time-tutorial"
+  },
+  {
+    "en": "Contextual Tutorial",
+    "zh": "情境教学",
+    "domains": [
+      "gamedesign-112"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "contextual-tutorial"
+  },
+  {
+    "en": "Safe Failure",
+    "zh": "安全试错",
+    "domains": [
+      "gamedesign-112"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "safe-failure"
+  },
+  {
+    "en": "First-Time User Experience",
+    "zh": "首次用户体验",
+    "domains": [
+      "gamedesign-113"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "aliases": [
+      "FTUE"
+    ],
+    "id": "first-time-user-experience"
+  },
+  {
+    "en": "Tutorial Level",
+    "zh": "教学关卡",
+    "domains": [
+      "gamedesign-113"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "tutorial-level"
+  },
+  {
+    "en": "Training Ground",
+    "zh": "训练场",
+    "domains": [
+      "gamedesign-113"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "training-ground"
+  },
+  {
+    "en": "Practice Mode",
+    "zh": "练习模式",
+    "domains": [
+      "gamedesign-113",
+      "gamedesign-36"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern",
+      "game-tag"
+    ],
+    "id": "practice-mode"
+  },
+  {
+    "en": "Tutorial Prompt",
+    "zh": "教学提示",
+    "domains": [
+      "gamedesign-113"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "tutorial-prompt"
+  },
+  {
+    "en": "Guided Tour",
+    "zh": "引导式导览",
+    "domains": [
+      "gamedesign-113"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "guided-tour"
+  },
+  {
+    "en": "Forced Tutorial",
+    "zh": "强制教学",
+    "domains": [
+      "gamedesign-113"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "forced-tutorial"
+  },
+  {
+    "en": "Skippable Tutorial",
+    "zh": "可跳过教学",
+    "domains": [
+      "gamedesign-113"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "skippable-tutorial"
+  },
+  {
+    "en": "Breadcrumb Trail",
+    "zh": "面包屑式引导",
+    "domains": [
+      "gamedesign-114"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "breadcrumb-trail"
+  },
+  {
+    "en": "Light Contrast",
+    "zh": "明暗对比",
+    "domains": [
+      "gamedesign-114"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "light-contrast"
+  },
+  {
+    "en": "Color Coding",
+    "zh": "颜色编码",
+    "domains": [
+      "gamedesign-114",
+      "gamedesign-12"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "color-coding"
+  },
+  {
+    "en": "Directional Sign",
+    "zh": "指路标识",
+    "domains": [
+      "gamedesign-114"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "directional-sign"
+  },
+  {
+    "en": "Visual Framing",
+    "zh": "视觉框景",
+    "domains": [
+      "gamedesign-114"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "visual-framing"
+  },
+  {
+    "en": "Trail Marker",
+    "zh": "路径标记",
+    "domains": [
+      "gamedesign-114"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "trail-marker"
+  },
+  {
+    "en": "Weenie",
+    "zh": "远景引导物",
+    "domains": [
+      "gamedesign-115"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "weenie"
+  },
+  {
+    "en": "Skyline",
+    "zh": "天际线",
+    "domains": [
+      "gamedesign-115"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "skyline"
+  },
+  {
+    "en": "Beacon",
+    "zh": "信标",
+    "domains": [
+      "gamedesign-115"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "beacon"
+  },
+  {
+    "en": "Orientation Cue",
+    "zh": "方位线索",
+    "domains": [
+      "gamedesign-115"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "orientation-cue"
+  },
+  {
+    "en": "Resource Placement",
+    "zh": "资源布置",
+    "domains": [
+      "gamedesign-116"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "resource-placement"
+  },
+  {
+    "en": "Pickup Placement",
+    "zh": "拾取物布置",
+    "domains": [
+      "gamedesign-116"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "pickup-placement"
+  },
+  {
+    "en": "Loot Distribution",
+    "zh": "战利品分布",
+    "domains": [
+      "gamedesign-116"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "loot-distribution"
+  },
+  {
+    "en": "Resource Clustering",
+    "zh": "资源聚集",
+    "domains": [
+      "gamedesign-116"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "resource-clustering"
+  },
+  {
+    "en": "Resource Scarcity",
+    "zh": "资源稀缺",
+    "domains": [
+      "gamedesign-116"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "resource-scarcity"
+  },
+  {
+    "en": "Resupply Point",
+    "zh": "补给点",
+    "domains": [
+      "gamedesign-116"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "resupply-point"
+  },
+  {
+    "en": "Enemy Spawn",
+    "zh": "敌人生成",
+    "domains": [
+      "gamedesign-117"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "enemy-spawn"
+  },
+  {
+    "en": "Spawn Trigger",
+    "zh": "生成触发器",
+    "domains": [
+      "gamedesign-117"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "spawn-trigger"
+  },
+  {
+    "en": "Spawn Wave",
+    "zh": "生成波次",
+    "domains": [
+      "gamedesign-117"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "spawn-wave"
+  },
+  {
+    "en": "Enemy Density",
+    "zh": "敌人密度",
+    "domains": [
+      "gamedesign-117"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "enemy-density"
+  },
+  {
+    "en": "Aggro Radius",
+    "zh": "仇恨半径",
+    "domains": [
+      "gamedesign-117",
+      "gamedesign-98"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "aggro-radius"
+  },
+  {
+    "en": "Leash Range",
+    "zh": "追击范围限制",
+    "domains": [
+      "gamedesign-117"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "leash-range"
+  },
+  {
+    "en": "Patrol Point",
+    "zh": "巡逻点",
+    "domains": [
+      "gamedesign-117"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "patrol-point"
+  },
+  {
+    "en": "Guard Post",
+    "zh": "守卫岗哨",
+    "domains": [
+      "gamedesign-117"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "guard-post"
+  },
+  {
+    "en": "Pressure Plate",
+    "zh": "压力板",
+    "domains": [
+      "gamedesign-118"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "pressure-plate"
+  },
+  {
+    "en": "Lever",
+    "zh": "拉杆",
+    "domains": [
+      "gamedesign-118"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "lever"
+  }
+]

@@ -1,0 +1,987 @@
+[
+  {
+    "en": "Guild Hall",
+    "zh": "公会大厅",
+    "domains": [
+      "gamedesign-139"
+    ],
+    "technologies": [],
+    "types": [
+      "system"
+    ],
+    "id": "guild-hall"
+  },
+  {
+    "en": "Party Finder",
+    "zh": "组队大厅",
+    "domains": [
+      "gamedesign-139"
+    ],
+    "technologies": [],
+    "types": [
+      "system"
+    ],
+    "id": "party-finder"
+  },
+  {
+    "en": "Matchmaking",
+    "zh": "匹配系统",
+    "domains": [
+      "gamedesign-139",
+      "software-6",
+      "gamedesign-29",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "system",
+      "concept",
+      "game-tag"
+    ],
+    "id": "matchmaking"
+  },
+  {
+    "en": "Clan War",
+    "zh": "公会战",
+    "domains": [
+      "gamedesign-139"
+    ],
+    "technologies": [],
+    "types": [
+      "system"
+    ],
+    "id": "clan-war"
+  },
+  {
+    "en": "Reputation System",
+    "zh": "声望系统",
+    "domains": [
+      "gamedesign-139"
+    ],
+    "technologies": [],
+    "types": [
+      "system"
+    ],
+    "id": "reputation-system"
+  },
+  {
+    "en": "Affinity System",
+    "zh": "好感度系统",
+    "domains": [
+      "gamedesign-139"
+    ],
+    "technologies": [],
+    "types": [
+      "system"
+    ],
+    "id": "affinity-system"
+  },
+  {
+    "en": "Marriage System",
+    "zh": "结婚系统",
+    "domains": [
+      "gamedesign-139"
+    ],
+    "technologies": [],
+    "types": [
+      "system"
+    ],
+    "id": "marriage-system"
+  },
+  {
+    "en": "Gifting System",
+    "zh": "赠礼系统",
+    "domains": [
+      "gamedesign-139"
+    ],
+    "technologies": [],
+    "types": [
+      "system"
+    ],
+    "id": "gifting-system"
+  },
+  {
+    "en": "Referral System",
+    "zh": "邀请推荐系统",
+    "domains": [
+      "gamedesign-139"
+    ],
+    "technologies": [],
+    "types": [
+      "system"
+    ],
+    "id": "referral-system"
+  },
+  {
+    "en": "Player Housing",
+    "zh": "玩家住房",
+    "domains": [
+      "gamedesign-139"
+    ],
+    "technologies": [],
+    "types": [
+      "system"
+    ],
+    "id": "player-housing"
+  },
+  {
+    "en": "Voice Chat",
+    "zh": "语音聊天",
+    "domains": [
+      "gamedesign-139"
+    ],
+    "technologies": [],
+    "types": [
+      "system"
+    ],
+    "id": "voice-chat"
+  },
+  {
+    "en": "Proximity Chat",
+    "zh": "近距离聊天",
+    "domains": [
+      "gamedesign-139"
+    ],
+    "technologies": [],
+    "types": [
+      "system"
+    ],
+    "id": "proximity-chat"
+  },
+  {
+    "en": "World Chat",
+    "zh": "世界频道",
+    "domains": [
+      "gamedesign-139"
+    ],
+    "technologies": [],
+    "types": [
+      "system"
+    ],
+    "id": "world-chat"
+  },
+  {
+    "en": "Whisper",
+    "zh": "密语",
+    "domains": [
+      "gamedesign-139"
+    ],
+    "technologies": [],
+    "types": [
+      "system"
+    ],
+    "id": "whisper"
+  },
+  {
+    "en": "Emote",
+    "zh": "表情动作",
+    "domains": [
+      "gamedesign-139"
+    ],
+    "technologies": [],
+    "types": [
+      "system"
+    ],
+    "id": "emote"
+  },
+  {
+    "en": "Base Value",
+    "zh": "基础值",
+    "domains": [
+      "gamedesign-140"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "base-value"
+  },
+  {
+    "en": "Flat Bonus",
+    "zh": "固定值加成",
+    "domains": [
+      "gamedesign-140"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "flat-bonus"
+  },
+  {
+    "en": "Percentage Bonus",
+    "zh": "百分比加成",
+    "domains": [
+      "gamedesign-140"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "percentage-bonus"
+  },
+  {
+    "en": "Additive Stacking",
+    "zh": "加法叠加",
+    "domains": [
+      "gamedesign-140"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "additive-stacking"
+  },
+  {
+    "en": "Multiplicative Stacking",
+    "zh": "乘法叠加",
+    "domains": [
+      "gamedesign-140"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "multiplicative-stacking"
+  },
+  {
+    "en": "Stacking Penalty",
+    "zh": "叠加惩罚",
+    "domains": [
+      "gamedesign-140"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "stacking-penalty"
+  },
+  {
+    "en": "Soft Cap",
+    "zh": "软上限",
+    "domains": [
+      "gamedesign-140"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "soft-cap"
+  },
+  {
+    "en": "Hard Cap",
+    "zh": "硬上限",
+    "domains": [
+      "gamedesign-140"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "hard-cap"
+  },
+  {
+    "en": "Breakpoint",
+    "zh": "数值断点",
+    "domains": [
+      "gamedesign-140"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "breakpoint"
+  },
+  {
+    "en": "Rounding",
+    "zh": "舍入",
+    "domains": [
+      "gamedesign-140"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "rounding"
+  },
+  {
+    "en": "Truncation",
+    "zh": "截断",
+    "domains": [
+      "gamedesign-140"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "truncation"
+  },
+  {
+    "en": "Clamping",
+    "zh": "区间限制",
+    "domains": [
+      "gamedesign-140"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "clamping"
+  },
+  {
+    "en": "Overflow",
+    "zh": "溢出",
+    "domains": [
+      "gamedesign-140"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "overflow"
+  },
+  {
+    "en": "Scaling Factor",
+    "zh": "缩放系数",
+    "domains": [
+      "gamedesign-140"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "scaling-factor"
+  },
+  {
+    "en": "Stat Budget",
+    "zh": "属性预算",
+    "domains": [
+      "gamedesign-140"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "stat-budget"
+  },
+  {
+    "en": "Item Budget",
+    "zh": "装备数值预算",
+    "domains": [
+      "gamedesign-140"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "item-budget"
+  },
+  {
+    "en": "Damage Formula",
+    "zh": "伤害公式",
+    "domains": [
+      "gamedesign-140"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "damage-formula"
+  },
+  {
+    "en": "Effective Health",
+    "zh": "有效生命值",
+    "domains": [
+      "gamedesign-140"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "EHP"
+    ],
+    "id": "effective-health"
+  },
+  {
+    "en": "Health Points",
+    "zh": "生命值",
+    "domains": [
+      "gamedesign-141"
+    ],
+    "technologies": [],
+    "types": [
+      "parameter"
+    ],
+    "aliases": [
+      "HP"
+    ],
+    "id": "health-points"
+  },
+  {
+    "en": "Mana Points",
+    "zh": "法力值",
+    "domains": [
+      "gamedesign-141"
+    ],
+    "technologies": [],
+    "types": [
+      "parameter"
+    ],
+    "aliases": [
+      "MP"
+    ],
+    "id": "mana-points"
+  },
+  {
+    "en": "Stamina",
+    "zh": "耐力",
+    "domains": [
+      "gamedesign-141"
+    ],
+    "technologies": [],
+    "types": [
+      "parameter"
+    ],
+    "id": "stamina"
+  },
+  {
+    "en": "Energy",
+    "zh": "能量值",
+    "domains": [
+      "gamedesign-141"
+    ],
+    "technologies": [],
+    "types": [
+      "parameter"
+    ],
+    "id": "energy"
+  },
+  {
+    "en": "Rage",
+    "zh": "怒气值",
+    "domains": [
+      "gamedesign-141"
+    ],
+    "technologies": [],
+    "types": [
+      "parameter"
+    ],
+    "id": "rage-2"
+  },
+  {
+    "en": "Focus",
+    "zh": "集中值",
+    "domains": [
+      "gamedesign-141"
+    ],
+    "technologies": [],
+    "types": [
+      "parameter"
+    ],
+    "id": "focus"
+  },
+  {
+    "en": "Strength",
+    "zh": "力量",
+    "domains": [
+      "gamedesign-141"
+    ],
+    "technologies": [],
+    "types": [
+      "parameter"
+    ],
+    "id": "strength"
+  },
+  {
+    "en": "Dexterity",
+    "zh": "灵巧",
+    "domains": [
+      "gamedesign-141"
+    ],
+    "technologies": [],
+    "types": [
+      "parameter"
+    ],
+    "id": "dexterity"
+  },
+  {
+    "en": "Intelligence",
+    "zh": "智力",
+    "domains": [
+      "gamedesign-141"
+    ],
+    "technologies": [],
+    "types": [
+      "parameter"
+    ],
+    "id": "intelligence"
+  },
+  {
+    "en": "Vitality",
+    "zh": "体质",
+    "domains": [
+      "gamedesign-141"
+    ],
+    "technologies": [],
+    "types": [
+      "parameter"
+    ],
+    "id": "vitality"
+  },
+  {
+    "en": "Wisdom",
+    "zh": "感知",
+    "domains": [
+      "gamedesign-141"
+    ],
+    "technologies": [],
+    "types": [
+      "parameter"
+    ],
+    "id": "wisdom"
+  },
+  {
+    "en": "Charisma",
+    "zh": "魅力",
+    "domains": [
+      "gamedesign-141"
+    ],
+    "technologies": [],
+    "types": [
+      "parameter"
+    ],
+    "id": "charisma"
+  },
+  {
+    "en": "Luck",
+    "zh": "幸运",
+    "domains": [
+      "gamedesign-141"
+    ],
+    "technologies": [],
+    "types": [
+      "parameter"
+    ],
+    "id": "luck"
+  },
+  {
+    "en": "Agility",
+    "zh": "敏捷",
+    "domains": [
+      "gamedesign-141"
+    ],
+    "technologies": [],
+    "types": [
+      "parameter"
+    ],
+    "id": "agility"
+  },
+  {
+    "en": "Constitution",
+    "zh": "体魄",
+    "domains": [
+      "gamedesign-141"
+    ],
+    "technologies": [],
+    "types": [
+      "parameter"
+    ],
+    "id": "constitution"
+  },
+  {
+    "en": "Attack Power",
+    "zh": "攻击力",
+    "domains": [
+      "gamedesign-141"
+    ],
+    "technologies": [],
+    "types": [
+      "parameter"
+    ],
+    "id": "attack-power"
+  },
+  {
+    "en": "Spell Power",
+    "zh": "法术强度",
+    "domains": [
+      "gamedesign-141"
+    ],
+    "technologies": [],
+    "types": [
+      "parameter"
+    ],
+    "id": "spell-power"
+  },
+  {
+    "en": "Defense",
+    "zh": "防御力",
+    "domains": [
+      "gamedesign-141"
+    ],
+    "technologies": [],
+    "types": [
+      "parameter"
+    ],
+    "id": "defense"
+  },
+  {
+    "en": "Magic Resistance",
+    "zh": "魔法抗性",
+    "domains": [
+      "gamedesign-141"
+    ],
+    "technologies": [],
+    "types": [
+      "parameter"
+    ],
+    "id": "magic-resistance"
+  },
+  {
+    "en": "Fire Resistance",
+    "zh": "火焰抗性",
+    "domains": [
+      "gamedesign-141"
+    ],
+    "technologies": [],
+    "types": [
+      "parameter"
+    ],
+    "id": "fire-resistance"
+  },
+  {
+    "en": "Poison Resistance",
+    "zh": "毒素抗性",
+    "domains": [
+      "gamedesign-141"
+    ],
+    "technologies": [],
+    "types": [
+      "parameter"
+    ],
+    "id": "poison-resistance"
+  },
+  {
+    "en": "Accuracy",
+    "zh": "命中值",
+    "domains": [
+      "gamedesign-141"
+    ],
+    "technologies": [],
+    "types": [
+      "parameter"
+    ],
+    "id": "accuracy"
+  },
+  {
+    "en": "Evasion",
+    "zh": "闪避值",
+    "domains": [
+      "gamedesign-141"
+    ],
+    "technologies": [],
+    "types": [
+      "parameter"
+    ],
+    "id": "evasion"
+  },
+  {
+    "en": "Critical Hit Chance",
+    "zh": "暴击率",
+    "domains": [
+      "gamedesign-141"
+    ],
+    "technologies": [],
+    "types": [
+      "parameter"
+    ],
+    "aliases": [
+      "Crit Rate"
+    ],
+    "id": "critical-hit-chance"
+  },
+  {
+    "en": "Critical Hit Damage",
+    "zh": "暴击伤害",
+    "domains": [
+      "gamedesign-141"
+    ],
+    "technologies": [],
+    "types": [
+      "parameter"
+    ],
+    "id": "critical-hit-damage"
+  },
+  {
+    "en": "Movement Speed",
+    "zh": "移动速度",
+    "domains": [
+      "gamedesign-141"
+    ],
+    "technologies": [],
+    "types": [
+      "parameter"
+    ],
+    "id": "movement-speed"
+  },
+  {
+    "en": "Cast Speed",
+    "zh": "施法速度",
+    "domains": [
+      "gamedesign-141"
+    ],
+    "technologies": [],
+    "types": [
+      "parameter"
+    ],
+    "id": "cast-speed"
+  },
+  {
+    "en": "Cooldown Reduction",
+    "zh": "冷却缩减",
+    "domains": [
+      "gamedesign-141",
+      "humanities-35"
+    ],
+    "technologies": [],
+    "types": [
+      "parameter",
+      "asset"
+    ],
+    "id": "cooldown-reduction"
+  },
+  {
+    "en": "Armor Penetration",
+    "zh": "护甲穿透",
+    "domains": [
+      "gamedesign-141"
+    ],
+    "technologies": [],
+    "types": [
+      "parameter"
+    ],
+    "id": "armor-penetration"
+  },
+  {
+    "en": "Magic Penetration",
+    "zh": "法术穿透",
+    "domains": [
+      "gamedesign-141"
+    ],
+    "technologies": [],
+    "types": [
+      "parameter"
+    ],
+    "id": "magic-penetration"
+  },
+  {
+    "en": "Life Steal",
+    "zh": "生命偷取",
+    "domains": [
+      "gamedesign-141"
+    ],
+    "technologies": [],
+    "types": [
+      "parameter"
+    ],
+    "id": "life-steal"
+  },
+  {
+    "en": "Health Regeneration",
+    "zh": "生命回复",
+    "domains": [
+      "gamedesign-141"
+    ],
+    "technologies": [],
+    "types": [
+      "parameter"
+    ],
+    "id": "health-regeneration"
+  },
+  {
+    "en": "Mana Regeneration",
+    "zh": "法力回复",
+    "domains": [
+      "gamedesign-141"
+    ],
+    "technologies": [],
+    "types": [
+      "parameter"
+    ],
+    "id": "mana-regeneration"
+  },
+  {
+    "en": "Block Chance",
+    "zh": "格挡率",
+    "domains": [
+      "gamedesign-141"
+    ],
+    "technologies": [],
+    "types": [
+      "parameter"
+    ],
+    "id": "block-chance"
+  },
+  {
+    "en": "Healing Power",
+    "zh": "治疗强度",
+    "domains": [
+      "gamedesign-141"
+    ],
+    "technologies": [],
+    "types": [
+      "parameter"
+    ],
+    "id": "healing-power"
+  },
+  {
+    "en": "Threat Value",
+    "zh": "仇恨值",
+    "domains": [
+      "gamedesign-141"
+    ],
+    "technologies": [],
+    "types": [
+      "parameter"
+    ],
+    "id": "threat-value"
+  },
+  {
+    "en": "Tenacity",
+    "zh": "韧性",
+    "domains": [
+      "gamedesign-141"
+    ],
+    "technologies": [],
+    "types": [
+      "parameter"
+    ],
+    "id": "tenacity"
+  },
+  {
+    "en": "Initiative",
+    "zh": "先攻值",
+    "domains": [
+      "gamedesign-141"
+    ],
+    "technologies": [],
+    "types": [
+      "parameter"
+    ],
+    "id": "initiative"
+  },
+  {
+    "en": "Magic Find",
+    "zh": "魔法物品寻获率",
+    "domains": [
+      "gamedesign-141"
+    ],
+    "technologies": [],
+    "types": [
+      "parameter"
+    ],
+    "id": "magic-find"
+  },
+  {
+    "en": "Linear Function",
+    "zh": "线性函数",
+    "domains": [
+      "gamedesign-142"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "linear-function"
+  },
+  {
+    "en": "Quadratic Function",
+    "zh": "二次函数",
+    "domains": [
+      "gamedesign-142"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "quadratic-function"
+  },
+  {
+    "en": "Cubic Function",
+    "zh": "三次函数",
+    "domains": [
+      "gamedesign-142"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "cubic-function"
+  },
+  {
+    "en": "Polynomial Function",
+    "zh": "多项式函数",
+    "domains": [
+      "gamedesign-142"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "polynomial-function"
+  },
+  {
+    "en": "Rational Function",
+    "zh": "有理函数",
+    "domains": [
+      "gamedesign-142"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "rational-function"
+  },
+  {
+    "en": "Logarithmic Function",
+    "zh": "对数函数",
+    "domains": [
+      "gamedesign-142"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "logarithmic-function"
+  },
+  {
+    "en": "Reciprocal Function",
+    "zh": "倒数函数",
+    "domains": [
+      "gamedesign-142",
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "reciprocal-function"
+  },
+  {
+    "en": "Square Root Function",
+    "zh": "平方根函数",
+    "domains": [
+      "gamedesign-142",
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "square-root-function"
+  }
+]

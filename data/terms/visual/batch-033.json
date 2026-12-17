@@ -1,0 +1,962 @@
+[
+  {
+    "en": "Gauge",
+    "zh": "针距",
+    "domains": [
+      "visual-47"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "gauge"
+  },
+  {
+    "en": "Thread Count",
+    "zh": "纱支密度",
+    "domains": [
+      "visual-47"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "thread-count"
+  },
+  {
+    "en": "Denier",
+    "zh": "旦数",
+    "domains": [
+      "visual-47"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "denier"
+  },
+  {
+    "en": "Tex",
+    "zh": "号数",
+    "domains": [
+      "visual-47"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tex"
+  },
+  {
+    "en": "GSM",
+    "zh": "克重",
+    "domains": [
+      "visual-47"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "gsm"
+  },
+  {
+    "en": "Hand",
+    "zh": "织物手感",
+    "domains": [
+      "visual-47"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "hand"
+  },
+  {
+    "en": "Colorfastness",
+    "zh": "色牢度",
+    "domains": [
+      "visual-47"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "colorfastness"
+  },
+  {
+    "en": "Pilling",
+    "zh": "起球",
+    "domains": [
+      "visual-47"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "pilling"
+  },
+  {
+    "en": "Shrinkage",
+    "zh": "缩水率",
+    "domains": [
+      "visual-47"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "shrinkage"
+  },
+  {
+    "en": "Wrinkle Recovery",
+    "zh": "抗皱回复",
+    "domains": [
+      "visual-47"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "wrinkle-recovery"
+  },
+  {
+    "en": "Moisture Wicking",
+    "zh": "吸湿排汗",
+    "domains": [
+      "visual-47"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "moisture-wicking"
+  },
+  {
+    "en": "Thermal Regulation",
+    "zh": "热调节",
+    "domains": [
+      "visual-47"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "thermal-regulation"
+  },
+  {
+    "en": "Breathability",
+    "zh": "透气性",
+    "domains": [
+      "visual-47"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "breathability"
+  },
+  {
+    "en": "Water Repellency",
+    "zh": "防泼水",
+    "domains": [
+      "visual-47"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "water-repellency"
+  },
+  {
+    "en": "Abrasion Resistance",
+    "zh": "耐磨性",
+    "domains": [
+      "visual-47"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "abrasion-resistance"
+  },
+  {
+    "en": "Tear Strength",
+    "zh": "撕裂强度",
+    "domains": [
+      "visual-47"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tear-strength"
+  },
+  {
+    "en": "Seam Slippage",
+    "zh": "缝线滑移",
+    "domains": [
+      "visual-47"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "seam-slippage"
+  },
+  {
+    "en": "Martindale Test",
+    "zh": "马丁代尔测试",
+    "domains": [
+      "visual-47"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "martindale-test"
+  },
+  {
+    "en": "Piece Dyeing",
+    "zh": "匹染",
+    "domains": [
+      "visual-47"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "piece-dyeing"
+  },
+  {
+    "en": "Yarn Dyeing",
+    "zh": "色织",
+    "domains": [
+      "visual-47"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "yarn-dyeing"
+  },
+  {
+    "en": "Garment Dyeing",
+    "zh": "成衣染色",
+    "domains": [
+      "visual-47"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "garment-dyeing"
+  },
+  {
+    "en": "Construction Drawing",
+    "zh": "结构素描",
+    "domains": [
+      "visual-9"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "construction-drawing"
+  },
+  {
+    "en": "Envelope Shape",
+    "zh": "外轮廓形",
+    "domains": [
+      "visual-9"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "envelope-shape"
+  },
+  {
+    "en": "Positive Shape",
+    "zh": "正形",
+    "domains": [
+      "visual-9"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "positive-shape"
+  },
+  {
+    "en": "Mass Form",
+    "zh": "体块形",
+    "domains": [
+      "visual-9"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "mass-form"
+  },
+  {
+    "en": "Planar Form",
+    "zh": "平面体",
+    "domains": [
+      "visual-9"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "planar-form"
+  },
+  {
+    "en": "Faceted Form",
+    "zh": "切面体",
+    "domains": [
+      "visual-9"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "faceted-form"
+  },
+  {
+    "en": "Sculptural Form",
+    "zh": "雕塑形",
+    "domains": [
+      "visual-9"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sculptural-form"
+  },
+  {
+    "en": "Scale",
+    "zh": "尺度",
+    "domains": [
+      "visual-9"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "scale"
+  },
+  {
+    "en": "Axis",
+    "zh": "轴线",
+    "domains": [
+      "visual-9"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "axis"
+  },
+  {
+    "en": "Rhythm",
+    "zh": "节奏",
+    "domains": [
+      "visual-9"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "rhythm"
+  },
+  {
+    "en": "Dominance",
+    "zh": "主导性",
+    "domains": [
+      "visual-9"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "dominance"
+  },
+  {
+    "en": "Radial Balance",
+    "zh": "放射平衡",
+    "domains": [
+      "visual-9"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "radial-balance"
+  },
+  {
+    "en": "Static Balance",
+    "zh": "静态平衡",
+    "domains": [
+      "visual-9"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "static-balance"
+  },
+  {
+    "en": "Tension",
+    "zh": "张力",
+    "domains": [
+      "visual-9"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tension"
+  },
+  {
+    "en": "Compression",
+    "zh": "压缩",
+    "domains": [
+      "visual-9"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "compression"
+  },
+  {
+    "en": "Twist",
+    "zh": "扭转",
+    "domains": [
+      "visual-9"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "twist"
+  },
+  {
+    "en": "Sternal Notch",
+    "zh": "胸骨上切迹",
+    "domains": [
+      "visual-10"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sternal-notch"
+  },
+  {
+    "en": "Tibial Plateau",
+    "zh": "胫骨平台",
+    "domains": [
+      "visual-10"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tibial-plateau"
+  },
+  {
+    "en": "Malleolus",
+    "zh": "踝骨",
+    "domains": [
+      "visual-10"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "malleolus"
+  },
+  {
+    "en": "Orbital Rim",
+    "zh": "眶缘",
+    "domains": [
+      "visual-10"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "orbital-rim"
+  },
+  {
+    "en": "Cranial Vault",
+    "zh": "颅盖",
+    "domains": [
+      "visual-10"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cranial-vault"
+  },
+  {
+    "en": "Thatched Roof",
+    "zh": "茅草屋顶",
+    "domains": [
+      "visual-49"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "thatched-roof"
+  },
+  {
+    "en": "Shingle Roof",
+    "zh": "木瓦屋顶",
+    "domains": [
+      "visual-49"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "shingle-roof"
+  },
+  {
+    "en": "Tiled Roof",
+    "zh": "瓦屋顶",
+    "domains": [
+      "visual-49"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tiled-roof"
+  },
+  {
+    "en": "Pantile",
+    "zh": "弧形瓦",
+    "domains": [
+      "visual-49"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "pantile"
+  },
+  {
+    "en": "Roman Tile",
+    "zh": "罗马瓦",
+    "domains": [
+      "visual-49"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "roman-tile"
+  },
+  {
+    "en": "Mission Tile",
+    "zh": "西班牙筒瓦",
+    "domains": [
+      "visual-49"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "mission-tile"
+  },
+  {
+    "en": "Slate Roof",
+    "zh": "板岩屋顶",
+    "domains": [
+      "visual-49"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "slate-roof"
+  },
+  {
+    "en": "Clerestory Roof",
+    "zh": "高侧窗屋顶",
+    "domains": [
+      "visual-49"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "clerestory-roof"
+  },
+  {
+    "en": "Living Roof",
+    "zh": "活屋顶",
+    "domains": [
+      "visual-49"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "living-roof"
+  },
+  {
+    "en": "Rammed Earth Wall",
+    "zh": "夯土墙",
+    "domains": [
+      "visual-49"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "rammed-earth-wall"
+  },
+  {
+    "en": "Cob Wall",
+    "zh": "泥土墙",
+    "domains": [
+      "visual-49"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cob-wall"
+  },
+  {
+    "en": "Fired Brick",
+    "zh": "烧结砖",
+    "domains": [
+      "visual-49"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "fired-brick"
+  },
+  {
+    "en": "Mud Brick",
+    "zh": "泥砖",
+    "domains": [
+      "visual-49"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "mud-brick"
+  },
+  {
+    "en": "Stone Veneer",
+    "zh": "石材饰面",
+    "domains": [
+      "visual-49"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "stone-veneer"
+  },
+  {
+    "en": "Dry Stone Masonry",
+    "zh": "干砌石工",
+    "domains": [
+      "visual-49"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "dry-stone-masonry"
+  },
+  {
+    "en": "Coursed Rubble",
+    "zh": "规则毛石",
+    "domains": [
+      "visual-49"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "coursed-rubble"
+  },
+  {
+    "en": "Random Rubble",
+    "zh": "不规则毛石",
+    "domains": [
+      "visual-49"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "random-rubble"
+  },
+  {
+    "en": "Ashlar Masonry",
+    "zh": "方石砌筑",
+    "domains": [
+      "visual-49"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ashlar-masonry"
+  },
+  {
+    "en": "Herringbone Brick",
+    "zh": "人字砖",
+    "domains": [
+      "visual-49"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "herringbone-brick"
+  },
+  {
+    "en": "Flemish Bond",
+    "zh": "佛兰芒砌法",
+    "domains": [
+      "visual-49"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "flemish-bond"
+  },
+  {
+    "en": "English Bond",
+    "zh": "英式砌法",
+    "domains": [
+      "visual-49"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "english-bond"
+  },
+  {
+    "en": "Header Bond",
+    "zh": "丁砖砌法",
+    "domains": [
+      "visual-49"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "header-bond"
+  },
+  {
+    "en": "Stack Bond",
+    "zh": "顺砌法",
+    "domains": [
+      "visual-49"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "stack-bond"
+  },
+  {
+    "en": "Corbelled Wall",
+    "zh": "悬挑墙",
+    "domains": [
+      "visual-49"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "corbelled-wall"
+  },
+  {
+    "en": "Stepped Gable",
+    "zh": "阶梯山墙",
+    "domains": [
+      "visual-49"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "stepped-gable"
+  },
+  {
+    "en": "Crow-Stepped Gable",
+    "zh": "雉堞山墙",
+    "domains": [
+      "visual-49"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "crow-stepped-gable"
+  },
+  {
+    "en": "Bell Gable",
+    "zh": "钟形山墙",
+    "domains": [
+      "visual-49"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bell-gable"
+  },
+  {
+    "en": "Zen Garden",
+    "zh": "禅宗庭园",
+    "domains": [
+      "visual-50"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "zen-garden"
+  },
+  {
+    "en": "Tea Garden",
+    "zh": "茶庭",
+    "domains": [
+      "visual-50"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tea-garden"
+  },
+  {
+    "en": "Strolling Garden",
+    "zh": "回游式庭园",
+    "domains": [
+      "visual-50"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "strolling-garden"
+  },
+  {
+    "en": "Pond Garden",
+    "zh": "池泉庭园",
+    "domains": [
+      "visual-50"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "pond-garden"
+  },
+  {
+    "en": "Persian Garden",
+    "zh": "波斯园林",
+    "domains": [
+      "visual-50"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "persian-garden"
+  },
+  {
+    "en": "Charbagh",
+    "zh": "四分园",
+    "domains": [
+      "visual-50"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "charbagh"
+  },
+  {
+    "en": "Mughal Garden",
+    "zh": "莫卧儿园林",
+    "domains": [
+      "visual-50"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "mughal-garden"
+  },
+  {
+    "en": "Renaissance Garden",
+    "zh": "文艺复兴园林",
+    "domains": [
+      "visual-50"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "renaissance-garden"
+  },
+  {
+    "en": "Baroque Garden",
+    "zh": "巴洛克园林",
+    "domains": [
+      "visual-50"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "baroque-garden"
+  },
+  {
+    "en": "English Landscape Garden",
+    "zh": "英式风景园",
+    "domains": [
+      "visual-50"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "english-landscape-garden"
+  },
+  {
+    "en": "French Formal Garden",
+    "zh": "法式规则园",
+    "domains": [
+      "visual-50"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "french-formal-garden"
+  }
+]

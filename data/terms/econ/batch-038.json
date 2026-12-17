@@ -1,0 +1,962 @@
+[
+  {
+    "en": "Savings Deposit",
+    "zh": "储蓄存款",
+    "domains": [
+      "econ-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "savings-deposit"
+  },
+  {
+    "en": "Checkable Deposit",
+    "zh": "可支票存款",
+    "domains": [
+      "econ-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "checkable-deposit"
+  },
+  {
+    "en": "Reserve Deposit",
+    "zh": "准备金存款",
+    "domains": [
+      "econ-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "reserve-deposit"
+  },
+  {
+    "en": "Excess Reserve",
+    "zh": "超额准备金",
+    "domains": [
+      "econ-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "excess-reserve"
+  },
+  {
+    "en": "Required Reserve",
+    "zh": "法定准备金",
+    "domains": [
+      "econ-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "required-reserve"
+  },
+  {
+    "en": "Cash Ratio",
+    "zh": "现金比率",
+    "domains": [
+      "econ-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cash-ratio"
+  },
+  {
+    "en": "Reserve Ratio",
+    "zh": "准备金率",
+    "domains": [
+      "econ-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "reserve-ratio"
+  },
+  {
+    "en": "Currency Deposit Ratio",
+    "zh": "通货存款比率",
+    "domains": [
+      "econ-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "currency-deposit-ratio"
+  },
+  {
+    "en": "Excess Reserve Ratio",
+    "zh": "超额准备金率",
+    "domains": [
+      "econ-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "excess-reserve-ratio"
+  },
+  {
+    "en": "Deposit Multiplier",
+    "zh": "存款乘数",
+    "domains": [
+      "econ-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "deposit-multiplier"
+  },
+  {
+    "en": "Credit Multiplier",
+    "zh": "信贷乘数",
+    "domains": [
+      "econ-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "credit-multiplier"
+  },
+  {
+    "en": "Currency Multiplier",
+    "zh": "通货乘数",
+    "domains": [
+      "econ-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "currency-multiplier"
+  },
+  {
+    "en": "Simple Deposit Multiplier",
+    "zh": "简单存款乘数",
+    "domains": [
+      "econ-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "simple-deposit-multiplier"
+  },
+  {
+    "en": "Money Multiplier Process",
+    "zh": "货币乘数过程",
+    "domains": [
+      "econ-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "money-multiplier-process"
+  },
+  {
+    "en": "Deposit Creation",
+    "zh": "存款创造",
+    "domains": [
+      "econ-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "deposit-creation"
+  },
+  {
+    "en": "Deposit Destruction",
+    "zh": "存款销毁",
+    "domains": [
+      "econ-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "deposit-destruction"
+  },
+  {
+    "en": "Credit Contraction",
+    "zh": "信贷收缩",
+    "domains": [
+      "econ-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "credit-contraction"
+  },
+  {
+    "en": "Credit Expansion",
+    "zh": "信贷扩张",
+    "domains": [
+      "econ-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "credit-expansion"
+  },
+  {
+    "en": "Full Reserve Banking",
+    "zh": "全额准备金银行制",
+    "domains": [
+      "econ-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "full-reserve-banking"
+  },
+  {
+    "en": "Narrow Banking",
+    "zh": "狭义银行制",
+    "domains": [
+      "econ-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "narrow-banking"
+  },
+  {
+    "en": "Free Banking",
+    "zh": "自由银行制",
+    "domains": [
+      "econ-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "free-banking"
+  },
+  {
+    "en": "Central Banking",
+    "zh": "中央银行制",
+    "domains": [
+      "econ-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "central-banking"
+  },
+  {
+    "en": "Dual Currency System",
+    "zh": "双货币体系",
+    "domains": [
+      "econ-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "dual-currency-system"
+  },
+  {
+    "en": "Currency Substitution",
+    "zh": "货币替代",
+    "domains": [
+      "econ-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "currency-substitution"
+  },
+  {
+    "en": "Currency Competition",
+    "zh": "货币竞争",
+    "domains": [
+      "econ-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "currency-competition"
+  },
+  {
+    "en": "National Currency",
+    "zh": "国家货币",
+    "domains": [
+      "econ-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "national-currency"
+  },
+  {
+    "en": "Key Currency",
+    "zh": "关键货币",
+    "domains": [
+      "econ-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "key-currency"
+  },
+  {
+    "en": "International Currency",
+    "zh": "国际货币",
+    "domains": [
+      "econ-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "international-currency"
+  },
+  {
+    "en": "Vehicle Currency",
+    "zh": "媒介货币",
+    "domains": [
+      "econ-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "vehicle-currency"
+  },
+  {
+    "en": "Anchor Currency",
+    "zh": "锚货币",
+    "domains": [
+      "econ-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "anchor-currency"
+  },
+  {
+    "en": "Convertible Currency",
+    "zh": "可兑换货币",
+    "domains": [
+      "econ-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "convertible-currency"
+  },
+  {
+    "en": "Exchangeable Currency",
+    "zh": "可交换货币",
+    "domains": [
+      "econ-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "exchangeable-currency"
+  },
+  {
+    "en": "Euroization",
+    "zh": "欧元化",
+    "domains": [
+      "econ-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "euroization"
+  },
+  {
+    "en": "Currency Basket",
+    "zh": "货币篮子",
+    "domains": [
+      "econ-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "currency-basket"
+  },
+  {
+    "en": "Trade Weighted Currency",
+    "zh": "贸易加权货币",
+    "domains": [
+      "econ-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "trade-weighted-currency"
+  },
+  {
+    "en": "Effective Currency",
+    "zh": "汇率有效货币",
+    "domains": [
+      "econ-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "effective-currency"
+  },
+  {
+    "en": "Currency Regime",
+    "zh": "货币制度",
+    "domains": [
+      "econ-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "currency-regime"
+  },
+  {
+    "en": "Fixed Currency Regime",
+    "zh": "固定货币制度",
+    "domains": [
+      "econ-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "fixed-currency-regime"
+  },
+  {
+    "en": "Floating Currency Regime",
+    "zh": "浮动货币制度",
+    "domains": [
+      "econ-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "floating-currency-regime"
+  },
+  {
+    "en": "Dirty Float",
+    "zh": "肮脏浮动",
+    "domains": [
+      "econ-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "dirty-float"
+  },
+  {
+    "en": "Exchange Rate Regime",
+    "zh": "汇率制度",
+    "domains": [
+      "econ-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "exchange-rate-regime"
+  },
+  {
+    "en": "Gold Exchange Standard",
+    "zh": "金汇兑本位",
+    "domains": [
+      "econ-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "gold-exchange-standard"
+  },
+  {
+    "en": "Silver Standard",
+    "zh": "银本位",
+    "domains": [
+      "econ-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "silver-standard"
+  },
+  {
+    "en": "Bretton Woods System",
+    "zh": "布雷顿森林体系",
+    "domains": [
+      "econ-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bretton-woods-system"
+  },
+  {
+    "en": "Classical Gold Standard",
+    "zh": "古典金本位",
+    "domains": [
+      "econ-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "classical-gold-standard"
+  },
+  {
+    "en": "Specie Flow Mechanism",
+    "zh": "铸币流动机制",
+    "domains": [
+      "econ-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "specie-flow-mechanism"
+  },
+  {
+    "en": "International Monetary System",
+    "zh": "国际货币体系",
+    "domains": [
+      "econ-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "international-monetary-system"
+  },
+  {
+    "en": "International Liquidity",
+    "zh": "国际流动性",
+    "domains": [
+      "econ-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "international-liquidity"
+  },
+  {
+    "en": "Reserve Accumulation",
+    "zh": "储备积累",
+    "domains": [
+      "econ-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "reserve-accumulation"
+  },
+  {
+    "en": "Reserve Diversification",
+    "zh": "储备多元化",
+    "domains": [
+      "econ-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "reserve-diversification"
+  },
+  {
+    "en": "Foreign Exchange Reserve",
+    "zh": "外汇储备",
+    "domains": [
+      "econ-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "foreign-exchange-reserve"
+  },
+  {
+    "en": "Reserve Adequacy",
+    "zh": "储备充足性",
+    "domains": [
+      "econ-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "reserve-adequacy"
+  },
+  {
+    "en": "Reserve Currency Status",
+    "zh": "储备货币地位",
+    "domains": [
+      "econ-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "reserve-currency-status"
+  },
+  {
+    "en": "Triffin Dilemma",
+    "zh": "特里芬难题",
+    "domains": [
+      "econ-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "triffin-dilemma"
+  },
+  {
+    "en": "Exorbitant Privilege",
+    "zh": "过度特权",
+    "domains": [
+      "econ-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "exorbitant-privilege"
+  },
+  {
+    "en": "Dollar Dominance",
+    "zh": "美元主导",
+    "domains": [
+      "econ-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "dollar-dominance"
+  },
+  {
+    "en": "Currency Internationalization",
+    "zh": "货币国际化",
+    "domains": [
+      "econ-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "currency-internationalization"
+  },
+  {
+    "en": "Currency Regionalization",
+    "zh": "货币区域化",
+    "domains": [
+      "econ-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "currency-regionalization"
+  },
+  {
+    "en": "Currency Hierarchy",
+    "zh": "货币等级",
+    "domains": [
+      "econ-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "currency-hierarchy"
+  },
+  {
+    "en": "Dollar Cycle",
+    "zh": "美元周期",
+    "domains": [
+      "econ-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "dollar-cycle"
+  },
+  {
+    "en": "Dollar Funding",
+    "zh": "美元融资",
+    "domains": [
+      "econ-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "dollar-funding"
+  },
+  {
+    "en": "Eurodollar",
+    "zh": "欧洲美元",
+    "domains": [
+      "econ-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "eurodollar"
+  },
+  {
+    "en": "Petrodollar",
+    "zh": "石油美元",
+    "domains": [
+      "econ-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "petrodollar"
+  },
+  {
+    "en": "Asian Dollar",
+    "zh": "亚洲美元",
+    "domains": [
+      "econ-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "asian-dollar"
+  },
+  {
+    "en": "Offshore Currency",
+    "zh": "离岸货币",
+    "domains": [
+      "econ-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "offshore-currency"
+  },
+  {
+    "en": "Offshore Banking",
+    "zh": "离岸银行业",
+    "domains": [
+      "econ-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "offshore-banking"
+  },
+  {
+    "en": "Offshore Financial Center",
+    "zh": "离岸金融中心",
+    "domains": [
+      "econ-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "offshore-financial-center"
+  },
+  {
+    "en": "Repo Market",
+    "zh": "回购市场",
+    "domains": [
+      "econ-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "repo-market"
+  },
+  {
+    "en": "Reverse Repo",
+    "zh": "逆回购",
+    "domains": [
+      "econ-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "reverse-repo"
+  },
+  {
+    "en": "Securities Lending",
+    "zh": "证券借贷",
+    "domains": [
+      "econ-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "securities-lending"
+  },
+  {
+    "en": "Bankers Acceptance",
+    "zh": "银行承兑汇票",
+    "domains": [
+      "econ-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bankers-acceptance"
+  },
+  {
+    "en": "Certificate Of Deposit",
+    "zh": "存款证",
+    "domains": [
+      "econ-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "certificate-of-deposit"
+  },
+  {
+    "en": "Money Market Instrument",
+    "zh": "货币市场工具",
+    "domains": [
+      "econ-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "money-market-instrument"
+  },
+  {
+    "en": "Liquidity Demand",
+    "zh": "流动性需求",
+    "domains": [
+      "econ-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "liquidity-demand"
+  },
+  {
+    "en": "Real Balance Effect",
+    "zh": "实际余额效应",
+    "domains": [
+      "econ-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "real-balance-effect"
+  },
+  {
+    "en": "Cash Balance Approach",
+    "zh": "现金余额学说",
+    "domains": [
+      "econ-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cash-balance-approach"
+  },
+  {
+    "en": "Quantity Theory",
+    "zh": "数量论",
+    "domains": [
+      "econ-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "quantity-theory"
+  },
+  {
+    "en": "Cambridge Equation",
+    "zh": "剑桥方程",
+    "domains": [
+      "econ-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cambridge-equation"
+  },
+  {
+    "en": "Income Velocity",
+    "zh": "收入流通速度",
+    "domains": [
+      "econ-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "income-velocity"
+  },
+  {
+    "en": "Transaction Velocity",
+    "zh": "交易流通速度",
+    "domains": [
+      "econ-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "transaction-velocity"
+  }
+]

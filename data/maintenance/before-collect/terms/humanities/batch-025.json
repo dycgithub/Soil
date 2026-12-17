@@ -1,0 +1,962 @@
+[
+  {
+    "en": "Target Text",
+    "zh": "目标文本",
+    "domains": [
+      "humanities-37"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "target-text"
+  },
+  {
+    "en": "Translation Segment",
+    "zh": "翻译片段",
+    "domains": [
+      "humanities-37"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "translation-segment"
+  },
+  {
+    "en": "Exact Match",
+    "zh": "完全匹配",
+    "domains": [
+      "humanities-37"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "exact-match"
+  },
+  {
+    "en": "Fuzzy Match",
+    "zh": "模糊匹配",
+    "domains": [
+      "humanities-37"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "fuzzy-match"
+  },
+  {
+    "en": "Context Match",
+    "zh": "上下文匹配",
+    "domains": [
+      "humanities-37"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "context-match"
+  },
+  {
+    "en": "Untranslatable String",
+    "zh": "不可翻译字符串",
+    "domains": [
+      "humanities-37"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "untranslatable-string"
+  },
+  {
+    "en": "Language Tag",
+    "zh": "语言标签",
+    "domains": [
+      "humanities-37"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "language-tag"
+  },
+  {
+    "en": "Fallback Locale",
+    "zh": "回退区域设置",
+    "domains": [
+      "humanities-37"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "fallback-locale"
+  },
+  {
+    "en": "Text Direction",
+    "zh": "文本方向",
+    "domains": [
+      "humanities-37"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "text-direction"
+  },
+  {
+    "en": "Text Overflow",
+    "zh": "文本溢出",
+    "domains": [
+      "humanities-37"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "text-overflow"
+  },
+  {
+    "en": "Reading Speed",
+    "zh": "阅读速度",
+    "domains": [
+      "humanities-37"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "reading-speed"
+  },
+  {
+    "en": "Characters per Second",
+    "zh": "每秒字符数",
+    "domains": [
+      "humanities-37"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "characters-per-second"
+  },
+  {
+    "en": "Forced Subtitles",
+    "zh": "强制字幕",
+    "domains": [
+      "humanities-37"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "forced-subtitles"
+  },
+  {
+    "en": "Speaker Label",
+    "zh": "说话人标签",
+    "domains": [
+      "humanities-37"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "speaker-label"
+  },
+  {
+    "en": "Culture-Specific Item",
+    "zh": "文化专有项",
+    "domains": [
+      "humanities-37"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "culture-specific-item"
+  },
+  {
+    "en": "False Friend",
+    "zh": "假朋友词",
+    "domains": [
+      "humanities-37"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "false-friend"
+  },
+  {
+    "en": "Untranslatability",
+    "zh": "不可译性",
+    "domains": [
+      "humanities-37"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "untranslatability"
+  },
+  {
+    "en": "Translator's Note",
+    "zh": "译者注",
+    "domains": [
+      "humanities-37"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "translator-s-note"
+  },
+  {
+    "en": "Termbase Entry",
+    "zh": "术语库记录",
+    "domains": [
+      "humanities-37"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "termbase-entry"
+  },
+  {
+    "en": "Segmentation Rule",
+    "zh": "分段规则",
+    "domains": [
+      "humanities-37"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "segmentation-rule"
+  },
+  {
+    "en": "Grapheme Cluster",
+    "zh": "字素簇",
+    "domains": [
+      "humanities-37"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "grapheme-cluster"
+  },
+  {
+    "en": "Combining Character",
+    "zh": "组合字符",
+    "domains": [
+      "humanities-37"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "combining-character"
+  },
+  {
+    "en": "Unicode Normalization",
+    "zh": "统一码规范化",
+    "domains": [
+      "humanities-37"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "unicode-normalization"
+  },
+  {
+    "en": "Descriptive Research",
+    "zh": "描述性研究",
+    "domains": [
+      "humanities-7"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "descriptive-research"
+  },
+  {
+    "en": "Explanatory Research",
+    "zh": "解释性研究",
+    "domains": [
+      "humanities-7"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "explanatory-research"
+  },
+  {
+    "en": "Applied Research",
+    "zh": "应用研究",
+    "domains": [
+      "humanities-7"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "applied-research"
+  },
+  {
+    "en": "Basic Research",
+    "zh": "基础研究",
+    "domains": [
+      "humanities-7"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "basic-research"
+  },
+  {
+    "en": "Qualitative Research",
+    "zh": "定性研究",
+    "domains": [
+      "humanities-7"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "qualitative-research"
+  },
+  {
+    "en": "Quantitative Research",
+    "zh": "定量研究",
+    "domains": [
+      "humanities-7"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "quantitative-research"
+  },
+  {
+    "en": "Historical Research",
+    "zh": "历史研究",
+    "domains": [
+      "humanities-7"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "historical-research"
+  },
+  {
+    "en": "Comparative Research",
+    "zh": "比较研究",
+    "domains": [
+      "humanities-7"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "comparative-research"
+  },
+  {
+    "en": "Participatory Action Research",
+    "zh": "参与式行动研究",
+    "domains": [
+      "humanities-7"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "participatory-action-research"
+  },
+  {
+    "en": "Narrative Inquiry",
+    "zh": "叙事探究",
+    "domains": [
+      "humanities-7"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "narrative-inquiry"
+  },
+  {
+    "en": "Phenomenological Research",
+    "zh": "现象学研究",
+    "domains": [
+      "humanities-7"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "phenomenological-research"
+  },
+  {
+    "en": "Autoethnography",
+    "zh": "自我民族志",
+    "domains": [
+      "humanities-7"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "autoethnography"
+  },
+  {
+    "en": "Digital Ethnography",
+    "zh": "数字民族志",
+    "domains": [
+      "humanities-7"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "digital-ethnography"
+  },
+  {
+    "en": "Visual Ethnography",
+    "zh": "视觉民族志",
+    "domains": [
+      "humanities-7"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "visual-ethnography"
+  },
+  {
+    "en": "Naturalistic Observation",
+    "zh": "自然观察法",
+    "domains": [
+      "humanities-7"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "naturalistic-observation"
+  },
+  {
+    "en": "Nonparticipant Observation",
+    "zh": "非参与观察",
+    "domains": [
+      "humanities-7"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "nonparticipant-observation"
+  },
+  {
+    "en": "Structured Observation",
+    "zh": "结构式观察",
+    "domains": [
+      "humanities-7"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "structured-observation"
+  },
+  {
+    "en": "Photovoice",
+    "zh": "影像发声法",
+    "domains": [
+      "humanities-7"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "photovoice"
+  },
+  {
+    "en": "Repertory Grid Technique",
+    "zh": "角色构念方格法",
+    "domains": [
+      "humanities-7"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "repertory-grid-technique"
+  },
+  {
+    "en": "Life History Interview",
+    "zh": "生活史访谈",
+    "domains": [
+      "humanities-7"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "life-history-interview"
+  },
+  {
+    "en": "Oral History",
+    "zh": "口述史",
+    "domains": [
+      "humanities-7"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "oral-history"
+  },
+  {
+    "en": "Structured Interview",
+    "zh": "结构式访谈",
+    "domains": [
+      "humanities-7"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "structured-interview"
+  },
+  {
+    "en": "Unstructured Interview",
+    "zh": "非结构式访谈",
+    "domains": [
+      "humanities-7"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "unstructured-interview"
+  },
+  {
+    "en": "Cognitive Interviewing",
+    "zh": "认知访谈",
+    "domains": [
+      "humanities-7"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "cognitive-interviewing"
+  },
+  {
+    "en": "Key Informant Interview",
+    "zh": "关键知情人访谈",
+    "domains": [
+      "humanities-7"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "key-informant-interview"
+  },
+  {
+    "en": "Group Interview",
+    "zh": "小组访谈",
+    "domains": [
+      "humanities-7"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "group-interview"
+  },
+  {
+    "en": "Q Methodology",
+    "zh": "主观性研究法",
+    "domains": [
+      "humanities-7"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "q-methodology"
+  },
+  {
+    "en": "Survey Research",
+    "zh": "调查研究",
+    "domains": [
+      "humanities-7"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "survey-research"
+  },
+  {
+    "en": "Questionnaire Survey",
+    "zh": "问卷调查",
+    "domains": [
+      "humanities-7"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "questionnaire-survey"
+  },
+  {
+    "en": "Panel Study",
+    "zh": "固定样本追踪研究",
+    "domains": [
+      "humanities-7"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "panel-study"
+  },
+  {
+    "en": "Cohort Study",
+    "zh": "队列研究",
+    "domains": [
+      "humanities-7"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "cohort-study"
+  },
+  {
+    "en": "Time Series Analysis",
+    "zh": "时间序列分析",
+    "domains": [
+      "humanities-7"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "time-series-analysis"
+  },
+  {
+    "en": "Secondary Data Analysis",
+    "zh": "二手数据分析",
+    "domains": [
+      "humanities-7"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "secondary-data-analysis"
+  },
+  {
+    "en": "Systematic Review",
+    "zh": "系统综述",
+    "domains": [
+      "humanities-7"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "systematic-review"
+  },
+  {
+    "en": "Scoping Review",
+    "zh": "范围综述",
+    "domains": [
+      "humanities-7"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "scoping-review"
+  },
+  {
+    "en": "Bibliometrics",
+    "zh": "文献计量学",
+    "domains": [
+      "humanities-7"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "bibliometrics"
+  },
+  {
+    "en": "Citation Analysis",
+    "zh": "引文分析",
+    "domains": [
+      "humanities-7"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "citation-analysis"
+  },
+  {
+    "en": "Archival Research",
+    "zh": "档案研究",
+    "domains": [
+      "humanities-7"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "archival-research"
+  },
+  {
+    "en": "Textual Analysis",
+    "zh": "文本分析",
+    "domains": [
+      "humanities-7"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "textual-analysis"
+  },
+  {
+    "en": "Conversation Analysis",
+    "zh": "会话分析",
+    "domains": [
+      "humanities-7"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "conversation-analysis"
+  },
+  {
+    "en": "Narrative Analysis",
+    "zh": "叙事分析",
+    "domains": [
+      "humanities-7"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "narrative-analysis"
+  },
+  {
+    "en": "Semiotic Analysis",
+    "zh": "符号分析",
+    "domains": [
+      "humanities-7"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "semiotic-analysis"
+  },
+  {
+    "en": "Critical Discourse Analysis",
+    "zh": "批判性话语分析",
+    "domains": [
+      "humanities-7"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "critical-discourse-analysis"
+  },
+  {
+    "en": "Framework Analysis",
+    "zh": "框架分析",
+    "domains": [
+      "humanities-7"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "framework-analysis"
+  },
+  {
+    "en": "Constant Comparative Method",
+    "zh": "持续比较法",
+    "domains": [
+      "humanities-7"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "constant-comparative-method"
+  },
+  {
+    "en": "Open Coding",
+    "zh": "开放编码",
+    "domains": [
+      "humanities-7"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "open-coding"
+  },
+  {
+    "en": "Axial Coding",
+    "zh": "主轴编码",
+    "domains": [
+      "humanities-7"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "axial-coding"
+  },
+  {
+    "en": "Selective Coding",
+    "zh": "选择性编码",
+    "domains": [
+      "humanities-7"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "selective-coding"
+  },
+  {
+    "en": "In Vivo Coding",
+    "zh": "原词编码",
+    "domains": [
+      "humanities-7"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "in-vivo-coding"
+  },
+  {
+    "en": "Memo Writing",
+    "zh": "备忘录写作",
+    "domains": [
+      "humanities-7"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "memo-writing"
+  },
+  {
+    "en": "Member Checking",
+    "zh": "成员核查",
+    "domains": [
+      "humanities-7"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "member-checking"
+  },
+  {
+    "en": "Peer Debriefing",
+    "zh": "同行质询",
+    "domains": [
+      "humanities-7"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "peer-debriefing"
+  },
+  {
+    "en": "Negative Case Analysis",
+    "zh": "负例分析",
+    "domains": [
+      "humanities-7"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "negative-case-analysis"
+  },
+  {
+    "en": "Thick Description",
+    "zh": "深描",
+    "domains": [
+      "humanities-7"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "thick-description"
+  },
+  {
+    "en": "Theoretical Sampling",
+    "zh": "理论抽样",
+    "domains": [
+      "humanities-7"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "theoretical-sampling"
+  },
+  {
+    "en": "Simple Random Sampling",
+    "zh": "简单随机抽样",
+    "domains": [
+      "humanities-7"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "simple-random-sampling"
+  },
+  {
+    "en": "Systematic Sampling",
+    "zh": "系统抽样",
+    "domains": [
+      "humanities-7"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "systematic-sampling"
+  }
+]

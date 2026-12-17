@@ -1,0 +1,962 @@
+[
+  {
+    "en": "Strategy Stealing",
+    "zh": "策略盗用论证",
+    "domains": [
+      "gamedesign-143"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "strategy-stealing"
+  },
+  {
+    "en": "Round Robin Tournament",
+    "zh": "循环赛",
+    "domains": [
+      "gamedesign-143"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "round-robin-tournament"
+  },
+  {
+    "en": "Draft Pick",
+    "zh": "征召选角",
+    "domains": [
+      "gamedesign-143"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "draft-pick"
+  },
+  {
+    "en": "Ban Phase",
+    "zh": "禁用阶段",
+    "domains": [
+      "gamedesign-143"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "ban-phase"
+  },
+  {
+    "en": "Role Queue",
+    "zh": "职责队列",
+    "domains": [
+      "gamedesign-143"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "role-queue"
+  },
+  {
+    "en": "Glicko Rating System",
+    "zh": "格里科评分系统",
+    "domains": [
+      "gamedesign-143"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "glicko-rating-system"
+  },
+  {
+    "en": "TrueSkill",
+    "zh": "真实技能评分系统",
+    "domains": [
+      "gamedesign-143"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "trueskill"
+  },
+  {
+    "en": "Microeconomics",
+    "zh": "微观经济学",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "microeconomics"
+  },
+  {
+    "en": "Macroeconomics",
+    "zh": "宏观经济学",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "macroeconomics"
+  },
+  {
+    "en": "Behavioral Economics",
+    "zh": "行为经济学",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "behavioral-economics"
+  },
+  {
+    "en": "Market Structure",
+    "zh": "市场结构",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "market-structure"
+  },
+  {
+    "en": "Perfect Competition",
+    "zh": "完全竞争",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "perfect-competition"
+  },
+  {
+    "en": "Monopoly",
+    "zh": "垄断",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "monopoly"
+  },
+  {
+    "en": "Oligopoly",
+    "zh": "寡头垄断",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "oligopoly"
+  },
+  {
+    "en": "Monopolistic Competition",
+    "zh": "垄断竞争",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "monopolistic-competition"
+  },
+  {
+    "en": "Monopsony",
+    "zh": "买方垄断",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "monopsony"
+  },
+  {
+    "en": "Duopoly",
+    "zh": "双寡头垄断",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "duopoly"
+  },
+  {
+    "en": "Market Power",
+    "zh": "市场势力",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "market-power"
+  },
+  {
+    "en": "Market Failure",
+    "zh": "市场失灵",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "market-failure"
+  },
+  {
+    "en": "Market Clearing",
+    "zh": "市场出清",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "market-clearing"
+  },
+  {
+    "en": "Excess Demand",
+    "zh": "超额需求",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "excess-demand"
+  },
+  {
+    "en": "Excess Supply",
+    "zh": "超额供给",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "excess-supply"
+  },
+  {
+    "en": "Aggregate Demand",
+    "zh": "总需求",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "aggregate-demand"
+  },
+  {
+    "en": "Aggregate Supply",
+    "zh": "总供给",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "aggregate-supply"
+  },
+  {
+    "en": "Law of Demand",
+    "zh": "需求定律",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "law-of-demand"
+  },
+  {
+    "en": "Law of Supply",
+    "zh": "供给定律",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "law-of-supply"
+  },
+  {
+    "en": "Price Elasticity of Supply",
+    "zh": "供给价格弹性",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "price-elasticity-of-supply"
+  },
+  {
+    "en": "Income Elasticity of Demand",
+    "zh": "需求收入弹性",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "income-elasticity-of-demand"
+  },
+  {
+    "en": "Cross Elasticity of Demand",
+    "zh": "需求交叉弹性",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cross-elasticity-of-demand"
+  },
+  {
+    "en": "Elastic Demand",
+    "zh": "弹性需求",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "elastic-demand"
+  },
+  {
+    "en": "Inelastic Demand",
+    "zh": "缺乏弹性的需求",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "inelastic-demand"
+  },
+  {
+    "en": "Unit Elasticity",
+    "zh": "单位弹性",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "unit-elasticity"
+  },
+  {
+    "en": "Consumer Surplus",
+    "zh": "消费者剩余",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "consumer-surplus"
+  },
+  {
+    "en": "Producer Surplus",
+    "zh": "生产者剩余",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "producer-surplus"
+  },
+  {
+    "en": "Deadweight Loss",
+    "zh": "无谓损失",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "deadweight-loss"
+  },
+  {
+    "en": "Public Good",
+    "zh": "公共物品",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "public-good"
+  },
+  {
+    "en": "Private Good",
+    "zh": "私人物品",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "private-good"
+  },
+  {
+    "en": "Club Good",
+    "zh": "俱乐部物品",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "club-good"
+  },
+  {
+    "en": "Common-Pool Resource",
+    "zh": "公共池资源",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "common-pool-resource"
+  },
+  {
+    "en": "Substitute Good",
+    "zh": "替代品",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "substitute-good"
+  },
+  {
+    "en": "Complementary Good",
+    "zh": "互补品",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "complementary-good"
+  },
+  {
+    "en": "Inferior Good",
+    "zh": "劣等品",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "inferior-good"
+  },
+  {
+    "en": "Normal Good",
+    "zh": "正常品",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "normal-good"
+  },
+  {
+    "en": "Luxury Good",
+    "zh": "奢侈品",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "luxury-good"
+  },
+  {
+    "en": "Veblen Good",
+    "zh": "凡勃伦商品",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "veblen-good"
+  },
+  {
+    "en": "Giffen Good",
+    "zh": "吉芬商品",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "giffen-good"
+  },
+  {
+    "en": "Durable Good",
+    "zh": "耐用品",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "durable-good"
+  },
+  {
+    "en": "Non-Rivalry",
+    "zh": "非竞争性",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "non-rivalry"
+  },
+  {
+    "en": "Excludability",
+    "zh": "排他性",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "excludability"
+  },
+  {
+    "en": "Commodity",
+    "zh": "商品",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "commodity"
+  },
+  {
+    "en": "Factor of Production",
+    "zh": "生产要素",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "factor-of-production"
+  },
+  {
+    "en": "Division of Labor",
+    "zh": "劳动分工",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "division-of-labor"
+  },
+  {
+    "en": "Specialization",
+    "zh": "专业化",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "specialization"
+  },
+  {
+    "en": "Comparative Advantage",
+    "zh": "比较优势",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "comparative-advantage"
+  },
+  {
+    "en": "Productivity",
+    "zh": "生产率",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "productivity"
+  },
+  {
+    "en": "Capital Accumulation",
+    "zh": "资本积累",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "capital-accumulation"
+  },
+  {
+    "en": "Economies of Scope",
+    "zh": "范围经济",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "economies-of-scope"
+  },
+  {
+    "en": "Diseconomies of Scale",
+    "zh": "规模不经济",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "diseconomies-of-scale"
+  },
+  {
+    "en": "Average Cost",
+    "zh": "平均成本",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "average-cost"
+  },
+  {
+    "en": "Fixed Cost",
+    "zh": "固定成本",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "fixed-cost"
+  },
+  {
+    "en": "Variable Cost",
+    "zh": "可变成本",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "variable-cost"
+  },
+  {
+    "en": "Total Cost",
+    "zh": "总成本",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "total-cost"
+  },
+  {
+    "en": "Economic Profit",
+    "zh": "经济利润",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "economic-profit"
+  },
+  {
+    "en": "Accounting Profit",
+    "zh": "会计利润",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "accounting-profit"
+  },
+  {
+    "en": "Gross Domestic Product",
+    "zh": "国内生产总值",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "gross-domestic-product"
+  },
+  {
+    "en": "Per Capita Income",
+    "zh": "人均收入",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "per-capita-income"
+  },
+  {
+    "en": "Income Distribution",
+    "zh": "收入分配",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "income-distribution"
+  },
+  {
+    "en": "Wealth Concentration",
+    "zh": "财富集中度",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "wealth-concentration"
+  },
+  {
+    "en": "Progressive Tax",
+    "zh": "累进税",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "progressive-tax"
+  },
+  {
+    "en": "Flat Tax",
+    "zh": "单一税率税",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "flat-tax"
+  },
+  {
+    "en": "Tax Burden",
+    "zh": "税负",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tax-burden"
+  },
+  {
+    "en": "Tax Incidence",
+    "zh": "税负归宿",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tax-incidence"
+  },
+  {
+    "en": "Subsidy",
+    "zh": "补贴",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "subsidy"
+  },
+  {
+    "en": "Tariff",
+    "zh": "关税",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tariff"
+  },
+  {
+    "en": "Import Quota",
+    "zh": "进口配额",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "import-quota"
+  },
+  {
+    "en": "Trade Embargo",
+    "zh": "贸易禁运",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "trade-embargo"
+  },
+  {
+    "en": "Black Market",
+    "zh": "黑市",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "black-market"
+  },
+  {
+    "en": "Price Index",
+    "zh": "物价指数",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "price-index"
+  },
+  {
+    "en": "Consumer Price Index",
+    "zh": "消费者价格指数",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "consumer-price-index"
+  },
+  {
+    "en": "Inflation Rate",
+    "zh": "通货膨胀率",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "inflation-rate"
+  }
+]

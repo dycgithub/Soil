@@ -1,0 +1,1208 @@
+[
+  {
+    "en": "Progressive Photon Mapping",
+    "zh": "渐进式光子映射",
+    "domains": [
+      "graphics-13",
+      "graphics-59"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "progressive-photon-mapping"
+  },
+  {
+    "en": "Irradiance Caching",
+    "zh": "辐照度缓存",
+    "domains": [
+      "graphics-13",
+      "graphics-59"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "irradiance-caching"
+  },
+  {
+    "en": "Radiance Caching",
+    "zh": "辐亮度缓存",
+    "domains": [
+      "graphics-13",
+      "graphics-59"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "radiance-caching"
+  },
+  {
+    "en": "Precomputed Radiance Transfer",
+    "zh": "预计算辐射传输",
+    "domains": [
+      "graphics-13",
+      "graphics-59"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "precomputed-radiance-transfer"
+  },
+  {
+    "en": "Spherical Harmonic Lighting",
+    "zh": "球谐光照",
+    "domains": [
+      "graphics-13",
+      "graphics-59"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "spherical-harmonic-lighting"
+  },
+  {
+    "en": "Light Propagation Volumes",
+    "zh": "光传播体",
+    "domains": [
+      "graphics-13",
+      "graphics-59"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "light-propagation-volumes"
+  },
+  {
+    "en": "Voxel Cone Tracing",
+    "zh": "体素锥追踪",
+    "domains": [
+      "graphics-13",
+      "graphics-59"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "voxel-cone-tracing"
+  },
+  {
+    "en": "Reflective Shadow Maps",
+    "zh": "反射阴影映射",
+    "domains": [
+      "graphics-13",
+      "graphics-59"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "reflective-shadow-maps"
+  },
+  {
+    "en": "Screen-Space Global Illumination",
+    "zh": "屏幕空间全局光照",
+    "domains": [
+      "graphics-13",
+      "graphics-59"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "screen-space-global-illumination"
+  },
+  {
+    "en": "Dynamic Diffuse Global Illumination",
+    "zh": "动态漫反射全局光照",
+    "domains": [
+      "graphics-13",
+      "graphics-59"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "dynamic-diffuse-global-illumination"
+  },
+  {
+    "en": "Irradiance Volume",
+    "zh": "辐照度体",
+    "domains": [
+      "graphics-13",
+      "graphics-59"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "irradiance-volume"
+  },
+  {
+    "en": "Lightmapping",
+    "zh": "光照贴图技术",
+    "domains": [
+      "graphics-13",
+      "graphics-59"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "lightmapping"
+  },
+  {
+    "en": "Directional Lightmap",
+    "zh": "方向性光照贴图",
+    "domains": [
+      "graphics-13",
+      "graphics-59"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "directional-lightmap"
+  },
+  {
+    "en": "Color Bleeding",
+    "zh": "间接光溢色",
+    "domains": [
+      "graphics-13",
+      "graphics-shader-effects",
+      "graphics-59"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "color-bleeding"
+  },
+  {
+    "en": "Indirect Lighting",
+    "zh": "间接光照",
+    "domains": [
+      "graphics-13",
+      "graphics-59"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "indirect-lighting"
+  },
+  {
+    "en": "Ambient Occlusion",
+    "zh": "环境光遮蔽",
+    "domains": [
+      "graphics-14"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "aliases": [
+      "AO"
+    ],
+    "id": "ambient-occlusion"
+  },
+  {
+    "en": "Screen-Space Ambient Occlusion",
+    "zh": "屏幕空间环境光遮蔽",
+    "domains": [
+      "graphics-14"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "aliases": [
+      "SSAO"
+    ],
+    "id": "screen-space-ambient-occlusion"
+  },
+  {
+    "en": "Horizon-Based Ambient Occlusion",
+    "zh": "基于地平线的环境光遮蔽",
+    "domains": [
+      "graphics-14"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "horizon-based-ambient-occlusion"
+  },
+  {
+    "en": "Ground Truth Ambient Occlusion",
+    "zh": "真实值环境光遮蔽",
+    "domains": [
+      "graphics-14"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "ground-truth-ambient-occlusion"
+  },
+  {
+    "en": "Distance Field Ambient Occlusion",
+    "zh": "距离场环境光遮蔽",
+    "domains": [
+      "graphics-14"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "distance-field-ambient-occlusion"
+  },
+  {
+    "en": "Ray-Traced Ambient Occlusion",
+    "zh": "光追环境光遮蔽",
+    "domains": [
+      "graphics-14"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "ray-traced-ambient-occlusion"
+  },
+  {
+    "en": "Adaptive Screen Space Ambient Occlusion",
+    "zh": "自适应屏幕空间环境光遮蔽",
+    "domains": [
+      "graphics-14"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "adaptive-screen-space-ambient-occlusion"
+  },
+  {
+    "en": "Multi-Scale Volumetric Occlusion",
+    "zh": "多尺度体积遮蔽",
+    "domains": [
+      "graphics-14"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "multi-scale-volumetric-occlusion"
+  },
+  {
+    "en": "Bent Normal",
+    "zh": "弯曲法线",
+    "domains": [
+      "graphics-14"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "bent-normal"
+  },
+  {
+    "en": "Specular Occlusion",
+    "zh": "镜面遮蔽",
+    "domains": [
+      "graphics-14"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "specular-occlusion"
+  },
+  {
+    "en": "Supersampling Anti-Aliasing",
+    "zh": "超采样抗锯齿",
+    "domains": [
+      "graphics-15"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "supersampling-anti-aliasing"
+  },
+  {
+    "en": "Multisample Anti-Aliasing",
+    "zh": "多重采样抗锯齿",
+    "domains": [
+      "graphics-15"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "aliases": [
+      "MSAA"
+    ],
+    "id": "multisample-anti-aliasing"
+  },
+  {
+    "en": "Temporal Anti-Aliasing",
+    "zh": "时间抗锯齿",
+    "domains": [
+      "graphics-15",
+      "graphics-16"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "aliases": [
+      "TAA"
+    ],
+    "id": "temporal-anti-aliasing"
+  },
+  {
+    "en": "Fast Approximate Anti-Aliasing",
+    "zh": "快速近似抗锯齿",
+    "domains": [
+      "graphics-15"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "aliases": [
+      "FXAA"
+    ],
+    "id": "fast-approximate-anti-aliasing"
+  },
+  {
+    "en": "Morphological Anti-Aliasing",
+    "zh": "形态学抗锯齿",
+    "domains": [
+      "graphics-15"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "morphological-anti-aliasing"
+  },
+  {
+    "en": "Subpixel Morphological Anti-Aliasing",
+    "zh": "亚像素形态学抗锯齿",
+    "domains": [
+      "graphics-15"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "aliases": [
+      "SMAA"
+    ],
+    "id": "subpixel-morphological-anti-aliasing"
+  },
+  {
+    "en": "Coverage Sampling Anti-Aliasing",
+    "zh": "覆盖采样抗锯齿",
+    "domains": [
+      "graphics-15"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "coverage-sampling-anti-aliasing"
+  },
+  {
+    "en": "Alpha to Coverage",
+    "zh": "透明度转覆盖率",
+    "domains": [
+      "graphics-15"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "alpha-to-coverage"
+  },
+  {
+    "en": "Specular Anti-Aliasing",
+    "zh": "镜面高光抗锯齿",
+    "domains": [
+      "graphics-15"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "specular-anti-aliasing"
+  },
+  {
+    "en": "Temporal Jitter",
+    "zh": "时间抖动",
+    "domains": [
+      "graphics-15"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "temporal-jitter"
+  },
+  {
+    "en": "Neighborhood Clamping",
+    "zh": "邻域钳制",
+    "domains": [
+      "graphics-15"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "neighborhood-clamping"
+  },
+  {
+    "en": "Variance Clipping",
+    "zh": "方差裁剪",
+    "domains": [
+      "graphics-15"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "variance-clipping"
+  },
+  {
+    "en": "Temporal Upsampling",
+    "zh": "时间上采样",
+    "domains": [
+      "graphics-16"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "temporal-upsampling"
+  },
+  {
+    "en": "Spatial Upscaling",
+    "zh": "空间放大",
+    "domains": [
+      "graphics-16"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "spatial-upscaling"
+  },
+  {
+    "en": "Checkerboard Rendering",
+    "zh": "棋盘格渲染",
+    "domains": [
+      "graphics-16"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "checkerboard-rendering"
+  },
+  {
+    "en": "Temporal Reprojection",
+    "zh": "时间重投影",
+    "domains": [
+      "graphics-16"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "temporal-reprojection"
+  },
+  {
+    "en": "Temporal Accumulation",
+    "zh": "时间累积",
+    "domains": [
+      "graphics-16"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "temporal-accumulation"
+  },
+  {
+    "en": "Super Resolution",
+    "zh": "超分辨率",
+    "domains": [
+      "graphics-16"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "super-resolution"
+  },
+  {
+    "en": "Frame Generation",
+    "zh": "帧生成",
+    "domains": [
+      "graphics-16"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "frame-generation"
+  },
+  {
+    "en": "Frame Interpolation",
+    "zh": "帧插值",
+    "domains": [
+      "graphics-16"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "frame-interpolation"
+  },
+  {
+    "en": "Motion Compensation",
+    "zh": "运动补偿",
+    "domains": [
+      "graphics-16"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "motion-compensation"
+  },
+  {
+    "en": "Disocclusion Detection",
+    "zh": "遮挡解除检测",
+    "domains": [
+      "graphics-16"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "disocclusion-detection"
+  },
+  {
+    "en": "Nearest Neighbor Interpolation",
+    "zh": "最近邻插值",
+    "domains": [
+      "graphics-16",
+      "interpolation"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "nearest-neighbor-interpolation"
+  },
+  {
+    "en": "Bilinear Interpolation",
+    "zh": "双线性插值",
+    "domains": [
+      "graphics-16",
+      "graphics-61",
+      "interpolation"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "bilinear-interpolation"
+  },
+  {
+    "en": "Bicubic Interpolation",
+    "zh": "双三次插值",
+    "domains": [
+      "graphics-16",
+      "interpolation"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "bicubic-interpolation"
+  },
+  {
+    "en": "Lanczos Resampling",
+    "zh": "兰索斯重采样",
+    "domains": [
+      "graphics-16"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "lanczos-resampling"
+  },
+  {
+    "en": "Bilateral Upsampling",
+    "zh": "双边上采样",
+    "domains": [
+      "graphics-16"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "bilateral-upsampling"
+  },
+  {
+    "en": "Edge-Aware Filtering",
+    "zh": "边缘感知滤波",
+    "domains": [
+      "graphics-16"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "edge-aware-filtering"
+  },
+  {
+    "en": "Non-Local Means",
+    "zh": "非局部均值去噪",
+    "domains": [
+      "graphics-16"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "non-local-means"
+  },
+  {
+    "en": "Spatiotemporal Variance-Guided Filtering",
+    "zh": "时空方差引导滤波",
+    "domains": [
+      "graphics-16"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "spatiotemporal-variance-guided-filtering"
+  },
+  {
+    "en": "Contrast Adaptive Sharpening",
+    "zh": "对比度自适应锐化",
+    "domains": [
+      "graphics-16"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "contrast-adaptive-sharpening"
+  },
+  {
+    "en": "Motion Vectors",
+    "zh": "运动矢量",
+    "domains": [
+      "graphics-16"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "motion-vectors"
+  },
+  {
+    "en": "Optical Flow",
+    "zh": "光流",
+    "domains": [
+      "graphics-16",
+      "psych-4"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique",
+      "concept"
+    ],
+    "aliases": [
+      "Optic Flow"
+    ],
+    "id": "optical-flow"
+  },
+  {
+    "en": "Fractal Rendering",
+    "zh": "分形渲染",
+    "domains": [
+      "graphics-17"
+    ],
+    "technologies": [
+      "procedural-generation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "fractal-rendering"
+  },
+  {
+    "en": "Iterated Function System",
+    "zh": "迭代函数系统",
+    "domains": [
+      "graphics-17",
+      "fractals"
+    ],
+    "technologies": [
+      "procedural-generation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "iterated-function-system"
+  },
+  {
+    "en": "Diffusion-Limited Aggregation",
+    "zh": "扩散限制聚集",
+    "domains": [
+      "graphics-17"
+    ],
+    "technologies": [
+      "procedural-generation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "diffusion-limited-aggregation"
+  },
+  {
+    "en": "Reaction-Diffusion",
+    "zh": "反应扩散",
+    "domains": [
+      "graphics-17",
+      "engine-10",
+      "cs-2",
+      "ai-31",
+      "cs-16"
+    ],
+    "technologies": [
+      "procedural-generation",
+      "algorithms"
+    ],
+    "types": [
+      "technique",
+      "algorithm"
+    ],
+    "id": "reaction-diffusion"
+  },
+  {
+    "en": "Lloyd's Algorithm",
+    "zh": "劳埃德算法",
+    "domains": [
+      "graphics-17"
+    ],
+    "technologies": [
+      "procedural-generation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "lloyd-s-algorithm"
+  },
+  {
+    "en": "Recursive Subdivision",
+    "zh": "递归细分",
+    "domains": [
+      "graphics-17"
+    ],
+    "technologies": [
+      "procedural-generation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "recursive-subdivision"
+  },
+  {
+    "en": "Midpoint Displacement",
+    "zh": "中点位移",
+    "domains": [
+      "graphics-17",
+      "engine-10",
+      "gamedesign-122",
+      "cs-2",
+      "ai-31",
+      "cs-16"
+    ],
+    "technologies": [
+      "procedural-generation",
+      "map-generation",
+      "algorithms"
+    ],
+    "types": [
+      "technique",
+      "algorithm"
+    ],
+    "id": "midpoint-displacement"
+  },
+  {
+    "en": "Diamond-Square Algorithm",
+    "zh": "菱形方形算法",
+    "domains": [
+      "graphics-17",
+      "engine-10",
+      "gamedesign-122",
+      "cs-2",
+      "ai-31",
+      "cs-16"
+    ],
+    "technologies": [
+      "procedural-generation",
+      "map-generation",
+      "algorithms"
+    ],
+    "types": [
+      "technique",
+      "algorithm"
+    ],
+    "id": "diamond-square-algorithm"
+  },
+  {
+    "en": "Streamline Tracing",
+    "zh": "流线追踪",
+    "domains": [
+      "graphics-17"
+    ],
+    "technologies": [
+      "procedural-generation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "streamline-tracing"
+  },
+  {
+    "en": "Metaballs",
+    "zh": "融球",
+    "domains": [
+      "graphics-17"
+    ],
+    "technologies": [
+      "procedural-generation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "metaballs"
+  },
+  {
+    "en": "Implicit Surface",
+    "zh": "隐式曲面",
+    "domains": [
+      "graphics-17",
+      "graphics-43"
+    ],
+    "technologies": [
+      "procedural-generation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "implicit-surface"
+  },
+  {
+    "en": "Mandelbrot Set",
+    "zh": "曼德勃罗集",
+    "domains": [
+      "graphics-17",
+      "chaos-theory",
+      "fractals"
+    ],
+    "technologies": [
+      "procedural-generation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "mandelbrot-set"
+  },
+  {
+    "en": "Julia Set",
+    "zh": "朱利亚集",
+    "domains": [
+      "graphics-17",
+      "chaos-theory",
+      "fractals"
+    ],
+    "technologies": [
+      "procedural-generation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "julia-set"
+  },
+  {
+    "en": "Menger Sponge",
+    "zh": "门格海绵",
+    "domains": [
+      "graphics-17"
+    ],
+    "technologies": [
+      "procedural-generation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "menger-sponge"
+  },
+  {
+    "en": "Sierpinski Triangle",
+    "zh": "谢尔宾斯基三角形",
+    "domains": [
+      "graphics-17",
+      "fractals"
+    ],
+    "technologies": [
+      "procedural-generation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "sierpinski-triangle"
+  },
+  {
+    "en": "Vertex Shader",
+    "zh": "顶点着色器",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "webgl"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "vertex-shader"
+  },
+  {
+    "en": "Fragment Shader",
+    "zh": "片元着色器",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "webgl"
+    ],
+    "types": [
+      "component"
+    ],
+    "aliases": [
+      "Pixel Shader"
+    ],
+    "id": "fragment-shader"
+  },
+  {
+    "en": "Geometry Shader",
+    "zh": "几何着色器",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "geometry-shader"
+  },
+  {
+    "en": "Compute Shader",
+    "zh": "计算着色器",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2",
+      "graphics-compute-shader"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "compute-shader"
+  },
+  {
+    "en": "Hull Shader",
+    "zh": "外壳着色器",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "hull-shader"
+  },
+  {
+    "en": "Domain Shader",
+    "zh": "域着色器",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "domain-shader"
+  },
+  {
+    "en": "Mesh Shader",
+    "zh": "网格着色器",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "mesh-shader"
+  }
+]

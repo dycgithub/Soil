@@ -1,0 +1,1167 @@
+[
+  {
+    "en": "Tutte Embedding",
+    "zh": "图特嵌入",
+    "domains": [
+      "graphics-6",
+      "graphics-25",
+      "cs-27",
+      "cs-16"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "tutte-embedding"
+  },
+  {
+    "en": "Möbius Transformation",
+    "zh": "莫比乌斯变换",
+    "domains": [
+      "graphics-6",
+      "graphics-25",
+      "cs-27",
+      "cs-16"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "mobius-transformation"
+  },
+  {
+    "en": "Weiler-Atherton Clipping",
+    "zh": "韦勒–阿瑟顿裁剪",
+    "domains": [
+      "graphics-6",
+      "graphics-25",
+      "cs-27",
+      "cs-16"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "weiler-atherton-clipping"
+  },
+  {
+    "en": "Cyrus-Beck Clipping",
+    "zh": "赛勒斯–贝克裁剪",
+    "domains": [
+      "graphics-6",
+      "graphics-25",
+      "cs-27",
+      "cs-16"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "cyrus-beck-clipping"
+  },
+  {
+    "en": "Greiner-Hormann Clipping",
+    "zh": "格莱纳–霍曼裁剪",
+    "domains": [
+      "graphics-6",
+      "graphics-25",
+      "cs-27",
+      "cs-16"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "greiner-hormann-clipping"
+  },
+  {
+    "en": "Bézier Clipping",
+    "zh": "贝塞尔裁剪",
+    "domains": [
+      "graphics-6",
+      "graphics-25",
+      "cs-27",
+      "cs-16"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "bezier-clipping"
+  },
+  {
+    "en": "Surface Fitting",
+    "zh": "曲面拟合",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "surface-fitting"
+  },
+  {
+    "en": "Curve Fitting",
+    "zh": "曲线拟合",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "curve-fitting"
+  },
+  {
+    "en": "Knot Insertion",
+    "zh": "节点插入",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "knot-insertion"
+  },
+  {
+    "en": "Knot Removal",
+    "zh": "节点移除",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "knot-removal"
+  },
+  {
+    "en": "Degree Elevation",
+    "zh": "升阶",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "degree-elevation"
+  },
+  {
+    "en": "Degree Reduction",
+    "zh": "降阶",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "degree-reduction"
+  },
+  {
+    "en": "Point Cloud Registration",
+    "zh": "点云配准",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "point-cloud-registration"
+  },
+  {
+    "en": "Normal Estimation",
+    "zh": "法线估计",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "normal-estimation"
+  },
+  {
+    "en": "Outlier Removal",
+    "zh": "离群点移除",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "outlier-removal"
+  },
+  {
+    "en": "Voxel Grid Downsampling",
+    "zh": "体素网格降采样",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "voxel-grid-downsampling"
+  },
+  {
+    "en": "Mesh Denoising",
+    "zh": "网格去噪",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "mesh-denoising"
+  },
+  {
+    "en": "Mesh Repair",
+    "zh": "网格修复",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "mesh-repair"
+  },
+  {
+    "en": "Hole Filling",
+    "zh": "孔洞填补",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "hole-filling"
+  },
+  {
+    "en": "Mesh Segmentation",
+    "zh": "网格分割",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "mesh-segmentation"
+  },
+  {
+    "en": "Quad Remeshing",
+    "zh": "四边形重网格化",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "quad-remeshing"
+  },
+  {
+    "en": "Isotropic Remeshing",
+    "zh": "各向同性重网格化",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "isotropic-remeshing"
+  },
+  {
+    "en": "Anisotropic Remeshing",
+    "zh": "各向异性重网格化",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "anisotropic-remeshing"
+  },
+  {
+    "en": "Mesh Fairing",
+    "zh": "网格光顺",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "mesh-fairing"
+  },
+  {
+    "en": "Adaptive Tessellation",
+    "zh": "自适应曲面细分",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "adaptive-tessellation"
+  },
+  {
+    "en": "Crack Stitching",
+    "zh": "裂缝缝合",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "crack-stitching"
+  },
+  {
+    "en": "Normal Averaging",
+    "zh": "法线平均",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "normal-averaging"
+  },
+  {
+    "en": "Area-Weighted Normals",
+    "zh": "面积加权法线",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "area-weighted-normals"
+  },
+  {
+    "en": "Angle-Weighted Normals",
+    "zh": "角度加权法线",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "angle-weighted-normals"
+  },
+  {
+    "en": "Conformal Mapping",
+    "zh": "保角映射",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "conformal-mapping"
+  },
+  {
+    "en": "Area-Preserving Mapping",
+    "zh": "保面积映射",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "area-preserving-mapping"
+  },
+  {
+    "en": "Barycentric Interpolation",
+    "zh": "重心插值",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "barycentric-interpolation"
+  },
+  {
+    "en": "Mean Value Coordinates",
+    "zh": "均值坐标",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "mean-value-coordinates"
+  },
+  {
+    "en": "Harmonic Coordinates",
+    "zh": "调和坐标",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "harmonic-coordinates"
+  },
+  {
+    "en": "Green Coordinates",
+    "zh": "格林坐标",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "green-coordinates"
+  },
+  {
+    "en": "Cage-Based Deformation",
+    "zh": "基于控制笼的形变",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "cage-based-deformation"
+  },
+  {
+    "en": "Mesh Compression",
+    "zh": "网格压缩",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "mesh-compression"
+  },
+  {
+    "en": "Progressive Mesh",
+    "zh": "渐进网格",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "progressive-mesh"
+  },
+  {
+    "en": "Vertex Clustering",
+    "zh": "顶点聚类",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "vertex-clustering"
+  },
+  {
+    "en": "Vertex Split",
+    "zh": "顶点分裂",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "vertex-split"
+  },
+  {
+    "en": "Convex Decomposition",
+    "zh": "凸分解",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "convex-decomposition"
+  },
+  {
+    "en": "Approximate Convex Decomposition",
+    "zh": "近似凸分解",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "approximate-convex-decomposition"
+  },
+  {
+    "en": "Polygon Offset",
+    "zh": "多边形偏移",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "polygon-offset"
+  },
+  {
+    "en": "Digital Image Processing",
+    "zh": "数字图像处理",
+    "domains": [
+      "graphics-16"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "digital-image-processing"
+  },
+  {
+    "en": "Image Restoration",
+    "zh": "图像复原",
+    "domains": [
+      "graphics-16"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "image-restoration"
+  },
+  {
+    "en": "Image Degradation",
+    "zh": "图像退化",
+    "domains": [
+      "graphics-16"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "image-degradation"
+  },
+  {
+    "en": "Image Formation",
+    "zh": "图像形成",
+    "domains": [
+      "graphics-16"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "image-formation"
+  },
+  {
+    "en": "Inverse Problem",
+    "zh": "逆问题",
+    "domains": [
+      "graphics-16"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "inverse-problem"
+  },
+  {
+    "en": "Ill-Posed Problem",
+    "zh": "不适定问题",
+    "domains": [
+      "graphics-16"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "ill-posed-problem"
+  },
+  {
+    "en": "Regularization",
+    "zh": "正则化",
+    "domains": [
+      "graphics-16"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "regularization"
+  },
+  {
+    "en": "Line Spread Function",
+    "zh": "线扩散函数",
+    "domains": [
+      "graphics-16"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "line-spread-function"
+  },
+  {
+    "en": "Edge Spread Function",
+    "zh": "边缘扩散函数",
+    "domains": [
+      "graphics-16"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "edge-spread-function"
+  },
+  {
+    "en": "Phase Transfer Function",
+    "zh": "相位传递函数",
+    "domains": [
+      "graphics-16"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "phase-transfer-function"
+  },
+  {
+    "en": "Spatial Domain",
+    "zh": "空间域",
+    "domains": [
+      "graphics-16"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "spatial-domain"
+  },
+  {
+    "en": "Frequency Domain",
+    "zh": "频域",
+    "domains": [
+      "graphics-16"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "frequency-domain"
+  },
+  {
+    "en": "Frequency Spectrum",
+    "zh": "频谱",
+    "domains": [
+      "graphics-16"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "frequency-spectrum"
+  },
+  {
+    "en": "Amplitude Spectrum",
+    "zh": "幅度谱",
+    "domains": [
+      "graphics-16"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "amplitude-spectrum"
+  },
+  {
+    "en": "Power Spectrum",
+    "zh": "功率谱",
+    "domains": [
+      "graphics-16"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "power-spectrum"
+  },
+  {
+    "en": "Phase Spectrum",
+    "zh": "相位谱",
+    "domains": [
+      "graphics-16"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "phase-spectrum"
+  },
+  {
+    "en": "Fourier Transform",
+    "zh": "傅里叶变换",
+    "domains": [
+      "graphics-16"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "fourier-transform"
+  },
+  {
+    "en": "Discrete Fourier Transform",
+    "zh": "离散傅里叶变换",
+    "domains": [
+      "graphics-16"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "DFT"
+    ],
+    "id": "discrete-fourier-transform"
+  },
+  {
+    "en": "Inverse Fourier Transform",
+    "zh": "逆傅里叶变换",
+    "domains": [
+      "graphics-16",
+      "graphics-26",
+      "cs-16"
+    ],
+    "technologies": [
+      "computer-graphics",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "inverse-fourier-transform"
+  },
+  {
+    "en": "Fast Fourier Transform",
+    "zh": "快速傅里叶变换",
+    "domains": [
+      "graphics-16",
+      "graphics-26",
+      "cs-16"
+    ],
+    "technologies": [
+      "computer-graphics",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "aliases": [
+      "FFT"
+    ],
+    "id": "fast-fourier-transform"
+  },
+  {
+    "en": "Discrete Cosine Transform",
+    "zh": "离散余弦变换",
+    "domains": [
+      "graphics-16"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "DCT"
+    ],
+    "id": "discrete-cosine-transform"
+  },
+  {
+    "en": "Discrete Wavelet Transform",
+    "zh": "离散小波变换",
+    "domains": [
+      "graphics-16"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "discrete-wavelet-transform"
+  },
+  {
+    "en": "Haar Wavelet",
+    "zh": "哈尔小波",
+    "domains": [
+      "graphics-16"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "haar-wavelet"
+  },
+  {
+    "en": "Gabor Transform",
+    "zh": "伽博变换",
+    "domains": [
+      "graphics-16"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gabor-transform"
+  },
+  {
+    "en": "Radon Transform",
+    "zh": "拉东变换",
+    "domains": [
+      "graphics-16"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "radon-transform"
+  },
+  {
+    "en": "Convolution Theorem",
+    "zh": "卷积定理",
+    "domains": [
+      "graphics-16"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "convolution-theorem"
+  },
+  {
+    "en": "Sampling Theorem",
+    "zh": "采样定理",
+    "domains": [
+      "graphics-16"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "sampling-theorem"
+  },
+  {
+    "en": "Nyquist Frequency",
+    "zh": "奈奎斯特频率",
+    "domains": [
+      "graphics-16"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "nyquist-frequency"
+  },
+  {
+    "en": "Band-Limited Signal",
+    "zh": "带限信号",
+    "domains": [
+      "graphics-16"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "band-limited-signal"
+  },
+  {
+    "en": "Spectral Leakage",
+    "zh": "频谱泄漏",
+    "domains": [
+      "graphics-16"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "spectral-leakage"
+  },
+  {
+    "en": "Gibbs Phenomenon",
+    "zh": "吉布斯现象",
+    "domains": [
+      "graphics-16"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gibbs-phenomenon"
+  },
+  {
+    "en": "Spatial Resolution",
+    "zh": "空间分辨率",
+    "domains": [
+      "graphics-16"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "spatial-resolution"
+  },
+  {
+    "en": "Temporal Resolution",
+    "zh": "时间分辨率",
+    "domains": [
+      "graphics-16"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "temporal-resolution"
+  },
+  {
+    "en": "Subpixel Accuracy",
+    "zh": "亚像素精度",
+    "domains": [
+      "graphics-16"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "subpixel-accuracy"
+  },
+  {
+    "en": "Subpixel Shift",
+    "zh": "亚像素位移",
+    "domains": [
+      "graphics-16"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "subpixel-shift"
+  },
+  {
+    "en": "Sampling Grid",
+    "zh": "采样网格",
+    "domains": [
+      "graphics-16"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "sampling-grid"
+  },
+  {
+    "en": "Pixel Footprint",
+    "zh": "像素覆盖域",
+    "domains": [
+      "graphics-16"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pixel-footprint"
+  }
+]

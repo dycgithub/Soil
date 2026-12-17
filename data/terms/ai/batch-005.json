@@ -1,0 +1,1145 @@
+[
+  {
+    "en": "Path Replanning Trigger",
+    "zh": "路径重规划触发条件",
+    "domains": [
+      "ai-29"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "path-replanning-trigger"
+  },
+  {
+    "en": "Navmesh Streaming",
+    "zh": "导航网格流式加载",
+    "domains": [
+      "ai-29"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "navmesh-streaming"
+  },
+  {
+    "en": "Dynamic Navmesh Update",
+    "zh": "动态导航网格更新",
+    "domains": [
+      "ai-29"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "dynamic-navmesh-update"
+  },
+  {
+    "en": "Navigation Obstacle Carving",
+    "zh": "导航障碍雕刻",
+    "domains": [
+      "ai-29"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "navigation-obstacle-carving"
+  },
+  {
+    "en": "Path Following Controller",
+    "zh": "路径跟随控制器",
+    "domains": [
+      "ai-29"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "path-following-controller"
+  },
+  {
+    "en": "Steering Controller",
+    "zh": "转向控制器",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "steering-controller"
+  },
+  {
+    "en": "AI LOD",
+    "zh": "AI细节层级",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "ai-lod"
+  },
+  {
+    "en": "AI Update Budget",
+    "zh": "AI更新预算",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "ai-update-budget"
+  },
+  {
+    "en": "AI Tick Rate",
+    "zh": "AI更新频率",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "ai-tick-rate"
+  },
+  {
+    "en": "AI Perception Budget",
+    "zh": "AI感知预算",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "ai-perception-budget"
+  },
+  {
+    "en": "AI Agent Pool",
+    "zh": "AI智能体对象池",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "ai-agent-pool"
+  },
+  {
+    "en": "AI Spawn Manager",
+    "zh": "AI生成管理器",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "ai-spawn-manager"
+  },
+  {
+    "en": "AI Debug Visualization",
+    "zh": "AI调试可视化",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "ai-debug-visualization"
+  },
+  {
+    "en": "Behavior Trace",
+    "zh": "行为追踪",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "behavior-trace"
+  },
+  {
+    "en": "AI Scenario Testing",
+    "zh": "AI场景测试",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "ai-scenario-testing"
+  },
+  {
+    "en": "AI Bot Testing",
+    "zh": "AI机器人测试",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "ai-bot-testing"
+  },
+  {
+    "en": "Deterministic Bot",
+    "zh": "确定性游戏机器人",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "deterministic-bot"
+  },
+  {
+    "en": "Navigation Test Agent",
+    "zh": "导航测试智能体",
+    "domains": [
+      "ai-29"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "navigation-test-agent"
+  },
+  {
+    "en": "Bot Path Validation",
+    "zh": "游戏机器人路径验证",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "bot-path-validation"
+  },
+  {
+    "en": "Agent Simulation Harness",
+    "zh": "智能体模拟测试框架",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "agent-simulation-harness"
+  },
+  {
+    "en": "Intelligent Agent",
+    "zh": "智能体",
+    "domains": [
+      "ai-ai-agent"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "intelligent-agent"
+  },
+  {
+    "en": "Rational Agent",
+    "zh": "理性智能体",
+    "domains": [
+      "ai-ai-agent"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "rational-agent"
+  },
+  {
+    "en": "AI Alignment",
+    "zh": "人工智能对齐",
+    "domains": [
+      "ai-19"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "ai-alignment"
+  },
+  {
+    "en": "Explainable AI",
+    "zh": "可解释人工智能",
+    "domains": [
+      "ai-4"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "explainable-ai"
+  },
+  {
+    "en": "Interpretable Machine Learning",
+    "zh": "可解释机器学习",
+    "domains": [
+      "ai-4"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "interpretable-machine-learning"
+  },
+  {
+    "en": "Responsible AI",
+    "zh": "负责任人工智能",
+    "domains": [
+      "ai-4"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "principle"
+    ],
+    "id": "responsible-ai"
+  },
+  {
+    "en": "AI Safety",
+    "zh": "人工智能安全",
+    "domains": [
+      "ai-4"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "ai-safety"
+  },
+  {
+    "en": "Symbolic AI",
+    "zh": "符号人工智能",
+    "domains": [
+      "ai-4"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "symbolic-ai"
+  },
+  {
+    "en": "Hybrid AI",
+    "zh": "混合式人工智能",
+    "domains": [
+      "ai-4"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "hybrid-ai"
+  },
+  {
+    "en": "Knowledge Representation",
+    "zh": "知识表示",
+    "domains": [
+      "ai-5"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "knowledge-representation"
+  },
+  {
+    "en": "Knowledge Graph",
+    "zh": "知识图谱",
+    "domains": [
+      "ai-5"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "knowledge-graph"
+  },
+  {
+    "en": "Upper Ontology",
+    "zh": "顶层本体",
+    "domains": [
+      "ai-5"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "upper-ontology"
+  },
+  {
+    "en": "Domain Ontology",
+    "zh": "领域本体",
+    "domains": [
+      "ai-5"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "domain-ontology"
+  },
+  {
+    "en": "Semantic Network",
+    "zh": "语义网络",
+    "domains": [
+      "ai-5"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "semantic-network"
+  },
+  {
+    "en": "Conceptual Graph",
+    "zh": "概念图",
+    "domains": [
+      "ai-5"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "conceptual-graph"
+  },
+  {
+    "en": "Frame Representation",
+    "zh": "框架表示",
+    "domains": [
+      "ai-5"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "frame-representation"
+  },
+  {
+    "en": "Semantic Frame",
+    "zh": "语义框架",
+    "domains": [
+      "ai-5"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "semantic-frame"
+  },
+  {
+    "en": "Semantic Web",
+    "zh": "语义网",
+    "domains": [
+      "ai-5"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "semantic-web"
+  },
+  {
+    "en": "Description Logic",
+    "zh": "描述逻辑",
+    "domains": [
+      "ai-5"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "description-logic"
+  },
+  {
+    "en": "First-Order Logic",
+    "zh": "一阶逻辑",
+    "domains": [
+      "ai-5",
+      "mathematical-logic",
+      "logic-foundations"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "first-order-logic"
+  },
+  {
+    "en": "Propositional Logic",
+    "zh": "命题逻辑",
+    "domains": [
+      "ai-5",
+      "mathematical-logic",
+      "logic-foundations"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "propositional-logic"
+  },
+  {
+    "en": "Predicate Logic",
+    "zh": "谓词逻辑",
+    "domains": [
+      "ai-5",
+      "mathematical-logic",
+      "logic-foundations"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "predicate-logic"
+  },
+  {
+    "en": "Horn Clause",
+    "zh": "霍恩子句",
+    "domains": [
+      "ai-5"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "horn-clause"
+  },
+  {
+    "en": "Production Rule",
+    "zh": "产生式规则",
+    "domains": [
+      "ai-5"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "production-rule"
+  },
+  {
+    "en": "Rule-Based System",
+    "zh": "基于规则的系统",
+    "domains": [
+      "ai-6"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "rule-based-system"
+  },
+  {
+    "en": "Expert System",
+    "zh": "专家系统",
+    "domains": [
+      "ai-6"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "expert-system"
+  },
+  {
+    "en": "Inference Engine",
+    "zh": "推理机",
+    "domains": [
+      "ai-6"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "inference-engine"
+  },
+  {
+    "en": "Knowledge Acquisition",
+    "zh": "知识获取",
+    "domains": [
+      "ai-6"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "knowledge-acquisition"
+  },
+  {
+    "en": "Knowledge Elicitation",
+    "zh": "知识启发",
+    "domains": [
+      "ai-6"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "knowledge-elicitation"
+  },
+  {
+    "en": "Knowledge Engineering",
+    "zh": "知识工程",
+    "domains": [
+      "ai-6"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "knowledge-engineering"
+  },
+  {
+    "en": "Knowledge Base Editor",
+    "zh": "知识库编辑器",
+    "domains": [
+      "ai-6"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "knowledge-base-editor"
+  },
+  {
+    "en": "Unification",
+    "zh": "合一",
+    "domains": [
+      "ai-8"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "unification"
+  },
+  {
+    "en": "Resolution Principle",
+    "zh": "归结原理",
+    "domains": [
+      "ai-8"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "resolution-principle"
+  },
+  {
+    "en": "Modus Ponens",
+    "zh": "肯定前件",
+    "domains": [
+      "ai-8",
+      "mathematical-logic",
+      "logic-foundations"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "principle"
+    ],
+    "id": "modus-ponens"
+  },
+  {
+    "en": "Modus Tollens",
+    "zh": "否定后件",
+    "domains": [
+      "ai-8",
+      "logic-foundations"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "principle"
+    ],
+    "id": "modus-tollens"
+  },
+  {
+    "en": "Nonmonotonic Reasoning",
+    "zh": "非单调推理",
+    "domains": [
+      "ai-8"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "nonmonotonic-reasoning"
+  },
+  {
+    "en": "Default Logic",
+    "zh": "缺省逻辑",
+    "domains": [
+      "ai-8"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "default-logic"
+  },
+  {
+    "en": "Circumscription",
+    "zh": "限界理论",
+    "domains": [
+      "ai-8"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "circumscription"
+  },
+  {
+    "en": "Truth Maintenance System",
+    "zh": "真值维护系统",
+    "domains": [
+      "ai-8"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "truth-maintenance-system"
+  },
+  {
+    "en": "Assumption-Based Truth Maintenance System",
+    "zh": "基于假设的真值维护系统",
+    "domains": [
+      "ai-8"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "assumption-based-truth-maintenance-system"
+  },
+  {
+    "en": "Constraint Satisfaction Problem",
+    "zh": "约束满足问题",
+    "domains": [
+      "ai-7"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "constraint-satisfaction-problem"
+  },
+  {
+    "en": "State-Space Representation",
+    "zh": "状态空间表示",
+    "domains": [
+      "ai-7"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "state-space-representation"
+  },
+  {
+    "en": "HTN Planning",
+    "zh": "HTN规划",
+    "domains": [
+      "ai-28"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "htn-planning"
+  },
+  {
+    "en": "Planning Graph",
+    "zh": "规划图",
+    "domains": [
+      "ai-28"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "planning-graph"
+  },
+  {
+    "en": "Plan Recognition",
+    "zh": "计划识别",
+    "domains": [
+      "ai-28"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "plan-recognition"
+  },
+  {
+    "en": "Scheduling",
+    "zh": "调度",
+    "domains": [
+      "ai-28"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "scheduling"
+  },
+  {
+    "en": "Partial-Order Reduction",
+    "zh": "偏序约简",
+    "domains": [
+      "ai-7"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "partial-order-reduction"
+  },
+  {
+    "en": "Natural Language Processing",
+    "zh": "自然语言处理",
+    "domains": [
+      "ai-17"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "natural-language-processing"
+  },
+  {
+    "en": "Natural Language Understanding",
+    "zh": "自然语言理解",
+    "domains": [
+      "ai-17"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "natural-language-understanding"
+  },
+  {
+    "en": "Natural Language Generation",
+    "zh": "自然语言生成",
+    "domains": [
+      "ai-17"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "natural-language-generation"
+  },
+  {
+    "en": "Computational Linguistics",
+    "zh": "计算语言学",
+    "domains": [
+      "ai-17"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "computational-linguistics"
+  },
+  {
+    "en": "Text Normalization",
+    "zh": "文本规范化",
+    "domains": [
+      "ai-17"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "text-normalization"
+  },
+  {
+    "en": "Word Segmentation",
+    "zh": "分词",
+    "domains": [
+      "ai-17"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "word-segmentation"
+  },
+  {
+    "en": "Tokenization",
+    "zh": "分词编码",
+    "domains": [
+      "ai-17"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "tokenization"
+  },
+  {
+    "en": "Subword Tokenization",
+    "zh": "子词切分",
+    "domains": [
+      "ai-17"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "subword-tokenization"
+  },
+  {
+    "en": "Byte-Pair Encoding",
+    "zh": "字节对编码",
+    "domains": [
+      "ai-17"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "byte-pair-encoding"
+  },
+  {
+    "en": "WordPiece",
+    "zh": "WordPiece分词",
+    "domains": [
+      "ai-17"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "wordpiece"
+  },
+  {
+    "en": "Unigram Language Model Tokenization",
+    "zh": "一元语言模型分词",
+    "domains": [
+      "ai-17"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "unigram-language-model-tokenization"
+  },
+  {
+    "en": "Part-of-Speech Tagging",
+    "zh": "词性标注",
+    "domains": [
+      "ai-17"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "part-of-speech-tagging"
+  },
+  {
+    "en": "Named Entity Recognition",
+    "zh": "命名实体识别",
+    "domains": [
+      "ai-17"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "named-entity-recognition"
+  }
+]

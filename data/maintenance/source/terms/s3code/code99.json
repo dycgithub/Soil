@@ -1,0 +1,11 @@
+[
+{"id": "process-supervisor", "en": "Process Supervisor", "zh": "进程监管器", "domains": ["18操作系统"], "types": ["concept"], "technologies": ["c"]},
+{"id": "service-unit", "en": "Service Unit", "zh": "服务单元", "domains": ["18操作系统"], "types": ["concept"], "technologies": ["c"]},
+{"id": "unit-dependency", "en": "Unit Dependency", "zh": "单元依赖", "domains": ["18操作系统"], "types": ["concept"], "technologies": ["c"]},
+{"id": "restart-policy", "en": "Restart Policy", "zh": "重启策略", "domains": ["18操作系统"], "types": ["concept"], "technologies": ["c"]},
+{"id": "resource-limit", "en": "Resource Limit", "zh": "资源限制", "domains": ["18操作系统"], "types": ["concept"], "technologies": ["c"]},
+{"id": "file-descriptor-limit", "en": "File Descriptor Limit", "zh": "文件描述符限制", "domains": ["18操作系统"], "types": ["concept"], "technologies": ["c"]},
+{"id": "core-limit", "en": "Core Limit", "zh": "核心转储限制", "domains": ["18操作系统"], "types": ["concept"], "technologies": ["c"]},
+{"id": "process-priority", "en": "Process Priority", "zh": "进程优先级", "domains": ["18操作系统"], "types": ["concept"], "technologies": ["c"]},
+{"id": "cpu-quota", "en": "CPU Quota", "zh": "CPU配额", "domains": ["18操作系统"], "types": ["concept"], "technologies": ["c"]}
+]

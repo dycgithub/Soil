@@ -1,0 +1,976 @@
+[
+  {
+    "en": "Cost of Delay",
+    "zh": "延迟成本",
+    "domains": [
+      "industry-51"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cost-of-delay"
+  },
+  {
+    "en": "Weighted Shortest Job First",
+    "zh": "加权最短作业优先",
+    "domains": [
+      "industry-51"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "weighted-shortest-job-first"
+  },
+  {
+    "en": "RICE Scoring",
+    "zh": "覆盖影响信心工作量评分法",
+    "domains": [
+      "industry-51"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "rice-scoring"
+  },
+  {
+    "en": "ICE Scoring",
+    "zh": "影响信心易实施性评分法",
+    "domains": [
+      "industry-51"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "ice-scoring"
+  },
+  {
+    "en": "Buy a Feature",
+    "zh": "购买功能排序法",
+    "domains": [
+      "industry-51"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "buy-a-feature"
+  },
+  {
+    "en": "Opportunity Scoring",
+    "zh": "机会评分",
+    "domains": [
+      "industry-51"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "opportunity-scoring"
+  },
+  {
+    "en": "Feature Culling",
+    "zh": "功能裁剪",
+    "domains": [
+      "industry-51"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "feature-culling"
+  },
+  {
+    "en": "Time and Materials",
+    "zh": "工时与材料计费",
+    "domains": [
+      "industry-51"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "time-and-materials"
+  },
+  {
+    "en": "Fixed-price Contract",
+    "zh": "固定总价合同",
+    "domains": [
+      "industry-51"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "fixed-price-contract"
+  },
+  {
+    "en": "Minimum Marketable Feature",
+    "zh": "最小可销售特性",
+    "domains": [
+      "industry-51"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "minimum-marketable-feature"
+  },
+  {
+    "en": "Minimum Lovable Product",
+    "zh": "最小令人喜爱产品",
+    "domains": [
+      "industry-51"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "minimum-lovable-product"
+  },
+  {
+    "en": "Game Publisher",
+    "zh": "游戏发行商",
+    "domains": [
+      "industry-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "game-publisher"
+  },
+  {
+    "en": "Independent Developer",
+    "zh": "独立开发者",
+    "domains": [
+      "industry-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "independent-developer"
+  },
+  {
+    "en": "First-party Developer",
+    "zh": "第一方开发商",
+    "domains": [
+      "industry-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "first-party-developer"
+  },
+  {
+    "en": "Second-party Developer",
+    "zh": "第二方开发商",
+    "domains": [
+      "industry-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "second-party-developer"
+  },
+  {
+    "en": "Third-party Developer",
+    "zh": "第三方开发商",
+    "domains": [
+      "industry-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "third-party-developer"
+  },
+  {
+    "en": "Platform Holder",
+    "zh": "平台方",
+    "domains": [
+      "industry-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "platform-holder"
+  },
+  {
+    "en": "Distributor",
+    "zh": "分销商",
+    "domains": [
+      "industry-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "distributor"
+  },
+  {
+    "en": "Reseller",
+    "zh": "经销商",
+    "domains": [
+      "industry-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "reseller"
+  },
+  {
+    "en": "Retailer",
+    "zh": "零售商",
+    "domains": [
+      "industry-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "retailer"
+  },
+  {
+    "en": "Porting",
+    "zh": "移植",
+    "domains": [
+      "industry-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "porting"
+  },
+  {
+    "en": "Porting Studio",
+    "zh": "移植工作室",
+    "domains": [
+      "industry-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "porting-studio"
+  },
+  {
+    "en": "Localization Vendor",
+    "zh": "本地化供应商",
+    "domains": [
+      "industry-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "localization-vendor"
+  },
+  {
+    "en": "Development Advance",
+    "zh": "开发预付款",
+    "domains": [
+      "industry-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "development-advance"
+  },
+  {
+    "en": "Milestone Payment",
+    "zh": "里程碑付款",
+    "domains": [
+      "industry-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "milestone-payment"
+  },
+  {
+    "en": "Recoupable Advance",
+    "zh": "可回收预付款",
+    "domains": [
+      "industry-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "recoupable-advance"
+  },
+  {
+    "en": "Royalty Statement",
+    "zh": "版税结算单",
+    "domains": [
+      "industry-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "royalty-statement"
+  },
+  {
+    "en": "Royalty Rate",
+    "zh": "版税率",
+    "domains": [
+      "industry-12"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "royalty-rate"
+  },
+  {
+    "en": "Net Receipts",
+    "zh": "净回款",
+    "domains": [
+      "industry-12"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "net-receipts"
+  },
+  {
+    "en": "Gross Receipts",
+    "zh": "总回款",
+    "domains": [
+      "industry-12"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "gross-receipts"
+  },
+  {
+    "en": "Platform Fee",
+    "zh": "平台抽成",
+    "domains": [
+      "industry-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "platform-fee"
+  },
+  {
+    "en": "Distribution Fee",
+    "zh": "分销费",
+    "domains": [
+      "industry-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "distribution-fee"
+  },
+  {
+    "en": "Marketing Budget",
+    "zh": "营销预算",
+    "domains": [
+      "industry-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "marketing-budget"
+  },
+  {
+    "en": "Development Funding",
+    "zh": "开发资金",
+    "domains": [
+      "industry-12"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "development-funding"
+  },
+  {
+    "en": "Production Cost",
+    "zh": "制作成本",
+    "domains": [
+      "industry-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "production-cost"
+  },
+  {
+    "en": "Intellectual Property",
+    "zh": "知识产权",
+    "domains": [
+      "industry-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "IP"
+    ],
+    "id": "intellectual-property"
+  },
+  {
+    "en": "Copyright",
+    "zh": "著作权",
+    "domains": [
+      "industry-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "copyright"
+  },
+  {
+    "en": "Trademark",
+    "zh": "商标",
+    "domains": [
+      "industry-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "trademark"
+  },
+  {
+    "en": "Territory",
+    "zh": "授权地域",
+    "domains": [
+      "industry-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "territory"
+  },
+  {
+    "en": "Exclusive License",
+    "zh": "独占许可",
+    "domains": [
+      "industry-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "exclusive-license"
+  },
+  {
+    "en": "Non-exclusive License",
+    "zh": "非独占许可",
+    "domains": [
+      "industry-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "non-exclusive-license"
+  },
+  {
+    "en": "Sublicense",
+    "zh": "再许可",
+    "domains": [
+      "industry-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sublicense"
+  },
+  {
+    "en": "Merchandising Rights",
+    "zh": "商品化权",
+    "domains": [
+      "industry-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "merchandising-rights"
+  },
+  {
+    "en": "Sequel Rights",
+    "zh": "续作权",
+    "domains": [
+      "industry-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sequel-rights"
+  },
+  {
+    "en": "Right of First Refusal",
+    "zh": "优先购买权",
+    "domains": [
+      "industry-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "right-of-first-refusal"
+  },
+  {
+    "en": "Rights Reversion",
+    "zh": "权利回归",
+    "domains": [
+      "industry-12"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "rights-reversion"
+  },
+  {
+    "en": "Term Sheet",
+    "zh": "投资条款清单",
+    "domains": [
+      "industry-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "term-sheet"
+  },
+  {
+    "en": "Non-disclosure Agreement",
+    "zh": "保密协议",
+    "domains": [
+      "industry-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "NDA"
+    ],
+    "id": "non-disclosure-agreement"
+  },
+  {
+    "en": "End User License Agreement",
+    "zh": "最终用户许可协议",
+    "domains": [
+      "industry-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "EULA"
+    ],
+    "id": "end-user-license-agreement"
+  },
+  {
+    "en": "Terms of Service",
+    "zh": "服务条款",
+    "domains": [
+      "industry-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "terms-of-service"
+  },
+  {
+    "en": "Privacy Policy",
+    "zh": "隐私政策",
+    "domains": [
+      "industry-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "privacy-policy"
+  },
+  {
+    "en": "Distribution Channel",
+    "zh": "分销渠道",
+    "domains": [
+      "industry-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "distribution-channel"
+  },
+  {
+    "en": "Review Copy",
+    "zh": "评测样本",
+    "domains": [
+      "industry-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "review-copy"
+  },
+  {
+    "en": "Press Build",
+    "zh": "媒体版本",
+    "domains": [
+      "industry-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "press-build"
+  },
+  {
+    "en": "Submission Package",
+    "zh": "送审包",
+    "domains": [
+      "industry-12"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "submission-package"
+  },
+  {
+    "en": "Submission Deadline",
+    "zh": "送审截止日期",
+    "domains": [
+      "industry-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "submission-deadline"
+  },
+  {
+    "en": "Resubmission",
+    "zh": "重新送审",
+    "domains": [
+      "industry-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "resubmission"
+  },
+  {
+    "en": "Release Date",
+    "zh": "发售日",
+    "domains": [
+      "industry-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "release-date"
+  },
+  {
+    "en": "Launch Window",
+    "zh": "发售窗口期",
+    "domains": [
+      "industry-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "launch-window"
+  },
+  {
+    "en": "Release Calendar",
+    "zh": "发售日历",
+    "domains": [
+      "industry-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "release-calendar"
+  },
+  {
+    "en": "Street Date",
+    "zh": "零售解禁日",
+    "domains": [
+      "industry-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "street-date"
+  },
+  {
+    "en": "Regional Release",
+    "zh": "区域发行",
+    "domains": [
+      "industry-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "regional-release"
+  },
+  {
+    "en": "Store Approval",
+    "zh": "商店审核通过",
+    "domains": [
+      "industry-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "store-approval"
+  },
+  {
+    "en": "Rating Descriptor",
+    "zh": "分级内容描述符",
+    "domains": [
+      "industry-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "rating-descriptor"
+  },
+  {
+    "en": "Digital Rights Management",
+    "zh": "数字版权管理",
+    "domains": [
+      "industry-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "DRM"
+    ],
+    "id": "digital-rights-management"
+  },
+  {
+    "en": "Product Key",
+    "zh": "产品激活码",
+    "domains": [
+      "industry-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "product-key"
+  },
+  {
+    "en": "Key Activation",
+    "zh": "密钥激活",
+    "domains": [
+      "industry-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "key-activation"
+  },
+  {
+    "en": "Gold Submission",
+    "zh": "最终版本送审",
+    "domains": [
+      "industry-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "gold-submission"
+  },
+  {
+    "en": "Sell-in",
+    "zh": "渠道出货",
+    "domains": [
+      "industry-12"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "sell-in"
+  },
+  {
+    "en": "Sell-through",
+    "zh": "终端售出",
+    "domains": [
+      "industry-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sell-through"
+  },
+  {
+    "en": "Digital Storefront",
+    "zh": "数字商店",
+    "domains": [
+      "industry-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "digital-storefront"
+  },
+  {
+    "en": "Console",
+    "zh": "主机",
+    "domains": [
+      "industry-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "console"
+  },
+  {
+    "en": "Handheld Console",
+    "zh": "掌机",
+    "domains": [
+      "industry-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "handheld-console"
+  },
+  {
+    "en": "Home Console",
+    "zh": "家用主机",
+    "domains": [
+      "industry-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "home-console"
+  },
+  {
+    "en": "Hybrid Console",
+    "zh": "混合式主机",
+    "domains": [
+      "industry-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "hybrid-console"
+  },
+  {
+    "en": "Dedicated Gaming Handheld",
+    "zh": "专用游戏掌机",
+    "domains": [
+      "industry-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "dedicated-gaming-handheld"
+  },
+  {
+    "en": "Arcade Cabinet",
+    "zh": "街机机柜",
+    "domains": [
+      "industry-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "arcade-cabinet"
+  },
+  {
+    "en": "Cloud Gaming",
+    "zh": "云游戏",
+    "domains": [
+      "industry-13"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cloud-gaming"
+  },
+  {
+    "en": "Game Streaming",
+    "zh": "游戏流式传输",
+    "domains": [
+      "industry-13"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "game-streaming"
+  },
+  {
+    "en": "Browser Game",
+    "zh": "浏览器游戏",
+    "domains": [
+      "industry-13",
+      "gamedesign-39"
+    ],
+    "technologies": [],
+    "types": [
+      "concept",
+      "game-tag"
+    ],
+    "id": "browser-game"
+  }
+]

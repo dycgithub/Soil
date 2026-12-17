@@ -1,0 +1,962 @@
+[
+  {
+    "en": "Tmesis",
+    "zh": "插词分割",
+    "domains": [
+      "humanities-13"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "tmesis"
+  },
+  {
+    "en": "Apocope",
+    "zh": "词尾脱落",
+    "domains": [
+      "humanities-13"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "apocope"
+  },
+  {
+    "en": "Aphaeresis",
+    "zh": "词首脱落",
+    "domains": [
+      "humanities-13"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "aphaeresis"
+  },
+  {
+    "en": "Syncope",
+    "zh": "词中省音",
+    "domains": [
+      "humanities-13"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "syncope"
+  },
+  {
+    "en": "Elision",
+    "zh": "省音",
+    "domains": [
+      "humanities-13"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "elision"
+  },
+  {
+    "en": "Epenthesis",
+    "zh": "插音",
+    "domains": [
+      "humanities-13"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "epenthesis"
+  },
+  {
+    "en": "Metathesis",
+    "zh": "音位换位",
+    "domains": [
+      "humanities-13"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "metathesis"
+  },
+  {
+    "en": "Portmanteau",
+    "zh": "混成词",
+    "domains": [
+      "humanities-13"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "portmanteau"
+  },
+  {
+    "en": "Neologism",
+    "zh": "新造词",
+    "domains": [
+      "humanities-13"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "neologism"
+  },
+  {
+    "en": "Palindrome",
+    "zh": "回文",
+    "domains": [
+      "humanities-13"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "palindrome"
+  },
+  {
+    "en": "Ambigram",
+    "zh": "双向图文",
+    "domains": [
+      "humanities-13"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "ambigram"
+  },
+  {
+    "en": "Mondegreen",
+    "zh": "误听词句",
+    "domains": [
+      "humanities-13"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "mondegreen"
+  },
+  {
+    "en": "Eggcorn",
+    "zh": "音近讹用",
+    "domains": [
+      "humanities-13"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "eggcorn"
+  },
+  {
+    "en": "Alliterative Verse",
+    "zh": "头韵诗",
+    "domains": [
+      "humanities-13"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "alliterative-verse"
+  },
+  {
+    "en": "Enjambment",
+    "zh": "跨行",
+    "domains": [
+      "humanities-13"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "enjambment"
+  },
+  {
+    "en": "End-Stopped Line",
+    "zh": "句末停顿诗行",
+    "domains": [
+      "humanities-13"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "end-stopped-line"
+  },
+  {
+    "en": "Caesura",
+    "zh": "行中停顿",
+    "domains": [
+      "humanities-13"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "caesura"
+  },
+  {
+    "en": "Refrain",
+    "zh": "叠句",
+    "domains": [
+      "humanities-13"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "refrain"
+  },
+  {
+    "en": "Slant Rhyme",
+    "zh": "近似韵",
+    "domains": [
+      "humanities-13"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "slant-rhyme"
+  },
+  {
+    "en": "Perfect Rhyme",
+    "zh": "完全韵",
+    "domains": [
+      "humanities-13"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "perfect-rhyme"
+  },
+  {
+    "en": "Internal Rhyme",
+    "zh": "行内韵",
+    "domains": [
+      "humanities-13"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "internal-rhyme"
+  },
+  {
+    "en": "End Rhyme",
+    "zh": "尾韵",
+    "domains": [
+      "humanities-13"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "end-rhyme"
+  },
+  {
+    "en": "Eye Rhyme",
+    "zh": "视觉韵",
+    "domains": [
+      "humanities-13"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "eye-rhyme"
+  },
+  {
+    "en": "Masculine Rhyme",
+    "zh": "阳韵",
+    "domains": [
+      "humanities-13"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "masculine-rhyme"
+  },
+  {
+    "en": "Feminine Rhyme",
+    "zh": "阴韵",
+    "domains": [
+      "humanities-13"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "feminine-rhyme"
+  },
+  {
+    "en": "Identical Rhyme",
+    "zh": "同音韵",
+    "domains": [
+      "humanities-13"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "identical-rhyme"
+  },
+  {
+    "en": "Monorhyme",
+    "zh": "一韵到底",
+    "domains": [
+      "humanities-13"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "monorhyme"
+  },
+  {
+    "en": "Enclosed Rhyme",
+    "zh": "抱韵",
+    "domains": [
+      "humanities-13"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "enclosed-rhyme"
+  },
+  {
+    "en": "Alternate Rhyme",
+    "zh": "交韵",
+    "domains": [
+      "humanities-13"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "alternate-rhyme"
+  },
+  {
+    "en": "Chain Rhyme",
+    "zh": "连锁韵",
+    "domains": [
+      "humanities-13"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "chain-rhyme"
+  },
+  {
+    "en": "Rhyming Couplet",
+    "zh": "押韵对句",
+    "domains": [
+      "humanities-13"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "rhyming-couplet"
+  },
+  {
+    "en": "Rhyme Scheme",
+    "zh": "韵式",
+    "domains": [
+      "humanities-13"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "rhyme-scheme"
+  },
+  {
+    "en": "Prosody",
+    "zh": "诗律",
+    "domains": [
+      "humanities-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "prosody"
+  },
+  {
+    "en": "Metrical Foot",
+    "zh": "音步",
+    "domains": [
+      "humanities-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "metrical-foot"
+  },
+  {
+    "en": "Iamb",
+    "zh": "抑扬格",
+    "domains": [
+      "humanities-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "iamb"
+  },
+  {
+    "en": "Trochee",
+    "zh": "扬抑格",
+    "domains": [
+      "humanities-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "trochee"
+  },
+  {
+    "en": "Anapest",
+    "zh": "抑抑扬格",
+    "domains": [
+      "humanities-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "anapest"
+  },
+  {
+    "en": "Dactyl",
+    "zh": "扬抑抑格",
+    "domains": [
+      "humanities-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "dactyl"
+  },
+  {
+    "en": "Spondee",
+    "zh": "扬扬格",
+    "domains": [
+      "humanities-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "spondee"
+  },
+  {
+    "en": "Pyrrhic",
+    "zh": "抑抑格",
+    "domains": [
+      "humanities-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "pyrrhic"
+  },
+  {
+    "en": "Amphibrach",
+    "zh": "抑扬抑格",
+    "domains": [
+      "humanities-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "amphibrach"
+  },
+  {
+    "en": "Monometer",
+    "zh": "单音步诗行",
+    "domains": [
+      "humanities-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "monometer"
+  },
+  {
+    "en": "Dimeter",
+    "zh": "双音步诗行",
+    "domains": [
+      "humanities-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "dimeter"
+  },
+  {
+    "en": "Trimeter",
+    "zh": "三音步诗行",
+    "domains": [
+      "humanities-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "trimeter"
+  },
+  {
+    "en": "Tetrameter",
+    "zh": "四音步诗行",
+    "domains": [
+      "humanities-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tetrameter"
+  },
+  {
+    "en": "Pentameter",
+    "zh": "五音步诗行",
+    "domains": [
+      "humanities-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "pentameter"
+  },
+  {
+    "en": "Hexameter",
+    "zh": "六音步诗行",
+    "domains": [
+      "humanities-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "hexameter"
+  },
+  {
+    "en": "Heptameter",
+    "zh": "七音步诗行",
+    "domains": [
+      "humanities-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "heptameter"
+  },
+  {
+    "en": "Octameter",
+    "zh": "八音步诗行",
+    "domains": [
+      "humanities-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "octameter"
+  },
+  {
+    "en": "Iambic Pentameter",
+    "zh": "五音步抑扬格",
+    "domains": [
+      "humanities-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "iambic-pentameter"
+  },
+  {
+    "en": "Dactylic Hexameter",
+    "zh": "六音步扬抑抑格",
+    "domains": [
+      "humanities-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "dactylic-hexameter"
+  },
+  {
+    "en": "Alexandrine",
+    "zh": "亚历山大诗行",
+    "domains": [
+      "humanities-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "alexandrine"
+  },
+  {
+    "en": "Sprung Rhythm",
+    "zh": "跳跃律",
+    "domains": [
+      "humanities-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sprung-rhythm"
+  },
+  {
+    "en": "Syllabic Verse",
+    "zh": "音节体诗",
+    "domains": [
+      "humanities-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "syllabic-verse"
+  },
+  {
+    "en": "Accentual Verse",
+    "zh": "重音体诗",
+    "domains": [
+      "humanities-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "accentual-verse"
+  },
+  {
+    "en": "Accentual-Syllabic Verse",
+    "zh": "重音音节体诗",
+    "domains": [
+      "humanities-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "accentual-syllabic-verse"
+  },
+  {
+    "en": "Quantitative Verse",
+    "zh": "长短音诗",
+    "domains": [
+      "humanities-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "quantitative-verse"
+  },
+  {
+    "en": "Catalexis",
+    "zh": "诗行缺尾",
+    "domains": [
+      "humanities-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "catalexis"
+  },
+  {
+    "en": "Volta",
+    "zh": "诗意转折",
+    "domains": [
+      "humanities-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "volta"
+  },
+  {
+    "en": "Stanza",
+    "zh": "诗节",
+    "domains": [
+      "humanities-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "stanza"
+  },
+  {
+    "en": "Canto",
+    "zh": "诗章",
+    "domains": [
+      "humanities-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "canto"
+  },
+  {
+    "en": "Freewriting",
+    "zh": "自由写作",
+    "domains": [
+      "humanities-9"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "freewriting"
+  },
+  {
+    "en": "Automatic Writing",
+    "zh": "自动写作",
+    "domains": [
+      "humanities-9"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "automatic-writing"
+  },
+  {
+    "en": "Stream of Consciousness",
+    "zh": "意识流",
+    "domains": [
+      "humanities-9"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "stream-of-consciousness"
+  },
+  {
+    "en": "Writing Prompt",
+    "zh": "写作提示",
+    "domains": [
+      "humanities-9"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "writing-prompt"
+  },
+  {
+    "en": "Constrained Writing",
+    "zh": "限制写作",
+    "domains": [
+      "humanities-9"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "constrained-writing"
+  },
+  {
+    "en": "Lipogram",
+    "zh": "避字文",
+    "domains": [
+      "humanities-9"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "lipogram"
+  },
+  {
+    "en": "Found Poetry",
+    "zh": "拾得诗",
+    "domains": [
+      "humanities-9"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "found-poetry"
+  },
+  {
+    "en": "Erasure Poetry",
+    "zh": "删抹诗",
+    "domains": [
+      "humanities-9"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "erasure-poetry"
+  },
+  {
+    "en": "Collaborative Writing",
+    "zh": "协作写作",
+    "domains": [
+      "humanities-9"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "collaborative-writing"
+  },
+  {
+    "en": "Flash Fiction",
+    "zh": "闪小说",
+    "domains": [
+      "humanities-9"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "flash-fiction"
+  },
+  {
+    "en": "Six-Word Story",
+    "zh": "六词故事",
+    "domains": [
+      "humanities-9"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "six-word-story"
+  },
+  {
+    "en": "Epistolary Fiction",
+    "zh": "书信体小说",
+    "domains": [
+      "humanities-9"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "epistolary-fiction"
+  },
+  {
+    "en": "Autofiction",
+    "zh": "自传虚构",
+    "domains": [
+      "humanities-9"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "autofiction"
+  },
+  {
+    "en": "Intertextuality",
+    "zh": "互文性",
+    "domains": [
+      "humanities-10"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "intertextuality"
+  },
+  {
+    "en": "Defamiliarization",
+    "zh": "陌生化",
+    "domains": [
+      "humanities-10"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "defamiliarization"
+  },
+  {
+    "en": "Literariness",
+    "zh": "文学性",
+    "domains": [
+      "humanities-10"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "literariness"
+  },
+  {
+    "en": "Ambiguity",
+    "zh": "含混",
+    "domains": [
+      "humanities-10"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ambiguity"
+  },
+  {
+    "en": "Intentional Fallacy",
+    "zh": "意图谬误",
+    "domains": [
+      "humanities-10"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "intentional-fallacy"
+  },
+  {
+    "en": "Affective Fallacy",
+    "zh": "感受谬误",
+    "domains": [
+      "humanities-10"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "affective-fallacy"
+  }
+]

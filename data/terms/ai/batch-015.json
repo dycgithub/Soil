@@ -1,0 +1,1202 @@
+[
+  {
+    "en": "Difference-of-Gaussian Keypoint",
+    "zh": "高斯差分关键点",
+    "domains": [
+      "ai-93",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "difference-of-gaussian-keypoint"
+  },
+  {
+    "en": "Maximally Stable Extremal Region",
+    "zh": "最大稳定极值区域",
+    "domains": [
+      "ai-93",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "maximally-stable-extremal-region"
+  },
+  {
+    "en": "Affine Covariant Feature",
+    "zh": "仿射协变特征",
+    "domains": [
+      "ai-81",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "affine-covariant-feature"
+  },
+  {
+    "en": "Repeatability",
+    "zh": "重复率",
+    "domains": [
+      "ai-119",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "repeatability"
+  },
+  {
+    "en": "Feature Correspondence",
+    "zh": "特征对应关系",
+    "domains": [
+      "ai-83",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "feature-correspondence"
+  },
+  {
+    "en": "Brute-Force Matcher",
+    "zh": "暴力特征匹配器",
+    "domains": [
+      "ai-83",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "brute-force-matcher"
+  },
+  {
+    "en": "FLANN-Based Matcher",
+    "zh": "FLANN 特征匹配器",
+    "domains": [
+      "ai-83",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "flann-based-matcher"
+  },
+  {
+    "en": "Ratio Test",
+    "zh": "比率检验",
+    "domains": [
+      "ai-83",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "ratio-test"
+  },
+  {
+    "en": "Least-Median-of-Squares",
+    "zh": "最小中值法",
+    "domains": [
+      "ai-83",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "least-median-of-squares"
+  },
+  {
+    "en": "M-estimator Sample Consensus",
+    "zh": "M 估计随机抽样一致性",
+    "domains": [
+      "ai-83",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "m-estimator-sample-consensus"
+  },
+  {
+    "en": "Iteratively Reweighted Least Squares",
+    "zh": "迭代重加权最小二乘",
+    "domains": [
+      "ai-83",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "iteratively-reweighted-least-squares"
+  },
+  {
+    "en": "Bundle Adjustment",
+    "zh": "光束法平差",
+    "domains": [
+      "ai-104",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "bundle-adjustment"
+  },
+  {
+    "en": "Epipolar Geometry",
+    "zh": "极线几何",
+    "domains": [
+      "ai-104",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "theory"
+    ],
+    "id": "epipolar-geometry"
+  },
+  {
+    "en": "Fundamental Matrix",
+    "zh": "基础矩阵",
+    "domains": [
+      "ai-104",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "fundamental-matrix"
+  },
+  {
+    "en": "Essential Matrix",
+    "zh": "本质矩阵",
+    "domains": [
+      "ai-104",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "essential-matrix"
+  },
+  {
+    "en": "Eight-Point Algorithm",
+    "zh": "八点算法",
+    "domains": [
+      "ai-104",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "eight-point-algorithm"
+  },
+  {
+    "en": "Five-Point Algorithm",
+    "zh": "五点算法",
+    "domains": [
+      "ai-104",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "five-point-algorithm"
+  },
+  {
+    "en": "Perspective-n-Point",
+    "zh": "透视 n 点问题",
+    "domains": [
+      "ai-106",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "perspective-n-point"
+  },
+  {
+    "en": "Direct Linear Transform",
+    "zh": "直接线性变换",
+    "domains": [
+      "ai-106",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "direct-linear-transform"
+  },
+  {
+    "en": "Zhang's Camera Calibration Method",
+    "zh": "张正友相机标定法",
+    "domains": [
+      "ai-106",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "zhang-s-camera-calibration-method"
+  },
+  {
+    "en": "Intrinsic Camera Parameters",
+    "zh": "相机内参",
+    "domains": [
+      "ai-105",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "intrinsic-camera-parameters"
+  },
+  {
+    "en": "Extrinsic Camera Parameters",
+    "zh": "相机外参",
+    "domains": [
+      "ai-105",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "extrinsic-camera-parameters"
+  },
+  {
+    "en": "Tangential Distortion",
+    "zh": "切向畸变",
+    "domains": [
+      "ai-105",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "tangential-distortion"
+  },
+  {
+    "en": "Brown–Conrady Distortion Model",
+    "zh": "Brown–Conrady 畸变模型",
+    "domains": [
+      "ai-105",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "brownconrady-distortion-model"
+  },
+  {
+    "en": "Fisheye Camera Model",
+    "zh": "鱼眼相机模型",
+    "domains": [
+      "ai-105",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "fisheye-camera-model"
+  },
+  {
+    "en": "Pinhole Camera Model",
+    "zh": "针孔相机模型",
+    "domains": [
+      "ai-105",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "pinhole-camera-model"
+  },
+  {
+    "en": "Thin-Lens Camera Model",
+    "zh": "薄透镜相机模型",
+    "domains": [
+      "ai-105",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "thin-lens-camera-model"
+  },
+  {
+    "en": "Camera Matrix",
+    "zh": "相机矩阵",
+    "domains": [
+      "ai-105",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "camera-matrix"
+  },
+  {
+    "en": "Camera Pose",
+    "zh": "相机位姿",
+    "domains": [
+      "ai-105",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "camera-pose"
+  },
+  {
+    "en": "Checkerboard Calibration",
+    "zh": "棋盘格标定",
+    "domains": [
+      "ai-106",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "checkerboard-calibration"
+  },
+  {
+    "en": "ChArUco Board",
+    "zh": "ChArUco 标定板",
+    "domains": [
+      "ai-106",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "charuco-board"
+  },
+  {
+    "en": "AprilTag",
+    "zh": "AprilTag 标记",
+    "domains": [
+      "ai-106",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "apriltag"
+  },
+  {
+    "en": "ArUco Marker",
+    "zh": "ArUco 标记",
+    "domains": [
+      "ai-106",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "aruco-marker"
+  },
+  {
+    "en": "Image Classification",
+    "zh": "图像分类",
+    "domains": [
+      "ai-84",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "image-classification"
+  },
+  {
+    "en": "Object Recognition",
+    "zh": "物体识别",
+    "domains": [
+      "ai-85",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "object-recognition"
+  },
+  {
+    "en": "Scene Classification",
+    "zh": "场景分类",
+    "domains": [
+      "ai-111",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "scene-classification"
+  },
+  {
+    "en": "Fine-Grained Visual Categorization",
+    "zh": "细粒度视觉分类",
+    "domains": [
+      "ai-84",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "fine-grained-visual-categorization"
+  },
+  {
+    "en": "Multi-Label Classification",
+    "zh": "多标签分类",
+    "domains": [
+      "ai-84",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "multi-label-classification"
+  },
+  {
+    "en": "Few-Shot Classification",
+    "zh": "小样本分类",
+    "domains": [
+      "ai-84",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "few-shot-classification"
+  },
+  {
+    "en": "Open-Set Recognition",
+    "zh": "开放集识别",
+    "domains": [
+      "ai-85",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "open-set-recognition"
+  },
+  {
+    "en": "Zero-Shot Recognition",
+    "zh": "零样本识别",
+    "domains": [
+      "ai-85",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "zero-shot-recognition"
+  },
+  {
+    "en": "Metric Learning",
+    "zh": "度量学习",
+    "domains": [
+      "ai-85",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "metric-learning"
+  },
+  {
+    "en": "Siamese Network",
+    "zh": "孪生网络",
+    "domains": [
+      "ai-85",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "siamese-network"
+  },
+  {
+    "en": "Triplet Loss",
+    "zh": "三元组损失",
+    "domains": [
+      "ai-85",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "triplet-loss"
+  },
+  {
+    "en": "ArcFace",
+    "zh": "ArcFace 人脸识别损失",
+    "domains": [
+      "ai-85",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "arcface"
+  },
+  {
+    "en": "Face Detection",
+    "zh": "人脸检测",
+    "domains": [
+      "ai-85",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "face-detection"
+  },
+  {
+    "en": "Face Recognition",
+    "zh": "人脸识别",
+    "domains": [
+      "ai-85",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "face-recognition"
+  },
+  {
+    "en": "Face Verification",
+    "zh": "人脸验证",
+    "domains": [
+      "ai-85",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "face-verification"
+  },
+  {
+    "en": "Face Alignment",
+    "zh": "人脸对齐",
+    "domains": [
+      "ai-93",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "face-alignment"
+  },
+  {
+    "en": "Face Landmark",
+    "zh": "人脸关键点",
+    "domains": [
+      "ai-93",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "face-landmark"
+  },
+  {
+    "en": "Facial Expression Recognition",
+    "zh": "面部表情识别",
+    "domains": [
+      "ai-96",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "facial-expression-recognition"
+  },
+  {
+    "en": "Gaze Estimation",
+    "zh": "视线估计",
+    "domains": [
+      "ai-94",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gaze-estimation"
+  },
+  {
+    "en": "Hand Pose Estimation",
+    "zh": "手部姿态估计",
+    "domains": [
+      "ai-94",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "hand-pose-estimation"
+  },
+  {
+    "en": "Human Pose Estimation",
+    "zh": "人体姿态估计",
+    "domains": [
+      "ai-94",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "human-pose-estimation"
+  },
+  {
+    "en": "Skeleton-Based Action Recognition",
+    "zh": "基于骨架的动作识别",
+    "domains": [
+      "ai-97",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "skeleton-based-action-recognition"
+  },
+  {
+    "en": "Sign Language Recognition",
+    "zh": "手语识别",
+    "domains": [
+      "ai-95",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "sign-language-recognition"
+  },
+  {
+    "en": "Person Re-Identification",
+    "zh": "行人重识别",
+    "domains": [
+      "ai-87",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "person-re-identification"
+  },
+  {
+    "en": "Vehicle Re-Identification",
+    "zh": "车辆重识别",
+    "domains": [
+      "ai-87",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "vehicle-re-identification"
+  },
+  {
+    "en": "Visual Place Recognition",
+    "zh": "视觉地点识别",
+    "domains": [
+      "ai-109",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "visual-place-recognition"
+  },
+  {
+    "en": "Image Retrieval",
+    "zh": "图像检索",
+    "domains": [
+      "ai-85",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "image-retrieval"
+  },
+  {
+    "en": "Content-Based Image Retrieval",
+    "zh": "基于内容的图像检索",
+    "domains": [
+      "ai-85",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "content-based-image-retrieval"
+  },
+  {
+    "en": "Perceptual Hashing",
+    "zh": "感知哈希",
+    "domains": [
+      "ai-85",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "perceptual-hashing"
+  },
+  {
+    "en": "Image Captioning",
+    "zh": "图像描述生成",
+    "domains": [
+      "ai-118",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "image-captioning"
+  },
+  {
+    "en": "Visual Question Answering",
+    "zh": "视觉问答",
+    "domains": [
+      "ai-118",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "visual-question-answering"
+  },
+  {
+    "en": "Optical Character Recognition",
+    "zh": "光学字符识别",
+    "domains": [
+      "ai-98",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "optical-character-recognition"
+  },
+  {
+    "en": "Text Detection",
+    "zh": "文本检测",
+    "domains": [
+      "ai-98",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "text-detection"
+  },
+  {
+    "en": "Scene Text Recognition",
+    "zh": "场景文字识别",
+    "domains": [
+      "ai-98",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "scene-text-recognition"
+  },
+  {
+    "en": "Document Image Analysis",
+    "zh": "文档图像分析",
+    "domains": [
+      "ai-98",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "document-image-analysis"
+  },
+  {
+    "en": "Layout Analysis",
+    "zh": "版面分析",
+    "domains": [
+      "ai-98",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "layout-analysis"
+  },
+  {
+    "en": "Connected Component Analysis",
+    "zh": "连通分量分析",
+    "domains": [
+      "ai-98",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "connected-component-analysis"
+  },
+  {
+    "en": "Character Segmentation",
+    "zh": "字符分割",
+    "domains": [
+      "ai-98",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "character-segmentation"
+  },
+  {
+    "en": "Pyramidal Optical Flow",
+    "zh": "金字塔光流",
+    "domains": [
+      "ai-99",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "pyramidal-optical-flow"
+  },
+  {
+    "en": "Dense Optical Flow",
+    "zh": "稠密光流",
+    "domains": [
+      "ai-99",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "dense-optical-flow"
+  },
+  {
+    "en": "Sparse Optical Flow",
+    "zh": "稀疏光流",
+    "domains": [
+      "ai-99",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "sparse-optical-flow"
+  },
+  {
+    "en": "Scene Flow",
+    "zh": "场景流",
+    "domains": [
+      "ai-99",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "scene-flow"
+  },
+  {
+    "en": "Motion Segmentation",
+    "zh": "运动分割",
+    "domains": [
+      "ai-100",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "motion-segmentation"
+  },
+  {
+    "en": "Background Subtraction",
+    "zh": "背景减除",
+    "domains": [
+      "ai-86",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "background-subtraction"
+  },
+  {
+    "en": "Mixture of Gaussians Background Model",
+    "zh": "高斯混合背景模型",
+    "domains": [
+      "ai-86",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "mixture-of-gaussians-background-model"
+  },
+  {
+    "en": "ViBe Background Subtraction",
+    "zh": "ViBe 背景减除算法",
+    "domains": [
+      "ai-86",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "vibe-background-subtraction"
+  },
+  {
+    "en": "Adaptive Background Model",
+    "zh": "自适应背景模型",
+    "domains": [
+      "ai-86",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "adaptive-background-model"
+  }
+]

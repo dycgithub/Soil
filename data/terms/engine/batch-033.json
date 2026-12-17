@@ -1,0 +1,1094 @@
+[
+  {
+    "en": "Blueprint Compilation",
+    "zh": "蓝图编译",
+    "domains": [
+      "engine-blueprint"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "blueprint-compilation"
+  },
+  {
+    "en": "Blueprint Debugger",
+    "zh": "蓝图调试器",
+    "domains": [
+      "engine-blueprint"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "blueprint-debugger"
+  },
+  {
+    "en": "Blueprint Breakpoint",
+    "zh": "蓝图断点",
+    "domains": [
+      "engine-blueprint"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "blueprint-breakpoint"
+  },
+  {
+    "en": "Blueprint Watch",
+    "zh": "蓝图监视",
+    "domains": [
+      "engine-blueprint"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "blueprint-watch"
+  },
+  {
+    "en": "Blueprint Execution Trace",
+    "zh": "蓝图执行追踪",
+    "domains": [
+      "engine-blueprint"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "blueprint-execution-trace"
+  },
+  {
+    "en": "Latent Function",
+    "zh": "潜伏函数",
+    "domains": [
+      "engine-blueprint"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "latent-function"
+  },
+  {
+    "en": "Call Function Node",
+    "zh": "调用函数节点",
+    "domains": [
+      "engine-blueprint"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "call-function-node"
+  },
+  {
+    "en": "For Each Loop Node",
+    "zh": "遍历循环节点",
+    "domains": [
+      "engine-blueprint"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "for-each-loop-node"
+  },
+  {
+    "en": "Timeline Node",
+    "zh": "时间线节点",
+    "domains": [
+      "engine-blueprint"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "timeline-node"
+  },
+  {
+    "en": "Is Valid Node",
+    "zh": "有效性节点",
+    "domains": [
+      "engine-blueprint"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "is-valid-node"
+  },
+  {
+    "en": "Spawn Actor Node",
+    "zh": "生成演员节点",
+    "domains": [
+      "engine-blueprint"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "spawn-actor-node"
+  },
+  {
+    "en": "Attach Actor Node",
+    "zh": "附加演员节点",
+    "domains": [
+      "engine-blueprint"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "attach-actor-node"
+  },
+  {
+    "en": "Detach From Actor Node",
+    "zh": "分离演员节点",
+    "domains": [
+      "engine-blueprint"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "detach-from-actor-node"
+  },
+  {
+    "en": "Material Instance",
+    "zh": "材质实例",
+    "domains": [
+      "engine-material-expressions"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "material-instance"
+  },
+  {
+    "en": "Material Instance Constant",
+    "zh": "常量材质实例",
+    "domains": [
+      "engine-material-expressions"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "material-instance-constant"
+  },
+  {
+    "en": "Material Instance Dynamic",
+    "zh": "动态材质实例",
+    "domains": [
+      "engine-material-expressions"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "material-instance-dynamic"
+  },
+  {
+    "en": "Material Parameter Collection Instance",
+    "zh": "材质参数集合实例",
+    "domains": [
+      "engine-material-expressions"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "material-parameter-collection-instance"
+  },
+  {
+    "en": "Material Domain",
+    "zh": "材质域",
+    "domains": [
+      "engine-material-expressions"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "material-domain"
+  },
+  {
+    "en": "Material Usage",
+    "zh": "材质用途",
+    "domains": [
+      "engine-material-expressions"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "material-usage"
+  },
+  {
+    "en": "Break Material Attributes",
+    "zh": "拆分材质属性",
+    "domains": [
+      "engine-material-expressions"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "break-material-attributes"
+  },
+  {
+    "en": "Material Output",
+    "zh": "材质输出",
+    "domains": [
+      "engine-material-expressions"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "material-output"
+  },
+  {
+    "en": "Specular",
+    "zh": "高光度",
+    "domains": [
+      "engine-material-expressions"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "specular"
+  },
+  {
+    "en": "Normal",
+    "zh": "法线",
+    "domains": [
+      "engine-material-expressions"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "normal"
+  },
+  {
+    "en": "Pixel Depth Offset",
+    "zh": "像素深度偏移",
+    "domains": [
+      "engine-material-expressions"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "pixel-depth-offset"
+  },
+  {
+    "en": "Subsurface Color",
+    "zh": "次表面颜色",
+    "domains": [
+      "engine-material-expressions"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "subsurface-color"
+  },
+  {
+    "en": "Subsurface Profile",
+    "zh": "次表面配置",
+    "domains": [
+      "engine-material-expressions"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "subsurface-profile"
+  },
+  {
+    "en": "Clear Coat Normal",
+    "zh": "清漆法线",
+    "domains": [
+      "engine-material-expressions"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "clear-coat-normal"
+  },
+  {
+    "en": "Eye Shading Model",
+    "zh": "眼睛着色模型",
+    "domains": [
+      "engine-material-expressions"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "eye-shading-model"
+  },
+  {
+    "en": "Thin Translucent",
+    "zh": "薄半透明",
+    "domains": [
+      "engine-material-expressions"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "thin-translucent"
+  },
+  {
+    "en": "Two Sided",
+    "zh": "双面",
+    "domains": [
+      "engine-material-expressions"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "two-sided"
+  },
+  {
+    "en": "Dithered LOD Transition",
+    "zh": "抖动LOD过渡",
+    "domains": [
+      "engine-material-expressions"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "dithered-lod-transition"
+  },
+  {
+    "en": "Allow Negative Emissive",
+    "zh": "允许负自发光",
+    "domains": [
+      "engine-material-expressions"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "allow-negative-emissive"
+  },
+  {
+    "en": "Use Material Attributes",
+    "zh": "使用材质属性",
+    "domains": [
+      "engine-material-expressions"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "use-material-attributes"
+  },
+  {
+    "en": "Absolute World Position",
+    "zh": "绝对世界位置",
+    "domains": [
+      "engine-material-expressions"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "absolute-world-position"
+  },
+  {
+    "en": "PreSkinned Local Normal",
+    "zh": "蒙皮前本地法线",
+    "domains": [
+      "engine-material-expressions"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "preskinned-local-normal"
+  },
+  {
+    "en": "Particle Position",
+    "zh": "粒子位置",
+    "domains": [
+      "engine-material-expressions"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "particle-position"
+  },
+  {
+    "en": "Particle Random",
+    "zh": "粒子随机值",
+    "domains": [
+      "engine-material-expressions"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "particle-random"
+  },
+  {
+    "en": "Per Instance Random",
+    "zh": "实例随机值",
+    "domains": [
+      "engine-material-expressions"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "per-instance-random"
+  },
+  {
+    "en": "Per Instance Fade",
+    "zh": "实例淡出",
+    "domains": [
+      "engine-material-expressions"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "per-instance-fade"
+  },
+  {
+    "en": "Per Instance Custom Data",
+    "zh": "实例自定义数据",
+    "domains": [
+      "engine-material-expressions"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "per-instance-custom-data"
+  },
+  {
+    "en": "Texture Sample ParameterMesh",
+    "zh": "缓存网格纹理采样",
+    "domains": [
+      "engine-material-expressions"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "texture-sample-parametermesh"
+  },
+  {
+    "en": "Texture Sample ParameterVirtual",
+    "zh": "虚拟纹理参数采样",
+    "domains": [
+      "engine-material-expressions"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "texture-sample-parametervirtual"
+  },
+  {
+    "en": "Virtual Texture Sample",
+    "zh": "虚拟纹理采样",
+    "domains": [
+      "engine-material-expressions"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "virtual-texture-sample"
+  },
+  {
+    "en": "Runtime Virtual Texture Sample",
+    "zh": "运行时虚拟纹理采样",
+    "domains": [
+      "engine-material-expressions"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "runtime-virtual-texture-sample"
+  },
+  {
+    "en": "Runtime Virtual Texture Output",
+    "zh": "运行时虚拟纹理输出",
+    "domains": [
+      "engine-material-expressions"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "runtime-virtual-texture-output"
+  },
+  {
+    "en": "Landscape Layer Blend",
+    "zh": "地形图层混合",
+    "domains": [
+      "engine-material-expressions"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "landscape-layer-blend"
+  },
+  {
+    "en": "Landscape Layer Sample",
+    "zh": "地形图层采样",
+    "domains": [
+      "engine-material-expressions"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "landscape-layer-sample"
+  },
+  {
+    "en": "Landscape Visibility Mask",
+    "zh": "地形可见性遮罩",
+    "domains": [
+      "engine-material-expressions"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "landscape-visibility-mask"
+  },
+  {
+    "en": "Landscape Grass Output",
+    "zh": "地形草输出",
+    "domains": [
+      "engine-material-expressions"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "landscape-grass-output"
+  },
+  {
+    "en": "Distance Blend",
+    "zh": "距离混合",
+    "domains": [
+      "engine-material-expressions"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "distance-blend"
+  },
+  {
+    "en": "Distance Fields",
+    "zh": "距离场",
+    "domains": [
+      "engine-material-expressions"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "distance-fields"
+  },
+  {
+    "en": "Distance To Nearest Surface Global",
+    "zh": "到最近表面全局距离",
+    "domains": [
+      "engine-material-expressions"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "distance-to-nearest-surface-global"
+  },
+  {
+    "en": "Camera Depth Fade",
+    "zh": "摄像机深度淡出",
+    "domains": [
+      "engine-material-expressions"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "camera-depth-fade"
+  },
+  {
+    "en": "Scene Texture Id",
+    "zh": "场景纹理标识",
+    "domains": [
+      "engine-material-expressions"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "scene-texture-id"
+  },
+  {
+    "en": "Custom Depth",
+    "zh": "自定义深度",
+    "domains": [
+      "engine-material-expressions"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "custom-depth"
+  },
+  {
+    "en": "Custom Depth Stencil",
+    "zh": "自定义深度模板",
+    "domains": [
+      "engine-material-expressions"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "custom-depth-stencil"
+  },
+  {
+    "en": "Customized UV",
+    "zh": "自定义UV",
+    "domains": [
+      "engine-material-expressions"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "customized-uv"
+  },
+  {
+    "en": "Custom UV",
+    "zh": "自定义UV通道",
+    "domains": [
+      "engine-material-expressions"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "custom-uv"
+  },
+  {
+    "en": "Transform Vector Parameter",
+    "zh": "变换向量参数",
+    "domains": [
+      "engine-material-expressions"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "transform-vector-parameter"
+  },
+  {
+    "en": "Voronoi",
+    "zh": "噪声沃罗诺伊",
+    "domains": [
+      "engine-material-expressions"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "voronoi"
+  },
+  {
+    "en": "Atmospheric Sun Light",
+    "zh": "大气太阳光",
+    "domains": [
+      "engine-material-expressions"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "atmospheric-sun-light"
+  },
+  {
+    "en": "Atmospheric Fog",
+    "zh": "光大气雾",
+    "domains": [
+      "engine-material-expressions"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "atmospheric-fog"
+  },
+  {
+    "en": "Sky Atmosphere Color",
+    "zh": "天空大气颜色",
+    "domains": [
+      "engine-material-expressions"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "sky-atmosphere-color"
+  },
+  {
+    "en": "Sky Light Enviroment Map",
+    "zh": "天空光环境贴图",
+    "domains": [
+      "engine-material-expressions"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "sky-light-enviroment-map"
+  },
+  {
+    "en": "Cloud Sample",
+    "zh": "云采样",
+    "domains": [
+      "engine-material-expressions"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "cloud-sample"
+  },
+  {
+    "en": "Exponential Height Fog",
+    "zh": "指数高度雾",
+    "domains": [
+      "engine-material-expressions"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "exponential-height-fog"
+  },
+  {
+    "en": "Niagara Renderer",
+    "zh": "Niagara渲染器",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-renderer"
+  },
+  {
+    "en": "Niagara Simulation",
+    "zh": "Niagara模拟",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-simulation"
+  },
+  {
+    "en": "Niagara Parameter",
+    "zh": "Niagara参数",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-parameter"
+  },
+  {
+    "en": "Niagara Parameter Store",
+    "zh": "Niagara参数存储",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-parameter-store"
+  },
+  {
+    "en": "Niagara Dynamic Input",
+    "zh": "Niagara动态输入",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-dynamic-input"
+  },
+  {
+    "en": "Niagara Script",
+    "zh": "Niagara脚本",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-script"
+  },
+  {
+    "en": "Niagara System Script",
+    "zh": "Niagara系统脚本",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-system-script"
+  },
+  {
+    "en": "Niagara Emitter Script",
+    "zh": "Niagara发射器脚本",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-emitter-script"
+  },
+  {
+    "en": "Niagara Cache",
+    "zh": "Niagara缓存",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-cache"
+  },
+  {
+    "en": "Niagara Data Channel Asset",
+    "zh": "Niagara数据通道资源",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-data-channel-asset"
+  },
+  {
+    "en": "Niagara Data Channel Reader",
+    "zh": "Niagara数据通道读取器",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-data-channel-reader"
+  },
+  {
+    "en": "Niagara Data Channel Writer",
+    "zh": "Niagara数据通道写入器",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-data-channel-writer"
+  }
+]

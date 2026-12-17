@@ -1,0 +1,974 @@
+[
+  {
+    "en": "Closed-Form Expression",
+    "zh": "闭式表达式",
+    "domains": [
+      "gamedesign-142"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "closed-form-expression"
+  },
+  {
+    "en": "Explicit Formula",
+    "zh": "通项公式",
+    "domains": [
+      "gamedesign-142"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "explicit-formula"
+  },
+  {
+    "en": "Generating Function",
+    "zh": "生成函数",
+    "domains": [
+      "gamedesign-142",
+      "discrete-mathematics",
+      "combinatorics"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "generating-function"
+  },
+  {
+    "en": "Binomial Theorem",
+    "zh": "二项式定理",
+    "domains": [
+      "gamedesign-142",
+      "combinatorics"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "binomial-theorem"
+  },
+  {
+    "en": "Sum of Squares",
+    "zh": "平方和",
+    "domains": [
+      "gamedesign-142"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "sum-of-squares"
+  },
+  {
+    "en": "Logarithm Base",
+    "zh": "对数底数",
+    "domains": [
+      "gamedesign-142"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "logarithm-base"
+  },
+  {
+    "en": "Natural Logarithm",
+    "zh": "自然对数",
+    "domains": [
+      "gamedesign-142"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "natural-logarithm"
+  },
+  {
+    "en": "Binary Logarithm",
+    "zh": "二进制对数",
+    "domains": [
+      "gamedesign-142"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "binary-logarithm"
+  },
+  {
+    "en": "Change of Base Formula",
+    "zh": "换底公式",
+    "domains": [
+      "gamedesign-142"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "change-of-base-formula"
+  },
+  {
+    "en": "Softmax Function",
+    "zh": "归一化指数函数",
+    "domains": [
+      "gamedesign-142"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "softmax-function"
+  },
+  {
+    "en": "Softplus Function",
+    "zh": "平滑整流函数",
+    "domains": [
+      "gamedesign-142"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "softplus-function"
+  },
+  {
+    "en": "Hill Equation",
+    "zh": "希尔方程",
+    "domains": [
+      "gamedesign-142"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "hill-equation"
+  },
+  {
+    "en": "Gompertz Function",
+    "zh": "冈珀茨函数",
+    "domains": [
+      "gamedesign-142"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "gompertz-function"
+  },
+  {
+    "en": "Michaelis–Menten Equation",
+    "zh": "米氏方程",
+    "domains": [
+      "gamedesign-142"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "michaelismenten-equation"
+  },
+  {
+    "en": "Normalization",
+    "zh": "归一化",
+    "domains": [
+      "gamedesign-140"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "normalization"
+  },
+  {
+    "en": "Standardization",
+    "zh": "标准化",
+    "domains": [
+      "gamedesign-140"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "standardization"
+  },
+  {
+    "en": "Min-Max Scaling",
+    "zh": "最小最大缩放",
+    "domains": [
+      "gamedesign-140"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "min-max-scaling"
+  },
+  {
+    "en": "Z-Score",
+    "zh": "标准分数",
+    "domains": [
+      "gamedesign-140"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "z-score"
+  },
+  {
+    "en": "Log Transformation",
+    "zh": "对数变换",
+    "domains": [
+      "gamedesign-140"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "log-transformation"
+  },
+  {
+    "en": "Power Transformation",
+    "zh": "幂变换",
+    "domains": [
+      "gamedesign-140"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "power-transformation"
+  },
+  {
+    "en": "Winsorization",
+    "zh": "缩尾处理",
+    "domains": [
+      "gamedesign-140"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "winsorization"
+  },
+  {
+    "en": "Discretization",
+    "zh": "离散化",
+    "domains": [
+      "gamedesign-140"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "discretization"
+  },
+  {
+    "en": "Quantization",
+    "zh": "量化",
+    "domains": [
+      "gamedesign-140"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "quantization"
+  },
+  {
+    "en": "Unit Conversion",
+    "zh": "单位换算",
+    "domains": [
+      "gamedesign-140"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "unit-conversion"
+  },
+  {
+    "en": "Polynomial Regression",
+    "zh": "多项式回归",
+    "domains": [
+      "gamedesign-140"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "polynomial-regression"
+  },
+  {
+    "en": "Logistic Regression",
+    "zh": "逻辑回归",
+    "domains": [
+      "gamedesign-140"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "logistic-regression"
+  },
+  {
+    "en": "Linear Regression",
+    "zh": "线性回归",
+    "domains": [
+      "gamedesign-140"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "linear-regression"
+  },
+  {
+    "en": "Spline Interpolation",
+    "zh": "样条插值",
+    "domains": [
+      "gamedesign-140",
+      "interpolation"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "spline-interpolation"
+  },
+  {
+    "en": "Lookup Table",
+    "zh": "查找表",
+    "domains": [
+      "gamedesign-140"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "lookup-table"
+  },
+  {
+    "en": "Floating-Point Arithmetic",
+    "zh": "浮点运算",
+    "domains": [
+      "gamedesign-140"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "floating-point-arithmetic"
+  },
+  {
+    "en": "Integer Division",
+    "zh": "整除",
+    "domains": [
+      "gamedesign-140"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "integer-division"
+  },
+  {
+    "en": "Saturating Arithmetic",
+    "zh": "饱和运算",
+    "domains": [
+      "gamedesign-140"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "saturating-arithmetic"
+  },
+  {
+    "en": "Stochastic Rounding",
+    "zh": "随机舍入",
+    "domains": [
+      "gamedesign-140"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "stochastic-rounding"
+  },
+  {
+    "en": "Round Half to Even",
+    "zh": "四舍六入五成双",
+    "domains": [
+      "gamedesign-140"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "round-half-to-even"
+  },
+  {
+    "en": "Absolute Error",
+    "zh": "绝对误差",
+    "domains": [
+      "gamedesign-140"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "absolute-error"
+  },
+  {
+    "en": "Relative Error",
+    "zh": "相对误差",
+    "domains": [
+      "gamedesign-140"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "relative-error"
+  },
+  {
+    "en": "Error Propagation",
+    "zh": "误差传播",
+    "domains": [
+      "gamedesign-140"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "error-propagation-2"
+  },
+  {
+    "en": "Significant Figures",
+    "zh": "有效数字",
+    "domains": [
+      "gamedesign-140"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "significant-figures"
+  },
+  {
+    "en": "Order of Magnitude",
+    "zh": "数量级",
+    "domains": [
+      "gamedesign-140"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "order-of-magnitude"
+  },
+  {
+    "en": "Domain of a Function",
+    "zh": "函数定义域",
+    "domains": [
+      "gamedesign-150"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "domain-of-a-function"
+  },
+  {
+    "en": "Range of a Function",
+    "zh": "函数值域",
+    "domains": [
+      "gamedesign-150"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "range-of-a-function"
+  },
+  {
+    "en": "Intercept",
+    "zh": "截距",
+    "domains": [
+      "gamedesign-150"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "intercept"
+  },
+  {
+    "en": "Root of an Equation",
+    "zh": "方程的根",
+    "domains": [
+      "gamedesign-150"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "root-of-an-equation"
+  },
+  {
+    "en": "Derivative",
+    "zh": "导数",
+    "domains": [
+      "gamedesign-150",
+      "calculus"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "derivative"
+  },
+  {
+    "en": "Second Derivative",
+    "zh": "二阶导数",
+    "domains": [
+      "gamedesign-150"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "second-derivative"
+  },
+  {
+    "en": "Secant Line",
+    "zh": "割线",
+    "domains": [
+      "gamedesign-150"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "secant-line"
+  },
+  {
+    "en": "Tangent Line",
+    "zh": "切线",
+    "domains": [
+      "gamedesign-150"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tangent-line"
+  },
+  {
+    "en": "Arc Length",
+    "zh": "弧长",
+    "domains": [
+      "gamedesign-150"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "arc-length"
+  },
+  {
+    "en": "Rate of Change",
+    "zh": "变化率",
+    "domains": [
+      "gamedesign-150"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "rate-of-change"
+  },
+  {
+    "en": "Discontinuity",
+    "zh": "间断点",
+    "domains": [
+      "gamedesign-150"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "discontinuity"
+  },
+  {
+    "en": "Concavity",
+    "zh": "凹性",
+    "domains": [
+      "gamedesign-150"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "concavity"
+  },
+  {
+    "en": "Convexity",
+    "zh": "凸性",
+    "domains": [
+      "gamedesign-150",
+      "asset-pricing"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "convexity"
+  },
+  {
+    "en": "Monotonicity",
+    "zh": "单调性",
+    "domains": [
+      "gamedesign-150"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "monotonicity"
+  },
+  {
+    "en": "Boundedness",
+    "zh": "有界性",
+    "domains": [
+      "gamedesign-150"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "boundedness"
+  },
+  {
+    "en": "Asymptotic Behavior",
+    "zh": "渐近行为",
+    "domains": [
+      "gamedesign-150"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "asymptotic-behavior"
+  },
+  {
+    "en": "Stationary Point",
+    "zh": "驻点",
+    "domains": [
+      "gamedesign-150"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "stationary-point"
+  },
+  {
+    "en": "Plateau",
+    "zh": "平台区",
+    "domains": [
+      "gamedesign-150"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "plateau"
+  },
+  {
+    "en": "Knee Point",
+    "zh": "膝点",
+    "domains": [
+      "gamedesign-150"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "knee-point"
+  },
+  {
+    "en": "Elbow Method",
+    "zh": "肘部法",
+    "domains": [
+      "gamedesign-150"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "elbow-method"
+  },
+  {
+    "en": "Knot",
+    "zh": "节点参数",
+    "domains": [
+      "gamedesign-150"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "knot"
+  },
+  {
+    "en": "Piecewise Continuity",
+    "zh": "分段连续性",
+    "domains": [
+      "gamedesign-150"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "piecewise-continuity"
+  },
+  {
+    "en": "Linear Decay",
+    "zh": "线性衰减",
+    "domains": [
+      "gamedesign-150"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "linear-decay"
+  },
+  {
+    "en": "Inverse Square Law",
+    "zh": "平方反比定律",
+    "domains": [
+      "gamedesign-150"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "inverse-square-law"
+  },
+  {
+    "en": "Hyperbolic Decay",
+    "zh": "双曲衰减",
+    "domains": [
+      "gamedesign-150"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "hyperbolic-decay"
+  },
+  {
+    "en": "Decay Constant",
+    "zh": "衰变常数",
+    "domains": [
+      "gamedesign-150"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "decay-constant"
+  },
+  {
+    "en": "Growth Rate",
+    "zh": "增长率",
+    "domains": [
+      "gamedesign-150"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "growth-rate"
+  },
+  {
+    "en": "Area Under the Curve",
+    "zh": "曲线下面积",
+    "domains": [
+      "gamedesign-150"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "area-under-the-curve"
+  },
+  {
+    "en": "Black Box",
+    "zh": "黑箱",
+    "domains": [
+      "gamedesign-126",
+      "systems-science",
+      "cybernetics"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "black-box"
+  },
+  {
+    "en": "White Box",
+    "zh": "白箱",
+    "domains": [
+      "gamedesign-126",
+      "systems-science"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "white-box"
+  },
+  {
+    "en": "Input Variable",
+    "zh": "输入变量",
+    "domains": [
+      "gamedesign-126"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "input-variable"
+  },
+  {
+    "en": "Output Variable",
+    "zh": "输出变量",
+    "domains": [
+      "gamedesign-126"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "output-variable"
+  },
+  {
+    "en": "Exogenous Variable",
+    "zh": "外生变量",
+    "domains": [
+      "gamedesign-126"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "exogenous-variable"
+  },
+  {
+    "en": "Endogenous Variable",
+    "zh": "内生变量",
+    "domains": [
+      "gamedesign-126"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "endogenous-variable"
+  },
+  {
+    "en": "Auxiliary Variable",
+    "zh": "辅助变量",
+    "domains": [
+      "gamedesign-126"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "auxiliary-variable"
+  },
+  {
+    "en": "Parameter Space",
+    "zh": "参数空间",
+    "domains": [
+      "gamedesign-126"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "parameter-space"
+  },
+  {
+    "en": "State Space",
+    "zh": "状态空间",
+    "domains": [
+      "gamedesign-126",
+      "cybernetics"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "state-space"
+  },
+  {
+    "en": "Phase Space",
+    "zh": "相空间",
+    "domains": [
+      "gamedesign-126",
+      "classical-mechanics",
+      "chaos-theory"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "phase-space"
+  },
+  {
+    "en": "Feasible Region",
+    "zh": "可行域",
+    "domains": [
+      "gamedesign-126"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "feasible-region"
+  },
+  {
+    "en": "Conservation Law",
+    "zh": "守恒律",
+    "domains": [
+      "gamedesign-126"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "conservation-law"
+  },
+  {
+    "en": "Boundary Condition",
+    "zh": "边界条件",
+    "domains": [
+      "gamedesign-126"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "boundary-condition"
+  }
+]

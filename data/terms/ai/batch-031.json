@@ -1,0 +1,1136 @@
+[
+  {
+    "en": "Perception Aging",
+    "zh": "感知衰减",
+    "domains": [
+      "ai-npc-ai"
+    ],
+    "technologies": [
+      "ai",
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "perception-aging"
+  },
+  {
+    "en": "Behavior Tree Decorator",
+    "zh": "行为树装饰器",
+    "domains": [
+      "ai-npc-ai"
+    ],
+    "technologies": [
+      "ai",
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "behavior-tree-decorator"
+  },
+  {
+    "en": "Behavior Tree Composite",
+    "zh": "行为树复合节点",
+    "domains": [
+      "ai-npc-ai"
+    ],
+    "technologies": [
+      "ai",
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "behavior-tree-composite"
+  },
+  {
+    "en": "Selector",
+    "zh": "选择器",
+    "domains": [
+      "ai-npc-ai"
+    ],
+    "technologies": [
+      "ai",
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "selector"
+  },
+  {
+    "en": "Reactive Selector",
+    "zh": "反应式选择器",
+    "domains": [
+      "ai-npc-ai"
+    ],
+    "technologies": [
+      "ai",
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "reactive-selector"
+  },
+  {
+    "en": "Force Success Decorator",
+    "zh": "强制成功装饰器",
+    "domains": [
+      "ai-npc-ai"
+    ],
+    "technologies": [
+      "ai",
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "force-success-decorator"
+  },
+  {
+    "en": "Run EQS Query",
+    "zh": "运行环境查询",
+    "domains": [
+      "ai-npc-ai"
+    ],
+    "technologies": [
+      "ai",
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "run-eqs-query"
+  },
+  {
+    "en": "EQS Generator",
+    "zh": "环境查询生成器",
+    "domains": [
+      "ai-npc-ai"
+    ],
+    "technologies": [
+      "ai",
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "eqs-generator"
+  },
+  {
+    "en": "EQS Test",
+    "zh": "环境查询测试",
+    "domains": [
+      "ai-npc-ai"
+    ],
+    "technologies": [
+      "ai",
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "eqs-test"
+  },
+  {
+    "en": "EQS Context",
+    "zh": "环境查询上下文",
+    "domains": [
+      "ai-npc-ai"
+    ],
+    "technologies": [
+      "ai",
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "eqs-context"
+  },
+  {
+    "en": "Cover Query",
+    "zh": "掩体查询",
+    "domains": [
+      "ai-npc-ai"
+    ],
+    "technologies": [
+      "ai",
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "cover-query"
+  },
+  {
+    "en": "Group Tactics",
+    "zh": "群体战术",
+    "domains": [
+      "ai-npc-ai"
+    ],
+    "technologies": [
+      "ai",
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "group-tactics"
+  },
+  {
+    "en": "Action Schema",
+    "zh": "行动模式",
+    "domains": [
+      "ai-npc-ai"
+    ],
+    "technologies": [
+      "ai",
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "action-schema"
+  },
+  {
+    "en": "Planner",
+    "zh": "规划器",
+    "domains": [
+      "ai-npc-ai"
+    ],
+    "technologies": [
+      "ai",
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "planner"
+  },
+  {
+    "en": "Image Irradiance",
+    "zh": "图像辐照度",
+    "domains": [
+      "ai-71"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "image-irradiance"
+  },
+  {
+    "en": "Image Radiance",
+    "zh": "图像辐亮度",
+    "domains": [
+      "ai-71"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "image-radiance"
+  },
+  {
+    "en": "Photometric Calibration",
+    "zh": "光度标定",
+    "domains": [
+      "ai-71"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "photometric-calibration"
+  },
+  {
+    "en": "Geometric Calibration",
+    "zh": "几何标定",
+    "domains": [
+      "ai-71"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "geometric-calibration"
+  },
+  {
+    "en": "Pixel Grid",
+    "zh": "像素网格",
+    "domains": [
+      "ai-71"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pixel-grid"
+  },
+  {
+    "en": "Pixel Coordinate",
+    "zh": "像素坐标",
+    "domains": [
+      "ai-71"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pixel-coordinate"
+  },
+  {
+    "en": "Image Domain",
+    "zh": "图像域",
+    "domains": [
+      "ai-71"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "image-domain"
+  },
+  {
+    "en": "Anti-Aliasing",
+    "zh": "抗混叠",
+    "domains": [
+      "ai-71"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "anti-aliasing"
+  },
+  {
+    "en": "Nyquist Sampling",
+    "zh": "奈奎斯特采样",
+    "domains": [
+      "ai-71"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "nyquist-sampling"
+  },
+  {
+    "en": "Autocorrelation",
+    "zh": "自相关",
+    "domains": [
+      "ai-71"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "autocorrelation"
+  },
+  {
+    "en": "Filter Kernel",
+    "zh": "滤波核",
+    "domains": [
+      "ai-71"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "filter-kernel"
+  },
+  {
+    "en": "Total Variation",
+    "zh": "总变分",
+    "domains": [
+      "ai-71"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "total-variation"
+  },
+  {
+    "en": "LoG Filter",
+    "zh": "LoG滤波器",
+    "domains": [
+      "ai-71"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "log-filter"
+  },
+  {
+    "en": "DoG Filter",
+    "zh": "DoG滤波器",
+    "domains": [
+      "ai-71"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "dog-filter"
+  },
+  {
+    "en": "Power-Law Transform",
+    "zh": "幂律变换",
+    "domains": [
+      "ai-71"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "power-law-transform"
+  },
+  {
+    "en": "Gray World Assumption",
+    "zh": "灰世界假设",
+    "domains": [
+      "ai-71"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gray-world-assumption"
+  },
+  {
+    "en": "Retinex Theory",
+    "zh": "Retinex理论",
+    "domains": [
+      "ai-71"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "retinex-theory"
+  },
+  {
+    "en": "Image Normalization",
+    "zh": "图像归一化",
+    "domains": [
+      "ai-71"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "image-normalization"
+  },
+  {
+    "en": "Min-Max Normalization",
+    "zh": "最小最大归一化",
+    "domains": [
+      "ai-71"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "min-max-normalization"
+  },
+  {
+    "en": "Z-Score Normalization",
+    "zh": "Z分数归一化",
+    "domains": [
+      "ai-71"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "z-score-normalization"
+  },
+  {
+    "en": "Local Contrast",
+    "zh": "局部对比度",
+    "domains": [
+      "ai-71"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "local-contrast"
+  },
+  {
+    "en": "Global Contrast",
+    "zh": "全局对比度",
+    "domains": [
+      "ai-71"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "global-contrast"
+  },
+  {
+    "en": "Illumination Invariance",
+    "zh": "光照不变性",
+    "domains": [
+      "ai-71"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "illumination-invariance"
+  },
+  {
+    "en": "Shadow Removal",
+    "zh": "阴影去除",
+    "domains": [
+      "ai-71"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "shadow-removal"
+  },
+  {
+    "en": "Highlight Removal",
+    "zh": "高光去除",
+    "domains": [
+      "ai-71"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "highlight-removal"
+  },
+  {
+    "en": "Non-Blind Deconvolution",
+    "zh": "非盲反卷积",
+    "domains": [
+      "ai-71"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "non-blind-deconvolution"
+  },
+  {
+    "en": "Motion Deblurring",
+    "zh": "运动去模糊",
+    "domains": [
+      "ai-71"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "motion-deblurring"
+  },
+  {
+    "en": "Defocus Deblurring",
+    "zh": "散焦去模糊",
+    "domains": [
+      "ai-71"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "defocus-deblurring"
+  },
+  {
+    "en": "Denoising",
+    "zh": "去噪",
+    "domains": [
+      "ai-71"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "denoising"
+  },
+  {
+    "en": "Poisson Noise",
+    "zh": "泊松噪声",
+    "domains": [
+      "ai-71"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "poisson-noise"
+  },
+  {
+    "en": "Sensor Noise",
+    "zh": "传感器噪声",
+    "domains": [
+      "ai-71"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "sensor-noise"
+  },
+  {
+    "en": "Noise Model",
+    "zh": "噪声模型",
+    "domains": [
+      "ai-71"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "noise-model"
+  },
+  {
+    "en": "Noise Estimation",
+    "zh": "噪声估计",
+    "domains": [
+      "ai-71"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "noise-estimation"
+  },
+  {
+    "en": "Exemplar-Based Inpainting",
+    "zh": "基于样本的图像修补",
+    "domains": [
+      "ai-71"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "exemplar-based-inpainting"
+  },
+  {
+    "en": "Diffusion-Based Inpainting",
+    "zh": "基于扩散的图像修补",
+    "domains": [
+      "ai-71"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "diffusion-based-inpainting"
+  },
+  {
+    "en": "Morphological Processing",
+    "zh": "形态学处理",
+    "domains": [
+      "ai-71"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "morphological-processing"
+  },
+  {
+    "en": "Binary Morphology",
+    "zh": "二值形态学",
+    "domains": [
+      "ai-71"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "binary-morphology"
+  },
+  {
+    "en": "Grayscale Morphology",
+    "zh": "灰度形态学",
+    "domains": [
+      "ai-71"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "grayscale-morphology"
+  },
+  {
+    "en": "Scale-Space Representation",
+    "zh": "尺度空间表示",
+    "domains": [
+      "ai-81"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "scale-space-representation"
+  },
+  {
+    "en": "Octave Pyramid",
+    "zh": "八度金字塔",
+    "domains": [
+      "ai-81"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "octave-pyramid"
+  },
+  {
+    "en": "Scale Invariance",
+    "zh": "尺度不变性",
+    "domains": [
+      "ai-81"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "scale-invariance"
+  },
+  {
+    "en": "Rotation Invariance",
+    "zh": "旋转不变性",
+    "domains": [
+      "ai-81"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "rotation-invariance"
+  },
+  {
+    "en": "Affine Invariance",
+    "zh": "仿射不变性",
+    "domains": [
+      "ai-81"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "affine-invariance"
+  },
+  {
+    "en": "Projective Invariance",
+    "zh": "射影不变性",
+    "domains": [
+      "ai-81"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "projective-invariance"
+  },
+  {
+    "en": "Maxima Detection",
+    "zh": "极大值检测",
+    "domains": [
+      "ai-81"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "maxima-detection"
+  },
+  {
+    "en": "Extremum Detection",
+    "zh": "极值检测",
+    "domains": [
+      "ai-81"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "extremum-detection"
+  },
+  {
+    "en": "Adaptive Non-Maximum Suppression",
+    "zh": "自适应非极大值抑制",
+    "domains": [
+      "ai-81"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "adaptive-non-maximum-suppression"
+  },
+  {
+    "en": "Feature Detector",
+    "zh": "特征检测器",
+    "domains": [
+      "ai-81"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "feature-detector"
+  },
+  {
+    "en": "Feature Descriptor",
+    "zh": "特征描述子",
+    "domains": [
+      "ai-81"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "feature-descriptor"
+  },
+  {
+    "en": "Local Feature",
+    "zh": "局部特征",
+    "domains": [
+      "ai-81"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "local-feature"
+  },
+  {
+    "en": "Global Feature",
+    "zh": "全局特征",
+    "domains": [
+      "ai-81"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "global-feature"
+  },
+  {
+    "en": "Mid-Level Feature",
+    "zh": "中层特征",
+    "domains": [
+      "ai-81"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "mid-level-feature"
+  },
+  {
+    "en": "Texture Feature",
+    "zh": "纹理特征",
+    "domains": [
+      "ai-81"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "texture-feature"
+  },
+  {
+    "en": "Shape Feature",
+    "zh": "形状特征",
+    "domains": [
+      "ai-81"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "shape-feature"
+  },
+  {
+    "en": "Edge Feature",
+    "zh": "边缘特征",
+    "domains": [
+      "ai-81"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "edge-feature"
+  },
+  {
+    "en": "Contour Feature",
+    "zh": "轮廓特征",
+    "domains": [
+      "ai-81"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "contour-feature"
+  },
+  {
+    "en": "Region Feature",
+    "zh": "区域特征",
+    "domains": [
+      "ai-81"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "region-feature"
+  },
+  {
+    "en": "Color Feature",
+    "zh": "颜色特征",
+    "domains": [
+      "ai-81"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "color-feature"
+  },
+  {
+    "en": "Intensity Feature",
+    "zh": "强度特征",
+    "domains": [
+      "ai-81"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "intensity-feature"
+  },
+  {
+    "en": "Gradient Feature",
+    "zh": "梯度特征",
+    "domains": [
+      "ai-81"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "gradient-feature"
+  },
+  {
+    "en": "Binary Descriptor",
+    "zh": "二值描述子",
+    "domains": [
+      "ai-81"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "binary-descriptor"
+  },
+  {
+    "en": "Float Descriptor",
+    "zh": "浮点描述子",
+    "domains": [
+      "ai-81"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "float-descriptor"
+  },
+  {
+    "en": "BRIEF Descriptor",
+    "zh": "BRIEF描述子",
+    "domains": [
+      "ai-81"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "brief-descriptor"
+  },
+  {
+    "en": "ORB Descriptor",
+    "zh": "ORB描述子",
+    "domains": [
+      "ai-81"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "orb-descriptor"
+  },
+  {
+    "en": "AKAZE Descriptor",
+    "zh": "AKAZE描述子",
+    "domains": [
+      "ai-81"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "akaze-descriptor"
+  },
+  {
+    "en": "KAZE Descriptor",
+    "zh": "KAZE描述子",
+    "domains": [
+      "ai-81"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "kaze-descriptor"
+  }
+]

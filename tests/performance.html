@@ -1,0 +1,28 @@
+<!doctype html><meta charset="utf-8"><pre>running</pre>
+<script>
+function measure(w) {
+  const report=document.querySelector('pre')
+  report.textContent=''
+  for(const size of [50000,100000,200000]) {
+    const data={categories:['a','b'],rows:Array.from({length:size},(_,i)=>['Sample Map '+i,''+i,0,i,[0,1],[0],[1],'测试贴图'+i,'Test Alias '+i])}
+    const root={id:'root',children:[{id:'a'},{id:'b'}]}
+    const start=performance.now()
+    w.indexTree([root],0,data)
+    const indexed=performance.now()
+    for(let i=0;i<1000;i++) {
+      if(new Set(w.sample(root.rows)).size!==100) throw Error('duplicate sample')
+    }
+    const sampled=performance.now()
+    w.prepareSearch(data.rows)
+    const prepared=performance.now()
+    for(const q of ['test alias','贴图','map sample']) {
+      if(w.searchRows(root.rows,q).length!==size) throw Error('bad search count')
+    }
+    const searched=performance.now()
+    report.textContent+=size+' prepare '+(prepared-sampled).toFixed(1)+' ms, average search '+((searched-prepared)/3).toFixed(1)+' ms\n'
+    if(root.rows.length!==size) throw Error('bad count')
+    report.textContent+=size+' rows, index '+(indexed-start).toFixed(1)+' ms, 1000 samples '+(sampled-indexed).toFixed(1)+' ms\n'
+  }
+}
+</script>
+<iframe src="../" onload="measure(this.contentWindow)"></iframe>

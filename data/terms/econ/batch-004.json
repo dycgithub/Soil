@@ -1,0 +1,962 @@
+[
+  {
+    "en": "Deferred tax liability",
+    "zh": "递延所得税负债",
+    "domains": [
+      "econ-20"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "deferred-tax-liability"
+  },
+  {
+    "en": "Effective tax rate",
+    "zh": "实际税率",
+    "domains": [
+      "econ-20"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "effective-tax-rate"
+  },
+  {
+    "en": "Tax base",
+    "zh": "税基",
+    "domains": [
+      "econ-20"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tax-base"
+  },
+  {
+    "en": "Tax credit",
+    "zh": "税收抵免",
+    "domains": [
+      "econ-20"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tax-credit"
+  },
+  {
+    "en": "Tax deduction",
+    "zh": "税前扣除",
+    "domains": [
+      "econ-20"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tax-deduction"
+  },
+  {
+    "en": "Tax expenditure",
+    "zh": "税式支出",
+    "domains": [
+      "econ-20"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tax-expenditure"
+  },
+  {
+    "en": "Value-added tax",
+    "zh": "增值税",
+    "domains": [
+      "econ-20"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "value-added-tax"
+  },
+  {
+    "en": "Withholding tax",
+    "zh": "预扣税",
+    "domains": [
+      "econ-20"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "withholding-tax"
+  },
+  {
+    "en": "Aggregate planning",
+    "zh": "综合计划",
+    "domains": [
+      "econ-26"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "aggregate-planning"
+  },
+  {
+    "en": "Batch production",
+    "zh": "批量生产",
+    "domains": [
+      "econ-26"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "batch-production"
+  },
+  {
+    "en": "Cellular manufacturing",
+    "zh": "单元制造",
+    "domains": [
+      "econ-26"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "cellular-manufacturing"
+  },
+  {
+    "en": "Continuous production",
+    "zh": "连续生产",
+    "domains": [
+      "econ-26"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "continuous-production"
+  },
+  {
+    "en": "Contract manufacturing",
+    "zh": "合同制造",
+    "domains": [
+      "econ-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "contract-manufacturing"
+  },
+  {
+    "en": "Cycle counting",
+    "zh": "循环盘点",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "cycle-counting"
+  },
+  {
+    "en": "Demand planning",
+    "zh": "需求计划",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "demand-planning"
+  },
+  {
+    "en": "Economic lot size",
+    "zh": "经济批量",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "model"
+    ],
+    "id": "economic-lot-size"
+  },
+  {
+    "en": "Finished goods inventory",
+    "zh": "产成品库存",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "finished-goods-inventory"
+  },
+  {
+    "en": "Finite capacity scheduling",
+    "zh": "有限能力排程",
+    "domains": [
+      "econ-26"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "finite-capacity-scheduling"
+  },
+  {
+    "en": "Flexible manufacturing system",
+    "zh": "柔性制造系统",
+    "domains": [
+      "econ-26"
+    ],
+    "technologies": [],
+    "types": [
+      "system"
+    ],
+    "id": "flexible-manufacturing-system"
+  },
+  {
+    "en": "Forecast value added",
+    "zh": "预测增值",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "forecast-value-added"
+  },
+  {
+    "en": "Goods in process",
+    "zh": "在制品",
+    "domains": [
+      "econ-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "goods-in-process"
+  },
+  {
+    "en": "Job shop",
+    "zh": "作业车间",
+    "domains": [
+      "econ-26"
+    ],
+    "technologies": [],
+    "types": [
+      "system"
+    ],
+    "id": "job-shop"
+  },
+  {
+    "en": "Manufacturing lead time",
+    "zh": "制造提前期",
+    "domains": [
+      "econ-26"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "manufacturing-lead-time"
+  },
+  {
+    "en": "Master production schedule",
+    "zh": "主生产计划",
+    "domains": [
+      "econ-26"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "master-production-schedule"
+  },
+  {
+    "en": "Make-to-order",
+    "zh": "按订单生产",
+    "domains": [
+      "econ-26"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "make-to-order"
+  },
+  {
+    "en": "Make-to-stock",
+    "zh": "按库存生产",
+    "domains": [
+      "econ-26"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "make-to-stock"
+  },
+  {
+    "en": "Mixed-model production",
+    "zh": "混流生产",
+    "domains": [
+      "econ-26"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "mixed-model-production"
+  },
+  {
+    "en": "Overall equipment effectiveness",
+    "zh": "设备综合效率",
+    "domains": [
+      "econ-26"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "overall-equipment-effectiveness"
+  },
+  {
+    "en": "Production planning and control",
+    "zh": "生产计划与控制",
+    "domains": [
+      "econ-26"
+    ],
+    "technologies": [],
+    "types": [
+      "system"
+    ],
+    "id": "production-planning-and-control"
+  },
+  {
+    "en": "Production smoothing",
+    "zh": "生产平准化",
+    "domains": [
+      "econ-26"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "production-smoothing"
+  },
+  {
+    "en": "Reconfigurable manufacturing system",
+    "zh": "可重构制造系统",
+    "domains": [
+      "econ-26"
+    ],
+    "technologies": [],
+    "types": [
+      "system"
+    ],
+    "id": "reconfigurable-manufacturing-system"
+  },
+  {
+    "en": "Setup time",
+    "zh": "换线准备时间",
+    "domains": [
+      "econ-26"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "setup-time"
+  },
+  {
+    "en": "Shop floor control",
+    "zh": "车间控制",
+    "domains": [
+      "econ-26"
+    ],
+    "technologies": [],
+    "types": [
+      "system"
+    ],
+    "id": "shop-floor-control"
+  },
+  {
+    "en": "Total productive maintenance",
+    "zh": "全员生产维护",
+    "domains": [
+      "econ-26"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "total-productive-maintenance"
+  },
+  {
+    "en": "Yield management",
+    "zh": "收益管理",
+    "domains": [
+      "econ-26"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "yield-management"
+  },
+  {
+    "en": "Batch picking",
+    "zh": "批量拣选",
+    "domains": [
+      "econ-28"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "batch-picking"
+  },
+  {
+    "en": "Bill of lading",
+    "zh": "提单",
+    "domains": [
+      "econ-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bill-of-lading"
+  },
+  {
+    "en": "Break-bulk cargo",
+    "zh": "件杂货",
+    "domains": [
+      "econ-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "break-bulk-cargo"
+  },
+  {
+    "en": "Cargo consolidation",
+    "zh": "货物集拼",
+    "domains": [
+      "econ-28"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "cargo-consolidation"
+  },
+  {
+    "en": "Cold chain",
+    "zh": "冷链",
+    "domains": [
+      "econ-28"
+    ],
+    "technologies": [],
+    "types": [
+      "system"
+    ],
+    "id": "cold-chain"
+  },
+  {
+    "en": "Cross-docking",
+    "zh": "越库作业",
+    "domains": [
+      "econ-28"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "cross-docking"
+  },
+  {
+    "en": "Customs clearance",
+    "zh": "海关清关",
+    "domains": [
+      "econ-28"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "customs-clearance"
+  },
+  {
+    "en": "Demurrage",
+    "zh": "滞期费",
+    "domains": [
+      "econ-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "demurrage"
+  },
+  {
+    "en": "Distribution center",
+    "zh": "配送中心",
+    "domains": [
+      "econ-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "distribution-center"
+  },
+  {
+    "en": "Drop shipping",
+    "zh": "代发货",
+    "domains": [
+      "econ-28"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "drop-shipping"
+  },
+  {
+    "en": "Freight forwarder",
+    "zh": "货运代理",
+    "domains": [
+      "econ-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "freight-forwarder"
+  },
+  {
+    "en": "Freight rate",
+    "zh": "货运费率",
+    "domains": [
+      "econ-28"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "freight-rate"
+  },
+  {
+    "en": "Full truckload",
+    "zh": "整车运输",
+    "domains": [
+      "econ-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "full-truckload"
+  },
+  {
+    "en": "Intermodal transport",
+    "zh": "多式联运",
+    "domains": [
+      "econ-28"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "intermodal-transport"
+  },
+  {
+    "en": "Last-mile delivery",
+    "zh": "最后一公里配送",
+    "domains": [
+      "econ-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "last-mile-delivery"
+  },
+  {
+    "en": "Less-than-truckload",
+    "zh": "零担运输",
+    "domains": [
+      "econ-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "less-than-truckload"
+  },
+  {
+    "en": "Logistics service provider",
+    "zh": "物流服务提供商",
+    "domains": [
+      "econ-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "logistics-service-provider"
+  },
+  {
+    "en": "Milk run",
+    "zh": "循环取货",
+    "domains": [
+      "econ-28"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "milk-run"
+  },
+  {
+    "en": "Palletization",
+    "zh": "托盘化",
+    "domains": [
+      "econ-28"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "palletization"
+  },
+  {
+    "en": "Route optimization",
+    "zh": "路径优化",
+    "domains": [
+      "econ-28"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "route-optimization"
+  },
+  {
+    "en": "Shipment tracking",
+    "zh": "货运跟踪",
+    "domains": [
+      "econ-28"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "shipment-tracking"
+  },
+  {
+    "en": "Third-party logistics",
+    "zh": "第三方物流",
+    "domains": [
+      "econ-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "third-party-logistics"
+  },
+  {
+    "en": "Transportation management system",
+    "zh": "运输管理系统",
+    "domains": [
+      "econ-28"
+    ],
+    "technologies": [],
+    "types": [
+      "system"
+    ],
+    "id": "transportation-management-system"
+  },
+  {
+    "en": "Warehouse management system",
+    "zh": "仓库管理系统",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "system"
+    ],
+    "id": "warehouse-management-system"
+  },
+  {
+    "en": "Wave picking",
+    "zh": "波次拣选",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "wave-picking"
+  },
+  {
+    "en": "Yard management",
+    "zh": "场站管理",
+    "domains": [
+      "econ-28"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "yard-management"
+  },
+  {
+    "en": "ABC inventory classification",
+    "zh": "库存ABC分类",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "abc-inventory-classification"
+  },
+  {
+    "en": "Available-to-promise",
+    "zh": "可承诺量",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "available-to-promise"
+  },
+  {
+    "en": "Days inventory outstanding",
+    "zh": "存货周转天数",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "days-inventory-outstanding"
+  },
+  {
+    "en": "Demand variability",
+    "zh": "需求变异性",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "demand-variability"
+  },
+  {
+    "en": "Inventory accuracy",
+    "zh": "库存准确率",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "inventory-accuracy"
+  },
+  {
+    "en": "Inventory carrying rate",
+    "zh": "库存持有率",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "inventory-carrying-rate"
+  },
+  {
+    "en": "Inventory replenishment",
+    "zh": "库存补货",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "inventory-replenishment"
+  },
+  {
+    "en": "Inventory record",
+    "zh": "库存记录",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "inventory-record"
+  },
+  {
+    "en": "Inventory shrinkage",
+    "zh": "库存损耗",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "inventory-shrinkage"
+  },
+  {
+    "en": "Order fill rate",
+    "zh": "订单满足率",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "order-fill-rate"
+  },
+  {
+    "en": "Order picking",
+    "zh": "订单拣选",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "order-picking"
+  },
+  {
+    "en": "Order promising",
+    "zh": "订单承诺",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "order-promising"
+  },
+  {
+    "en": "Perpetual inventory system",
+    "zh": "永续盘存制",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "system"
+    ],
+    "id": "perpetual-inventory-system"
+  },
+  {
+    "en": "Periodic review system",
+    "zh": "定期检查库存系统",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "system"
+    ],
+    "id": "periodic-review-system"
+  },
+  {
+    "en": "Pick-and-pack",
+    "zh": "拣选与包装",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "pick-and-pack"
+  },
+  {
+    "en": "Putaway",
+    "zh": "上架作业",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "putaway"
+  },
+  {
+    "en": "Reorder level",
+    "zh": "再订货水平",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "reorder-level"
+  },
+  {
+    "en": "Warehouse slotting",
+    "zh": "仓位规划",
+    "domains": [
+      "econ-29"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "warehouse-slotting"
+  },
+  {
+    "en": "Backflush costing",
+    "zh": "倒冲成本法",
+    "domains": [
+      "econ-26"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "backflush-costing"
+  }
+]

@@ -1,0 +1,1427 @@
+[
+  {
+    "en": "Utility Score",
+    "zh": "效用评分",
+    "domains": [
+      "ai-ai",
+      "ai-npc-ai",
+      "ai-ai-2",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "utility-score"
+  },
+  {
+    "en": "Response Curve",
+    "zh": "响应曲线",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "response-curve"
+  },
+  {
+    "en": "Decision Making",
+    "zh": "决策制定",
+    "domains": [
+      "ai-ai",
+      "ai-npc-ai",
+      "ai-ai-2",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "decision-making"
+  },
+  {
+    "en": "Tactical Positioning",
+    "zh": "战术站位",
+    "domains": [
+      "ai-ai",
+      "ai-npc-ai",
+      "ai-ai-2",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "tactical-positioning"
+  },
+  {
+    "en": "Cover Selection",
+    "zh": "掩体选择",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cover-selection"
+  },
+  {
+    "en": "Spatial Query",
+    "zh": "空间查询",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "spatial-query"
+  },
+  {
+    "en": "Node Status",
+    "zh": "节点状态",
+    "domains": [
+      "ai-2",
+      "ai-npc-ai",
+      "ai-28",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "node-status"
+  },
+  {
+    "en": "Running",
+    "zh": "运行中状态",
+    "domains": [
+      "ai-2",
+      "ai-npc-ai",
+      "ai-28",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "running"
+  },
+  {
+    "en": "Success",
+    "zh": "成功状态值",
+    "domains": [
+      "ai-2",
+      "ai-npc-ai",
+      "ai-28",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "success"
+  },
+  {
+    "en": "Failure",
+    "zh": "失败状态值",
+    "domains": [
+      "ai-2",
+      "ai-npc-ai",
+      "ai-28",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "failure"
+  },
+  {
+    "en": "Conditional Abort",
+    "zh": "条件中止",
+    "domains": [
+      "ai-2",
+      "ai-npc-ai",
+      "ai-28",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "conditional-abort"
+  },
+  {
+    "en": "Self Abort",
+    "zh": "自身中止",
+    "domains": [
+      "ai-2",
+      "ai-npc-ai",
+      "ai-28",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "self-abort"
+  },
+  {
+    "en": "Lower Priority Abort",
+    "zh": "低优先级中止",
+    "domains": [
+      "ai-2",
+      "ai-npc-ai",
+      "ai-28",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "lower-priority-abort"
+  },
+  {
+    "en": "Observer Aborts",
+    "zh": "观察者中止",
+    "domains": [
+      "ai-2",
+      "ai-npc-ai",
+      "ai-28",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "observer-aborts"
+  },
+  {
+    "en": "Node Tick",
+    "zh": "节点更新",
+    "domains": [
+      "ai-2",
+      "ai-npc-ai",
+      "ai-28",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "node-tick"
+  },
+  {
+    "en": "Tree Traversal",
+    "zh": "树遍历",
+    "domains": [
+      "ai-2",
+      "ai-npc-ai",
+      "ai-28",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "tree-traversal"
+  },
+  {
+    "en": "Execution Order",
+    "zh": "执行顺序",
+    "domains": [
+      "ai-2",
+      "ai-npc-ai",
+      "ai-28",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "execution-order"
+  },
+  {
+    "en": "Child Index",
+    "zh": "子节点索引",
+    "domains": [
+      "ai-2",
+      "ai-npc-ai",
+      "ai-28",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "child-index"
+  },
+  {
+    "en": "Subtree",
+    "zh": "子树",
+    "domains": [
+      "ai-2",
+      "ai-npc-ai",
+      "ai-28",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "subtree"
+  },
+  {
+    "en": "Blackboard Entry",
+    "zh": "黑板条目",
+    "domains": [
+      "ai-2",
+      "ai-npc-ai",
+      "ai-28",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "blackboard-entry"
+  },
+  {
+    "en": "Blackboard Asset",
+    "zh": "黑板资源",
+    "domains": [
+      "ai-2",
+      "ai-npc-ai",
+      "ai-28",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "blackboard-asset"
+  },
+  {
+    "en": "Node Memory",
+    "zh": "节点内存",
+    "domains": [
+      "ai-2",
+      "ai-npc-ai",
+      "ai-28",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "node-memory"
+  },
+  {
+    "en": "Execution Flow",
+    "zh": "执行流",
+    "domains": [
+      "ai-2",
+      "ai-npc-ai",
+      "ai-28",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "execution-flow"
+  },
+  {
+    "en": "Reactive Sequence",
+    "zh": "响应式序列节点",
+    "domains": [
+      "ai-2",
+      "ai-npc-ai",
+      "ai-28",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "reactive-sequence"
+  },
+  {
+    "en": "Reactive Fallback",
+    "zh": "响应式回退节点",
+    "domains": [
+      "ai-2",
+      "ai-npc-ai",
+      "ai-28",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "reactive-fallback"
+  },
+  {
+    "en": "Random Selector",
+    "zh": "随机选择节点",
+    "domains": [
+      "ai-2",
+      "ai-npc-ai",
+      "ai-28",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "random-selector"
+  },
+  {
+    "en": "Weighted Selector",
+    "zh": "加权选择节点",
+    "domains": [
+      "ai-2",
+      "ai-npc-ai",
+      "ai-28",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "weighted-selector"
+  },
+  {
+    "en": "Priority Selector",
+    "zh": "优先选择节点",
+    "domains": [
+      "ai-2",
+      "ai-npc-ai",
+      "ai-28",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "priority-selector"
+  },
+  {
+    "en": "Simple Parallel",
+    "zh": "简单并行节点",
+    "domains": [
+      "ai-2",
+      "ai-npc-ai",
+      "ai-28",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "simple-parallel"
+  },
+  {
+    "en": "Force Success",
+    "zh": "强制成功节点",
+    "domains": [
+      "ai-2",
+      "ai-npc-ai",
+      "ai-28",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "force-success"
+  },
+  {
+    "en": "Force Failure",
+    "zh": "强制失败节点",
+    "domains": [
+      "ai-2",
+      "ai-npc-ai",
+      "ai-28",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "force-failure"
+  },
+  {
+    "en": "Repeat Until Failure",
+    "zh": "重复直到失败节点",
+    "domains": [
+      "ai-2",
+      "ai-npc-ai",
+      "ai-28",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "repeat-until-failure"
+  },
+  {
+    "en": "Retry Until Successful",
+    "zh": "重试直到成功节点",
+    "domains": [
+      "ai-2",
+      "ai-npc-ai",
+      "ai-28",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "retry-until-successful"
+  },
+  {
+    "en": "Timeout Decorator",
+    "zh": "超时装饰器",
+    "domains": [
+      "ai-2",
+      "ai-npc-ai",
+      "ai-28",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "timeout-decorator"
+  },
+  {
+    "en": "Cooldown Decorator",
+    "zh": "冷却装饰器",
+    "domains": [
+      "ai-2",
+      "ai-npc-ai",
+      "ai-28",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "cooldown-decorator"
+  },
+  {
+    "en": "Loop Decorator",
+    "zh": "循环装饰器",
+    "domains": [
+      "ai-2",
+      "ai-npc-ai",
+      "ai-28",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "loop-decorator"
+  },
+  {
+    "en": "Blackboard Decorator",
+    "zh": "黑板装饰器",
+    "domains": [
+      "ai-2",
+      "ai-npc-ai",
+      "ai-28",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "blackboard-decorator"
+  },
+  {
+    "en": "Composite Decorator",
+    "zh": "复合装饰器",
+    "domains": [
+      "ai-2",
+      "ai-npc-ai",
+      "ai-28",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "composite-decorator"
+  },
+  {
+    "en": "Wait Task",
+    "zh": "等待任务",
+    "domains": [
+      "ai-2",
+      "ai-npc-ai",
+      "ai-28",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "wait-task"
+  },
+  {
+    "en": "Move To Task",
+    "zh": "移动到目标任务",
+    "domains": [
+      "ai-2",
+      "ai-npc-ai",
+      "ai-28",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "move-to-task"
+  },
+  {
+    "en": "Run Behavior Task",
+    "zh": "运行行为任务",
+    "domains": [
+      "ai-2",
+      "ai-npc-ai",
+      "ai-28",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "run-behavior-task"
+  },
+  {
+    "en": "Run EQS Query Task",
+    "zh": "执行环境查询任务",
+    "domains": [
+      "ai-2",
+      "ai-npc-ai",
+      "ai-28",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "run-eqs-query-task"
+  },
+  {
+    "en": "Action Planner",
+    "zh": "行动规划器",
+    "domains": [
+      "ai-goap",
+      "ai-npc-ai",
+      "ai-28",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "action-planner"
+  },
+  {
+    "en": "Plan Cost",
+    "zh": "计划代价",
+    "domains": [
+      "ai-goap",
+      "ai-npc-ai",
+      "ai-28",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "plan-cost"
+  },
+  {
+    "en": "Action Preconditions",
+    "zh": "行动前置条件",
+    "domains": [
+      "ai-goap",
+      "ai-npc-ai",
+      "ai-28",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "Action Precondition"
+    ],
+    "id": "action-preconditions"
+  },
+  {
+    "en": "Goal Priority",
+    "zh": "目标优先级",
+    "domains": [
+      "ai-goap",
+      "ai-npc-ai",
+      "ai-28",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "goal-priority"
+  },
+  {
+    "en": "Goal Satisfaction",
+    "zh": "目标满足",
+    "domains": [
+      "ai-goap",
+      "ai-npc-ai",
+      "ai-28",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "goal-satisfaction"
+  },
+  {
+    "en": "Goal Stack",
+    "zh": "目标栈",
+    "domains": [
+      "ai-goap",
+      "ai-npc-ai",
+      "ai-28",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "goal-stack"
+  },
+  {
+    "en": "Subgoal",
+    "zh": "子目标",
+    "domains": [
+      "ai-goap",
+      "ai-npc-ai",
+      "ai-28",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "subgoal"
+  },
+  {
+    "en": "Plan Space",
+    "zh": "计划空间",
+    "domains": [
+      "ai-goap",
+      "ai-npc-ai",
+      "ai-28",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "plan-space"
+  },
+  {
+    "en": "State Space Search",
+    "zh": "状态空间搜索",
+    "domains": [
+      "ai-goap",
+      "ai-npc-ai",
+      "ai-28",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "state-space-search"
+  },
+  {
+    "en": "Initial World State",
+    "zh": "初始世界状态",
+    "domains": [
+      "ai-goap",
+      "ai-npc-ai",
+      "ai-28",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "initial-world-state"
+  },
+  {
+    "en": "Desired State",
+    "zh": "期望状态",
+    "domains": [
+      "ai-goap",
+      "ai-npc-ai",
+      "ai-28",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "desired-state"
+  },
+  {
+    "en": "Planning Horizon",
+    "zh": "规划时域",
+    "domains": [
+      "ai-goap",
+      "ai-npc-ai",
+      "ai-28",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "planning-horizon"
+  },
+  {
+    "en": "Plan Repair",
+    "zh": "计划修复",
+    "domains": [
+      "ai-goap",
+      "ai-npc-ai",
+      "ai-28",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "plan-repair"
+  },
+  {
+    "en": "Plan Failure",
+    "zh": "计划失败",
+    "domains": [
+      "ai-goap",
+      "ai-npc-ai",
+      "ai-28",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "plan-failure"
+  },
+  {
+    "en": "Action Duration",
+    "zh": "行动持续时间",
+    "domains": [
+      "ai-goap",
+      "ai-npc-ai",
+      "ai-28",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "action-duration"
+  },
+  {
+    "en": "Procedural Precondition",
+    "zh": "程序化前置条件",
+    "domains": [
+      "ai-goap",
+      "ai-npc-ai",
+      "ai-28",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "procedural-precondition"
+  },
+  {
+    "en": "World Model",
+    "zh": "世界模型",
+    "domains": [
+      "ai-goap",
+      "ai-npc-ai",
+      "ai-28",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "world-model"
+  },
+  {
+    "en": "Symbolic Planning",
+    "zh": "符号规划",
+    "domains": [
+      "ai-goap",
+      "ai-npc-ai",
+      "ai-28",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "symbolic-planning"
+  },
+  {
+    "en": "Classical Planning",
+    "zh": "经典规划",
+    "domains": [
+      "ai-goap",
+      "ai-npc-ai",
+      "ai-28",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "classical-planning"
+  },
+  {
+    "en": "Partial-order Planning",
+    "zh": "偏序规划",
+    "domains": [
+      "ai-goap",
+      "ai-npc-ai",
+      "ai-28",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "partial-order-planning"
+  },
+  {
+    "en": "Hierarchical Task Network",
+    "zh": "分层任务网络",
+    "domains": [
+      "ai-goap",
+      "ai-npc-ai",
+      "ai-28",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "HTN"
+    ],
+    "id": "hierarchical-task-network"
+  },
+  {
+    "en": "Planning Domain Definition Language",
+    "zh": "规划领域定义语言",
+    "domains": [
+      "ai-goap",
+      "ai-npc-ai",
+      "ai-28",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "PDDL"
+    ],
+    "id": "planning-domain-definition-language"
+  },
+  {
+    "en": "STRIPS",
+    "zh": "斯坦福研究所问题求解器",
+    "domains": [
+      "ai-goap",
+      "ai-npc-ai",
+      "ai-28",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "strips"
+  },
+  {
+    "en": "Add List",
+    "zh": "添加列表",
+    "domains": [
+      "ai-goap",
+      "ai-npc-ai",
+      "ai-28",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "add-list"
+  },
+  {
+    "en": "Delete List",
+    "zh": "删除列表",
+    "domains": [
+      "ai-goap",
+      "ai-npc-ai",
+      "ai-28",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "delete-list"
+  },
+  {
+    "en": "Planning Operator",
+    "zh": "规划算子",
+    "domains": [
+      "ai-goap",
+      "ai-npc-ai",
+      "ai-28",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "planning-operator"
+  },
+  {
+    "en": "Fluent",
+    "zh": "可变谓词",
+    "domains": [
+      "ai-goap",
+      "ai-npc-ai",
+      "ai-28",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "fluent"
+  },
+  {
+    "en": "Behavioral Cloning",
+    "zh": "行为克隆",
+    "domains": [
+      "ai-ai",
+      "ai-npc-ai",
+      "ai-ai-2",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "behavioral-cloning"
+  },
+  {
+    "en": "Imitation Learning",
+    "zh": "模仿学习",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "imitation-learning"
+  },
+  {
+    "en": "Inverse Reinforcement Learning",
+    "zh": "逆强化学习",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "inverse-reinforcement-learning"
+  },
+  {
+    "en": "Multi-agent Reinforcement Learning",
+    "zh": "多智能体强化学习",
+    "domains": [
+      "ai-ai",
+      "ai-npc-ai",
+      "ai-ai-2",
+      "ai-npc"
+    ],
+    "technologies": [
+      "ai",
+      "npc-ai"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "multi-agent-reinforcement-learning"
+  },
+  {
+    "en": "Policy Gradient",
+    "zh": "策略梯度",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2",
+      "ai-37"
+    ],
+    "technologies": [
+      "ai",
+      "machine-learning"
+    ],
+    "types": [
+      "model",
+      "concept"
+    ],
+    "id": "policy-gradient"
+  },
+  {
+    "en": "Actor-Critic",
+    "zh": "行动者评论家模型",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "actor-critic"
+  },
+  {
+    "en": "Deep Q-Network",
+    "zh": "深度动作价值网络",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "aliases": [
+      "DQN"
+    ],
+    "id": "deep-q-network"
+  },
+  {
+    "en": "Proximal Policy Optimization",
+    "zh": "近端策略优化",
+    "domains": [
+      "ai-ai",
+      "cs-2",
+      "ai-ai-2",
+      "cs-16"
+    ],
+    "technologies": [
+      "ai",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "aliases": [
+      "PPO"
+    ],
+    "id": "proximal-policy-optimization"
+  },
+  {
+    "en": "Temporal Difference Learning",
+    "zh": "时序差分学习",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "temporal-difference-learning"
+  },
+  {
+    "en": "Experience Replay",
+    "zh": "经验回放",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "experience-replay"
+  },
+  {
+    "en": "Reward Shaping",
+    "zh": "奖励塑形",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "reward-shaping"
+  }
+]

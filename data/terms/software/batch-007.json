@@ -1,0 +1,1202 @@
+[
+  {
+    "en": "ReadOnlyMemory<T>",
+    "zh": "只读 Memory 类型",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "readonlymemory-t"
+  },
+  {
+    "en": "ref struct",
+    "zh": "引用结构体",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "ref-struct"
+  },
+  {
+    "en": "Ref-like Type",
+    "zh": "引用类类型",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "ref-like-type"
+  },
+  {
+    "en": "Ref Return",
+    "zh": "引用返回",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "ref-return"
+  },
+  {
+    "en": "Ref Local",
+    "zh": "引用局部变量",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "ref-local"
+  },
+  {
+    "en": "ref readonly",
+    "zh": "只读引用",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "ref-readonly"
+  },
+  {
+    "en": "scoped ref",
+    "zh": "受限生命周期引用",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "scoped-ref"
+  },
+  {
+    "en": "Ref Safety Context",
+    "zh": "引用安全上下文",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "ref-safety-context"
+  },
+  {
+    "en": "fixed Statement",
+    "zh": "fixed 语句",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "fixed-statement"
+  },
+  {
+    "en": "Unsafe Context",
+    "zh": "不安全上下文",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "unsafe-context"
+  },
+  {
+    "en": "Function Pointer",
+    "zh": "函数指针",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "function-pointer"
+  },
+  {
+    "en": "sizeof Operator",
+    "zh": "sizeof 运算符",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "sizeof-operator"
+  },
+  {
+    "en": "Default Literal",
+    "zh": "default 字面量",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "default-literal"
+  },
+  {
+    "en": "Target-Typed new",
+    "zh": "目标类型推断 new",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "target-typed-new"
+  },
+  {
+    "en": "Implicit Typing",
+    "zh": "隐式类型声明",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "implicit-typing"
+  },
+  {
+    "en": "var Type Inference",
+    "zh": "var 类型推断",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "var-type-inference"
+  },
+  {
+    "en": "Dynamic Binding",
+    "zh": "动态绑定",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "dynamic-binding"
+  },
+  {
+    "en": "dynamic Type",
+    "zh": "dynamic 类型",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "dynamic-type"
+  },
+  {
+    "en": "Anonymous Type",
+    "zh": "匿名类型",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "anonymous-type"
+  },
+  {
+    "en": "Tuple Type",
+    "zh": "元组类型",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "tuple-type"
+  },
+  {
+    "en": "ValueTuple",
+    "zh": "值元组",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "valuetuple"
+  },
+  {
+    "en": "Deconstruction",
+    "zh": "解构",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "deconstruction"
+  },
+  {
+    "en": "Discard",
+    "zh": "弃元",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "discard"
+  },
+  {
+    "en": "Constant Pattern",
+    "zh": "常量模式",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "constant-pattern"
+  },
+  {
+    "en": "Type Pattern",
+    "zh": "类型模式",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "type-pattern"
+  },
+  {
+    "en": "Relational Pattern",
+    "zh": "关系模式",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "relational-pattern"
+  },
+  {
+    "en": "Property Pattern",
+    "zh": "属性模式",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "property-pattern"
+  },
+  {
+    "en": "Positional Pattern",
+    "zh": "位置模式",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "positional-pattern"
+  },
+  {
+    "en": "List Pattern",
+    "zh": "列表模式",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "list-pattern"
+  },
+  {
+    "en": "var Pattern",
+    "zh": "var 模式",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "var-pattern"
+  },
+  {
+    "en": "Recursive Pattern",
+    "zh": "递归模式",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "recursive-pattern"
+  },
+  {
+    "en": "Switch Expression",
+    "zh": "switch 表达式",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "switch-expression"
+  },
+  {
+    "en": "When Guard",
+    "zh": "when 守卫条件",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "when-guard"
+  },
+  {
+    "en": "Record Class",
+    "zh": "记录类",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "record-class"
+  },
+  {
+    "en": "Record Struct",
+    "zh": "记录结构体",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "record-struct"
+  },
+  {
+    "en": "With Expression",
+    "zh": "with 表达式",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "with-expression"
+  },
+  {
+    "en": "Init-Only Property",
+    "zh": "仅初始化属性",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "init-only-property"
+  },
+  {
+    "en": "Required Member",
+    "zh": "必需成员",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "required-member"
+  },
+  {
+    "en": "Primary Constructor",
+    "zh": "主构造函数",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "primary-constructor"
+  },
+  {
+    "en": "File-Local Type",
+    "zh": "文件局部类型",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "file-local-type"
+  },
+  {
+    "en": "Global Using Directive",
+    "zh": "全局 using 指令",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "global-using-directive"
+  },
+  {
+    "en": "Using Alias",
+    "zh": "using 别名",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "using-alias"
+  },
+  {
+    "en": "Using Static Directive",
+    "zh": "静态 using 指令",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "using-static-directive"
+  },
+  {
+    "en": "Namespace Declaration",
+    "zh": "命名空间声明",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "namespace-declaration"
+  },
+  {
+    "en": "File-Scoped Namespace",
+    "zh": "文件范围命名空间",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "file-scoped-namespace"
+  },
+  {
+    "en": "Partial Type",
+    "zh": "分部类型",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "partial-type"
+  },
+  {
+    "en": "Partial Method",
+    "zh": "分部方法",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "partial-method"
+  },
+  {
+    "en": "Extension Method",
+    "zh": "扩展方法",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "extension-method"
+  },
+  {
+    "en": "Extension Block",
+    "zh": "扩展块",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "extension-block"
+  },
+  {
+    "en": "Conversion Operator",
+    "zh": "转换运算符",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "conversion-operator"
+  },
+  {
+    "en": "Explicit Conversion",
+    "zh": "显式转换",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "explicit-conversion"
+  },
+  {
+    "en": "Checked Context",
+    "zh": "溢出检查上下文",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "checked-context"
+  },
+  {
+    "en": "Unchecked Context",
+    "zh": "非检查上下文",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "unchecked-context"
+  },
+  {
+    "en": "Nullable Context",
+    "zh": "可空上下文",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "nullable-context"
+  },
+  {
+    "en": "Nullable Warning",
+    "zh": "可空性警告",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "nullable-warning"
+  },
+  {
+    "en": "Null-Forgiving Operator",
+    "zh": "空值宽恕运算符",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "null-forgiving-operator"
+  },
+  {
+    "en": "Null-Conditional Operator",
+    "zh": "空条件运算符",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "null-conditional-operator"
+  },
+  {
+    "en": "Null-Coalescing Operator",
+    "zh": "空合并运算符",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "null-coalescing-operator"
+  },
+  {
+    "en": "Generic Method",
+    "zh": "泛型方法",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "generic-method"
+  },
+  {
+    "en": "Type Parameter",
+    "zh": "类型参数",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "type-parameter"
+  },
+  {
+    "en": "Generic Constraint",
+    "zh": "泛型约束",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "generic-constraint"
+  },
+  {
+    "en": "Generic Variance",
+    "zh": "泛型变体",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "generic-variance"
+  },
+  {
+    "en": "Contravariance",
+    "zh": "逆变",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "contravariance"
+  },
+  {
+    "en": "Invariance",
+    "zh": "不变性",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "invariance"
+  },
+  {
+    "en": "Covariant Return Type",
+    "zh": "协变返回类型",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "covariant-return-type"
+  },
+  {
+    "en": "Static Abstract Interface Member",
+    "zh": "静态抽象接口成员",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "static-abstract-interface-member"
+  },
+  {
+    "en": "Default Interface Method",
+    "zh": "默认接口方法",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "default-interface-method"
+  },
+  {
+    "en": "Explicit Interface Implementation",
+    "zh": "显式接口实现",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "explicit-interface-implementation"
+  },
+  {
+    "en": "Implicit Interface Implementation",
+    "zh": "隐式接口实现",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "implicit-interface-implementation"
+  },
+  {
+    "en": "Base Class",
+    "zh": "基类",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "base-class"
+  },
+  {
+    "en": "Sealed Class",
+    "zh": "密封类",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "sealed-class"
+  },
+  {
+    "en": "Abstract Class",
+    "zh": "抽象类",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "abstract-class"
+  },
+  {
+    "en": "Interface Implementation",
+    "zh": "接口实现",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "interface-implementation"
+  },
+  {
+    "en": "Virtual Dispatch",
+    "zh": "虚方法分派",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "virtual-dispatch"
+  },
+  {
+    "en": "Method Hiding",
+    "zh": "方法隐藏",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "method-hiding"
+  },
+  {
+    "en": "new Modifier",
+    "zh": "new 修饰符",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "new-modifier"
+  },
+  {
+    "en": "Accessibility Level",
+    "zh": "可访问性级别",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "accessibility-level"
+  },
+  {
+    "en": "Nested Type Accessibility",
+    "zh": "嵌套类型可访问性",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "nested-type-accessibility"
+  },
+  {
+    "en": "Top-Level Statement",
+    "zh": "顶级语句",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "top-level-statement"
+  },
+  {
+    "en": "Local Function",
+    "zh": "局部函数",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "local-function"
+  }
+]

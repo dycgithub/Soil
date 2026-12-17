@@ -1,0 +1,1122 @@
+[
+  {
+    "en": "Incremental learning",
+    "zh": "增量学习",
+    "domains": [
+      "ai-39"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "incremental-learning"
+  },
+  {
+    "en": "Continual learning",
+    "zh": "持续学习",
+    "domains": [
+      "ai-39"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "continual-learning"
+  },
+  {
+    "en": "Concept drift",
+    "zh": "概念漂移",
+    "domains": [
+      "ai-39"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "concept-drift"
+  },
+  {
+    "en": "Drift detection",
+    "zh": "漂移检测",
+    "domains": [
+      "ai-39"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "drift-detection"
+  },
+  {
+    "en": "Adaptive learning rate",
+    "zh": "自适应学习率",
+    "domains": [
+      "ai-39"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "adaptive-learning-rate"
+  },
+  {
+    "en": "Federated averaging",
+    "zh": "联邦平均",
+    "domains": [
+      "ai-40"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "federated-averaging"
+  },
+  {
+    "en": "Federated optimization",
+    "zh": "联邦优化",
+    "domains": [
+      "ai-40"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "federated-optimization"
+  },
+  {
+    "en": "Client sampling",
+    "zh": "客户端采样",
+    "domains": [
+      "ai-40"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "client-sampling"
+  },
+  {
+    "en": "Secure aggregation",
+    "zh": "安全聚合",
+    "domains": [
+      "ai-40"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "secure-aggregation"
+  },
+  {
+    "en": "Differential privacy",
+    "zh": "差分隐私",
+    "domains": [
+      "ai-40"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "differential-privacy"
+  },
+  {
+    "en": "Federated distillation",
+    "zh": "联邦蒸馏",
+    "domains": [
+      "ai-40"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "federated-distillation"
+  },
+  {
+    "en": "Federated transfer",
+    "zh": "联邦迁移",
+    "domains": [
+      "ai-40"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "federated-transfer"
+  },
+  {
+    "en": "Cross silo federated learning",
+    "zh": "跨机构联邦学习",
+    "domains": [
+      "ai-40"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cross-silo-federated-learning"
+  },
+  {
+    "en": "Cross device federated learning",
+    "zh": "跨设备联邦学习",
+    "domains": [
+      "ai-40"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cross-device-federated-learning"
+  },
+  {
+    "en": "Horizontal federated learning",
+    "zh": "横向联邦学习",
+    "domains": [
+      "ai-40"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "horizontal-federated-learning"
+  },
+  {
+    "en": "Vertical federated learning",
+    "zh": "纵向联邦学习",
+    "domains": [
+      "ai-40"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "vertical-federated-learning"
+  },
+  {
+    "en": "Federated personalization",
+    "zh": "联邦个性化",
+    "domains": [
+      "ai-40"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "federated-personalization"
+  },
+  {
+    "en": "Client drift",
+    "zh": "客户端漂移",
+    "domains": [
+      "ai-40"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "client-drift"
+  },
+  {
+    "en": "Federated dropout",
+    "zh": "联邦丢弃",
+    "domains": [
+      "ai-40"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "federated-dropout"
+  },
+  {
+    "en": "Bagging bootstrap",
+    "zh": "装袋自助采样",
+    "domains": [
+      "ai-41"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "bagging-bootstrap"
+  },
+  {
+    "en": "Bootstrap aggregation",
+    "zh": "自助聚合",
+    "domains": [
+      "ai-41"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "bootstrap-aggregation"
+  },
+  {
+    "en": "Voting ensemble",
+    "zh": "投票集成",
+    "domains": [
+      "ai-41"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "voting-ensemble"
+  },
+  {
+    "en": "Hard voting",
+    "zh": "硬投票",
+    "domains": [
+      "ai-41"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "hard-voting"
+  },
+  {
+    "en": "Soft voting",
+    "zh": "软投票",
+    "domains": [
+      "ai-41"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "soft-voting"
+  },
+  {
+    "en": "Weighted voting",
+    "zh": "加权投票",
+    "domains": [
+      "ai-41"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "weighted-voting"
+  },
+  {
+    "en": "Stacking ensemble",
+    "zh": "堆叠集成",
+    "domains": [
+      "ai-41"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "stacking-ensemble"
+  },
+  {
+    "en": "Blending ensemble",
+    "zh": "融合集成",
+    "domains": [
+      "ai-41"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "blending-ensemble"
+  },
+  {
+    "en": "Snapshot ensemble",
+    "zh": "快照集成",
+    "domains": [
+      "ai-41"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "snapshot-ensemble"
+  },
+  {
+    "en": "Gated mixture of experts",
+    "zh": "门控专家混合",
+    "domains": [
+      "ai-41"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gated-mixture-of-experts"
+  },
+  {
+    "en": "Boosting ensemble",
+    "zh": "提升集成",
+    "domains": [
+      "ai-41"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "boosting-ensemble"
+  },
+  {
+    "en": "Random subspace",
+    "zh": "随机子空间",
+    "domains": [
+      "ai-41"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "random-subspace"
+  },
+  {
+    "en": "Feature bagging",
+    "zh": "特征装袋",
+    "domains": [
+      "ai-41"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "feature-bagging"
+  },
+  {
+    "en": "Model averaging",
+    "zh": "模型平均",
+    "domains": [
+      "ai-41"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "model-averaging"
+  },
+  {
+    "en": "Isolation forest",
+    "zh": "孤立森林",
+    "domains": [
+      "ai-49"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "isolation-forest"
+  },
+  {
+    "en": "Local outlier factor",
+    "zh": "局部离群因子",
+    "domains": [
+      "ai-49"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "local-outlier-factor"
+  },
+  {
+    "en": "One class SVM",
+    "zh": "单类支持向量机",
+    "domains": [
+      "ai-49"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "one-class-svm"
+  },
+  {
+    "en": "Robust covariance",
+    "zh": "稳健协方差",
+    "domains": [
+      "ai-49"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "robust-covariance"
+  },
+  {
+    "en": "Elliptic envelope",
+    "zh": "椭圆包络",
+    "domains": [
+      "ai-49"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "elliptic-envelope"
+  },
+  {
+    "en": "Deep belief network",
+    "zh": "深度信念网络",
+    "domains": [
+      "ai-52"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "deep-belief-network"
+  },
+  {
+    "en": "Restricted Boltzmann machine",
+    "zh": "受限玻尔兹曼机",
+    "domains": [
+      "ai-52"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "restricted-boltzmann-machine"
+  },
+  {
+    "en": "Deep Boltzmann machine",
+    "zh": "深度玻尔兹曼机",
+    "domains": [
+      "ai-52"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "deep-boltzmann-machine"
+  },
+  {
+    "en": "Neural ODE",
+    "zh": "神经常微分方程",
+    "domains": [
+      "ai-52"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "neural-ode"
+  },
+  {
+    "en": "Neural SDE",
+    "zh": "神经随机微分方程",
+    "domains": [
+      "ai-52"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "neural-sde"
+  },
+  {
+    "en": "Liquid neural network",
+    "zh": "液态神经网络",
+    "domains": [
+      "ai-52"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "liquid-neural-network"
+  },
+  {
+    "en": "Spiking neural network",
+    "zh": "脉冲神经网络",
+    "domains": [
+      "ai-52"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "spiking-neural-network"
+  },
+  {
+    "en": "Reservoir computing",
+    "zh": "储备池计算",
+    "domains": [
+      "ai-52"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "reservoir-computing"
+  },
+  {
+    "en": "Echo state network",
+    "zh": "回声状态网络",
+    "domains": [
+      "ai-52"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "echo-state-network"
+  },
+  {
+    "en": "Neural architecture search",
+    "zh": "神经架构搜索",
+    "domains": [
+      "ai-52"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "neural-architecture-search"
+  },
+  {
+    "en": "Differentiable architecture search",
+    "zh": "可微架构搜索",
+    "domains": [
+      "ai-52"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "differentiable-architecture-search"
+  },
+  {
+    "en": "Convolution operation",
+    "zh": "卷积运算",
+    "domains": [
+      "ai-54"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "convolution-operation"
+  },
+  {
+    "en": "Depthwise convolution",
+    "zh": "深度卷积",
+    "domains": [
+      "ai-54"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "depthwise-convolution"
+  },
+  {
+    "en": "Pointwise convolution",
+    "zh": "逐点卷积",
+    "domains": [
+      "ai-54"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pointwise-convolution"
+  },
+  {
+    "en": "Dilated convolution",
+    "zh": "空洞卷积",
+    "domains": [
+      "ai-54"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "dilated-convolution"
+  },
+  {
+    "en": "Transposed convolution",
+    "zh": "转置卷积",
+    "domains": [
+      "ai-54"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "transposed-convolution"
+  },
+  {
+    "en": "Deformable convolution",
+    "zh": "可变形卷积",
+    "domains": [
+      "ai-54"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "deformable-convolution"
+  },
+  {
+    "en": "Group convolution",
+    "zh": "分组卷积",
+    "domains": [
+      "ai-54"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "group-convolution"
+  },
+  {
+    "en": "Residual block",
+    "zh": "残差块",
+    "domains": [
+      "ai-54"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "residual-block"
+  },
+  {
+    "en": "Dense block",
+    "zh": "密集块",
+    "domains": [
+      "ai-54"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "dense-block"
+  },
+  {
+    "en": "Squeeze excitation block",
+    "zh": "压缩激励块",
+    "domains": [
+      "ai-54"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "squeeze-excitation-block"
+  },
+  {
+    "en": "Spatial pyramid pooling",
+    "zh": "空间金字塔池化",
+    "domains": [
+      "ai-54"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "spatial-pyramid-pooling"
+  },
+  {
+    "en": "Elman network",
+    "zh": "Elman网络",
+    "domains": [
+      "ai-55"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "elman-network"
+  },
+  {
+    "en": "Jordan network",
+    "zh": "Jordan网络",
+    "domains": [
+      "ai-55"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "jordan-network"
+  },
+  {
+    "en": "Bidirectional RNN",
+    "zh": "双向循环网络",
+    "domains": [
+      "ai-55"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "bidirectional-rnn"
+  },
+  {
+    "en": "Sequence to sequence",
+    "zh": "序列到序列",
+    "domains": [
+      "ai-55"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "sequence-to-sequence"
+  },
+  {
+    "en": "Teacher forcing",
+    "zh": "教师强制",
+    "domains": [
+      "ai-55"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "teacher-forcing"
+  },
+  {
+    "en": "Scheduled sampling",
+    "zh": "计划采样",
+    "domains": [
+      "ai-55"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "scheduled-sampling"
+  },
+  {
+    "en": "Perceiver architecture",
+    "zh": "感知器架构",
+    "domains": [
+      "ai-transformer-2"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "perceiver-architecture"
+  },
+  {
+    "en": "Longformer",
+    "zh": "长文Transformer",
+    "domains": [
+      "ai-transformer-2"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "longformer"
+  },
+  {
+    "en": "Reformer",
+    "zh": "Reformer模型",
+    "domains": [
+      "ai-transformer-2"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "reformer"
+  },
+  {
+    "en": "Linformer",
+    "zh": "线性注意力Transformer",
+    "domains": [
+      "ai-transformer-2"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "linformer"
+  },
+  {
+    "en": "Performer",
+    "zh": "高效注意力Transformer",
+    "domains": [
+      "ai-transformer-2"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "performer"
+  },
+  {
+    "en": "BERT encoder",
+    "zh": "BERT编码器",
+    "domains": [
+      "ai-transformer-2"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "bert-encoder"
+  },
+  {
+    "en": "GPT decoder",
+    "zh": "GPT解码器",
+    "domains": [
+      "ai-transformer-2"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gpt-decoder"
+  },
+  {
+    "en": "RoBERTa",
+    "zh": "RoBERTa模型",
+    "domains": [
+      "ai-transformer-2"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "roberta"
+  },
+  {
+    "en": "ALBERT",
+    "zh": "ALBERT模型",
+    "domains": [
+      "ai-transformer-2"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "albert"
+  },
+  {
+    "en": "T5",
+    "zh": "T5模型",
+    "domains": [
+      "ai-transformer-2"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "t5"
+  },
+  {
+    "en": "Causal attention",
+    "zh": "因果注意力",
+    "domains": [
+      "ai-56"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "causal-attention"
+  },
+  {
+    "en": "Sparse attention",
+    "zh": "稀疏注意力",
+    "domains": [
+      "ai-56"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "sparse-attention"
+  },
+  {
+    "en": "Linear attention",
+    "zh": "线性注意力",
+    "domains": [
+      "ai-56"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "linear-attention"
+  },
+  {
+    "en": "Local attention",
+    "zh": "局部注意力",
+    "domains": [
+      "ai-56"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "local-attention"
+  }
+]

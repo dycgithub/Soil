@@ -1,0 +1,1122 @@
+[
+  {
+    "en": "List View",
+    "zh": "列表视图",
+    "domains": [
+      "gamedesign-ui-3"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "list-view"
+  },
+  {
+    "en": "Collection View",
+    "zh": "集合视图",
+    "domains": [
+      "gamedesign-ui-3"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "collection-view"
+  },
+  {
+    "en": "Outline View",
+    "zh": "大纲视图",
+    "domains": [
+      "gamedesign-ui-3"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "outline-view"
+  },
+  {
+    "en": "Grid View",
+    "zh": "网格视图",
+    "domains": [
+      "gamedesign-ui-3"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "grid-view"
+  },
+  {
+    "en": "Table View",
+    "zh": "表格视图",
+    "domains": [
+      "gamedesign-ui-3"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "table-view"
+  },
+  {
+    "en": "Tree Grid",
+    "zh": "树形表格",
+    "domains": [
+      "gamedesign-ui-3"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "tree-grid"
+  },
+  {
+    "en": "Property Sheet",
+    "zh": "属性页",
+    "domains": [
+      "gamedesign-ui-3"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "property-sheet"
+  },
+  {
+    "en": "Inspector Panel",
+    "zh": "检查器面板",
+    "domains": [
+      "gamedesign-ui-3"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "inspector-panel"
+  },
+  {
+    "en": "Timeline View",
+    "zh": "时间轴视图",
+    "domains": [
+      "gamedesign-ui-3"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "timeline-view"
+  },
+  {
+    "en": "Calendar View",
+    "zh": "日历视图",
+    "domains": [
+      "gamedesign-ui-3"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "calendar-view"
+  },
+  {
+    "en": "Kanban Board",
+    "zh": "看板",
+    "domains": [
+      "gamedesign-ui-3"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "kanban-board"
+  },
+  {
+    "en": "Page Indicator",
+    "zh": "页面指示器",
+    "domains": [
+      "gamedesign-ui-3"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "page-indicator"
+  },
+  {
+    "en": "Step Indicator",
+    "zh": "步骤指示器",
+    "domains": [
+      "gamedesign-ui-3"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "step-indicator"
+  },
+  {
+    "en": "Section Header",
+    "zh": "分区标题",
+    "domains": [
+      "gamedesign-ui-3"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "section-header"
+  },
+  {
+    "en": "Row Header",
+    "zh": "行标题",
+    "domains": [
+      "gamedesign-ui-3"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "row-header"
+  },
+  {
+    "en": "Column Header",
+    "zh": "列标题",
+    "domains": [
+      "gamedesign-ui-3"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "column-header"
+  },
+  {
+    "en": "Table Cell",
+    "zh": "表格单元格",
+    "domains": [
+      "gamedesign-ui-3"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "table-cell"
+  },
+  {
+    "en": "Sticky Header",
+    "zh": "吸顶标题",
+    "domains": [
+      "gamedesign-ui-3"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "sticky-header"
+  },
+  {
+    "en": "Frozen Column",
+    "zh": "冻结列",
+    "domains": [
+      "gamedesign-ui-3"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "frozen-column"
+  },
+  {
+    "en": "Summary Row",
+    "zh": "汇总行",
+    "domains": [
+      "gamedesign-ui-3"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "summary-row"
+  },
+  {
+    "en": "Overflow Indicator",
+    "zh": "溢出指示器",
+    "domains": [
+      "gamedesign-ui-3"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "overflow-indicator"
+  },
+  {
+    "en": "Resize Handle",
+    "zh": "缩放手柄",
+    "domains": [
+      "gamedesign-ui-3"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "resize-handle"
+  },
+  {
+    "en": "Drag Handle",
+    "zh": "拖动手柄",
+    "domains": [
+      "gamedesign-ui-3"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "drag-handle"
+  },
+  {
+    "en": "Selection Rectangle",
+    "zh": "选择框",
+    "domains": [
+      "gamedesign-ui-3"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "selection-rectangle"
+  },
+  {
+    "en": "Caret",
+    "zh": "文本插入符",
+    "domains": [
+      "gamedesign-ui-3"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "caret"
+  },
+  {
+    "en": "Mouse Pointer",
+    "zh": "鼠标指针",
+    "domains": [
+      "gamedesign-ui-3"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "mouse-pointer"
+  },
+  {
+    "en": "Validation Summary",
+    "zh": "校验摘要",
+    "domains": [
+      "gamedesign-ui-3"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "validation-summary"
+  },
+  {
+    "en": "Error Banner",
+    "zh": "错误横幅",
+    "domains": [
+      "gamedesign-ui-3"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "error-banner"
+  },
+  {
+    "en": "Loading Overlay",
+    "zh": "加载遮罩",
+    "domains": [
+      "gamedesign-ui-3"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "loading-overlay"
+  },
+  {
+    "en": "Scrim",
+    "zh": "半透明遮幕",
+    "domains": [
+      "gamedesign-ui-3"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "scrim"
+  },
+  {
+    "en": "Action Sheet",
+    "zh": "操作表单",
+    "domains": [
+      "gamedesign-ui-3"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "action-sheet"
+  },
+  {
+    "en": "Contextual Toolbar",
+    "zh": "上下文工具栏",
+    "domains": [
+      "gamedesign-ui-3"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "contextual-toolbar"
+  },
+  {
+    "en": "Flyout",
+    "zh": "浮出面板",
+    "domains": [
+      "gamedesign-ui-3"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "flyout"
+  },
+  {
+    "en": "Peek View",
+    "zh": "速览视图",
+    "domains": [
+      "gamedesign-ui-3"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "peek-view"
+  },
+  {
+    "en": "Empty State Illustration",
+    "zh": "空状态插图",
+    "domains": [
+      "gamedesign-ui-3"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "empty-state-illustration"
+  },
+  {
+    "en": "Status Dot",
+    "zh": "状态点",
+    "domains": [
+      "gamedesign-ui-3"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "status-dot"
+  },
+  {
+    "en": "Verification Badge",
+    "zh": "认证徽章",
+    "domains": [
+      "gamedesign-ui-3"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "verification-badge"
+  },
+  {
+    "en": "Avatar Stack",
+    "zh": "头像堆叠",
+    "domains": [
+      "gamedesign-ui-3"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "avatar-stack"
+  },
+  {
+    "en": "Rating Bar",
+    "zh": "评分条",
+    "domains": [
+      "gamedesign-ui-3"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "rating-bar"
+  },
+  {
+    "en": "Progress Ring",
+    "zh": "环形进度条",
+    "domains": [
+      "gamedesign-ui-3"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "progress-ring"
+  },
+  {
+    "en": "Activity Feed",
+    "zh": "动态信息流",
+    "domains": [
+      "gamedesign-ui-3"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "activity-feed"
+  },
+  {
+    "en": "Comment Thread",
+    "zh": "评论串",
+    "domains": [
+      "gamedesign-ui-3"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "comment-thread"
+  },
+  {
+    "en": "Chat Bubble",
+    "zh": "聊天气泡",
+    "domains": [
+      "gamedesign-ui-3"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "chat-bubble"
+  },
+  {
+    "en": "Reaction Picker",
+    "zh": "表情回应选择器",
+    "domains": [
+      "gamedesign-ui-3"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "reaction-picker"
+  },
+  {
+    "en": "Icon Button",
+    "zh": "图标按钮",
+    "domains": [
+      "gamedesign-ui-2"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "icon-button"
+  },
+  {
+    "en": "Text Button",
+    "zh": "文本按钮",
+    "domains": [
+      "gamedesign-ui-2"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "text-button"
+  },
+  {
+    "en": "Toggle Button",
+    "zh": "切换按钮",
+    "domains": [
+      "gamedesign-ui-2"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "toggle-button"
+  },
+  {
+    "en": "Radio Group",
+    "zh": "单选按钮组",
+    "domains": [
+      "gamedesign-ui-2"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "radio-group"
+  },
+  {
+    "en": "Checkbox Group",
+    "zh": "复选框组",
+    "domains": [
+      "gamedesign-ui-2"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "checkbox-group"
+  },
+  {
+    "en": "Tri-state Checkbox",
+    "zh": "三态复选框",
+    "domains": [
+      "gamedesign-ui-2"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "tri-state-checkbox"
+  },
+  {
+    "en": "Disclosure Button",
+    "zh": "展开按钮",
+    "domains": [
+      "gamedesign-ui-2"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "disclosure-button"
+  },
+  {
+    "en": "Back Button",
+    "zh": "返回按钮",
+    "domains": [
+      "gamedesign-ui-2"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "back-button"
+  },
+  {
+    "en": "Close Button",
+    "zh": "关闭按钮",
+    "domains": [
+      "gamedesign-ui-2"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "close-button"
+  },
+  {
+    "en": "Clear Button",
+    "zh": "清空按钮",
+    "domains": [
+      "gamedesign-ui-2"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "clear-button"
+  },
+  {
+    "en": "Reset Button",
+    "zh": "重置按钮",
+    "domains": [
+      "gamedesign-ui-2"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "reset-button"
+  },
+  {
+    "en": "Submit Button",
+    "zh": "提交按钮",
+    "domains": [
+      "gamedesign-ui-2"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "submit-button"
+  },
+  {
+    "en": "Default Button",
+    "zh": "默认按钮",
+    "domains": [
+      "gamedesign-ui-2"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "default-button"
+  },
+  {
+    "en": "Destructive Button",
+    "zh": "破坏性操作按钮",
+    "domains": [
+      "gamedesign-ui-2"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "destructive-button"
+  },
+  {
+    "en": "Hyperlink",
+    "zh": "超链接",
+    "domains": [
+      "gamedesign-ui-2"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "hyperlink"
+  },
+  {
+    "en": "Anchor Link",
+    "zh": "锚点链接",
+    "domains": [
+      "gamedesign-ui-2"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "anchor-link"
+  },
+  {
+    "en": "Link Button",
+    "zh": "链接按钮",
+    "domains": [
+      "gamedesign-ui-2"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "link-button"
+  },
+  {
+    "en": "List Box",
+    "zh": "列表框",
+    "domains": [
+      "gamedesign-ui-2"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "list-box"
+  },
+  {
+    "en": "Drop-down List",
+    "zh": "下拉列表",
+    "domains": [
+      "gamedesign-ui-2"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "drop-down-list"
+  },
+  {
+    "en": "Multi-select List Box",
+    "zh": "多选列表框",
+    "domains": [
+      "gamedesign-ui-2"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "multi-select-list-box"
+  },
+  {
+    "en": "Spin Box",
+    "zh": "微调框",
+    "domains": [
+      "gamedesign-ui-2"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "spin-box"
+  },
+  {
+    "en": "Number Field",
+    "zh": "数字输入框",
+    "domains": [
+      "gamedesign-ui-2"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "number-field"
+  },
+  {
+    "en": "Password Field",
+    "zh": "密码框",
+    "domains": [
+      "gamedesign-ui-2"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "password-field"
+  },
+  {
+    "en": "Text Area",
+    "zh": "多行文本框",
+    "domains": [
+      "gamedesign-ui-2"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "text-area"
+  },
+  {
+    "en": "Rich Text Editor",
+    "zh": "富文本编辑器",
+    "domains": [
+      "gamedesign-ui-2"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "rich-text-editor"
+  },
+  {
+    "en": "Masked Input",
+    "zh": "掩码输入框",
+    "domains": [
+      "gamedesign-ui-2"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "masked-input"
+  },
+  {
+    "en": "Autocomplete",
+    "zh": "自动补全",
+    "domains": [
+      "gamedesign-ui-2"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "autocomplete"
+  },
+  {
+    "en": "Typeahead",
+    "zh": "键入联想",
+    "domains": [
+      "gamedesign-ui-2"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "typeahead"
+  },
+  {
+    "en": "Token Field",
+    "zh": "令牌输入框",
+    "domains": [
+      "gamedesign-ui-2"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "token-field"
+  },
+  {
+    "en": "File Picker",
+    "zh": "文件选择器",
+    "domains": [
+      "gamedesign-ui-2"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "file-picker"
+  },
+  {
+    "en": "Folder Picker",
+    "zh": "文件夹选择器",
+    "domains": [
+      "gamedesign-ui-2"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "folder-picker"
+  },
+  {
+    "en": "File Upload",
+    "zh": "文件上传控件",
+    "domains": [
+      "gamedesign-ui-2"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "file-upload"
+  },
+  {
+    "en": "Drop Zone",
+    "zh": "拖放区域",
+    "domains": [
+      "gamedesign-ui-2"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "drop-zone"
+  },
+  {
+    "en": "Time Picker",
+    "zh": "时间选择器",
+    "domains": [
+      "gamedesign-ui-2"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "time-picker"
+  },
+  {
+    "en": "Date Range Picker",
+    "zh": "日期区间选择器",
+    "domains": [
+      "gamedesign-ui-2"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "date-range-picker"
+  },
+  {
+    "en": "Wheel Picker",
+    "zh": "滚轮选择器",
+    "domains": [
+      "gamedesign-ui-2"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "wheel-picker"
+  }
+]

@@ -1,0 +1,962 @@
+[
+  {
+    "en": "Nominal Exchange Rate",
+    "zh": "名义汇率",
+    "domains": [
+      "econ-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "nominal-exchange-rate"
+  },
+  {
+    "en": "Effective Exchange Rate",
+    "zh": "有效汇率",
+    "domains": [
+      "econ-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "effective-exchange-rate"
+  },
+  {
+    "en": "Nominal Effective Exchange Rate",
+    "zh": "名义有效汇率",
+    "domains": [
+      "econ-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "nominal-effective-exchange-rate"
+  },
+  {
+    "en": "Real Effective Exchange Rate",
+    "zh": "实际有效汇率",
+    "domains": [
+      "econ-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "real-effective-exchange-rate"
+  },
+  {
+    "en": "Bilateral Exchange Rate",
+    "zh": "双边汇率",
+    "domains": [
+      "econ-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bilateral-exchange-rate"
+  },
+  {
+    "en": "Multilateral Exchange Rate",
+    "zh": "多边汇率",
+    "domains": [
+      "econ-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "multilateral-exchange-rate"
+  },
+  {
+    "en": "Managed Float",
+    "zh": "管理浮动",
+    "domains": [
+      "econ-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "managed-float"
+  },
+  {
+    "en": "Pegged Exchange Rate",
+    "zh": "盯住汇率",
+    "domains": [
+      "econ-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "pegged-exchange-rate"
+  },
+  {
+    "en": "Crawling Peg",
+    "zh": "爬行盯住",
+    "domains": [
+      "econ-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "crawling-peg"
+  },
+  {
+    "en": "Currency Board",
+    "zh": "货币局",
+    "domains": [
+      "econ-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "currency-board"
+  },
+  {
+    "en": "Dollarization",
+    "zh": "美元化",
+    "domains": [
+      "econ-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "dollarization"
+  },
+  {
+    "en": "Devaluation",
+    "zh": "法定贬值",
+    "domains": [
+      "econ-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "devaluation"
+  },
+  {
+    "en": "Revaluation",
+    "zh": "法定升值",
+    "domains": [
+      "econ-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "revaluation"
+  },
+  {
+    "en": "Appreciation",
+    "zh": "升值",
+    "domains": [
+      "econ-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "appreciation"
+  },
+  {
+    "en": "Absolute PPP",
+    "zh": "绝对购买力平价",
+    "domains": [
+      "econ-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "absolute-ppp"
+  },
+  {
+    "en": "Relative PPP",
+    "zh": "相对购买力平价",
+    "domains": [
+      "econ-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "relative-ppp"
+  },
+  {
+    "en": "Interest Rate Parity",
+    "zh": "利率平价",
+    "domains": [
+      "econ-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "interest-rate-parity"
+  },
+  {
+    "en": "Covered Interest Parity",
+    "zh": "抵补利率平价",
+    "domains": [
+      "econ-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "covered-interest-parity"
+  },
+  {
+    "en": "Uncovered Interest Parity",
+    "zh": "未抵补利率平价",
+    "domains": [
+      "econ-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "uncovered-interest-parity"
+  },
+  {
+    "en": "Fisher Effect",
+    "zh": "费雪效应",
+    "domains": [
+      "econ-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "fisher-effect"
+  },
+  {
+    "en": "Balassa Samuelson Effect",
+    "zh": "巴拉萨萨缪尔森效应",
+    "domains": [
+      "econ-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "balassa-samuelson-effect"
+  },
+  {
+    "en": "J Curve Effect",
+    "zh": "J曲线效应",
+    "domains": [
+      "econ-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "j-curve-effect"
+  },
+  {
+    "en": "Marshall Lerner Condition",
+    "zh": "马歇尔勒纳条件",
+    "domains": [
+      "econ-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "marshall-lerner-condition"
+  },
+  {
+    "en": "Mundell Fleming Trilemma",
+    "zh": "蒙代尔弗莱明三元悖论",
+    "domains": [
+      "econ-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "mundell-fleming-trilemma"
+  },
+  {
+    "en": "Impossible Trinity",
+    "zh": "不可能三角",
+    "domains": [
+      "econ-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "impossible-trinity"
+  },
+  {
+    "en": "Exchange Market Pressure",
+    "zh": "汇率市场压力",
+    "domains": [
+      "econ-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "exchange-market-pressure"
+  },
+  {
+    "en": "Currency Crisis",
+    "zh": "货币危机",
+    "domains": [
+      "econ-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "currency-crisis"
+  },
+  {
+    "en": "Financial Account",
+    "zh": "金融账户",
+    "domains": [
+      "econ-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "financial-account"
+  },
+  {
+    "en": "Official Reserves",
+    "zh": "官方储备",
+    "domains": [
+      "econ-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "official-reserves"
+  },
+  {
+    "en": "Balance Of Trade",
+    "zh": "贸易收支",
+    "domains": [
+      "econ-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "balance-of-trade"
+  },
+  {
+    "en": "Current Account Imbalance",
+    "zh": "经常账户失衡",
+    "domains": [
+      "econ-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "current-account-imbalance"
+  },
+  {
+    "en": "Twin Deficits",
+    "zh": "双赤字",
+    "domains": [
+      "econ-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "twin-deficits"
+  },
+  {
+    "en": "Sudden Stop",
+    "zh": "突然停止",
+    "domains": [
+      "econ-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sudden-stop"
+  },
+  {
+    "en": "Original Sin",
+    "zh": "原罪",
+    "domains": [
+      "econ-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "original-sin"
+  },
+  {
+    "en": "Debt Crisis",
+    "zh": "债务危机",
+    "domains": [
+      "econ-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "debt-crisis"
+  },
+  {
+    "en": "Sovereign Default",
+    "zh": "主权违约",
+    "domains": [
+      "econ-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sovereign-default"
+  },
+  {
+    "en": "External Debt",
+    "zh": "外债",
+    "domains": [
+      "econ-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "external-debt"
+  },
+  {
+    "en": "Foreign Direct Investment",
+    "zh": "外商直接投资",
+    "domains": [
+      "econ-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "foreign-direct-investment"
+  },
+  {
+    "en": "Outward FDI",
+    "zh": "对外直接投资",
+    "domains": [
+      "econ-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "outward-fdi"
+  },
+  {
+    "en": "Inward FDI",
+    "zh": "对内直接投资",
+    "domains": [
+      "econ-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "inward-fdi"
+  },
+  {
+    "en": "Greenfield Investment",
+    "zh": "绿地投资",
+    "domains": [
+      "econ-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "greenfield-investment"
+  },
+  {
+    "en": "Brownfield Investment",
+    "zh": "棕地投资",
+    "domains": [
+      "econ-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "brownfield-investment"
+  },
+  {
+    "en": "Multinational Corporation",
+    "zh": "跨国公司",
+    "domains": [
+      "econ-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "multinational-corporation"
+  },
+  {
+    "en": "Globalization",
+    "zh": "全球化",
+    "domains": [
+      "econ-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "globalization"
+  },
+  {
+    "en": "Deglobalization",
+    "zh": "逆全球化",
+    "domains": [
+      "econ-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "deglobalization"
+  },
+  {
+    "en": "Offshoring",
+    "zh": "离岸外包",
+    "domains": [
+      "econ-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "offshoring"
+  },
+  {
+    "en": "Reshoring",
+    "zh": "回流生产",
+    "domains": [
+      "econ-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "reshoring"
+  },
+  {
+    "en": "Nearshoring",
+    "zh": "近岸外包",
+    "domains": [
+      "econ-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "nearshoring"
+  },
+  {
+    "en": "International Production",
+    "zh": "国际生产",
+    "domains": [
+      "econ-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "international-production"
+  },
+  {
+    "en": "Trade In Services",
+    "zh": "服务贸易",
+    "domains": [
+      "econ-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "trade-in-services"
+  },
+  {
+    "en": "Trade In Goods",
+    "zh": "货物贸易",
+    "domains": [
+      "econ-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "trade-in-goods"
+  },
+  {
+    "en": "Digital Trade",
+    "zh": "数字贸易",
+    "domains": [
+      "econ-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "digital-trade"
+  },
+  {
+    "en": "E Commerce Trade",
+    "zh": "电子商务贸易",
+    "domains": [
+      "econ-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "e-commerce-trade"
+  },
+  {
+    "en": "Cross Border Data",
+    "zh": "跨境数据",
+    "domains": [
+      "econ-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cross-border-data"
+  },
+  {
+    "en": "Trade In Tasks",
+    "zh": "任务贸易",
+    "domains": [
+      "econ-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "trade-in-tasks"
+  },
+  {
+    "en": "Embodied Carbon",
+    "zh": "内含碳",
+    "domains": [
+      "econ-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "embodied-carbon"
+  },
+  {
+    "en": "Carbon Border Adjustment",
+    "zh": "碳边境调节",
+    "domains": [
+      "econ-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "carbon-border-adjustment"
+  },
+  {
+    "en": "WTO",
+    "zh": "世界贸易组织",
+    "domains": [
+      "econ-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "wto"
+  },
+  {
+    "en": "GATT",
+    "zh": "关税与贸易总协定",
+    "domains": [
+      "econ-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "gatt"
+  },
+  {
+    "en": "GATS",
+    "zh": "服务贸易总协定",
+    "domains": [
+      "econ-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "gats"
+  },
+  {
+    "en": "TRIPS",
+    "zh": "与贸易有关的知识产权协定",
+    "domains": [
+      "econ-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "trips"
+  },
+  {
+    "en": "Dispute Settlement",
+    "zh": "争端解决",
+    "domains": [
+      "econ-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "dispute-settlement"
+  },
+  {
+    "en": "Most Favored Nation",
+    "zh": "最惠国",
+    "domains": [
+      "econ-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "most-favored-nation"
+  },
+  {
+    "en": "National Treatment",
+    "zh": "国民待遇",
+    "domains": [
+      "econ-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "national-treatment"
+  },
+  {
+    "en": "Special And Differential Treatment",
+    "zh": "特殊与差别待遇",
+    "domains": [
+      "econ-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "special-and-differential-treatment"
+  },
+  {
+    "en": "Trade Negotiation",
+    "zh": "贸易谈判",
+    "domains": [
+      "econ-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "trade-negotiation"
+  },
+  {
+    "en": "Doha Round",
+    "zh": "多哈回合",
+    "domains": [
+      "econ-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "doha-round"
+  },
+  {
+    "en": "Uruguay Round",
+    "zh": "乌拉圭回合",
+    "domains": [
+      "econ-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "uruguay-round"
+  },
+  {
+    "en": "Bilateral Trade Agreement",
+    "zh": "双边贸易协定",
+    "domains": [
+      "econ-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bilateral-trade-agreement"
+  },
+  {
+    "en": "Multilateral Trade Agreement",
+    "zh": "多边贸易协定",
+    "domains": [
+      "econ-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "multilateral-trade-agreement"
+  },
+  {
+    "en": "Regional Trade Agreement",
+    "zh": "区域贸易协定",
+    "domains": [
+      "econ-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "regional-trade-agreement"
+  },
+  {
+    "en": "Free Trade Agreement",
+    "zh": "自由贸易协定",
+    "domains": [
+      "econ-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "free-trade-agreement"
+  },
+  {
+    "en": "Economic Partnership Agreement",
+    "zh": "经济伙伴关系协定",
+    "domains": [
+      "econ-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "economic-partnership-agreement"
+  },
+  {
+    "en": "Trans Pacific Partnership",
+    "zh": "跨太平洋伙伴关系协定",
+    "domains": [
+      "econ-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "trans-pacific-partnership"
+  },
+  {
+    "en": "Rules Based Trading System",
+    "zh": "基于规则的贸易体系",
+    "domains": [
+      "econ-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "rules-based-trading-system"
+  },
+  {
+    "en": "Trade War",
+    "zh": "贸易战",
+    "domains": [
+      "econ-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "trade-war"
+  },
+  {
+    "en": "Retaliation",
+    "zh": "报复性措施",
+    "domains": [
+      "econ-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "retaliation"
+  },
+  {
+    "en": "Trade Sanction",
+    "zh": "贸易制裁",
+    "domains": [
+      "econ-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "trade-sanction"
+  },
+  {
+    "en": "Export Control",
+    "zh": "出口管制",
+    "domains": [
+      "econ-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "export-control"
+  },
+  {
+    "en": "Strategic Trade",
+    "zh": "战略贸易",
+    "domains": [
+      "econ-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "strategic-trade"
+  }
+]

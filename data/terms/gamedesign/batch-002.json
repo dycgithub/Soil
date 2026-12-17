@@ -1,0 +1,1080 @@
+[
+  {
+    "en": "Tile Adjacency",
+    "zh": "瓦片邻接关系",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "tile-adjacency"
+  },
+  {
+    "en": "Chunk-Based Generation",
+    "zh": "基于区块的生成",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "chunk-based-generation"
+  },
+  {
+    "en": "Seamless Chunking",
+    "zh": "无缝区块化",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "seamless-chunking"
+  },
+  {
+    "en": "Coarse-to-Fine Generation",
+    "zh": "由粗到细生成",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "coarse-to-fine-generation"
+  },
+  {
+    "en": "Multi-Scale Generation",
+    "zh": "多尺度生成",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "multi-scale-generation"
+  },
+  {
+    "en": "Local Constraint",
+    "zh": "局部约束",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "local-constraint"
+  },
+  {
+    "en": "Density Constraint",
+    "zh": "密度约束",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "density-constraint"
+  },
+  {
+    "en": "Spawn-Point Distribution",
+    "zh": "出生点分布",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "spawn-point-distribution"
+  },
+  {
+    "en": "Key-and-Lock Placement",
+    "zh": "钥匙与锁布置",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "key-and-lock-placement"
+  },
+  {
+    "en": "Lock-and-Key Graph",
+    "zh": "锁钥关系图",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "lock-and-key-graph"
+  },
+  {
+    "en": "Encounter Graph",
+    "zh": "遭遇图",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "encounter-graph"
+  },
+  {
+    "en": "Spatial Pacing",
+    "zh": "空间节奏",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "spatial-pacing"
+  },
+  {
+    "en": "Level Topology",
+    "zh": "关卡拓扑",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "level-topology"
+  },
+  {
+    "en": "Path Redundancy",
+    "zh": "路径冗余度",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "path-redundancy"
+  },
+  {
+    "en": "Bottleneck Placement",
+    "zh": "瓶颈布置",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "bottleneck-placement"
+  },
+  {
+    "en": "Cover Placement",
+    "zh": "掩体布置",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "cover-placement"
+  },
+  {
+    "en": "Combat Arena Generation",
+    "zh": "战斗场地生成",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "combat-arena-generation"
+  },
+  {
+    "en": "Dungeon Branch Factor",
+    "zh": "地牢分支因子",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "dungeon-branch-factor"
+  },
+  {
+    "en": "Secret-Area Placement",
+    "zh": "隐藏区域布置",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "secret-area-placement"
+  },
+  {
+    "en": "Multi-Floor Dungeon",
+    "zh": "多层地牢",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "multi-floor-dungeon"
+  },
+  {
+    "en": "Vertical Level Connection",
+    "zh": "垂直关卡连接",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "vertical-level-connection"
+  },
+  {
+    "en": "Passability Map",
+    "zh": "可通行性地图",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "passability-map"
+  },
+  {
+    "en": "Potential Field",
+    "zh": "势场",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "potential-field"
+  },
+  {
+    "en": "Altitude Constraint",
+    "zh": "海拔约束",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "altitude-constraint"
+  },
+  {
+    "en": "Biome Adjacency",
+    "zh": "生物群系邻接关系",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "biome-adjacency"
+  },
+  {
+    "en": "Bridge Placement",
+    "zh": "桥梁布置",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "bridge-placement"
+  },
+  {
+    "en": "Ridge Generation",
+    "zh": "山脊生成",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "ridge-generation"
+  },
+  {
+    "en": "Canyon Generation",
+    "zh": "峡谷生成",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "canyon-generation"
+  },
+  {
+    "en": "Marching-Cubes Terrain",
+    "zh": "行进立方体地形",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "marching-cubes-terrain"
+  },
+  {
+    "en": "Dual-Contouring Terrain",
+    "zh": "对偶轮廓地形",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "dual-contouring-terrain"
+  },
+  {
+    "en": "Procedural Placement",
+    "zh": "程序化布置",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "procedural-placement"
+  },
+  {
+    "en": "Scatter Placement",
+    "zh": "散布式布置",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "scatter-placement"
+  },
+  {
+    "en": "Clump Distribution",
+    "zh": "簇状分布",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "clump-distribution"
+  },
+  {
+    "en": "Foliage Placement",
+    "zh": "植被布置",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "foliage-placement"
+  },
+  {
+    "en": "Procedural World Generation",
+    "zh": "程序化世界生成",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "procedural-world-generation"
+  },
+  {
+    "en": "Point-of-Interest Placement",
+    "zh": "兴趣点布置",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "point-of-interest-placement"
+  },
+  {
+    "en": "Exploration Pacing",
+    "zh": "探索节奏",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "exploration-pacing"
+  },
+  {
+    "en": "Viewpoint Placement",
+    "zh": "观景点布置",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "viewpoint-placement"
+  },
+  {
+    "en": "Map Boundary",
+    "zh": "地图边界",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "map-boundary"
+  },
+  {
+    "en": "Map Scale",
+    "zh": "地图尺度",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "map-scale"
+  },
+  {
+    "en": "Spatial Density",
+    "zh": "空间密度",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "spatial-density"
+  },
+  {
+    "en": "Empty-Space Ratio",
+    "zh": "空旷区域比率",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "empty-space-ratio"
+  },
+  {
+    "en": "Navigation Complexity",
+    "zh": "导航复杂度",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "navigation-complexity"
+  },
+  {
+    "en": "Map Balance",
+    "zh": "地图平衡性",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "map-balance"
+  },
+  {
+    "en": "Procedural Map Evaluation",
+    "zh": "程序化地图评估",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "procedural-map-evaluation"
+  },
+  {
+    "en": "Automated Playtesting",
+    "zh": "自动化试玩测试",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "automated-playtesting"
+  },
+  {
+    "en": "Layout Repair",
+    "zh": "布局修复",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "layout-repair"
+  },
+  {
+    "en": "Evolutionary Map Generation",
+    "zh": "进化式地图生成",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "evolutionary-map-generation"
+  },
+  {
+    "en": "Genetic-Algorithm Map Generation",
+    "zh": "遗传算法地图生成",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "genetic-algorithm-map-generation"
+  },
+  {
+    "en": "Map Repertoire",
+    "zh": "地图库",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "map-repertoire"
+  },
+  {
+    "en": "Generator Pipeline",
+    "zh": "生成器流水线",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "generator-pipeline"
+  },
+  {
+    "en": "Artifact Detection",
+    "zh": "生成瑕疵检测",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "artifact-detection"
+  },
+  {
+    "en": "Collision-Free Placement",
+    "zh": "无碰撞布置",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "collision-free-placement"
+  },
+  {
+    "en": "Offline Generation",
+    "zh": "离线生成",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "offline-generation"
+  },
+  {
+    "en": "Incremental Generation",
+    "zh": "增量生成",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "incremental-generation"
+  },
+  {
+    "en": "Generation Throughput",
+    "zh": "生成吞吐量",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "generation-throughput"
+  },
+  {
+    "en": "Generation Latency",
+    "zh": "生成延迟",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "generation-latency"
+  },
+  {
+    "en": "Map Generation",
+    "zh": "地图生成",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "map-generation"
+  },
+  {
+    "en": "Juiciness",
+    "zh": "多汁感",
+    "domains": [
+      "gamedesign-66"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "juiciness"
+  },
+  {
+    "en": "Responsiveness",
+    "zh": "响应性",
+    "domains": [
+      "gamedesign-66"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "responsiveness"
+  },
+  {
+    "en": "Game Feel",
+    "zh": "游戏手感",
+    "domains": [
+      "gamedesign-66"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "game-feel"
+  },
+  {
+    "en": "Weightiness",
+    "zh": "重量感",
+    "domains": [
+      "gamedesign-66"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "weightiness"
+  },
+  {
+    "en": "Snappiness",
+    "zh": "干脆感",
+    "domains": [
+      "gamedesign-66"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "snappiness"
+  },
+  {
+    "en": "Floatiness",
+    "zh": "漂浮感",
+    "domains": [
+      "gamedesign-66"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "floatiness"
+  },
+  {
+    "en": "Impact",
+    "zh": "感官冲击力",
+    "domains": [
+      "gamedesign-66"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "impact"
+  },
+  {
+    "en": "Tactility",
+    "zh": "触感",
+    "domains": [
+      "gamedesign-66"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tactility"
+  },
+  {
+    "en": "Input Buffering",
+    "zh": "输入缓冲",
+    "domains": [
+      "gamedesign-67",
+      "gamedesign-66"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "input-buffering"
+  },
+  {
+    "en": "Input Queuing",
+    "zh": "输入排队",
+    "domains": [
+      "gamedesign-67"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "input-queuing"
+  },
+  {
+    "en": "Input Polling",
+    "zh": "输入轮询",
+    "domains": [
+      "gamedesign-67"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "input-polling"
+  },
+  {
+    "en": "Input Prediction",
+    "zh": "输入预测",
+    "domains": [
+      "gamedesign-67"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "input-prediction"
+  },
+  {
+    "en": "Input Smoothing",
+    "zh": "输入平滑",
+    "domains": [
+      "gamedesign-67"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "input-smoothing"
+  },
+  {
+    "en": "Input Remapping",
+    "zh": "输入重映射",
+    "domains": [
+      "gamedesign-67"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "input-remapping"
+  },
+  {
+    "en": "Analog Dead Zone",
+    "zh": "摇杆死区",
+    "domains": [
+      "gamedesign-67"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "analog-dead-zone"
+  },
+  {
+    "en": "Input Latency",
+    "zh": "输入延迟",
+    "domains": [
+      "gamedesign-67",
+      "gamedesign-66"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "input-latency"
+  },
+  {
+    "en": "Button Debouncing",
+    "zh": "按键消抖",
+    "domains": [
+      "gamedesign-67"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "button-debouncing"
+  },
+  {
+    "en": "Button Highlight",
+    "zh": "按键高亮",
+    "domains": [
+      "gamedesign-68"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "button-highlight"
+  },
+  {
+    "en": "Cursor Change",
+    "zh": "光标变化",
+    "domains": [
+      "gamedesign-68"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "cursor-change"
+  },
+  {
+    "en": "Press Animation",
+    "zh": "按压动画",
+    "domains": [
+      "gamedesign-68"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "press-animation"
+  },
+  {
+    "en": "Input Echo",
+    "zh": "输入回显",
+    "domains": [
+      "gamedesign-68"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "input-echo"
+  },
+  {
+    "en": "Controller Glyph",
+    "zh": "手柄按钮图示",
+    "domains": [
+      "gamedesign-68"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "controller-glyph"
+  }
+]

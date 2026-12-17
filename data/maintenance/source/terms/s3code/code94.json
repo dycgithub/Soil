@@ -1,0 +1,12 @@
+[
+{"id": "distributed-deadlock", "en": "Distributed Deadlock", "zh": "分布式死锁", "domains": ["18分布式系统"], "types": ["concept"], "technologies": ["c"]},
+{"id": "lock-manager", "en": "Lock Manager", "zh": "锁管理器", "domains": ["18分布式系统"], "types": ["concept"], "technologies": ["c"]},
+{"id": "lease-based-lock", "en": "Lease Based Lock", "zh": "租约锁", "domains": ["18分布式系统"], "types": ["concept"], "technologies": ["c"]},
+{"id": "fencing-lease", "en": "Fencing Lease", "zh": "栅栏租约", "domains": ["18分布式系统"], "types": ["concept"], "technologies": ["c"]},
+{"id": "transaction-saga", "en": "Transaction Saga", "zh": "事务Saga", "domains": ["18分布式系统"], "types": ["concept"], "technologies": ["c"]},
+{"id": "compensation-action", "en": "Compensation Action", "zh": "补偿动作", "domains": ["18分布式系统"], "types": ["concept"], "technologies": ["c"]},
+{"id": "retryable-operation", "en": "Retryable Operation", "zh": "可重试操作", "domains": ["18分布式系统"], "types": ["concept"], "technologies": ["c"]},
+{"id": "idempotent-operation", "en": "Idempotent Operation", "zh": "幂等操作", "domains": ["18分布式系统"], "types": ["concept"], "technologies": ["c"]},
+{"id": "atomic-commit", "en": "Atomic Commit", "zh": "原子提交", "domains": ["18分布式系统"], "types": ["concept"], "technologies": ["c"]},
+{"id": "recovery-coordinator", "en": "Recovery Coordinator", "zh": "恢复协调器", "domains": ["18分布式系统"], "types": ["concept"], "technologies": ["c"]}
+]

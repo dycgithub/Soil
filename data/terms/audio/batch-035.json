@@ -1,0 +1,963 @@
+[
+  {
+    "en": "Fader",
+    "zh": "推子",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "fader"
+  },
+  {
+    "en": "Clip Gain",
+    "zh": "片段增益",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "clip-gain"
+  },
+  {
+    "en": "Pan Law",
+    "zh": "声像规律",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "pan-law"
+  },
+  {
+    "en": "Stereo Width",
+    "zh": "立体声宽度",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "stereo-width"
+  },
+  {
+    "en": "Phase Cancellation",
+    "zh": "相位抵消",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "phase-cancellation"
+  },
+  {
+    "en": "Polarity Inversion",
+    "zh": "极性反转",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "polarity-inversion"
+  },
+  {
+    "en": "Time Alignment",
+    "zh": "时间对齐",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "time-alignment"
+  },
+  {
+    "en": "Parametric EQ",
+    "zh": "参数均衡",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "parametric-eq"
+  },
+  {
+    "en": "Graphic EQ",
+    "zh": "图示均衡",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "graphic-eq"
+  },
+  {
+    "en": "Dynamic EQ",
+    "zh": "动态均衡",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "dynamic-eq"
+  },
+  {
+    "en": "Linear Phase EQ",
+    "zh": "线性相位均衡",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "linear-phase-eq"
+  },
+  {
+    "en": "Shelving Filter",
+    "zh": "搁架滤波器",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "shelving-filter"
+  },
+  {
+    "en": "Bell Filter",
+    "zh": "峰值滤波器",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bell-filter"
+  },
+  {
+    "en": "Q Factor",
+    "zh": "品质因数",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "q-factor"
+  },
+  {
+    "en": "Filter Slope",
+    "zh": "滤波斜率",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "filter-slope"
+  },
+  {
+    "en": "Compressor",
+    "zh": "压缩器",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "compressor"
+  },
+  {
+    "en": "Limiter",
+    "zh": "限幅器",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "limiter"
+  },
+  {
+    "en": "Gate",
+    "zh": "门限器",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "gate"
+  },
+  {
+    "en": "Downward Expander",
+    "zh": "下行扩展器",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "downward-expander"
+  },
+  {
+    "en": "Upward Compressor",
+    "zh": "上行压缩器",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "upward-compressor"
+  },
+  {
+    "en": "Multiband Compressor",
+    "zh": "多段压缩器",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "multiband-compressor"
+  },
+  {
+    "en": "New York Compression",
+    "zh": "纽约压缩",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "new-york-compression"
+  },
+  {
+    "en": "RMS Compression",
+    "zh": "RMS压缩",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "rms-compression"
+  },
+  {
+    "en": "Peak Compression",
+    "zh": "峰值压缩",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "peak-compression"
+  },
+  {
+    "en": "Transient Shaper",
+    "zh": "瞬态塑形器",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "transient-shaper"
+  },
+  {
+    "en": "Envelope Follower",
+    "zh": "包络跟随器",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "envelope-follower"
+  },
+  {
+    "en": "De-Esser",
+    "zh": "去齿音器",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "de-esser"
+  },
+  {
+    "en": "Soft Knee",
+    "zh": "软拐点",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "soft-knee"
+  },
+  {
+    "en": "Hard Knee",
+    "zh": "硬拐点",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "hard-knee"
+  },
+  {
+    "en": "Attack Time",
+    "zh": "起音时间",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "attack-time"
+  },
+  {
+    "en": "Release Time",
+    "zh": "释放时间",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "release-time"
+  },
+  {
+    "en": "Makeup Gain",
+    "zh": "补偿增益",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "makeup-gain"
+  },
+  {
+    "en": "Brickwall Limiter",
+    "zh": "砖墙限幅器",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "brickwall-limiter"
+  },
+  {
+    "en": "Clipper",
+    "zh": "削波器",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "clipper"
+  },
+  {
+    "en": "Tape Saturation",
+    "zh": "磁带饱和",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tape-saturation"
+  },
+  {
+    "en": "Tube Saturation",
+    "zh": "电子管饱和",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tube-saturation"
+  },
+  {
+    "en": "Console Saturation",
+    "zh": "调音台饱和",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "console-saturation"
+  },
+  {
+    "en": "Fuzz",
+    "zh": "法兹",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "fuzz"
+  },
+  {
+    "en": "Bitcrusher",
+    "zh": "位深压碎",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bitcrusher"
+  },
+  {
+    "en": "Frequency Modulation",
+    "zh": "频率调制",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "frequency-modulation"
+  },
+  {
+    "en": "Tremolo Effect",
+    "zh": "颤音效果",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tremolo-effect"
+  },
+  {
+    "en": "Auto-Pan",
+    "zh": "自动声像",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "auto-pan"
+  },
+  {
+    "en": "Rotary Speaker",
+    "zh": "旋转扬声器",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "rotary-speaker"
+  },
+  {
+    "en": "Algorithmic Reverb",
+    "zh": "算法混响",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "algorithmic-reverb"
+  },
+  {
+    "en": "Room Reverb",
+    "zh": "房间混响",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "room-reverb"
+  },
+  {
+    "en": "Hall Reverb",
+    "zh": "大厅混响",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "hall-reverb"
+  },
+  {
+    "en": "Chamber Reverb",
+    "zh": "室内混响",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "chamber-reverb"
+  },
+  {
+    "en": "Cathedral Reverb",
+    "zh": "大教堂混响",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cathedral-reverb"
+  },
+  {
+    "en": "Ambience Reverb",
+    "zh": "环境混响",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ambience-reverb"
+  },
+  {
+    "en": "Early Reflection",
+    "zh": "早期反射",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "early-reflection"
+  },
+  {
+    "en": "Late Reflection",
+    "zh": "后期反射",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "late-reflection"
+  },
+  {
+    "en": "Reverb Tail",
+    "zh": "混响尾音",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "reverb-tail"
+  },
+  {
+    "en": "Pre-Delay",
+    "zh": "预延迟",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "pre-delay"
+  },
+  {
+    "en": "Decay Time",
+    "zh": "衰减时间",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "decay-time"
+  },
+  {
+    "en": "Reverb Density",
+    "zh": "混响密度",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "reverb-density"
+  },
+  {
+    "en": "Reverb Diffusion",
+    "zh": "混响扩散",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "reverb-diffusion"
+  },
+  {
+    "en": "Reverb Damping",
+    "zh": "混响阻尼",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "reverb-damping"
+  },
+  {
+    "en": "Reverb Modulation",
+    "zh": "混响调制",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "reverb-modulation"
+  },
+  {
+    "en": "Reverb Freeze",
+    "zh": "混响冻结",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "reverb-freeze"
+  },
+  {
+    "en": "Digital Delay",
+    "zh": "数字延迟",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "digital-delay"
+  },
+  {
+    "en": "Analog Delay",
+    "zh": "模拟延迟",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "analog-delay"
+  },
+  {
+    "en": "Tape Delay",
+    "zh": "磁带延迟",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tape-delay"
+  },
+  {
+    "en": "Multi-Tap Delay",
+    "zh": "多抽头延迟",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "multi-tap-delay"
+  },
+  {
+    "en": "Slapback Delay",
+    "zh": "回声延迟",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "slapback-delay"
+  },
+  {
+    "en": "Delay Time",
+    "zh": "延迟时间",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "delay-time"
+  },
+  {
+    "en": "Delay Sync",
+    "zh": "延迟同步",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "delay-sync"
+  },
+  {
+    "en": "Delay Modulation",
+    "zh": "延迟调制",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "delay-modulation"
+  },
+  {
+    "en": "Echo",
+    "zh": "回声",
+    "domains": [
+      "audio-48",
+      "acoustics"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "echo"
+  },
+  {
+    "en": "Echo Density",
+    "zh": "回声密度",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "echo-density"
+  },
+  {
+    "en": "Echo Chamber",
+    "zh": "回声室",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "echo-chamber"
+  },
+  {
+    "en": "Granular Delay",
+    "zh": "粒子延迟",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "granular-delay"
+  },
+  {
+    "en": "Reverse Delay",
+    "zh": "反向延迟",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "reverse-delay"
+  },
+  {
+    "en": "Ducking Delay",
+    "zh": "闪避延迟",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ducking-delay"
+  },
+  {
+    "en": "Filtered Delay",
+    "zh": "滤波延迟",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "filtered-delay"
+  },
+  {
+    "en": "Chorus Delay",
+    "zh": "合唱延迟",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "chorus-delay"
+  },
+  {
+    "en": "Reverb Send",
+    "zh": "混响发送",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "reverb-send"
+  },
+  {
+    "en": "Pre-Fader Send",
+    "zh": "推子前发送",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "pre-fader-send"
+  },
+  {
+    "en": "Post-Fader Send",
+    "zh": "推子后发送",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "post-fader-send"
+  },
+  {
+    "en": "Mastering",
+    "zh": "母带处理",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "mastering"
+  },
+  {
+    "en": "Mastering Chain",
+    "zh": "母带链",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "mastering-chain"
+  }
+]

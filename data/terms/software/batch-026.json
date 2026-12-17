@@ -1,0 +1,1268 @@
+[
+  {
+    "en": "LoadSceneAsync",
+    "zh": "异步加载场景",
+    "domains": [
+      "software-10",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "loadsceneasync"
+  },
+  {
+    "en": "UnloadSceneAsync",
+    "zh": "异步卸载场景",
+    "domains": [
+      "software-10",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "unloadsceneasync"
+  },
+  {
+    "en": "SetActiveScene",
+    "zh": "设置活动场景",
+    "domains": [
+      "software-10",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "setactivescene"
+  },
+  {
+    "en": "GetActiveScene",
+    "zh": "获取活动场景",
+    "domains": [
+      "software-10",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "getactivescene"
+  },
+  {
+    "en": "MoveGameObjectToScene",
+    "zh": "移动对象至场景",
+    "domains": [
+      "software-10",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "movegameobjecttoscene"
+  },
+  {
+    "en": "WaitForSeconds",
+    "zh": "定时等待指令",
+    "domains": [
+      "software-10",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "waitforseconds"
+  },
+  {
+    "en": "WaitForSecondsRealtime",
+    "zh": "真实时间等待指令",
+    "domains": [
+      "software-10",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "waitforsecondsrealtime"
+  },
+  {
+    "en": "WaitForFixedUpdate",
+    "zh": "等待固定更新指令",
+    "domains": [
+      "software-10",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "waitforfixedupdate"
+  },
+  {
+    "en": "WaitForEndOfFrame",
+    "zh": "等待帧末指令",
+    "domains": [
+      "software-10",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "waitforendofframe"
+  },
+  {
+    "en": "WaitUntil",
+    "zh": "等待条件成立指令",
+    "domains": [
+      "software-10",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "waituntil"
+  },
+  {
+    "en": "WaitWhile",
+    "zh": "条件成立时等待指令",
+    "domains": [
+      "software-10",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "waitwhile"
+  },
+  {
+    "en": "AsyncOperation",
+    "zh": "异步操作",
+    "domains": [
+      "software-10",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "asyncoperation"
+  },
+  {
+    "en": "YieldInstruction",
+    "zh": "挂起指令",
+    "domains": [
+      "software-10",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "yieldinstruction"
+  },
+  {
+    "en": "CustomYieldInstruction",
+    "zh": "自定义挂起指令",
+    "domains": [
+      "software-10",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "customyieldinstruction"
+  },
+  {
+    "en": "SerializeField",
+    "zh": "序列化字段特性",
+    "domains": [
+      "software-10",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "serializefield"
+  },
+  {
+    "en": "SerializeReference",
+    "zh": "引用序列化特性",
+    "domains": [
+      "software-10",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "serializereference"
+  },
+  {
+    "en": "RequireComponent",
+    "zh": "组件依赖特性",
+    "domains": [
+      "software-10",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "requirecomponent"
+  },
+  {
+    "en": "ExecuteAlways",
+    "zh": "始终执行特性",
+    "domains": [
+      "software-10",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "executealways"
+  },
+  {
+    "en": "DisallowMultipleComponent",
+    "zh": "禁止重复组件特性",
+    "domains": [
+      "software-10",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "disallowmultiplecomponent"
+  },
+  {
+    "en": "CreateAssetMenu",
+    "zh": "创建资源菜单特性",
+    "domains": [
+      "software-10",
+      "engine-unity",
+      "engine-scriptableobject"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "createassetmenu"
+  },
+  {
+    "en": "RuntimeInitializeOnLoadMethod",
+    "zh": "运行时加载初始化特性",
+    "domains": [
+      "software-10",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "runtimeinitializeonloadmethod"
+  },
+  {
+    "en": "Property Drawer",
+    "zh": "属性绘制器",
+    "domains": [
+      "software-10",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "property-drawer"
+  },
+  {
+    "en": "Custom Editor",
+    "zh": "自定义编辑器",
+    "domains": [
+      "software-10",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "custom-editor"
+  },
+  {
+    "en": "Editor Window",
+    "zh": "编辑器窗口",
+    "domains": [
+      "software-10",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "editor-window"
+  },
+  {
+    "en": "MenuItem",
+    "zh": "菜单项特性",
+    "domains": [
+      "software-10",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "menuitem"
+  },
+  {
+    "en": "SerializedObject",
+    "zh": "序列化对象",
+    "domains": [
+      "software-10",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "serializedobject"
+  },
+  {
+    "en": "SerializedProperty",
+    "zh": "序列化属性",
+    "domains": [
+      "software-10",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "serializedproperty"
+  },
+  {
+    "en": "Undo Group",
+    "zh": "撤销操作组",
+    "domains": [
+      "software-10",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "undo-group"
+  },
+  {
+    "en": "_ready",
+    "zh": "节点就绪回调",
+    "domains": [
+      "software-10",
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "ready"
+  },
+  {
+    "en": "_enter_tree",
+    "zh": "进入场景树回调",
+    "domains": [
+      "software-10",
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "enter-tree"
+  },
+  {
+    "en": "_exit_tree",
+    "zh": "退出场景树回调",
+    "domains": [
+      "software-10",
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "exit-tree"
+  },
+  {
+    "en": "_physics_process",
+    "zh": "物理帧处理回调",
+    "domains": [
+      "software-10",
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "physics-process"
+  },
+  {
+    "en": "_unhandled_input",
+    "zh": "未处理输入回调",
+    "domains": [
+      "software-10",
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "unhandled-input"
+  },
+  {
+    "en": "_unhandled_key_input",
+    "zh": "未处理按键回调",
+    "domains": [
+      "software-10",
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "unhandled-key-input"
+  },
+  {
+    "en": "_notification",
+    "zh": "引擎通知回调",
+    "domains": [
+      "software-10",
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "notification"
+  },
+  {
+    "en": "_get_configuration_warnings",
+    "zh": "获取配置警告",
+    "domains": [
+      "software-10",
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "get-configuration-warnings"
+  },
+  {
+    "en": "queue_free",
+    "zh": "排队释放节点",
+    "domains": [
+      "software-10",
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "queue-free"
+  },
+  {
+    "en": "call_deferred",
+    "zh": "延迟调用",
+    "domains": [
+      "software-10",
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "call-deferred"
+  },
+  {
+    "en": "set_deferred",
+    "zh": "延迟设置属性",
+    "domains": [
+      "software-10",
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "set-deferred"
+  },
+  {
+    "en": "get_node",
+    "zh": "按路径获取节点",
+    "domains": [
+      "software-10",
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "get-node"
+  },
+  {
+    "en": "add_child",
+    "zh": "添加子节点",
+    "domains": [
+      "software-10",
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "add-child"
+  },
+  {
+    "en": "remove_child",
+    "zh": "移除子节点",
+    "domains": [
+      "software-10",
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "remove-child"
+  },
+  {
+    "en": "get_tree",
+    "zh": "获取场景树",
+    "domains": [
+      "software-10",
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "get-tree"
+  },
+  {
+    "en": "add_to_group",
+    "zh": "加入节点组",
+    "domains": [
+      "software-10",
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "add-to-group"
+  },
+  {
+    "en": "call_group",
+    "zh": "调用节点组",
+    "domains": [
+      "software-10",
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "call-group"
+  },
+  {
+    "en": "move_and_slide",
+    "zh": "移动并滑动",
+    "domains": [
+      "software-10",
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "move-and-slide"
+  },
+  {
+    "en": "move_and_collide",
+    "zh": "移动并检测碰撞",
+    "domains": [
+      "software-10",
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "move-and-collide"
+  },
+  {
+    "en": "is_on_floor",
+    "zh": "判断是否着地",
+    "domains": [
+      "software-10",
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "is-on-floor"
+  },
+  {
+    "en": "emit_signal",
+    "zh": "发射信号",
+    "domains": [
+      "software-10",
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "emit-signal"
+  },
+  {
+    "en": "change_scene_to_file",
+    "zh": "按文件切换场景",
+    "domains": [
+      "software-10",
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "change-scene-to-file"
+  },
+  {
+    "en": "Client",
+    "zh": "客户端",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "client"
+  },
+  {
+    "en": "Server",
+    "zh": "服务器",
+    "domains": [
+      "software-19",
+      "software-4",
+      "cs-33",
+      "engine-14"
+    ],
+    "technologies": [
+      "networking",
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "server"
+  },
+  {
+    "en": "Peer",
+    "zh": "对等节点",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "peer"
+  },
+  {
+    "en": "Dedicated Server",
+    "zh": "专用服务器",
+    "domains": [
+      "software-19",
+      "gamedesign-29",
+      "software-4",
+      "cs-33",
+      "engine-14"
+    ],
+    "technologies": [
+      "networking",
+      "game-backend"
+    ],
+    "types": [
+      "concept",
+      "game-tag"
+    ],
+    "id": "dedicated-server"
+  },
+  {
+    "en": "Listen Server",
+    "zh": "监听服务器",
+    "domains": [
+      "software-19",
+      "software-4",
+      "cs-33",
+      "engine-14"
+    ],
+    "technologies": [
+      "networking",
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "listen-server"
+  },
+  {
+    "en": "Authoritative Server",
+    "zh": "权威服务器",
+    "domains": [
+      "software-19",
+      "software-4",
+      "cs-33",
+      "engine-14"
+    ],
+    "technologies": [
+      "networking",
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "authoritative-server"
+  },
+  {
+    "en": "Relay Server",
+    "zh": "中继服务器",
+    "domains": [
+      "software-19",
+      "software-4",
+      "cs-33",
+      "engine-14"
+    ],
+    "technologies": [
+      "networking",
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "relay-server"
+  },
+  {
+    "en": "Matchmaking Server",
+    "zh": "匹配服务器",
+    "domains": [
+      "software-19",
+      "software-4",
+      "cs-33",
+      "engine-14"
+    ],
+    "technologies": [
+      "networking",
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "matchmaking-server"
+  },
+  {
+    "en": "Lobby Server",
+    "zh": "大厅服务器",
+    "domains": [
+      "software-19",
+      "software-4",
+      "cs-33",
+      "engine-14"
+    ],
+    "technologies": [
+      "networking",
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "lobby-server"
+  },
+  {
+    "en": "Game Server",
+    "zh": "游戏服务器",
+    "domains": [
+      "software-19",
+      "software-4",
+      "cs-33",
+      "engine-14"
+    ],
+    "technologies": [
+      "networking",
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "game-server"
+  },
+  {
+    "en": "Regional Server",
+    "zh": "区域服务器",
+    "domains": [
+      "software-19",
+      "software-4",
+      "cs-33",
+      "engine-14"
+    ],
+    "technologies": [
+      "networking",
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "regional-server"
+  },
+  {
+    "en": "Server Cluster",
+    "zh": "服务器集群",
+    "domains": [
+      "software-19",
+      "software-4",
+      "cs-33",
+      "engine-14"
+    ],
+    "technologies": [
+      "networking",
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "server-cluster"
+  },
+  {
+    "en": "Server Shard",
+    "zh": "服务器分片",
+    "domains": [
+      "software-19",
+      "software-4",
+      "cs-33",
+      "engine-14"
+    ],
+    "technologies": [
+      "networking",
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "server-shard"
+  },
+  {
+    "en": "Server Instance",
+    "zh": "服务器实例",
+    "domains": [
+      "software-19",
+      "software-4",
+      "cs-33",
+      "engine-14"
+    ],
+    "technologies": [
+      "networking",
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "server-instance"
+  },
+  {
+    "en": "Session Host",
+    "zh": "会话主机",
+    "domains": [
+      "software-19",
+      "software-4",
+      "cs-33",
+      "engine-14"
+    ],
+    "technologies": [
+      "networking",
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "session-host"
+  },
+  {
+    "en": "Session ID",
+    "zh": "会话标识",
+    "domains": [
+      "software-19",
+      "software-4",
+      "cs-33",
+      "engine-14"
+    ],
+    "technologies": [
+      "networking",
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "session-id"
+  },
+  {
+    "en": "Player ID",
+    "zh": "玩家标识",
+    "domains": [
+      "software-19",
+      "software-4",
+      "cs-33",
+      "engine-14"
+    ],
+    "technologies": [
+      "networking",
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "player-id"
+  },
+  {
+    "en": "Connection ID",
+    "zh": "连接标识",
+    "domains": [
+      "software-19",
+      "software-4",
+      "cs-33",
+      "engine-14"
+    ],
+    "technologies": [
+      "networking",
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "connection-id"
+  },
+  {
+    "en": "Network Object",
+    "zh": "网络对象",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "network-object"
+  },
+  {
+    "en": "Network Identity",
+    "zh": "网络身份",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "network-identity"
+  },
+  {
+    "en": "Network Transform",
+    "zh": "网络变换",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "network-transform"
+  },
+  {
+    "en": "Network Behaviour",
+    "zh": "网络行为组件",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "network-behaviour"
+  },
+  {
+    "en": "Network Variable",
+    "zh": "网络变量",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "network-variable"
+  },
+  {
+    "en": "Network Scene Management",
+    "zh": "网络场景管理",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "network-scene-management"
+  },
+  {
+    "en": "Network Prefab",
+    "zh": "网络预制体",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "network-prefab"
+  },
+  {
+    "en": "Object Ownership",
+    "zh": "对象所有权",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "Network Ownership"
+    ],
+    "id": "object-ownership"
+  },
+  {
+    "en": "State Authority",
+    "zh": "状态权威",
+    "domains": [
+      "software-19",
+      "software-4",
+      "cs-33",
+      "engine-14"
+    ],
+    "technologies": [
+      "networking",
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "state-authority"
+  },
+  {
+    "en": "Input Authority",
+    "zh": "输入权威",
+    "domains": [
+      "software-19",
+      "software-4",
+      "cs-33",
+      "engine-14"
+    ],
+    "technologies": [
+      "networking",
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "input-authority"
+  },
+  {
+    "en": "Client Authority",
+    "zh": "客户端权威",
+    "domains": [
+      "software-19",
+      "software-4",
+      "cs-33",
+      "engine-14"
+    ],
+    "technologies": [
+      "networking",
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "client-authority"
+  },
+  {
+    "en": "Server Authority",
+    "zh": "服务器权威",
+    "domains": [
+      "software-19",
+      "software-4",
+      "cs-33",
+      "engine-14"
+    ],
+    "technologies": [
+      "networking",
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "server-authority"
+  }
+]

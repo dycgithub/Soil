@@ -1,0 +1,1142 @@
+[
+  {
+    "en": "Room Graph",
+    "zh": "房间图",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "room-graph"
+  },
+  {
+    "en": "Dungeon Graph",
+    "zh": "地牢图",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "dungeon-graph"
+  },
+  {
+    "en": "Constraint-Based Generation",
+    "zh": "基于约束的生成",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "constraint-based-generation"
+  },
+  {
+    "en": "Example-Based Generation",
+    "zh": "基于样例的生成",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "example-based-generation"
+  },
+  {
+    "en": "Constructive Generation",
+    "zh": "构造式生成",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "constructive-generation"
+  },
+  {
+    "en": "Generate-and-Test",
+    "zh": "生成与测试",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "generate-and-test"
+  },
+  {
+    "en": "Room Packing",
+    "zh": "房间排布",
+    "domains": [
+      "gamedesign-122",
+      "cs-2",
+      "cs-16"
+    ],
+    "technologies": [
+      "map-generation",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "room-packing"
+  },
+  {
+    "en": "Room Carving",
+    "zh": "房间开凿",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "room-carving"
+  },
+  {
+    "en": "Tunnel Carving",
+    "zh": "隧道开凿",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "tunnel-carving"
+  },
+  {
+    "en": "Dungeon Carving",
+    "zh": "地牢开凿",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "dungeon-carving"
+  },
+  {
+    "en": "Random Walk Cave Generation",
+    "zh": "随机游走洞穴生成",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "random-walk-cave-generation"
+  },
+  {
+    "en": "Randomized Prim Algorithm",
+    "zh": "随机Prim算法",
+    "domains": [
+      "gamedesign-122",
+      "cs-2",
+      "cs-16"
+    ],
+    "technologies": [
+      "map-generation",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "randomized-prim-algorithm"
+  },
+  {
+    "en": "Eller Algorithm",
+    "zh": "Eller算法",
+    "domains": [
+      "gamedesign-122",
+      "cs-2",
+      "cs-16"
+    ],
+    "technologies": [
+      "map-generation",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "eller-algorithm"
+  },
+  {
+    "en": "Aldous-Broder Algorithm",
+    "zh": "Aldous-Broder算法",
+    "domains": [
+      "gamedesign-122",
+      "cs-2",
+      "cs-16"
+    ],
+    "technologies": [
+      "map-generation",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "aldous-broder-algorithm"
+  },
+  {
+    "en": "Hunt-and-Kill Algorithm",
+    "zh": "猎杀算法",
+    "domains": [
+      "gamedesign-122",
+      "cs-2",
+      "cs-16"
+    ],
+    "technologies": [
+      "map-generation",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "hunt-and-kill-algorithm"
+  },
+  {
+    "en": "Recursive Division Maze",
+    "zh": "递归分割迷宫",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "recursive-division-maze"
+  },
+  {
+    "en": "Braided Maze",
+    "zh": "编织迷宫",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "braided-maze"
+  },
+  {
+    "en": "Maze Topology",
+    "zh": "迷宫拓扑",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "maze-topology"
+  },
+  {
+    "en": "Maze Weaving",
+    "zh": "迷宫交织",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "maze-weaving"
+  },
+  {
+    "en": "Dead-End Removal",
+    "zh": "死胡同移除",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "dead-end-removal"
+  },
+  {
+    "en": "Passage Widening",
+    "zh": "通道拓宽",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "passage-widening"
+  },
+  {
+    "en": "Cave Connectivity",
+    "zh": "洞穴连通性",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "cave-connectivity"
+  },
+  {
+    "en": "Cave Smoothing",
+    "zh": "洞穴平滑",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "cave-smoothing"
+  },
+  {
+    "en": "Neighbor-Count Rule",
+    "zh": "邻居计数规则",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "neighbor-count-rule"
+  },
+  {
+    "en": "Birth-and-Survival Rule",
+    "zh": "出生与存活规则",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "birth-and-survival-rule"
+  },
+  {
+    "en": "Island Generation",
+    "zh": "岛屿生成",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "island-generation"
+  },
+  {
+    "en": "Continent Generation",
+    "zh": "大陆生成",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "continent-generation"
+  },
+  {
+    "en": "Plate Tectonics Simulation",
+    "zh": "板块构造模拟",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "plate-tectonics-simulation"
+  },
+  {
+    "en": "River-Network Generation",
+    "zh": "河网生成",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "river-network-generation"
+  },
+  {
+    "en": "Flow Accumulation",
+    "zh": "汇流累积",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "flow-accumulation"
+  },
+  {
+    "en": "Heightmap Generation",
+    "zh": "高度图生成",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "heightmap-generation"
+  },
+  {
+    "en": "Heightfield",
+    "zh": "高度场",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "heightfield"
+  },
+  {
+    "en": "Terrain Classification",
+    "zh": "地形分类",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "terrain-classification"
+  },
+  {
+    "en": "Biome Generation",
+    "zh": "生物群系生成",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "biome-generation"
+  },
+  {
+    "en": "Climate Simulation",
+    "zh": "气候模拟",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "climate-simulation"
+  },
+  {
+    "en": "Moisture Map",
+    "zh": "湿度图",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "moisture-map"
+  },
+  {
+    "en": "Elevation Map",
+    "zh": "海拔图",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "elevation-map"
+  },
+  {
+    "en": "Slope Map",
+    "zh": "坡度图",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "slope-map"
+  },
+  {
+    "en": "Weighted Biome Assignment",
+    "zh": "加权生物群系分配",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "weighted-biome-assignment"
+  },
+  {
+    "en": "Coastline Generation",
+    "zh": "海岸线生成",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "coastline-generation"
+  },
+  {
+    "en": "Island Falloff Map",
+    "zh": "岛屿衰减图",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "island-falloff-map"
+  },
+  {
+    "en": "Road-Network Generation",
+    "zh": "道路网络生成",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "road-network-generation"
+  },
+  {
+    "en": "Street Network",
+    "zh": "街道网络",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "street-network"
+  },
+  {
+    "en": "Procedural City Generation",
+    "zh": "程序化城市生成",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "procedural-city-generation"
+  },
+  {
+    "en": "Road Hierarchy",
+    "zh": "道路等级结构",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "road-hierarchy"
+  },
+  {
+    "en": "Road Junction",
+    "zh": "道路交叉口",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "road-junction"
+  },
+  {
+    "en": "Road Smoothing",
+    "zh": "道路平滑",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "road-smoothing"
+  },
+  {
+    "en": "Urban Block",
+    "zh": "城市街区",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "urban-block"
+  },
+  {
+    "en": "City-Block Generation",
+    "zh": "城市街区生成",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "city-block-generation"
+  },
+  {
+    "en": "Lot Subdivision",
+    "zh": "地块划分",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "lot-subdivision"
+  },
+  {
+    "en": "Building Placement",
+    "zh": "建筑布置",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "building-placement"
+  },
+  {
+    "en": "Building Grammar",
+    "zh": "建筑文法",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "framework"
+    ],
+    "id": "building-grammar"
+  },
+  {
+    "en": "Grid City Plan",
+    "zh": "网格城市布局",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "grid-city-plan"
+  },
+  {
+    "en": "Organic Street Pattern",
+    "zh": "有机街道形态",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "organic-street-pattern"
+  },
+  {
+    "en": "Village Layout",
+    "zh": "村落布局",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "village-layout"
+  },
+  {
+    "en": "Road Accessibility",
+    "zh": "道路可达性",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "road-accessibility"
+  },
+  {
+    "en": "Network Centrality",
+    "zh": "网络中心性",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "network-centrality"
+  },
+  {
+    "en": "Octree Partitioning",
+    "zh": "八叉树分区",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "octree-partitioning"
+  },
+  {
+    "en": "Hexagonal Grid",
+    "zh": "六边形网格",
+    "domains": [
+      "gamedesign-122",
+      "gamedesign-30"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "model",
+      "game-tag"
+    ],
+    "aliases": [
+      "Hex Grid"
+    ],
+    "id": "hexagonal-grid"
+  },
+  {
+    "en": "Navigation-Mesh Generation",
+    "zh": "导航网格生成",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "navigation-mesh-generation"
+  },
+  {
+    "en": "Portal Graph",
+    "zh": "门户图",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "portal-graph"
+  },
+  {
+    "en": "Line-of-Sight Constraint",
+    "zh": "视线约束",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "line-of-sight-constraint"
+  },
+  {
+    "en": "Path-Length Constraint",
+    "zh": "路径长度约束",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "path-length-constraint"
+  },
+  {
+    "en": "Connectivity Constraint",
+    "zh": "连通性约束",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "connectivity-constraint"
+  },
+  {
+    "en": "Adjacency Constraint",
+    "zh": "邻接约束",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "adjacency-constraint"
+  },
+  {
+    "en": "Boundary Constraint",
+    "zh": "边界约束",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "boundary-constraint"
+  },
+  {
+    "en": "Seed Reproducibility",
+    "zh": "种子可复现性",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "seed-reproducibility"
+  },
+  {
+    "en": "Multi-Objective Generation",
+    "zh": "多目标生成",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "multi-objective-generation"
+  },
+  {
+    "en": "Fitness Function",
+    "zh": "适应度函数",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "fitness-function"
+  },
+  {
+    "en": "Map Diversity",
+    "zh": "地图多样性",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "map-diversity"
+  },
+  {
+    "en": "Map Solvability",
+    "zh": "地图可解性",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "map-solvability"
+  },
+  {
+    "en": "Map Playability",
+    "zh": "地图可玩性",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "map-playability"
+  },
+  {
+    "en": "Critical-Path Length",
+    "zh": "关键路径长度",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "critical-path-length"
+  },
+  {
+    "en": "Loop Ratio",
+    "zh": "环路率",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "loop-ratio"
+  },
+  {
+    "en": "Map-Symmetry Constraint",
+    "zh": "地图对称约束",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "map-symmetry-constraint"
+  },
+  {
+    "en": "Map Mirroring",
+    "zh": "地图镜像",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "map-mirroring"
+  },
+  {
+    "en": "Template-Based Layout",
+    "zh": "基于模板的布局",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "template-based-layout"
+  },
+  {
+    "en": "Modular Level Generation",
+    "zh": "模块化关卡生成",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "modular-level-generation"
+  },
+  {
+    "en": "Tile-Based Generation",
+    "zh": "基于瓦片的生成",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "tile-based-generation"
+  },
+  {
+    "en": "Tile Grammar",
+    "zh": "瓦片文法",
+    "domains": [
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "framework"
+    ],
+    "id": "tile-grammar"
+  }
+]

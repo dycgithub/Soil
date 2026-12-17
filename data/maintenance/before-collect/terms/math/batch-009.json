@@ -1,0 +1,1031 @@
+[
+  {
+    "en": "Lagrange Multiplier",
+    "zh": "拉格朗日乘子",
+    "domains": [
+      "math-2"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "lagrange-multiplier"
+  },
+  {
+    "en": "Shadow Price",
+    "zh": "影子价格",
+    "domains": [
+      "math-2"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "shadow-price"
+  },
+  {
+    "en": "Dual Problem",
+    "zh": "对偶问题",
+    "domains": [
+      "math-2"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "dual-problem"
+  },
+  {
+    "en": "Optimal Substructure",
+    "zh": "最优子结构",
+    "domains": [
+      "math-2"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "optimal-substructure"
+  },
+  {
+    "en": "Overlapping Subproblems",
+    "zh": "重叠子问题",
+    "domains": [
+      "math-2"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "overlapping-subproblems"
+  },
+  {
+    "en": "Dynamic Programming",
+    "zh": "动态规划",
+    "domains": [
+      "math-2",
+      "cs-2",
+      "cs-16",
+      "cs-24"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "dynamic-programming"
+  },
+  {
+    "en": "Value Iteration",
+    "zh": "价值迭代",
+    "domains": [
+      "math-2",
+      "cs-2",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "value-iteration"
+  },
+  {
+    "en": "Policy Iteration",
+    "zh": "策略迭代",
+    "domains": [
+      "math-2",
+      "cs-2",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "policy-iteration"
+  },
+  {
+    "en": "Simplex Algorithm",
+    "zh": "单纯形法",
+    "domains": [
+      "math-2",
+      "cs-2",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "simplex-algorithm"
+  },
+  {
+    "en": "Branch and Bound",
+    "zh": "分支定界法",
+    "domains": [
+      "math-2",
+      "cs-2",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "branch-and-bound"
+  },
+  {
+    "en": "Branch and Cut",
+    "zh": "分支切割法",
+    "domains": [
+      "math-2",
+      "cs-2",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "branch-and-cut"
+  },
+  {
+    "en": "Interior-Point Method",
+    "zh": "内点法",
+    "domains": [
+      "math-2",
+      "cs-2",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "interior-point-method"
+  },
+  {
+    "en": "Greedy Algorithm",
+    "zh": "贪心算法",
+    "domains": [
+      "math-2",
+      "cs-2",
+      "cs-16",
+      "cs-25"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "greedy-algorithm"
+  },
+  {
+    "en": "Hill Climbing",
+    "zh": "爬山算法",
+    "domains": [
+      "math-2",
+      "cs-2",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "hill-climbing"
+  },
+  {
+    "en": "Simulated Annealing",
+    "zh": "模拟退火",
+    "domains": [
+      "math-2",
+      "cs-2",
+      "cs-16",
+      "cs-28"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "simulated-annealing"
+  },
+  {
+    "en": "Genetic Algorithm",
+    "zh": "遗传算法",
+    "domains": [
+      "math-2",
+      "cs-2",
+      "cs-16",
+      "cs-28"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "genetic-algorithm"
+  },
+  {
+    "en": "Particle Swarm Optimization",
+    "zh": "粒子群优化",
+    "domains": [
+      "math-2",
+      "cs-2",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "particle-swarm-optimization"
+  },
+  {
+    "en": "Tabu Search",
+    "zh": "禁忌搜索",
+    "domains": [
+      "math-2",
+      "cs-2",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "tabu-search"
+  },
+  {
+    "en": "Coordinate Descent",
+    "zh": "坐标下降法",
+    "domains": [
+      "math-2",
+      "cs-2",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "coordinate-descent"
+  },
+  {
+    "en": "Gradient Descent",
+    "zh": "梯度下降法",
+    "domains": [
+      "math-2",
+      "cs-2",
+      "cs-16",
+      "cs-28"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "gradient-descent"
+  },
+  {
+    "en": "Newton's Method",
+    "zh": "牛顿法",
+    "domains": [
+      "math-2",
+      "cs-2",
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "newton-s-method"
+  },
+  {
+    "en": "Least Squares",
+    "zh": "最小二乘法",
+    "domains": [
+      "math-2"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "least-squares"
+  },
+  {
+    "en": "Quadratic Programming",
+    "zh": "二次规划",
+    "domains": [
+      "math-2"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "quadratic-programming"
+  },
+  {
+    "en": "Mixed-Integer Programming",
+    "zh": "混合整数规划",
+    "domains": [
+      "math-2"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "mixed-integer-programming"
+  },
+  {
+    "en": "Multi-Objective Optimization",
+    "zh": "多目标优化",
+    "domains": [
+      "math-2"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "multi-objective-optimization"
+  },
+  {
+    "en": "Stochastic Optimization",
+    "zh": "随机优化",
+    "domains": [
+      "math-2"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "stochastic-optimization"
+  },
+  {
+    "en": "Robust Optimization",
+    "zh": "鲁棒优化",
+    "domains": [
+      "math-2"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "robust-optimization"
+  },
+  {
+    "en": "Bayesian Optimization",
+    "zh": "贝叶斯优化",
+    "domains": [
+      "math-2"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "bayesian-optimization"
+  },
+  {
+    "en": "Hungarian Algorithm",
+    "zh": "匈牙利算法",
+    "domains": [
+      "math-2"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "hungarian-algorithm"
+  },
+  {
+    "en": "Gale–Shapley Algorithm",
+    "zh": "盖尔–沙普利算法",
+    "domains": [
+      "math-2"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "galeshapley-algorithm"
+  },
+  {
+    "en": "Ford–Fulkerson Algorithm",
+    "zh": "福特–富尔克森算法",
+    "domains": [
+      "math-2"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "fordfulkerson-algorithm"
+  },
+  {
+    "en": "Discrete Random Variable",
+    "zh": "离散随机变量",
+    "domains": [
+      "math-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "discrete-random-variable"
+  },
+  {
+    "en": "Continuous Random Variable",
+    "zh": "连续随机变量",
+    "domains": [
+      "math-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "continuous-random-variable"
+  },
+  {
+    "en": "Independent and Identically Distributed",
+    "zh": "独立同分布",
+    "domains": [
+      "math-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "independent-and-identically-distributed"
+  },
+  {
+    "en": "Conditional Independence",
+    "zh": "条件独立",
+    "domains": [
+      "math-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "conditional-independence"
+  },
+  {
+    "en": "Pairwise Independence",
+    "zh": "两两独立",
+    "domains": [
+      "math-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "pairwise-independence"
+  },
+  {
+    "en": "Exhaustive Events",
+    "zh": "完备事件组",
+    "domains": [
+      "math-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "exhaustive-events"
+  },
+  {
+    "en": "Elementary Event",
+    "zh": "基本事件",
+    "domains": [
+      "math-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "elementary-event"
+  },
+  {
+    "en": "Certain Event",
+    "zh": "必然事件",
+    "domains": [
+      "math-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "certain-event"
+  },
+  {
+    "en": "Impossible Event",
+    "zh": "不可能事件",
+    "domains": [
+      "math-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "impossible-event"
+  },
+  {
+    "en": "Union of Events",
+    "zh": "事件并集",
+    "domains": [
+      "math-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "union-of-events"
+  },
+  {
+    "en": "Intersection of Events",
+    "zh": "事件交集",
+    "domains": [
+      "math-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "intersection-of-events"
+  },
+  {
+    "en": "Conditional Expectation",
+    "zh": "条件期望",
+    "domains": [
+      "math-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "conditional-expectation"
+  },
+  {
+    "en": "Conditional Variance",
+    "zh": "条件方差",
+    "domains": [
+      "math-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "conditional-variance"
+  },
+  {
+    "en": "Linearity of Expectation",
+    "zh": "期望的线性性",
+    "domains": [
+      "math-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "linearity-of-expectation"
+  },
+  {
+    "en": "Law of Total Expectation",
+    "zh": "全期望公式",
+    "domains": [
+      "math-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "law-of-total-expectation"
+  },
+  {
+    "en": "Law of Total Variance",
+    "zh": "全方差公式",
+    "domains": [
+      "math-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "law-of-total-variance"
+  },
+  {
+    "en": "Chebyshev's Inequality",
+    "zh": "切比雪夫不等式",
+    "domains": [
+      "math-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "chebyshev-s-inequality"
+  },
+  {
+    "en": "Markov's Inequality",
+    "zh": "马尔可夫不等式",
+    "domains": [
+      "math-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "markov-s-inequality"
+  },
+  {
+    "en": "Jensen's Inequality",
+    "zh": "延森不等式",
+    "domains": [
+      "math-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "jensen-s-inequality"
+  },
+  {
+    "en": "Union Bound",
+    "zh": "联合上界",
+    "domains": [
+      "math-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "union-bound"
+  },
+  {
+    "en": "Moment",
+    "zh": "矩",
+    "domains": [
+      "math-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "moment"
+  },
+  {
+    "en": "Central Moment",
+    "zh": "中心矩",
+    "domains": [
+      "math-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "central-moment"
+  },
+  {
+    "en": "Moment-Generating Function",
+    "zh": "矩生成函数",
+    "domains": [
+      "math-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "moment-generating-function"
+  },
+  {
+    "en": "Probability-Generating Function",
+    "zh": "概率生成函数",
+    "domains": [
+      "math-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "probability-generating-function"
+  },
+  {
+    "en": "Characteristic Function",
+    "zh": "特征函数",
+    "domains": [
+      "math-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "characteristic-function"
+  },
+  {
+    "en": "Coefficient of Variation",
+    "zh": "变异系数",
+    "domains": [
+      "math-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "coefficient-of-variation"
+  },
+  {
+    "en": "Mean Absolute Deviation",
+    "zh": "平均绝对偏差",
+    "domains": [
+      "math-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "mean-absolute-deviation"
+  },
+  {
+    "en": "Median Absolute Deviation",
+    "zh": "中位数绝对偏差",
+    "domains": [
+      "math-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "median-absolute-deviation"
+  },
+  {
+    "en": "Interquartile Range",
+    "zh": "四分位距",
+    "domains": [
+      "math-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "interquartile-range"
+  },
+  {
+    "en": "Quartile",
+    "zh": "四分位数",
+    "domains": [
+      "math-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "quartile"
+  },
+  {
+    "en": "Decile",
+    "zh": "十分位数",
+    "domains": [
+      "math-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "decile"
+  },
+  {
+    "en": "Order Statistic",
+    "zh": "顺序统计量",
+    "domains": [
+      "math-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "order-statistic"
+  },
+  {
+    "en": "Sample Mean",
+    "zh": "样本均值",
+    "domains": [
+      "math-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sample-mean"
+  },
+  {
+    "en": "Sample Variance",
+    "zh": "样本方差",
+    "domains": [
+      "math-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sample-variance"
+  },
+  {
+    "en": "Population Mean",
+    "zh": "总体均值",
+    "domains": [
+      "math-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "population-mean"
+  },
+  {
+    "en": "Sampling Distribution",
+    "zh": "抽样分布",
+    "domains": [
+      "math-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sampling-distribution"
+  },
+  {
+    "en": "Unbiased Estimator",
+    "zh": "无偏估计量",
+    "domains": [
+      "math-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "unbiased-estimator"
+  },
+  {
+    "en": "Maximum Likelihood Estimation",
+    "zh": "极大似然估计",
+    "domains": [
+      "math-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "maximum-likelihood-estimation"
+  },
+  {
+    "en": "Maximum a Posteriori Estimation",
+    "zh": "最大后验估计",
+    "domains": [
+      "math-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "maximum-a-posteriori-estimation"
+  },
+  {
+    "en": "Likelihood Function",
+    "zh": "似然函数",
+    "domains": [
+      "math-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "likelihood-function"
+  },
+  {
+    "en": "Likelihood Ratio",
+    "zh": "似然比",
+    "domains": [
+      "math-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "likelihood-ratio"
+  },
+  {
+    "en": "Bayesian Inference",
+    "zh": "贝叶斯推断",
+    "domains": [
+      "math-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bayesian-inference"
+  },
+  {
+    "en": "Conjugate Prior",
+    "zh": "共轭先验",
+    "domains": [
+      "math-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "conjugate-prior"
+  },
+  {
+    "en": "Posterior Predictive Distribution",
+    "zh": "后验预测分布",
+    "domains": [
+      "math-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "posterior-predictive-distribution"
+  },
+  {
+    "en": "Regression to the Mean",
+    "zh": "均值回归",
+    "domains": [
+      "math-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "regression-to-the-mean"
+  },
+  {
+    "en": "Hot Hand Fallacy",
+    "zh": "热手谬误",
+    "domains": [
+      "math-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "hot-hand-fallacy"
+  },
+  {
+    "en": "Birthday Problem",
+    "zh": "生日问题",
+    "domains": [
+      "math-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "birthday-problem"
+  },
+  {
+    "en": "Monty Hall Problem",
+    "zh": "蒙提霍尔问题",
+    "domains": [
+      "math-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "monty-hall-problem"
+  },
+  {
+    "en": "St. Petersburg Paradox",
+    "zh": "圣彼得堡悖论",
+    "domains": [
+      "math-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "st-petersburg-paradox"
+  }
+]

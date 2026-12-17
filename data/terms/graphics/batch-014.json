@@ -1,0 +1,1153 @@
+[
+  {
+    "en": "Contrast Limited Adaptive Histogram Equalization",
+    "zh": "对比度受限自适应直方图均衡化",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "aliases": [
+      "CLAHE"
+    ],
+    "id": "contrast-limited-adaptive-histogram-equalization"
+  },
+  {
+    "en": "Histogram Matching",
+    "zh": "直方图匹配",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "histogram-matching"
+  },
+  {
+    "en": "Local Contrast Enhancement",
+    "zh": "局部对比度增强",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "local-contrast-enhancement"
+  },
+  {
+    "en": "High-Boost Filtering",
+    "zh": "高提升滤波",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "high-boost-filtering"
+  },
+  {
+    "en": "Edge Sharpening",
+    "zh": "边缘锐化",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "edge-sharpening"
+  },
+  {
+    "en": "High-Frequency Emphasis",
+    "zh": "高频增强",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "high-frequency-emphasis"
+  },
+  {
+    "en": "Color Correction",
+    "zh": "色彩校正",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "color-correction"
+  },
+  {
+    "en": "Gamut Mapping",
+    "zh": "色域映射",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "gamut-mapping"
+  },
+  {
+    "en": "Gamut Compression",
+    "zh": "色域压缩",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "gamut-compression"
+  },
+  {
+    "en": "Bradford Transform",
+    "zh": "布拉德福德变换",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "bradford-transform"
+  },
+  {
+    "en": "Color Space Conversion",
+    "zh": "色彩空间转换",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "color-space-conversion"
+  },
+  {
+    "en": "Luminance Mapping",
+    "zh": "亮度映射",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "luminance-mapping"
+  },
+  {
+    "en": "Eye Adaptation",
+    "zh": "人眼适应",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "eye-adaptation"
+  },
+  {
+    "en": "Pre-Exposure",
+    "zh": "预曝光",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "pre-exposure"
+  },
+  {
+    "en": "Histogram Metering",
+    "zh": "直方图测光",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "histogram-metering"
+  },
+  {
+    "en": "Shadow Lift",
+    "zh": "暗部提亮",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "shadow-lift"
+  },
+  {
+    "en": "Lift Gamma Gain",
+    "zh": "暗部中间调高光调整",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "lift-gamma-gain"
+  },
+  {
+    "en": "Slope Offset Power",
+    "zh": "斜率偏移幂次调色",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "slope-offset-power"
+  },
+  {
+    "en": "Tone Curve",
+    "zh": "色调曲线",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "tone-curve"
+  },
+  {
+    "en": "RGB Curves",
+    "zh": "RGB曲线",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "rgb-curves"
+  },
+  {
+    "en": "Channel Swapping",
+    "zh": "通道互换",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "channel-swapping"
+  },
+  {
+    "en": "Selective Color",
+    "zh": "可选颜色",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "selective-color"
+  },
+  {
+    "en": "Hue Rotation",
+    "zh": "色相旋转",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "hue-rotation"
+  },
+  {
+    "en": "Desaturation",
+    "zh": "去饱和",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "desaturation"
+  },
+  {
+    "en": "Grayscale Conversion",
+    "zh": "灰度转换",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "grayscale-conversion"
+  },
+  {
+    "en": "Color Isolation",
+    "zh": "颜色隔离",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "color-isolation"
+  },
+  {
+    "en": "Color Balance",
+    "zh": "色彩平衡",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "color-balance"
+  },
+  {
+    "en": "Black Point Compensation",
+    "zh": "黑点补偿",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "black-point-compensation"
+  },
+  {
+    "en": "Vibrance",
+    "zh": "自然饱和度",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "vibrance"
+  },
+  {
+    "en": "Dehaze",
+    "zh": "去雾",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "dehaze"
+  },
+  {
+    "en": "Soft Clipping",
+    "zh": "柔性截幅",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "soft-clipping"
+  },
+  {
+    "en": "Anamorphic Flare",
+    "zh": "变形宽银幕耀斑",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "anamorphic-flare"
+  },
+  {
+    "en": "Aperture Diffraction",
+    "zh": "光圈衍射",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "aperture-diffraction"
+  },
+  {
+    "en": "Rolling Shutter Distortion",
+    "zh": "卷帘快门畸变",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "rolling-shutter-distortion"
+  },
+  {
+    "en": "Film Halation",
+    "zh": "胶片光晕",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "film-halation"
+  },
+  {
+    "en": "Luma Key",
+    "zh": "亮度抠像",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "luma-key"
+  },
+  {
+    "en": "Difference Key",
+    "zh": "差异抠像",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "difference-key"
+  },
+  {
+    "en": "Chroma Key",
+    "zh": "色度抠像",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "chroma-key"
+  },
+  {
+    "en": "Despill",
+    "zh": "去溢色",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "despill"
+  },
+  {
+    "en": "Alpha Matting",
+    "zh": "透明度抠图",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "alpha-matting"
+  },
+  {
+    "en": "Edge Feathering",
+    "zh": "边缘羽化",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "edge-feathering"
+  },
+  {
+    "en": "Garbage Matte",
+    "zh": "粗遮罩",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "garbage-matte"
+  },
+  {
+    "en": "Holdout Matte",
+    "zh": "挖空遮罩",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "holdout-matte"
+  },
+  {
+    "en": "Track Matte",
+    "zh": "轨道遮罩",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "track-matte"
+  },
+  {
+    "en": "Alpha Compositing",
+    "zh": "透明度合成",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "alpha-compositing"
+  },
+  {
+    "en": "Porter-Duff Compositing",
+    "zh": "波特–达夫合成",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "porter-duff-compositing"
+  },
+  {
+    "en": "Deep Compositing",
+    "zh": "深度图像合成",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "deep-compositing"
+  },
+  {
+    "en": "Multi-Pass Compositing",
+    "zh": "多通道合成",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "multi-pass-compositing"
+  },
+  {
+    "en": "Colorimetry",
+    "zh": "色度学",
+    "domains": [
+      "graphics-3",
+      "graphics-65"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "colorimetry"
+  },
+  {
+    "en": "Tristimulus Values",
+    "zh": "三刺激值",
+    "domains": [
+      "graphics-3"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "tristimulus-values"
+  },
+  {
+    "en": "Chromaticity Coordinates",
+    "zh": "色度坐标",
+    "domains": [
+      "graphics-3"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "chromaticity-coordinates"
+  },
+  {
+    "en": "Chromaticity Diagram",
+    "zh": "色度图",
+    "domains": [
+      "graphics-3"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "chromaticity-diagram"
+  },
+  {
+    "en": "Spectral Locus",
+    "zh": "光谱轨迹",
+    "domains": [
+      "graphics-3"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "spectral-locus"
+  },
+  {
+    "en": "White Point",
+    "zh": "白点",
+    "domains": [
+      "graphics-3",
+      "graphics-65"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "white-point"
+  },
+  {
+    "en": "Black Point",
+    "zh": "黑点",
+    "domains": [
+      "graphics-3"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "black-point"
+  },
+  {
+    "en": "Reference White",
+    "zh": "参考白",
+    "domains": [
+      "graphics-3"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "reference-white"
+  },
+  {
+    "en": "Standard Illuminant",
+    "zh": "标准光源",
+    "domains": [
+      "graphics-3"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "standard-illuminant"
+  },
+  {
+    "en": "D65 Illuminant",
+    "zh": "D65标准照明体",
+    "domains": [
+      "graphics-3"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "d65-illuminant"
+  },
+  {
+    "en": "Standard Observer",
+    "zh": "标准观察者",
+    "domains": [
+      "graphics-3"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "standard-observer"
+  },
+  {
+    "en": "Color Matching Functions",
+    "zh": "配色函数",
+    "domains": [
+      "graphics-3"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "color-matching-functions"
+  },
+  {
+    "en": "CIEDE2000",
+    "zh": "CIE2000色差公式",
+    "domains": [
+      "graphics-3"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "ciede2000"
+  },
+  {
+    "en": "Perceptual Uniformity",
+    "zh": "感知均匀性",
+    "domains": [
+      "graphics-3"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "perceptual-uniformity"
+  },
+  {
+    "en": "Luma",
+    "zh": "亮度信号",
+    "domains": [
+      "graphics-3"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "luma"
+  },
+  {
+    "en": "Chrominance",
+    "zh": "色度信号",
+    "domains": [
+      "graphics-3"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "chrominance"
+  },
+  {
+    "en": "Luminance",
+    "zh": "光亮度",
+    "domains": [
+      "graphics-3",
+      "graphics-55"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "luminance"
+  },
+  {
+    "en": "Electro-Optical Transfer Function",
+    "zh": "电光转换函数",
+    "domains": [
+      "graphics-3"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "EOTF"
+    ],
+    "id": "electro-optical-transfer-function"
+  },
+  {
+    "en": "Opto-Electronic Transfer Function",
+    "zh": "光电转换函数",
+    "domains": [
+      "graphics-3"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "OETF"
+    ],
+    "id": "opto-electronic-transfer-function"
+  },
+  {
+    "en": "Perceptual Quantizer",
+    "zh": "感知量化曲线",
+    "domains": [
+      "graphics-3"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "PQ"
+    ],
+    "id": "perceptual-quantizer"
+  },
+  {
+    "en": "Hybrid Log-Gamma",
+    "zh": "混合对数伽马",
+    "domains": [
+      "graphics-3"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "HLG"
+    ],
+    "id": "hybrid-log-gamma"
+  },
+  {
+    "en": "Wide Color Gamut",
+    "zh": "广色域",
+    "domains": [
+      "graphics-3"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "wide-color-gamut"
+  },
+  {
+    "en": "Standard Dynamic Range",
+    "zh": "标准动态范围",
+    "domains": [
+      "graphics-3"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "SDR"
+    ],
+    "id": "standard-dynamic-range"
+  },
+  {
+    "en": "High Dynamic Range",
+    "zh": "高动态范围",
+    "domains": [
+      "graphics-3"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "HDR"
+    ],
+    "id": "high-dynamic-range"
+  },
+  {
+    "en": "CIE XYZ",
+    "zh": "CIE三刺激值色彩空间",
+    "domains": [
+      "graphics-3",
+      "graphics-65"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept",
+      "theory"
+    ],
+    "id": "cie-xyz"
+  },
+  {
+    "en": "CIELAB",
+    "zh": "CIE明度红绿黄蓝色彩空间",
+    "domains": [
+      "graphics-3",
+      "graphics-65"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept",
+      "theory"
+    ],
+    "id": "cielab"
+  },
+  {
+    "en": "CIELUV",
+    "zh": "CIE均匀色度空间",
+    "domains": [
+      "graphics-3",
+      "graphics-65"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept",
+      "theory"
+    ],
+    "id": "cieluv"
+  },
+  {
+    "en": "Oklab",
+    "zh": "Oklab感知色彩空间",
+    "domains": [
+      "graphics-3"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "oklab"
+  },
+  {
+    "en": "Oklch",
+    "zh": "Oklab圆柱色彩空间",
+    "domains": [
+      "graphics-3"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "oklch"
+  },
+  {
+    "en": "YCbCr",
+    "zh": "亮度蓝差红差色彩空间",
+    "domains": [
+      "graphics-3"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "ycbcr"
+  },
+  {
+    "en": "YCoCg",
+    "zh": "亮度橙度绿色度色彩空间",
+    "domains": [
+      "graphics-3"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "ycocg"
+  },
+  {
+    "en": "sRGB",
+    "zh": "标准红绿蓝色彩空间",
+    "domains": [
+      "graphics-3",
+      "graphics-66"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "srgb"
+  }
+]

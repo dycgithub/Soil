@@ -1,0 +1,962 @@
+[
+  {
+    "en": "Scenario Game",
+    "zh": "场景游戏",
+    "domains": [
+      "gamedesign-24"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "scenario-game"
+  },
+  {
+    "en": "Asymmetric Board Game",
+    "zh": "非对称桌游",
+    "domains": [
+      "gamedesign-24"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "asymmetric-board-game"
+  },
+  {
+    "en": "Cooperative Campaign",
+    "zh": "合作战役游戏",
+    "domains": [
+      "gamedesign-24"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "cooperative-campaign"
+  },
+  {
+    "en": "Social Party Game",
+    "zh": "社交聚会游戏",
+    "domains": [
+      "gamedesign-24"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "social-party-game"
+  },
+  {
+    "en": "Brawler",
+    "zh": "清版动作游戏",
+    "domains": [
+      "gamedesign-24"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "brawler"
+  },
+  {
+    "en": "Digital Collectible Card Game",
+    "zh": "数字集换式卡牌游戏",
+    "domains": [
+      "gamedesign-24"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "digital-collectible-card-game"
+  },
+  {
+    "en": "Factory Simulation",
+    "zh": "工厂模拟游戏",
+    "domains": [
+      "gamedesign-24"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "factory-simulation"
+  },
+  {
+    "en": "Musou Game",
+    "zh": "无双游戏",
+    "domains": [
+      "gamedesign-24"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "musou-game"
+  },
+  {
+    "en": "Physics Game",
+    "zh": "物理游戏",
+    "domains": [
+      "gamedesign-24"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "physics-game"
+  },
+  {
+    "en": "Survival Craft",
+    "zh": "生存建造游戏",
+    "domains": [
+      "gamedesign-24"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "survival-craft"
+  },
+  {
+    "en": "Boat Racing Game",
+    "zh": "船艇竞速游戏",
+    "domains": [
+      "gamedesign-24"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "boat-racing-game"
+  },
+  {
+    "en": "Driving Simulator",
+    "zh": "驾驶模拟游戏",
+    "domains": [
+      "gamedesign-24"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "driving-simulator"
+  },
+  {
+    "en": "Economic Simulation",
+    "zh": "经济模拟游戏",
+    "domains": [
+      "gamedesign-24"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "economic-simulation"
+  },
+  {
+    "en": "Fishing Simulation",
+    "zh": "钓鱼模拟游戏",
+    "domains": [
+      "gamedesign-24"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "fishing-simulation"
+  },
+  {
+    "en": "Narrative Adventure",
+    "zh": "叙事冒险游戏",
+    "domains": [
+      "gamedesign-24"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "narrative-adventure"
+  },
+  {
+    "en": "Input Sampling",
+    "zh": "输入采样",
+    "domains": [
+      "gamedesign-67"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "input-sampling"
+  },
+  {
+    "en": "Input Consumption",
+    "zh": "输入消费",
+    "domains": [
+      "gamedesign-67"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "input-consumption"
+  },
+  {
+    "en": "Input Rebinding",
+    "zh": "输入重绑定",
+    "domains": [
+      "gamedesign-67"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "input-rebinding"
+  },
+  {
+    "en": "Input Sequence",
+    "zh": "输入序列",
+    "domains": [
+      "gamedesign-67"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "input-sequence"
+  },
+  {
+    "en": "Input Forgiveness",
+    "zh": "输入容错",
+    "domains": [
+      "gamedesign-67"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "input-forgiveness"
+  },
+  {
+    "en": "Input Deadzone",
+    "zh": "输入死区",
+    "domains": [
+      "gamedesign-67"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "input-deadzone"
+  },
+  {
+    "en": "Input Sensitivity",
+    "zh": "输入灵敏度",
+    "domains": [
+      "gamedesign-67"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "input-sensitivity"
+  },
+  {
+    "en": "Input Acceleration",
+    "zh": "输入加速度",
+    "domains": [
+      "gamedesign-67"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "input-acceleration"
+  },
+  {
+    "en": "Input Curve",
+    "zh": "输入曲线",
+    "domains": [
+      "gamedesign-67"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "input-curve"
+  },
+  {
+    "en": "Input Buffer Window",
+    "zh": "输入缓冲窗口",
+    "domains": [
+      "gamedesign-67"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "input-buffer-window"
+  },
+  {
+    "en": "Command Recognition",
+    "zh": "指令识别",
+    "domains": [
+      "gamedesign-67"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "command-recognition"
+  },
+  {
+    "en": "Command Rejection",
+    "zh": "指令拒绝",
+    "domains": [
+      "gamedesign-67"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "command-rejection"
+  },
+  {
+    "en": "Attack Anticipation",
+    "zh": "攻击预备",
+    "domains": [
+      "gamedesign-69"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "attack-anticipation"
+  },
+  {
+    "en": "Attack Startup",
+    "zh": "攻击启动",
+    "domains": [
+      "gamedesign-69"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "attack-startup"
+  },
+  {
+    "en": "Attack Commitment",
+    "zh": "攻击承诺",
+    "domains": [
+      "gamedesign-69"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "attack-commitment"
+  },
+  {
+    "en": "Combo Window",
+    "zh": "连击窗口",
+    "domains": [
+      "gamedesign-69"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "combo-window"
+  },
+  {
+    "en": "Combo Link",
+    "zh": "连击衔接",
+    "domains": [
+      "gamedesign-69"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "combo-link"
+  },
+  {
+    "en": "Combo Route",
+    "zh": "连击路线",
+    "domains": [
+      "gamedesign-69"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "combo-route"
+  },
+  {
+    "en": "Grazing Hit",
+    "zh": "擦边命中",
+    "domains": [
+      "gamedesign-69"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "grazing-hit"
+  },
+  {
+    "en": "Hit Pitch",
+    "zh": "命中音高",
+    "domains": [
+      "gamedesign-70"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "hit-pitch"
+  },
+  {
+    "en": "Hit Vibration",
+    "zh": "命中震动",
+    "domains": [
+      "gamedesign-70"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "hit-vibration"
+  },
+  {
+    "en": "Impact Normal",
+    "zh": "撞击法线",
+    "domains": [
+      "gamedesign-70"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "impact-normal"
+  },
+  {
+    "en": "Impact Direction",
+    "zh": "撞击方向",
+    "domains": [
+      "gamedesign-70"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "impact-direction"
+  },
+  {
+    "en": "Impact Point",
+    "zh": "撞击点",
+    "domains": [
+      "gamedesign-70"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "impact-point"
+  },
+  {
+    "en": "Impact Magnitude",
+    "zh": "撞击幅度",
+    "domains": [
+      "gamedesign-70"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "impact-magnitude"
+  },
+  {
+    "en": "Impact Type",
+    "zh": "撞击类型",
+    "domains": [
+      "gamedesign-70"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "impact-type"
+  },
+  {
+    "en": "Weak Point Indicator",
+    "zh": "弱点指示",
+    "domains": [
+      "gamedesign-70"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "weak-point-indicator"
+  },
+  {
+    "en": "Hit Feedback Stack",
+    "zh": "命中反馈叠层",
+    "domains": [
+      "gamedesign-70"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "hit-feedback-stack"
+  },
+  {
+    "en": "Camera Jolt",
+    "zh": "镜头震颤",
+    "domains": [
+      "gamedesign-72"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "camera-jolt"
+  },
+  {
+    "en": "Camera Punch",
+    "zh": "镜头冲击",
+    "domains": [
+      "gamedesign-72"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "camera-punch"
+  },
+  {
+    "en": "FOV Punch",
+    "zh": "视场冲击",
+    "domains": [
+      "gamedesign-72"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "fov-punch"
+  },
+  {
+    "en": "Camera Follow Lag",
+    "zh": "镜头跟随滞后",
+    "domains": [
+      "gamedesign-72"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "camera-follow-lag"
+  },
+  {
+    "en": "Camera Lookahead",
+    "zh": "镜头前视",
+    "domains": [
+      "gamedesign-72"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "camera-lookahead"
+  },
+  {
+    "en": "Camera Lead",
+    "zh": "镜头提前",
+    "domains": [
+      "gamedesign-72"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "camera-lead"
+  },
+  {
+    "en": "Time Stop",
+    "zh": "时间停止",
+    "domains": [
+      "gamedesign-73"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "time-stop"
+  },
+  {
+    "en": "Hitstop Duration",
+    "zh": "命中停顿时长",
+    "domains": [
+      "gamedesign-73"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "hitstop-duration"
+  },
+  {
+    "en": "Hitstop Scaling",
+    "zh": "命中停顿缩放",
+    "domains": [
+      "gamedesign-73"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "hitstop-scaling"
+  },
+  {
+    "en": "Hitstop Curve",
+    "zh": "命中停顿曲线",
+    "domains": [
+      "gamedesign-73"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "hitstop-curve"
+  },
+  {
+    "en": "Animation Pause",
+    "zh": "动画暂停",
+    "domains": [
+      "gamedesign-73"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "animation-pause"
+  },
+  {
+    "en": "Animation Timewarp",
+    "zh": "动画时间扭曲",
+    "domains": [
+      "gamedesign-73"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "animation-timewarp"
+  },
+  {
+    "en": "Temporal Smear",
+    "zh": "时间拖影",
+    "domains": [
+      "gamedesign-73"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "temporal-smear"
+  },
+  {
+    "en": "Temporal Echo",
+    "zh": "时间回声",
+    "domains": [
+      "gamedesign-73"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "temporal-echo"
+  },
+  {
+    "en": "Chrono Effect",
+    "zh": "时间特效",
+    "domains": [
+      "gamedesign-73"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "chrono-effect"
+  },
+  {
+    "en": "Landing Camera Shake",
+    "zh": "落地镜头震动",
+    "domains": [
+      "gamedesign-78"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "landing-camera-shake"
+  },
+  {
+    "en": "Landing Vibration",
+    "zh": "落地震动",
+    "domains": [
+      "gamedesign-78"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "landing-vibration"
+  },
+  {
+    "en": "Landing Recovery",
+    "zh": "落地恢复",
+    "domains": [
+      "gamedesign-78"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "landing-recovery"
+  },
+  {
+    "en": "Landing Compression",
+    "zh": "落地压缩",
+    "domains": [
+      "gamedesign-78"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "landing-compression"
+  },
+  {
+    "en": "Landing Bounce",
+    "zh": "落地回弹",
+    "domains": [
+      "gamedesign-78"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "landing-bounce"
+  },
+  {
+    "en": "Fall Threshold",
+    "zh": "坠落阈值",
+    "domains": [
+      "gamedesign-78"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "fall-threshold"
+  },
+  {
+    "en": "Fall Anticipation",
+    "zh": "下落预备",
+    "domains": [
+      "gamedesign-78"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "fall-anticipation"
+  },
+  {
+    "en": "Air Brake",
+    "zh": "空中制动",
+    "domains": [
+      "gamedesign-78"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "air-brake"
+  },
+  {
+    "en": "Jump Hangtime",
+    "zh": "跳跃滞空",
+    "domains": [
+      "gamedesign-78"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "jump-hangtime"
+  },
+  {
+    "en": "Jump Squash",
+    "zh": "跳跃挤压",
+    "domains": [
+      "gamedesign-78"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "jump-squash"
+  },
+  {
+    "en": "Attack Rhythm",
+    "zh": "攻击节奏",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "attack-rhythm"
+  },
+  {
+    "en": "Combat Tempo",
+    "zh": "战斗速度",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "combat-tempo"
+  },
+  {
+    "en": "Tempo Shift",
+    "zh": "节奏转移",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tempo-shift"
+  },
+  {
+    "en": "Action Priority",
+    "zh": "动作优先级",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "action-priority"
+  },
+  {
+    "en": "Frame Disadvantage",
+    "zh": "帧劣势",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "frame-disadvantage"
+  },
+  {
+    "en": "Turn Advantage",
+    "zh": "回合优势",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "turn-advantage"
+  },
+  {
+    "en": "Neutral State",
+    "zh": "中立状态",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "neutral-state"
+  },
+  {
+    "en": "Offense Cycle",
+    "zh": "进攻循环",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "offense-cycle"
+  },
+  {
+    "en": "Defense Cycle",
+    "zh": "防守循环",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "defense-cycle"
+  },
+  {
+    "en": "Pressure Sequence",
+    "zh": "压制序列",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "pressure-sequence"
+  },
+  {
+    "en": "Reset Neutral",
+    "zh": "重置中立",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "reset-neutral"
+  },
+  {
+    "en": "Pace Break",
+    "zh": "节奏打断",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "pace-break"
+  }
+]

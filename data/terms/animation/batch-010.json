@@ -1,0 +1,1123 @@
+[
+  {
+    "en": "Inherit Velocity Mode",
+    "zh": "速度继承模式",
+    "domains": [
+      "animation-19"
+    ],
+    "technologies": [
+      "particle-system"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "inherit-velocity-mode"
+  },
+  {
+    "en": "Randomize Direction",
+    "zh": "随机化方向",
+    "domains": [
+      "animation-19"
+    ],
+    "technologies": [
+      "particle-system"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "randomize-direction"
+  },
+  {
+    "en": "Spherize Direction",
+    "zh": "球面化方向",
+    "domains": [
+      "animation-19"
+    ],
+    "technologies": [
+      "particle-system"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "spherize-direction"
+  },
+  {
+    "en": "Align to Direction",
+    "zh": "对齐运动方向",
+    "domains": [
+      "animation-19"
+    ],
+    "technologies": [
+      "particle-system"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "align-to-direction"
+  },
+  {
+    "en": "Velocity Stretch",
+    "zh": "速度拉伸",
+    "domains": [
+      "animation-19"
+    ],
+    "technologies": [
+      "particle-system"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "velocity-stretch"
+  },
+  {
+    "en": "Camera Velocity Scale",
+    "zh": "相机速度缩放",
+    "domains": [
+      "animation-19"
+    ],
+    "technologies": [
+      "particle-system"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "camera-velocity-scale"
+  },
+  {
+    "en": "Flip Rotation",
+    "zh": "翻转旋转",
+    "domains": [
+      "animation-19"
+    ],
+    "technologies": [
+      "particle-system"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "flip-rotation"
+  },
+  {
+    "en": "Collision Quality",
+    "zh": "碰撞质量",
+    "domains": [
+      "animation-19"
+    ],
+    "technologies": [
+      "particle-system"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "collision-quality"
+  },
+  {
+    "en": "Radius Scale",
+    "zh": "半径缩放",
+    "domains": [
+      "animation-19"
+    ],
+    "technologies": [
+      "particle-system"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "radius-scale"
+  },
+  {
+    "en": "Collider Force",
+    "zh": "碰撞器受力",
+    "domains": [
+      "animation-19"
+    ],
+    "technologies": [
+      "particle-system"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "collider-force"
+  },
+  {
+    "en": "Noise Strength",
+    "zh": "噪声强度",
+    "domains": [
+      "animation-19"
+    ],
+    "technologies": [
+      "particle-system"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "noise-strength"
+  },
+  {
+    "en": "Noise Frequency",
+    "zh": "噪声频率",
+    "domains": [
+      "animation-19"
+    ],
+    "technologies": [
+      "particle-system"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "noise-frequency"
+  },
+  {
+    "en": "Noise Remap",
+    "zh": "噪声重映射",
+    "domains": [
+      "animation-19"
+    ],
+    "technologies": [
+      "particle-system"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "noise-remap"
+  },
+  {
+    "en": "Simulation Bounds",
+    "zh": "模拟边界",
+    "domains": [
+      "animation-19"
+    ],
+    "technologies": [
+      "particle-system"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "simulation-bounds"
+  },
+  {
+    "en": "Vector Field Intensity",
+    "zh": "向量场强度",
+    "domains": [
+      "animation-19"
+    ],
+    "technologies": [
+      "particle-system"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "vector-field-intensity"
+  },
+  {
+    "en": "Vector Field Tightness",
+    "zh": "向量场紧密度",
+    "domains": [
+      "animation-19"
+    ],
+    "technologies": [
+      "particle-system"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "vector-field-tightness"
+  },
+  {
+    "en": "Curl Noise Force",
+    "zh": "旋度噪声力",
+    "domains": [
+      "animation-19"
+    ],
+    "technologies": [
+      "particle-system"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "curl-noise-force"
+  },
+  {
+    "en": "Point Attraction",
+    "zh": "点引力",
+    "domains": [
+      "animation-19"
+    ],
+    "technologies": [
+      "particle-system"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "point-attraction"
+  },
+  {
+    "en": "Vortex Force",
+    "zh": "涡旋力",
+    "domains": [
+      "animation-19"
+    ],
+    "technologies": [
+      "particle-system"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "vortex-force"
+  },
+  {
+    "en": "Radius Thickness",
+    "zh": "半径厚度",
+    "domains": [
+      "animation-18"
+    ],
+    "technologies": [
+      "particle-system"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "radius-thickness"
+  },
+  {
+    "en": "Arc Spread",
+    "zh": "弧段间隔",
+    "domains": [
+      "animation-18"
+    ],
+    "technologies": [
+      "particle-system"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "arc-spread"
+  },
+  {
+    "en": "Cone Angle",
+    "zh": "锥角",
+    "domains": [
+      "animation-18"
+    ],
+    "technologies": [
+      "particle-system"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "cone-angle"
+  },
+  {
+    "en": "Box Thickness",
+    "zh": "盒体厚度",
+    "domains": [
+      "animation-18"
+    ],
+    "technologies": [
+      "particle-system"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "box-thickness"
+  },
+  {
+    "en": "Mesh Shape Type",
+    "zh": "网格形状类型",
+    "domains": [
+      "animation-18"
+    ],
+    "technologies": [
+      "particle-system"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "mesh-shape-type"
+  },
+  {
+    "en": "Shape Texture",
+    "zh": "形状纹理",
+    "domains": [
+      "animation-18"
+    ],
+    "technologies": [
+      "particle-system"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "shape-texture"
+  },
+  {
+    "en": "Clip Threshold",
+    "zh": "裁剪阈值",
+    "domains": [
+      "animation-18"
+    ],
+    "technologies": [
+      "particle-system"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "clip-threshold"
+  },
+  {
+    "en": "UV Channel",
+    "zh": "纹理坐标通道",
+    "domains": [
+      "animation-18"
+    ],
+    "technologies": [
+      "particle-system"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "uv-channel"
+  },
+  {
+    "en": "Render Alignment",
+    "zh": "渲染对齐方式",
+    "domains": [
+      "animation-18"
+    ],
+    "technologies": [
+      "particle-system"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "render-alignment"
+  },
+  {
+    "en": "Sorting Fudge",
+    "zh": "排序微调",
+    "domains": [
+      "animation-18"
+    ],
+    "technologies": [
+      "particle-system"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "sorting-fudge"
+  },
+  {
+    "en": "Freeform Stretching",
+    "zh": "自由拉伸",
+    "domains": [
+      "animation-18"
+    ],
+    "technologies": [
+      "particle-system"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "freeform-stretching"
+  },
+  {
+    "en": "Rotate With Stretch",
+    "zh": "随拉伸旋转",
+    "domains": [
+      "animation-18"
+    ],
+    "technologies": [
+      "particle-system"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "rotate-with-stretch"
+  },
+  {
+    "en": "Billboard Pivot",
+    "zh": "公告板轴心",
+    "domains": [
+      "animation-18"
+    ],
+    "technologies": [
+      "particle-system"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "billboard-pivot"
+  },
+  {
+    "en": "Facing Mode",
+    "zh": "朝向模式",
+    "domains": [
+      "animation-18"
+    ],
+    "technologies": [
+      "particle-system"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "facing-mode"
+  },
+  {
+    "en": "Screen Alignment",
+    "zh": "屏幕对齐",
+    "domains": [
+      "animation-18"
+    ],
+    "technologies": [
+      "particle-system"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "screen-alignment"
+  },
+  {
+    "en": "Sprite Size",
+    "zh": "精灵尺寸",
+    "domains": [
+      "animation-18"
+    ],
+    "technologies": [
+      "particle-system"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "sprite-size"
+  },
+  {
+    "en": "Particle Orientation",
+    "zh": "粒子朝向",
+    "domains": [
+      "animation-18"
+    ],
+    "technologies": [
+      "particle-system"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "particle-orientation"
+  },
+  {
+    "en": "Skeleton",
+    "zh": "骨骼层级",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "skeleton"
+  },
+  {
+    "en": "Helper Bone",
+    "zh": "辅助骨骼",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "helper-bone"
+  },
+  {
+    "en": "Joint",
+    "zh": "关节",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "joint"
+  },
+  {
+    "en": "End Effector",
+    "zh": "末端效应器",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "end-effector"
+  },
+  {
+    "en": "IK Handle",
+    "zh": "逆运动学手柄",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "ik-handle"
+  },
+  {
+    "en": "Master Control",
+    "zh": "总控制器",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "master-control"
+  },
+  {
+    "en": "Control Shape",
+    "zh": "控制器形状",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "control-shape"
+  },
+  {
+    "en": "Bone Layer",
+    "zh": "骨骼层",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "bone-layer"
+  },
+  {
+    "en": "Bone Collection",
+    "zh": "骨骼集合",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "bone-collection"
+  },
+  {
+    "en": "Bendy Bone",
+    "zh": "柔性骨骼",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "bendy-bone"
+  },
+  {
+    "en": "Bone Segment",
+    "zh": "骨骼分段",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "bone-segment"
+  },
+  {
+    "en": "Bone Heat Weighting",
+    "zh": "骨热权重",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "bone-heat-weighting"
+  },
+  {
+    "en": "Reference Pose",
+    "zh": "参考姿势",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "reference-pose"
+  },
+  {
+    "en": "T-Pose",
+    "zh": "丁字姿势",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "t-pose"
+  },
+  {
+    "en": "A-Pose",
+    "zh": "斜臂姿势",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "a-pose"
+  },
+  {
+    "en": "Joint Orient",
+    "zh": "关节预朝向",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "joint-orient"
+  },
+  {
+    "en": "Bind Matrix",
+    "zh": "绑定矩阵",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "bind-matrix"
+  },
+  {
+    "en": "Inverse Bind Matrix",
+    "zh": "逆绑定矩阵",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "inverse-bind-matrix"
+  },
+  {
+    "en": "Bone Index",
+    "zh": "骨骼索引",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "bone-index"
+  },
+  {
+    "en": "Skin Weight",
+    "zh": "蒙皮权重",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "skin-weight"
+  },
+  {
+    "en": "Bone Influence",
+    "zh": "骨骼影响",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "bone-influence"
+  },
+  {
+    "en": "Skin Cluster",
+    "zh": "蒙皮簇",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "skin-cluster"
+  },
+  {
+    "en": "Bone Palette",
+    "zh": "骨骼调色板",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "bone-palette"
+  },
+  {
+    "en": "Transform Hierarchy",
+    "zh": "变换层级",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "transform-hierarchy"
+  },
+  {
+    "en": "Local Space",
+    "zh": "局部空间",
+    "domains": [
+      "animation-23",
+      "graphics-32"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "local-space"
+  },
+  {
+    "en": "Parent Space",
+    "zh": "父级空间",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "parent-space"
+  },
+  {
+    "en": "Component Space",
+    "zh": "组件空间",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "component-space"
+  },
+  {
+    "en": "Bone Space",
+    "zh": "骨骼空间",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "bone-space"
+  },
+  {
+    "en": "Animation Rig",
+    "zh": "动画控制架",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "animation-rig"
+  },
+  {
+    "en": "Finger Rig",
+    "zh": "手指绑定",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "finger-rig"
+  },
+  {
+    "en": "Biped Rig",
+    "zh": "双足绑定",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "biped-rig"
+  },
+  {
+    "en": "Quadruped Rig",
+    "zh": "四足绑定",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "quadruped-rig"
+  },
+  {
+    "en": "Facial Rig",
+    "zh": "面部绑定",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "facial-rig"
+  },
+  {
+    "en": "Reverse Foot Rig",
+    "zh": "反向足部绑定",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "reverse-foot-rig"
+  },
+  {
+    "en": "Ribbon Rig",
+    "zh": "飘带绑定",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "ribbon-rig"
+  },
+  {
+    "en": "Spine Rig",
+    "zh": "脊柱绑定",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "spine-rig"
+  },
+  {
+    "en": "Eye Target",
+    "zh": "眼球目标",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "eye-target"
+  },
+  {
+    "en": "Pole Vector",
+    "zh": "极向量",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "pole-vector"
+  },
+  {
+    "en": "Bend Direction",
+    "zh": "弯曲方向",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "bend-direction"
+  },
+  {
+    "en": "Joint Limit",
+    "zh": "关节限制",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "joint-limit"
+  },
+  {
+    "en": "Soft Limit",
+    "zh": "软限制",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "soft-limit"
+  },
+  {
+    "en": "Hard Limit",
+    "zh": "硬限制",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "hard-limit"
+  },
+  {
+    "en": "Skeletal Animation",
+    "zh": "骨骼动画",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "skeletal-animation"
+  },
+  {
+    "en": "Rigid Skinning",
+    "zh": "刚性蒙皮",
+    "domains": [
+      "animation-23"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "rigid-skinning"
+  }
+]

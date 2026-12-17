@@ -1,0 +1,987 @@
+[
+  {
+    "en": "Piecewise Function",
+    "zh": "分段函数",
+    "domains": [
+      "gamedesign-142"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "piecewise-function"
+  },
+  {
+    "en": "Step Function",
+    "zh": "阶梯函数",
+    "domains": [
+      "gamedesign-142"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "step-function-2"
+  },
+  {
+    "en": "Logistic Function",
+    "zh": "逻辑斯蒂函数",
+    "domains": [
+      "gamedesign-142"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "logistic-function"
+  },
+  {
+    "en": "Modulo Operation",
+    "zh": "取模运算",
+    "domains": [
+      "gamedesign-142"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "modulo-operation"
+  },
+  {
+    "en": "Arithmetic Progression",
+    "zh": "等差数列",
+    "domains": [
+      "gamedesign-142"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "arithmetic-progression"
+  },
+  {
+    "en": "Geometric Progression",
+    "zh": "等比数列",
+    "domains": [
+      "gamedesign-142"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "geometric-progression"
+  },
+  {
+    "en": "Fibonacci Sequence",
+    "zh": "斐波那契数列",
+    "domains": [
+      "gamedesign-142"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "fibonacci-sequence"
+  },
+  {
+    "en": "Weighted Sum",
+    "zh": "加权和",
+    "domains": [
+      "gamedesign-142"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "weighted-sum"
+  },
+  {
+    "en": "Weighted Mean",
+    "zh": "加权平均数",
+    "domains": [
+      "gamedesign-142"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "weighted-mean"
+  },
+  {
+    "en": "Geometric Mean",
+    "zh": "几何平均数",
+    "domains": [
+      "gamedesign-142"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "geometric-mean"
+  },
+  {
+    "en": "Harmonic Mean",
+    "zh": "调和平均数",
+    "domains": [
+      "gamedesign-142"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "harmonic-mean"
+  },
+  {
+    "en": "Moving Average",
+    "zh": "移动平均",
+    "domains": [
+      "gamedesign-142",
+      "industry-28"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model",
+      "concept"
+    ],
+    "aliases": [
+      "Rolling Average"
+    ],
+    "id": "moving-average"
+  },
+  {
+    "en": "Exponential Smoothing",
+    "zh": "指数平滑",
+    "domains": [
+      "gamedesign-142"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "exponential-smoothing"
+  },
+  {
+    "en": "Symmetric Balance",
+    "zh": "对称平衡",
+    "domains": [
+      "gamedesign-143"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "symmetric-balance"
+  },
+  {
+    "en": "Transitive Balance",
+    "zh": "传递性平衡",
+    "domains": [
+      "gamedesign-143"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "transitive-balance"
+  },
+  {
+    "en": "Intransitive Balance",
+    "zh": "非传递性平衡",
+    "domains": [
+      "gamedesign-143"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "intransitive-balance"
+  },
+  {
+    "en": "Nash Equilibrium",
+    "zh": "纳什均衡",
+    "domains": [
+      "gamedesign-143"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "nash-equilibrium"
+  },
+  {
+    "en": "Zero-Sum Game",
+    "zh": "零和博弈",
+    "domains": [
+      "gamedesign-143"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "zero-sum-game"
+  },
+  {
+    "en": "First-Mover Advantage",
+    "zh": "先手优势",
+    "domains": [
+      "gamedesign-143"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "first-mover-advantage"
+  },
+  {
+    "en": "Hard Counter",
+    "zh": "硬克制",
+    "domains": [
+      "gamedesign-143"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "hard-counter"
+  },
+  {
+    "en": "Soft Counter",
+    "zh": "软克制",
+    "domains": [
+      "gamedesign-143"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "soft-counter"
+  },
+  {
+    "en": "Power Budget",
+    "zh": "强度预算",
+    "domains": [
+      "gamedesign-143"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "power-budget"
+  },
+  {
+    "en": "Sidegrade",
+    "zh": "横向替换",
+    "domains": [
+      "gamedesign-143"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sidegrade"
+  },
+  {
+    "en": "Metagame",
+    "zh": "元游戏",
+    "domains": [
+      "gamedesign-143"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "metagame"
+  },
+  {
+    "en": "Balance Patch",
+    "zh": "平衡性补丁",
+    "domains": [
+      "gamedesign-143"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "balance-patch"
+  },
+  {
+    "en": "Win Rate",
+    "zh": "胜率",
+    "domains": [
+      "gamedesign-143"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "win-rate"
+  },
+  {
+    "en": "Pick Rate",
+    "zh": "选取率",
+    "domains": [
+      "gamedesign-143"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "pick-rate"
+  },
+  {
+    "en": "Ban Rate",
+    "zh": "禁用率",
+    "domains": [
+      "gamedesign-143"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "ban-rate"
+  },
+  {
+    "en": "Damage per Second",
+    "zh": "每秒伤害",
+    "domains": [
+      "gamedesign-143"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "aliases": [
+      "DPS"
+    ],
+    "id": "damage-per-second"
+  },
+  {
+    "en": "Healing per Second",
+    "zh": "每秒治疗量",
+    "domains": [
+      "gamedesign-143"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "aliases": [
+      "HPS"
+    ],
+    "id": "healing-per-second"
+  },
+  {
+    "en": "Damage per Hit",
+    "zh": "单次命中伤害",
+    "domains": [
+      "gamedesign-143"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "damage-per-hit"
+  },
+  {
+    "en": "Actions per Minute",
+    "zh": "每分钟操作次数",
+    "domains": [
+      "gamedesign-143"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "aliases": [
+      "APM"
+    ],
+    "id": "actions-per-minute"
+  },
+  {
+    "en": "Kill-Death Ratio",
+    "zh": "击杀死亡比",
+    "domains": [
+      "gamedesign-143"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "kill-death-ratio"
+  },
+  {
+    "en": "Elo Rating",
+    "zh": "埃洛等级分",
+    "domains": [
+      "gamedesign-143"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "elo-rating"
+  },
+  {
+    "en": "Matchmaking Rating",
+    "zh": "匹配评分",
+    "domains": [
+      "gamedesign-143",
+      "software-6",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "metric",
+      "concept"
+    ],
+    "aliases": [
+      "MMR"
+    ],
+    "id": "matchmaking-rating"
+  },
+  {
+    "en": "Difficulty Curve",
+    "zh": "难度曲线",
+    "domains": [
+      "gamedesign-144"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "difficulty-curve"
+  },
+  {
+    "en": "Learning Curve",
+    "zh": "学习曲线",
+    "domains": [
+      "gamedesign-144"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "learning-curve"
+  },
+  {
+    "en": "Failure Rate",
+    "zh": "失败率",
+    "domains": [
+      "gamedesign-144"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "failure-rate"
+  },
+  {
+    "en": "Clear Rate",
+    "zh": "通关率",
+    "domains": [
+      "gamedesign-144"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "clear-rate"
+  },
+  {
+    "en": "DPS Check",
+    "zh": "输出检验",
+    "domains": [
+      "gamedesign-144"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "dps-check"
+  },
+  {
+    "en": "Gear Check",
+    "zh": "装备检验",
+    "domains": [
+      "gamedesign-144"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "gear-check"
+  },
+  {
+    "en": "Knowledge Check",
+    "zh": "知识检验",
+    "domains": [
+      "gamedesign-144"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "knowledge-check"
+  },
+  {
+    "en": "Margin of Error",
+    "zh": "容错空间",
+    "domains": [
+      "gamedesign-144"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "margin-of-error-2"
+  },
+  {
+    "en": "Dynamic Difficulty Adjustment",
+    "zh": "动态难度调整",
+    "domains": [
+      "gamedesign-144"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "aliases": [
+      "DDA"
+    ],
+    "id": "dynamic-difficulty-adjustment"
+  },
+  {
+    "en": "Level Scaling",
+    "zh": "等级缩放",
+    "domains": [
+      "gamedesign-144"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "level-scaling"
+  },
+  {
+    "en": "Enemy Scaling",
+    "zh": "敌人强度缩放",
+    "domains": [
+      "gamedesign-144"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "enemy-scaling"
+  },
+  {
+    "en": "Assist Mode",
+    "zh": "辅助模式",
+    "domains": [
+      "gamedesign-144"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "assist-mode"
+  },
+  {
+    "en": "Difficulty Setting",
+    "zh": "难度设置",
+    "domains": [
+      "gamedesign-144"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "difficulty-setting"
+  },
+  {
+    "en": "Adaptive AI",
+    "zh": "自适应人工智能",
+    "domains": [
+      "gamedesign-144"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "adaptive-ai"
+  },
+  {
+    "en": "Ironman Mode",
+    "zh": "铁人模式",
+    "domains": [
+      "gamedesign-144"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "ironman-mode"
+  },
+  {
+    "en": "Enrage Timer",
+    "zh": "狂暴倒计时",
+    "domains": [
+      "gamedesign-144"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "enrage-timer"
+  },
+  {
+    "en": "Closed Economy",
+    "zh": "封闭经济",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "closed-economy"
+  },
+  {
+    "en": "Open Economy",
+    "zh": "开放经济",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "open-economy"
+  },
+  {
+    "en": "Virtual Economy",
+    "zh": "虚拟经济",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "virtual-economy"
+  },
+  {
+    "en": "Scarcity",
+    "zh": "稀缺性",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "scarcity"
+  },
+  {
+    "en": "Supply",
+    "zh": "供给",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "supply"
+  },
+  {
+    "en": "Demand",
+    "zh": "需求",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "demand"
+  },
+  {
+    "en": "Supply Curve",
+    "zh": "供给曲线",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "supply-curve"
+  },
+  {
+    "en": "Demand Curve",
+    "zh": "需求曲线",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "demand-curve"
+  },
+  {
+    "en": "Market Equilibrium",
+    "zh": "市场均衡",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "market-equilibrium"
+  },
+  {
+    "en": "Price Elasticity of Demand",
+    "zh": "需求价格弹性",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "price-elasticity-of-demand"
+  },
+  {
+    "en": "Inflation",
+    "zh": "通货膨胀",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "inflation"
+  },
+  {
+    "en": "Deflation",
+    "zh": "通货紧缩",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "deflation"
+  },
+  {
+    "en": "Hyperinflation",
+    "zh": "恶性通货膨胀",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "hyperinflation"
+  },
+  {
+    "en": "Money Supply",
+    "zh": "货币供应量",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "money-supply"
+  },
+  {
+    "en": "Velocity of Money",
+    "zh": "货币流通速度",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "velocity-of-money"
+  },
+  {
+    "en": "Purchasing Power",
+    "zh": "购买力",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "purchasing-power"
+  },
+  {
+    "en": "Liquidity",
+    "zh": "流动性",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "liquidity"
+  },
+  {
+    "en": "Wealth Distribution",
+    "zh": "财富分布",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "wealth-distribution"
+  },
+  {
+    "en": "Gini Coefficient",
+    "zh": "基尼系数",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "gini-coefficient"
+  },
+  {
+    "en": "Lorenz Curve",
+    "zh": "洛伦兹曲线",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "lorenz-curve"
+  },
+  {
+    "en": "Price Floor",
+    "zh": "价格下限",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "price-floor"
+  },
+  {
+    "en": "Price Ceiling",
+    "zh": "价格上限",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "price-ceiling"
+  },
+  {
+    "en": "Price Discovery",
+    "zh": "价格发现",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "price-discovery"
+  },
+  {
+    "en": "Market Saturation",
+    "zh": "市场饱和",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "market-saturation"
+  },
+  {
+    "en": "Artificial Scarcity",
+    "zh": "人为稀缺",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "artificial-scarcity"
+  },
+  {
+    "en": "Sunk Cost",
+    "zh": "沉没成本",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sunk-cost"
+  },
+  {
+    "en": "Marginal Cost",
+    "zh": "边际成本",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "marginal-cost"
+  },
+  {
+    "en": "Externality",
+    "zh": "外部性",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "externality"
+  },
+  {
+    "en": "Network Effect",
+    "zh": "网络效应",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "network-effect"
+  }
+]

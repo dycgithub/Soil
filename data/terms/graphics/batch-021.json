@@ -1,0 +1,1205 @@
+[
+  {
+    "en": "Primitive Assembly",
+    "zh": "图元装配",
+    "domains": [
+      "graphics-7",
+      "graphics-48"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "primitive-assembly"
+  },
+  {
+    "en": "Primitive Restart",
+    "zh": "图元重启",
+    "domains": [
+      "graphics-7",
+      "graphics-48"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "primitive-restart"
+  },
+  {
+    "en": "Primitive Topology",
+    "zh": "图元拓扑",
+    "domains": [
+      "graphics-7",
+      "graphics-48"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "primitive-topology"
+  },
+  {
+    "en": "Point List",
+    "zh": "点列表",
+    "domains": [
+      "graphics-7",
+      "graphics-48"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "point-list"
+  },
+  {
+    "en": "Line List",
+    "zh": "线列表",
+    "domains": [
+      "graphics-7",
+      "graphics-48"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "line-list"
+  },
+  {
+    "en": "Line Strip",
+    "zh": "线带",
+    "domains": [
+      "graphics-7",
+      "graphics-48"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "line-strip"
+  },
+  {
+    "en": "Triangle List",
+    "zh": "三角形列表",
+    "domains": [
+      "graphics-7",
+      "graphics-48"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "triangle-list"
+  },
+  {
+    "en": "Patch List",
+    "zh": "曲面片列表",
+    "domains": [
+      "graphics-7",
+      "graphics-48"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "patch-list"
+  },
+  {
+    "en": "Adjacency Primitive",
+    "zh": "邻接图元",
+    "domains": [
+      "graphics-7",
+      "graphics-48"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "adjacency-primitive"
+  },
+  {
+    "en": "Provoking Vertex",
+    "zh": "主导顶点",
+    "domains": [
+      "graphics-7",
+      "graphics-48"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "provoking-vertex"
+  },
+  {
+    "en": "Clip Distance",
+    "zh": "裁剪距离",
+    "domains": [
+      "graphics-7",
+      "graphics-48"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "clip-distance"
+  },
+  {
+    "en": "Cull Distance",
+    "zh": "剔除距离",
+    "domains": [
+      "graphics-7",
+      "graphics-48"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cull-distance"
+  },
+  {
+    "en": "Homogeneous Clipping",
+    "zh": "齐次裁剪",
+    "domains": [
+      "graphics-7",
+      "graphics-48"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "homogeneous-clipping"
+  },
+  {
+    "en": "Viewport Transform",
+    "zh": "视口变换",
+    "domains": [
+      "graphics-7",
+      "graphics-48"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "viewport-transform"
+  },
+  {
+    "en": "Depth Range",
+    "zh": "深度范围",
+    "domains": [
+      "graphics-7",
+      "graphics-48"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "depth-range"
+  },
+  {
+    "en": "Depth Clamp",
+    "zh": "深度钳制",
+    "domains": [
+      "graphics-7",
+      "graphics-48"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "depth-clamp"
+  },
+  {
+    "en": "Depth Bounds Test",
+    "zh": "深度边界测试",
+    "domains": [
+      "graphics-7",
+      "graphics-48"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "depth-bounds-test"
+  },
+  {
+    "en": "Depth Comparison Function",
+    "zh": "深度比较函数",
+    "domains": [
+      "graphics-7",
+      "graphics-48"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "depth-comparison-function"
+  },
+  {
+    "en": "Stencil Reference",
+    "zh": "模板参考值",
+    "domains": [
+      "graphics-7",
+      "graphics-48"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "stencil-reference"
+  },
+  {
+    "en": "Stencil Read Mask",
+    "zh": "模板读取掩码",
+    "domains": [
+      "graphics-7",
+      "graphics-48"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "stencil-read-mask"
+  },
+  {
+    "en": "Stencil Write Mask",
+    "zh": "模板写入掩码",
+    "domains": [
+      "graphics-7",
+      "graphics-48"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "stencil-write-mask"
+  },
+  {
+    "en": "Stencil Operation",
+    "zh": "模板操作",
+    "domains": [
+      "graphics-7",
+      "graphics-48"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "stencil-operation"
+  },
+  {
+    "en": "Two-Sided Stencil",
+    "zh": "双面模板",
+    "domains": [
+      "graphics-7",
+      "graphics-48"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "two-sided-stencil"
+  },
+  {
+    "en": "Color Write Mask",
+    "zh": "颜色写入掩码",
+    "domains": [
+      "graphics-7",
+      "graphics-48"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "color-write-mask"
+  },
+  {
+    "en": "Blend Factor",
+    "zh": "混合因子",
+    "domains": [
+      "graphics-7",
+      "graphics-48"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "blend-factor"
+  },
+  {
+    "en": "Blend Operation",
+    "zh": "混合运算",
+    "domains": [
+      "graphics-7",
+      "graphics-48"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "blend-operation"
+  },
+  {
+    "en": "Blend Constant",
+    "zh": "混合常量",
+    "domains": [
+      "graphics-7",
+      "graphics-48"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "blend-constant"
+  },
+  {
+    "en": "Separate Alpha Blending",
+    "zh": "独立透明度混合",
+    "domains": [
+      "graphics-7",
+      "graphics-48"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "separate-alpha-blending"
+  },
+  {
+    "en": "Dual-Source Blending",
+    "zh": "双源混合",
+    "domains": [
+      "graphics-7",
+      "graphics-48"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "dual-source-blending"
+  },
+  {
+    "en": "Independent Blending",
+    "zh": "独立混合",
+    "domains": [
+      "graphics-7",
+      "graphics-48"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "independent-blending"
+  },
+  {
+    "en": "Logic Operation",
+    "zh": "逻辑运算",
+    "domains": [
+      "graphics-7",
+      "graphics-48"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "logic-operation"
+  },
+  {
+    "en": "Rasterizer Discard",
+    "zh": "光栅化丢弃",
+    "domains": [
+      "graphics-7",
+      "graphics-48"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "rasterizer-discard"
+  },
+  {
+    "en": "Fill Mode",
+    "zh": "填充模式",
+    "domains": [
+      "graphics-7",
+      "graphics-48"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "fill-mode"
+  },
+  {
+    "en": "Point Sprite",
+    "zh": "点精灵",
+    "domains": [
+      "graphics-7",
+      "graphics-48"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "point-sprite"
+  },
+  {
+    "en": "Line Stipple",
+    "zh": "线条点画",
+    "domains": [
+      "graphics-7",
+      "graphics-48"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "line-stipple"
+  },
+  {
+    "en": "Edge Function",
+    "zh": "边函数",
+    "domains": [
+      "graphics-7",
+      "graphics-48"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "edge-function"
+  },
+  {
+    "en": "Fixed-Function Pipeline",
+    "zh": "固定功能管线",
+    "domains": [
+      "graphics-7",
+      "graphics-48"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "fixed-function-pipeline"
+  },
+  {
+    "en": "Programmable Pipeline",
+    "zh": "可编程管线",
+    "domains": [
+      "graphics-7",
+      "graphics-48"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "programmable-pipeline"
+  },
+  {
+    "en": "Guard Band Clipping",
+    "zh": "保护带裁剪",
+    "domains": [
+      "graphics-7",
+      "graphics-48"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "guard-band-clipping"
+  },
+  {
+    "en": "Sample Position",
+    "zh": "样本位置",
+    "domains": [
+      "graphics-7",
+      "graphics-48"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "sample-position"
+  },
+  {
+    "en": "Pixel Center",
+    "zh": "像素中心",
+    "domains": [
+      "graphics-7",
+      "graphics-48"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pixel-center"
+  },
+  {
+    "en": "Half-Texel Offset",
+    "zh": "半纹素偏移",
+    "domains": [
+      "graphics-7",
+      "graphics-48"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "half-texel-offset"
+  },
+  {
+    "en": "Bindless Rendering",
+    "zh": "无绑定渲染",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "bindless-rendering"
+  },
+  {
+    "en": "Descriptor Indexing",
+    "zh": "描述符索引",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "descriptor-indexing"
+  },
+  {
+    "en": "Resource Aliasing",
+    "zh": "资源别名复用",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "resource-aliasing"
+  },
+  {
+    "en": "Memory Suballocation",
+    "zh": "内存子分配",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "memory-suballocation"
+  },
+  {
+    "en": "Persistent Mapping",
+    "zh": "持久映射",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "persistent-mapping"
+  },
+  {
+    "en": "Buffer Orphaning",
+    "zh": "缓冲存储分离",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "buffer-orphaning"
+  },
+  {
+    "en": "Ring Buffer",
+    "zh": "环形缓冲",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "ring-buffer"
+  },
+  {
+    "en": "Ping-Pong Buffer",
+    "zh": "乒乓缓冲",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "ping-pong-buffer"
+  },
+  {
+    "en": "Frame Pacing",
+    "zh": "帧节奏控制",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "frame-pacing"
+  },
+  {
+    "en": "GPU Readback",
+    "zh": "GPU数据回读",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "gpu-readback"
+  },
+  {
+    "en": "Asynchronous Readback",
+    "zh": "异步回读",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "asynchronous-readback"
+  },
+  {
+    "en": "Multi-Draw Indirect",
+    "zh": "多重间接绘制",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "multi-draw-indirect"
+  },
+  {
+    "en": "State Sorting",
+    "zh": "状态排序",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "state-sorting"
+  },
+  {
+    "en": "Front-to-Back Rendering",
+    "zh": "从前到后渲染",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "front-to-back-rendering"
+  },
+  {
+    "en": "Back-to-Front Rendering",
+    "zh": "从后到前渲染",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "back-to-front-rendering"
+  },
+  {
+    "en": "Depth Sorting",
+    "zh": "深度排序",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "depth-sorting"
+  },
+  {
+    "en": "Occluder Mesh",
+    "zh": "遮挡体网格",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "occluder-mesh"
+  },
+  {
+    "en": "Occludee",
+    "zh": "被遮挡对象",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "occludee"
+  },
+  {
+    "en": "Potentially Visible Set",
+    "zh": "潜在可见集",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "PVS"
+    ],
+    "id": "potentially-visible-set"
+  },
+  {
+    "en": "Visibility Determination",
+    "zh": "可见性判定",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "visibility-determination"
+  },
+  {
+    "en": "Hierarchical Occlusion Culling",
+    "zh": "层次遮挡剔除",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "hierarchical-occlusion-culling"
+  },
+  {
+    "en": "Software Occlusion Culling",
+    "zh": "软件遮挡剔除",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "software-occlusion-culling"
+  },
+  {
+    "en": "Cluster Culling",
+    "zh": "簇剔除",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "cluster-culling"
+  },
+  {
+    "en": "Cone Culling",
+    "zh": "锥体剔除",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "cone-culling"
+  },
+  {
+    "en": "Meshlet",
+    "zh": "微网格",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "meshlet"
+  },
+  {
+    "en": "Mesh Cluster",
+    "zh": "网格簇",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "mesh-cluster"
+  },
+  {
+    "en": "Vertex Cache Optimization",
+    "zh": "顶点缓存优化",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "vertex-cache-optimization"
+  },
+  {
+    "en": "Post-Transform Cache",
+    "zh": "变换后缓存",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "post-transform-cache"
+  },
+  {
+    "en": "Pre-Transform Cache",
+    "zh": "变换前缓存",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pre-transform-cache"
+  },
+  {
+    "en": "Vertex Fetch Optimization",
+    "zh": "顶点读取优化",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "vertex-fetch-optimization"
+  },
+  {
+    "en": "Index Buffer Reordering",
+    "zh": "索引缓冲重排",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "index-buffer-reordering"
+  },
+  {
+    "en": "Triangle Stripification",
+    "zh": "三角形带化",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "triangle-stripification"
+  },
+  {
+    "en": "Vertex Quantization",
+    "zh": "顶点量化",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "vertex-quantization"
+  },
+  {
+    "en": "Normal Encoding",
+    "zh": "法线编码",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "normal-encoding"
+  },
+  {
+    "en": "Octahedral Normal Encoding",
+    "zh": "八面体法线编码",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "octahedral-normal-encoding"
+  },
+  {
+    "en": "Geometry Clipmap",
+    "zh": "几何裁剪贴图",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "geometry-clipmap"
+  },
+  {
+    "en": "Geometry Mipmapping",
+    "zh": "地形几何分级",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "geometry-mipmapping"
+  },
+  {
+    "en": "LOD Cross-Fade",
+    "zh": "细节层次交叉淡化",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "lod-cross-fade"
+  }
+]

@@ -1,0 +1,10 @@
+[
+{"id": "cpu-pipeline-utilization", "en": "CPU Pipeline Utilization", "zh": "CPU流水线利用率", "domains": ["18性能优化"], "types": ["concept"], "technologies": ["algorithms"]},
+{"id": "branch-predictor-accuracy", "en": "Branch Predictor Accuracy", "zh": "分支预测准确率", "domains": ["18性能优化"], "types": ["concept"], "technologies": ["algorithms"]},
+{"id": "instruction-cache-miss", "en": "Instruction Cache Miss", "zh": "指令缓存失效", "domains": ["18性能优化"], "types": ["concept"], "technologies": ["algorithms"]},
+{"id": "data-cache-miss", "en": "Data Cache Miss", "zh": "数据缓存失效", "domains": ["18性能优化"], "types": ["concept"], "technologies": ["algorithms"]},
+{"id": "numa-locality", "en": "NUMA Locality", "zh": "NUMA局部性", "domains": ["18性能优化"], "types": ["concept"], "technologies": ["algorithms"]},
+{"id": "thread-oversubscription", "en": "Thread Oversubscription", "zh": "线程过量订阅", "domains": ["18性能优化"], "types": ["concept"], "technologies": ["algorithms"]},
+{"id": "context-switch-rate", "en": "Context Switch Rate", "zh": "上下文切换率", "domains": ["18性能优化"], "types": ["concept"], "technologies": ["algorithms"]},
+{"id": "tail-latency-amplification", "en": "Tail Latency Amplification", "zh": "尾延迟放大", "domains": ["18性能优化"], "types": ["concept"], "technologies": ["algorithms"]}
+]

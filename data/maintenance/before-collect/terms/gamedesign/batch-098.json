@@ -1,0 +1,608 @@
+[
+  {
+    "en": "Switch Access",
+    "zh": "开关控制",
+    "domains": [
+      "gamedesign-22"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "switch-access"
+  },
+  {
+    "en": "Key Remapping",
+    "zh": "按键重映射",
+    "domains": [
+      "gamedesign-22"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "key-remapping"
+  },
+  {
+    "en": "Screen Reader Support",
+    "zh": "屏幕阅读器支持",
+    "domains": [
+      "gamedesign-22"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "screen-reader-support"
+  },
+  {
+    "en": "Mono Audio",
+    "zh": "单声道音频",
+    "domains": [
+      "gamedesign-22"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "mono-audio"
+  },
+  {
+    "en": "Sticky Keys",
+    "zh": "粘滞键",
+    "domains": [
+      "gamedesign-22"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "sticky-keys"
+  },
+  {
+    "en": "Visible Focus Indicator",
+    "zh": "可见焦点指示器",
+    "domains": [
+      "gamedesign-22"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "visible-focus-indicator"
+  },
+  {
+    "en": "Contrast Ratio",
+    "zh": "对比度",
+    "domains": [
+      "gamedesign-22"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "contrast-ratio"
+  },
+  {
+    "en": "Target Size",
+    "zh": "目标尺寸",
+    "domains": [
+      "gamedesign-22"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "target-size"
+  },
+  {
+    "en": "Tide Mill",
+    "zh": "潮汐磨坊",
+    "domains": [
+      "gamedesign-115",
+      "visual-50"
+    ],
+    "technologies": [],
+    "types": [
+      "setting"
+    ],
+    "id": "tide-mill"
+  },
+  {
+    "en": "Observatory",
+    "zh": "天文台",
+    "domains": [
+      "gamedesign-115",
+      "visual-50"
+    ],
+    "technologies": [],
+    "types": [
+      "setting"
+    ],
+    "id": "observatory"
+  },
+  {
+    "en": "Planetarium",
+    "zh": "天象馆",
+    "domains": [
+      "gamedesign-115",
+      "visual-50"
+    ],
+    "technologies": [],
+    "types": [
+      "setting"
+    ],
+    "id": "planetarium"
+  },
+  {
+    "en": "Dolmen",
+    "zh": "石棚墓",
+    "domains": [
+      "gamedesign-115",
+      "visual-50"
+    ],
+    "technologies": [],
+    "types": [
+      "setting"
+    ],
+    "id": "dolmen"
+  },
+  {
+    "en": "Burial Mound",
+    "zh": "封土墓",
+    "domains": [
+      "gamedesign-115",
+      "visual-50"
+    ],
+    "technologies": [],
+    "types": [
+      "setting"
+    ],
+    "id": "burial-mound"
+  },
+  {
+    "en": "Cenotaph",
+    "zh": "衣冠冢",
+    "domains": [
+      "gamedesign-115",
+      "visual-50"
+    ],
+    "technologies": [],
+    "types": [
+      "setting"
+    ],
+    "id": "cenotaph"
+  },
+  {
+    "en": "Wayside Shrine",
+    "zh": "路旁神龛",
+    "domains": [
+      "gamedesign-115",
+      "visual-50"
+    ],
+    "technologies": [],
+    "types": [
+      "setting"
+    ],
+    "id": "wayside-shrine"
+  },
+  {
+    "en": "Drum Tower",
+    "zh": "鼓楼",
+    "domains": [
+      "gamedesign-115",
+      "visual-50"
+    ],
+    "technologies": [],
+    "types": [
+      "setting"
+    ],
+    "id": "drum-tower"
+  },
+  {
+    "en": "Market Cross",
+    "zh": "集市十字架",
+    "domains": [
+      "gamedesign-115",
+      "visual-50"
+    ],
+    "technologies": [],
+    "types": [
+      "setting"
+    ],
+    "id": "market-cross"
+  },
+  {
+    "en": "Maypole",
+    "zh": "五月柱",
+    "domains": [
+      "gamedesign-115",
+      "visual-50"
+    ],
+    "technologies": [],
+    "types": [
+      "setting"
+    ],
+    "id": "maypole"
+  },
+  {
+    "en": "Totem Pole",
+    "zh": "图腾柱",
+    "domains": [
+      "gamedesign-115",
+      "visual-50"
+    ],
+    "technologies": [],
+    "types": [
+      "setting"
+    ],
+    "id": "totem-pole"
+  },
+  {
+    "en": "Sundial",
+    "zh": "日晷",
+    "domains": [
+      "gamedesign-115",
+      "visual-50"
+    ],
+    "technologies": [],
+    "types": [
+      "setting"
+    ],
+    "id": "sundial"
+  },
+  {
+    "en": "Armillary Sphere",
+    "zh": "浑天仪",
+    "domains": [
+      "gamedesign-115",
+      "visual-50"
+    ],
+    "technologies": [],
+    "types": [
+      "setting"
+    ],
+    "id": "armillary-sphere"
+  },
+  {
+    "en": "Orrery",
+    "zh": "太阳系仪",
+    "domains": [
+      "gamedesign-115",
+      "visual-50"
+    ],
+    "technologies": [],
+    "types": [
+      "setting"
+    ],
+    "id": "orrery"
+  },
+  {
+    "en": "Bandstand",
+    "zh": "露天音乐亭",
+    "domains": [
+      "gamedesign-115",
+      "visual-50"
+    ],
+    "technologies": [],
+    "types": [
+      "setting"
+    ],
+    "id": "bandstand"
+  },
+  {
+    "en": "Gazebo",
+    "zh": "观景凉亭",
+    "domains": [
+      "gamedesign-115",
+      "visual-50"
+    ],
+    "technologies": [],
+    "types": [
+      "setting"
+    ],
+    "id": "gazebo"
+  },
+  {
+    "en": "Grandstand",
+    "zh": "大看台",
+    "domains": [
+      "gamedesign-115",
+      "visual-50"
+    ],
+    "technologies": [],
+    "types": [
+      "setting"
+    ],
+    "id": "grandstand"
+  },
+  {
+    "en": "Ferris Wheel",
+    "zh": "摩天轮",
+    "domains": [
+      "gamedesign-115",
+      "visual-50"
+    ],
+    "technologies": [],
+    "types": [
+      "setting"
+    ],
+    "id": "ferris-wheel"
+  },
+  {
+    "en": "Cooling Tower",
+    "zh": "冷却塔",
+    "domains": [
+      "gamedesign-115",
+      "visual-50"
+    ],
+    "technologies": [],
+    "types": [
+      "setting"
+    ],
+    "id": "cooling-tower"
+  },
+  {
+    "en": "Gas Holder",
+    "zh": "储气柜",
+    "domains": [
+      "gamedesign-115",
+      "visual-50"
+    ],
+    "technologies": [],
+    "types": [
+      "setting"
+    ],
+    "id": "gas-holder"
+  },
+  {
+    "en": "Grain Silo",
+    "zh": "筒仓",
+    "domains": [
+      "gamedesign-115",
+      "visual-50"
+    ],
+    "technologies": [],
+    "types": [
+      "setting"
+    ],
+    "id": "grain-silo"
+  },
+  {
+    "en": "Radio Telescope",
+    "zh": "射电望远镜",
+    "domains": [
+      "gamedesign-115",
+      "visual-50"
+    ],
+    "technologies": [],
+    "types": [
+      "setting"
+    ],
+    "id": "radio-telescope"
+  },
+  {
+    "en": "Satellite Dish",
+    "zh": "卫星天线",
+    "domains": [
+      "gamedesign-115",
+      "visual-50"
+    ],
+    "technologies": [],
+    "types": [
+      "setting"
+    ],
+    "id": "satellite-dish"
+  },
+  {
+    "en": "Dry Dock",
+    "zh": "干船坞",
+    "domains": [
+      "gamedesign-115",
+      "visual-50"
+    ],
+    "technologies": [],
+    "types": [
+      "setting"
+    ],
+    "id": "dry-dock"
+  },
+  {
+    "en": "Shipwreck",
+    "zh": "沉船遗骸",
+    "domains": [
+      "gamedesign-115",
+      "visual-50"
+    ],
+    "technologies": [],
+    "types": [
+      "setting"
+    ],
+    "id": "shipwreck"
+  },
+  {
+    "en": "Breakwater",
+    "zh": "防波堤",
+    "domains": [
+      "gamedesign-115",
+      "visual-50"
+    ],
+    "technologies": [],
+    "types": [
+      "setting"
+    ],
+    "id": "breakwater"
+  },
+  {
+    "en": "Quay",
+    "zh": "岸壁码头",
+    "domains": [
+      "gamedesign-115",
+      "visual-50"
+    ],
+    "technologies": [],
+    "types": [
+      "setting"
+    ],
+    "id": "quay"
+  },
+  {
+    "en": "Canal Lock",
+    "zh": "船闸",
+    "domains": [
+      "gamedesign-115",
+      "visual-50"
+    ],
+    "technologies": [],
+    "types": [
+      "setting"
+    ],
+    "id": "canal-lock"
+  },
+  {
+    "en": "Swing Bridge",
+    "zh": "平旋桥",
+    "domains": [
+      "gamedesign-115",
+      "visual-50"
+    ],
+    "technologies": [],
+    "types": [
+      "setting"
+    ],
+    "id": "swing-bridge"
+  },
+  {
+    "en": "Bascule Bridge",
+    "zh": "开启式吊桥",
+    "domains": [
+      "gamedesign-115",
+      "visual-50"
+    ],
+    "technologies": [],
+    "types": [
+      "setting"
+    ],
+    "id": "bascule-bridge"
+  },
+  {
+    "en": "Pontoon Bridge",
+    "zh": "浮桥",
+    "domains": [
+      "gamedesign-115",
+      "visual-50"
+    ],
+    "technologies": [],
+    "types": [
+      "setting"
+    ],
+    "id": "pontoon-bridge"
+  },
+  {
+    "en": "Funicular",
+    "zh": "缆索铁路",
+    "domains": [
+      "gamedesign-115",
+      "visual-50"
+    ],
+    "technologies": [],
+    "types": [
+      "setting"
+    ],
+    "id": "funicular"
+  },
+  {
+    "en": "Waterwheel",
+    "zh": "水车",
+    "domains": [
+      "gamedesign-115",
+      "visual-50"
+    ],
+    "technologies": [],
+    "types": [
+      "setting"
+    ],
+    "id": "waterwheel"
+  },
+  {
+    "en": "Millstone",
+    "zh": "磨盘",
+    "domains": [
+      "gamedesign-115",
+      "visual-50"
+    ],
+    "technologies": [],
+    "types": [
+      "setting"
+    ],
+    "id": "millstone"
+  },
+  {
+    "en": "Village Well",
+    "zh": "村井",
+    "domains": [
+      "gamedesign-115",
+      "visual-50"
+    ],
+    "technologies": [],
+    "types": [
+      "setting"
+    ],
+    "id": "village-well"
+  },
+  {
+    "en": "Public Fountain",
+    "zh": "公共喷泉",
+    "domains": [
+      "gamedesign-115",
+      "visual-50"
+    ],
+    "technologies": [],
+    "types": [
+      "setting"
+    ],
+    "id": "public-fountain"
+  },
+  {
+    "en": "Cistern",
+    "zh": "蓄水池",
+    "domains": [
+      "gamedesign-115",
+      "visual-50"
+    ],
+    "technologies": [],
+    "types": [
+      "setting"
+    ],
+    "id": "cistern"
+  },
+  {
+    "en": "Bathhouse",
+    "zh": "公共浴场",
+    "domains": [
+      "gamedesign-115",
+      "visual-50"
+    ],
+    "technologies": [],
+    "types": [
+      "setting"
+    ],
+    "id": "bathhouse"
+  }
+]

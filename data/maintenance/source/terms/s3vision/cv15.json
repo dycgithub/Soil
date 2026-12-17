@@ -1,0 +1,17 @@
+[
+{"id": "visual-odometry-initialization", "en": "Visual Odometry Initialization", "zh": "视觉里程计初始化", "domains": ["26三维重建"], "types": ["method"], "technologies": ["computer-vision"]},
+{"id": "map-initialization", "en": "Map Initialization", "zh": "地图初始化", "domains": ["26三维重建"], "types": ["method"], "technologies": ["computer-vision"]},
+{"id": "two-view-initialization", "en": "Two-View Initialization", "zh": "双视图初始化", "domains": ["26三维重建"], "types": ["method"], "technologies": ["computer-vision"]},
+{"id": "three-view-initialization", "en": "Three-View Initialization", "zh": "三视图初始化", "domains": ["26三维重建"], "types": ["method"], "technologies": ["computer-vision"]},
+{"id": "keyframe-mapping", "en": "Keyframe Mapping", "zh": "关键帧建图", "domains": ["26三维重建"], "types": ["method"], "technologies": ["computer-vision"]},
+{"id": "local-mapping", "en": "Local Mapping", "zh": "局部建图", "domains": ["26三维重建"], "types": ["method"], "technologies": ["computer-vision"]},
+{"id": "global-mapping", "en": "Global Mapping", "zh": "全局建图", "domains": ["26三维重建"], "types": ["method"], "technologies": ["computer-vision"]},
+{"id": "map-point", "en": "Map Point", "zh": "地图点", "domains": ["26三维重建"], "types": ["method"], "technologies": ["computer-vision"]},
+{"id": "map-point-culling", "en": "Map Point Culling", "zh": "地图点剔除", "domains": ["26三维重建"], "types": ["method"], "technologies": ["computer-vision"]},
+{"id": "keyframe-culling", "en": "Keyframe Culling", "zh": "关键帧剔除", "domains": ["26三维重建"], "types": ["method"], "technologies": ["computer-vision"]},
+{"id": "loop-closure-detection", "en": "Loop Closure Detection", "zh": "回环检测", "domains": ["26三维重建"], "types": ["method"], "technologies": ["computer-vision"]},
+{"id": "loop-closure-constraint", "en": "Loop Closure Constraint", "zh": "回环约束", "domains": ["26三维重建"], "types": ["method"], "technologies": ["computer-vision"]},
+{"id": "pose-graph-optimization", "en": "Pose Graph Optimization", "zh": "位姿图优化", "domains": ["26三维重建"], "types": ["method"], "technologies": ["computer-vision"]},
+{"id": "map-optimization", "en": "Map Optimization", "zh": "地图优化", "domains": ["26三维重建"], "types": ["method"], "technologies": ["computer-vision"]},
+{"id": "relocalization", "en": "Relocalization", "zh": "重定位", "domains": ["26三维重建"], "types": ["method"], "technologies": ["computer-vision"]}
+]

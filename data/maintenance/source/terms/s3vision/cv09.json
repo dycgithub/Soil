@@ -1,0 +1,16 @@
+[
+{"id": "view-graph", "en": "View Graph", "zh": "视图图", "domains": ["26多视图几何"], "types": ["concept"], "technologies": ["computer-vision"]},
+{"id": "image-graph", "en": "Image Graph", "zh": "图像图", "domains": ["26多视图几何"], "types": ["concept"], "technologies": ["computer-vision"]},
+{"id": "camera-graph", "en": "Camera Graph", "zh": "相机图", "domains": ["26多视图几何"], "types": ["concept"], "technologies": ["computer-vision"]},
+{"id": "view-overlap", "en": "View Overlap", "zh": "视图重叠", "domains": ["26多视图几何"], "types": ["concept"], "technologies": ["computer-vision"]},
+{"id": "view-selection", "en": "View Selection", "zh": "视图选择", "domains": ["26多视图几何"], "types": ["concept"], "technologies": ["computer-vision"]},
+{"id": "keyframe-selection", "en": "Keyframe Selection", "zh": "关键帧选择", "domains": ["26多视图几何"], "types": ["concept"], "technologies": ["computer-vision"]},
+{"id": "reference-view", "en": "Reference View", "zh": "参考视图", "domains": ["26多视图几何"], "types": ["concept"], "technologies": ["computer-vision"]},
+{"id": "source-view", "en": "Source View", "zh": "源视图", "domains": ["26多视图几何"], "types": ["concept"], "technologies": ["computer-vision"]},
+{"id": "target-view", "en": "Target View", "zh": "目标视图", "domains": ["26多视图几何"], "types": ["concept"], "technologies": ["computer-vision"]},
+{"id": "neighbor-view", "en": "Neighbor View", "zh": "邻近视图", "domains": ["26多视图几何"], "types": ["concept"], "technologies": ["computer-vision"]},
+{"id": "correspondence-set", "en": "Correspondence Set", "zh": "对应集合", "domains": ["26多视图几何"], "types": ["concept"], "technologies": ["computer-vision"]},
+{"id": "geometric-correspondence", "en": "Geometric Correspondence", "zh": "几何对应", "domains": ["26多视图几何"], "types": ["concept"], "technologies": ["computer-vision"]},
+{"id": "photometric-correspondence", "en": "Photometric Correspondence", "zh": "光度对应", "domains": ["26多视图几何"], "types": ["concept"], "technologies": ["computer-vision"]},
+{"id": "view-consistency", "en": "View Consistency", "zh": "视图一致性", "domains": ["26多视图几何"], "types": ["concept"], "technologies": ["computer-vision"]}
+]

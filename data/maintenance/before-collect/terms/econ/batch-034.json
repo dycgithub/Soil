@@ -1,0 +1,962 @@
+[
+  {
+    "en": "Facility Location",
+    "zh": "设施选址",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "facility-location"
+  },
+  {
+    "en": "Distribution Network",
+    "zh": "配送网络",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "distribution-network"
+  },
+  {
+    "en": "Direct Shipment",
+    "zh": "直送",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "direct-shipment"
+  },
+  {
+    "en": "Consolidation",
+    "zh": "集运",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "consolidation"
+  },
+  {
+    "en": "Transshipment",
+    "zh": "转运",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "transshipment"
+  },
+  {
+    "en": "Cross Border Logistics",
+    "zh": "跨境物流",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cross-border-logistics"
+  },
+  {
+    "en": "Trade Compliance",
+    "zh": "贸易合规",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "trade-compliance"
+  },
+  {
+    "en": "Export Documentation",
+    "zh": "出口文件",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "export-documentation"
+  },
+  {
+    "en": "Import Documentation",
+    "zh": "进口文件",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "import-documentation"
+  },
+  {
+    "en": "Certificate Of Origin",
+    "zh": "原产地证",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "certificate-of-origin"
+  },
+  {
+    "en": "Commercial Invoice",
+    "zh": "商业发票",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "commercial-invoice"
+  },
+  {
+    "en": "Proof Of Delivery",
+    "zh": "交货证明",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "proof-of-delivery"
+  },
+  {
+    "en": "Electronic Data Interchange",
+    "zh": "电子数据交换",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "electronic-data-interchange"
+  },
+  {
+    "en": "Radio Frequency Identification",
+    "zh": "射频识别",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "radio-frequency-identification"
+  },
+  {
+    "en": "Internet Of Things",
+    "zh": "物联网",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "internet-of-things"
+  },
+  {
+    "en": "Track And Trace",
+    "zh": "跟踪追溯",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "track-and-trace"
+  },
+  {
+    "en": "Real Time Tracking",
+    "zh": "实时跟踪",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "real-time-tracking"
+  },
+  {
+    "en": "Shipment Visibility",
+    "zh": "货运可视性",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "shipment-visibility"
+  },
+  {
+    "en": "Supply Chain Cybersecurity",
+    "zh": "供应链网络安全",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "supply-chain-cybersecurity"
+  },
+  {
+    "en": "Business Continuity",
+    "zh": "业务连续性",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "business-continuity"
+  },
+  {
+    "en": "Contingency Planning",
+    "zh": "应急计划",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "contingency-planning"
+  },
+  {
+    "en": "Strategic Stockpile",
+    "zh": "战略储备",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "strategic-stockpile"
+  },
+  {
+    "en": "Buffer Capacity",
+    "zh": "缓冲产能",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "buffer-capacity"
+  },
+  {
+    "en": "Flexible Capacity",
+    "zh": "柔性产能",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "flexible-capacity"
+  },
+  {
+    "en": "Friendshoring",
+    "zh": "友岸外包",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "friendshoring"
+  },
+  {
+    "en": "Supply Chain Localization",
+    "zh": "供应链本地化",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "supply-chain-localization"
+  },
+  {
+    "en": "Regionalization",
+    "zh": "区域化",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "regionalization"
+  },
+  {
+    "en": "Cash To Cash Cycle",
+    "zh": "现金到现金周期",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cash-to-cash-cycle"
+  },
+  {
+    "en": "Order To Cash",
+    "zh": "订单到现金",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "order-to-cash"
+  },
+  {
+    "en": "Working Capital Optimization",
+    "zh": "营运资本优化",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "working-capital-optimization"
+  },
+  {
+    "en": "Supply Chain Compliance",
+    "zh": "供应链合规",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "supply-chain-compliance"
+  },
+  {
+    "en": "Supply Chain Certification",
+    "zh": "供应链认证",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "supply-chain-certification"
+  },
+  {
+    "en": "Customs Partnership",
+    "zh": "海关伙伴关系",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "customs-partnership"
+  },
+  {
+    "en": "Importer Of Record",
+    "zh": "登记进口商",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "importer-of-record"
+  },
+  {
+    "en": "Exporter Of Record",
+    "zh": "登记出口商",
+    "domains": [
+      "econ-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "exporter-of-record"
+  },
+  {
+    "en": "Price Mechanism",
+    "zh": "价格机制",
+    "domains": [
+      "econ-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "price-mechanism"
+  },
+  {
+    "en": "Price System",
+    "zh": "价格体系",
+    "domains": [
+      "econ-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "price-system"
+  },
+  {
+    "en": "Market Price",
+    "zh": "市场价格",
+    "domains": [
+      "econ-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "market-price"
+  },
+  {
+    "en": "Fixed Price",
+    "zh": "固定价格",
+    "domains": [
+      "econ-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "fixed-price"
+  },
+  {
+    "en": "Flexible Price",
+    "zh": "灵活价格",
+    "domains": [
+      "econ-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "flexible-price"
+  },
+  {
+    "en": "Rigid Price",
+    "zh": "刚性价格",
+    "domains": [
+      "econ-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "rigid-price"
+  },
+  {
+    "en": "Relative Price",
+    "zh": "相对价格",
+    "domains": [
+      "econ-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "relative-price"
+  },
+  {
+    "en": "Real Price",
+    "zh": "实际价格",
+    "domains": [
+      "econ-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "real-price"
+  },
+  {
+    "en": "Nominal Price",
+    "zh": "名义价格",
+    "domains": [
+      "econ-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "nominal-price"
+  },
+  {
+    "en": "Accounting Price",
+    "zh": "核算价格",
+    "domains": [
+      "econ-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "accounting-price"
+  },
+  {
+    "en": "Transfer Price",
+    "zh": "转移价格",
+    "domains": [
+      "econ-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "transfer-price"
+  },
+  {
+    "en": "Producer Price",
+    "zh": "生产者价格",
+    "domains": [
+      "econ-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "producer-price"
+  },
+  {
+    "en": "Consumer Price",
+    "zh": "消费者价格",
+    "domains": [
+      "econ-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "consumer-price"
+  },
+  {
+    "en": "Factor Price",
+    "zh": "要素价格",
+    "domains": [
+      "econ-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "factor-price"
+  },
+  {
+    "en": "Commodity Price",
+    "zh": "商品价格",
+    "domains": [
+      "econ-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "commodity-price"
+  },
+  {
+    "en": "Asset Price",
+    "zh": "资产价格",
+    "domains": [
+      "econ-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "asset-price"
+  },
+  {
+    "en": "Auction Price",
+    "zh": "拍卖价格",
+    "domains": [
+      "econ-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "auction-price"
+  },
+  {
+    "en": "Spot Price",
+    "zh": "现货价格",
+    "domains": [
+      "econ-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "spot-price"
+  },
+  {
+    "en": "Forward Price",
+    "zh": "远期价格",
+    "domains": [
+      "econ-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "forward-price"
+  },
+  {
+    "en": "Posted Price",
+    "zh": "牌价",
+    "domains": [
+      "econ-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "posted-price"
+  },
+  {
+    "en": "Street Price",
+    "zh": "市场实际价格",
+    "domains": [
+      "econ-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "street-price"
+  },
+  {
+    "en": "Transaction Price",
+    "zh": "交易价格",
+    "domains": [
+      "econ-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "transaction-price"
+  },
+  {
+    "en": "Net Price",
+    "zh": "净价",
+    "domains": [
+      "econ-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "net-price"
+  },
+  {
+    "en": "Gross Price",
+    "zh": "毛价",
+    "domains": [
+      "econ-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "gross-price"
+  },
+  {
+    "en": "Landed Price",
+    "zh": "到岸价",
+    "domains": [
+      "econ-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "landed-price"
+  },
+  {
+    "en": "Delivered Price",
+    "zh": "交付价",
+    "domains": [
+      "econ-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "delivered-price"
+  },
+  {
+    "en": "Factory Gate Price",
+    "zh": "出厂价",
+    "domains": [
+      "econ-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "factory-gate-price"
+  },
+  {
+    "en": "Farm Gate Price",
+    "zh": "农场门价",
+    "domains": [
+      "econ-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "farm-gate-price"
+  },
+  {
+    "en": "Per Unit Price",
+    "zh": "每单位价格",
+    "domains": [
+      "econ-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "per-unit-price"
+  },
+  {
+    "en": "Net Margin",
+    "zh": "净利",
+    "domains": [
+      "econ-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "net-margin"
+  },
+  {
+    "en": "Target Return Pricing",
+    "zh": "目标回报定价",
+    "domains": [
+      "econ-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "target-return-pricing"
+  },
+  {
+    "en": "Cost Based Pricing",
+    "zh": "基于成本定价",
+    "domains": [
+      "econ-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cost-based-pricing"
+  },
+  {
+    "en": "Competition Based Pricing",
+    "zh": "基于竞争定价",
+    "domains": [
+      "econ-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "competition-based-pricing"
+  },
+  {
+    "en": "Market Based Pricing",
+    "zh": "基于市场定价",
+    "domains": [
+      "econ-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "market-based-pricing"
+  },
+  {
+    "en": "Static Pricing",
+    "zh": "静态定价",
+    "domains": [
+      "econ-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "static-pricing"
+  },
+  {
+    "en": "Time Based Pricing",
+    "zh": "基于时间定价",
+    "domains": [
+      "econ-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "time-based-pricing"
+  },
+  {
+    "en": "Seasonal Pricing",
+    "zh": "季节定价",
+    "domains": [
+      "econ-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "seasonal-pricing"
+  },
+  {
+    "en": "Geographic Pricing",
+    "zh": "地理定价",
+    "domains": [
+      "econ-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "geographic-pricing"
+  },
+  {
+    "en": "Zone Pricing",
+    "zh": "分区定价",
+    "domains": [
+      "econ-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "zone-pricing"
+  },
+  {
+    "en": "Uniform Pricing",
+    "zh": "统一定价",
+    "domains": [
+      "econ-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "uniform-pricing"
+  },
+  {
+    "en": "Discriminatory Pricing",
+    "zh": "歧视性定价",
+    "domains": [
+      "econ-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "discriminatory-pricing"
+  },
+  {
+    "en": "Group Pricing",
+    "zh": "分组定价",
+    "domains": [
+      "econ-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "group-pricing"
+  },
+  {
+    "en": "Segment Pricing",
+    "zh": "分群定价",
+    "domains": [
+      "econ-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "segment-pricing"
+  },
+  {
+    "en": "Three Part Tariff",
+    "zh": "三部收费",
+    "domains": [
+      "econ-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "three-part-tariff"
+  },
+  {
+    "en": "Leader Pricing",
+    "zh": "引导定价",
+    "domains": [
+      "econ-12"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "leader-pricing"
+  }
+]

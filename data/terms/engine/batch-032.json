@@ -1,0 +1,1122 @@
+[
+  {
+    "en": "Addressable Group Schema",
+    "zh": "资源组模式",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "addressable-group-schema"
+  },
+  {
+    "en": "Bundled Asset Group Schema",
+    "zh": "捆绑资源组模式",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "bundled-asset-group-schema"
+  },
+  {
+    "en": "Content Packing and Loading",
+    "zh": "内容打包加载",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "content-packing-and-loading"
+  },
+  {
+    "en": "Content Update Restriction",
+    "zh": "内容更新限制",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "content-update-restriction"
+  },
+  {
+    "en": "Update Restriction",
+    "zh": "更新限制",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "update-restriction"
+  },
+  {
+    "en": "Cannot Change Post Release",
+    "zh": "发布后不可更改",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "cannot-change-post-release"
+  },
+  {
+    "en": "Can Change Post Release",
+    "zh": "发布后可更改",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "can-change-post-release"
+  },
+  {
+    "en": "Build Remote Catalog",
+    "zh": "构建远程目录",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "build-remote-catalog"
+  },
+  {
+    "en": "Remote Catalog LoadPath",
+    "zh": "远程目录加载路径",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "remote-catalog-loadpath"
+  },
+  {
+    "en": "Catalog Hash",
+    "zh": "目录哈希",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "catalog-hash"
+  },
+  {
+    "en": "Catalog JSON",
+    "zh": "目录JSON",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "catalog-json"
+  },
+  {
+    "en": "Catalog Version",
+    "zh": "目录版本",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "catalog-version"
+  },
+  {
+    "en": "Initialization Object",
+    "zh": "初始化对象",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "initialization-object"
+  },
+  {
+    "en": "Initialization Settings",
+    "zh": "初始化设置",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "initialization-settings"
+  },
+  {
+    "en": "Runtime Data",
+    "zh": "运行时数据",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "runtime-data"
+  },
+  {
+    "en": "Resource Manager Exception",
+    "zh": "资源管理器异常",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "resource-manager-exception"
+  },
+  {
+    "en": "Invalid Key Exception",
+    "zh": "无效键异常",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "invalid-key-exception"
+  },
+  {
+    "en": "Operation Exception",
+    "zh": "操作异常",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "operation-exception"
+  },
+  {
+    "en": "Addressables Event Viewer",
+    "zh": "可寻址事件查看器",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "addressables-event-viewer"
+  },
+  {
+    "en": "Event Viewer",
+    "zh": "事件查看器",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "event-viewer"
+  },
+  {
+    "en": "Diagnostic Event",
+    "zh": "诊断事件",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "diagnostic-event"
+  },
+  {
+    "en": "Diagnostic Callback",
+    "zh": "诊断回调",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "diagnostic-callback"
+  },
+  {
+    "en": "Profiler Event",
+    "zh": "分析器事件",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "profiler-event"
+  },
+  {
+    "en": "Resource Manager Profiler",
+    "zh": "资源管理器分析器",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "resource-manager-profiler"
+  },
+  {
+    "en": "Addressables Profiler",
+    "zh": "可寻址分析器",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "addressables-profiler"
+  },
+  {
+    "en": "Player Build Data",
+    "zh": "玩家构建数据",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "player-build-data"
+  },
+  {
+    "en": "Build Report",
+    "zh": "构建报告",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "build-report"
+  },
+  {
+    "en": "Scriptable Build Pipeline",
+    "zh": "可编程构建管线",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "scriptable-build-pipeline"
+  },
+  {
+    "en": "Build Task",
+    "zh": "构建任务",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "build-task"
+  },
+  {
+    "en": "Build Task Context",
+    "zh": "构建任务上下文",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "build-task-context"
+  },
+  {
+    "en": "Build Parameters",
+    "zh": "构建参数",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "build-parameters"
+  },
+  {
+    "en": "Build Result",
+    "zh": "构建结果",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "build-result"
+  },
+  {
+    "en": "Build Command",
+    "zh": "构建命令",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "build-command"
+  },
+  {
+    "en": "Build Cache Server",
+    "zh": "构建缓存服务器",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "build-cache-server"
+  },
+  {
+    "en": "Content Build",
+    "zh": "内容构建",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "content-build"
+  },
+  {
+    "en": "Content Build History",
+    "zh": "内容构建历史",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "content-build-history"
+  },
+  {
+    "en": "Build Path",
+    "zh": "构建路径",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "build-path"
+  },
+  {
+    "en": "Load Path",
+    "zh": "加载路径",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "load-path"
+  },
+  {
+    "en": "Profile Variable",
+    "zh": "配置变量",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "profile-variable"
+  },
+  {
+    "en": "Profile Settings",
+    "zh": "配置设置",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "profile-settings"
+  },
+  {
+    "en": "Profile Value",
+    "zh": "配置值",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "profile-value"
+  },
+  {
+    "en": "Profile Id",
+    "zh": "配置标识",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "profile-id"
+  },
+  {
+    "en": "Addressable Asset Window",
+    "zh": "可寻址资源窗口",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "addressable-asset-window"
+  },
+  {
+    "en": "Groups Window",
+    "zh": "资源组窗口",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "groups-window"
+  },
+  {
+    "en": "Analyze Window",
+    "zh": "分析窗口",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "analyze-window"
+  },
+  {
+    "en": "Analyze Rule",
+    "zh": "分析规则",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "analyze-rule"
+  },
+  {
+    "en": "Bundle Layout Preview",
+    "zh": "资源包布局预览",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "bundle-layout-preview"
+  },
+  {
+    "en": "Check Duplicate Bundle Dependencies",
+    "zh": "检查重复资源包依赖",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "check-duplicate-bundle-dependencies"
+  },
+  {
+    "en": "Bundle Layout Report",
+    "zh": "资源包布局报告",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "bundle-layout-report"
+  },
+  {
+    "en": "Level",
+    "zh": "关卡",
+    "domains": [
+      "engine-blueprint"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "level"
+  },
+  {
+    "en": "Arrow Component",
+    "zh": "箭头组件",
+    "domains": [
+      "engine-blueprint"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "arrow-component"
+  },
+  {
+    "en": "Billboard Component",
+    "zh": "广告牌组件",
+    "domains": [
+      "engine-blueprint"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "billboard-component"
+  },
+  {
+    "en": "Niagara Component",
+    "zh": "Niagara组件",
+    "domains": [
+      "engine-blueprint"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-component"
+  },
+  {
+    "en": "Instanced Static Mesh Component",
+    "zh": "实例静态网格组件",
+    "domains": [
+      "engine-blueprint"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "instanced-static-mesh-component"
+  },
+  {
+    "en": "Hierarchical Instanced Static Mesh",
+    "zh": "分层实例静态网格",
+    "domains": [
+      "engine-blueprint"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "hierarchical-instanced-static-mesh"
+  },
+  {
+    "en": "Spline Component",
+    "zh": "样条组件",
+    "domains": [
+      "engine-blueprint"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "spline-component"
+  },
+  {
+    "en": "Spline Mesh Component",
+    "zh": "样条网格组件",
+    "domains": [
+      "engine-blueprint"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "spline-mesh-component"
+  },
+  {
+    "en": "Text Render Component",
+    "zh": "文本渲染组件",
+    "domains": [
+      "engine-blueprint"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "text-render-component"
+  },
+  {
+    "en": "Scene Capture Component",
+    "zh": "场景捕获组件",
+    "domains": [
+      "engine-blueprint"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "scene-capture-component"
+  },
+  {
+    "en": "Reflection Capture",
+    "zh": "反射捕获",
+    "domains": [
+      "engine-blueprint"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "reflection-capture"
+  },
+  {
+    "en": "Post Process Component",
+    "zh": "后处理组件",
+    "domains": [
+      "engine-blueprint"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "post-process-component"
+  },
+  {
+    "en": "Decal Component",
+    "zh": "贴花组件",
+    "domains": [
+      "engine-blueprint"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "decal-component"
+  },
+  {
+    "en": "Arrow Actor",
+    "zh": "箭头演员",
+    "domains": [
+      "engine-blueprint"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "arrow-actor"
+  },
+  {
+    "en": "Target Point",
+    "zh": "目标点",
+    "domains": [
+      "engine-blueprint"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "target-point"
+  },
+  {
+    "en": "Blocking Volume",
+    "zh": "阻挡体积",
+    "domains": [
+      "engine-blueprint"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "blocking-volume"
+  },
+  {
+    "en": "Physics Volume",
+    "zh": "物理体积",
+    "domains": [
+      "engine-blueprint"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "physics-volume"
+  },
+  {
+    "en": "Pain Causing Volume",
+    "zh": "伤害体积",
+    "domains": [
+      "engine-blueprint"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "pain-causing-volume"
+  },
+  {
+    "en": "Kill Z Volume",
+    "zh": "坠落死亡体积",
+    "domains": [
+      "engine-blueprint"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "kill-z-volume"
+  },
+  {
+    "en": "Brush",
+    "zh": "ブラシ体",
+    "domains": [
+      "engine-blueprint"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "brush"
+  },
+  {
+    "en": "Blueprint Macro Library",
+    "zh": "蓝图宏库",
+    "domains": [
+      "engine-blueprint"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "blueprint-macro-library"
+  },
+  {
+    "en": "Blueprint Component",
+    "zh": "蓝图组件",
+    "domains": [
+      "engine-blueprint"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "blueprint-component"
+  },
+  {
+    "en": "Blueprint Variable",
+    "zh": "蓝图变量",
+    "domains": [
+      "engine-blueprint"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "blueprint-variable"
+  },
+  {
+    "en": "Blueprint Function",
+    "zh": "蓝图函数",
+    "domains": [
+      "engine-blueprint"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "blueprint-function"
+  },
+  {
+    "en": "Blueprint Macro",
+    "zh": "蓝图宏",
+    "domains": [
+      "engine-blueprint"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "blueprint-macro"
+  },
+  {
+    "en": "Blueprint Event",
+    "zh": "蓝图事件",
+    "domains": [
+      "engine-blueprint"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "blueprint-event"
+  },
+  {
+    "en": "Blueprint Event Graph",
+    "zh": "蓝图事件图",
+    "domains": [
+      "engine-blueprint"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "blueprint-event-graph"
+  },
+  {
+    "en": "Blueprint Construction Script",
+    "zh": "蓝图构造脚本",
+    "domains": [
+      "engine-blueprint"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "blueprint-construction-script"
+  },
+  {
+    "en": "Blueprint Class Defaults",
+    "zh": "蓝图类默认值",
+    "domains": [
+      "engine-blueprint"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "blueprint-class-defaults"
+  },
+  {
+    "en": "Blueprint Instance",
+    "zh": "蓝图实例",
+    "domains": [
+      "engine-blueprint"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "blueprint-instance"
+  },
+  {
+    "en": "Blueprint Child Class",
+    "zh": "蓝图子类",
+    "domains": [
+      "engine-blueprint"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "blueprint-child-class"
+  }
+]

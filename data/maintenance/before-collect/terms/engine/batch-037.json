@@ -1,0 +1,1122 @@
+[
+  {
+    "en": "PCG Create Points Volume",
+    "zh": "PCG创建体积点",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "pcg-create-points-volume"
+  },
+  {
+    "en": "PCG Self Pruning",
+    "zh": "PCG自修剪",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "pcg-self-pruning"
+  },
+  {
+    "en": "PCG Octree",
+    "zh": "PCG八叉树",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "pcg-octree"
+  },
+  {
+    "en": "PCG Async Processing",
+    "zh": "PCG异步处理",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "pcg-async-processing"
+  },
+  {
+    "en": "PCG Debugging",
+    "zh": "PCG调试",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "pcg-debugging"
+  },
+  {
+    "en": "PCG Component Data",
+    "zh": "PCG组件数据",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "pcg-component-data"
+  },
+  {
+    "en": "PCG Graph Compilation",
+    "zh": "PCG图编译",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "pcg-graph-compilation"
+  },
+  {
+    "en": "PCG Graph Cache",
+    "zh": "PCG图缓存",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "pcg-graph-cache"
+  },
+  {
+    "en": "PCG Graph Parameter",
+    "zh": "PCG图参数",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "pcg-graph-parameter"
+  },
+  {
+    "en": "PCG Graph Override",
+    "zh": "PCG图覆盖",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "pcg-graph-override"
+  },
+  {
+    "en": "PCG Editor Generation",
+    "zh": "PCG编辑器生成",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "pcg-editor-generation"
+  },
+  {
+    "en": "PCG Generation Settings",
+    "zh": "PCG生成设置",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "pcg-generation-settings"
+  },
+  {
+    "en": "PCG Cleanup",
+    "zh": "PCG清理",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "pcg-cleanup"
+  },
+  {
+    "en": "PCG Managed Resource",
+    "zh": "PCG托管资源",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "pcg-managed-resource"
+  },
+  {
+    "en": "Nanite Mesh",
+    "zh": "Nanite网格",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "nanite-mesh"
+  },
+  {
+    "en": "Nanite Proxy Mesh",
+    "zh": "Nanite代理网格",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "nanite-proxy-mesh"
+  },
+  {
+    "en": "Nanite Cluster Hierarchy",
+    "zh": "Nanite簇层级",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "nanite-cluster-hierarchy"
+  },
+  {
+    "en": "Nanite Page",
+    "zh": "Nanite页面",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "nanite-page"
+  },
+  {
+    "en": "Nanite Streaming",
+    "zh": "Nanite流式加载",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "nanite-streaming"
+  },
+  {
+    "en": "Nanite Streaming Manager",
+    "zh": "Nanite流式管理器",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "nanite-streaming-manager"
+  },
+  {
+    "en": "Nanite Visibility",
+    "zh": "Nanite可见性",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "nanite-visibility"
+  },
+  {
+    "en": "Nanite Rasterization",
+    "zh": "Nanite光栅化",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "nanite-rasterization"
+  },
+  {
+    "en": "Nanite Software Rasterizer",
+    "zh": "Nanite软件光栅器",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "nanite-software-rasterizer"
+  },
+  {
+    "en": "Nanite Hardware Rasterizer",
+    "zh": "Nanite硬件光栅器",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "nanite-hardware-rasterizer"
+  },
+  {
+    "en": "Nanite Material Mask",
+    "zh": "Nanite材质遮罩",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "nanite-material-mask"
+  },
+  {
+    "en": "Nanite Displacement",
+    "zh": "Nanite位移",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "nanite-displacement"
+  },
+  {
+    "en": "Nanite Tessellation",
+    "zh": "Nanite细分",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "nanite-tessellation"
+  },
+  {
+    "en": "Nanite Triangles",
+    "zh": "Nanite三角形",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "nanite-triangles"
+  },
+  {
+    "en": "Nanite Fallback Triangle",
+    "zh": "Nanite回退三角形",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "nanite-fallback-triangle"
+  },
+  {
+    "en": "Nanite Proxy LOD",
+    "zh": "Nanite代理LOD",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "nanite-proxy-lod"
+  },
+  {
+    "en": "Nanite Preserve Area",
+    "zh": "Nanite保留区域",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "nanite-preserve-area"
+  },
+  {
+    "en": "Nanite Position Precision",
+    "zh": "Nanite位置精度",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "nanite-position-precision"
+  },
+  {
+    "en": "Nanite Editor Visualization",
+    "zh": "Nanite编辑器可视化",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "nanite-editor-visualization"
+  },
+  {
+    "en": "Nanite Overview",
+    "zh": "Nanite概览",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "nanite-overview"
+  },
+  {
+    "en": "Lumen Scene Card",
+    "zh": "Lumen场景卡片",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "lumen-scene-card"
+  },
+  {
+    "en": "Lumen Scene Lighting",
+    "zh": "Lumen场景光照",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "lumen-scene-lighting"
+  },
+  {
+    "en": "Lumen Software Ray Tracing",
+    "zh": "Lumen软件光线追踪",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "lumen-software-ray-tracing"
+  },
+  {
+    "en": "Lumen Hardware Ray Tracing",
+    "zh": "Lumen硬件光线追踪",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "lumen-hardware-ray-tracing"
+  },
+  {
+    "en": "Lumen Screen Probe",
+    "zh": "屏幕探针",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "lumen-screen-probe"
+  },
+  {
+    "en": "Lumen Radiance Cache",
+    "zh": "Lumen辐射缓存",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "lumen-radiance-cache"
+  },
+  {
+    "en": "Lumen Final Gather",
+    "zh": "Lumen最终聚集",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "lumen-final-gather"
+  },
+  {
+    "en": "Lumen Reflection Method",
+    "zh": "Lumen反射方法",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "lumen-reflection-method"
+  },
+  {
+    "en": "Lumen Diffuse Method",
+    "zh": "Lumen漫反射方法",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "lumen-diffuse-method"
+  },
+  {
+    "en": "Lumen Detail Tracing",
+    "zh": "Lumen细节追踪",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "lumen-detail-tracing"
+  },
+  {
+    "en": "Lumen View Distance",
+    "zh": "Lumen视距",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "lumen-view-distance"
+  },
+  {
+    "en": "Lumen Scene Lighting Quality",
+    "zh": "Lumen场景光照质量",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "lumen-scene-lighting-quality"
+  },
+  {
+    "en": "Lumen Scene Detail",
+    "zh": "Lumen场景细节",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "lumen-scene-detail"
+  },
+  {
+    "en": "Lumen Scene View",
+    "zh": "Lumen场景视图",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "lumen-scene-view"
+  },
+  {
+    "en": "Lumen Visualization",
+    "zh": "Lumen可视化",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "lumen-visualization"
+  },
+  {
+    "en": "Lumen Debug",
+    "zh": "Lumen调试",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "lumen-debug"
+  },
+  {
+    "en": "Lumen Card Representation",
+    "zh": "Lumen卡片表示",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "lumen-card-representation"
+  },
+  {
+    "en": "AnimationPlayableOutput",
+    "zh": "动画可播放输出",
+    "domains": [
+      "engine-animator"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "animationplayableoutput"
+  },
+  {
+    "en": "AnimatorControllerPlayable",
+    "zh": "动画控制器可播放对象",
+    "domains": [
+      "engine-animator"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "animatorcontrollerplayable"
+  },
+  {
+    "en": "AnimationOffsetPlayable",
+    "zh": "动画偏移对象",
+    "domains": [
+      "engine-animator"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "animationoffsetplayable"
+  },
+  {
+    "en": "AnimationScriptPlayable",
+    "zh": "动画脚本对象",
+    "domains": [
+      "engine-animator"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "animationscriptplayable"
+  },
+  {
+    "en": "AnimationStream",
+    "zh": "动画流",
+    "domains": [
+      "engine-animator"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "animationstream"
+  },
+  {
+    "en": "AnimationStreamHandle",
+    "zh": "动画流句柄",
+    "domains": [
+      "engine-animator"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "animationstreamhandle"
+  },
+  {
+    "en": "AnimationJob",
+    "zh": "动画作业",
+    "domains": [
+      "engine-animator"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "animationjob"
+  },
+  {
+    "en": "IAnimationJob",
+    "zh": "动画作业接口",
+    "domains": [
+      "engine-animator"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "ianimationjob"
+  },
+  {
+    "en": "AnimationHumanStream",
+    "zh": "人形动画流",
+    "domains": [
+      "engine-animator"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "animationhumanstream"
+  },
+  {
+    "en": "AnimationSceneHandle",
+    "zh": "动画场景句柄",
+    "domains": [
+      "engine-animator"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "animationscenehandle"
+  },
+  {
+    "en": "HumanPoseHandler",
+    "zh": "人体姿势处理器",
+    "domains": [
+      "engine-animator"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "humanposehandler"
+  },
+  {
+    "en": "HumanPose muscle",
+    "zh": "人体肌肉姿势",
+    "domains": [
+      "engine-animator"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "humanpose-muscle"
+  },
+  {
+    "en": "AvatarBuilder",
+    "zh": "化身构建器",
+    "domains": [
+      "engine-animator"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "avatarbuilder"
+  },
+  {
+    "en": "AvatarMaskBodyPart",
+    "zh": "化身遮罩身体部位",
+    "domains": [
+      "engine-animator"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "avatarmaskbodypart"
+  },
+  {
+    "en": "Motion",
+    "zh": "源运动",
+    "domains": [
+      "engine-animator"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "motion"
+  },
+  {
+    "en": "Motion Time",
+    "zh": "运动时间",
+    "domains": [
+      "engine-animator"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "motion-time"
+  },
+  {
+    "en": "Transition Duration",
+    "zh": "过渡时长",
+    "domains": [
+      "engine-animator"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "transition-duration"
+  },
+  {
+    "en": "Transition Offset",
+    "zh": "过渡偏移",
+    "domains": [
+      "engine-animator"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "transition-offset"
+  },
+  {
+    "en": "Transition Exit Time",
+    "zh": "过渡退出时间",
+    "domains": [
+      "engine-animator"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "transition-exit-time"
+  },
+  {
+    "en": "Transition Interruption",
+    "zh": "过渡中断",
+    "domains": [
+      "engine-animator"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "transition-interruption"
+  },
+  {
+    "en": "Interruption Source",
+    "zh": "中断源",
+    "domains": [
+      "engine-animator"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "interruption-source"
+  },
+  {
+    "en": "Ordered Interruption",
+    "zh": "有序中断",
+    "domains": [
+      "engine-animator"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "ordered-interruption"
+  },
+  {
+    "en": "Any State",
+    "zh": "任意状态",
+    "domains": [
+      "engine-animator"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "any-state"
+  },
+  {
+    "en": "Entry State",
+    "zh": "入口状态",
+    "domains": [
+      "engine-animator"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "entry-state"
+  },
+  {
+    "en": "Exit State",
+    "zh": "退出状态",
+    "domains": [
+      "engine-animator"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "exit-state"
+  },
+  {
+    "en": "Sub State Machine",
+    "zh": "子状态机",
+    "domains": [
+      "engine-animator"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "sub-state-machine"
+  },
+  {
+    "en": "Animator Recorder",
+    "zh": "动画录制器",
+    "domains": [
+      "engine-animator"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "animator-recorder"
+  },
+  {
+    "en": "Animator Recorder Mode",
+    "zh": "动画录制模式",
+    "domains": [
+      "engine-animator"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "animator-recorder-mode"
+  },
+  {
+    "en": "Animator Culling Mode",
+    "zh": "动画剔除模式",
+    "domains": [
+      "engine-animator"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "animator-culling-mode"
+  }
+]

@@ -1,0 +1,12 @@
+[
+{"id": "send-bound", "en": "Send Bound", "zh": "Send界限", "domains": ["18Rust"], "types": ["concept"], "technologies": ["rust"]},
+{"id": "sync-bound", "en": "Sync Bound", "zh": "Sync界限", "domains": ["18Rust"], "types": ["concept"], "technologies": ["rust"]},
+{"id": "scoped-threads", "en": "Scoped Threads", "zh": "作用域线程", "domains": ["18Rust"], "types": ["concept"], "technologies": ["rust"]},
+{"id": "thread-builder", "en": "Thread Builder", "zh": "线程构建器", "domains": ["18Rust"], "types": ["concept"], "technologies": ["rust"]},
+{"id": "joinhandle", "en": "JoinHandle", "zh": "加入句柄", "domains": ["18Rust"], "types": ["concept"], "technologies": ["rust"]},
+{"id": "thread-park", "en": "Thread Park", "zh": "线程停放", "domains": ["18Rust"], "types": ["concept"], "technologies": ["rust"]},
+{"id": "thread-unpark", "en": "Thread Unpark", "zh": "线程唤醒", "domains": ["18Rust"], "types": ["concept"], "technologies": ["rust"]},
+{"id": "channel-sender", "en": "Channel Sender", "zh": "通道发送端", "domains": ["18Rust"], "types": ["concept"], "technologies": ["rust"]},
+{"id": "channel-receiver", "en": "Channel Receiver", "zh": "通道接收端", "domains": ["18Rust"], "types": ["concept"], "technologies": ["rust"]},
+{"id": "tryrecv", "en": "TryRecv", "zh": "非阻塞接收", "domains": ["18Rust"], "types": ["concept"], "technologies": ["rust"]}
+]

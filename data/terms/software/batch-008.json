@@ -1,0 +1,1218 @@
+[
+  {
+    "en": "Expression-Bodied Member",
+    "zh": "表达式主体成员",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "expression-bodied-member"
+  },
+  {
+    "en": "Lambda Expression",
+    "zh": "Lambda 表达式",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "lambda-expression"
+  },
+  {
+    "en": "Static Lambda",
+    "zh": "静态 Lambda",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "static-lambda"
+  },
+  {
+    "en": "Natural Function Type",
+    "zh": "自然函数类型",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "natural-function-type"
+  },
+  {
+    "en": "Delegate Type",
+    "zh": "委托类型",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "delegate-type"
+  },
+  {
+    "en": "Multicast Delegate",
+    "zh": "多播委托",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "multicast-delegate"
+  },
+  {
+    "en": "Variance Conversion",
+    "zh": "变体转换",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "variance-conversion"
+  },
+  {
+    "en": "Event Accessor",
+    "zh": "事件访问器",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "event-accessor"
+  },
+  {
+    "en": "Field-Like Event",
+    "zh": "字段式事件",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "field-like-event"
+  },
+  {
+    "en": "Iterator Method",
+    "zh": "迭代器方法",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "iterator-method"
+  },
+  {
+    "en": "yield return",
+    "zh": "迭代器返回",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "yield-return"
+  },
+  {
+    "en": "yield break",
+    "zh": "迭代器终止",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "yield-break"
+  },
+  {
+    "en": "Async Method",
+    "zh": "异步方法",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "async-method"
+  },
+  {
+    "en": "Task-based Asynchronous Pattern",
+    "zh": "基于任务的异步模式",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "task-based-asynchronous-pattern"
+  },
+  {
+    "en": "Task<T>",
+    "zh": "泛型任务",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "task-t"
+  },
+  {
+    "en": "ValueTask<T>",
+    "zh": "值任务",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "valuetask-t"
+  },
+  {
+    "en": "TaskCompletionSource<T>",
+    "zh": "任务完成源",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "taskcompletionsource-t"
+  },
+  {
+    "en": "Async State Machine",
+    "zh": "异步状态机",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "async-state-machine"
+  },
+  {
+    "en": "await Operator",
+    "zh": "await 运算符",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "await-operator"
+  },
+  {
+    "en": "async void",
+    "zh": "异步 void 方法",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "async-void"
+  },
+  {
+    "en": "Asynchronous Stream",
+    "zh": "异步流",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "asynchronous-stream"
+  },
+  {
+    "en": "IAsyncEnumerable<T>",
+    "zh": "异步可枚举接口",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "iasyncenumerable-t"
+  },
+  {
+    "en": "IAsyncEnumerator<T>",
+    "zh": "异步枚举器接口",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "iasyncenumerator-t"
+  },
+  {
+    "en": "await foreach",
+    "zh": "异步 foreach",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "await-foreach"
+  },
+  {
+    "en": "CancellationToken",
+    "zh": "取消令牌",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cancellationtoken"
+  },
+  {
+    "en": "CancellationTokenSource",
+    "zh": "取消令牌源",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cancellationtokensource"
+  },
+  {
+    "en": "Cooperative Cancellation",
+    "zh": "协作式取消",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cooperative-cancellation"
+  },
+  {
+    "en": "SynchronizationContext",
+    "zh": "同步上下文",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "synchronizationcontext"
+  },
+  {
+    "en": "ExecutionContext",
+    "zh": "执行上下文",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "executioncontext"
+  },
+  {
+    "en": "ConfigureAwait",
+    "zh": "配置 await",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "configureawait"
+  },
+  {
+    "en": "TaskScheduler",
+    "zh": "任务调度器",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "taskscheduler"
+  },
+  {
+    "en": "Thread Pool",
+    "zh": "线程池",
+    "domains": [
+      "software-c-2",
+      "software-c-5",
+      "cs-36"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "thread-pool"
+  },
+  {
+    "en": "Parallel LINQ",
+    "zh": "并行 LINQ",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "parallel-linq"
+  },
+  {
+    "en": "Language Integrated Query",
+    "zh": "语言集成查询",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "language-integrated-query"
+  },
+  {
+    "en": "Query Expression",
+    "zh": "查询表达式",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "query-expression"
+  },
+  {
+    "en": "Query Syntax",
+    "zh": "查询语法",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "query-syntax"
+  },
+  {
+    "en": "Method Syntax",
+    "zh": "方法语法",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "method-syntax"
+  },
+  {
+    "en": "Deferred Execution",
+    "zh": "延迟执行",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "deferred-execution"
+  },
+  {
+    "en": "Immediate Execution",
+    "zh": "立即执行",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "immediate-execution"
+  },
+  {
+    "en": "Lazy Evaluation",
+    "zh": "惰性求值",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "lazy-evaluation"
+  },
+  {
+    "en": "IEnumerable<T>",
+    "zh": "可枚举接口",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "ienumerable-t"
+  },
+  {
+    "en": "IEnumerator<T>",
+    "zh": "枚举器接口",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "ienumerator-t"
+  },
+  {
+    "en": "IQueryable<T>",
+    "zh": "可查询接口",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "iqueryable-t"
+  },
+  {
+    "en": "Expression Tree",
+    "zh": "表达式树",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "expression-tree"
+  },
+  {
+    "en": "Query Provider",
+    "zh": "查询提供程序",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "query-provider"
+  },
+  {
+    "en": "Query Comprehension",
+    "zh": "查询推导式",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "query-comprehension"
+  },
+  {
+    "en": "LINQ to Objects",
+    "zh": "对象 LINQ",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "linq-to-objects"
+  },
+  {
+    "en": "LINQ to XML",
+    "zh": "面向 XML 的 LINQ",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "linq-to-xml"
+  },
+  {
+    "en": "select Clause",
+    "zh": "select 子句",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "select-clause"
+  },
+  {
+    "en": "where Clause",
+    "zh": "where 子句",
+    "domains": [
+      "software-c-2",
+      "cs-sql",
+      "software-c-5",
+      "cs-34"
+    ],
+    "technologies": [
+      "csharp",
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "where-clause"
+  },
+  {
+    "en": "group by Clause",
+    "zh": "group by 子句",
+    "domains": [
+      "software-c-2",
+      "cs-sql",
+      "software-c-5",
+      "cs-34"
+    ],
+    "technologies": [
+      "csharp",
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "group-by-clause"
+  },
+  {
+    "en": "join Clause",
+    "zh": "join 子句",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "join-clause"
+  },
+  {
+    "en": "let Clause",
+    "zh": "let 子句",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "let-clause"
+  },
+  {
+    "en": "orderby Clause",
+    "zh": "orderby 子句",
+    "domains": [
+      "software-c-2",
+      "cs-sql",
+      "software-c-5",
+      "cs-34"
+    ],
+    "technologies": [
+      "csharp",
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "orderby-clause"
+  },
+  {
+    "en": "into Clause",
+    "zh": "into 子句",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "into-clause"
+  },
+  {
+    "en": "Aggregate Operator",
+    "zh": "聚合运算符",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "aggregate-operator"
+  },
+  {
+    "en": "Projection",
+    "zh": "序列投影",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "projection"
+  },
+  {
+    "en": "Inner Join",
+    "zh": "内连接",
+    "domains": [
+      "software-c-2",
+      "cs-sql",
+      "software-c-5",
+      "cs-34"
+    ],
+    "technologies": [
+      "csharp",
+      "database"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "inner-join"
+  },
+  {
+    "en": "Group Join",
+    "zh": "分组连接",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "group-join"
+  },
+  {
+    "en": "Deferred Query Execution",
+    "zh": "查询延迟执行",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "deferred-query-execution"
+  },
+  {
+    "en": "Extension Method Resolution",
+    "zh": "扩展方法解析",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "extension-method-resolution"
+  },
+  {
+    "en": "Method Group",
+    "zh": "方法组",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "method-group"
+  },
+  {
+    "en": "Method Group Conversion",
+    "zh": "方法组转换",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "method-group-conversion"
+  },
+  {
+    "en": "Overload Resolution",
+    "zh": "重载解析",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "overload-resolution"
+  },
+  {
+    "en": "Type Inference",
+    "zh": "类型推断",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "type-inference"
+  },
+  {
+    "en": "Definite Assignment",
+    "zh": "确定赋值",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "definite-assignment"
+  },
+  {
+    "en": "Definite Assignment Analysis",
+    "zh": "确定赋值分析",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "definite-assignment-analysis"
+  },
+  {
+    "en": "Nullable Flow Analysis",
+    "zh": "可空流分析",
+    "domains": [
+      "software-c-2",
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "nullable-flow-analysis"
+  },
+  {
+    "en": "Object-Oriented Programming",
+    "zh": "面向对象编程",
+    "domains": [
+      "software-3",
+      "software-23",
+      "software-25"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "object-oriented-programming"
+  },
+  {
+    "en": "Procedural Programming",
+    "zh": "过程式编程",
+    "domains": [
+      "software-3",
+      "software-23",
+      "software-25"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "procedural-programming"
+  },
+  {
+    "en": "Imperative Programming",
+    "zh": "命令式编程",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "imperative-programming"
+  },
+  {
+    "en": "Declarative Programming",
+    "zh": "声明式编程",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "declarative-programming"
+  },
+  {
+    "en": "Functional Programming",
+    "zh": "函数式编程",
+    "domains": [
+      "software-3",
+      "software-23",
+      "software-25"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "functional-programming"
+  },
+  {
+    "en": "Logic Programming",
+    "zh": "逻辑编程",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "logic-programming"
+  },
+  {
+    "en": "Event-Driven Programming",
+    "zh": "事件驱动编程",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "event-driven-programming"
+  },
+  {
+    "en": "Reactive Programming",
+    "zh": "响应式编程",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "reactive-programming"
+  },
+  {
+    "en": "Aspect-Oriented Programming",
+    "zh": "面向切面编程",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "aspect-oriented-programming"
+  },
+  {
+    "en": "Component-Based Programming",
+    "zh": "基于组件的编程",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "component-based-programming"
+  },
+  {
+    "en": "Domain-Driven Design",
+    "zh": "领域驱动设计",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "domain-driven-design"
+  },
+  {
+    "en": "Object-Oriented Design",
+    "zh": "面向对象设计",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "object-oriented-design"
+  }
+]

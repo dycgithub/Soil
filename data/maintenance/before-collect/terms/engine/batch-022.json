@@ -1,0 +1,1122 @@
+[
+  {
+    "en": "Distance Perception",
+    "zh": "距离知觉",
+    "domains": [
+      "engine-42"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "distance-perception"
+  },
+  {
+    "en": "Elevation Perception",
+    "zh": "高度知觉",
+    "domains": [
+      "engine-42"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "elevation-perception"
+  },
+  {
+    "en": "Front-Back Confusion",
+    "zh": "前后混淆",
+    "domains": [
+      "engine-42"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "front-back-confusion"
+  },
+  {
+    "en": "Externalization",
+    "zh": "外化感",
+    "domains": [
+      "engine-42"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "externalization"
+  },
+  {
+    "en": "Inside-Head Localization",
+    "zh": "头内定位",
+    "domains": [
+      "engine-42"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "inside-head-localization"
+  },
+  {
+    "en": "Head-Tracked Audio",
+    "zh": "头部追踪音频",
+    "domains": [
+      "engine-42"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "head-tracked-audio"
+  },
+  {
+    "en": "Dynamic Binaural",
+    "zh": "动态双耳",
+    "domains": [
+      "engine-42"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "dynamic-binaural"
+  },
+  {
+    "en": "Personalized HRTF",
+    "zh": "个性化头部相关传递函数",
+    "domains": [
+      "engine-42"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "personalized-hrtf"
+  },
+  {
+    "en": "Generic HRTF",
+    "zh": "通用头部相关传递函数",
+    "domains": [
+      "engine-42"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "generic-hrtf"
+  },
+  {
+    "en": "HRTF Measurement",
+    "zh": "头部相关传递函数测量",
+    "domains": [
+      "engine-42"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "hrtf-measurement"
+  },
+  {
+    "en": "Binaural Room Simulation",
+    "zh": "双耳房间模拟",
+    "domains": [
+      "engine-42"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "binaural-room-simulation"
+  },
+  {
+    "en": "Acoustic Scene Rendering",
+    "zh": "声学场景渲染",
+    "domains": [
+      "engine-42"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "acoustic-scene-rendering"
+  },
+  {
+    "en": "Room Mesh",
+    "zh": "房间网格",
+    "domains": [
+      "engine-32"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "room-mesh"
+  },
+  {
+    "en": "Plane Finding",
+    "zh": "平面查找",
+    "domains": [
+      "engine-32"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "plane-finding"
+  },
+  {
+    "en": "Plane Classification",
+    "zh": "平面分类",
+    "domains": [
+      "engine-32"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "plane-classification"
+  },
+  {
+    "en": "Surface Classification",
+    "zh": "表面分类",
+    "domains": [
+      "engine-32"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "surface-classification"
+  },
+  {
+    "en": "Wall Detection",
+    "zh": "墙体检测",
+    "domains": [
+      "engine-32"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "wall-detection"
+  },
+  {
+    "en": "Floor Detection",
+    "zh": "地面检测",
+    "domains": [
+      "engine-32"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "floor-detection"
+  },
+  {
+    "en": "Ceiling Detection",
+    "zh": "天花板检测",
+    "domains": [
+      "engine-32"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "ceiling-detection"
+  },
+  {
+    "en": "Furniture Detection",
+    "zh": "家具检测",
+    "domains": [
+      "engine-32"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "furniture-detection"
+  },
+  {
+    "en": "Mesh LOD",
+    "zh": "网格细节级别",
+    "domains": [
+      "engine-32"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "mesh-lod"
+  },
+  {
+    "en": "Inertial Measurement Unit",
+    "zh": "惯性测量单元",
+    "domains": [
+      "engine-31"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "inertial-measurement-unit"
+  },
+  {
+    "en": "Accelerometer",
+    "zh": "加速度计",
+    "domains": [
+      "engine-31"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "accelerometer"
+  },
+  {
+    "en": "Gyroscope",
+    "zh": "陀螺仪",
+    "domains": [
+      "engine-31"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gyroscope"
+  },
+  {
+    "en": "Magnetometer",
+    "zh": "磁力计",
+    "domains": [
+      "engine-31"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "magnetometer"
+  },
+  {
+    "en": "Loop Closure",
+    "zh": "闭环检测",
+    "domains": [
+      "engine-31"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "loop-closure"
+  },
+  {
+    "en": "Map Tracking",
+    "zh": "地图追踪",
+    "domains": [
+      "engine-31"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "map-tracking"
+  },
+  {
+    "en": "Drift Estimation",
+    "zh": "漂移估计",
+    "domains": [
+      "engine-31"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "drift-estimation"
+  },
+  {
+    "en": "Drift Compensation",
+    "zh": "漂移补偿",
+    "domains": [
+      "engine-31"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "drift-compensation"
+  },
+  {
+    "en": "Anchor Tracking",
+    "zh": "锚点追踪",
+    "domains": [
+      "engine-31"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "anchor-tracking"
+  },
+  {
+    "en": "Persistent Anchor",
+    "zh": "持久锚点",
+    "domains": [
+      "engine-31"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "persistent-anchor"
+  },
+  {
+    "en": "Shared Anchor",
+    "zh": "共享锚点",
+    "domains": [
+      "engine-31"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "shared-anchor"
+  },
+  {
+    "en": "Cloud Anchor",
+    "zh": "云锚点",
+    "domains": [
+      "engine-31"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cloud-anchor"
+  },
+  {
+    "en": "Local Anchor",
+    "zh": "本地锚点",
+    "domains": [
+      "engine-31"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "local-anchor"
+  },
+  {
+    "en": "Tracking Reference",
+    "zh": "追踪参考",
+    "domains": [
+      "engine-31"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "tracking-reference"
+  },
+  {
+    "en": "Hand Joint",
+    "zh": "手部关节",
+    "domains": [
+      "engine-33"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "hand-joint"
+  },
+  {
+    "en": "Finger Joint",
+    "zh": "手指关节",
+    "domains": [
+      "engine-33"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "finger-joint"
+  },
+  {
+    "en": "Wrist Landmark",
+    "zh": "腕部关键点",
+    "domains": [
+      "engine-33"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "wrist-landmark"
+  },
+  {
+    "en": "Palm Center",
+    "zh": "手掌中心",
+    "domains": [
+      "engine-33"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "palm-center"
+  },
+  {
+    "en": "Gesture Tracking",
+    "zh": "手势追踪",
+    "domains": [
+      "engine-33"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gesture-tracking"
+  },
+  {
+    "en": "Gesture Confidence",
+    "zh": "手势置信度",
+    "domains": [
+      "engine-33"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gesture-confidence"
+  },
+  {
+    "en": "Pinch Detection",
+    "zh": "捏合检测",
+    "domains": [
+      "engine-33"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pinch-detection"
+  },
+  {
+    "en": "Pinch Strength",
+    "zh": "捏合力度",
+    "domains": [
+      "engine-33"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pinch-strength"
+  },
+  {
+    "en": "Grab Detection",
+    "zh": "抓取检测",
+    "domains": [
+      "engine-33"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "grab-detection"
+  },
+  {
+    "en": "Grip Strength",
+    "zh": "握力",
+    "domains": [
+      "engine-33"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "grip-strength"
+  },
+  {
+    "en": "Open Palm",
+    "zh": "张开手掌",
+    "domains": [
+      "engine-33"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "open-palm"
+  },
+  {
+    "en": "Closed Fist",
+    "zh": "握拳",
+    "domains": [
+      "engine-33"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "closed-fist"
+  },
+  {
+    "en": "Pointing",
+    "zh": "姿势指向",
+    "domains": [
+      "engine-33"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pointing"
+  },
+  {
+    "en": "Thumbs Up",
+    "zh": "竖拇指",
+    "domains": [
+      "engine-33"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "thumbs-up"
+  },
+  {
+    "en": "Victory Gesture",
+    "zh": "胜利手势",
+    "domains": [
+      "engine-33"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "victory-gesture"
+  },
+  {
+    "en": "Swipe Gesture",
+    "zh": "滑动手势",
+    "domains": [
+      "engine-33"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "swipe-gesture"
+  },
+  {
+    "en": "Brightness Perception",
+    "zh": "亮度知觉",
+    "domains": [
+      "engine-23"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "brightness-perception"
+  },
+  {
+    "en": "Size Perception",
+    "zh": "尺寸知觉",
+    "domains": [
+      "engine-23"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "size-perception"
+  },
+  {
+    "en": "Spatial Perception",
+    "zh": "空间知觉",
+    "domains": [
+      "engine-23"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "spatial-perception"
+  },
+  {
+    "en": "Vestibular Sense",
+    "zh": "前庭觉",
+    "domains": [
+      "engine-23"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "vestibular-sense"
+  },
+  {
+    "en": "Kinesthetic Sense",
+    "zh": "动觉",
+    "domains": [
+      "engine-23"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "kinesthetic-sense"
+  },
+  {
+    "en": "Somatosensation",
+    "zh": "体感知觉",
+    "domains": [
+      "engine-23"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "somatosensation"
+  },
+  {
+    "en": "Peripersonal Space",
+    "zh": "近身空间",
+    "domains": [
+      "engine-23"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "peripersonal-space"
+  },
+  {
+    "en": "Extrapersonal Space",
+    "zh": "身外空间",
+    "domains": [
+      "engine-23"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "extrapersonal-space"
+  },
+  {
+    "en": "Sensory Adaptation",
+    "zh": "感觉适应",
+    "domains": [
+      "engine-23"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "sensory-adaptation"
+  },
+  {
+    "en": "Body Transfer",
+    "zh": "身体转移",
+    "domains": [
+      "engine-25"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "body-transfer"
+  },
+  {
+    "en": "Body Representation",
+    "zh": "身体表征",
+    "domains": [
+      "engine-25"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "body-representation"
+  },
+  {
+    "en": "Body Extension",
+    "zh": "身体延伸",
+    "domains": [
+      "engine-25"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "body-extension"
+  },
+  {
+    "en": "Body Part Ownership",
+    "zh": "身体部位所有权",
+    "domains": [
+      "engine-25"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "body-part-ownership"
+  },
+  {
+    "en": "Agency Ownership",
+    "zh": "能动所有权",
+    "domains": [
+      "engine-25"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "agency-ownership"
+  },
+  {
+    "en": "Multisensory Congruence",
+    "zh": "多感官一致性",
+    "domains": [
+      "engine-25"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "multisensory-congruence"
+  },
+  {
+    "en": "Embodiment Illusion",
+    "zh": "身体化错觉",
+    "domains": [
+      "engine-25"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "embodiment-illusion"
+  },
+  {
+    "en": "Virtual Limb",
+    "zh": "虚拟肢体",
+    "domains": [
+      "engine-25"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "virtual-limb"
+  },
+  {
+    "en": "Auditory Stream",
+    "zh": "听觉流",
+    "domains": [
+      "engine-42"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "auditory-stream"
+  },
+  {
+    "en": "Auditory Stream Segregation",
+    "zh": "听觉流分离",
+    "domains": [
+      "engine-42"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "auditory-stream-segregation"
+  },
+  {
+    "en": "Simultaneous Masking",
+    "zh": "同时掩蔽",
+    "domains": [
+      "engine-42"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "simultaneous-masking"
+  },
+  {
+    "en": "Critical Bandwidth",
+    "zh": "临界带宽",
+    "domains": [
+      "engine-42"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "critical-bandwidth"
+  },
+  {
+    "en": "Bark Scale",
+    "zh": "巴克尺度",
+    "domains": [
+      "engine-42"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "bark-scale"
+  },
+  {
+    "en": "Mel Scale",
+    "zh": "梅尔尺度",
+    "domains": [
+      "engine-42"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "mel-scale"
+  },
+  {
+    "en": "Loudness Perception",
+    "zh": "响度知觉",
+    "domains": [
+      "engine-42"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "loudness-perception"
+  },
+  {
+    "en": "Timbre Perception",
+    "zh": "音色知觉",
+    "domains": [
+      "engine-42"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "timbre-perception"
+  },
+  {
+    "en": "Auditory Salience",
+    "zh": "听觉显著性",
+    "domains": [
+      "engine-42"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "auditory-salience"
+  },
+  {
+    "en": "Sound Localization Cue",
+    "zh": "声源定位线索",
+    "domains": [
+      "engine-42"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "sound-localization-cue"
+  },
+  {
+    "en": "Interaural Phase Difference",
+    "zh": "双耳相位差",
+    "domains": [
+      "engine-42"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "interaural-phase-difference"
+  },
+  {
+    "en": "Interaural Coherence",
+    "zh": "双耳相干性",
+    "domains": [
+      "engine-42"
+    ],
+    "technologies": [
+      "xr"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "interaural-coherence"
+  }
+]

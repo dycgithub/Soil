@@ -1,0 +1,1122 @@
+[
+  {
+    "en": "Property Graph",
+    "zh": "属性图",
+    "domains": [
+      "ai-5"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "property-graph"
+  },
+  {
+    "en": "RDF Graph",
+    "zh": "RDF图",
+    "domains": [
+      "ai-5"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "rdf-graph"
+  },
+  {
+    "en": "Resource Description Framework",
+    "zh": "资源描述框架",
+    "domains": [
+      "ai-5"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "resource-description-framework"
+  },
+  {
+    "en": "Web Ontology Language",
+    "zh": "Web本体语言",
+    "domains": [
+      "ai-5"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "web-ontology-language"
+  },
+  {
+    "en": "SPARQL",
+    "zh": "SPARQL查询语言",
+    "domains": [
+      "ai-5"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "sparql"
+  },
+  {
+    "en": "Semantic Triple",
+    "zh": "语义三元组",
+    "domains": [
+      "ai-5"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "semantic-triple"
+  },
+  {
+    "en": "Knowledge Graph Embedding",
+    "zh": "知识图谱嵌入",
+    "domains": [
+      "ai-5"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "knowledge-graph-embedding"
+  },
+  {
+    "en": "Entity Resolution",
+    "zh": "实体解析",
+    "domains": [
+      "ai-5"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "entity-resolution"
+  },
+  {
+    "en": "Entity Disambiguation",
+    "zh": "实体消歧",
+    "domains": [
+      "ai-5"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "entity-disambiguation"
+  },
+  {
+    "en": "Ontology Alignment",
+    "zh": "本体对齐",
+    "domains": [
+      "ai-5"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "ontology-alignment"
+  },
+  {
+    "en": "Ontology Matching",
+    "zh": "本体匹配",
+    "domains": [
+      "ai-5"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "ontology-matching"
+  },
+  {
+    "en": "Rule Conflict Resolution",
+    "zh": "规则冲突消解",
+    "domains": [
+      "ai-6"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "rule-conflict-resolution"
+  },
+  {
+    "en": "Conflict Set",
+    "zh": "冲突集",
+    "domains": [
+      "ai-6"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "conflict-set"
+  },
+  {
+    "en": "Production System",
+    "zh": "产生式系统",
+    "domains": [
+      "ai-6"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "production-system"
+  },
+  {
+    "en": "Expert System Shell",
+    "zh": "专家系统外壳",
+    "domains": [
+      "ai-6"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "expert-system-shell"
+  },
+  {
+    "en": "Explanation Facility",
+    "zh": "解释模块",
+    "domains": [
+      "ai-6"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "explanation-facility"
+  },
+  {
+    "en": "Uncertainty Factor",
+    "zh": "不确定性因子",
+    "domains": [
+      "ai-6"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "uncertainty-factor"
+  },
+  {
+    "en": "Certainty Factor Model",
+    "zh": "可信度因子模型",
+    "domains": [
+      "ai-6"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "certainty-factor-model"
+  },
+  {
+    "en": "Dempster-Shafer Theory",
+    "zh": "邓普斯特-谢弗理论",
+    "domains": [
+      "ai-8"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "theory"
+    ],
+    "id": "dempster-shafer-theory"
+  },
+  {
+    "en": "Evidence Theory",
+    "zh": "证据理论",
+    "domains": [
+      "ai-8"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "theory"
+    ],
+    "id": "evidence-theory"
+  },
+  {
+    "en": "Possibility Theory",
+    "zh": "可能性理论",
+    "domains": [
+      "ai-8"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "theory"
+    ],
+    "id": "possibility-theory"
+  },
+  {
+    "en": "Fuzzy Cognitive Map",
+    "zh": "模糊认知图",
+    "domains": [
+      "ai-16"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "fuzzy-cognitive-map"
+  },
+  {
+    "en": "Type-2 Fuzzy Set",
+    "zh": "二型模糊集",
+    "domains": [
+      "ai-16"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "type-2-fuzzy-set"
+  },
+  {
+    "en": "Fuzzy Membership Function",
+    "zh": "模糊隶属函数",
+    "domains": [
+      "ai-16"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "fuzzy-membership-function"
+  },
+  {
+    "en": "Triangular Membership Function",
+    "zh": "三角形隶属函数",
+    "domains": [
+      "ai-16"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "triangular-membership-function"
+  },
+  {
+    "en": "Gaussian Membership Function",
+    "zh": "高斯隶属函数",
+    "domains": [
+      "ai-16"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "gaussian-membership-function"
+  },
+  {
+    "en": "Fuzzy Controller",
+    "zh": "模糊控制器",
+    "domains": [
+      "ai-16"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "fuzzy-controller"
+  },
+  {
+    "en": "Planning as Search",
+    "zh": "搜索式规划",
+    "domains": [
+      "ai-7"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "planning-as-search"
+  },
+  {
+    "en": "Progression Planning",
+    "zh": "前向式规划",
+    "domains": [
+      "ai-28"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "progression-planning"
+  },
+  {
+    "en": "SatPlan",
+    "zh": "SAT规划",
+    "domains": [
+      "ai-28"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "satplan"
+  },
+  {
+    "en": "Graphplan",
+    "zh": "Graphplan规划算法",
+    "domains": [
+      "ai-28"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "graphplan"
+  },
+  {
+    "en": "Partial-Order Causal Link",
+    "zh": "偏序因果链",
+    "domains": [
+      "ai-28"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "partial-order-causal-link"
+  },
+  {
+    "en": "Threat Resolution",
+    "zh": "威胁消解",
+    "domains": [
+      "ai-28"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "threat-resolution"
+  },
+  {
+    "en": "Goal Stack Planning",
+    "zh": "目标栈规划",
+    "domains": [
+      "ai-28"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "goal-stack-planning"
+  },
+  {
+    "en": "Hierarchical Planning",
+    "zh": "层次规划",
+    "domains": [
+      "ai-28"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "hierarchical-planning"
+  },
+  {
+    "en": "Temporal Planning",
+    "zh": "时间规划",
+    "domains": [
+      "ai-28"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "temporal-planning"
+  },
+  {
+    "en": "Resource-Constrained Planning",
+    "zh": "资源约束规划",
+    "domains": [
+      "ai-28"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "resource-constrained-planning"
+  },
+  {
+    "en": "Contingent Planning",
+    "zh": "条件式规划",
+    "domains": [
+      "ai-28"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "contingent-planning"
+  },
+  {
+    "en": "Online Planning",
+    "zh": "在线规划",
+    "domains": [
+      "ai-28"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "online-planning"
+  },
+  {
+    "en": "Replanning",
+    "zh": "重规划",
+    "domains": [
+      "ai-28"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "replanning"
+  },
+  {
+    "en": "Plan Execution Monitoring",
+    "zh": "规划执行监控",
+    "domains": [
+      "ai-28"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "plan-execution-monitoring"
+  },
+  {
+    "en": "Planning Heuristic",
+    "zh": "规划启发式",
+    "domains": [
+      "ai-28"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "planning-heuristic"
+  },
+  {
+    "en": "Relaxed Planning Graph",
+    "zh": "松弛规划图",
+    "domains": [
+      "ai-28"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "relaxed-planning-graph"
+  },
+  {
+    "en": "Landmark Heuristic",
+    "zh": "地标启发式",
+    "domains": [
+      "ai-28"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "landmark-heuristic"
+  },
+  {
+    "en": "Pattern Database Heuristic",
+    "zh": "模式数据库启发式",
+    "domains": [
+      "ai-7"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "pattern-database-heuristic"
+  },
+  {
+    "en": "Policy",
+    "zh": "策略",
+    "domains": [
+      "ai-28"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "policy"
+  },
+  {
+    "en": "Observation Model",
+    "zh": "观测模型",
+    "domains": [
+      "ai-28"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "observation-model"
+  },
+  {
+    "en": "Utility Theory",
+    "zh": "效用理论",
+    "domains": [
+      "ai-28"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "theory"
+    ],
+    "id": "utility-theory"
+  },
+  {
+    "en": "Minimax Regret",
+    "zh": "最小最大遗憾",
+    "domains": [
+      "ai-28"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "minimax-regret"
+  },
+  {
+    "en": "Distributed Constraint Optimization",
+    "zh": "分布式约束优化",
+    "domains": [
+      "ai-13"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "distributed-constraint-optimization"
+  },
+  {
+    "en": "Distributed Problem Solving",
+    "zh": "分布式问题求解",
+    "domains": [
+      "ai-13"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "distributed-problem-solving"
+  },
+  {
+    "en": "Agent-Based Modeling",
+    "zh": "基于智能体的建模",
+    "domains": [
+      "ai-13"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "agent-based-modeling"
+  },
+  {
+    "en": "Agent-Based Simulation",
+    "zh": "基于智能体的模拟",
+    "domains": [
+      "ai-13"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "agent-based-simulation"
+  },
+  {
+    "en": "Reactive Agent",
+    "zh": "反应式智能体",
+    "domains": [
+      "ai-ai-agent"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "reactive-agent"
+  },
+  {
+    "en": "Deliberative Agent",
+    "zh": "审慎型智能体",
+    "domains": [
+      "ai-ai-agent"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "deliberative-agent"
+  },
+  {
+    "en": "BDI Agent",
+    "zh": "BDI智能体",
+    "domains": [
+      "ai-ai-agent"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "bdi-agent"
+  },
+  {
+    "en": "Belief-Desire-Intention Model",
+    "zh": "信念-愿望-意图模型",
+    "domains": [
+      "ai-ai-agent"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "belief-desire-intention-model"
+  },
+  {
+    "en": "Agent Architecture",
+    "zh": "智能体架构",
+    "domains": [
+      "ai-ai-agent"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "agent-architecture"
+  },
+  {
+    "en": "Agent Perception",
+    "zh": "智能体感知",
+    "domains": [
+      "ai-ai-agent"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "agent-perception"
+  },
+  {
+    "en": "Agent Action",
+    "zh": "智能体行动",
+    "domains": [
+      "ai-ai-agent"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "agent-action"
+  },
+  {
+    "en": "Agent Goal",
+    "zh": "智能体目标",
+    "domains": [
+      "ai-ai-agent"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "agent-goal"
+  },
+  {
+    "en": "Agent Autonomy",
+    "zh": "智能体自主性",
+    "domains": [
+      "ai-ai-agent"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "agent-autonomy"
+  },
+  {
+    "en": "Agentic Retrieval",
+    "zh": "智能体式检索",
+    "domains": [
+      "ai-rag"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "agentic-retrieval"
+  },
+  {
+    "en": "Agentic RAG",
+    "zh": "智能体式检索增强生成",
+    "domains": [
+      "ai-rag"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "agentic-rag"
+  },
+  {
+    "en": "Corrective RAG",
+    "zh": "纠正式检索增强生成",
+    "domains": [
+      "ai-rag"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "corrective-rag"
+  },
+  {
+    "en": "Self-RAG",
+    "zh": "自反思检索增强生成",
+    "domains": [
+      "ai-rag"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "self-rag"
+  },
+  {
+    "en": "Knowledge Graph RAG",
+    "zh": "知识图谱检索增强生成",
+    "domains": [
+      "ai-rag"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "knowledge-graph-rag"
+  },
+  {
+    "en": "Long-Context Retrieval",
+    "zh": "长上下文检索",
+    "domains": [
+      "ai-rag"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "long-context-retrieval"
+  },
+  {
+    "en": "Retrieval Granularity",
+    "zh": "检索粒度",
+    "domains": [
+      "ai-rag"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "retrieval-granularity"
+  },
+  {
+    "en": "Chunk Overlap",
+    "zh": "分块重叠",
+    "domains": [
+      "ai-rag"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "chunk-overlap"
+  },
+  {
+    "en": "Chunk Size",
+    "zh": "分块大小",
+    "domains": [
+      "ai-rag"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "chunk-size"
+  },
+  {
+    "en": "Parent Document Retriever",
+    "zh": "父文档检索器",
+    "domains": [
+      "ai-rag"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "parent-document-retriever"
+  },
+  {
+    "en": "Multi-Vector Retriever",
+    "zh": "多向量检索器",
+    "domains": [
+      "ai-rag"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "multi-vector-retriever"
+  },
+  {
+    "en": "Self-Query Retriever",
+    "zh": "自查询检索器",
+    "domains": [
+      "ai-rag"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "self-query-retriever"
+  },
+  {
+    "en": "Ensemble Retriever",
+    "zh": "集成检索器",
+    "domains": [
+      "ai-rag"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "ensemble-retriever"
+  },
+  {
+    "en": "Contextual Retrieval",
+    "zh": "上下文检索",
+    "domains": [
+      "ai-rag"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "contextual-retrieval"
+  },
+  {
+    "en": "Late Interaction Retrieval",
+    "zh": "后期交互检索",
+    "domains": [
+      "ai-rag"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "late-interaction-retrieval"
+  },
+  {
+    "en": "Maximal Marginal Relevance",
+    "zh": "最大边际相关性",
+    "domains": [
+      "ai-rag"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "maximal-marginal-relevance"
+  },
+  {
+    "en": "ColBERT",
+    "zh": "ColBERT检索模型",
+    "domains": [
+      "ai-rag"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "colbert"
+  },
+  {
+    "en": "Dense Passage Retrieval",
+    "zh": "稠密段落检索",
+    "domains": [
+      "ai-rag"
+    ],
+    "technologies": [
+      "ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "dense-passage-retrieval"
+  }
+]

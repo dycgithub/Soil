@@ -1,0 +1,971 @@
+[
+  {
+    "en": "Systemically Important Bank",
+    "zh": "系统重要性银行",
+    "domains": [
+      "econ-15"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "systemically-important-bank"
+  },
+  {
+    "en": "Too Big to Fail",
+    "zh": "大而不倒",
+    "domains": [
+      "econ-15"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "too-big-to-fail"
+  },
+  {
+    "en": "Bailout",
+    "zh": "救助",
+    "domains": [
+      "econ-15"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bailout"
+  },
+  {
+    "en": "Bail In",
+    "zh": "纾困",
+    "domains": [
+      "econ-15"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bail-in"
+  },
+  {
+    "en": "Lender of Last Resort",
+    "zh": "最后贷款人",
+    "domains": [
+      "econ-15"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "lender-of-last-resort"
+  },
+  {
+    "en": "Financial Contagion",
+    "zh": "金融传染",
+    "domains": [
+      "econ-15"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "financial-contagion"
+  },
+  {
+    "en": "Credit Crunch",
+    "zh": "信贷紧缩",
+    "domains": [
+      "econ-15"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "credit-crunch"
+  },
+  {
+    "en": "Minsky Moment",
+    "zh": "明斯基时刻",
+    "domains": [
+      "econ-15"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "minsky-moment"
+  },
+  {
+    "en": "Financial Accelerator",
+    "zh": "金融加速器",
+    "domains": [
+      "econ-15"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "financial-accelerator"
+  },
+  {
+    "en": "Underlying Asset",
+    "zh": "标的资产",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "underlying-asset"
+  },
+  {
+    "en": "Forward Contract",
+    "zh": "远期合约",
+    "domains": [
+      "econ-18",
+      "derivatives-math"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "forward-contract"
+  },
+  {
+    "en": "Futures Contract",
+    "zh": "期货合约",
+    "domains": [
+      "econ-18",
+      "derivatives-math"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "futures-contract"
+  },
+  {
+    "en": "Option",
+    "zh": "期权",
+    "domains": [
+      "econ-18",
+      "derivatives-math"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "option"
+  },
+  {
+    "en": "Exotic Option",
+    "zh": "奇异期权",
+    "domains": [
+      "econ-18",
+      "derivatives-math"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "exotic-option"
+  },
+  {
+    "en": "Plain Vanilla Option",
+    "zh": "普通香草期权",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "plain-vanilla-option"
+  },
+  {
+    "en": "Call Option",
+    "zh": "看涨期权",
+    "domains": [
+      "econ-18",
+      "derivatives-math"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "call-option"
+  },
+  {
+    "en": "Put Option",
+    "zh": "看跌期权",
+    "domains": [
+      "econ-18",
+      "derivatives-math"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "put-option"
+  },
+  {
+    "en": "American Option",
+    "zh": "美式期权",
+    "domains": [
+      "econ-18",
+      "derivatives-math"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "american-option"
+  },
+  {
+    "en": "European Option",
+    "zh": "欧式期权",
+    "domains": [
+      "econ-18",
+      "derivatives-math"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "european-option"
+  },
+  {
+    "en": "Bermudan Option",
+    "zh": "百慕大期权",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bermudan-option"
+  },
+  {
+    "en": "Asian Option",
+    "zh": "亚洲期权",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "asian-option"
+  },
+  {
+    "en": "Barrier Option",
+    "zh": "障碍期权",
+    "domains": [
+      "econ-18",
+      "derivatives-math"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "barrier-option"
+  },
+  {
+    "en": "Knock In Option",
+    "zh": "敲入期权",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "knock-in-option"
+  },
+  {
+    "en": "Knock Out Option",
+    "zh": "敲出期权",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "knock-out-option"
+  },
+  {
+    "en": "Binary Option",
+    "zh": "二元期权",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "binary-option"
+  },
+  {
+    "en": "Digital Option",
+    "zh": "数字期权",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "digital-option"
+  },
+  {
+    "en": "Lookback Option",
+    "zh": "回望期权",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "lookback-option"
+  },
+  {
+    "en": "Rainbow Option",
+    "zh": "彩虹期权",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "rainbow-option"
+  },
+  {
+    "en": "Basket Option",
+    "zh": "篮子期权",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "basket-option"
+  },
+  {
+    "en": "Compound Option",
+    "zh": "复合期权",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "compound-option"
+  },
+  {
+    "en": "Chooser Option",
+    "zh": "选择者期权",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "chooser-option"
+  },
+  {
+    "en": "Quanto Option",
+    "zh": "量化调整期权",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "quanto-option"
+  },
+  {
+    "en": "Range Option",
+    "zh": "区间期权",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "range-option"
+  },
+  {
+    "en": "Cliquet Option",
+    "zh": "路径重置期权",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cliquet-option"
+  },
+  {
+    "en": "Spread Option",
+    "zh": "差价期权",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "spread-option"
+  },
+  {
+    "en": "Exchange Option",
+    "zh": "交换期权",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "exchange-option"
+  },
+  {
+    "en": "Real Option",
+    "zh": "实物期权",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "real-option"
+  },
+  {
+    "en": "Employee Stock Option",
+    "zh": "员工股票期权",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "employee-stock-option"
+  },
+  {
+    "en": "Warrant",
+    "zh": "权证",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "warrant"
+  },
+  {
+    "en": "Embedded Option",
+    "zh": "嵌入式期权",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "embedded-option"
+  },
+  {
+    "en": "Option Premium",
+    "zh": "期权费",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "option-premium"
+  },
+  {
+    "en": "Strike Price",
+    "zh": "执行价格",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "strike-price"
+  },
+  {
+    "en": "Exercise Price",
+    "zh": "行权价",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "exercise-price"
+  },
+  {
+    "en": "Maturity",
+    "zh": "到期",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "maturity"
+  },
+  {
+    "en": "In The Money",
+    "zh": "实值",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "in-the-money"
+  },
+  {
+    "en": "At The Money",
+    "zh": "平值",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "at-the-money"
+  },
+  {
+    "en": "Out Of The Money",
+    "zh": "虚值",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "out-of-the-money"
+  },
+  {
+    "en": "Time Value",
+    "zh": "时间价值",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "time-value"
+  },
+  {
+    "en": "Moneyness",
+    "zh": "价内程度",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "moneyness"
+  },
+  {
+    "en": "Profit Diagram",
+    "zh": "盈亏图",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "profit-diagram"
+  },
+  {
+    "en": "Option Chain",
+    "zh": "期权链",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "option-chain"
+  },
+  {
+    "en": "Open Interest",
+    "zh": "未平仓合约",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "open-interest"
+  },
+  {
+    "en": "Settlement",
+    "zh": "结算",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "settlement"
+  },
+  {
+    "en": "Physical Settlement",
+    "zh": "实物交割",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "physical-settlement"
+  },
+  {
+    "en": "Cash Settlement",
+    "zh": "现金结算",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cash-settlement"
+  },
+  {
+    "en": "Delivery Date",
+    "zh": "交割日",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "delivery-date"
+  },
+  {
+    "en": "Initial Margin",
+    "zh": "初始保证金",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "initial-margin"
+  },
+  {
+    "en": "Maintenance Margin",
+    "zh": "维持保证金",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "maintenance-margin"
+  },
+  {
+    "en": "Variation Margin",
+    "zh": "变动保证金",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "variation-margin"
+  },
+  {
+    "en": "Mark To Market",
+    "zh": "盯市",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "mark-to-market"
+  },
+  {
+    "en": "Daily Settlement",
+    "zh": "每日结算",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "daily-settlement"
+  },
+  {
+    "en": "Clearing House",
+    "zh": "清算所",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "clearing-house"
+  },
+  {
+    "en": "Central Counterparty",
+    "zh": "中央对手方",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "central-counterparty"
+  },
+  {
+    "en": "Novation",
+    "zh": "更替",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "novation"
+  },
+  {
+    "en": "Netting",
+    "zh": "净额结算",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "netting"
+  },
+  {
+    "en": "Closeout Netting",
+    "zh": "终止净额结算",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "closeout-netting"
+  },
+  {
+    "en": "Default Fund",
+    "zh": "违约基金",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "default-fund"
+  },
+  {
+    "en": "Haircut",
+    "zh": "折扣率",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "haircut"
+  },
+  {
+    "en": "Margining",
+    "zh": "保证金管理",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "margining"
+  },
+  {
+    "en": "Cross Margin",
+    "zh": "跨品种保证金",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cross-margin"
+  },
+  {
+    "en": "Portfolio Margin",
+    "zh": "投资组合保证金",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "portfolio-margin"
+  },
+  {
+    "en": "SPAN Margin",
+    "zh": "SPAN保证金",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "span-margin"
+  },
+  {
+    "en": "Futures Basis",
+    "zh": "期货基差",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "futures-basis"
+  },
+  {
+    "en": "Basis Point",
+    "zh": "基点",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "basis-point"
+  },
+  {
+    "en": "Basis Trading",
+    "zh": "基差交易",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "basis-trading"
+  },
+  {
+    "en": "Contango",
+    "zh": "期货升水",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "contango"
+  },
+  {
+    "en": "Backwardation",
+    "zh": "期货贴水",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "backwardation"
+  },
+  {
+    "en": "Convenience Yield",
+    "zh": "便利收益",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "convenience-yield"
+  },
+  {
+    "en": "Cost Of Carry",
+    "zh": "持有成本",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cost-of-carry"
+  },
+  {
+    "en": "Reverse Cash And Carry",
+    "zh": "反向现金套利",
+    "domains": [
+      "econ-18"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "reverse-cash-and-carry"
+  }
+]

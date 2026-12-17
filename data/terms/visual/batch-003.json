@@ -1,0 +1,1033 @@
+[
+  {
+    "en": "Splat Map",
+    "zh": "地形混合权重图",
+    "domains": [
+      "visual-52"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "splat-map"
+  },
+  {
+    "en": "Terrain Tile",
+    "zh": "地形区块",
+    "domains": [
+      "visual-52"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "terrain-tile"
+  },
+  {
+    "en": "Terrain Layer",
+    "zh": "地形层",
+    "domains": [
+      "visual-52"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "terrain-layer"
+  },
+  {
+    "en": "Hydraulic Erosion",
+    "zh": "水力侵蚀",
+    "domains": [
+      "visual-52",
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "3d",
+      "map-generation"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "hydraulic-erosion"
+  },
+  {
+    "en": "Thermal Erosion",
+    "zh": "热力侵蚀",
+    "domains": [
+      "visual-52",
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "3d",
+      "map-generation"
+    ],
+    "types": [
+      "concept",
+      "technique"
+    ],
+    "aliases": [
+      "Thermal Erosion Simulation"
+    ],
+    "id": "thermal-erosion"
+  },
+  {
+    "en": "Sediment Deposition",
+    "zh": "泥沙沉积",
+    "domains": [
+      "visual-52"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "sediment-deposition"
+  },
+  {
+    "en": "Slope Mask",
+    "zh": "坡度遮罩",
+    "domains": [
+      "visual-52",
+      "graphics-20"
+    ],
+    "technologies": [
+      "3d",
+      "shader",
+      "procedural-generation"
+    ],
+    "types": [
+      "concept",
+      "technique"
+    ],
+    "id": "slope-mask"
+  },
+  {
+    "en": "Contour Map",
+    "zh": "等高线图",
+    "domains": [
+      "visual-52"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "contour-map"
+  },
+  {
+    "en": "Mesa",
+    "zh": "平顶山",
+    "domains": [
+      "visual-53"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "mesa"
+  },
+  {
+    "en": "Butte",
+    "zh": "孤丘",
+    "domains": [
+      "visual-53"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "butte"
+  },
+  {
+    "en": "Escarpment",
+    "zh": "陡崖",
+    "domains": [
+      "visual-53"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "escarpment"
+  },
+  {
+    "en": "Outcrop",
+    "zh": "露头",
+    "domains": [
+      "visual-53"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "outcrop"
+  },
+  {
+    "en": "Talus",
+    "zh": "岩屑坡",
+    "domains": [
+      "visual-53"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "talus"
+  },
+  {
+    "en": "Karst",
+    "zh": "喀斯特",
+    "domains": [
+      "visual-53"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "karst"
+  },
+  {
+    "en": "Sinkhole",
+    "zh": "落水洞",
+    "domains": [
+      "visual-53"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sinkhole"
+  },
+  {
+    "en": "Canyon",
+    "zh": "峡谷",
+    "domains": [
+      "visual-53"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "canyon"
+  },
+  {
+    "en": "Ravine",
+    "zh": "沟壑",
+    "domains": [
+      "visual-53"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ravine"
+  },
+  {
+    "en": "Gully",
+    "zh": "冲沟",
+    "domains": [
+      "visual-53"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "gully"
+  },
+  {
+    "en": "Alluvial Fan",
+    "zh": "冲积扇",
+    "domains": [
+      "visual-53"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "alluvial-fan"
+  },
+  {
+    "en": "Delta",
+    "zh": "三角洲",
+    "domains": [
+      "visual-53"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "delta"
+  },
+  {
+    "en": "River Meander",
+    "zh": "河曲",
+    "domains": [
+      "visual-53"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "river-meander"
+  },
+  {
+    "en": "Oxbow Lake",
+    "zh": "牛轭湖",
+    "domains": [
+      "visual-53"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "oxbow-lake"
+  },
+  {
+    "en": "Fjord",
+    "zh": "峡湾",
+    "domains": [
+      "visual-53"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "fjord"
+  },
+  {
+    "en": "Moraine",
+    "zh": "冰碛垄",
+    "domains": [
+      "visual-53"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "moraine"
+  },
+  {
+    "en": "Glacial Cirque",
+    "zh": "冰斗",
+    "domains": [
+      "visual-53"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "glacial-cirque"
+  },
+  {
+    "en": "Caldera",
+    "zh": "破火山口",
+    "domains": [
+      "visual-53"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "caldera"
+  },
+  {
+    "en": "Lava Tube",
+    "zh": "熔岩管",
+    "domains": [
+      "visual-53"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "lava-tube"
+  },
+  {
+    "en": "Atoll",
+    "zh": "环礁",
+    "domains": [
+      "visual-53"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "atoll"
+  },
+  {
+    "en": "Lagoon",
+    "zh": "潟湖",
+    "domains": [
+      "visual-53"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "lagoon"
+  },
+  {
+    "en": "Sandbar",
+    "zh": "沙洲",
+    "domains": [
+      "visual-53"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sandbar"
+  },
+  {
+    "en": "Dune",
+    "zh": "沙丘",
+    "domains": [
+      "visual-53"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "dune"
+  },
+  {
+    "en": "Badlands",
+    "zh": "劣地",
+    "domains": [
+      "visual-53"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "badlands"
+  },
+  {
+    "en": "Stalactite",
+    "zh": "钟乳石",
+    "domains": [
+      "visual-53"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "stalactite"
+  },
+  {
+    "en": "Stalagmite",
+    "zh": "石笋",
+    "domains": [
+      "visual-53"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "stalagmite"
+  },
+  {
+    "en": "Canopy Layer",
+    "zh": "林冠层",
+    "domains": [
+      "visual-54"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "canopy-layer"
+  },
+  {
+    "en": "Understory",
+    "zh": "林下层",
+    "domains": [
+      "visual-54"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "understory"
+  },
+  {
+    "en": "Ground Cover",
+    "zh": "地被植物",
+    "domains": [
+      "visual-54"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ground-cover"
+  },
+  {
+    "en": "Coppice",
+    "zh": "萌生林",
+    "domains": [
+      "visual-54"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "coppice"
+  },
+  {
+    "en": "Mangrove",
+    "zh": "红树林",
+    "domains": [
+      "visual-54"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "mangrove"
+  },
+  {
+    "en": "Liana",
+    "zh": "木质藤本",
+    "domains": [
+      "visual-54"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "liana"
+  },
+  {
+    "en": "Epiphyte",
+    "zh": "附生植物",
+    "domains": [
+      "visual-54"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "epiphyte"
+  },
+  {
+    "en": "Lichen",
+    "zh": "地衣",
+    "domains": [
+      "visual-54"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "lichen"
+  },
+  {
+    "en": "Fern",
+    "zh": "蕨类植物",
+    "domains": [
+      "visual-54"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "fern"
+  },
+  {
+    "en": "Succulent",
+    "zh": "多肉植物",
+    "domains": [
+      "visual-54"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "succulent"
+  },
+  {
+    "en": "Conifer",
+    "zh": "针叶树",
+    "domains": [
+      "visual-54"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "conifer"
+  },
+  {
+    "en": "Deciduous Tree",
+    "zh": "落叶树",
+    "domains": [
+      "visual-54"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "deciduous-tree"
+  },
+  {
+    "en": "Buttress Root",
+    "zh": "板根",
+    "domains": [
+      "visual-54"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "buttress-root"
+  },
+  {
+    "en": "Aerial Root",
+    "zh": "气生根",
+    "domains": [
+      "visual-54"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "aerial-root"
+  },
+  {
+    "en": "Phyllotaxis",
+    "zh": "叶序",
+    "domains": [
+      "visual-54"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "phyllotaxis"
+  },
+  {
+    "en": "Biome",
+    "zh": "生物群系",
+    "domains": [
+      "visual-55",
+      "gamedesign-107"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "biome"
+  },
+  {
+    "en": "Ecotone",
+    "zh": "生态交错带",
+    "domains": [
+      "visual-55"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ecotone"
+  },
+  {
+    "en": "Ecological Niche",
+    "zh": "生态位",
+    "domains": [
+      "visual-55",
+      "ecology"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ecological-niche"
+  },
+  {
+    "en": "Succession",
+    "zh": "生态演替",
+    "domains": [
+      "visual-55",
+      "ecology"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "succession"
+  },
+  {
+    "en": "Trophic Level",
+    "zh": "营养级",
+    "domains": [
+      "visual-55",
+      "ecology"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "trophic-level"
+  },
+  {
+    "en": "Food Web",
+    "zh": "食物网",
+    "domains": [
+      "visual-55",
+      "ecology"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "food-web"
+  },
+  {
+    "en": "Symbiosis",
+    "zh": "共生",
+    "domains": [
+      "visual-55",
+      "biology"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "symbiosis"
+  },
+  {
+    "en": "Parasitism",
+    "zh": "寄生",
+    "domains": [
+      "visual-55"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "parasitism"
+  },
+  {
+    "en": "Mutualism",
+    "zh": "互利共生",
+    "domains": [
+      "visual-55",
+      "ecology"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "mutualism"
+  },
+  {
+    "en": "Keystone Species",
+    "zh": "关键种",
+    "domains": [
+      "visual-55",
+      "ecology"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "keystone-species"
+  },
+  {
+    "en": "Invasive Species",
+    "zh": "入侵物种",
+    "domains": [
+      "visual-55",
+      "ecology"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "invasive-species"
+  },
+  {
+    "en": "Habitat Fragmentation",
+    "zh": "栖息地破碎化",
+    "domains": [
+      "visual-55"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "habitat-fragmentation"
+  },
+  {
+    "en": "Environmental Storytelling",
+    "zh": "环境叙事",
+    "domains": [
+      "visual-56",
+      "gamedesign-35"
+    ],
+    "technologies": [],
+    "types": [
+      "concept",
+      "game-tag"
+    ],
+    "id": "environmental-storytelling"
+  },
+  {
+    "en": "Visual Storytelling",
+    "zh": "视觉叙事",
+    "domains": [
+      "visual-56"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "visual-storytelling"
+  },
+  {
+    "en": "Environmental Clue",
+    "zh": "环境线索",
+    "domains": [
+      "visual-56",
+      "gamedesign-114"
+    ],
+    "technologies": [],
+    "types": [
+      "concept",
+      "technique"
+    ],
+    "aliases": [
+      "Environmental Cue"
+    ],
+    "id": "environmental-clue"
+  },
+  {
+    "en": "Wear Pattern",
+    "zh": "磨损分布",
+    "domains": [
+      "visual-56"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "wear-pattern"
+  },
+  {
+    "en": "Footprint",
+    "zh": "足迹",
+    "domains": [
+      "visual-56",
+      "gamedesign-97"
+    ],
+    "technologies": [],
+    "types": [
+      "concept",
+      "visual-effect"
+    ],
+    "aliases": [
+      "Footprints"
+    ],
+    "id": "footprint"
+  },
+  {
+    "en": "Graffiti",
+    "zh": "涂鸦",
+    "domains": [
+      "visual-56"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "graffiti"
+  },
+  {
+    "en": "Ruins",
+    "zh": "遗迹",
+    "domains": [
+      "visual-56"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ruins"
+  },
+  {
+    "en": "Abandoned Settlement",
+    "zh": "废弃聚落",
+    "domains": [
+      "visual-56"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "abandoned-settlement"
+  },
+  {
+    "en": "Box Modeling",
+    "zh": "盒式建模",
+    "domains": [
+      "visual-57"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "box-modeling"
+  },
+  {
+    "en": "Polygon Modeling",
+    "zh": "多边形建模",
+    "domains": [
+      "visual-57"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "polygon-modeling"
+  },
+  {
+    "en": "Spline Modeling",
+    "zh": "样条建模",
+    "domains": [
+      "visual-57"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "spline-modeling"
+  },
+  {
+    "en": "Surface Modeling",
+    "zh": "曲面建模",
+    "domains": [
+      "visual-57"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "surface-modeling"
+  },
+  {
+    "en": "Hard Surface Modeling",
+    "zh": "硬表面建模",
+    "domains": [
+      "visual-57"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "hard-surface-modeling"
+  },
+  {
+    "en": "Subdivision Modeling",
+    "zh": "细分建模",
+    "domains": [
+      "visual-57"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "subdivision-modeling"
+  },
+  {
+    "en": "Extrusion",
+    "zh": "挤出",
+    "domains": [
+      "visual-57"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "extrusion"
+  },
+  {
+    "en": "Inset",
+    "zh": "内插面",
+    "domains": [
+      "visual-57"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "inset"
+  },
+  {
+    "en": "Bevel",
+    "zh": "倒棱",
+    "domains": [
+      "visual-57"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "bevel"
+  },
+  {
+    "en": "Bridge Edge Loops",
+    "zh": "桥接循环边",
+    "domains": [
+      "visual-57"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "bridge-edge-loops"
+  },
+  {
+    "en": "Loop Cut",
+    "zh": "环切",
+    "domains": [
+      "visual-57"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "loop-cut"
+  }
+]

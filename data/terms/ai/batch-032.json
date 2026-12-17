@@ -1,0 +1,1108 @@
+[
+  {
+    "en": "SIFT Descriptor",
+    "zh": "SIFT描述子",
+    "domains": [
+      "ai-81"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "sift-descriptor"
+  },
+  {
+    "en": "SURF Descriptor",
+    "zh": "SURF描述子",
+    "domains": [
+      "ai-81"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "surf-descriptor"
+  },
+  {
+    "en": "LATCH Descriptor",
+    "zh": "LATCH描述子",
+    "domains": [
+      "ai-81"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "latch-descriptor"
+  },
+  {
+    "en": "LUCID Descriptor",
+    "zh": "LUCID描述子",
+    "domains": [
+      "ai-81"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "lucid-descriptor"
+  },
+  {
+    "en": "MROGH Descriptor",
+    "zh": "MROGH描述子",
+    "domains": [
+      "ai-81"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "mrogh-descriptor"
+  },
+  {
+    "en": "RootSIFT Descriptor",
+    "zh": "RootSIFT描述子",
+    "domains": [
+      "ai-81"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "rootsift-descriptor"
+  },
+  {
+    "en": "Pyramid SIFT",
+    "zh": "金字塔SIFT",
+    "domains": [
+      "ai-81"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "pyramid-sift"
+  },
+  {
+    "en": "Affine-SIFT",
+    "zh": "仿射SIFT",
+    "domains": [
+      "ai-81"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "affine-sift"
+  },
+  {
+    "en": "Dense SIFT",
+    "zh": "密集SIFT",
+    "domains": [
+      "ai-81"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "dense-sift"
+  },
+  {
+    "en": "Color SIFT",
+    "zh": "彩色SIFT",
+    "domains": [
+      "ai-81"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "color-sift"
+  },
+  {
+    "en": "Orientation Histogram",
+    "zh": "方向直方图",
+    "domains": [
+      "ai-81"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "orientation-histogram"
+  },
+  {
+    "en": "Dominant Orientation",
+    "zh": "主导方向",
+    "domains": [
+      "ai-81"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "dominant-orientation"
+  },
+  {
+    "en": "Descriptor Normalization",
+    "zh": "描述子归一化",
+    "domains": [
+      "ai-81"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "descriptor-normalization"
+  },
+  {
+    "en": "Descriptor Quantization",
+    "zh": "描述子量化",
+    "domains": [
+      "ai-81"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "descriptor-quantization"
+  },
+  {
+    "en": "Descriptor Dimensionality",
+    "zh": "描述子维度",
+    "domains": [
+      "ai-81"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "descriptor-dimensionality"
+  },
+  {
+    "en": "Descriptor Matching",
+    "zh": "描述子匹配",
+    "domains": [
+      "ai-81"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "descriptor-matching"
+  },
+  {
+    "en": "Chi-Square Distance",
+    "zh": "卡方距离",
+    "domains": [
+      "ai-81"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "chi-square-distance"
+  },
+  {
+    "en": "Mahalanobis Distance",
+    "zh": "马氏距离",
+    "domains": [
+      "ai-81"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "mahalanobis-distance"
+  },
+  {
+    "en": "Cosine Distance",
+    "zh": "余弦距离",
+    "domains": [
+      "ai-81"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "cosine-distance"
+  },
+  {
+    "en": "Earth Mover's Distance",
+    "zh": "推土机距离",
+    "domains": [
+      "ai-81"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "earth-mover-s-distance"
+  },
+  {
+    "en": "Hausdorff Distance",
+    "zh": "豪斯多夫距离",
+    "domains": [
+      "ai-81"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "hausdorff-distance"
+  },
+  {
+    "en": "Chamfer Distance",
+    "zh": "倒角距离",
+    "domains": [
+      "ai-81"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "chamfer-distance"
+  },
+  {
+    "en": "Brute-Force Matching",
+    "zh": "暴力匹配",
+    "domains": [
+      "ai-81"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "brute-force-matching"
+  },
+  {
+    "en": "Approximate Nearest Neighbor",
+    "zh": "近似最近邻",
+    "domains": [
+      "ai-81"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "approximate-nearest-neighbor"
+  },
+  {
+    "en": "Ball Tree",
+    "zh": "球树",
+    "domains": [
+      "ai-81"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "ball-tree"
+  },
+  {
+    "en": "FLANN",
+    "zh": "快速最近邻库",
+    "domains": [
+      "ai-81"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "flann"
+  },
+  {
+    "en": "Cross-Check Matching",
+    "zh": "交叉检查匹配",
+    "domains": [
+      "ai-81"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "cross-check-matching"
+  },
+  {
+    "en": "Mutual Nearest Neighbor",
+    "zh": "互为最近邻",
+    "domains": [
+      "ai-81"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "mutual-nearest-neighbor"
+  },
+  {
+    "en": "Geometric Verification",
+    "zh": "几何验证",
+    "domains": [
+      "ai-81"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "geometric-verification"
+  },
+  {
+    "en": "MLESAC",
+    "zh": "MLESAC算法",
+    "domains": [
+      "ai-81"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "mlesac"
+  },
+  {
+    "en": "PROSAC",
+    "zh": "PROSAC算法",
+    "domains": [
+      "ai-81"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "prosac"
+  },
+  {
+    "en": "LMedS",
+    "zh": "最小中值平方",
+    "domains": [
+      "ai-81"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "lmeds"
+  },
+  {
+    "en": "Homography Estimation",
+    "zh": "单应性估计",
+    "domains": [
+      "ai-81"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "homography-estimation"
+  },
+  {
+    "en": "Fundamental Matrix Estimation",
+    "zh": "基础矩阵估计",
+    "domains": [
+      "ai-81"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "fundamental-matrix-estimation"
+  },
+  {
+    "en": "Essential Matrix Estimation",
+    "zh": "本质矩阵估计",
+    "domains": [
+      "ai-81"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "essential-matrix-estimation"
+  },
+  {
+    "en": "Affine Transformation Estimation",
+    "zh": "仿射变换估计",
+    "domains": [
+      "ai-81"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "affine-transformation-estimation"
+  },
+  {
+    "en": "Model Fitting",
+    "zh": "模型拟合",
+    "domains": [
+      "ai-81"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "model-fitting"
+  },
+  {
+    "en": "Outlier Rejection",
+    "zh": "外点剔除",
+    "domains": [
+      "ai-81"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "outlier-rejection"
+  },
+  {
+    "en": "Inlier Detection",
+    "zh": "内点检测",
+    "domains": [
+      "ai-81"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "inlier-detection"
+  },
+  {
+    "en": "Consensus Set",
+    "zh": "一致集",
+    "domains": [
+      "ai-81"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "consensus-set"
+  },
+  {
+    "en": "Symmetric Transfer Error",
+    "zh": "对称传输误差",
+    "domains": [
+      "ai-81"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "symmetric-transfer-error"
+  },
+  {
+    "en": "Sampson Error",
+    "zh": "Sampson误差",
+    "domains": [
+      "ai-81"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "sampson-error"
+  },
+  {
+    "en": "Feature Track",
+    "zh": "特征轨迹",
+    "domains": [
+      "ai-81"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "feature-track"
+  },
+  {
+    "en": "Feature Trajectory",
+    "zh": "特征轨迹线",
+    "domains": [
+      "ai-81"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "feature-trajectory"
+  },
+  {
+    "en": "Correspondence Graph",
+    "zh": "对应图",
+    "domains": [
+      "ai-81"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "correspondence-graph"
+  },
+  {
+    "en": "Match Graph",
+    "zh": "匹配图",
+    "domains": [
+      "ai-81"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "match-graph"
+  },
+  {
+    "en": "Track Graph",
+    "zh": "跟踪图",
+    "domains": [
+      "ai-81"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "track-graph"
+  },
+  {
+    "en": "Feature Aggregation",
+    "zh": "特征聚合",
+    "domains": [
+      "ai-81"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "feature-aggregation"
+  },
+  {
+    "en": "Feature Pooling",
+    "zh": "特征池化",
+    "domains": [
+      "ai-81"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "feature-pooling"
+  },
+  {
+    "en": "Feature Selection",
+    "zh": "特征选择",
+    "domains": [
+      "ai-81"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "feature-selection"
+  },
+  {
+    "en": "Feature Fusion",
+    "zh": "特征融合",
+    "domains": [
+      "ai-81"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "feature-fusion"
+  },
+  {
+    "en": "Feature Encoding",
+    "zh": "特征编码",
+    "domains": [
+      "ai-81"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "feature-encoding"
+  },
+  {
+    "en": "Feature Whitening",
+    "zh": "特征白化",
+    "domains": [
+      "ai-81"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "feature-whitening"
+  },
+  {
+    "en": "PCA Whitening",
+    "zh": "PCA白化",
+    "domains": [
+      "ai-81"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "pca-whitening"
+  },
+  {
+    "en": "ZCA Whitening",
+    "zh": "ZCA白化",
+    "domains": [
+      "ai-81"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "zca-whitening"
+  },
+  {
+    "en": "Fisher Vector",
+    "zh": "费舍尔向量",
+    "domains": [
+      "ai-81"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "fisher-vector"
+  },
+  {
+    "en": "VLAD Encoding",
+    "zh": "VLAD编码",
+    "domains": [
+      "ai-81"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "vlad-encoding"
+  },
+  {
+    "en": "Bag of Visual Words",
+    "zh": "视觉词袋",
+    "domains": [
+      "ai-81"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "bag-of-visual-words"
+  },
+  {
+    "en": "Visual Vocabulary",
+    "zh": "视觉词汇表",
+    "domains": [
+      "ai-81"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "visual-vocabulary"
+  },
+  {
+    "en": "Codebook Learning",
+    "zh": "码本学习",
+    "domains": [
+      "ai-81"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "codebook-learning"
+  },
+  {
+    "en": "Spatial Pyramid Matching",
+    "zh": "空间金字塔匹配",
+    "domains": [
+      "ai-81"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "spatial-pyramid-matching"
+  },
+  {
+    "en": "Sliding Window Detection",
+    "zh": "滑动窗口检测",
+    "domains": [
+      "ai-86"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "sliding-window-detection"
+  },
+  {
+    "en": "Region Proposal",
+    "zh": "区域提议",
+    "domains": [
+      "ai-86"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "region-proposal"
+  },
+  {
+    "en": "Objectness",
+    "zh": "目标性",
+    "domains": [
+      "ai-86"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "objectness"
+  },
+  {
+    "en": "Anchor-Free Detection",
+    "zh": "无锚框检测",
+    "domains": [
+      "ai-86"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "anchor-free-detection"
+  },
+  {
+    "en": "Cascade Detection",
+    "zh": "级联检测",
+    "domains": [
+      "ai-86"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "cascade-detection"
+  },
+  {
+    "en": "Deformable Part Model",
+    "zh": "可变形部件模型",
+    "domains": [
+      "ai-86"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "deformable-part-model"
+  },
+  {
+    "en": "Haar Cascade",
+    "zh": "哈尔级联",
+    "domains": [
+      "ai-86"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "haar-cascade"
+  },
+  {
+    "en": "HOG Detector",
+    "zh": "HOG检测器",
+    "domains": [
+      "ai-86"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "hog-detector"
+  },
+  {
+    "en": "Viola-Jones Detector",
+    "zh": "Viola-Jones检测器",
+    "domains": [
+      "ai-86"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "viola-jones-detector"
+  },
+  {
+    "en": "Face Detector",
+    "zh": "人脸检测器",
+    "domains": [
+      "ai-86"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "face-detector"
+  },
+  {
+    "en": "Pedestrian Detector",
+    "zh": "行人检测器",
+    "domains": [
+      "ai-86"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "pedestrian-detector"
+  },
+  {
+    "en": "Vehicle Detector",
+    "zh": "车辆检测器",
+    "domains": [
+      "ai-86"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "vehicle-detector"
+  },
+  {
+    "en": "Object Proposal",
+    "zh": "目标提议",
+    "domains": [
+      "ai-86"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "object-proposal"
+  },
+  {
+    "en": "Proposal Network",
+    "zh": "提议网络",
+    "domains": [
+      "ai-86"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "proposal-network"
+  },
+  {
+    "en": "R-FCN",
+    "zh": "R-FCN网络",
+    "domains": [
+      "ai-86"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "r-fcn"
+  },
+  {
+    "en": "SSD Detector",
+    "zh": "SSD检测器",
+    "domains": [
+      "ai-86"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "ssd-detector"
+  },
+  {
+    "en": "YOLO Detector",
+    "zh": "YOLO检测器",
+    "domains": [
+      "ai-86"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "yolo-detector"
+  },
+  {
+    "en": "ExtremeNet",
+    "zh": "ExtremeNet检测器",
+    "domains": [
+      "ai-86"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "extremenet"
+  }
+]

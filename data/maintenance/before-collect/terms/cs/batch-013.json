@@ -1,0 +1,1122 @@
+[
+  {
+    "en": "Tokenizer",
+    "zh": "分词器",
+    "domains": [
+      "cs-23"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "tokenizer"
+  },
+  {
+    "en": "Scanner",
+    "zh": "扫描器",
+    "domains": [
+      "cs-23"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "scanner"
+  },
+  {
+    "en": "Parser",
+    "zh": "语法分析器",
+    "domains": [
+      "cs-23"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "parser"
+  },
+  {
+    "en": "Packrat Parsing",
+    "zh": "Packrat解析",
+    "domains": [
+      "cs-23"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "packrat-parsing"
+  },
+  {
+    "en": "Earley Parser",
+    "zh": "Earley解析器",
+    "domains": [
+      "cs-23"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "earley-parser"
+  },
+  {
+    "en": "CYK Algorithm",
+    "zh": "CYK算法",
+    "domains": [
+      "cs-23"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cyk-algorithm"
+  },
+  {
+    "en": "Operator Precedence Parser",
+    "zh": "运算符优先解析器",
+    "domains": [
+      "cs-23"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "operator-precedence-parser"
+  },
+  {
+    "en": "Shift Reduce Parsing",
+    "zh": "移进归约解析",
+    "domains": [
+      "cs-23"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "shift-reduce-parsing"
+  },
+  {
+    "en": "GLR Parser",
+    "zh": "GLR解析器",
+    "domains": [
+      "cs-23"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "glr-parser"
+  },
+  {
+    "en": "Parse Tree",
+    "zh": "解析树",
+    "domains": [
+      "cs-23"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "parse-tree"
+  },
+  {
+    "en": "Concrete Syntax Tree",
+    "zh": "具体语法树",
+    "domains": [
+      "cs-23"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "concrete-syntax-tree"
+  },
+  {
+    "en": "Abstract Syntax Tree",
+    "zh": "抽象语法树",
+    "domains": [
+      "cs-23"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "abstract-syntax-tree"
+  },
+  {
+    "en": "Grammar Ambiguity",
+    "zh": "文法歧义",
+    "domains": [
+      "cs-23"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "grammar-ambiguity"
+  },
+  {
+    "en": "Left Recursion",
+    "zh": "左递归",
+    "domains": [
+      "cs-23"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "left-recursion"
+  },
+  {
+    "en": "Left Factoring",
+    "zh": "左因子提取",
+    "domains": [
+      "cs-23"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "left-factoring"
+  },
+  {
+    "en": "FIRST Set",
+    "zh": "FIRST集合",
+    "domains": [
+      "cs-23"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "first-set"
+  },
+  {
+    "en": "FOLLOW Set",
+    "zh": "FOLLOW集合",
+    "domains": [
+      "cs-23"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "follow-set"
+  },
+  {
+    "en": "Code Point",
+    "zh": "码点",
+    "domains": [
+      "cs-23"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "code-point"
+  },
+  {
+    "en": "Filesystem Quota",
+    "zh": "文件系统配额",
+    "domains": [
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "filesystem-quota"
+  },
+  {
+    "en": "Disk Scheduler",
+    "zh": "磁盘调度器",
+    "domains": [
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "disk-scheduler"
+  },
+  {
+    "en": "Device Mapper",
+    "zh": "设备映射器",
+    "domains": [
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "device-mapper"
+  },
+  {
+    "en": "Logical Volume",
+    "zh": "逻辑卷",
+    "domains": [
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "logical-volume"
+  },
+  {
+    "en": "Volume Snapshot",
+    "zh": "卷快照",
+    "domains": [
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "volume-snapshot"
+  },
+  {
+    "en": "Mount Option",
+    "zh": "挂载选项",
+    "domains": [
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "mount-option"
+  },
+  {
+    "en": "Read Only Mount",
+    "zh": "只读挂载",
+    "domains": [
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "read-only-mount"
+  },
+  {
+    "en": "Cache Cluster",
+    "zh": "缓存集群",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cache-cluster"
+  },
+  {
+    "en": "Cache Shard",
+    "zh": "缓存分片",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cache-shard"
+  },
+  {
+    "en": "Cache Keyspace",
+    "zh": "缓存键空间",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cache-keyspace"
+  },
+  {
+    "en": "Cache Eviction",
+    "zh": "缓存驱逐",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cache-eviction"
+  },
+  {
+    "en": "Cache Stampede",
+    "zh": "缓存击穿",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cache-stampede"
+  },
+  {
+    "en": "Cache Penetration",
+    "zh": "缓存穿透",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cache-penetration"
+  },
+  {
+    "en": "Cache Avalanche",
+    "zh": "缓存雪崩",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cache-avalanche"
+  },
+  {
+    "en": "Hot Key",
+    "zh": "热点键",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "hot-key"
+  },
+  {
+    "en": "Consistent Hash Ring",
+    "zh": "一致性哈希环",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "consistent-hash-ring"
+  },
+  {
+    "en": "Service Mesh",
+    "zh": "服务网格",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "service-mesh"
+  },
+  {
+    "en": "Sidecar Proxy",
+    "zh": "边车代理",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "sidecar-proxy"
+  },
+  {
+    "en": "Control Plane",
+    "zh": "控制平面",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "control-plane"
+  },
+  {
+    "en": "Data Plane",
+    "zh": "数据平面",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "data-plane"
+  },
+  {
+    "en": "Traffic Policy",
+    "zh": "流量策略",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "traffic-policy"
+  },
+  {
+    "en": "mTLS Mutual Authentication",
+    "zh": "双向TLS认证",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "mtls-mutual-authentication"
+  },
+  {
+    "en": "Circuit Breaker Policy",
+    "zh": "断路器策略",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "circuit-breaker-policy"
+  },
+  {
+    "en": "Service Introspection",
+    "zh": "服务自省",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "service-introspection"
+  },
+  {
+    "en": "OpenTelemetry Collector",
+    "zh": "OpenTelemetry采集器",
+    "domains": [
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "opentelemetry-collector"
+  },
+  {
+    "en": "Trace Exporter",
+    "zh": "追踪导出器",
+    "domains": [
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "trace-exporter"
+  },
+  {
+    "en": "Span Processor",
+    "zh": "跨度处理器",
+    "domains": [
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "span-processor"
+  },
+  {
+    "en": "Resource Attribute",
+    "zh": "资源属性",
+    "domains": [
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "resource-attribute"
+  },
+  {
+    "en": "Baggage Propagation",
+    "zh": "行李传播",
+    "domains": [
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "baggage-propagation"
+  },
+  {
+    "en": "Trace Parent",
+    "zh": "追踪父级",
+    "domains": [
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "trace-parent"
+  },
+  {
+    "en": "Sampling Decision",
+    "zh": "采样决策",
+    "domains": [
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "sampling-decision"
+  },
+  {
+    "en": "Exemplar",
+    "zh": "示例关联",
+    "domains": [
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "exemplar"
+  },
+  {
+    "en": "Observability Pipeline",
+    "zh": "可观测性管线",
+    "domains": [
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "observability-pipeline"
+  },
+  {
+    "en": "Load Balancer Scheduler",
+    "zh": "负载均衡调度器",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "load-balancer-scheduler"
+  },
+  {
+    "en": "Weighted Round Robin",
+    "zh": "加权轮询",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "weighted-round-robin"
+  },
+  {
+    "en": "Least Connections",
+    "zh": "最少连接",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "least-connections"
+  },
+  {
+    "en": "Power Of Two Choices",
+    "zh": "二选一负载",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "power-of-two-choices"
+  },
+  {
+    "en": "Consistent Hash Routing",
+    "zh": "一致性哈希路由",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "consistent-hash-routing"
+  },
+  {
+    "en": "Latency Aware Routing",
+    "zh": "延迟感知路由",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "latency-aware-routing"
+  },
+  {
+    "en": "Capacity Aware Scheduling",
+    "zh": "容量感知调度",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "capacity-aware-scheduling"
+  },
+  {
+    "en": "Bin Packing Scheduler",
+    "zh": "装箱调度器",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "bin-packing-scheduler"
+  },
+  {
+    "en": "Gang Scheduling",
+    "zh": "整体调度",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gang-scheduling"
+  },
+  {
+    "en": "Fair Share Scheduling",
+    "zh": "公平份额调度",
+    "domains": [
+      "cs-35"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "fair-share-scheduling"
+  },
+  {
+    "en": "Preemptive Scheduling",
+    "zh": "抢占式调度",
+    "domains": [
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "preemptive-scheduling"
+  },
+  {
+    "en": "Cooperative Scheduling",
+    "zh": "协作式调度",
+    "domains": [
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cooperative-scheduling"
+  },
+  {
+    "en": "First Come First Served",
+    "zh": "先来先服务",
+    "domains": [
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "first-come-first-served"
+  },
+  {
+    "en": "Shortest Remaining Time",
+    "zh": "最短剩余时间",
+    "domains": [
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "shortest-remaining-time"
+  },
+  {
+    "en": "Multilevel Queue",
+    "zh": "多级队列",
+    "domains": [
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "multilevel-queue"
+  },
+  {
+    "en": "Dispatcher",
+    "zh": "调度分派器",
+    "domains": [
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "dispatcher"
+  },
+  {
+    "en": "Aging",
+    "zh": "老化",
+    "domains": [
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "aging"
+  },
+  {
+    "en": "Monitor",
+    "zh": "监视器",
+    "domains": [
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "monitor"
+  },
+  {
+    "en": "Barrier Synchronization",
+    "zh": "屏障同步",
+    "domains": [
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "barrier-synchronization"
+  },
+  {
+    "en": "Sequential Consistency",
+    "zh": "顺序一致性",
+    "domains": [
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "sequential-consistency"
+  },
+  {
+    "en": "Acquire Release",
+    "zh": "获取释放序",
+    "domains": [
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "acquire-release"
+  },
+  {
+    "en": "Relaxed Ordering",
+    "zh": "宽松序",
+    "domains": [
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "relaxed-ordering"
+  },
+  {
+    "en": "Happens Before",
+    "zh": "先行发生",
+    "domains": [
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "happens-before"
+  },
+  {
+    "en": "Wait Free",
+    "zh": "无等待",
+    "domains": [
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "wait-free"
+  },
+  {
+    "en": "Lock Free",
+    "zh": "无锁",
+    "domains": [
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "lock-free"
+  },
+  {
+    "en": "Obstruction Free",
+    "zh": "无阻碍",
+    "domains": [
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "obstruction-free"
+  },
+  {
+    "en": "Multi Level Page Table",
+    "zh": "多级页表",
+    "domains": [
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "multi-level-page-table"
+  },
+  {
+    "en": "Inverted Page Table",
+    "zh": "倒排页表",
+    "domains": [
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "inverted-page-table"
+  },
+  {
+    "en": "Page Directory",
+    "zh": "页目录",
+    "domains": [
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "page-directory"
+  }
+]

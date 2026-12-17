@@ -1,0 +1,1159 @@
+[
+  {
+    "en": "FIFO Page Replacement",
+    "zh": "先进先出页面置换",
+    "domains": [
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "fifo-page-replacement"
+  },
+  {
+    "en": "LRU Page Replacement",
+    "zh": "最近最少使用页面置换",
+    "domains": [
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "lru-page-replacement"
+  },
+  {
+    "en": "Clock Algorithm",
+    "zh": "时钟算法",
+    "domains": [
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "clock-algorithm"
+  },
+  {
+    "en": "Working Set Model",
+    "zh": "工作集模型",
+    "domains": [
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "working-set-model"
+  },
+  {
+    "en": "Directory Entry",
+    "zh": "目录项",
+    "domains": [
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "directory-entry"
+  },
+  {
+    "en": "Unix Domain Socket",
+    "zh": "Unix域套接字",
+    "domains": [
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "unix-domain-socket"
+  },
+  {
+    "en": "Kernel Module",
+    "zh": "内核模块",
+    "domains": [
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "kernel-module"
+  },
+  {
+    "en": "Init Process",
+    "zh": "初始进程",
+    "domains": [
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "init-process"
+  },
+  {
+    "en": "Environment Variable",
+    "zh": "环境变量",
+    "domains": [
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "environment-variable"
+  },
+  {
+    "en": "Fork System Call",
+    "zh": "fork系统调用",
+    "domains": [
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "fork-system-call"
+  },
+  {
+    "en": "Exec System Call",
+    "zh": "exec系统调用",
+    "domains": [
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "exec-system-call"
+  },
+  {
+    "en": "Signal Handler",
+    "zh": "信号处理器",
+    "domains": [
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "signal-handler"
+  },
+  {
+    "en": "Shared Memory IPC",
+    "zh": "共享内存进程通信",
+    "domains": [
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "shared-memory-ipc"
+  },
+  {
+    "en": "Message Passing",
+    "zh": "消息传递",
+    "domains": [
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "message-passing"
+  },
+  {
+    "en": "Greedy Choice Property",
+    "zh": "贪心选择性质",
+    "domains": [
+      "cs-25"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "greedy-choice-property"
+  },
+  {
+    "en": "Activity Selection",
+    "zh": "活动选择",
+    "domains": [
+      "cs-25"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "activity-selection"
+  },
+  {
+    "en": "Fractional Knapsack",
+    "zh": "分数背包",
+    "domains": [
+      "cs-25"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "fractional-knapsack"
+  },
+  {
+    "en": "Interval Scheduling",
+    "zh": "区间调度",
+    "domains": [
+      "cs-25"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "interval-scheduling"
+  },
+  {
+    "en": "Job Sequencing",
+    "zh": "作业排序",
+    "domains": [
+      "cs-25"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "job-sequencing"
+  },
+  {
+    "en": "Dijkstra Greedy Step",
+    "zh": "Dijkstra贪心步骤",
+    "domains": [
+      "cs-25"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "dijkstra-greedy-step"
+  },
+  {
+    "en": "Matroid Greedy",
+    "zh": "拟阵贪心",
+    "domains": [
+      "cs-25"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "matroid-greedy"
+  },
+  {
+    "en": "Greedy Exchange Argument",
+    "zh": "贪心交换论证",
+    "domains": [
+      "cs-25"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "greedy-exchange-argument"
+  },
+  {
+    "en": "Coin Change Greedy",
+    "zh": "贪心换币",
+    "domains": [
+      "cs-25"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "coin-change-greedy"
+  },
+  {
+    "en": "Set Cover Greedy",
+    "zh": "贪心集合覆盖",
+    "domains": [
+      "cs-25"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "set-cover-greedy"
+  },
+  {
+    "en": "Greedy Coloring",
+    "zh": "贪心着色",
+    "domains": [
+      "cs-25"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "greedy-coloring"
+  },
+  {
+    "en": "Weighted Interval Scheduling",
+    "zh": "加权区间调度",
+    "domains": [
+      "cs-25"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "weighted-interval-scheduling"
+  },
+  {
+    "en": "Minimum Vertex Cover",
+    "zh": "最小顶点覆盖",
+    "domains": [
+      "cs-25"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "minimum-vertex-cover"
+  },
+  {
+    "en": "Approximation Ratio",
+    "zh": "近似比",
+    "domains": [
+      "cs-25"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "approximation-ratio"
+  },
+  {
+    "en": "Greedy Matching",
+    "zh": "贪心匹配",
+    "domains": [
+      "cs-25"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "greedy-matching"
+  },
+  {
+    "en": "Prim Greedy Step",
+    "zh": "Prim贪心步骤",
+    "domains": [
+      "cs-25"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "prim-greedy-step"
+  },
+  {
+    "en": "Kruskal Greedy Step",
+    "zh": "Kruskal贪心步骤",
+    "domains": [
+      "cs-25"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "kruskal-greedy-step"
+  },
+  {
+    "en": "Asymptotic Upper Bound",
+    "zh": "渐近上界",
+    "domains": [
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "asymptotic-upper-bound"
+  },
+  {
+    "en": "Amortized Complexity",
+    "zh": "均摊复杂度",
+    "domains": [
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "amortized-complexity"
+  },
+  {
+    "en": "Parameterized Complexity",
+    "zh": "参数化复杂度",
+    "domains": [
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "parameterized-complexity"
+  },
+  {
+    "en": "Decision Problem",
+    "zh": "判定问题",
+    "domains": [
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "decision-problem"
+  },
+  {
+    "en": "Optimization Problem",
+    "zh": "优化问题",
+    "domains": [
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "optimization-problem"
+  },
+  {
+    "en": "Search Problem",
+    "zh": "搜索问题",
+    "domains": [
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "search-problem"
+  },
+  {
+    "en": "Polynomial Reduction",
+    "zh": "多项式归约",
+    "domains": [
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "polynomial-reduction"
+  },
+  {
+    "en": "NP Completeness",
+    "zh": "NP完全性",
+    "domains": [
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "np-completeness"
+  },
+  {
+    "en": "Approximation Complexity",
+    "zh": "近似复杂度",
+    "domains": [
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "approximation-complexity"
+  },
+  {
+    "en": "Key Value Database",
+    "zh": "键值数据库",
+    "domains": [
+      "cs-34",
+      "cs-10"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "key-value-database"
+  },
+  {
+    "en": "Columnar Database",
+    "zh": "列式数据库",
+    "domains": [
+      "cs-34",
+      "cs-10"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "columnar-database"
+  },
+  {
+    "en": "Distributed Database",
+    "zh": "分布式数据库",
+    "domains": [
+      "cs-34",
+      "cs-10"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "distributed-database"
+  },
+  {
+    "en": "Database Instance",
+    "zh": "数据库实例",
+    "domains": [
+      "cs-34",
+      "cs-10"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "database-instance"
+  },
+  {
+    "en": "Relation",
+    "zh": "关系",
+    "domains": [
+      "cs-34",
+      "cs-10",
+      "discrete-mathematics"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "relation"
+  },
+  {
+    "en": "Attribute",
+    "zh": "属性",
+    "domains": [
+      "cs-34",
+      "cs-10"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "attribute"
+  },
+  {
+    "en": "Domain Constraint",
+    "zh": "域约束",
+    "domains": [
+      "cs-34",
+      "cs-10"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "domain-constraint"
+  },
+  {
+    "en": "Entity",
+    "zh": "实体",
+    "domains": [
+      "cs-34",
+      "cs-10"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "entity"
+  },
+  {
+    "en": "Cardinality",
+    "zh": "基数",
+    "domains": [
+      "cs-34",
+      "cs-10",
+      "set-theory"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cardinality"
+  },
+  {
+    "en": "Weak Entity",
+    "zh": "弱实体",
+    "domains": [
+      "cs-34",
+      "cs-10"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "weak-entity"
+  },
+  {
+    "en": "Associative Entity",
+    "zh": "关联实体",
+    "domains": [
+      "cs-34",
+      "cs-10"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "associative-entity"
+  },
+  {
+    "en": "Inheritance Mapping",
+    "zh": "继承映射",
+    "domains": [
+      "cs-34",
+      "cs-10"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "inheritance-mapping"
+  },
+  {
+    "en": "Query Language",
+    "zh": "查询语言",
+    "domains": [
+      "cs-34",
+      "cs-10"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "query-language"
+  },
+  {
+    "en": "Select Query",
+    "zh": "查询",
+    "domains": [
+      "cs-34",
+      "cs-10"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "select-query"
+  },
+  {
+    "en": "Join Query",
+    "zh": "连接查询",
+    "domains": [
+      "cs-34",
+      "cs-10"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "join-query"
+  },
+  {
+    "en": "Left Join",
+    "zh": "左连接",
+    "domains": [
+      "cs-34",
+      "cs-10"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "left-join"
+  },
+  {
+    "en": "Right Join",
+    "zh": "右连接",
+    "domains": [
+      "cs-34",
+      "cs-10"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "right-join"
+  },
+  {
+    "en": "Theta Join",
+    "zh": "Theta连接",
+    "domains": [
+      "cs-34",
+      "cs-10"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "theta-join"
+  },
+  {
+    "en": "Equi Join",
+    "zh": "等值连接",
+    "domains": [
+      "cs-34",
+      "cs-10"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "equi-join"
+  },
+  {
+    "en": "Merge Join",
+    "zh": "归并连接",
+    "domains": [
+      "cs-34",
+      "cs-10"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "merge-join"
+  },
+  {
+    "en": "Scalar Function",
+    "zh": "标量函数",
+    "domains": [
+      "cs-34",
+      "cs-10"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "scalar-function"
+  },
+  {
+    "en": "Grouping Set",
+    "zh": "分组集合",
+    "domains": [
+      "cs-34",
+      "cs-10"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "grouping-set"
+  },
+  {
+    "en": "Rollup Aggregation",
+    "zh": "Rollup聚合",
+    "domains": [
+      "cs-34",
+      "cs-10"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "rollup-aggregation"
+  },
+  {
+    "en": "Cube Aggregation",
+    "zh": "Cube聚合",
+    "domains": [
+      "cs-34",
+      "cs-10"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cube-aggregation"
+  },
+  {
+    "en": "Explain Plan",
+    "zh": "执行计划",
+    "domains": [
+      "cs-34",
+      "cs-10"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "explain-plan"
+  },
+  {
+    "en": "Cost Based Optimizer",
+    "zh": "基于代价优化器",
+    "domains": [
+      "cs-34",
+      "cs-10"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cost-based-optimizer"
+  },
+  {
+    "en": "Statistics Histogram",
+    "zh": "统计直方图",
+    "domains": [
+      "cs-34",
+      "cs-10"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "statistics-histogram"
+  },
+  {
+    "en": "Projection Pushdown",
+    "zh": "投影下推",
+    "domains": [
+      "cs-34",
+      "cs-10"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "projection-pushdown"
+  },
+  {
+    "en": "Join Reordering",
+    "zh": "连接重排",
+    "domains": [
+      "cs-34",
+      "cs-10"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "join-reordering"
+  },
+  {
+    "en": "Index",
+    "zh": "索引",
+    "domains": [
+      "cs-34",
+      "cs-10"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "index"
+  },
+  {
+    "en": "B Tree Index",
+    "zh": "B树索引",
+    "domains": [
+      "cs-34",
+      "cs-10"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "b-tree-index"
+  },
+  {
+    "en": "B Plus Tree Index",
+    "zh": "B加树索引",
+    "domains": [
+      "cs-34",
+      "cs-10"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "b-plus-tree-index"
+  },
+  {
+    "en": "Full Text Index",
+    "zh": "全文索引",
+    "domains": [
+      "cs-34",
+      "cs-10"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "full-text-index"
+  },
+  {
+    "en": "Table Scan",
+    "zh": "表扫描",
+    "domains": [
+      "cs-34",
+      "cs-10"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "table-scan"
+  },
+  {
+    "en": "Heap Table",
+    "zh": "堆表",
+    "domains": [
+      "cs-34",
+      "cs-10"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "heap-table"
+  },
+  {
+    "en": "Time Space Tradeoff",
+    "zh": "时空权衡",
+    "domains": [
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "time-space-tradeoff"
+  },
+  {
+    "en": "Input Size",
+    "zh": "输入规模",
+    "domains": [
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "input-size"
+  },
+  {
+    "en": "Operation Count",
+    "zh": "操作计数",
+    "domains": [
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "operation-count"
+  },
+  {
+    "en": "Recurrence Tree",
+    "zh": "递归树",
+    "domains": [
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "recurrence-tree"
+  },
+  {
+    "en": "Akra Bazzi Theorem",
+    "zh": "AkraBazzi定理",
+    "domains": [
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "akra-bazzi-theorem"
+  }
+]

@@ -1,0 +1,1174 @@
+[
+  {
+    "en": "Edge Slide",
+    "zh": "边滑移",
+    "domains": [
+      "visual-57"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "edge-slide"
+  },
+  {
+    "en": "Welding",
+    "zh": "焊接",
+    "domains": [
+      "visual-57"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "welding"
+  },
+  {
+    "en": "Boolean Union",
+    "zh": "布尔并集",
+    "domains": [
+      "visual-57"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "boolean-union"
+  },
+  {
+    "en": "Boolean Difference",
+    "zh": "布尔差集",
+    "domains": [
+      "visual-57"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "boolean-difference"
+  },
+  {
+    "en": "Boolean Intersection",
+    "zh": "布尔交集",
+    "domains": [
+      "visual-57"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "boolean-intersection"
+  },
+  {
+    "en": "Lofting",
+    "zh": "放样",
+    "domains": [
+      "visual-57"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "lofting"
+  },
+  {
+    "en": "Lathe",
+    "zh": "旋转成型",
+    "domains": [
+      "visual-57"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "lathe"
+  },
+  {
+    "en": "Sweep",
+    "zh": "扫掠",
+    "domains": [
+      "visual-57"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "sweep"
+  },
+  {
+    "en": "Mesh Decimation",
+    "zh": "网格减面",
+    "domains": [
+      "visual-57",
+      "graphics-40"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "mesh-decimation"
+  },
+  {
+    "en": "Mirror Modifier",
+    "zh": "镜像修改器",
+    "domains": [
+      "visual-57"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "mirror-modifier"
+  },
+  {
+    "en": "Array Modifier",
+    "zh": "阵列修改器",
+    "domains": [
+      "visual-57"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "array-modifier"
+  },
+  {
+    "en": "Solidify Modifier",
+    "zh": "实体化修改器",
+    "domains": [
+      "visual-57"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "solidify-modifier"
+  },
+  {
+    "en": "Dynamic Topology",
+    "zh": "动态拓扑",
+    "domains": [
+      "visual-58"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "dynamic-topology"
+  },
+  {
+    "en": "Voxel Remeshing",
+    "zh": "体素重构",
+    "domains": [
+      "visual-58"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "voxel-remeshing"
+  },
+  {
+    "en": "Multiresolution Sculpting",
+    "zh": "多级细分雕刻",
+    "domains": [
+      "visual-58"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "multiresolution-sculpting"
+  },
+  {
+    "en": "Brush Alpha",
+    "zh": "笔刷灰度模板",
+    "domains": [
+      "visual-58"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "brush-alpha"
+  },
+  {
+    "en": "Clay Strips",
+    "zh": "黏土条笔刷",
+    "domains": [
+      "visual-58"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "clay-strips"
+  },
+  {
+    "en": "Crease Brush",
+    "zh": "褶皱笔刷",
+    "domains": [
+      "visual-58"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "crease-brush"
+  },
+  {
+    "en": "Grab Brush",
+    "zh": "抓取笔刷",
+    "domains": [
+      "visual-58"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "grab-brush"
+  },
+  {
+    "en": "Inflate Brush",
+    "zh": "膨胀笔刷",
+    "domains": [
+      "visual-58"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "inflate-brush"
+  },
+  {
+    "en": "Pinch Brush",
+    "zh": "收拢笔刷",
+    "domains": [
+      "visual-58"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "pinch-brush"
+  },
+  {
+    "en": "Smooth Brush",
+    "zh": "平滑笔刷",
+    "domains": [
+      "visual-58"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "smooth-brush"
+  },
+  {
+    "en": "Face Sets",
+    "zh": "面组",
+    "domains": [
+      "visual-58"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "face-sets"
+  },
+  {
+    "en": "Sculpt Mask",
+    "zh": "雕刻遮罩",
+    "domains": [
+      "visual-58"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "sculpt-mask"
+  },
+  {
+    "en": "Edge Loop",
+    "zh": "循环边",
+    "domains": [
+      "visual-59",
+      "graphics-39"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "edge-loop"
+  },
+  {
+    "en": "Edge Ring",
+    "zh": "并排边",
+    "domains": [
+      "visual-59",
+      "graphics-39"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "edge-ring"
+  },
+  {
+    "en": "Edge Flow",
+    "zh": "布线走向",
+    "domains": [
+      "visual-59",
+      "graphics-39"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "edge-flow"
+  },
+  {
+    "en": "Pole",
+    "zh": "极点",
+    "domains": [
+      "visual-59",
+      "graphics-39"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pole"
+  },
+  {
+    "en": "Quad",
+    "zh": "四边面",
+    "domains": [
+      "visual-59",
+      "graphics-39"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "quad"
+  },
+  {
+    "en": "N-gon",
+    "zh": "多边面",
+    "domains": [
+      "visual-59",
+      "graphics-39"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "n-gon"
+  },
+  {
+    "en": "Non-Manifold Geometry",
+    "zh": "非流形几何体",
+    "domains": [
+      "visual-59",
+      "graphics-39"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "non-manifold-geometry"
+  },
+  {
+    "en": "Degenerate Face",
+    "zh": "退化面",
+    "domains": [
+      "visual-59",
+      "graphics-39"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "degenerate-face"
+  },
+  {
+    "en": "Loose Vertex",
+    "zh": "孤立顶点",
+    "domains": [
+      "visual-59",
+      "graphics-39"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "loose-vertex"
+  },
+  {
+    "en": "T-Junction",
+    "zh": "丁字接点",
+    "domains": [
+      "visual-59",
+      "graphics-39"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "t-junction"
+  },
+  {
+    "en": "Retopology",
+    "zh": "重拓扑",
+    "domains": [
+      "visual-59",
+      "graphics-39"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "retopology"
+  },
+  {
+    "en": "Triangulation",
+    "zh": "三角化",
+    "domains": [
+      "visual-59",
+      "graphics-39"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "triangulation"
+  },
+  {
+    "en": "Vertex Normal",
+    "zh": "顶点法线",
+    "domains": [
+      "visual-59",
+      "graphics-39"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "vertex-normal"
+  },
+  {
+    "en": "Face Normal",
+    "zh": "面法线",
+    "domains": [
+      "visual-59",
+      "graphics-39"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "face-normal"
+  },
+  {
+    "en": "Split Normals",
+    "zh": "分离法线",
+    "domains": [
+      "visual-59",
+      "graphics-39"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "split-normals"
+  },
+  {
+    "en": "Smoothing Group",
+    "zh": "平滑组",
+    "domains": [
+      "visual-59",
+      "graphics-39"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "smoothing-group"
+  },
+  {
+    "en": "UV Unwrapping",
+    "zh": "展开纹理坐标",
+    "domains": [
+      "visual-uv"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "uv-unwrapping"
+  },
+  {
+    "en": "UV Island",
+    "zh": "纹理岛",
+    "domains": [
+      "visual-uv"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "uv-island"
+  },
+  {
+    "en": "UV Seam",
+    "zh": "纹理坐标切缝",
+    "domains": [
+      "visual-uv"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "uv-seam"
+  },
+  {
+    "en": "Texel Density",
+    "zh": "纹素密度",
+    "domains": [
+      "visual-uv"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "texel-density"
+  },
+  {
+    "en": "UV Packing",
+    "zh": "纹理坐标排布",
+    "domains": [
+      "visual-uv"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "uv-packing"
+  },
+  {
+    "en": "UV Overlap",
+    "zh": "纹理坐标重叠",
+    "domains": [
+      "visual-uv"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "uv-overlap"
+  },
+  {
+    "en": "UV Stretch",
+    "zh": "纹理坐标拉伸",
+    "domains": [
+      "visual-uv"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "uv-stretch"
+  },
+  {
+    "en": "UV Pinning",
+    "zh": "纹理坐标固定",
+    "domains": [
+      "visual-uv"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "uv-pinning"
+  },
+  {
+    "en": "UDIM",
+    "zh": "多象限纹理布局",
+    "domains": [
+      "visual-uv"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "udim"
+  },
+  {
+    "en": "Planar Projection",
+    "zh": "平面投射",
+    "domains": [
+      "visual-uv"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "planar-projection"
+  },
+  {
+    "en": "Cylindrical Projection",
+    "zh": "柱面投射",
+    "domains": [
+      "visual-uv"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cylindrical-projection"
+  },
+  {
+    "en": "Spherical Projection",
+    "zh": "球面投射",
+    "domains": [
+      "visual-uv"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "spherical-projection"
+  },
+  {
+    "en": "Lightmap UV",
+    "zh": "光照贴图坐标",
+    "domains": [
+      "visual-uv"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "lightmap-uv"
+  },
+  {
+    "en": "Tileable Texture",
+    "zh": "可平铺纹理",
+    "domains": [
+      "visual-60",
+      "engine-18"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "asset"
+    ],
+    "aliases": [
+      "Seamless Texture"
+    ],
+    "id": "tileable-texture"
+  },
+  {
+    "en": "Trim Sheet",
+    "zh": "饰条纹理集",
+    "domains": [
+      "visual-60",
+      "engine-2",
+      "engine-18",
+      "engine-20"
+    ],
+    "technologies": [
+      "3d",
+      "shader"
+    ],
+    "types": [
+      "asset",
+      "technique"
+    ],
+    "id": "trim-sheet"
+  },
+  {
+    "en": "Texture Atlas",
+    "zh": "纹理图集",
+    "domains": [
+      "visual-60",
+      "engine-2",
+      "engine-18",
+      "engine-20"
+    ],
+    "technologies": [
+      "3d",
+      "shader",
+      "2d"
+    ],
+    "types": [
+      "asset",
+      "technique"
+    ],
+    "id": "texture-atlas"
+  },
+  {
+    "en": "Detail Texture",
+    "zh": "细节纹理",
+    "domains": [
+      "visual-60",
+      "engine-18"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "detail-texture"
+  },
+  {
+    "en": "Texture Set",
+    "zh": "纹理集",
+    "domains": [
+      "visual-60",
+      "engine-18"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "texture-set"
+  },
+  {
+    "en": "Decal",
+    "zh": "贴花",
+    "domains": [
+      "visual-60",
+      "engine-18"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "decal"
+  },
+  {
+    "en": "Grunge Map",
+    "zh": "污渍贴图",
+    "domains": [
+      "visual-60",
+      "engine-18"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "grunge-map"
+  },
+  {
+    "en": "Stencil",
+    "zh": "模板",
+    "domains": [
+      "visual-60",
+      "engine-18"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "stencil"
+  },
+  {
+    "en": "Albedo Map",
+    "zh": "反照率贴图",
+    "domains": [
+      "visual-61",
+      "engine-18"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "albedo-map"
+  },
+  {
+    "en": "Normal Map",
+    "zh": "法线贴图",
+    "domains": [
+      "visual-61",
+      "engine-18"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "normal-map"
+  },
+  {
+    "en": "Roughness Map",
+    "zh": "粗糙度贴图",
+    "domains": [
+      "visual-61",
+      "engine-18"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "roughness-map"
+  },
+  {
+    "en": "Metallic Map",
+    "zh": "金属度贴图",
+    "domains": [
+      "visual-61",
+      "engine-18"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "metallic-map"
+  },
+  {
+    "en": "Specular Map",
+    "zh": "镜面反射贴图",
+    "domains": [
+      "visual-61",
+      "engine-18"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "specular-map"
+  },
+  {
+    "en": "Opacity Map",
+    "zh": "不透明度贴图",
+    "domains": [
+      "visual-61",
+      "engine-18"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "opacity-map"
+  },
+  {
+    "en": "Emissive Map",
+    "zh": "自发光贴图",
+    "domains": [
+      "visual-61",
+      "engine-18"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "emissive-map"
+  },
+  {
+    "en": "Displacement Map",
+    "zh": "置换贴图",
+    "domains": [
+      "visual-61",
+      "engine-18"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "displacement-map"
+  },
+  {
+    "en": "Curvature Map",
+    "zh": "曲率贴图",
+    "domains": [
+      "visual-61",
+      "engine-18"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "curvature-map"
+  },
+  {
+    "en": "Cavity Map",
+    "zh": "凹隙贴图",
+    "domains": [
+      "visual-61",
+      "engine-18"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "cavity-map"
+  },
+  {
+    "en": "Thickness Map",
+    "zh": "厚度贴图",
+    "domains": [
+      "visual-61",
+      "engine-18"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "thickness-map"
+  },
+  {
+    "en": "Position Map",
+    "zh": "位置贴图",
+    "domains": [
+      "visual-61",
+      "engine-18"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "position-map"
+  },
+  {
+    "en": "ID Map",
+    "zh": "分区标识贴图",
+    "domains": [
+      "visual-61",
+      "engine-18"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "id-map"
+  },
+  {
+    "en": "Bent Normal Map",
+    "zh": "弯曲法线贴图",
+    "domains": [
+      "visual-61",
+      "engine-18"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "bent-normal-map"
+  },
+  {
+    "en": "Lightmap",
+    "zh": "光照贴图",
+    "domains": [
+      "visual-61",
+      "engine-18"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "lightmap"
+  },
+  {
+    "en": "Brushed Metal",
+    "zh": "拉丝金属",
+    "domains": [
+      "visual-62"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "material"
+    ],
+    "id": "brushed-metal"
+  },
+  {
+    "en": "Anodized Aluminum",
+    "zh": "阳极氧化铝",
+    "domains": [
+      "visual-62"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "material"
+    ],
+    "id": "anodized-aluminum"
+  },
+  {
+    "en": "Cast Iron",
+    "zh": "铸铁",
+    "domains": [
+      "visual-62"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "material"
+    ],
+    "id": "cast-iron"
+  },
+  {
+    "en": "Weathering Steel",
+    "zh": "耐候钢",
+    "domains": [
+      "visual-62"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "material"
+    ],
+    "id": "weathering-steel"
+  }
+]

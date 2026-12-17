@@ -1,0 +1,1170 @@
+[
+  {
+    "en": "Light Wrap",
+    "zh": "包光",
+    "domains": [
+      "animation-2"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "light-wrap"
+  },
+  {
+    "en": "Ghosting",
+    "zh": "重影",
+    "domains": [
+      "animation-2",
+      "graphics-23",
+      "animation-15",
+      "descriptors-19"
+    ],
+    "technologies": [
+      "vfx",
+      "rendering"
+    ],
+    "types": [
+      "visual-effect",
+      "descriptor"
+    ],
+    "aliases": [
+      "Ghosted"
+    ],
+    "id": "ghosting"
+  },
+  {
+    "en": "Light Leak",
+    "zh": "漏光",
+    "domains": [
+      "animation-2",
+      "graphics-23"
+    ],
+    "technologies": [
+      "vfx",
+      "rendering"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "light-leak"
+  },
+  {
+    "en": "Lens Dirt",
+    "zh": "镜头污渍",
+    "domains": [
+      "animation-2",
+      "graphics-23"
+    ],
+    "technologies": [
+      "vfx",
+      "rendering"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "lens-dirt"
+  },
+  {
+    "en": "Double Exposure",
+    "zh": "双重曝光",
+    "domains": [
+      "animation-2",
+      "audio-3"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect",
+      "technique"
+    ],
+    "id": "double-exposure"
+  },
+  {
+    "en": "Glitch",
+    "zh": "故障效果",
+    "domains": [
+      "animation-2",
+      "graphics-shader-effects"
+    ],
+    "technologies": [
+      "vfx",
+      "shader"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "glitch"
+  },
+  {
+    "en": "Disintegration",
+    "zh": "瓦解效果",
+    "domains": [
+      "animation-2"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "disintegration"
+  },
+  {
+    "en": "Cloaking",
+    "zh": "隐形效果",
+    "domains": [
+      "animation-2",
+      "graphics-shader-effects"
+    ],
+    "technologies": [
+      "vfx",
+      "shader"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "cloaking"
+  },
+  {
+    "en": "Hologram",
+    "zh": "全息影像",
+    "domains": [
+      "animation-2",
+      "graphics-shader-effects"
+    ],
+    "technologies": [
+      "vfx",
+      "shader"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "hologram"
+  },
+  {
+    "en": "X-Ray Vision",
+    "zh": "透视视野",
+    "domains": [
+      "animation-2",
+      "graphics-shader-effects"
+    ],
+    "technologies": [
+      "vfx",
+      "shader"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "x-ray-vision"
+  },
+  {
+    "en": "Particle Emitter",
+    "zh": "粒子发射器",
+    "domains": [
+      "animation-3"
+    ],
+    "technologies": [
+      "particle-system"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "particle-emitter"
+  },
+  {
+    "en": "Sub-Emitter",
+    "zh": "子发射器",
+    "domains": [
+      "animation-3"
+    ],
+    "technologies": [
+      "particle-system"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "sub-emitter"
+  },
+  {
+    "en": "Particle System",
+    "zh": "粒子系统",
+    "domains": [
+      "animation-3"
+    ],
+    "technologies": [
+      "particle-system"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "particle-system"
+  },
+  {
+    "en": "Particle Renderer",
+    "zh": "粒子渲染器",
+    "domains": [
+      "animation-3"
+    ],
+    "technologies": [
+      "particle-system"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "particle-renderer"
+  },
+  {
+    "en": "Particle Collider",
+    "zh": "粒子碰撞体",
+    "domains": [
+      "animation-3"
+    ],
+    "technologies": [
+      "particle-system"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "particle-collider"
+  },
+  {
+    "en": "Particle Attractor",
+    "zh": "粒子吸引子",
+    "domains": [
+      "animation-3"
+    ],
+    "technologies": [
+      "particle-system"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "particle-attractor"
+  },
+  {
+    "en": "Particle Cache",
+    "zh": "粒子缓存",
+    "domains": [
+      "animation-3"
+    ],
+    "technologies": [
+      "particle-system"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "particle-cache"
+  },
+  {
+    "en": "GPU Particles",
+    "zh": "GPU粒子",
+    "domains": [
+      "animation-3"
+    ],
+    "technologies": [
+      "particle-system"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "gpu-particles"
+  },
+  {
+    "en": "Mesh Particles",
+    "zh": "网格粒子",
+    "domains": [
+      "animation-3"
+    ],
+    "technologies": [
+      "particle-system"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "mesh-particles"
+  },
+  {
+    "en": "Sprite Particles",
+    "zh": "精灵粒子",
+    "domains": [
+      "animation-3"
+    ],
+    "technologies": [
+      "particle-system",
+      "2d"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "sprite-particles"
+  },
+  {
+    "en": "Emission Rate",
+    "zh": "发射速率",
+    "domains": [
+      "animation-3"
+    ],
+    "technologies": [
+      "particle-system"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "emission-rate"
+  },
+  {
+    "en": "Burst Count",
+    "zh": "爆发数量",
+    "domains": [
+      "animation-3"
+    ],
+    "technologies": [
+      "particle-system"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "burst-count"
+  },
+  {
+    "en": "Start Speed",
+    "zh": "初始速度",
+    "domains": [
+      "animation-3"
+    ],
+    "technologies": [
+      "particle-system"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "start-speed"
+  },
+  {
+    "en": "Start Size",
+    "zh": "初始尺寸",
+    "domains": [
+      "animation-3"
+    ],
+    "technologies": [
+      "particle-system"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "start-size"
+  },
+  {
+    "en": "Start Rotation",
+    "zh": "初始旋转",
+    "domains": [
+      "animation-3"
+    ],
+    "technologies": [
+      "particle-system"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "start-rotation"
+  },
+  {
+    "en": "Simulation Space",
+    "zh": "模拟空间",
+    "domains": [
+      "animation-3"
+    ],
+    "technologies": [
+      "particle-system"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "simulation-space"
+  },
+  {
+    "en": "Max Particles",
+    "zh": "最大粒子数",
+    "domains": [
+      "animation-3"
+    ],
+    "technologies": [
+      "particle-system"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "max-particles"
+  },
+  {
+    "en": "Gravity Modifier",
+    "zh": "重力系数",
+    "domains": [
+      "animation-3"
+    ],
+    "technologies": [
+      "particle-system"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "gravity-modifier"
+  },
+  {
+    "en": "Rate over Distance",
+    "zh": "按距离发射率",
+    "domains": [
+      "animation-3"
+    ],
+    "technologies": [
+      "particle-system"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "rate-over-distance"
+  },
+  {
+    "en": "Random Seed",
+    "zh": "随机种子",
+    "domains": [
+      "animation-3",
+      "graphics-18",
+      "math-5",
+      "gamedesign-122"
+    ],
+    "technologies": [
+      "particle-system",
+      "shader",
+      "map-generation"
+    ],
+    "types": [
+      "parameter",
+      "mechanic"
+    ],
+    "aliases": [
+      "Seed",
+      "Generation Seed"
+    ],
+    "id": "random-seed"
+  },
+  {
+    "en": "Electric Arc",
+    "zh": "电弧",
+    "domains": [
+      "animation-4"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "electric-arc"
+  },
+  {
+    "en": "Lightning Bolt",
+    "zh": "闪电",
+    "domains": [
+      "animation-4"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "lightning-bolt"
+  },
+  {
+    "en": "Energy Beam",
+    "zh": "能量束",
+    "domains": [
+      "animation-4",
+      "animation-18"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "energy-beam"
+  },
+  {
+    "en": "Plasma Ball",
+    "zh": "等离子球",
+    "domains": [
+      "animation-4"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "plasma-ball"
+  },
+  {
+    "en": "Corona Discharge",
+    "zh": "电晕放电",
+    "domains": [
+      "animation-4"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "corona-discharge"
+  },
+  {
+    "en": "Chain Lightning",
+    "zh": "连锁闪电",
+    "domains": [
+      "animation-4"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "chain-lightning"
+  },
+  {
+    "en": "Energy Shield",
+    "zh": "能量护盾",
+    "domains": [
+      "animation-4",
+      "graphics-shader-effects"
+    ],
+    "technologies": [
+      "vfx",
+      "shader"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "energy-shield"
+  },
+  {
+    "en": "Power Surge",
+    "zh": "能量涌动",
+    "domains": [
+      "animation-4"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "power-surge"
+  },
+  {
+    "en": "Laser Beam",
+    "zh": "激光束",
+    "domains": [
+      "animation-4"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "laser-beam"
+  },
+  {
+    "en": "Magic Circle",
+    "zh": "魔法阵",
+    "domains": [
+      "animation-5",
+      "animation-18"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "magic-circle"
+  },
+  {
+    "en": "Summoning Circle",
+    "zh": "召唤阵",
+    "domains": [
+      "animation-5"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "summoning-circle"
+  },
+  {
+    "en": "Teleportation Effect",
+    "zh": "传送特效",
+    "domains": [
+      "animation-5"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "teleportation-effect"
+  },
+  {
+    "en": "Healing Aura",
+    "zh": "治愈光环",
+    "domains": [
+      "animation-5"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "healing-aura"
+  },
+  {
+    "en": "Portal",
+    "zh": "传送门",
+    "domains": [
+      "animation-5",
+      "graphics-shader-effects"
+    ],
+    "technologies": [
+      "vfx",
+      "shader"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "aliases": [
+      "Portal Effect"
+    ],
+    "id": "portal"
+  },
+  {
+    "en": "Will-o'-the-Wisp",
+    "zh": "鬼火",
+    "domains": [
+      "animation-5"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "will-o-the-wisp"
+  },
+  {
+    "en": "Magic Missile",
+    "zh": "魔法飞弹",
+    "domains": [
+      "animation-5"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "magic-missile"
+  },
+  {
+    "en": "Mana Drain",
+    "zh": "法力吸取",
+    "domains": [
+      "animation-5"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "mana-drain"
+  },
+  {
+    "en": "Fairy Dust",
+    "zh": "精灵粉尘",
+    "domains": [
+      "animation-5"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "fairy-dust"
+  },
+  {
+    "en": "Embers",
+    "zh": "余烬",
+    "domains": [
+      "animation-6"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "embers"
+  },
+  {
+    "en": "Fireball",
+    "zh": "火球",
+    "domains": [
+      "animation-6"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "fireball"
+  },
+  {
+    "en": "Flame Jet",
+    "zh": "喷射火焰",
+    "domains": [
+      "animation-6"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "flame-jet"
+  },
+  {
+    "en": "Fire Vortex",
+    "zh": "火焰漩涡",
+    "domains": [
+      "animation-6"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "fire-vortex"
+  },
+  {
+    "en": "Flame Tongue",
+    "zh": "火舌",
+    "domains": [
+      "animation-6"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "flame-tongue"
+  },
+  {
+    "en": "Fire Trail",
+    "zh": "火焰轨迹",
+    "domains": [
+      "animation-6"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "fire-trail"
+  },
+  {
+    "en": "Firestorm",
+    "zh": "火焰风暴",
+    "domains": [
+      "animation-6"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "firestorm"
+  },
+  {
+    "en": "Flare-Up",
+    "zh": "火焰骤燃",
+    "domains": [
+      "animation-6"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "flare-up"
+  },
+  {
+    "en": "Burning Debris",
+    "zh": "燃烧碎屑",
+    "domains": [
+      "animation-6"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "burning-debris"
+  },
+  {
+    "en": "Splash",
+    "zh": "水花",
+    "domains": [
+      "animation-7"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "splash"
+  },
+  {
+    "en": "Ripple",
+    "zh": "涟漪",
+    "domains": [
+      "animation-7"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "ripple"
+  },
+  {
+    "en": "Wake",
+    "zh": "尾波",
+    "domains": [
+      "animation-7"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "wake"
+  },
+  {
+    "en": "Sea Foam",
+    "zh": "海沫",
+    "domains": [
+      "animation-7"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "sea-foam"
+  },
+  {
+    "en": "Water Spray",
+    "zh": "飞溅水雾",
+    "domains": [
+      "animation-7"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "water-spray"
+  },
+  {
+    "en": "Drip",
+    "zh": "滴落",
+    "domains": [
+      "animation-7"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "drip"
+  },
+  {
+    "en": "Bubble",
+    "zh": "气泡",
+    "domains": [
+      "animation-7"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "bubble"
+  },
+  {
+    "en": "Waterfall",
+    "zh": "瀑布",
+    "domains": [
+      "animation-7"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "waterfall"
+  },
+  {
+    "en": "Whirlpool",
+    "zh": "漩涡水流",
+    "domains": [
+      "animation-7"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "whirlpool"
+  },
+  {
+    "en": "Water Sheet",
+    "zh": "水幕",
+    "domains": [
+      "animation-7"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "water-sheet"
+  },
+  {
+    "en": "Crown Splash",
+    "zh": "皇冠状溅水",
+    "domains": [
+      "animation-7"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "crown-splash"
+  },
+  {
+    "en": "Smoke Plume",
+    "zh": "烟柱",
+    "domains": [
+      "animation-8"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "smoke-plume"
+  },
+  {
+    "en": "Smoke Ring",
+    "zh": "烟圈",
+    "domains": [
+      "animation-8"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "smoke-ring"
+  },
+  {
+    "en": "Smoke Puff",
+    "zh": "烟团",
+    "domains": [
+      "animation-8"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "smoke-puff"
+  },
+  {
+    "en": "Smoke Trail",
+    "zh": "烟迹",
+    "domains": [
+      "animation-8",
+      "animation-14"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "smoke-trail"
+  },
+  {
+    "en": "Steam Jet",
+    "zh": "蒸汽喷流",
+    "domains": [
+      "animation-8"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "steam-jet"
+  },
+  {
+    "en": "Dust Cloud",
+    "zh": "尘云",
+    "domains": [
+      "animation-8"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "dust-cloud"
+  },
+  {
+    "en": "Smoke Wisp",
+    "zh": "轻烟",
+    "domains": [
+      "animation-8"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "smoke-wisp"
+  },
+  {
+    "en": "Mushroom Cloud",
+    "zh": "蘑菇云",
+    "domains": [
+      "animation-8"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "mushroom-cloud"
+  },
+  {
+    "en": "Ground Fog",
+    "zh": "地雾",
+    "domains": [
+      "animation-8"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "ground-fog"
+  },
+  {
+    "en": "Rain Streak",
+    "zh": "雨丝",
+    "domains": [
+      "animation-9",
+      "graphics-shader-effects"
+    ],
+    "technologies": [
+      "vfx",
+      "shader"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "aliases": [
+      "Rain Streaks"
+    ],
+    "id": "rain-streak"
+  },
+  {
+    "en": "Snow Flurry",
+    "zh": "阵雪",
+    "domains": [
+      "animation-9"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "snow-flurry"
+  },
+  {
+    "en": "Blizzard",
+    "zh": "暴风雪",
+    "domains": [
+      "animation-9"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "blizzard"
+  }
+]

@@ -1,0 +1,969 @@
+[
+  {
+    "en": "Turn Stealing",
+    "zh": "抢回合",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "turn-stealing"
+  },
+  {
+    "en": "Respect",
+    "zh": "谨慎防守",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "respect"
+  },
+  {
+    "en": "Disrespect",
+    "zh": "无视压制",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "disrespect"
+  },
+  {
+    "en": "Throw Bait",
+    "zh": "骗拆投",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "throw-bait"
+  },
+  {
+    "en": "Tick Throw",
+    "zh": "轻攻击接投",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tick-throw"
+  },
+  {
+    "en": "Throw Loop",
+    "zh": "循环投",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "throw-loop"
+  },
+  {
+    "en": "Option Select",
+    "zh": "复合输入择优",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "option-select"
+  },
+  {
+    "en": "Fuzzy Guard",
+    "zh": "模糊防御",
+    "domains": [
+      "gamedesign-99",
+      "gamedesign-89"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "fuzzy-guard"
+  },
+  {
+    "en": "Fuzzy Jump",
+    "zh": "模糊跳",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "fuzzy-jump"
+  },
+  {
+    "en": "Fuzzy Mash",
+    "zh": "模糊抢招",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "fuzzy-mash"
+  },
+  {
+    "en": "Delay Tech",
+    "zh": "延迟拆投",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "delay-tech"
+  },
+  {
+    "en": "Dash Block",
+    "zh": "冲刺防御",
+    "domains": [
+      "gamedesign-99",
+      "gamedesign-79",
+      "gamedesign-89"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "dash-block"
+  },
+  {
+    "en": "Micro Walk",
+    "zh": "微步",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "micro-walk"
+  },
+  {
+    "en": "Button Check",
+    "zh": "按键测试",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "button-check"
+  },
+  {
+    "en": "Round Start",
+    "zh": "回合开局",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "round-start"
+  },
+  {
+    "en": "Time Out",
+    "zh": "超时判定",
+    "domains": [
+      "gamedesign-99",
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "time-out"
+  },
+  {
+    "en": "Double KO",
+    "zh": "双方同时击倒",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "double-ko"
+  },
+  {
+    "en": "Perfect Victory",
+    "zh": "无伤胜利",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "perfect-victory"
+  },
+  {
+    "en": "Chip Kill",
+    "zh": "削血击杀",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "chip-kill"
+  },
+  {
+    "en": "Touch of Death",
+    "zh": "一套带走",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "touch-of-death"
+  },
+  {
+    "en": "Infinite Combo",
+    "zh": "无限连",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "infinite-combo"
+  },
+  {
+    "en": "Zero-to-Death",
+    "zh": "零伤至击杀连段",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "zero-to-death"
+  },
+  {
+    "en": "Meter Management",
+    "zh": "能量槽管理",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "meter-management"
+  },
+  {
+    "en": "Meter Gain",
+    "zh": "能量获取",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "meter-gain"
+  },
+  {
+    "en": "Meter Burn",
+    "zh": "消耗能量强化",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "meter-burn"
+  },
+  {
+    "en": "Meter Dump",
+    "zh": "倾泻能量",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "meter-dump"
+  },
+  {
+    "en": "Burst Bait",
+    "zh": "骗爆气",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "burst-bait"
+  },
+  {
+    "en": "Comeback Mechanic",
+    "zh": "翻盘机制",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "comeback-mechanic"
+  },
+  {
+    "en": "Round Timer",
+    "zh": "回合计时器",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "round-timer"
+  },
+  {
+    "en": "Anti-Air",
+    "zh": "对空",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "anti-air"
+  },
+  {
+    "en": "Air-to-Air",
+    "zh": "空对空",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "air-to-air"
+  },
+  {
+    "en": "Jump-In",
+    "zh": "跳入攻击",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "jump-in"
+  },
+  {
+    "en": "Approach",
+    "zh": "接近对手",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "approach"
+  },
+  {
+    "en": "Retreat",
+    "zh": "后撤",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "retreat"
+  },
+  {
+    "en": "Overextension",
+    "zh": "冒进",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "overextension"
+  },
+  {
+    "en": "Safe on Block",
+    "zh": "被防安全",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "safe-on-block"
+  },
+  {
+    "en": "Unsafe on Block",
+    "zh": "被防不安全",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "unsafe-on-block"
+  },
+  {
+    "en": "Plus on Block",
+    "zh": "被防有利",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "plus-on-block"
+  },
+  {
+    "en": "Minus on Block",
+    "zh": "被防不利",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "minus-on-block"
+  },
+  {
+    "en": "Plus on Hit",
+    "zh": "命中有利",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "plus-on-hit"
+  },
+  {
+    "en": "Minus on Hit",
+    "zh": "命中不利",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "minus-on-hit"
+  },
+  {
+    "en": "Frame Data",
+    "zh": "帧数表",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "frame-data"
+  },
+  {
+    "en": "Frame Gap",
+    "zh": "帧间空隙",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "frame-gap"
+  },
+  {
+    "en": "Frame Kill",
+    "zh": "耗帧",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "frame-kill"
+  },
+  {
+    "en": "Trade",
+    "zh": "相杀换血",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "trade"
+  },
+  {
+    "en": "Clean Hit",
+    "zh": "精准命中",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "clean-hit"
+  },
+  {
+    "en": "Counter-Poke",
+    "zh": "反牵制",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "counter-poke"
+  },
+  {
+    "en": "Neutral Skip",
+    "zh": "跳过立回",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "neutral-skip"
+  },
+  {
+    "en": "Whiff Recovery",
+    "zh": "挥空收招",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "whiff-recovery"
+  },
+  {
+    "en": "Priority",
+    "zh": "判定优先级",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "priority"
+  },
+  {
+    "en": "Armor Break",
+    "zh": "破霸体",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "armor-break"
+  },
+  {
+    "en": "Armor Absorption",
+    "zh": "霸体承伤",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "armor-absorption"
+  },
+  {
+    "en": "Clash",
+    "zh": "招式相撞",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "clash"
+  },
+  {
+    "en": "Normal Attack",
+    "zh": "普通攻击",
+    "domains": [
+      "gamedesign-85"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "normal-attack"
+  },
+  {
+    "en": "Command Normal",
+    "zh": "特殊普通技",
+    "domains": [
+      "gamedesign-85"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "command-normal"
+  },
+  {
+    "en": "Proximity Normal",
+    "zh": "距离限定普通技",
+    "domains": [
+      "gamedesign-85"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "proximity-normal"
+  },
+  {
+    "en": "Target Combo",
+    "zh": "固定派生连段",
+    "domains": [
+      "gamedesign-85"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "target-combo"
+  },
+  {
+    "en": "Special Move",
+    "zh": "必杀技",
+    "domains": [
+      "gamedesign-85"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "special-move"
+  },
+  {
+    "en": "Super Move",
+    "zh": "超必杀技",
+    "domains": [
+      "gamedesign-85"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "super-move"
+  },
+  {
+    "en": "EX Move",
+    "zh": "强化必杀技",
+    "domains": [
+      "gamedesign-85"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "ex-move"
+  },
+  {
+    "en": "Rekka",
+    "zh": "连续输入派生技",
+    "domains": [
+      "gamedesign-85"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "rekka"
+  },
+  {
+    "en": "Launcher",
+    "zh": "浮空技",
+    "domains": [
+      "gamedesign-85"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "launcher"
+  },
+  {
+    "en": "Overhead Attack",
+    "zh": "中段攻击",
+    "domains": [
+      "gamedesign-85"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "overhead-attack"
+  },
+  {
+    "en": "Low Attack",
+    "zh": "下段攻击",
+    "domains": [
+      "gamedesign-85"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "low-attack"
+  },
+  {
+    "en": "Unblockable Attack",
+    "zh": "不可防御攻击",
+    "domains": [
+      "gamedesign-85"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "unblockable-attack"
+  },
+  {
+    "en": "Air Throw",
+    "zh": "空中投",
+    "domains": [
+      "gamedesign-85"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "air-throw"
+  },
+  {
+    "en": "Ground Throw",
+    "zh": "地面投",
+    "domains": [
+      "gamedesign-85"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "ground-throw"
+  },
+  {
+    "en": "Back Throw",
+    "zh": "后投",
+    "domains": [
+      "gamedesign-85"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "back-throw"
+  },
+  {
+    "en": "Forward Throw",
+    "zh": "前投",
+    "domains": [
+      "gamedesign-85"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "forward-throw"
+  },
+  {
+    "en": "Chain Throw",
+    "zh": "连续投",
+    "domains": [
+      "gamedesign-85"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "chain-throw"
+  },
+  {
+    "en": "Hit Grab",
+    "zh": "打击投",
+    "domains": [
+      "gamedesign-85"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "hit-grab"
+  },
+  {
+    "en": "Counter Throw",
+    "zh": "反投",
+    "domains": [
+      "gamedesign-85"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "counter-throw"
+  },
+  {
+    "en": "Throw Invulnerability",
+    "zh": "投无敌",
+    "domains": [
+      "gamedesign-85"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "throw-invulnerability"
+  },
+  {
+    "en": "Throw Range",
+    "zh": "投技范围",
+    "domains": [
+      "gamedesign-85"
+    ],
+    "technologies": [],
+    "types": [
+      "parameter"
+    ],
+    "id": "throw-range"
+  },
+  {
+    "en": "Throw Whiff",
+    "zh": "投技挥空",
+    "domains": [
+      "gamedesign-85"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "throw-whiff"
+  },
+  {
+    "en": "Grappler",
+    "zh": "投技型角色",
+    "domains": [
+      "gamedesign-85"
+    ],
+    "technologies": [],
+    "types": [
+      "archetype"
+    ],
+    "id": "grappler"
+  },
+  {
+    "en": "Shoto",
+    "zh": "波升型角色",
+    "domains": [
+      "gamedesign-85"
+    ],
+    "technologies": [],
+    "types": [
+      "archetype"
+    ],
+    "id": "shoto"
+  },
+  {
+    "en": "Zoner",
+    "zh": "控场型角色",
+    "domains": [
+      "gamedesign-85"
+    ],
+    "technologies": [],
+    "types": [
+      "archetype"
+    ],
+    "id": "zoner"
+  },
+  {
+    "en": "Rushdown Character",
+    "zh": "压制型角色",
+    "domains": [
+      "gamedesign-85"
+    ],
+    "technologies": [],
+    "types": [
+      "archetype"
+    ],
+    "id": "rushdown-character"
+  },
+  {
+    "en": "Puppet Character",
+    "zh": "傀儡型角色",
+    "domains": [
+      "gamedesign-85"
+    ],
+    "technologies": [],
+    "types": [
+      "archetype"
+    ],
+    "id": "puppet-character"
+  }
+]

@@ -1,0 +1,1222 @@
+[
+  {
+    "en": "Task Shader",
+    "zh": "任务着色器",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "task-shader"
+  },
+  {
+    "en": "Ray Generation Shader",
+    "zh": "射线生成着色器",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "ray-generation-shader"
+  },
+  {
+    "en": "Closest Hit Shader",
+    "zh": "最近命中着色器",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "closest-hit-shader"
+  },
+  {
+    "en": "Any Hit Shader",
+    "zh": "任意命中着色器",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "any-hit-shader"
+  },
+  {
+    "en": "Miss Shader",
+    "zh": "未命中着色器",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "miss-shader"
+  },
+  {
+    "en": "Intersection Shader",
+    "zh": "相交着色器",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "intersection-shader"
+  },
+  {
+    "en": "Callable Shader",
+    "zh": "可调用着色器",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "callable-shader"
+  },
+  {
+    "en": "Shader Variant",
+    "zh": "着色器变体",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "shader-variant"
+  },
+  {
+    "en": "Shader Keyword",
+    "zh": "着色器关键字",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "shader-keyword"
+  },
+  {
+    "en": "Thread Group",
+    "zh": "线程组",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2",
+      "graphics-compute-shader"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "thread-group"
+  },
+  {
+    "en": "Shared Memory",
+    "zh": "共享内存",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "shared-memory"
+  },
+  {
+    "en": "Structured Buffer",
+    "zh": "结构化缓冲",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "structured-buffer"
+  },
+  {
+    "en": "Texture Array",
+    "zh": "纹理数组",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "texture-array"
+  },
+  {
+    "en": "Cubemap",
+    "zh": "立方体贴图",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "cubemap"
+  },
+  {
+    "en": "Volume Texture",
+    "zh": "体积纹理",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "volume-texture"
+  },
+  {
+    "en": "Swizzling",
+    "zh": "分量重排",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "hlsl",
+      "glsl"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "swizzling"
+  },
+  {
+    "en": "Loop Unrolling",
+    "zh": "循环展开",
+    "domains": [
+      "graphics-shader-programming",
+      "software-20",
+      "graphics-gpu-2",
+      "software-32"
+    ],
+    "technologies": [
+      "shader",
+      "hlsl",
+      "glsl"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "loop-unrolling"
+  },
+  {
+    "en": "Dynamic Branching",
+    "zh": "动态分支",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "hlsl",
+      "glsl"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "dynamic-branching"
+  },
+  {
+    "en": "Static Branching",
+    "zh": "静态分支",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "hlsl",
+      "glsl"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "static-branching"
+  },
+  {
+    "en": "Conditional Compilation",
+    "zh": "条件编译",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "hlsl",
+      "glsl"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "conditional-compilation"
+  },
+  {
+    "en": "Branchless Programming",
+    "zh": "无分支编程",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "hlsl",
+      "glsl"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "branchless-programming"
+  },
+  {
+    "en": "Texture Sampling",
+    "zh": "纹理采样",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "hlsl",
+      "glsl"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "texture-sampling"
+  },
+  {
+    "en": "Texture Gather",
+    "zh": "纹理聚集采样",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "hlsl",
+      "glsl"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "texture-gather"
+  },
+  {
+    "en": "Explicit LOD Sampling",
+    "zh": "显式层级采样",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "hlsl",
+      "glsl"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "explicit-lod-sampling"
+  },
+  {
+    "en": "Gradient Sampling",
+    "zh": "梯度采样",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "hlsl",
+      "glsl"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "gradient-sampling"
+  },
+  {
+    "en": "Derivative Calculation",
+    "zh": "导数计算",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "hlsl",
+      "glsl"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "derivative-calculation"
+  },
+  {
+    "en": "Bit Packing",
+    "zh": "位打包",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "hlsl",
+      "glsl"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "bit-packing"
+  },
+  {
+    "en": "Dissolve",
+    "zh": "溶解",
+    "domains": [
+      "graphics-shader-effects"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "dissolve"
+  },
+  {
+    "en": "Fresnel Rim",
+    "zh": "菲涅尔边缘光",
+    "domains": [
+      "graphics-shader-effects"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "fresnel-rim"
+  },
+  {
+    "en": "Iridescence",
+    "zh": "虹彩",
+    "domains": [
+      "graphics-shader-effects",
+      "descriptors-10",
+      "descriptors-13",
+      "descriptors-19"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "visual-effect",
+      "descriptor"
+    ],
+    "aliases": [
+      "Iridescent"
+    ],
+    "id": "iridescence"
+  },
+  {
+    "en": "Heat Haze",
+    "zh": "热浪扭曲",
+    "domains": [
+      "graphics-shader-effects"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "heat-haze"
+  },
+  {
+    "en": "Pixelation",
+    "zh": "像素化",
+    "domains": [
+      "graphics-shader-effects",
+      "graphics-23"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "pixelation"
+  },
+  {
+    "en": "Dithering",
+    "zh": "抖色",
+    "domains": [
+      "graphics-shader-effects",
+      "graphics-22",
+      "descriptors-19"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "visual-effect",
+      "descriptor"
+    ],
+    "aliases": [
+      "Dithered"
+    ],
+    "id": "dithering"
+  },
+  {
+    "en": "Halftone",
+    "zh": "半色调",
+    "domains": [
+      "graphics-shader-effects",
+      "graphics-22"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "halftone"
+  },
+  {
+    "en": "Ink Bleed",
+    "zh": "墨水渗透",
+    "domains": [
+      "graphics-shader-effects",
+      "graphics-22"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "ink-bleed"
+  },
+  {
+    "en": "Domain Warping",
+    "zh": "域扭曲",
+    "domains": [
+      "graphics-shader-effects",
+      "graphics-20"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "domain-warping"
+  },
+  {
+    "en": "Vertex Displacement",
+    "zh": "顶点位移",
+    "domains": [
+      "graphics-shader-effects"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "vertex-displacement"
+  },
+  {
+    "en": "Color Propagation",
+    "zh": "颜色传播",
+    "domains": [
+      "graphics-shader-effects"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "color-propagation"
+  },
+  {
+    "en": "Flow Mapping",
+    "zh": "流向映射",
+    "domains": [
+      "graphics-shader-effects",
+      "graphics-20"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "flow-mapping"
+  },
+  {
+    "en": "MatCap",
+    "zh": "材质捕捉",
+    "domains": [
+      "graphics-shader-effects",
+      "graphics-22"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "aliases": [
+      "Material Capture"
+    ],
+    "id": "matcap"
+  },
+  {
+    "en": "Bloom",
+    "zh": "泛光",
+    "domains": [
+      "graphics-shader-effects",
+      "graphics-23"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "bloom"
+  },
+  {
+    "en": "Chromatic Aberration",
+    "zh": "色差",
+    "domains": [
+      "graphics-shader-effects",
+      "graphics-23"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "chromatic-aberration"
+  },
+  {
+    "en": "Volumetric Lighting",
+    "zh": "体积光照",
+    "domains": [
+      "graphics-shader-effects",
+      "graphics-9",
+      "graphics-58"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "volumetric-lighting"
+  },
+  {
+    "en": "Rim Lighting",
+    "zh": "轮廓光",
+    "domains": [
+      "graphics-shader-effects",
+      "graphics-22",
+      "graphics-9",
+      "graphics-58"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "rim-lighting"
+  },
+  {
+    "en": "Depth Fade",
+    "zh": "深度淡化",
+    "domains": [
+      "graphics-shader-effects"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "depth-fade"
+  },
+  {
+    "en": "Screen-space Distortion",
+    "zh": "屏幕空间扭曲",
+    "domains": [
+      "graphics-shader-effects",
+      "graphics-23"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "screen-space-distortion"
+  },
+  {
+    "en": "Edge Wear",
+    "zh": "边缘磨损",
+    "domains": [
+      "graphics-shader-effects"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "edge-wear"
+  },
+  {
+    "en": "Scanline",
+    "zh": "扫描线",
+    "domains": [
+      "graphics-shader-effects",
+      "graphics-23"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "scanline"
+  },
+  {
+    "en": "Shimmer",
+    "zh": "微光闪烁",
+    "domains": [
+      "graphics-shader-effects",
+      "descriptors-14",
+      "descriptors-26"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "visual-effect",
+      "descriptor"
+    ],
+    "aliases": [
+      "Shimmering"
+    ],
+    "id": "shimmer"
+  },
+  {
+    "en": "Glitter",
+    "zh": "闪粉效果",
+    "domains": [
+      "graphics-shader-effects"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "glitter"
+  },
+  {
+    "en": "RGB Split",
+    "zh": "RGB通道分离",
+    "domains": [
+      "graphics-shader-effects",
+      "graphics-23"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "rgb-split"
+  },
+  {
+    "en": "Water Ripples",
+    "zh": "水波纹",
+    "domains": [
+      "graphics-shader-effects",
+      "gamedesign-97"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "water-ripples"
+  },
+  {
+    "en": "Water Foam",
+    "zh": "水面泡沫",
+    "domains": [
+      "graphics-shader-effects"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "water-foam"
+  },
+  {
+    "en": "Shoreline Foam",
+    "zh": "岸边泡沫",
+    "domains": [
+      "graphics-shader-effects"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "shoreline-foam"
+  },
+  {
+    "en": "Wetness",
+    "zh": "湿润效果",
+    "domains": [
+      "graphics-shader-effects"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "wetness"
+  },
+  {
+    "en": "Frost",
+    "zh": "霜冻",
+    "domains": [
+      "graphics-shader-effects"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "frost"
+  },
+  {
+    "en": "Snow Accumulation",
+    "zh": "积雪",
+    "domains": [
+      "graphics-shader-effects"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "snow-accumulation"
+  },
+  {
+    "en": "Wind Sway",
+    "zh": "风摆",
+    "domains": [
+      "graphics-shader-effects"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "wind-sway"
+  },
+  {
+    "en": "UV Scrolling",
+    "zh": "纹理坐标滚动",
+    "domains": [
+      "graphics-shader-effects"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "uv-scrolling"
+  },
+  {
+    "en": "Twirl",
+    "zh": "漩涡扭曲",
+    "domains": [
+      "graphics-shader-effects"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "twirl"
+  },
+  {
+    "en": "Polar Coordinates",
+    "zh": "极坐标",
+    "domains": [
+      "graphics-shader-mathematics",
+      "graphics-28"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "polar-coordinates"
+  },
+  {
+    "en": "Kaleidoscope",
+    "zh": "万花筒效果",
+    "domains": [
+      "graphics-shader-effects"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "kaleidoscope"
+  },
+  {
+    "en": "Fisheye Distortion",
+    "zh": "鱼眼畸变",
+    "domains": [
+      "graphics-shader-effects",
+      "descriptors-27"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "visual-effect",
+      "descriptor"
+    ],
+    "aliases": [
+      "Fisheye-distorted"
+    ],
+    "id": "fisheye-distortion"
+  },
+  {
+    "en": "Thermal Vision",
+    "zh": "热成像视觉",
+    "domains": [
+      "graphics-shader-effects"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "thermal-vision"
+  },
+  {
+    "en": "Night Vision",
+    "zh": "夜视效果",
+    "domains": [
+      "graphics-shader-effects"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "night-vision"
+  },
+  {
+    "en": "Force Field",
+    "zh": "力场",
+    "domains": [
+      "graphics-shader-effects"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "force-field"
+  },
+  {
+    "en": "Black Hole",
+    "zh": "黑洞",
+    "domains": [
+      "graphics-shader-effects"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "black-hole"
+  },
+  {
+    "en": "Gravitational Lensing",
+    "zh": "引力透镜",
+    "domains": [
+      "graphics-shader-effects"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "gravitational-lensing"
+  },
+  {
+    "en": "Starfield",
+    "zh": "星空",
+    "domains": [
+      "graphics-shader-effects"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "starfield"
+  },
+  {
+    "en": "Volumetric Clouds",
+    "zh": "体积云",
+    "domains": [
+      "graphics-shader-effects"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "volumetric-clouds"
+  },
+  {
+    "en": "Volumetric Fog",
+    "zh": "体积雾",
+    "domains": [
+      "graphics-shader-effects",
+      "graphics-68"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "volumetric-fog"
+  },
+  {
+    "en": "Height Fog",
+    "zh": "高度雾",
+    "domains": [
+      "graphics-shader-effects"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "height-fog"
+  },
+  {
+    "en": "Distance Fog",
+    "zh": "距离雾",
+    "domains": [
+      "graphics-shader-effects"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "distance-fog"
+  },
+  {
+    "en": "Underwater Distortion",
+    "zh": "水下扭曲",
+    "domains": [
+      "graphics-shader-effects"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "underwater-distortion"
+  },
+  {
+    "en": "Soft Particles",
+    "zh": "软粒子",
+    "domains": [
+      "graphics-shader-effects"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "soft-particles"
+  },
+  {
+    "en": "Intersection Glow",
+    "zh": "相交辉光",
+    "domains": [
+      "graphics-shader-effects"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "intersection-glow"
+  },
+  {
+    "en": "Silhouette Outline",
+    "zh": "剪影描边",
+    "domains": [
+      "graphics-shader-effects"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "silhouette-outline"
+  },
+  {
+    "en": "Wireframe Rendering",
+    "zh": "线框渲染",
+    "domains": [
+      "graphics-shader-effects"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "wireframe-rendering"
+  },
+  {
+    "en": "Dithered Transparency",
+    "zh": "抖色透明",
+    "domains": [
+      "graphics-shader-effects"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "dithered-transparency"
+  },
+  {
+    "en": "Procedural Sky",
+    "zh": "程序化天空",
+    "domains": [
+      "graphics-shader-effects"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "procedural-sky"
+  }
+]

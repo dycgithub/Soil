@@ -1,0 +1,11 @@
+[
+{"id": "hand-joint-location", "en": "Hand Joint Location", "zh": "手部关节位置", "domains": ["22手部追踪"], "types": ["component"], "technologies": ["openxr"]},
+{"id": "hand-joint-radius", "en": "Hand Joint Radius", "zh": "手部关节半径", "domains": ["22手部追踪"], "types": ["component"], "technologies": ["openxr"]},
+{"id": "grip-gesture", "en": "Grip Gesture", "zh": "握持手势", "domains": ["22手部追踪"], "types": ["component"], "technologies": ["openxr"]},
+{"id": "palm-pose", "en": "Palm Pose", "zh": "掌部姿态", "domains": ["22手部追踪"], "types": ["component"], "technologies": ["openxr"]},
+{"id": "wrist-pose", "en": "Wrist Pose", "zh": "腕部姿态", "domains": ["22手部追踪"], "types": ["component"], "technologies": ["openxr"]},
+{"id": "index-tip", "en": "Index Tip", "zh": "食指尖端", "domains": ["22手部追踪"], "types": ["component"], "technologies": ["openxr"]},
+{"id": "thumb-tip", "en": "Thumb Tip", "zh": "拇指尖端", "domains": ["22手部追踪"], "types": ["component"], "technologies": ["openxr"]},
+{"id": "hand-confidence", "en": "Hand Confidence", "zh": "手部置信度", "domains": ["22手部追踪"], "types": ["component"], "technologies": ["openxr"]},
+{"id": "hand-tracking-aim", "en": "Hand Tracking Aim", "zh": "手部追踪瞄准", "domains": ["22手部追踪"], "types": ["component"], "technologies": ["openxr"]}
+]

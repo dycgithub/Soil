@@ -1,0 +1,1011 @@
+[
+  {
+    "en": "WGSL uniform variable",
+    "zh": "WGSL统一变量",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "wgsl-uniform-variable"
+  },
+  {
+    "en": "WGSL storage variable",
+    "zh": "WGSL存储变量",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "wgsl-storage-variable"
+  },
+  {
+    "en": "WGSL workgroup variable",
+    "zh": "WGSL工作组变量",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "wgsl-workgroup-variable"
+  },
+  {
+    "en": "WGSL private variable",
+    "zh": "WGSL私有变量",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "wgsl-private-variable"
+  },
+  {
+    "en": "WGSL function parameter",
+    "zh": "WGSL函数参数",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "wgsl-function-parameter"
+  },
+  {
+    "en": "WGSL pointer type",
+    "zh": "WGSL指针类型",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "wgsl-pointer-type"
+  },
+  {
+    "en": "WGSL atomic type",
+    "zh": "WGSL原子类型",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "wgsl-atomic-type"
+  },
+  {
+    "en": "WGSL texture type",
+    "zh": "WGSL纹理类型",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "wgsl-texture-type"
+  },
+  {
+    "en": "WGSL sampler type",
+    "zh": "WGSL采样器类型",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "wgsl-sampler-type"
+  },
+  {
+    "en": "WGSL array type",
+    "zh": "WGSL数组类型",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "wgsl-array-type"
+  },
+  {
+    "en": "WGSL structure type",
+    "zh": "WGSL结构体类型",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "wgsl-structure-type"
+  },
+  {
+    "en": "WGSL vector type",
+    "zh": "WGSL向量类型",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "wgsl-vector-type"
+  },
+  {
+    "en": "WGSL matrix type",
+    "zh": "WGSL矩阵类型",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "wgsl-matrix-type"
+  },
+  {
+    "en": "WGSL abstract integer",
+    "zh": "WGSL抽象整数",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "wgsl-abstract-integer"
+  },
+  {
+    "en": "WGSL abstract float",
+    "zh": "WGSL抽象浮点数",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "wgsl-abstract-float"
+  },
+  {
+    "en": "WGSL texel format",
+    "zh": "WGSL纹素格式",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "wgsl-texel-format"
+  },
+  {
+    "en": "WGSL derivative",
+    "zh": "WGSL导数",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "wgsl-derivative"
+  },
+  {
+    "en": "WGSL texture gather",
+    "zh": "WGSL纹理聚集",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "wgsl-texture-gather"
+  },
+  {
+    "en": "WGSL texture sample",
+    "zh": "WGSL纹理采样",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "wgsl-texture-sample"
+  },
+  {
+    "en": "WGSL texture load",
+    "zh": "WGSL纹理加载",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "wgsl-texture-load"
+  },
+  {
+    "en": "WGSL texture store",
+    "zh": "WGSL纹理存储",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "wgsl-texture-store"
+  },
+  {
+    "en": "WGSL atomic exchange",
+    "zh": "WGSL原子交换",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "wgsl-atomic-exchange"
+  },
+  {
+    "en": "WGSL atomic compare exchange",
+    "zh": "WGSL原子比较交换",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "wgsl-atomic-compare-exchange"
+  },
+  {
+    "en": "WGSL workgroup uniform load",
+    "zh": "WGSL工作组统一加载",
+    "domains": [
+      "graphics-webgpu"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "wgsl-workgroup-uniform-load"
+  },
+  {
+    "en": "Bézier curve",
+    "zh": "贝塞尔曲线",
+    "domains": [
+      "graphics-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bezier-curve"
+  },
+  {
+    "en": "Biquadratic surface",
+    "zh": "双二次曲面",
+    "domains": [
+      "graphics-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "biquadratic-surface"
+  },
+  {
+    "en": "Conic section",
+    "zh": "圆锥曲线",
+    "domains": [
+      "graphics-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "conic-section"
+  },
+  {
+    "en": "Cubic Hermite spline",
+    "zh": "三次埃尔米特样条",
+    "domains": [
+      "graphics-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cubic-hermite-spline"
+  },
+  {
+    "en": "Cubic interpolation",
+    "zh": "三次插值",
+    "domains": [
+      "graphics-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cubic-interpolation"
+  },
+  {
+    "en": "Differential geometry",
+    "zh": "微分几何",
+    "domains": [
+      "graphics-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "differential-geometry"
+  },
+  {
+    "en": "Euler formula",
+    "zh": "欧拉公式",
+    "domains": [
+      "graphics-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "euler-formula"
+  },
+  {
+    "en": "Gram-Schmidt process",
+    "zh": "格拉姆施密特过程",
+    "domains": [
+      "graphics-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "gram-schmidt-process"
+  },
+  {
+    "en": "Green's theorem",
+    "zh": "格林定理",
+    "domains": [
+      "graphics-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "green-s-theorem"
+  },
+  {
+    "en": "Matrix decomposition",
+    "zh": "矩阵分解",
+    "domains": [
+      "graphics-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "matrix-decomposition"
+  },
+  {
+    "en": "Matrix multiplication",
+    "zh": "矩阵乘法",
+    "domains": [
+      "graphics-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "matrix-multiplication"
+  },
+  {
+    "en": "Normal vector",
+    "zh": "法向量",
+    "domains": [
+      "graphics-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "normal-vector"
+  },
+  {
+    "en": "Parametric equation",
+    "zh": "参数方程",
+    "domains": [
+      "graphics-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "parametric-equation"
+  },
+  {
+    "en": "Spline",
+    "zh": "样条",
+    "domains": [
+      "graphics-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "spline"
+  },
+  {
+    "en": "Tangent vector",
+    "zh": "切向量",
+    "domains": [
+      "graphics-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tangent-vector"
+  },
+  {
+    "en": "Tensor",
+    "zh": "张量",
+    "domains": [
+      "graphics-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tensor"
+  },
+  {
+    "en": "Trilinear interpolation",
+    "zh": "三线性插值",
+    "domains": [
+      "graphics-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "trilinear-interpolation"
+  },
+  {
+    "en": "Camera space",
+    "zh": "摄像机空间",
+    "domains": [
+      "graphics-33"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "camera-space"
+  },
+  {
+    "en": "Clipping plane",
+    "zh": "裁剪平面",
+    "domains": [
+      "graphics-33"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "clipping-plane"
+  },
+  {
+    "en": "B-spline basis function",
+    "zh": "B样条基函数",
+    "domains": [
+      "graphics-36"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "b-spline-basis-function"
+  },
+  {
+    "en": "Bezier patch",
+    "zh": "贝塞尔曲面片",
+    "domains": [
+      "graphics-36"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bezier-patch"
+  },
+  {
+    "en": "Bilinear patch",
+    "zh": "双线性曲面片",
+    "domains": [
+      "graphics-36"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bilinear-patch"
+  },
+  {
+    "en": "Continuity class",
+    "zh": "连续性类别",
+    "domains": [
+      "graphics-36"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "continuity-class"
+  },
+  {
+    "en": "Curve parameterization",
+    "zh": "曲线参数化",
+    "domains": [
+      "graphics-36"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "curve-parameterization"
+  },
+  {
+    "en": "Rational Bézier curve",
+    "zh": "有理贝塞尔曲线",
+    "domains": [
+      "graphics-36"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "rational-bezier-curve"
+  },
+  {
+    "en": "CSG tree",
+    "zh": "CSG树",
+    "domains": [
+      "graphics-37"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "csg-tree"
+  },
+  {
+    "en": "Implicit modeling",
+    "zh": "隐式建模",
+    "domains": [
+      "graphics-37"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "implicit-modeling"
+  },
+  {
+    "en": "Boolean operation",
+    "zh": "布尔运算",
+    "domains": [
+      "graphics-37"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "boolean-operation"
+  },
+  {
+    "en": "Union operation",
+    "zh": "并集运算",
+    "domains": [
+      "graphics-37"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "union-operation"
+  },
+  {
+    "en": "Intersection operation",
+    "zh": "交集运算",
+    "domains": [
+      "graphics-37"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "intersection-operation"
+  },
+  {
+    "en": "Difference operation",
+    "zh": "差集运算",
+    "domains": [
+      "graphics-37"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "difference-operation"
+  },
+  {
+    "en": "Half-space",
+    "zh": "半空间",
+    "domains": [
+      "graphics-37"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "half-space"
+  },
+  {
+    "en": "Manifold solid",
+    "zh": "流形实体",
+    "domains": [
+      "graphics-37"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "manifold-solid"
+  },
+  {
+    "en": "Level set",
+    "zh": "等值集",
+    "domains": [
+      "graphics-37"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "level-set"
+  },
+  {
+    "en": "Metaball",
+    "zh": "元球",
+    "domains": [
+      "graphics-37",
+      "graphics-43"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "metaball"
+  },
+  {
+    "en": "Blobby model",
+    "zh": "融合模型",
+    "domains": [
+      "graphics-37"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "blobby-model"
+  },
+  {
+    "en": "Surface extraction",
+    "zh": "表面提取",
+    "domains": [
+      "graphics-37"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "surface-extraction"
+  },
+  {
+    "en": "Point-based modeling",
+    "zh": "基于点的建模",
+    "domains": [
+      "graphics-37"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "point-based-modeling"
+  },
+  {
+    "en": "Sketch-based modeling",
+    "zh": "基于草图的建模",
+    "domains": [
+      "graphics-37"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sketch-based-modeling"
+  },
+  {
+    "en": "Shape grammar",
+    "zh": "形状文法",
+    "domains": [
+      "graphics-37"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "shape-grammar"
+  },
+  {
+    "en": "Grammar-based modeling",
+    "zh": "基于文法的建模",
+    "domains": [
+      "graphics-37"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "grammar-based-modeling"
+  },
+  {
+    "en": "Architectural modeling",
+    "zh": "建筑建模",
+    "domains": [
+      "graphics-37"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "architectural-modeling"
+  },
+  {
+    "en": "Fractal geometry",
+    "zh": "分形几何",
+    "domains": [
+      "graphics-37"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "fractal-geometry"
+  },
+  {
+    "en": "Fractal dimension",
+    "zh": "分形维数",
+    "domains": [
+      "graphics-37"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "fractal-dimension"
+  },
+  {
+    "en": "Shape descriptor",
+    "zh": "形状描述子",
+    "domains": [
+      "graphics-37"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "shape-descriptor"
+  },
+  {
+    "en": "Shape correspondence",
+    "zh": "形状对应",
+    "domains": [
+      "graphics-37"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "shape-correspondence"
+  },
+  {
+    "en": "Shape analysis",
+    "zh": "形状分析",
+    "domains": [
+      "graphics-37"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "shape-analysis"
+  },
+  {
+    "en": "Shape deformation",
+    "zh": "形状变形",
+    "domains": [
+      "graphics-37"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "shape-deformation"
+  },
+  {
+    "en": "FFD lattice",
+    "zh": "FFD格架",
+    "domains": [
+      "graphics-37"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ffd-lattice"
+  },
+  {
+    "en": "Blend shape",
+    "zh": "混合形状",
+    "domains": [
+      "graphics-37"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "blend-shape"
+  },
+  {
+    "en": "Mesh blending",
+    "zh": "网格混合",
+    "domains": [
+      "graphics-37"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "mesh-blending"
+  },
+  {
+    "en": "Boolean mesh operation",
+    "zh": "网格布尔运算",
+    "domains": [
+      "graphics-37"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "boolean-mesh-operation"
+  },
+  {
+    "en": "Robust predicates",
+    "zh": "稳健谓词",
+    "domains": [
+      "graphics-37"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "robust-predicates"
+  },
+  {
+    "en": "Exact geometric computation",
+    "zh": "精确几何计算",
+    "domains": [
+      "graphics-37"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "exact-geometric-computation"
+  },
+  {
+    "en": "Regularized Boolean operation",
+    "zh": "正则化布尔运算",
+    "domains": [
+      "graphics-37"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "regularized-boolean-operation"
+  },
+  {
+    "en": "Arrangement of curves",
+    "zh": "曲线排列",
+    "domains": [
+      "graphics-37"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "arrangement-of-curves"
+  }
+]

@@ -1,0 +1,1235 @@
+[
+  {
+    "en": "Recovery Point Objective",
+    "zh": "恢复点目标",
+    "domains": [
+      "software-9",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "RPO"
+    ],
+    "id": "recovery-point-objective"
+  },
+  {
+    "en": "Requests per Second",
+    "zh": "每秒请求数",
+    "domains": [
+      "software-9",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "metric"
+    ],
+    "aliases": [
+      "RPS"
+    ],
+    "id": "requests-per-second"
+  },
+  {
+    "en": "Queries per Second",
+    "zh": "每秒查询数",
+    "domains": [
+      "software-9",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "metric"
+    ],
+    "aliases": [
+      "QPS"
+    ],
+    "id": "queries-per-second"
+  },
+  {
+    "en": "Tail Latency",
+    "zh": "尾部延迟",
+    "domains": [
+      "software-9",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "tail-latency"
+  },
+  {
+    "en": "Median Latency",
+    "zh": "中位延迟",
+    "domains": [
+      "software-9",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "median-latency"
+  },
+  {
+    "en": "Error Rate",
+    "zh": "错误率",
+    "domains": [
+      "software-9",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "error-rate"
+  },
+  {
+    "en": "Mean Time to Recovery",
+    "zh": "平均恢复时间",
+    "domains": [
+      "software-9",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "metric"
+    ],
+    "aliases": [
+      "MTTR"
+    ],
+    "id": "mean-time-to-recovery"
+  },
+  {
+    "en": "Queue Depth",
+    "zh": "队列深度",
+    "domains": [
+      "software-9",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "queue-depth"
+  },
+  {
+    "en": "Server Utilization",
+    "zh": "服务器利用率",
+    "domains": [
+      "software-9",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "server-utilization"
+  },
+  {
+    "en": "C++",
+    "zh": "C++ 编程语言",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "c"
+  },
+  {
+    "en": "C++ standard",
+    "zh": "C++标准",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "c-standard"
+  },
+  {
+    "en": "C++ standard library",
+    "zh": "C++标准库",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "c-standard-library"
+  },
+  {
+    "en": "header file",
+    "zh": "头文件",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "header-file"
+  },
+  {
+    "en": "preprocessor",
+    "zh": "C++预处理器",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "C++ Preprocessor"
+    ],
+    "id": "preprocessor"
+  },
+  {
+    "en": "#pragma once",
+    "zh": "一次性包含指令",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pragma-once"
+  },
+  {
+    "en": "macro definition",
+    "zh": "宏定义",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "macro-definition"
+  },
+  {
+    "en": "variadic macro",
+    "zh": "可变参数宏",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "variadic-macro"
+  },
+  {
+    "en": "token pasting",
+    "zh": "记号粘贴",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "token-pasting"
+  },
+  {
+    "en": "stringification",
+    "zh": "字符串化",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "stringification"
+  },
+  {
+    "en": "ODR",
+    "zh": "单一定义规则",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "law"
+    ],
+    "aliases": [
+      "One Definition Rule"
+    ],
+    "id": "odr"
+  },
+  {
+    "en": "name lookup",
+    "zh": "名称查找",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "name-lookup"
+  },
+  {
+    "en": "argument-dependent lookup",
+    "zh": "实参依赖查找",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "ADL"
+    ],
+    "id": "argument-dependent-lookup"
+  },
+  {
+    "en": "unqualified name lookup",
+    "zh": "非限定名称查找",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "unqualified-name-lookup"
+  },
+  {
+    "en": "qualified name lookup",
+    "zh": "限定名称查找",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "qualified-name-lookup"
+  },
+  {
+    "en": "namespace alias",
+    "zh": "命名空间别名",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "namespace-alias"
+  },
+  {
+    "en": "inline namespace",
+    "zh": "内联命名空间",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "inline-namespace"
+  },
+  {
+    "en": "anonymous namespace",
+    "zh": "未命名命名空间",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "Unnamed Namespace"
+    ],
+    "id": "anonymous-namespace"
+  },
+  {
+    "en": "using-directive",
+    "zh": "using指令",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "using-directive"
+  },
+  {
+    "en": "argument-dependent conversion",
+    "zh": "实参依赖转换",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "argument-dependent-conversion"
+  },
+  {
+    "en": "user-defined conversion",
+    "zh": "用户定义转换",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "user-defined-conversion"
+  },
+  {
+    "en": "implicit conversion sequence",
+    "zh": "隐式转换序列",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "implicit-conversion-sequence"
+  },
+  {
+    "en": "narrowing conversion",
+    "zh": "窄化转换",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "narrowing-conversion"
+  },
+  {
+    "en": "list initialization",
+    "zh": "列表初始化",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "list-initialization"
+  },
+  {
+    "en": "aggregate initialization",
+    "zh": "聚合初始化",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "aggregate-initialization"
+  },
+  {
+    "en": "aggregate class",
+    "zh": "聚合类",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "aggregate-class"
+  },
+  {
+    "en": "designated initializer",
+    "zh": "指定初始化器",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "designated-initializer"
+  },
+  {
+    "en": "value category",
+    "zh": "值类别",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "value-category"
+  },
+  {
+    "en": "lvalue",
+    "zh": "左值",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "lvalue"
+  },
+  {
+    "en": "xvalue",
+    "zh": "将亡值",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "xvalue"
+  },
+  {
+    "en": "prvalue",
+    "zh": "纯右值",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "prvalue"
+  },
+  {
+    "en": "glvalue",
+    "zh": "泛左值",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "glvalue"
+  },
+  {
+    "en": "rvalue",
+    "zh": "右值",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "rvalue"
+  },
+  {
+    "en": "lvalue-to-rvalue conversion",
+    "zh": "左值到右值转换",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "lvalue-to-rvalue-conversion"
+  },
+  {
+    "en": "temporary object",
+    "zh": "临时对象",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "temporary-object"
+  },
+  {
+    "en": "temporary materialization",
+    "zh": "临时量实质化",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "temporary-materialization"
+  },
+  {
+    "en": "copy elision",
+    "zh": "拷贝消除",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "copy-elision"
+  },
+  {
+    "en": "guaranteed copy elision",
+    "zh": "保证拷贝消除",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "guaranteed-copy-elision"
+  },
+  {
+    "en": "move constructor",
+    "zh": "移动构造函数",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "move-constructor"
+  },
+  {
+    "en": "move assignment operator",
+    "zh": "移动赋值运算符",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "move-assignment-operator"
+  },
+  {
+    "en": "copy constructor",
+    "zh": "拷贝构造函数",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "copy-constructor"
+  },
+  {
+    "en": "copy assignment operator",
+    "zh": "拷贝赋值运算符",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "copy-assignment-operator"
+  },
+  {
+    "en": "rule of three",
+    "zh": "三法则",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "principle"
+    ],
+    "id": "rule-of-three"
+  },
+  {
+    "en": "rule of five",
+    "zh": "五法则",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "principle"
+    ],
+    "id": "rule-of-five"
+  },
+  {
+    "en": "rule of zero",
+    "zh": "零法则",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "principle"
+    ],
+    "id": "rule-of-zero"
+  },
+  {
+    "en": "RAII",
+    "zh": "资源获取即初始化",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "aliases": [
+      "Resource Acquisition Is Initialization"
+    ],
+    "id": "raii"
+  },
+  {
+    "en": "scope-bound resource management",
+    "zh": "作用域绑定资源管理",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "scope-bound-resource-management"
+  },
+  {
+    "en": "destructor",
+    "zh": "析构函数",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "destructor"
+  },
+  {
+    "en": "virtual destructor",
+    "zh": "虚析构函数",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "virtual-destructor"
+  },
+  {
+    "en": "pure virtual function",
+    "zh": "纯虚函数",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "pure-virtual-function"
+  },
+  {
+    "en": "virtual function",
+    "zh": "虚函数",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "virtual-function"
+  },
+  {
+    "en": "vtable",
+    "zh": "虚函数表",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "Virtual Table"
+    ],
+    "id": "vtable"
+  },
+  {
+    "en": "vptr",
+    "zh": "虚表指针",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "Virtual Pointer"
+    ],
+    "id": "vptr"
+  },
+  {
+    "en": "dynamic dispatch",
+    "zh": "动态分派",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "dynamic-dispatch"
+  },
+  {
+    "en": "object slicing",
+    "zh": "对象切片",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "object-slicing"
+  },
+  {
+    "en": "multiple inheritance",
+    "zh": "多重继承",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "multiple-inheritance"
+  },
+  {
+    "en": "virtual inheritance",
+    "zh": "虚继承",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "virtual-inheritance"
+  },
+  {
+    "en": "virtual base class",
+    "zh": "虚基类",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "virtual-base-class"
+  },
+  {
+    "en": "diamond problem",
+    "zh": "菱形继承问题",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "diamond-problem"
+  },
+  {
+    "en": "final specifier",
+    "zh": "final说明符",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "final-specifier"
+  },
+  {
+    "en": "override specifier",
+    "zh": "override说明符",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "override-specifier"
+  },
+  {
+    "en": "explicit specifier",
+    "zh": "explicit说明符",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "explicit-specifier"
+  },
+  {
+    "en": "explicit object parameter",
+    "zh": "显式对象形参",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "explicit-object-parameter"
+  },
+  {
+    "en": "friend declaration",
+    "zh": "友元声明",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "friend-declaration"
+  },
+  {
+    "en": "friend function",
+    "zh": "友元函数",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "friend-function"
+  },
+  {
+    "en": "operator overloading",
+    "zh": "运算符重载",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "operator-overloading"
+  },
+  {
+    "en": "three-way comparison",
+    "zh": "三路比较",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "three-way-comparison"
+  },
+  {
+    "en": "spaceship operator",
+    "zh": "飞船运算符",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "spaceship-operator"
+  },
+  {
+    "en": "user-defined literal",
+    "zh": "用户定义字面量",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "user-defined-literal"
+  },
+  {
+    "en": "literal operator",
+    "zh": "字面量运算符",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "literal-operator"
+  },
+  {
+    "en": "class template",
+    "zh": "类模板",
+    "domains": [
+      "software-c",
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "class-template"
+  }
+]

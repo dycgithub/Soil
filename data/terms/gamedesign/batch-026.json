@@ -1,0 +1,965 @@
+[
+  {
+    "en": "Endgame",
+    "zh": "残局",
+    "domains": [
+      "gamedesign-54"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "endgame"
+  },
+  {
+    "en": "Opening Preparation",
+    "zh": "开局准备",
+    "domains": [
+      "gamedesign-54"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "opening-preparation"
+  },
+  {
+    "en": "Sideline",
+    "zh": "旁变",
+    "domains": [
+      "gamedesign-54"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sideline"
+  },
+  {
+    "en": "Novelty",
+    "zh": "开局新着",
+    "domains": [
+      "gamedesign-54"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "novelty"
+  },
+  {
+    "en": "Piece Activity",
+    "zh": "子力活跃度",
+    "domains": [
+      "gamedesign-54"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "piece-activity"
+  },
+  {
+    "en": "King Safety",
+    "zh": "王的安全",
+    "domains": [
+      "gamedesign-54"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "king-safety"
+  },
+  {
+    "en": "Material Advantage",
+    "zh": "子力优势",
+    "domains": [
+      "gamedesign-54"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "material-advantage"
+  },
+  {
+    "en": "Positional Advantage",
+    "zh": "局面优势",
+    "domains": [
+      "gamedesign-54"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "positional-advantage"
+  },
+  {
+    "en": "Space Advantage",
+    "zh": "空间优势",
+    "domains": [
+      "gamedesign-54"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "space-advantage"
+  },
+  {
+    "en": "Bishop of the Wrong Color",
+    "zh": "错色象",
+    "domains": [
+      "gamedesign-54"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bishop-of-the-wrong-color"
+  },
+  {
+    "en": "Opening Trap",
+    "zh": "开局陷阱",
+    "domains": [
+      "gamedesign-54"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "opening-trap"
+  },
+  {
+    "en": "Candidate Move",
+    "zh": "候选着法",
+    "domains": [
+      "gamedesign-54"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "candidate-move"
+  },
+  {
+    "en": "Forced Move",
+    "zh": "必应着",
+    "domains": [
+      "gamedesign-54"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "forced-move"
+  },
+  {
+    "en": "Blunder",
+    "zh": "严重失着",
+    "domains": [
+      "gamedesign-54"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "blunder"
+  },
+  {
+    "en": "Brilliant Move",
+    "zh": "妙着",
+    "domains": [
+      "gamedesign-54"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "brilliant-move"
+  },
+  {
+    "en": "Go Stone",
+    "zh": "围棋棋子",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "go-stone"
+  },
+  {
+    "en": "Go Board",
+    "zh": "围棋棋盘",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "Goban"
+    ],
+    "id": "go-board"
+  },
+  {
+    "en": "Star Point",
+    "zh": "星位",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "star-point"
+  },
+  {
+    "en": "Tengen",
+    "zh": "天元",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tengen"
+  },
+  {
+    "en": "Handicap Stone",
+    "zh": "让子",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "handicap-stone"
+  },
+  {
+    "en": "Komi",
+    "zh": "贴目",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "komi"
+  },
+  {
+    "en": "Liberty",
+    "zh": "气",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "liberty"
+  },
+  {
+    "en": "Atari",
+    "zh": "打吃",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "atari"
+  },
+  {
+    "en": "Self-Atari",
+    "zh": "自紧气",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "self-atari"
+  },
+  {
+    "en": "Ko",
+    "zh": "劫",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ko"
+  },
+  {
+    "en": "Superko",
+    "zh": "全局同形禁着",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "superko"
+  },
+  {
+    "en": "Ko Threat",
+    "zh": "劫材",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ko-threat"
+  },
+  {
+    "en": "Ko Fight",
+    "zh": "打劫",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ko-fight"
+  },
+  {
+    "en": "Seki",
+    "zh": "双活",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "seki"
+  },
+  {
+    "en": "Dame",
+    "zh": "单官",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "dame"
+  },
+  {
+    "en": "Territory Scoring",
+    "zh": "数目法",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "territory-scoring"
+  },
+  {
+    "en": "Area Scoring",
+    "zh": "数子法",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "area-scoring"
+  },
+  {
+    "en": "Dead Stones",
+    "zh": "死子",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "dead-stones"
+  },
+  {
+    "en": "Living Group",
+    "zh": "活棋",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "living-group"
+  },
+  {
+    "en": "Eye",
+    "zh": "眼位",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "eye"
+  },
+  {
+    "en": "False Eye",
+    "zh": "假眼",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "false-eye"
+  },
+  {
+    "en": "Two Eyes",
+    "zh": "两眼活",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "two-eyes"
+  },
+  {
+    "en": "Life and Death",
+    "zh": "死活",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "life-and-death"
+  },
+  {
+    "en": "Sente",
+    "zh": "先手",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sente"
+  },
+  {
+    "en": "Gote",
+    "zh": "后手",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "gote"
+  },
+  {
+    "en": "Tenuki",
+    "zh": "脱先",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tenuki"
+  },
+  {
+    "en": "Fuseki",
+    "zh": "布局",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "fuseki"
+  },
+  {
+    "en": "Joseki",
+    "zh": "定式",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "joseki"
+  },
+  {
+    "en": "Tesuji",
+    "zh": "手筋",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tesuji"
+  },
+  {
+    "en": "Moyo",
+    "zh": "模样",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "moyo"
+  },
+  {
+    "en": "Thickness",
+    "zh": "厚势",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "thickness"
+  },
+  {
+    "en": "Aji",
+    "zh": "余味",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "aji"
+  },
+  {
+    "en": "Sabaki",
+    "zh": "腾挪",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sabaki"
+  },
+  {
+    "en": "Yose",
+    "zh": "收官",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "yose"
+  },
+  {
+    "en": "Kikashi",
+    "zh": "试应手",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "kikashi"
+  },
+  {
+    "en": "Shape in Go",
+    "zh": "棋形",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "shape-in-go"
+  },
+  {
+    "en": "Empty Triangle",
+    "zh": "愚形三角",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "empty-triangle"
+  },
+  {
+    "en": "Bamboo Joint",
+    "zh": "竹节",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bamboo-joint"
+  },
+  {
+    "en": "Tiger's Mouth",
+    "zh": "虎口",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tiger-s-mouth"
+  },
+  {
+    "en": "Ladder",
+    "zh": "征子",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ladder"
+  },
+  {
+    "en": "Ladder Breaker",
+    "zh": "引征",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ladder-breaker"
+  },
+  {
+    "en": "Net Capture",
+    "zh": "枷吃",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "net-capture"
+  },
+  {
+    "en": "Capture Race",
+    "zh": "对杀",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "capture-race"
+  },
+  {
+    "en": "Throw-In",
+    "zh": "扑入",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "throw-in"
+  },
+  {
+    "en": "Hane",
+    "zh": "扳",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "hane"
+  },
+  {
+    "en": "Kosumi",
+    "zh": "小尖",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "kosumi"
+  },
+  {
+    "en": "Keima",
+    "zh": "小飞",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "keima"
+  },
+  {
+    "en": "Large Knight's Move",
+    "zh": "大飞",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "large-knight-s-move"
+  },
+  {
+    "en": "One-Space Jump",
+    "zh": "单关跳",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "one-space-jump"
+  },
+  {
+    "en": "Two-Space Jump",
+    "zh": "双关跳",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "two-space-jump"
+  },
+  {
+    "en": "Approach Move",
+    "zh": "挂角",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "approach-move"
+  },
+  {
+    "en": "Corner Enclosure",
+    "zh": "守角",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "corner-enclosure"
+  },
+  {
+    "en": "Invasion",
+    "zh": "打入",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "invasion"
+  },
+  {
+    "en": "Reduction",
+    "zh": "浅消",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "reduction"
+  },
+  {
+    "en": "Connection",
+    "zh": "连接棋块",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "connection"
+  },
+  {
+    "en": "Cut in Go",
+    "zh": "断开棋块",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cut-in-go"
+  },
+  {
+    "en": "Double Atari",
+    "zh": "双打吃",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "double-atari"
+  },
+  {
+    "en": "Vital Point",
+    "zh": "棋形要点",
+    "domains": [
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "vital-point"
+  },
+  {
+    "en": "Mahjong Tile",
+    "zh": "麻将牌",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "mahjong-tile"
+  },
+  {
+    "en": "Wall of Tiles",
+    "zh": "牌墙",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "wall-of-tiles"
+  },
+  {
+    "en": "Dead Wall",
+    "zh": "王牌区",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "dead-wall"
+  },
+  {
+    "en": "Honor Tiles",
+    "zh": "字牌",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "honor-tiles"
+  },
+  {
+    "en": "Wind Tiles",
+    "zh": "风牌",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "wind-tiles"
+  },
+  {
+    "en": "Dragon Tiles",
+    "zh": "三元牌",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "dragon-tiles"
+  },
+  {
+    "en": "Terminal Tiles",
+    "zh": "幺九数牌",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "terminal-tiles"
+  }
+]

@@ -1,0 +1,962 @@
+[
+  {
+    "en": "Piece Rate",
+    "zh": "计件工资",
+    "domains": [
+      "econ-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "piece-rate"
+  },
+  {
+    "en": "Time Wage",
+    "zh": "计时工资",
+    "domains": [
+      "econ-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "time-wage"
+  },
+  {
+    "en": "Performance Pay",
+    "zh": "绩效工资",
+    "domains": [
+      "econ-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "performance-pay"
+  },
+  {
+    "en": "Bonus",
+    "zh": "奖金",
+    "domains": [
+      "econ-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bonus"
+  },
+  {
+    "en": "Profit Sharing",
+    "zh": "利润分享",
+    "domains": [
+      "econ-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "profit-sharing"
+  },
+  {
+    "en": "Employee Stock Ownership",
+    "zh": "员工持股",
+    "domains": [
+      "econ-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "employee-stock-ownership"
+  },
+  {
+    "en": "Wage Bargaining",
+    "zh": "工资谈判",
+    "domains": [
+      "econ-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "wage-bargaining"
+  },
+  {
+    "en": "Collective Bargaining",
+    "zh": "集体谈判",
+    "domains": [
+      "econ-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "collective-bargaining"
+  },
+  {
+    "en": "Union Density",
+    "zh": "工会密度",
+    "domains": [
+      "econ-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "union-density"
+  },
+  {
+    "en": "Strike",
+    "zh": "罢工",
+    "domains": [
+      "econ-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "strike"
+  },
+  {
+    "en": "Industrial Action",
+    "zh": "劳资行动",
+    "domains": [
+      "econ-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "industrial-action"
+  },
+  {
+    "en": "Labor Dispute",
+    "zh": "劳动争议",
+    "domains": [
+      "econ-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "labor-dispute"
+  },
+  {
+    "en": "Labor Arbitration",
+    "zh": "劳动仲裁",
+    "domains": [
+      "econ-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "labor-arbitration"
+  },
+  {
+    "en": "Grievance",
+    "zh": "劳动申诉",
+    "domains": [
+      "econ-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "grievance"
+  },
+  {
+    "en": "Works Council",
+    "zh": "工人委员会",
+    "domains": [
+      "econ-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "works-council"
+  },
+  {
+    "en": "Collective Agreement",
+    "zh": "集体协议",
+    "domains": [
+      "econ-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "collective-agreement"
+  },
+  {
+    "en": "Employment Contract",
+    "zh": "劳动合同",
+    "domains": [
+      "econ-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "employment-contract"
+  },
+  {
+    "en": "Implicit Contract",
+    "zh": "隐性合同",
+    "domains": [
+      "econ-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "implicit-contract"
+  },
+  {
+    "en": "Incomplete Contract",
+    "zh": "不完全合同",
+    "domains": [
+      "econ-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "incomplete-contract"
+  },
+  {
+    "en": "At Will Employment",
+    "zh": "任意雇佣",
+    "domains": [
+      "econ-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "at-will-employment"
+  },
+  {
+    "en": "Tenure",
+    "zh": "任期保障",
+    "domains": [
+      "econ-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tenure"
+  },
+  {
+    "en": "Probation",
+    "zh": "试用期",
+    "domains": [
+      "econ-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "probation"
+  },
+  {
+    "en": "Permanent Employment",
+    "zh": "永久雇佣",
+    "domains": [
+      "econ-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "permanent-employment"
+  },
+  {
+    "en": "Temporary Employment",
+    "zh": "临时雇佣",
+    "domains": [
+      "econ-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "temporary-employment"
+  },
+  {
+    "en": "Casual Employment",
+    "zh": "临时零工",
+    "domains": [
+      "econ-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "casual-employment"
+  },
+  {
+    "en": "Part Time Employment",
+    "zh": "非全日制就业",
+    "domains": [
+      "econ-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "part-time-employment"
+  },
+  {
+    "en": "Full Time Employment",
+    "zh": "全日制就业",
+    "domains": [
+      "econ-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "full-time-employment"
+  },
+  {
+    "en": "Self Employment",
+    "zh": "自雇",
+    "domains": [
+      "econ-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "self-employment"
+  },
+  {
+    "en": "Dependent Contractor",
+    "zh": "依附型承包商",
+    "domains": [
+      "econ-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "dependent-contractor"
+  },
+  {
+    "en": "Gig Work",
+    "zh": "零工工作",
+    "domains": [
+      "econ-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "gig-work"
+  },
+  {
+    "en": "Platform Work",
+    "zh": "平台劳动",
+    "domains": [
+      "econ-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "platform-work"
+  },
+  {
+    "en": "Remote Work",
+    "zh": "远程工作",
+    "domains": [
+      "econ-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "remote-work"
+  },
+  {
+    "en": "Hybrid Work",
+    "zh": "混合办公",
+    "domains": [
+      "econ-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "hybrid-work"
+  },
+  {
+    "en": "Flexible Work",
+    "zh": "灵活工作",
+    "domains": [
+      "econ-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "flexible-work"
+  },
+  {
+    "en": "Telework",
+    "zh": "远程办公",
+    "domains": [
+      "econ-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "telework"
+  },
+  {
+    "en": "Work From Home",
+    "zh": "居家办公",
+    "domains": [
+      "econ-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "work-from-home"
+  },
+  {
+    "en": "Informal Employment",
+    "zh": "非正规就业",
+    "domains": [
+      "econ-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "informal-employment"
+  },
+  {
+    "en": "Formal Employment",
+    "zh": "正规就业",
+    "domains": [
+      "econ-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "formal-employment"
+  },
+  {
+    "en": "Public Employment",
+    "zh": "公共就业",
+    "domains": [
+      "econ-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "public-employment"
+  },
+  {
+    "en": "Private Employment",
+    "zh": "私营就业",
+    "domains": [
+      "econ-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "private-employment"
+  },
+  {
+    "en": "Wage Employment",
+    "zh": "工资就业",
+    "domains": [
+      "econ-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "wage-employment"
+  },
+  {
+    "en": "Labor Hoarding",
+    "zh": "劳动力囤积",
+    "domains": [
+      "econ-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "labor-hoarding"
+  },
+  {
+    "en": "Labor Shortage",
+    "zh": "劳动力短缺",
+    "domains": [
+      "econ-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "labor-shortage"
+  },
+  {
+    "en": "Skill Shortage",
+    "zh": "技能短缺",
+    "domains": [
+      "econ-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "skill-shortage"
+  },
+  {
+    "en": "Skill Mismatch",
+    "zh": "技能错配",
+    "domains": [
+      "econ-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "skill-mismatch"
+  },
+  {
+    "en": "Overqualification",
+    "zh": "资历过高",
+    "domains": [
+      "econ-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "overqualification"
+  },
+  {
+    "en": "Underqualification",
+    "zh": "资历不足",
+    "domains": [
+      "econ-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "underqualification"
+  },
+  {
+    "en": "Employability",
+    "zh": "就业能力",
+    "domains": [
+      "econ-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "employability"
+  },
+  {
+    "en": "Education Premium",
+    "zh": "教育溢价",
+    "domains": [
+      "econ-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "education-premium"
+  },
+  {
+    "en": "Skill Premium",
+    "zh": "技能溢价",
+    "domains": [
+      "econ-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "skill-premium"
+  },
+  {
+    "en": "Experience Premium",
+    "zh": "经验溢价",
+    "domains": [
+      "econ-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "experience-premium"
+  },
+  {
+    "en": "Wage Premium",
+    "zh": "工资溢价",
+    "domains": [
+      "econ-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "wage-premium"
+  },
+  {
+    "en": "Wage Penalty",
+    "zh": "工资惩罚",
+    "domains": [
+      "econ-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "wage-penalty"
+  },
+  {
+    "en": "Returns To Education",
+    "zh": "教育回报",
+    "domains": [
+      "econ-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "returns-to-education"
+  },
+  {
+    "en": "Returns To Experience",
+    "zh": "经验回报",
+    "domains": [
+      "econ-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "returns-to-experience"
+  },
+  {
+    "en": "Marginal Product Of Labor",
+    "zh": "劳动边际产量",
+    "domains": [
+      "econ-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "marginal-product-of-labor"
+  },
+  {
+    "en": "Value Of Marginal Product",
+    "zh": "边际产值",
+    "domains": [
+      "econ-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "value-of-marginal-product"
+  },
+  {
+    "en": "Labor Demand Elasticity",
+    "zh": "劳动需求弹性",
+    "domains": [
+      "econ-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "labor-demand-elasticity"
+  },
+  {
+    "en": "Labor Supply Elasticity",
+    "zh": "劳动供给弹性",
+    "domains": [
+      "econ-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "labor-supply-elasticity"
+  },
+  {
+    "en": "Compensated Labor Supply",
+    "zh": "补偿劳动供给",
+    "domains": [
+      "econ-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "compensated-labor-supply"
+  },
+  {
+    "en": "Uncompensated Labor Supply",
+    "zh": "非补偿劳动供给",
+    "domains": [
+      "econ-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "uncompensated-labor-supply"
+  },
+  {
+    "en": "Backward Bending Supply",
+    "zh": "后弯劳动供给",
+    "domains": [
+      "econ-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "backward-bending-supply"
+  },
+  {
+    "en": "Income Leisure Tradeoff",
+    "zh": "收入闲暇权衡",
+    "domains": [
+      "econ-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "income-leisure-tradeoff"
+  },
+  {
+    "en": "Leisure",
+    "zh": "休闲",
+    "domains": [
+      "econ-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "leisure"
+  },
+  {
+    "en": "Work Leisure Choice",
+    "zh": "工作闲暇选择",
+    "domains": [
+      "econ-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "work-leisure-choice"
+  },
+  {
+    "en": "Labor Leisure Model",
+    "zh": "劳动闲暇模型",
+    "domains": [
+      "econ-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "labor-leisure-model"
+  },
+  {
+    "en": "Reservation Utility",
+    "zh": "保留效用",
+    "domains": [
+      "econ-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "reservation-utility"
+  },
+  {
+    "en": "Search Theory",
+    "zh": "搜索理论",
+    "domains": [
+      "econ-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "search-theory"
+  },
+  {
+    "en": "Job Search",
+    "zh": "工作搜寻",
+    "domains": [
+      "econ-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "job-search"
+  },
+  {
+    "en": "Search Unemployment",
+    "zh": "搜索失业",
+    "domains": [
+      "econ-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "search-unemployment"
+  },
+  {
+    "en": "Matching Function",
+    "zh": "匹配函数",
+    "domains": [
+      "econ-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "matching-function"
+  },
+  {
+    "en": "Beveridge Curve",
+    "zh": "贝弗里奇曲线",
+    "domains": [
+      "econ-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "beveridge-curve"
+  },
+  {
+    "en": "Job Matching",
+    "zh": "工作匹配",
+    "domains": [
+      "econ-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "job-matching"
+  },
+  {
+    "en": "Matching Efficiency",
+    "zh": "匹配效率",
+    "domains": [
+      "econ-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "matching-efficiency"
+  },
+  {
+    "en": "Search Frictions",
+    "zh": "搜索摩擦",
+    "domains": [
+      "econ-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "search-frictions"
+  },
+  {
+    "en": "Hiring Friction",
+    "zh": "招聘摩擦",
+    "domains": [
+      "econ-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "hiring-friction"
+  },
+  {
+    "en": "Labor Market Tightness",
+    "zh": "劳动力市场紧张度",
+    "domains": [
+      "econ-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "labor-market-tightness"
+  },
+  {
+    "en": "Vacancy Unemployment Ratio",
+    "zh": "职位失业比",
+    "domains": [
+      "econ-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "vacancy-unemployment-ratio"
+  },
+  {
+    "en": "Job Ladder",
+    "zh": "工作阶梯",
+    "domains": [
+      "econ-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "job-ladder"
+  },
+  {
+    "en": "On The Job Search",
+    "zh": "在职搜寻",
+    "domains": [
+      "econ-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "on-the-job-search"
+  }
+]

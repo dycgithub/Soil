@@ -1,0 +1,950 @@
+[
+  {
+    "en": "Strong Convexity",
+    "zh": "强凸性",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "strong-convexity"
+  },
+  {
+    "en": "Lipschitz Continuity",
+    "zh": "Lipschitz连续性",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "lipschitz-continuity"
+  },
+  {
+    "en": "Subgradient",
+    "zh": "次梯度",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "subgradient"
+  },
+  {
+    "en": "Subdifferential",
+    "zh": "次微分",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "subdifferential"
+  },
+  {
+    "en": "Proximal Operator",
+    "zh": "近端算子",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "proximal-operator"
+  },
+  {
+    "en": "Fenchel Duality",
+    "zh": "Fenchel对偶",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "fenchel-duality"
+  },
+  {
+    "en": "Newton Optimization",
+    "zh": "牛顿优化",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "newton-optimization"
+  },
+  {
+    "en": "L BFGS Algorithm",
+    "zh": "L-BFGS算法",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "l-bfgs-algorithm"
+  },
+  {
+    "en": "Trust Region Method",
+    "zh": "信赖域方法",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "trust-region-method"
+  },
+  {
+    "en": "Conjugate Gradient",
+    "zh": "共轭梯度",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "conjugate-gradient"
+  },
+  {
+    "en": "Frank Wolfe Algorithm",
+    "zh": "FrankWolfe算法",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "frank-wolfe-algorithm"
+  },
+  {
+    "en": "Monte Carlo Method",
+    "zh": "蒙特卡洛方法",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "monte-carlo-method"
+  },
+  {
+    "en": "Metropolis Hastings",
+    "zh": "MetropolisHastings算法",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "metropolis-hastings"
+  },
+  {
+    "en": "Markov Process",
+    "zh": "马尔可夫过程",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "markov-process"
+  },
+  {
+    "en": "Ergodic Process",
+    "zh": "遍历过程",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ergodic-process"
+  },
+  {
+    "en": "Stochastic Process",
+    "zh": "随机过程",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "stochastic-process"
+  },
+  {
+    "en": "Autoregression",
+    "zh": "自回归",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "autoregression"
+  },
+  {
+    "en": "Seasonal ARIMA",
+    "zh": "季节性ARIMA",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "seasonal-arima"
+  },
+  {
+    "en": "Simple Exponential Smoothing",
+    "zh": "简单指数平滑",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "simple-exponential-smoothing"
+  },
+  {
+    "en": "Particle Smoothing",
+    "zh": "粒子平滑",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "particle-smoothing"
+  },
+  {
+    "en": "Matrix Norm",
+    "zh": "矩阵范数",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "matrix-norm"
+  },
+  {
+    "en": "Unitary Matrix",
+    "zh": "酉矩阵",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "unitary-matrix"
+  },
+  {
+    "en": "Schur Decomposition",
+    "zh": "Schur分解",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "schur-decomposition"
+  },
+  {
+    "en": "Jordan Decomposition",
+    "zh": "Jordan分解",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "jordan-decomposition"
+  },
+  {
+    "en": "Nonnegative Matrix Factorization",
+    "zh": "非负矩阵分解",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "nonnegative-matrix-factorization"
+  },
+  {
+    "en": "Tensor Decomposition",
+    "zh": "张量分解",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tensor-decomposition"
+  },
+  {
+    "en": "Randomized SVD",
+    "zh": "随机化奇异值分解",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "randomized-svd"
+  },
+  {
+    "en": "Empirical Risk",
+    "zh": "最小经验风险",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "empirical-risk"
+  },
+  {
+    "en": "Expected Risk",
+    "zh": "期望风险",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "expected-risk"
+  },
+  {
+    "en": "Generalization Error",
+    "zh": "泛化误差",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "generalization-error"
+  },
+  {
+    "en": "Bias Variance Tradeoff",
+    "zh": "偏差方差权衡",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bias-variance-tradeoff"
+  },
+  {
+    "en": "Regularization Path",
+    "zh": "正则化路径",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "regularization-path"
+  },
+  {
+    "en": "Rademacher Distribution",
+    "zh": "拉ademacher分布",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "rademacher-distribution"
+  },
+  {
+    "en": "Zipf Distribution",
+    "zh": "Zipf分布",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "zipf-distribution"
+  },
+  {
+    "en": "Logarithmic Distribution",
+    "zh": "对数级数分布",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "logarithmic-distribution"
+  },
+  {
+    "en": "Skellam Distribution",
+    "zh": "Skellam分布",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "skellam-distribution"
+  },
+  {
+    "en": "Pólya Distribution",
+    "zh": "Polya分布",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "polya-distribution"
+  },
+  {
+    "en": "Yule Simon Distribution",
+    "zh": "YuleSimon分布",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "yule-simon-distribution"
+  },
+  {
+    "en": "Hawkes Process Distribution",
+    "zh": "Hawkes过程分布",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "hawkes-process-distribution"
+  },
+  {
+    "en": "Fréchet Distribution",
+    "zh": "Frechet分布",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "frechet-distribution"
+  },
+  {
+    "en": "Extreme Value Distribution",
+    "zh": "极值分布",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "extreme-value-distribution"
+  },
+  {
+    "en": "Wald Distribution",
+    "zh": "Wald分布",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "wald-distribution"
+  },
+  {
+    "en": "Nakagami Distribution",
+    "zh": "Nakagami分布",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "nakagami-distribution"
+  },
+  {
+    "en": "Rice Distribution",
+    "zh": "Rice分布",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "rice-distribution"
+  },
+  {
+    "en": "Fisher von Mises Distribution",
+    "zh": "FisherVonMises分布",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "fisher-von-mises-distribution"
+  },
+  {
+    "en": "Wishart Distribution",
+    "zh": "Wishart分布",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "wishart-distribution"
+  },
+  {
+    "en": "Inverse Wishart Distribution",
+    "zh": "逆Wishart分布",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "inverse-wishart-distribution"
+  },
+  {
+    "en": "Matrix Normal Distribution",
+    "zh": "矩阵正态分布",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "matrix-normal-distribution"
+  },
+  {
+    "en": "Multivariate Student Distribution",
+    "zh": "多元Student分布",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "multivariate-student-distribution"
+  },
+  {
+    "en": "Beta Negative Binomial",
+    "zh": "贝塔负二项分布",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "beta-negative-binomial"
+  },
+  {
+    "en": "Zero Inflated Distribution",
+    "zh": "零膨胀分布",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "zero-inflated-distribution"
+  },
+  {
+    "en": "Brownian Bridge",
+    "zh": "布朗桥",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "brownian-bridge"
+  },
+  {
+    "en": "Cox Process",
+    "zh": "Cox过程",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cox-process"
+  },
+  {
+    "en": "Hawkes Process",
+    "zh": "Hawkes过程",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "hawkes-process"
+  },
+  {
+    "en": "Telegraph Process",
+    "zh": "电报过程",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "telegraph-process"
+  },
+  {
+    "en": "Bessel Process",
+    "zh": "Bessel过程",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bessel-process"
+  },
+  {
+    "en": "Browian Sheet",
+    "zh": "布朗曲面",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "browian-sheet"
+  },
+  {
+    "en": "Levy Process",
+    "zh": "Levy过程",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "levy-process"
+  },
+  {
+    "en": "Renewal Reward Process",
+    "zh": "更新报酬过程",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "renewal-reward-process"
+  },
+  {
+    "en": "Markov Renewal Process",
+    "zh": "马尔可夫更新过程",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "markov-renewal-process"
+  },
+  {
+    "en": "Queueing Process",
+    "zh": "排队过程",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "queueing-process"
+  },
+  {
+    "en": "Coalescent Process",
+    "zh": "合并过程",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "coalescent-process"
+  },
+  {
+    "en": "Point Process",
+    "zh": "点过程",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "point-process"
+  },
+  {
+    "en": "Spatial Point Process",
+    "zh": "空间点过程",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "spatial-point-process"
+  },
+  {
+    "en": "Augmented Dickey Fuller Test",
+    "zh": "增广DickeyFuller检验",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "augmented-dickey-fuller-test"
+  },
+  {
+    "en": "Phillips Perron Test",
+    "zh": "PhillipsPerron检验",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "phillips-perron-test"
+  },
+  {
+    "en": "Mann Kendall Test",
+    "zh": "MannKendall检验",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "mann-kendall-test"
+  },
+  {
+    "en": "Durbin Watson Test",
+    "zh": "DurbinWatson检验",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "durbin-watson-test"
+  },
+  {
+    "en": "Breusch Godfrey Test",
+    "zh": "BreuschGodfrey检验",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "breusch-godfrey-test"
+  },
+  {
+    "en": "Breusch Pagan Test",
+    "zh": "BreuschPagan检验",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "breusch-pagan-test"
+  },
+  {
+    "en": "Jarque Bera Test",
+    "zh": "JarqueBera检验",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "jarque-bera-test"
+  },
+  {
+    "en": "Anderson Darling Test",
+    "zh": "AndersonDarling检验",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "anderson-darling-test"
+  },
+  {
+    "en": "Friedman Test",
+    "zh": "Friedman检验",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "friedman-test"
+  },
+  {
+    "en": "McNemar Test",
+    "zh": "McNemar检验",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "mcnemar-test"
+  },
+  {
+    "en": "Cochran Q Test",
+    "zh": "Cochran Q检验",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cochran-q-test-cochran"
+  },
+  {
+    "en": "Fisher Exact Test",
+    "zh": "Fisher精确检验",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "fisher-exact-test"
+  },
+  {
+    "en": "G Test",
+    "zh": "G检验",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "g-test"
+  },
+  {
+    "en": "Hotelling T Squared Test",
+    "zh": "Hotelling T平方检验",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "hotelling-t-squared-test-hotelling"
+  },
+  {
+    "en": "Runs Test",
+    "zh": "游程检验",
+    "domains": [
+      "math-7"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "runs-test"
+  }
+]

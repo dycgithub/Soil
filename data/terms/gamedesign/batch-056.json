@@ -1,0 +1,1122 @@
+[
+  {
+    "en": "Quest Availability",
+    "zh": "任务可用性",
+    "domains": [
+      "gamedesign-138"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "quest-availability"
+  },
+  {
+    "en": "Quest Offer",
+    "zh": "任务接取",
+    "domains": [
+      "gamedesign-138"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "quest-offer"
+  },
+  {
+    "en": "Objective Trigger",
+    "zh": "目标触发器",
+    "domains": [
+      "gamedesign-138"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "objective-trigger"
+  },
+  {
+    "en": "Dynamic Objective",
+    "zh": "动态目标",
+    "domains": [
+      "gamedesign-138"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "dynamic-objective"
+  },
+  {
+    "en": "Gameplay Subsystem",
+    "zh": "游戏玩法子系统",
+    "domains": [
+      "gamedesign-126"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "gameplay-subsystem"
+  },
+  {
+    "en": "Game Feature",
+    "zh": "游戏功能",
+    "domains": [
+      "gamedesign-126"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "game-feature"
+  },
+  {
+    "en": "Game Feature Plugin",
+    "zh": "游戏功能插件",
+    "domains": [
+      "gamedesign-126"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "game-feature-plugin"
+  },
+  {
+    "en": "Game Feature Action",
+    "zh": "游戏功能动作",
+    "domains": [
+      "gamedesign-126"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "game-feature-action"
+  },
+  {
+    "en": "Game Feature Data",
+    "zh": "游戏功能数据",
+    "domains": [
+      "gamedesign-126"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "game-feature-data"
+  },
+  {
+    "en": "Game Mode Rule",
+    "zh": "游戏模式规则",
+    "domains": [
+      "gamedesign-126"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "game-mode-rule"
+  },
+  {
+    "en": "Game Rule",
+    "zh": "游戏规则",
+    "domains": [
+      "gamedesign-126"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "game-rule"
+  },
+  {
+    "en": "Game Phase",
+    "zh": "游戏阶段",
+    "domains": [
+      "gamedesign-126"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "game-phase"
+  },
+  {
+    "en": "Game Phase Tag",
+    "zh": "游戏阶段标签",
+    "domains": [
+      "gamedesign-126"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "game-phase-tag"
+  },
+  {
+    "en": "Game Flow",
+    "zh": "游戏流程",
+    "domains": [
+      "gamedesign-126"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "game-flow"
+  },
+  {
+    "en": "Player Experience",
+    "zh": "玩家体验",
+    "domains": [
+      "gamedesign-126"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "player-experience"
+  },
+  {
+    "en": "Ability System",
+    "zh": "能力系统",
+    "domains": [
+      "gamedesign-126"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "ability-system"
+  },
+  {
+    "en": "Attribute System",
+    "zh": "属性系统",
+    "domains": [
+      "gamedesign-126"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "attribute-system"
+  },
+  {
+    "en": "Effect System",
+    "zh": "效果系统",
+    "domains": [
+      "gamedesign-126"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "effect-system"
+  },
+  {
+    "en": "Status Effect",
+    "zh": "状态效果",
+    "domains": [
+      "gamedesign-126"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "status-effect"
+  },
+  {
+    "en": "Buff System",
+    "zh": "增益系统",
+    "domains": [
+      "gamedesign-126"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "buff-system"
+  },
+  {
+    "en": "Debuff System",
+    "zh": "减益系统",
+    "domains": [
+      "gamedesign-126"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "debuff-system"
+  },
+  {
+    "en": "Cooldown System",
+    "zh": "冷却系统",
+    "domains": [
+      "gamedesign-126"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "cooldown-system"
+  },
+  {
+    "en": "Resource System",
+    "zh": "资源系统",
+    "domains": [
+      "gamedesign-126"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "resource-system"
+  },
+  {
+    "en": "Save Game",
+    "zh": "存档系统",
+    "domains": [
+      "gamedesign-126"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "save-game"
+  },
+  {
+    "en": "Respawn System",
+    "zh": "重生系统",
+    "domains": [
+      "gamedesign-126"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "respawn-system"
+  },
+  {
+    "en": "Spawn System",
+    "zh": "生成系统",
+    "domains": [
+      "gamedesign-126"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "spawn-system"
+  },
+  {
+    "en": "Growth Formula",
+    "zh": "成长公式",
+    "domains": [
+      "gamedesign-129"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "growth-formula"
+  },
+  {
+    "en": "Talent Tree",
+    "zh": "天赋树",
+    "domains": [
+      "gamedesign-129"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "talent-tree"
+  },
+  {
+    "en": "Upgrade Node",
+    "zh": "升级节点",
+    "domains": [
+      "gamedesign-129"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "upgrade-node"
+  },
+  {
+    "en": "Ascension System",
+    "zh": "飞升系统",
+    "domains": [
+      "gamedesign-129"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "ascension-system"
+  },
+  {
+    "en": "Mastery System",
+    "zh": "精通系统",
+    "domains": [
+      "gamedesign-129"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "mastery-system"
+  },
+  {
+    "en": "Rank System",
+    "zh": "段位系统",
+    "domains": [
+      "gamedesign-129"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "rank-system"
+  },
+  {
+    "en": "Tier System",
+    "zh": "阶级系统",
+    "domains": [
+      "gamedesign-129"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "tier-system"
+  },
+  {
+    "en": "Progression Track",
+    "zh": "成长轨道",
+    "domains": [
+      "gamedesign-129"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "progression-track"
+  },
+  {
+    "en": "Economy Inflation",
+    "zh": "经济通胀",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "economy-inflation"
+  },
+  {
+    "en": "Economy Deflation",
+    "zh": "经济通缩",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "economy-deflation"
+  },
+  {
+    "en": "Buyback Price",
+    "zh": "回购价格",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "buyback-price"
+  },
+  {
+    "en": "Reward Economy",
+    "zh": "奖励经济",
+    "domains": [
+      "gamedesign-145"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "reward-economy"
+  },
+  {
+    "en": "Mission Scripting",
+    "zh": "任务脚本化",
+    "domains": [
+      "gamedesign-119"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "mission-scripting"
+  },
+  {
+    "en": "Mission Trigger",
+    "zh": "任务触发器",
+    "domains": [
+      "gamedesign-119"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "mission-trigger"
+  },
+  {
+    "en": "Mission Branch",
+    "zh": "任务分支",
+    "domains": [
+      "gamedesign-119"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "mission-branch"
+  },
+  {
+    "en": "Mission Fail State",
+    "zh": "任务失败状态",
+    "domains": [
+      "gamedesign-119"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "mission-fail-state"
+  },
+  {
+    "en": "Mission Success State",
+    "zh": "任务成功状态",
+    "domains": [
+      "gamedesign-119"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "mission-success-state"
+  },
+  {
+    "en": "Mission Retry",
+    "zh": "任务重试",
+    "domains": [
+      "gamedesign-119"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "mission-retry"
+  },
+  {
+    "en": "Mission Checkpoint",
+    "zh": "任务检查点",
+    "domains": [
+      "gamedesign-119"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "mission-checkpoint"
+  },
+  {
+    "en": "Mission Handoff",
+    "zh": "任务交接",
+    "domains": [
+      "gamedesign-119"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "mission-handoff"
+  },
+  {
+    "en": "Objective Waypoint",
+    "zh": "目标路点",
+    "domains": [
+      "gamedesign-119"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "objective-waypoint"
+  },
+  {
+    "en": "Objective Zone",
+    "zh": "目标区域",
+    "domains": [
+      "gamedesign-119"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "objective-zone"
+  },
+  {
+    "en": "Objective Interaction",
+    "zh": "目标交互",
+    "domains": [
+      "gamedesign-119"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "objective-interaction"
+  },
+  {
+    "en": "Objective Validation",
+    "zh": "目标验证",
+    "domains": [
+      "gamedesign-119"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "objective-validation"
+  },
+  {
+    "en": "Objective Completion",
+    "zh": "目标完成",
+    "domains": [
+      "gamedesign-119"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "objective-completion"
+  },
+  {
+    "en": "Objective Dependency",
+    "zh": "目标依赖",
+    "domains": [
+      "gamedesign-119"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "objective-dependency"
+  },
+  {
+    "en": "Objective Visibility",
+    "zh": "目标可见性",
+    "domains": [
+      "gamedesign-119"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "objective-visibility"
+  },
+  {
+    "en": "Drafting",
+    "zh": "轮抽",
+    "domains": [
+      "gamedesign-134"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "drafting"
+  },
+  {
+    "en": "Card Draft",
+    "zh": "卡牌轮抽",
+    "domains": [
+      "gamedesign-134"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "card-draft"
+  },
+  {
+    "en": "Card Synergy",
+    "zh": "卡牌协同",
+    "domains": [
+      "gamedesign-134"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "card-synergy"
+  },
+  {
+    "en": "Combo Engine",
+    "zh": "连击引擎",
+    "domains": [
+      "gamedesign-134"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "combo-engine"
+  },
+  {
+    "en": "Ascension Draft",
+    "zh": "升阶轮抽",
+    "domains": [
+      "gamedesign-134"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "ascension-draft"
+  },
+  {
+    "en": "Card Upgrade",
+    "zh": "卡牌升级",
+    "domains": [
+      "gamedesign-134"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "card-upgrade"
+  },
+  {
+    "en": "Card Removal",
+    "zh": "卡牌移除",
+    "domains": [
+      "gamedesign-134"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "card-removal"
+  },
+  {
+    "en": "Deck Archetype",
+    "zh": "卡组原型",
+    "domains": [
+      "gamedesign-134"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "deck-archetype"
+  },
+  {
+    "en": "Deck Archetype Lock",
+    "zh": "卡组原型锁定",
+    "domains": [
+      "gamedesign-134"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "deck-archetype-lock"
+  },
+  {
+    "en": "Curve Out",
+    "zh": "按曲线出牌",
+    "domains": [
+      "gamedesign-134"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "curve-out"
+  },
+  {
+    "en": "Resource Curve",
+    "zh": "资源曲线",
+    "domains": [
+      "gamedesign-134"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "resource-curve"
+  },
+  {
+    "en": "Card Disadvantage",
+    "zh": "卡牌劣势",
+    "domains": [
+      "gamedesign-134"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "card-disadvantage"
+  },
+  {
+    "en": "Tempo Advantage",
+    "zh": "节奏优势",
+    "domains": [
+      "gamedesign-134"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "tempo-advantage"
+  },
+  {
+    "en": "Two For One",
+    "zh": "二换一",
+    "domains": [
+      "gamedesign-134"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "two-for-one"
+  },
+  {
+    "en": "Topdeck",
+    "zh": "顶牌",
+    "domains": [
+      "gamedesign-134"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "topdeck"
+  },
+  {
+    "en": "Mill",
+    "zh": "磨牌",
+    "domains": [
+      "gamedesign-134"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "mill"
+  },
+  {
+    "en": "Exhaust Zone",
+    "zh": "消耗区",
+    "domains": [
+      "gamedesign-134"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "exhaust-zone"
+  },
+  {
+    "en": "Light Attack",
+    "zh": "轻攻击",
+    "domains": [
+      "gamedesign-84"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "light-attack"
+  },
+  {
+    "en": "Heavy Attack",
+    "zh": "重攻击",
+    "domains": [
+      "gamedesign-84"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "heavy-attack"
+  },
+  {
+    "en": "Combo String",
+    "zh": "连段",
+    "domains": [
+      "gamedesign-84"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "combo-string"
+  },
+  {
+    "en": "Combo Finisher",
+    "zh": "连段终结",
+    "domains": [
+      "gamedesign-84"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "combo-finisher"
+  },
+  {
+    "en": "Attack Cancel",
+    "zh": "攻击取消",
+    "domains": [
+      "gamedesign-84"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "attack-cancel"
+  },
+  {
+    "en": "Attack Arc",
+    "zh": "攻击弧",
+    "domains": [
+      "gamedesign-84"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "attack-arc"
+  },
+  {
+    "en": "Weapon Reach",
+    "zh": "武器长度",
+    "domains": [
+      "gamedesign-84"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "weapon-reach"
+  },
+  {
+    "en": "Guard Stance",
+    "zh": "防御架势",
+    "domains": [
+      "gamedesign-89"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "guard-stance"
+  },
+  {
+    "en": "Perfect Guard",
+    "zh": "完美防御",
+    "domains": [
+      "gamedesign-89"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "perfect-guard"
+  },
+  {
+    "en": "Guard Crush",
+    "zh": "防御崩溃",
+    "domains": [
+      "gamedesign-89"
+    ],
+    "technologies": [
+      "game-engine"
+    ],
+    "types": [
+      "mechanic"
+    ],
+    "id": "guard-crush"
+  }
+]

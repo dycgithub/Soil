@@ -1,0 +1,1010 @@
+[
+  {
+    "id": "aggregate-planning",
+    "en": "Aggregate planning",
+    "zh": "综合计划",
+    "domains": [
+      "20生产与制造"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ]
+  },
+  {
+    "id": "batch-production",
+    "en": "Batch production",
+    "zh": "批量生产",
+    "domains": [
+      "20生产与制造"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ]
+  },
+  {
+    "id": "cellular-manufacturing",
+    "en": "Cellular manufacturing",
+    "zh": "单元制造",
+    "domains": [
+      "20生产与制造"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ]
+  },
+  {
+    "id": "continuous-production",
+    "en": "Continuous production",
+    "zh": "连续生产",
+    "domains": [
+      "20生产与制造"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ]
+  },
+  {
+    "id": "contract-manufacturing",
+    "en": "Contract manufacturing",
+    "zh": "合同制造",
+    "domains": [
+      "20生产与制造"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ]
+  },
+  {
+    "id": "cycle-counting",
+    "en": "Cycle counting",
+    "zh": "循环盘点",
+    "domains": [
+      "20库存管理"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ]
+  },
+  {
+    "id": "demand-planning",
+    "en": "Demand planning",
+    "zh": "需求计划",
+    "domains": [
+      "20库存管理"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ]
+  },
+  {
+    "id": "economic-lot-size",
+    "en": "Economic lot size",
+    "zh": "经济批量",
+    "domains": [
+      "20库存管理"
+    ],
+    "technologies": [],
+    "types": [
+      "model"
+    ]
+  },
+  {
+    "id": "finished-goods-inventory",
+    "en": "Finished goods inventory",
+    "zh": "产成品库存",
+    "domains": [
+      "20库存管理"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ]
+  },
+  {
+    "id": "finite-capacity-scheduling",
+    "en": "Finite capacity scheduling",
+    "zh": "有限能力排程",
+    "domains": [
+      "20生产与制造"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ]
+  },
+  {
+    "id": "flexible-manufacturing-system",
+    "en": "Flexible manufacturing system",
+    "zh": "柔性制造系统",
+    "domains": [
+      "20生产与制造"
+    ],
+    "technologies": [],
+    "types": [
+      "system"
+    ]
+  },
+  {
+    "id": "forecast-value-added",
+    "en": "Forecast value added",
+    "zh": "预测增值",
+    "domains": [
+      "20库存管理"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ]
+  },
+  {
+    "id": "goods-in-process",
+    "en": "Goods in process",
+    "zh": "在制品",
+    "domains": [
+      "20生产与制造"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ]
+  },
+  {
+    "id": "job-shop",
+    "en": "Job shop",
+    "zh": "作业车间",
+    "domains": [
+      "20生产与制造"
+    ],
+    "technologies": [],
+    "types": [
+      "system"
+    ]
+  },
+  {
+    "id": "manufacturing-lead-time",
+    "en": "Manufacturing lead time",
+    "zh": "制造提前期",
+    "domains": [
+      "20生产与制造"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ]
+  },
+  {
+    "id": "master-production-schedule",
+    "en": "Master production schedule",
+    "zh": "主生产计划",
+    "domains": [
+      "20生产与制造"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ]
+  },
+  {
+    "id": "make-to-order",
+    "en": "Make-to-order",
+    "zh": "按订单生产",
+    "domains": [
+      "20生产与制造"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ]
+  },
+  {
+    "id": "make-to-stock",
+    "en": "Make-to-stock",
+    "zh": "按库存生产",
+    "domains": [
+      "20生产与制造"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ]
+  },
+  {
+    "id": "mixed-model-production",
+    "en": "Mixed-model production",
+    "zh": "混流生产",
+    "domains": [
+      "20生产与制造"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ]
+  },
+  {
+    "id": "overall-equipment-effectiveness",
+    "en": "Overall equipment effectiveness",
+    "zh": "设备综合效率",
+    "domains": [
+      "20生产与制造"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ]
+  },
+  {
+    "id": "production-planning-and-control",
+    "en": "Production planning and control",
+    "zh": "生产计划与控制",
+    "domains": [
+      "20生产与制造"
+    ],
+    "technologies": [],
+    "types": [
+      "system"
+    ]
+  },
+  {
+    "id": "production-smoothing",
+    "en": "Production smoothing",
+    "zh": "生产平准化",
+    "domains": [
+      "20生产与制造"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ]
+  },
+  {
+    "id": "reconfigurable-manufacturing-system",
+    "en": "Reconfigurable manufacturing system",
+    "zh": "可重构制造系统",
+    "domains": [
+      "20生产与制造"
+    ],
+    "technologies": [],
+    "types": [
+      "system"
+    ]
+  },
+  {
+    "id": "setup-time",
+    "en": "Setup time",
+    "zh": "换线准备时间",
+    "domains": [
+      "20生产与制造"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ]
+  },
+  {
+    "id": "shop-floor-control",
+    "en": "Shop floor control",
+    "zh": "车间控制",
+    "domains": [
+      "20生产与制造"
+    ],
+    "technologies": [],
+    "types": [
+      "system"
+    ]
+  },
+  {
+    "id": "total-productive-maintenance",
+    "en": "Total productive maintenance",
+    "zh": "全员生产维护",
+    "domains": [
+      "20生产与制造"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ]
+  },
+  {
+    "id": "yield-management",
+    "en": "Yield management",
+    "zh": "收益管理",
+    "domains": [
+      "20生产与制造"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ]
+  },
+  {
+    "id": "batch-picking",
+    "en": "Batch picking",
+    "zh": "批量拣选",
+    "domains": [
+      "20物流与运输"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ]
+  },
+  {
+    "id": "bill-of-lading",
+    "en": "Bill of lading",
+    "zh": "提单",
+    "domains": [
+      "20物流与运输"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ]
+  },
+  {
+    "id": "break-bulk-cargo",
+    "en": "Break-bulk cargo",
+    "zh": "件杂货",
+    "domains": [
+      "20物流与运输"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ]
+  },
+  {
+    "id": "cargo-consolidation",
+    "en": "Cargo consolidation",
+    "zh": "货物集拼",
+    "domains": [
+      "20物流与运输"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ]
+  },
+  {
+    "id": "cold-chain",
+    "en": "Cold chain",
+    "zh": "冷链",
+    "domains": [
+      "20物流与运输"
+    ],
+    "technologies": [],
+    "types": [
+      "system"
+    ]
+  },
+  {
+    "id": "cross-docking",
+    "en": "Cross-docking",
+    "zh": "越库作业",
+    "domains": [
+      "20物流与运输"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ]
+  },
+  {
+    "id": "customs-clearance",
+    "en": "Customs clearance",
+    "zh": "海关清关",
+    "domains": [
+      "20物流与运输"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ]
+  },
+  {
+    "id": "demurrage",
+    "en": "Demurrage",
+    "zh": "滞期费",
+    "domains": [
+      "20物流与运输"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ]
+  },
+  {
+    "id": "distribution-center",
+    "en": "Distribution center",
+    "zh": "配送中心",
+    "domains": [
+      "20物流与运输"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ]
+  },
+  {
+    "id": "drop-shipping",
+    "en": "Drop shipping",
+    "zh": "代发货",
+    "domains": [
+      "20物流与运输"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ]
+  },
+  {
+    "id": "freight-forwarder",
+    "en": "Freight forwarder",
+    "zh": "货运代理",
+    "domains": [
+      "20物流与运输"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ]
+  },
+  {
+    "id": "freight-rate",
+    "en": "Freight rate",
+    "zh": "货运费率",
+    "domains": [
+      "20物流与运输"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ]
+  },
+  {
+    "id": "full-truckload",
+    "en": "Full truckload",
+    "zh": "整车运输",
+    "domains": [
+      "20物流与运输"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ]
+  },
+  {
+    "id": "intermodal-transport",
+    "en": "Intermodal transport",
+    "zh": "多式联运",
+    "domains": [
+      "20物流与运输"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ]
+  },
+  {
+    "id": "last-mile-delivery",
+    "en": "Last-mile delivery",
+    "zh": "最后一公里配送",
+    "domains": [
+      "20物流与运输"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ]
+  },
+  {
+    "id": "less-than-truckload",
+    "en": "Less-than-truckload",
+    "zh": "零担运输",
+    "domains": [
+      "20物流与运输"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ]
+  },
+  {
+    "id": "logistics-service-provider",
+    "en": "Logistics service provider",
+    "zh": "物流服务提供商",
+    "domains": [
+      "20物流与运输"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ]
+  },
+  {
+    "id": "milk-run",
+    "en": "Milk run",
+    "zh": "循环取货",
+    "domains": [
+      "20物流与运输"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ]
+  },
+  {
+    "id": "palletization",
+    "en": "Palletization",
+    "zh": "托盘化",
+    "domains": [
+      "20物流与运输"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ]
+  },
+  {
+    "id": "route-optimization",
+    "en": "Route optimization",
+    "zh": "路径优化",
+    "domains": [
+      "20物流与运输"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ]
+  },
+  {
+    "id": "shipment-tracking",
+    "en": "Shipment tracking",
+    "zh": "货运跟踪",
+    "domains": [
+      "20物流与运输"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ]
+  },
+  {
+    "id": "third-party-logistics",
+    "en": "Third-party logistics",
+    "zh": "第三方物流",
+    "domains": [
+      "20物流与运输"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ]
+  },
+  {
+    "id": "transportation-management-system",
+    "en": "Transportation management system",
+    "zh": "运输管理系统",
+    "domains": [
+      "20物流与运输"
+    ],
+    "technologies": [],
+    "types": [
+      "system"
+    ]
+  },
+  {
+    "id": "warehouse-management-system",
+    "en": "Warehouse management system",
+    "zh": "仓库管理系统",
+    "domains": [
+      "20库存管理"
+    ],
+    "technologies": [],
+    "types": [
+      "system"
+    ]
+  },
+  {
+    "id": "wave-picking",
+    "en": "Wave picking",
+    "zh": "波次拣选",
+    "domains": [
+      "20库存管理"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ]
+  },
+  {
+    "id": "yard-management",
+    "en": "Yard management",
+    "zh": "场站管理",
+    "domains": [
+      "20物流与运输"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ]
+  },
+  {
+    "id": "abc-inventory-classification",
+    "en": "ABC inventory classification",
+    "zh": "库存ABC分类",
+    "domains": [
+      "20库存管理"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ]
+  },
+  {
+    "id": "available-to-promise",
+    "en": "Available-to-promise",
+    "zh": "可承诺量",
+    "domains": [
+      "20库存管理"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ]
+  },
+  {
+    "id": "days-inventory-outstanding",
+    "en": "Days inventory outstanding",
+    "zh": "存货周转天数",
+    "domains": [
+      "20库存管理"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ]
+  },
+  {
+    "id": "demand-variability",
+    "en": "Demand variability",
+    "zh": "需求变异性",
+    "domains": [
+      "20库存管理"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ]
+  },
+  {
+    "id": "inventory-accuracy",
+    "en": "Inventory accuracy",
+    "zh": "库存准确率",
+    "domains": [
+      "20库存管理"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ]
+  },
+  {
+    "id": "inventory-carrying-rate",
+    "en": "Inventory carrying rate",
+    "zh": "库存持有率",
+    "domains": [
+      "20库存管理"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ]
+  },
+  {
+    "id": "inventory-replenishment",
+    "en": "Inventory replenishment",
+    "zh": "库存补货",
+    "domains": [
+      "20库存管理"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ]
+  },
+  {
+    "id": "inventory-record",
+    "en": "Inventory record",
+    "zh": "库存记录",
+    "domains": [
+      "20库存管理"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ]
+  },
+  {
+    "id": "inventory-shrinkage",
+    "en": "Inventory shrinkage",
+    "zh": "库存损耗",
+    "domains": [
+      "20库存管理"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ]
+  },
+  {
+    "id": "order-fill-rate",
+    "en": "Order fill rate",
+    "zh": "订单满足率",
+    "domains": [
+      "20库存管理"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ]
+  },
+  {
+    "id": "order-picking",
+    "en": "Order picking",
+    "zh": "订单拣选",
+    "domains": [
+      "20库存管理"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ]
+  },
+  {
+    "id": "order-promising",
+    "en": "Order promising",
+    "zh": "订单承诺",
+    "domains": [
+      "20库存管理"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ]
+  },
+  {
+    "id": "perpetual-inventory-system",
+    "en": "Perpetual inventory system",
+    "zh": "永续盘存制",
+    "domains": [
+      "20库存管理"
+    ],
+    "technologies": [],
+    "types": [
+      "system"
+    ]
+  },
+  {
+    "id": "periodic-review-system",
+    "en": "Periodic review system",
+    "zh": "定期检查库存系统",
+    "domains": [
+      "20库存管理"
+    ],
+    "technologies": [],
+    "types": [
+      "system"
+    ]
+  },
+  {
+    "id": "pick-and-pack",
+    "en": "Pick-and-pack",
+    "zh": "拣选与包装",
+    "domains": [
+      "20库存管理"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ]
+  },
+  {
+    "id": "putaway",
+    "en": "Putaway",
+    "zh": "上架作业",
+    "domains": [
+      "20库存管理"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ]
+  },
+  {
+    "id": "reorder-level",
+    "en": "Reorder level",
+    "zh": "再订货水平",
+    "domains": [
+      "20库存管理"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ]
+  },
+  {
+    "id": "warehouse-slotting",
+    "en": "Warehouse slotting",
+    "zh": "仓位规划",
+    "domains": [
+      "20库存管理"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ]
+  },
+  {
+    "id": "backflush-costing",
+    "en": "Backflush costing",
+    "zh": "倒冲成本法",
+    "domains": [
+      "20生产与制造"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ]
+  },
+  {
+    "id": "capacity-cushion",
+    "en": "Capacity cushion",
+    "zh": "能力缓冲",
+    "domains": [
+      "20生产与制造"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ]
+  },
+  {
+    "id": "changeover",
+    "en": "Changeover",
+    "zh": "换线",
+    "domains": [
+      "20生产与制造"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ]
+  },
+  {
+    "id": "first-pass-yield",
+    "en": "First-pass yield",
+    "zh": "一次通过率",
+    "domains": [
+      "20生产与制造"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ]
+  },
+  {
+    "id": "manufacturing-resource-planning",
+    "en": "Manufacturing resource planning",
+    "zh": "制造资源计划",
+    "domains": [
+      "20生产与制造"
+    ],
+    "technologies": [],
+    "types": [
+      "system"
+    ]
+  },
+  {
+    "id": "process-capability",
+    "en": "Process capability",
+    "zh": "过程能力",
+    "domains": [
+      "20生产与制造"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ]
+  },
+  {
+    "id": "process-mapping",
+    "en": "Process mapping",
+    "zh": "流程图绘制",
+    "domains": [
+      "20生产与制造"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ]
+  },
+  {
+    "id": "product-lifecycle-management",
+    "en": "Product lifecycle management",
+    "zh": "产品生命周期管理",
+    "domains": [
+      "20企业经营"
+    ],
+    "technologies": [],
+    "types": [
+      "system"
+    ]
+  },
+  {
+    "id": "project-portfolio-management",
+    "en": "Project portfolio management",
+    "zh": "项目组合管理",
+    "domains": [
+      "20企业经营"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ]
+  },
+  {
+    "id": "rapid-tooling",
+    "en": "Rapid tooling",
+    "zh": "快速工装",
+    "domains": [
+      "20生产与制造"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ]
+  },
+  {
+    "id": "statistical-process-control",
+    "en": "Statistical process control",
+    "zh": "统计过程控制",
+    "domains": [
+      "20生产与制造"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ]
+  },
+  {
+    "id": "value-stream-mapping",
+    "en": "Value stream mapping",
+    "zh": "价值流图",
+    "domains": [
+      "20生产与制造"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ]
+  },
+  {
+    "id": "work-measurement",
+    "en": "Work measurement",
+    "zh": "工作测量",
+    "domains": [
+      "20生产与制造"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ]
+  }
+]

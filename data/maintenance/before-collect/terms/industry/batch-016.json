@@ -1,0 +1,969 @@
+[
+  {
+    "en": "Invalid Traffic",
+    "zh": "无效流量",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "invalid-traffic"
+  },
+  {
+    "en": "Brand Safety",
+    "zh": "品牌安全",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "brand-safety"
+  },
+  {
+    "en": "Ad Fraud",
+    "zh": "广告欺诈",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ad-fraud"
+  },
+  {
+    "en": "Click Fraud",
+    "zh": "点击欺诈",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "click-fraud"
+  },
+  {
+    "en": "Consent Management Platform",
+    "zh": "同意管理平台",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "CMP"
+    ],
+    "id": "consent-management-platform"
+  },
+  {
+    "en": "Advertising Identifier",
+    "zh": "广告标识符",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "advertising-identifier"
+  },
+  {
+    "en": "Contextual Targeting",
+    "zh": "上下文定向",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "contextual-targeting"
+  },
+  {
+    "en": "Behavioral Targeting",
+    "zh": "行为定向",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "behavioral-targeting"
+  },
+  {
+    "en": "Ad Request",
+    "zh": "广告请求数",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "ad-request"
+  },
+  {
+    "en": "Ad Load",
+    "zh": "广告负载",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "ad-load"
+  },
+  {
+    "en": "Ad Latency",
+    "zh": "广告延迟",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "ad-latency"
+  },
+  {
+    "en": "Ad Frequency",
+    "zh": "广告频次",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "ad-frequency"
+  },
+  {
+    "en": "Unique Reach",
+    "zh": "去重触达人数",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "unique-reach"
+  },
+  {
+    "en": "Share of Voice",
+    "zh": "声量份额",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "share-of-voice"
+  },
+  {
+    "en": "Impression Share",
+    "zh": "展示份额",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "impression-share"
+  },
+  {
+    "en": "Show Rate",
+    "zh": "广告展示率",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "show-rate"
+  },
+  {
+    "en": "Cost per View",
+    "zh": "单次观看成本",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "cost-per-view"
+  },
+  {
+    "en": "Cost per Completed View",
+    "zh": "单次完整观看成本",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "cost-per-completed-view"
+  },
+  {
+    "en": "Cost per Engagement",
+    "zh": "单次互动成本",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "cost-per-engagement"
+  },
+  {
+    "en": "Cost per Lead",
+    "zh": "单条线索成本",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "cost-per-lead"
+  },
+  {
+    "en": "Cost per Action",
+    "zh": "单次行为成本",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "cost-per-action"
+  },
+  {
+    "en": "View-through Rate",
+    "zh": "观看率",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "view-through-rate"
+  },
+  {
+    "en": "Skip Rate",
+    "zh": "跳过率",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "skip-rate"
+  },
+  {
+    "en": "Quartile Completion Rate",
+    "zh": "四分位播放完成率",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "quartile-completion-rate"
+  },
+  {
+    "en": "Gross Rating Points",
+    "zh": "总收视点",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "gross-rating-points"
+  },
+  {
+    "en": "Ad Spend",
+    "zh": "广告支出",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "ad-spend"
+  },
+  {
+    "en": "Click Volume",
+    "zh": "点击量",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "click-volume"
+  },
+  {
+    "en": "Invalid Clicks",
+    "zh": "无效点击次数",
+    "domains": [
+      "industry-22"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "invalid-clicks"
+  },
+  {
+    "en": "Mobile Measurement Partner",
+    "zh": "移动归因服务商",
+    "domains": [
+      "industry-23"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "MMP"
+    ],
+    "id": "mobile-measurement-partner"
+  },
+  {
+    "en": "Install Attribution",
+    "zh": "安装归因",
+    "domains": [
+      "industry-23"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "install-attribution"
+  },
+  {
+    "en": "Reattribution",
+    "zh": "再归因",
+    "domains": [
+      "industry-23"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "reattribution"
+  },
+  {
+    "en": "Organic Install",
+    "zh": "自然安装",
+    "domains": [
+      "industry-23"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "organic-install"
+  },
+  {
+    "en": "Non-organic Install",
+    "zh": "非自然安装",
+    "domains": [
+      "industry-23"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "non-organic-install"
+  },
+  {
+    "en": "Reinstall",
+    "zh": "重新安装",
+    "domains": [
+      "industry-23"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "reinstall"
+  },
+  {
+    "en": "Click-through Attribution",
+    "zh": "点击归因",
+    "domains": [
+      "industry-23"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "click-through-attribution"
+  },
+  {
+    "en": "First-touch Attribution",
+    "zh": "首次接触归因",
+    "domains": [
+      "industry-23"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "first-touch-attribution"
+  },
+  {
+    "en": "Multi-touch Attribution",
+    "zh": "多触点归因",
+    "domains": [
+      "industry-23"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "multi-touch-attribution"
+  },
+  {
+    "en": "Linear Attribution",
+    "zh": "线性归因",
+    "domains": [
+      "industry-23"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "linear-attribution"
+  },
+  {
+    "en": "Time Decay Attribution",
+    "zh": "时间衰减归因",
+    "domains": [
+      "industry-23"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "time-decay-attribution"
+  },
+  {
+    "en": "Position-based Attribution",
+    "zh": "位置归因",
+    "domains": [
+      "industry-23"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "position-based-attribution"
+  },
+  {
+    "en": "Data-driven Attribution",
+    "zh": "数据驱动归因",
+    "domains": [
+      "industry-23"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "data-driven-attribution"
+  },
+  {
+    "en": "Probabilistic Attribution",
+    "zh": "概率归因",
+    "domains": [
+      "industry-23"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "probabilistic-attribution"
+  },
+  {
+    "en": "Deterministic Attribution",
+    "zh": "确定性归因",
+    "domains": [
+      "industry-23"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "deterministic-attribution"
+  },
+  {
+    "en": "Attribution Link",
+    "zh": "归因链接",
+    "domains": [
+      "industry-23"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "attribution-link"
+  },
+  {
+    "en": "Tracking Pixel",
+    "zh": "追踪像素",
+    "domains": [
+      "industry-23"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tracking-pixel"
+  },
+  {
+    "en": "Postback",
+    "zh": "回传",
+    "domains": [
+      "industry-23"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "postback"
+  },
+  {
+    "en": "Campaign Identifier",
+    "zh": "广告系列标识符",
+    "domains": [
+      "industry-23"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "campaign-identifier"
+  },
+  {
+    "en": "Conversion Value",
+    "zh": "转化值",
+    "domains": [
+      "industry-23"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "conversion-value"
+  },
+  {
+    "en": "Organic Uplift",
+    "zh": "自然量提升",
+    "domains": [
+      "industry-23"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "organic-uplift"
+  },
+  {
+    "en": "Viral Loop",
+    "zh": "病毒传播循环",
+    "domains": [
+      "industry-23"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "viral-loop"
+  },
+  {
+    "en": "Acquisition Channel",
+    "zh": "获客渠道",
+    "domains": [
+      "industry-23"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "acquisition-channel"
+  },
+  {
+    "en": "Media Mix",
+    "zh": "媒体组合",
+    "domains": [
+      "industry-23"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "media-mix"
+  },
+  {
+    "en": "Channel Mix",
+    "zh": "渠道组合",
+    "domains": [
+      "industry-23"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "channel-mix"
+  },
+  {
+    "en": "Audience Overlap",
+    "zh": "受众重叠",
+    "domains": [
+      "industry-23"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "audience-overlap"
+  },
+  {
+    "en": "Custom Audience",
+    "zh": "自定义受众",
+    "domains": [
+      "industry-23"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "custom-audience"
+  },
+  {
+    "en": "Seed Audience",
+    "zh": "种子受众",
+    "domains": [
+      "industry-23"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "seed-audience"
+  },
+  {
+    "en": "Suppression List",
+    "zh": "排除名单",
+    "domains": [
+      "industry-23"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "suppression-list"
+  },
+  {
+    "en": "Audience Expansion",
+    "zh": "受众扩展",
+    "domains": [
+      "industry-23"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "audience-expansion"
+  },
+  {
+    "en": "Device Targeting",
+    "zh": "设备定向",
+    "domains": [
+      "industry-23"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "device-targeting"
+  },
+  {
+    "en": "Dayparting",
+    "zh": "分时投放",
+    "domains": [
+      "industry-23"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "dayparting"
+  },
+  {
+    "en": "App Install Campaign",
+    "zh": "应用安装广告系列",
+    "domains": [
+      "industry-23"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "app-install-campaign"
+  },
+  {
+    "en": "Value Optimization",
+    "zh": "价值优化",
+    "domains": [
+      "industry-23"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "value-optimization"
+  },
+  {
+    "en": "App Event Optimization",
+    "zh": "应用事件优化",
+    "domains": [
+      "industry-23"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "app-event-optimization"
+  },
+  {
+    "en": "Target ROAS",
+    "zh": "目标广告支出回报率出价",
+    "domains": [
+      "industry-23"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "target-roas"
+  },
+  {
+    "en": "Target CPA",
+    "zh": "目标单次获客成本出价",
+    "domains": [
+      "industry-23"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "target-cpa"
+  },
+  {
+    "en": "Cost Cap",
+    "zh": "成本上限出价",
+    "domains": [
+      "industry-23"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "cost-cap"
+  },
+  {
+    "en": "Bid Cap",
+    "zh": "出价上限",
+    "domains": [
+      "industry-23"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "bid-cap"
+  },
+  {
+    "en": "Automated Bidding",
+    "zh": "自动出价",
+    "domains": [
+      "industry-23"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "automated-bidding"
+  },
+  {
+    "en": "Manual Bidding",
+    "zh": "手动出价",
+    "domains": [
+      "industry-23"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "manual-bidding"
+  },
+  {
+    "en": "Marketing Mix Modeling",
+    "zh": "营销组合建模",
+    "domains": [
+      "industry-23"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "marketing-mix-modeling"
+  },
+  {
+    "en": "Incrementality Testing",
+    "zh": "增量测试",
+    "domains": [
+      "industry-23"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "incrementality-testing"
+  },
+  {
+    "en": "Geo Experiment",
+    "zh": "地理区域实验",
+    "domains": [
+      "industry-23"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "geo-experiment"
+  },
+  {
+    "en": "Holdout Test",
+    "zh": "留出组测试",
+    "domains": [
+      "industry-23"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "holdout-test"
+  },
+  {
+    "en": "Referral Marketing",
+    "zh": "推荐营销",
+    "domains": [
+      "industry-23"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "referral-marketing"
+  },
+  {
+    "en": "Daily Login Calendar",
+    "zh": "每日登录日历",
+    "domains": [
+      "industry-3",
+      "gamedesign-51"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "daily-login-calendar"
+  },
+  {
+    "en": "Stamp Rally",
+    "zh": "集章活动",
+    "domains": [
+      "industry-3"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "stamp-rally"
+  },
+  {
+    "en": "Scavenger Hunt",
+    "zh": "寻物挑战",
+    "domains": [
+      "industry-3"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "scavenger-hunt"
+  },
+  {
+    "en": "Bingo Card",
+    "zh": "宾果任务卡",
+    "domains": [
+      "industry-3"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "bingo-card"
+  },
+  {
+    "en": "Event Quest",
+    "zh": "活动任务",
+    "domains": [
+      "industry-3"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "event-quest"
+  },
+  {
+    "en": "Event Dungeon",
+    "zh": "活动副本",
+    "domains": [
+      "industry-3"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "event-dungeon"
+  }
+]

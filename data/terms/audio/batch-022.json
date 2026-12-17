@@ -1,0 +1,962 @@
+[
+  {
+    "en": "Pythagorean Comma",
+    "zh": "毕达哥拉斯音差",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "pythagorean-comma"
+  },
+  {
+    "en": "Syntonic Comma",
+    "zh": "普通音差",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "syntonic-comma"
+  },
+  {
+    "en": "Tuning System",
+    "zh": "调律体系",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tuning-system"
+  },
+  {
+    "en": "Monophony",
+    "zh": "单声织体",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "monophony"
+  },
+  {
+    "en": "Homophony",
+    "zh": "主调织体",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "homophony"
+  },
+  {
+    "en": "Heterophony",
+    "zh": "支声织体",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "heterophony"
+  },
+  {
+    "en": "Musical Texture",
+    "zh": "音乐织体",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "musical-texture"
+  },
+  {
+    "en": "Tessitura",
+    "zh": "常用音域",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tessitura"
+  },
+  {
+    "en": "Ambitus",
+    "zh": "旋律音域",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ambitus"
+  },
+  {
+    "en": "Dynamics",
+    "zh": "力度",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "dynamics"
+  },
+  {
+    "en": "Articulation Mark",
+    "zh": "演奏法记号",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "articulation-mark"
+  },
+  {
+    "en": "Accent",
+    "zh": "重音记号",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "accent"
+  },
+  {
+    "en": "Slur",
+    "zh": "连奏线",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "slur"
+  },
+  {
+    "en": "Phrase Mark",
+    "zh": "乐句线",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "phrase-mark"
+  },
+  {
+    "en": "Ossia",
+    "zh": "替代乐段",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ossia"
+  },
+  {
+    "en": "Segno",
+    "zh": "反复记号标记",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "segno"
+  },
+  {
+    "en": "Da Capo",
+    "zh": "从头反复",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "da-capo"
+  },
+  {
+    "en": "Dal Segno",
+    "zh": "从标记处反复",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "dal-segno"
+  },
+  {
+    "en": "Fine",
+    "zh": "终止标记",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "fine"
+  },
+  {
+    "en": "Volta Bracket",
+    "zh": "反复跳跃记号",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "volta-bracket"
+  },
+  {
+    "en": "Note Value",
+    "zh": "音符时值",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "note-value"
+  },
+  {
+    "en": "Whole Note",
+    "zh": "全音符",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "whole-note"
+  },
+  {
+    "en": "Half Note",
+    "zh": "二分音符",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "half-note"
+  },
+  {
+    "en": "Quarter Note",
+    "zh": "四分音符",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "quarter-note"
+  },
+  {
+    "en": "Eighth Note",
+    "zh": "八分音符",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "eighth-note"
+  },
+  {
+    "en": "Sixteenth Note",
+    "zh": "十六分音符",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sixteenth-note"
+  },
+  {
+    "en": "Thirty-Second Note",
+    "zh": "三十二分音符",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "thirty-second-note"
+  },
+  {
+    "en": "Sixty-Fourth Note",
+    "zh": "六十四分音符",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sixty-fourth-note"
+  },
+  {
+    "en": "Dotted Note",
+    "zh": "附点音符",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "dotted-note"
+  },
+  {
+    "en": "Double-Dotted Note",
+    "zh": "复附点音符",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "double-dotted-note"
+  },
+  {
+    "en": "Rest",
+    "zh": "休止符",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "rest"
+  },
+  {
+    "en": "Multi-Measure Rest",
+    "zh": "多小节休止符",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "multi-measure-rest"
+  },
+  {
+    "en": "Breve",
+    "zh": "二全音符",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "breve"
+  },
+  {
+    "en": "Augmentation Dot",
+    "zh": "附点",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "augmentation-dot"
+  },
+  {
+    "en": "Breath Mark",
+    "zh": "换气记号",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "breath-mark"
+  },
+  {
+    "en": "Compound Meter",
+    "zh": "复合节拍",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "compound-meter"
+  },
+  {
+    "en": "Duple Meter",
+    "zh": "二拍子",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "duple-meter"
+  },
+  {
+    "en": "Triple Meter",
+    "zh": "三拍子",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "triple-meter"
+  },
+  {
+    "en": "Quadruple Meter",
+    "zh": "四拍子",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "quadruple-meter"
+  },
+  {
+    "en": "Asymmetrical Meter",
+    "zh": "非对称节拍",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "asymmetrical-meter"
+  },
+  {
+    "en": "Mixed Meter",
+    "zh": "混合拍子",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "mixed-meter"
+  },
+  {
+    "en": "Polymeter",
+    "zh": "多重节拍",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "polymeter"
+  },
+  {
+    "en": "Free Rhythm",
+    "zh": "自由节奏",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "free-rhythm"
+  },
+  {
+    "en": "Common Time",
+    "zh": "四四拍",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "common-time"
+  },
+  {
+    "en": "Cut Time",
+    "zh": "二二拍",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cut-time"
+  },
+  {
+    "en": "Additive Rhythm",
+    "zh": "加法节奏",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "additive-rhythm"
+  },
+  {
+    "en": "Divisive Rhythm",
+    "zh": "分割节奏",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "divisive-rhythm"
+  },
+  {
+    "en": "Metric Modulation",
+    "zh": "节拍转调",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "metric-modulation"
+  },
+  {
+    "en": "Metric Displacement",
+    "zh": "节拍移位",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "metric-displacement"
+  },
+  {
+    "en": "Isorhythm",
+    "zh": "等节奏",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "isorhythm"
+  },
+  {
+    "en": "Talea",
+    "zh": "节奏列",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "talea"
+  },
+  {
+    "en": "Clave",
+    "zh": "克拉维节奏",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "clave"
+  },
+  {
+    "en": "Tresillo",
+    "zh": "三三二节奏",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tresillo"
+  },
+  {
+    "en": "Cinquillo",
+    "zh": "五音切分节奏",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cinquillo"
+  },
+  {
+    "en": "Scotch Snap",
+    "zh": "苏格兰切分",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "scotch-snap"
+  },
+  {
+    "en": "Shuffle Rhythm",
+    "zh": "摇摆三连节奏",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "shuffle-rhythm"
+  },
+  {
+    "en": "Swing Ratio",
+    "zh": "摇摆比例",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "swing-ratio"
+  },
+  {
+    "en": "Straight Eighths",
+    "zh": "平直八分音符",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "straight-eighths"
+  },
+  {
+    "en": "Four on the Floor",
+    "zh": "四拍底鼓",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "four-on-the-floor"
+  },
+  {
+    "en": "Blast Beat",
+    "zh": "爆裂鼓点",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "blast-beat"
+  },
+  {
+    "en": "Drum Break",
+    "zh": "鼓间奏",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "drum-break"
+  },
+  {
+    "en": "Offbeat",
+    "zh": "弱位拍点",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "offbeat"
+  },
+  {
+    "en": "Subdivision",
+    "zh": "节拍细分",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "subdivision"
+  },
+  {
+    "en": "Quintuplet",
+    "zh": "五连音",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "quintuplet"
+  },
+  {
+    "en": "Sextuplet",
+    "zh": "六连音",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sextuplet"
+  },
+  {
+    "en": "Septuplet",
+    "zh": "七连音",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "septuplet"
+  },
+  {
+    "en": "Duplet",
+    "zh": "二连音",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "duplet"
+  },
+  {
+    "en": "Tempo Marking",
+    "zh": "速度标记",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tempo-marking"
+  },
+  {
+    "en": "Grave",
+    "zh": "庄板",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "grave"
+  },
+  {
+    "en": "Largo",
+    "zh": "广板",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "largo"
+  },
+  {
+    "en": "Lento",
+    "zh": "慢板",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "lento"
+  },
+  {
+    "en": "Adagio",
+    "zh": "柔板",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "adagio"
+  },
+  {
+    "en": "Andante",
+    "zh": "行板",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "andante"
+  },
+  {
+    "en": "Andantino",
+    "zh": "小行板",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "andantino"
+  },
+  {
+    "en": "Moderato",
+    "zh": "中板",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "moderato"
+  },
+  {
+    "en": "Allegretto",
+    "zh": "小快板",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "allegretto"
+  },
+  {
+    "en": "Allegro",
+    "zh": "快板",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "allegro"
+  },
+  {
+    "en": "Vivace",
+    "zh": "活板",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "vivace"
+  },
+  {
+    "en": "Presto",
+    "zh": "急板",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "presto"
+  },
+  {
+    "en": "Prestissimo",
+    "zh": "最急板",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "prestissimo"
+  }
+]

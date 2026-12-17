@@ -1,0 +1,1195 @@
+[
+  {
+    "en": "Fork Join Pool",
+    "zh": "分叉合并池",
+    "domains": [
+      "cs-36",
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "fork-join-pool"
+  },
+  {
+    "en": "Completion Queue",
+    "zh": "完成队列",
+    "domains": [
+      "cs-36",
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "completion-queue"
+  },
+  {
+    "en": "Promise",
+    "zh": "Promise对象",
+    "domains": [
+      "cs-36",
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "promise"
+  },
+  {
+    "en": "Continuation",
+    "zh": "延续",
+    "domains": [
+      "cs-36",
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "continuation"
+  },
+  {
+    "en": "Green Thread",
+    "zh": "绿色线程",
+    "domains": [
+      "cs-36",
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "green-thread"
+  },
+  {
+    "en": "Thread Affinity",
+    "zh": "线程亲和性",
+    "domains": [
+      "cs-36",
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "thread-affinity"
+  },
+  {
+    "en": "CPU Pinning",
+    "zh": "CPU绑定",
+    "domains": [
+      "cs-36",
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cpu-pinning"
+  },
+  {
+    "en": "NUMA Awareness",
+    "zh": "NUMA感知",
+    "domains": [
+      "cs-36",
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "numa-awareness"
+  },
+  {
+    "en": "Cache Line Ping Pong",
+    "zh": "缓存行乒乓",
+    "domains": [
+      "cs-36",
+      "cs-30"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cache-line-ping-pong"
+  },
+  {
+    "en": "Best Case Analysis",
+    "zh": "最好情况分析",
+    "domains": [
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "best-case-analysis"
+  },
+  {
+    "en": "Expected Runtime",
+    "zh": "期望运行时间",
+    "domains": [
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "expected-runtime"
+  },
+  {
+    "en": "Competitive Ratio",
+    "zh": "竞争比",
+    "domains": [
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "competitive-ratio"
+  },
+  {
+    "en": "Approximation Scheme",
+    "zh": "近似方案",
+    "domains": [
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "approximation-scheme"
+  },
+  {
+    "en": "PTAS",
+    "zh": "多项式时间近似方案",
+    "domains": [
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "ptas"
+  },
+  {
+    "en": "FPTAS",
+    "zh": "全多项式时间近似方案",
+    "domains": [
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "fptas"
+  },
+  {
+    "en": "Randomized Complexity",
+    "zh": "随机复杂度",
+    "domains": [
+      "cs-16"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "randomized-complexity"
+  },
+  {
+    "en": "Network Protocol",
+    "zh": "网络协议",
+    "domains": [
+      "cs-33",
+      "software-4"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "network-protocol"
+  },
+  {
+    "en": "Protocol Stack",
+    "zh": "协议栈",
+    "domains": [
+      "cs-33",
+      "software-4"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "protocol-stack"
+  },
+  {
+    "en": "OSI Model",
+    "zh": "OSI模型",
+    "domains": [
+      "cs-33",
+      "software-4"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "osi-model"
+  },
+  {
+    "en": "TCP IP Model",
+    "zh": "TCPIP模型",
+    "domains": [
+      "cs-33",
+      "software-4"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "tcp-ip-model"
+  },
+  {
+    "en": "Network Layer",
+    "zh": "网络层",
+    "domains": [
+      "cs-33",
+      "software-4"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "network-layer"
+  },
+  {
+    "en": "Data Link Layer",
+    "zh": "数据链路层",
+    "domains": [
+      "cs-33",
+      "software-4"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "data-link-layer"
+  },
+  {
+    "en": "Physical Layer",
+    "zh": "物理层",
+    "domains": [
+      "cs-33",
+      "software-4"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "physical-layer"
+  },
+  {
+    "en": "Decapsulation",
+    "zh": "解封装",
+    "domains": [
+      "cs-33",
+      "software-4"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "decapsulation"
+  },
+  {
+    "en": "Segment",
+    "zh": "报文段",
+    "domains": [
+      "cs-33",
+      "software-4"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "segment"
+  },
+  {
+    "en": "Payload",
+    "zh": "载荷",
+    "domains": [
+      "cs-33",
+      "software-4"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "payload"
+  },
+  {
+    "en": "Header",
+    "zh": "头部",
+    "domains": [
+      "cs-33",
+      "software-4"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "header"
+  },
+  {
+    "en": "Trailer",
+    "zh": "尾部",
+    "domains": [
+      "cs-33",
+      "software-4"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "trailer"
+  },
+  {
+    "en": "Jumbo Frame",
+    "zh": "巨型帧",
+    "domains": [
+      "cs-33",
+      "software-4"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "jumbo-frame"
+  },
+  {
+    "en": "Ethernet",
+    "zh": "以太网",
+    "domains": [
+      "cs-33",
+      "software-4"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "ethernet"
+  },
+  {
+    "en": "MAC Address",
+    "zh": "MAC地址",
+    "domains": [
+      "cs-33",
+      "software-4"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "mac-address"
+  },
+  {
+    "en": "ARP Address Resolution",
+    "zh": "ARP地址解析",
+    "domains": [
+      "cs-33",
+      "software-4"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "arp-address-resolution"
+  },
+  {
+    "en": "Neighbor Discovery",
+    "zh": "邻居发现",
+    "domains": [
+      "cs-33",
+      "software-4"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "neighbor-discovery"
+  },
+  {
+    "en": "IP Address",
+    "zh": "IP地址",
+    "domains": [
+      "cs-33",
+      "software-4"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "ip-address"
+  },
+  {
+    "en": "IPv4",
+    "zh": "IPv4协议",
+    "domains": [
+      "cs-33",
+      "software-4"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "ipv4"
+  },
+  {
+    "en": "IPv6",
+    "zh": "IPv6协议",
+    "domains": [
+      "cs-33",
+      "software-4"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "ipv6"
+  },
+  {
+    "en": "Subnet",
+    "zh": "子网",
+    "domains": [
+      "cs-33",
+      "software-4"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "subnet"
+  },
+  {
+    "en": "Subnet Mask",
+    "zh": "子网掩码",
+    "domains": [
+      "cs-33",
+      "software-4"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "subnet-mask"
+  },
+  {
+    "en": "CIDR",
+    "zh": "无类别域间路由",
+    "domains": [
+      "cs-33",
+      "software-4"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cidr"
+  },
+  {
+    "en": "Default Gateway",
+    "zh": "默认网关",
+    "domains": [
+      "cs-33",
+      "software-4"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "default-gateway"
+  },
+  {
+    "en": "Routing Table",
+    "zh": "路由表",
+    "domains": [
+      "cs-33",
+      "software-4"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "routing-table"
+  },
+  {
+    "en": "Static Route",
+    "zh": "静态路由",
+    "domains": [
+      "cs-33",
+      "software-4"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "static-route"
+  },
+  {
+    "en": "Dynamic Routing",
+    "zh": "动态路由",
+    "domains": [
+      "cs-33",
+      "software-4"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "dynamic-routing"
+  },
+  {
+    "en": "Route Aggregation",
+    "zh": "路由聚合",
+    "domains": [
+      "cs-33",
+      "software-4"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "route-aggregation"
+  },
+  {
+    "en": "Longest Prefix Match",
+    "zh": "最长前缀匹配",
+    "domains": [
+      "cs-33",
+      "software-4"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "longest-prefix-match"
+  },
+  {
+    "en": "NAT",
+    "zh": "网络地址转换",
+    "domains": [
+      "cs-33",
+      "software-4"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "nat"
+  },
+  {
+    "en": "Port Address Translation",
+    "zh": "端口地址转换",
+    "domains": [
+      "cs-33",
+      "software-4"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "port-address-translation"
+  },
+  {
+    "en": "Firewall",
+    "zh": "防火墙",
+    "domains": [
+      "cs-33",
+      "software-4"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "firewall"
+  },
+  {
+    "en": "Stateful Firewall",
+    "zh": "有状态防火墙",
+    "domains": [
+      "cs-33",
+      "software-4"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "stateful-firewall"
+  },
+  {
+    "en": "Packet Filter",
+    "zh": "分组过滤器",
+    "domains": [
+      "cs-33",
+      "software-4"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "packet-filter"
+  },
+  {
+    "en": "Quality Of Service",
+    "zh": "服务质量",
+    "domains": [
+      "cs-33",
+      "software-4"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "quality-of-service"
+  },
+  {
+    "en": "Traffic Shaping",
+    "zh": "流量整形",
+    "domains": [
+      "cs-33",
+      "software-4"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "traffic-shaping"
+  },
+  {
+    "en": "Sliding Window Protocol",
+    "zh": "滑动窗口协议",
+    "domains": [
+      "cs-33",
+      "software-4"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "sliding-window-protocol"
+  },
+  {
+    "en": "Stop And Wait",
+    "zh": "停等协议",
+    "domains": [
+      "cs-33",
+      "software-4"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "stop-and-wait"
+  },
+  {
+    "en": "Selective Repeat",
+    "zh": "选择重传",
+    "domains": [
+      "cs-33",
+      "software-4"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "selective-repeat"
+  },
+  {
+    "en": "Go Back N",
+    "zh": "回退N帧",
+    "domains": [
+      "cs-33",
+      "software-4"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "go-back-n"
+  },
+  {
+    "en": "Acknowledgement",
+    "zh": "确认",
+    "domains": [
+      "cs-33",
+      "software-4"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "acknowledgement"
+  },
+  {
+    "en": "Negative Acknowledgement",
+    "zh": "否定确认",
+    "domains": [
+      "cs-33",
+      "software-4"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "negative-acknowledgement"
+  },
+  {
+    "en": "Packet Loss",
+    "zh": "分组丢失",
+    "domains": [
+      "cs-33",
+      "software-4"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "packet-loss"
+  },
+  {
+    "en": "TCP Handshake",
+    "zh": "TCP握手",
+    "domains": [
+      "cs-33",
+      "software-4"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "tcp-handshake"
+  },
+  {
+    "en": "TCP Three Way Handshake",
+    "zh": "TCP三次握手",
+    "domains": [
+      "cs-33",
+      "software-4"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "tcp-three-way-handshake"
+  },
+  {
+    "en": "TCP Four Way Close",
+    "zh": "TCP四次挥手",
+    "domains": [
+      "cs-33",
+      "software-4"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "tcp-four-way-close"
+  },
+  {
+    "en": "TCP Keepalive",
+    "zh": "TCP保活",
+    "domains": [
+      "cs-33",
+      "software-4"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "tcp-keepalive"
+  },
+  {
+    "en": "TCP Fast Open",
+    "zh": "TCP快速打开",
+    "domains": [
+      "cs-33",
+      "software-4"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "tcp-fast-open"
+  },
+  {
+    "en": "TCP Congestion Window",
+    "zh": "TCP拥塞窗口",
+    "domains": [
+      "cs-33",
+      "software-4"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "tcp-congestion-window"
+  },
+  {
+    "en": "TCP Receive Window",
+    "zh": "TCP接收窗口",
+    "domains": [
+      "cs-33",
+      "software-4"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "tcp-receive-window"
+  },
+  {
+    "en": "TCP Slow Start",
+    "zh": "TCP慢启动",
+    "domains": [
+      "cs-33",
+      "software-4"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "tcp-slow-start"
+  },
+  {
+    "en": "TCP Congestion Avoidance",
+    "zh": "TCP拥塞避免",
+    "domains": [
+      "cs-33",
+      "software-4"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "tcp-congestion-avoidance"
+  },
+  {
+    "en": "TCP Fast Retransmit",
+    "zh": "TCP快速重传",
+    "domains": [
+      "cs-33",
+      "software-4"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "tcp-fast-retransmit"
+  },
+  {
+    "en": "TCP Fast Recovery",
+    "zh": "TCP快速恢复",
+    "domains": [
+      "cs-33",
+      "software-4"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "tcp-fast-recovery"
+  },
+  {
+    "en": "UDP User Datagram Protocol",
+    "zh": "UDP用户数据报协议",
+    "domains": [
+      "cs-33",
+      "software-4"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "udp-user-datagram-protocol"
+  },
+  {
+    "en": "QUIC",
+    "zh": "QUIC协议",
+    "domains": [
+      "cs-33",
+      "software-4"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "quic"
+  },
+  {
+    "en": "TLS Handshake",
+    "zh": "TLS握手",
+    "domains": [
+      "cs-33",
+      "software-4"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "tls-handshake"
+  },
+  {
+    "en": "Certificate Chain",
+    "zh": "证书链",
+    "domains": [
+      "cs-33",
+      "software-4"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "certificate-chain"
+  },
+  {
+    "en": "SNI Server Name",
+    "zh": "Indication服务器名称指示",
+    "domains": [
+      "cs-33",
+      "software-4"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "sni-server-name"
+  },
+  {
+    "en": "ALPN Application Layer Protocol",
+    "zh": "Negotiation应用层协议协商",
+    "domains": [
+      "cs-33",
+      "software-4"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "alpn-application-layer-protocol"
+  },
+  {
+    "en": "HTTP Response",
+    "zh": "HTTP响应",
+    "domains": [
+      "cs-33",
+      "software-4"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "http-response"
+  },
+  {
+    "en": "HTTP Method",
+    "zh": "HTTP方法",
+    "domains": [
+      "cs-33",
+      "software-4"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "http-method"
+  },
+  {
+    "en": "HTTP Status Code",
+    "zh": "HTTP状态码",
+    "domains": [
+      "cs-33",
+      "software-4"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "http-status-code"
+  },
+  {
+    "en": "HTTP Header",
+    "zh": "HTTP头",
+    "domains": [
+      "cs-33",
+      "software-4"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "http-header"
+  }
+]

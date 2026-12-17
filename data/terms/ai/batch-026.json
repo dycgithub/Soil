@@ -1,0 +1,1122 @@
+[
+  {
+    "en": "Operator fusion",
+    "zh": "算子融合",
+    "domains": [
+      "ai-69"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "operator-fusion"
+  },
+  {
+    "en": "Kernel fusion",
+    "zh": "内核融合",
+    "domains": [
+      "ai-69"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "kernel-fusion"
+  },
+  {
+    "en": "Runtime optimization",
+    "zh": "运行时优化",
+    "domains": [
+      "ai-69"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "runtime-optimization"
+  },
+  {
+    "en": "Inference scheduling",
+    "zh": "推理调度",
+    "domains": [
+      "ai-69"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "inference-scheduling"
+  },
+  {
+    "en": "Pipeline inference",
+    "zh": "流水线推理",
+    "domains": [
+      "ai-69"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pipeline-inference"
+  },
+  {
+    "en": "Serving endpoint",
+    "zh": "服务端点",
+    "domains": [
+      "ai-69"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "serving-endpoint"
+  },
+  {
+    "en": "Edge deployment",
+    "zh": "边缘部署",
+    "domains": [
+      "ai-69"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "edge-deployment"
+  },
+  {
+    "en": "Novelty detection",
+    "zh": "新颖性检测",
+    "domains": [
+      "ai-49"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "novelty-detection"
+  },
+  {
+    "en": "Point anomaly",
+    "zh": "点异常",
+    "domains": [
+      "ai-49"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "point-anomaly"
+  },
+  {
+    "en": "Contextual anomaly",
+    "zh": "上下文异常",
+    "domains": [
+      "ai-49"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "contextual-anomaly"
+  },
+  {
+    "en": "Collective anomaly",
+    "zh": "集体异常",
+    "domains": [
+      "ai-49"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "collective-anomaly"
+  },
+  {
+    "en": "Global outlier",
+    "zh": "全局离群点",
+    "domains": [
+      "ai-49"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "global-outlier"
+  },
+  {
+    "en": "Local outlier",
+    "zh": "局部离群点",
+    "domains": [
+      "ai-49"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "local-outlier"
+  },
+  {
+    "en": "Autoencoder anomaly detection",
+    "zh": "自编码器异常检测",
+    "domains": [
+      "ai-49"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "autoencoder-anomaly-detection"
+  },
+  {
+    "en": "Reconstruction error",
+    "zh": "重构误差",
+    "domains": [
+      "ai-49"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "reconstruction-error"
+  },
+  {
+    "en": "Anomaly score",
+    "zh": "异常分数",
+    "domains": [
+      "ai-49"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "anomaly-score"
+  },
+  {
+    "en": "Threshold calibration",
+    "zh": "阈值校准",
+    "domains": [
+      "ai-49"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "threshold-calibration"
+  },
+  {
+    "en": "Extreme value theory",
+    "zh": "极值理论",
+    "domains": [
+      "ai-49"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "extreme-value-theory"
+  },
+  {
+    "en": "Change point detection",
+    "zh": "变点检测",
+    "domains": [
+      "ai-49"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "change-point-detection"
+  },
+  {
+    "en": "Discord detection",
+    "zh": "不一致点检测",
+    "domains": [
+      "ai-49"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "discord-detection"
+  },
+  {
+    "en": "Feature engineering",
+    "zh": "特征工程",
+    "domains": [
+      "ai-42"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "feature-engineering"
+  },
+  {
+    "en": "Feature interaction",
+    "zh": "特征交互",
+    "domains": [
+      "ai-42"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "feature-interaction"
+  },
+  {
+    "en": "Feature normalization",
+    "zh": "特征归一化",
+    "domains": [
+      "ai-42"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "feature-normalization"
+  },
+  {
+    "en": "Feature standardization",
+    "zh": "特征标准化",
+    "domains": [
+      "ai-42"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "feature-standardization"
+  },
+  {
+    "en": "Categorical encoding",
+    "zh": "类别编码",
+    "domains": [
+      "ai-42"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "categorical-encoding"
+  },
+  {
+    "en": "Frequency encoding",
+    "zh": "频率编码",
+    "domains": [
+      "ai-42"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "frequency-encoding"
+  },
+  {
+    "en": "Feature imputation",
+    "zh": "特征填补",
+    "domains": [
+      "ai-42"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "feature-imputation"
+  },
+  {
+    "en": "Feature pruning",
+    "zh": "特征剪枝",
+    "domains": [
+      "ai-42"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "feature-pruning"
+  },
+  {
+    "en": "Partial dependence",
+    "zh": "部分依赖",
+    "domains": [
+      "ai-42"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "partial-dependence"
+  },
+  {
+    "en": "Accumulated local effects",
+    "zh": "累积局部效应",
+    "domains": [
+      "ai-42"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "accumulated-local-effects"
+  },
+  {
+    "en": "Data mining",
+    "zh": "数据挖掘",
+    "domains": [
+      "ai-43"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "data-mining"
+  },
+  {
+    "en": "Association rule mining",
+    "zh": "关联规则挖掘",
+    "domains": [
+      "ai-43"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "association-rule-mining"
+  },
+  {
+    "en": "Frequent itemset",
+    "zh": "频繁项集",
+    "domains": [
+      "ai-43"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "frequent-itemset"
+  },
+  {
+    "en": "Confidence",
+    "zh": "置信度",
+    "domains": [
+      "ai-43"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "confidence"
+  },
+  {
+    "en": "Conviction",
+    "zh": "确信度",
+    "domains": [
+      "ai-43"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "conviction"
+  },
+  {
+    "en": "Apriori algorithm",
+    "zh": "Apriori算法",
+    "domains": [
+      "ai-43"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "apriori-algorithm"
+  },
+  {
+    "en": "FP growth",
+    "zh": "FP增长算法",
+    "domains": [
+      "ai-43"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "fp-growth"
+  },
+  {
+    "en": "Eclat algorithm",
+    "zh": "Eclat算法",
+    "domains": [
+      "ai-43"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "eclat-algorithm"
+  },
+  {
+    "en": "Sequential pattern mining",
+    "zh": "序列模式挖掘",
+    "domains": [
+      "ai-43"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "sequential-pattern-mining"
+  },
+  {
+    "en": "Pattern mining",
+    "zh": "模式挖掘",
+    "domains": [
+      "ai-43"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pattern-mining"
+  },
+  {
+    "en": "Subgroup discovery",
+    "zh": "子群发现",
+    "domains": [
+      "ai-43"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "subgroup-discovery"
+  },
+  {
+    "en": "Data cube",
+    "zh": "数据立方体",
+    "domains": [
+      "ai-43"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "data-cube"
+  },
+  {
+    "en": "Data mart",
+    "zh": "数据集市",
+    "domains": [
+      "ai-43"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "data-mart"
+  },
+  {
+    "en": "Data lineage",
+    "zh": "数据血缘",
+    "domains": [
+      "ai-43"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "data-lineage"
+  },
+  {
+    "en": "Data provenance",
+    "zh": "数据溯源",
+    "domains": [
+      "ai-43"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "data-provenance"
+  },
+  {
+    "en": "Forecasting",
+    "zh": "预测",
+    "domains": [
+      "ai-51"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "forecasting"
+  },
+  {
+    "en": "Point forecast",
+    "zh": "点预测",
+    "domains": [
+      "ai-51"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "point-forecast"
+  },
+  {
+    "en": "Probabilistic forecast",
+    "zh": "概率预测",
+    "domains": [
+      "ai-51"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "probabilistic-forecast"
+  },
+  {
+    "en": "Forecast distribution",
+    "zh": "预测分布",
+    "domains": [
+      "ai-51"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "forecast-distribution"
+  },
+  {
+    "en": "Prediction interval",
+    "zh": "预测区间",
+    "domains": [
+      "ai-51"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "prediction-interval"
+  },
+  {
+    "en": "Symmetric MAPE",
+    "zh": "对称平均绝对百分比误差",
+    "domains": [
+      "ai-51"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "symmetric-mape"
+  },
+  {
+    "en": "Mean absolute scaled error",
+    "zh": "平均绝对缩放误差",
+    "domains": [
+      "ai-51"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "mean-absolute-scaled-error"
+  },
+  {
+    "en": "Diebold Mariano test",
+    "zh": "Diebold-Mariano检验",
+    "domains": [
+      "ai-51"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "diebold-mariano-test"
+  },
+  {
+    "en": "Forecast reconciliation",
+    "zh": "预测协调",
+    "domains": [
+      "ai-51"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "forecast-reconciliation"
+  },
+  {
+    "en": "Hierarchical forecasting",
+    "zh": "层次预测",
+    "domains": [
+      "ai-51"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "hierarchical-forecasting"
+  },
+  {
+    "en": "Temporal cross validation",
+    "zh": "时间交叉验证",
+    "domains": [
+      "ai-51"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "temporal-cross-validation"
+  },
+  {
+    "en": "Blocked cross validation",
+    "zh": "分块交叉验证",
+    "domains": [
+      "ai-51"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "blocked-cross-validation"
+  },
+  {
+    "en": "Expanding window",
+    "zh": "扩展窗口",
+    "domains": [
+      "ai-51"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "expanding-window"
+  },
+  {
+    "en": "Seasonal naive forecast",
+    "zh": "季节朴素预测",
+    "domains": [
+      "ai-51"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "seasonal-naive-forecast"
+  },
+  {
+    "en": "Drift method",
+    "zh": "漂移法",
+    "domains": [
+      "ai-51"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "drift-method"
+  },
+  {
+    "en": "Theta method",
+    "zh": "Theta方法",
+    "domains": [
+      "ai-51"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "theta-method"
+  },
+  {
+    "en": "Cross entropy loss",
+    "zh": "交叉熵损失",
+    "domains": [
+      "ai-59"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cross-entropy-loss"
+  },
+  {
+    "en": "Binary cross entropy",
+    "zh": "二元交叉熵",
+    "domains": [
+      "ai-59"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "binary-cross-entropy"
+  },
+  {
+    "en": "Categorical cross entropy",
+    "zh": "类别交叉熵",
+    "domains": [
+      "ai-59"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "categorical-cross-entropy"
+  },
+  {
+    "en": "Sparse categorical cross entropy",
+    "zh": "稀疏类别交叉熵",
+    "domains": [
+      "ai-59"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "sparse-categorical-cross-entropy"
+  },
+  {
+    "en": "Poisson loss",
+    "zh": "泊松损失",
+    "domains": [
+      "ai-59"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "poisson-loss"
+  },
+  {
+    "en": "Quantile loss",
+    "zh": "分位数损失",
+    "domains": [
+      "ai-59"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "quantile-loss"
+  },
+  {
+    "en": "Log cosh loss",
+    "zh": "对数双曲余弦损失",
+    "domains": [
+      "ai-59"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "log-cosh-loss"
+  },
+  {
+    "en": "Tversky loss",
+    "zh": "Tversky损失",
+    "domains": [
+      "ai-59"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "tversky-loss"
+  },
+  {
+    "en": "Earth mover loss",
+    "zh": "地球移动距离损失",
+    "domains": [
+      "ai-59"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "earth-mover-loss"
+  },
+  {
+    "en": "Consistency loss",
+    "zh": "一致性损失",
+    "domains": [
+      "ai-59"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "consistency-loss"
+  },
+  {
+    "en": "Model compression",
+    "zh": "模型压缩",
+    "domains": [
+      "ai-66"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "model-compression"
+  },
+  {
+    "en": "Channel pruning",
+    "zh": "通道剪枝",
+    "domains": [
+      "ai-66"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "channel-pruning"
+  },
+  {
+    "en": "Filter pruning",
+    "zh": "滤波器剪枝",
+    "domains": [
+      "ai-66"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "filter-pruning"
+  },
+  {
+    "en": "Lottery ticket hypothesis",
+    "zh": "彩票假设",
+    "domains": [
+      "ai-66"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "lottery-ticket-hypothesis"
+  },
+  {
+    "en": "Response distillation",
+    "zh": "响应蒸馏",
+    "domains": [
+      "ai-66"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "response-distillation"
+  },
+  {
+    "en": "Weight sharing",
+    "zh": "权重共享",
+    "domains": [
+      "ai-66"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "weight-sharing"
+  },
+  {
+    "en": "Low rank factorization",
+    "zh": "低秩分解",
+    "domains": [
+      "ai-66"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "low-rank-factorization"
+  },
+  {
+    "en": "Tensor decomposition compression",
+    "zh": "张量分解压缩",
+    "domains": [
+      "ai-66"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "tensor-decomposition-compression"
+  },
+  {
+    "en": "Feedforward neural network",
+    "zh": "前馈神经网络",
+    "domains": [
+      "ai-53"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "feedforward-neural-network"
+  }
+]

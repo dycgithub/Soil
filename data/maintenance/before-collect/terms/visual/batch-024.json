@@ -1,0 +1,962 @@
+[
+  {
+    "en": "Em Dash",
+    "zh": "长破折号",
+    "domains": [
+      "visual-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "em-dash"
+  },
+  {
+    "en": "Ellipsis",
+    "zh": "省略号",
+    "domains": [
+      "visual-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ellipsis"
+  },
+  {
+    "en": "Interpunct",
+    "zh": "间隔号",
+    "domains": [
+      "visual-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "interpunct"
+  },
+  {
+    "en": "Pilcrow",
+    "zh": "段落标记",
+    "domains": [
+      "visual-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "pilcrow"
+  },
+  {
+    "en": "Section Sign",
+    "zh": "章节号",
+    "domains": [
+      "visual-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "section-sign"
+  },
+  {
+    "en": "Asterism",
+    "zh": "三星号",
+    "domains": [
+      "visual-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "asterism"
+  },
+  {
+    "en": "Hanging Indent",
+    "zh": "悬挂缩进",
+    "domains": [
+      "visual-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "hanging-indent"
+  },
+  {
+    "en": "First-Line Indent",
+    "zh": "首行缩进",
+    "domains": [
+      "visual-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "first-line-indent"
+  },
+  {
+    "en": "Paragraph Spacing",
+    "zh": "段落间距",
+    "domains": [
+      "visual-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "paragraph-spacing"
+  },
+  {
+    "en": "Flush Left",
+    "zh": "左对齐",
+    "domains": [
+      "visual-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "flush-left"
+  },
+  {
+    "en": "Flush Right",
+    "zh": "右对齐",
+    "domains": [
+      "visual-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "flush-right"
+  },
+  {
+    "en": "Centered Text",
+    "zh": "居中排文",
+    "domains": [
+      "visual-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "centered-text"
+  },
+  {
+    "en": "Forced Justification",
+    "zh": "强制两端对齐",
+    "domains": [
+      "visual-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "forced-justification"
+  },
+  {
+    "en": "Hyphenation",
+    "zh": "断字",
+    "domains": [
+      "visual-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "hyphenation"
+  },
+  {
+    "en": "River of White",
+    "zh": "白河",
+    "domains": [
+      "visual-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "river-of-white"
+  },
+  {
+    "en": "Runt",
+    "zh": "短尾行",
+    "domains": [
+      "visual-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "runt"
+  },
+  {
+    "en": "Text Wrap",
+    "zh": "图文绕排",
+    "domains": [
+      "visual-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "text-wrap"
+  },
+  {
+    "en": "Run-In Heading",
+    "zh": "行内标题",
+    "domains": [
+      "visual-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "run-in-heading"
+  },
+  {
+    "en": "Pull Quote",
+    "zh": "摘引",
+    "domains": [
+      "visual-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "pull-quote"
+  },
+  {
+    "en": "Crosshead",
+    "zh": "文中小标题",
+    "domains": [
+      "visual-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "crosshead"
+  },
+  {
+    "en": "Deck",
+    "zh": "副题",
+    "domains": [
+      "visual-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "deck"
+  },
+  {
+    "en": "Standfirst",
+    "zh": "导语",
+    "domains": [
+      "visual-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "standfirst"
+  },
+  {
+    "en": "Running Head",
+    "zh": "书眉",
+    "domains": [
+      "visual-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "running-head"
+  },
+  {
+    "en": "Folio",
+    "zh": "页码",
+    "domains": [
+      "visual-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "folio"
+  },
+  {
+    "en": "Byline",
+    "zh": "署名行",
+    "domains": [
+      "visual-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "byline"
+  },
+  {
+    "en": "Caption",
+    "zh": "图注",
+    "domains": [
+      "visual-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "caption"
+  },
+  {
+    "en": "Sidebar",
+    "zh": "边栏",
+    "domains": [
+      "visual-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sidebar"
+  },
+  {
+    "en": "Footnote",
+    "zh": "脚注",
+    "domains": [
+      "visual-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "footnote"
+  },
+  {
+    "en": "Endnote",
+    "zh": "尾注",
+    "domains": [
+      "visual-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "endnote"
+  },
+  {
+    "en": "Marginal Note",
+    "zh": "旁注",
+    "domains": [
+      "visual-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "marginal-note"
+  },
+  {
+    "en": "Superscript",
+    "zh": "上标",
+    "domains": [
+      "visual-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "superscript"
+  },
+  {
+    "en": "Subscript",
+    "zh": "下标",
+    "domains": [
+      "visual-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "subscript"
+  },
+  {
+    "en": "Ruby Annotation",
+    "zh": "注音标注",
+    "domains": [
+      "visual-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ruby-annotation"
+  },
+  {
+    "en": "Emphasis Mark",
+    "zh": "着重号",
+    "domains": [
+      "visual-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "emphasis-mark"
+  },
+  {
+    "en": "Vertical Typesetting",
+    "zh": "竖排",
+    "domains": [
+      "visual-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "vertical-typesetting"
+  },
+  {
+    "en": "Horizontal Typesetting",
+    "zh": "横排",
+    "domains": [
+      "visual-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "horizontal-typesetting"
+  },
+  {
+    "en": "Tate-chu-yoko",
+    "zh": "纵中横",
+    "domains": [
+      "visual-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tate-chu-yoko"
+  },
+  {
+    "en": "Kinsoku Shori",
+    "zh": "行首行尾禁则",
+    "domains": [
+      "visual-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "kinsoku-shori"
+  },
+  {
+    "en": "Typographic Color",
+    "zh": "版面灰度",
+    "domains": [
+      "visual-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "typographic-color"
+  },
+  {
+    "en": "Baseline Shift",
+    "zh": "基线偏移",
+    "domains": [
+      "visual-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "baseline-shift"
+  },
+  {
+    "en": "Manual Kerning",
+    "zh": "手动字偶距调整",
+    "domains": [
+      "visual-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "manual-kerning"
+  },
+  {
+    "en": "Optical Kerning",
+    "zh": "光学字偶距调整",
+    "domains": [
+      "visual-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "optical-kerning"
+  },
+  {
+    "en": "Recto",
+    "zh": "右手页",
+    "domains": [
+      "visual-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "recto"
+  },
+  {
+    "en": "Verso",
+    "zh": "左手页",
+    "domains": [
+      "visual-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "verso"
+  },
+  {
+    "en": "Spread",
+    "zh": "跨页",
+    "domains": [
+      "visual-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "spread"
+  },
+  {
+    "en": "Facing Pages",
+    "zh": "对页",
+    "domains": [
+      "visual-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "facing-pages"
+  },
+  {
+    "en": "Front Matter",
+    "zh": "书前部分",
+    "domains": [
+      "visual-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "front-matter"
+  },
+  {
+    "en": "Back Matter",
+    "zh": "书后部分",
+    "domains": [
+      "visual-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "back-matter"
+  },
+  {
+    "en": "Endpaper",
+    "zh": "环衬",
+    "domains": [
+      "visual-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "endpaper"
+  },
+  {
+    "en": "Half Title",
+    "zh": "半扉页",
+    "domains": [
+      "visual-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "half-title"
+  },
+  {
+    "en": "Title Page",
+    "zh": "扉页",
+    "domains": [
+      "visual-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "title-page"
+  },
+  {
+    "en": "Dust Jacket",
+    "zh": "护封",
+    "domains": [
+      "visual-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "dust-jacket"
+  },
+  {
+    "en": "Belly Band",
+    "zh": "腰封",
+    "domains": [
+      "visual-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "belly-band"
+  },
+  {
+    "en": "Spine Width",
+    "zh": "书脊宽度",
+    "domains": [
+      "visual-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "spine-width"
+  },
+  {
+    "en": "Fore Edge",
+    "zh": "书口",
+    "domains": [
+      "visual-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "fore-edge"
+  },
+  {
+    "en": "Gatefold",
+    "zh": "对开折页",
+    "domains": [
+      "visual-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "gatefold"
+  },
+  {
+    "en": "French Fold",
+    "zh": "法式折页",
+    "domains": [
+      "visual-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "french-fold"
+  },
+  {
+    "en": "Accordion Fold",
+    "zh": "风琴折",
+    "domains": [
+      "visual-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "accordion-fold"
+  },
+  {
+    "en": "Roll Fold",
+    "zh": "卷折",
+    "domains": [
+      "visual-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "roll-fold"
+  },
+  {
+    "en": "Signature (Binding)",
+    "zh": "书帖",
+    "domains": [
+      "visual-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "signature-binding"
+  },
+  {
+    "en": "Imposition",
+    "zh": "拼版",
+    "domains": [
+      "visual-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "imposition"
+  },
+  {
+    "en": "Creep (Binding)",
+    "zh": "爬移量",
+    "domains": [
+      "visual-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "creep-binding"
+  },
+  {
+    "en": "Trim Size",
+    "zh": "成品尺寸",
+    "domains": [
+      "visual-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "trim-size"
+  },
+  {
+    "en": "Safe Margin",
+    "zh": "安全边距",
+    "domains": [
+      "visual-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "safe-margin"
+  },
+  {
+    "en": "Slug Area",
+    "zh": "印刷附注区",
+    "domains": [
+      "visual-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "slug-area"
+  },
+  {
+    "en": "Master Page",
+    "zh": "母版页",
+    "domains": [
+      "visual-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "master-page"
+  },
+  {
+    "en": "Column Grid",
+    "zh": "分栏网格",
+    "domains": [
+      "visual-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "column-grid"
+  },
+  {
+    "en": "Manuscript Grid",
+    "zh": "单栏网格",
+    "domains": [
+      "visual-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "manuscript-grid"
+  },
+  {
+    "en": "Hierarchical Grid",
+    "zh": "层次网格",
+    "domains": [
+      "visual-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "hierarchical-grid"
+  },
+  {
+    "en": "Grid Module",
+    "zh": "网格模块",
+    "domains": [
+      "visual-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "grid-module"
+  },
+  {
+    "en": "Flowline",
+    "zh": "版面流线",
+    "domains": [
+      "visual-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "flowline"
+  },
+  {
+    "en": "Spatial Zone",
+    "zh": "版面分区",
+    "domains": [
+      "visual-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "spatial-zone"
+  },
+  {
+    "en": "Saddle Stitching",
+    "zh": "骑马订",
+    "domains": [
+      "visual-21"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "saddle-stitching"
+  },
+  {
+    "en": "Perfect Binding",
+    "zh": "无线胶订",
+    "domains": [
+      "visual-21"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "perfect-binding"
+  },
+  {
+    "en": "Case Binding",
+    "zh": "精装装订",
+    "domains": [
+      "visual-21"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "case-binding"
+  },
+  {
+    "en": "Sewn Binding",
+    "zh": "锁线装订",
+    "domains": [
+      "visual-21"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "sewn-binding"
+  },
+  {
+    "en": "Japanese Stab Binding",
+    "zh": "日式线装",
+    "domains": [
+      "visual-21"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "japanese-stab-binding"
+  },
+  {
+    "en": "Spiral Binding",
+    "zh": "螺旋装订",
+    "domains": [
+      "visual-21"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "spiral-binding"
+  },
+  {
+    "en": "Die Cutting",
+    "zh": "模切",
+    "domains": [
+      "visual-21"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "die-cutting"
+  },
+  {
+    "en": "Foil Stamping",
+    "zh": "烫箔",
+    "domains": [
+      "visual-21"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "foil-stamping"
+  }
+]

@@ -1,0 +1,9 @@
+[
+{"id": "arc-weak", "en": "Arc Weak", "zh": "弱引用Arc", "domains": ["18Rust"], "types": ["concept"], "technologies": ["rust"]},
+{"id": "mutex-poisoning", "en": "Mutex Poisoning", "zh": "互斥锁中毒", "domains": ["18Rust"], "types": ["concept"], "technologies": ["rust"]},
+{"id": "rwlock-poisoning", "en": "RwLock Poisoning", "zh": "读写锁中毒", "domains": ["18Rust"], "types": ["concept"], "technologies": ["rust"]},
+{"id": "once", "en": "Once", "zh": "Once同步原语", "domains": ["18Rust"], "types": ["concept"], "technologies": ["rust"]},
+{"id": "oncelock", "en": "OnceLock", "zh": "Once锁", "domains": ["18Rust"], "types": ["concept"], "technologies": ["rust"]},
+{"id": "atomicbool", "en": "AtomicBool", "zh": "原子布尔", "domains": ["18Rust"], "types": ["concept"], "technologies": ["rust"]},
+{"id": "atomicusize", "en": "AtomicUsize", "zh": "原子无符号数", "domains": ["18Rust"], "types": ["concept"], "technologies": ["rust"]}
+]

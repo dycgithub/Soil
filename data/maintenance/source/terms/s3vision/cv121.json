@@ -1,0 +1,12 @@
+[
+{"id": "no-reference-image-quality", "en": "No-Reference Image Quality", "zh": "无参考图像质量", "domains": ["26视觉评价指标"], "types": ["metric"], "technologies": ["computer-vision"]},
+{"id": "full-reference-image-quality", "en": "Full-Reference Image Quality", "zh": "全参考图像质量", "domains": ["26视觉评价指标"], "types": ["metric"], "technologies": ["computer-vision"]},
+{"id": "reduced-reference-quality", "en": "Reduced-Reference Quality", "zh": "降参考图像质量", "domains": ["26视觉评价指标"], "types": ["metric"], "technologies": ["computer-vision"]},
+{"id": "perceptual-quality-assessment", "en": "Perceptual Quality Assessment", "zh": "感知质量评价", "domains": ["26视觉评价指标"], "types": ["metric"], "technologies": ["computer-vision"]},
+{"id": "sharpness-metric", "en": "Sharpness Metric", "zh": "清晰度指标", "domains": ["26视觉评价指标"], "types": ["metric"], "technologies": ["computer-vision"]},
+{"id": "blur-metric", "en": "Blur Metric", "zh": "模糊度指标", "domains": ["26视觉评价指标"], "types": ["metric"], "technologies": ["computer-vision"]},
+{"id": "noise-quality-metric", "en": "Noise Quality Metric", "zh": "噪声质量指标", "domains": ["26视觉评价指标"], "types": ["metric"], "technologies": ["computer-vision"]},
+{"id": "contrast-quality", "en": "Contrast Quality", "zh": "对比度质量", "domains": ["26视觉评价指标"], "types": ["metric"], "technologies": ["computer-vision"]},
+{"id": "colorfulness-metric", "en": "Colorfulness Metric", "zh": "色彩丰富度指标", "domains": ["26视觉评价指标"], "types": ["metric"], "technologies": ["computer-vision"]},
+{"id": "naturalness-score", "en": "Naturalness Score", "zh": "自然度分数", "domains": ["26视觉评价指标"], "types": ["metric"], "technologies": ["computer-vision"]}
+]

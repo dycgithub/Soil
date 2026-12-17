@@ -1,0 +1,1168 @@
+[
+  {
+    "en": "PSPNet",
+    "zh": "金字塔场景解析网络",
+    "domains": [
+      "ai-90",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "pspnet"
+  },
+  {
+    "en": "HRNet",
+    "zh": "高分辨率网络",
+    "domains": [
+      "ai-90",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "hrnet"
+  },
+  {
+    "en": "Mask2Former",
+    "zh": "Mask2Former 分割模型",
+    "domains": [
+      "ai-92",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "mask2former"
+  },
+  {
+    "en": "OneFormer",
+    "zh": "OneFormer 通用分割模型",
+    "domains": [
+      "ai-92",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "oneformer"
+  },
+  {
+    "en": "Segment Anything Model",
+    "zh": "Segment Anything 分割模型",
+    "domains": [
+      "ai-89",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "segment-anything-model"
+  },
+  {
+    "en": "PointRend",
+    "zh": "PointRend 分割模型",
+    "domains": [
+      "ai-91",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "pointrend"
+  },
+  {
+    "en": "Panoptic Feature Pyramid Network",
+    "zh": "全景特征金字塔网络",
+    "domains": [
+      "ai-92",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "panoptic-feature-pyramid-network"
+  },
+  {
+    "en": "MaskFormer",
+    "zh": "MaskFormer 分割模型",
+    "domains": [
+      "ai-92",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "maskformer"
+  },
+  {
+    "en": "OCRNet",
+    "zh": "OCRNet 分割网络",
+    "domains": [
+      "ai-90",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "ocrnet"
+  },
+  {
+    "en": "BiSeNet",
+    "zh": "BiSeNet 双向分割网络",
+    "domains": [
+      "ai-90",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "bisenet"
+  },
+  {
+    "en": "Fast-SCNN",
+    "zh": "Fast-SCNN 实时分割网络",
+    "domains": [
+      "ai-90",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "fast-scnn"
+  },
+  {
+    "en": "ENet",
+    "zh": "ENet 实时分割网络",
+    "domains": [
+      "ai-90",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "enet"
+  },
+  {
+    "en": "Real-Time Semantic Segmentation",
+    "zh": "实时语义分割",
+    "domains": [
+      "ai-90",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "real-time-semantic-segmentation"
+  },
+  {
+    "en": "Interactive Segmentation",
+    "zh": "交互式分割",
+    "domains": [
+      "ai-89",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "interactive-segmentation"
+  },
+  {
+    "en": "Weakly Supervised Segmentation",
+    "zh": "弱监督分割",
+    "domains": [
+      "ai-89",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "weakly-supervised-segmentation"
+  },
+  {
+    "en": "Semi-Supervised Segmentation",
+    "zh": "半监督分割",
+    "domains": [
+      "ai-89",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "semi-supervised-segmentation"
+  },
+  {
+    "en": "Unsupervised Segmentation",
+    "zh": "无监督分割",
+    "domains": [
+      "ai-89",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "unsupervised-segmentation"
+  },
+  {
+    "en": "Boundary IoU",
+    "zh": "边界交并比",
+    "domains": [
+      "ai-119",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "boundary-iou"
+  },
+  {
+    "en": "Dice Coefficient",
+    "zh": "Dice 系数",
+    "domains": [
+      "ai-119",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "dice-coefficient"
+  },
+  {
+    "en": "Jaccard Index",
+    "zh": "Jaccard 指数",
+    "domains": [
+      "ai-119",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "jaccard-index"
+  },
+  {
+    "en": "Pixel Accuracy",
+    "zh": "像素准确率",
+    "domains": [
+      "ai-119",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "pixel-accuracy"
+  },
+  {
+    "en": "Mean Intersection over Union",
+    "zh": "平均交并比",
+    "domains": [
+      "ai-119",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "mean-intersection-over-union"
+  },
+  {
+    "en": "OpenCV",
+    "zh": "开源计算机视觉库",
+    "domains": [
+      "ai-opencv",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision",
+      "opencv"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "opencv"
+  },
+  {
+    "en": "OpenCV DNN Module",
+    "zh": "OpenCV DNN 模块",
+    "domains": [
+      "ai-opencv",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "opencv-dnn-module"
+  },
+  {
+    "en": "OpenCV HighGUI",
+    "zh": "OpenCV HighGUI 模块",
+    "domains": [
+      "ai-opencv",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "opencv-highgui"
+  },
+  {
+    "en": "OpenCV Image Processing Module",
+    "zh": "OpenCV 图像处理模块",
+    "domains": [
+      "ai-opencv",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "opencv-image-processing-module"
+  },
+  {
+    "en": "OpenCV Feature Detection Module",
+    "zh": "OpenCV 特征检测模块",
+    "domains": [
+      "ai-opencv",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "opencv-feature-detection-module"
+  },
+  {
+    "en": "OpenCV Video I/O",
+    "zh": "OpenCV 视频输入输出",
+    "domains": [
+      "ai-opencv",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "opencv-video-i-o"
+  },
+  {
+    "en": "OpenCV VideoCapture",
+    "zh": "OpenCV 视频捕获接口",
+    "domains": [
+      "ai-opencv",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "opencv-videocapture"
+  },
+  {
+    "en": "OpenCV VideoWriter",
+    "zh": "OpenCV 视频写入接口",
+    "domains": [
+      "ai-opencv",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "opencv-videowriter"
+  },
+  {
+    "en": "OpenCV Mat",
+    "zh": "OpenCV Mat 矩阵",
+    "domains": [
+      "ai-opencv",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "opencv-mat"
+  },
+  {
+    "en": "OpenCV UMat",
+    "zh": "OpenCV UMat 矩阵",
+    "domains": [
+      "ai-opencv",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "opencv-umat"
+  },
+  {
+    "en": "OpenCV G-API",
+    "zh": "OpenCV 图计算 API",
+    "domains": [
+      "ai-opencv",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "opencv-g-api"
+  },
+  {
+    "en": "OpenCV CUDA Module",
+    "zh": "OpenCV CUDA 模块",
+    "domains": [
+      "ai-opencv",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision",
+      "opencv"
+    ],
+    "types": [
+      "technology",
+      "concept"
+    ],
+    "id": "opencv-cuda-module"
+  },
+  {
+    "en": "OpenCV ArUco Module",
+    "zh": "OpenCV ArUco 模块",
+    "domains": [
+      "ai-opencv",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "opencv-aruco-module"
+  },
+  {
+    "en": "OpenCV Calibration and 3D Reconstruction Module",
+    "zh": "OpenCV 标定与三维重建模块",
+    "domains": [
+      "ai-opencv",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "opencv-calibration-and-3d-reconstruction-module"
+  },
+  {
+    "en": "OpenCV imgproc",
+    "zh": "OpenCV imgproc 模块",
+    "domains": [
+      "ai-opencv",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "opencv-imgproc"
+  },
+  {
+    "en": "OpenCV calib3d",
+    "zh": "OpenCV calib3d 模块",
+    "domains": [
+      "ai-opencv",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "opencv-calib3d"
+  },
+  {
+    "en": "OpenCV features2d",
+    "zh": "OpenCV features2d 模块",
+    "domains": [
+      "ai-opencv",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "opencv-features2d"
+  },
+  {
+    "en": "OpenCV objdetect",
+    "zh": "OpenCV objdetect 模块",
+    "domains": [
+      "ai-opencv",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "opencv-objdetect"
+  },
+  {
+    "en": "OpenCV photo Module",
+    "zh": "OpenCV photo 模块",
+    "domains": [
+      "ai-opencv",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "opencv-photo-module"
+  },
+  {
+    "en": "OpenCV stitching Module",
+    "zh": "OpenCV stitching 模块",
+    "domains": [
+      "ai-opencv",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "opencv-stitching-module"
+  },
+  {
+    "en": "OpenCV ximgproc Module",
+    "zh": "OpenCV ximgproc 模块",
+    "domains": [
+      "ai-opencv",
+      "ai-18"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "opencv-ximgproc-module"
+  },
+  {
+    "en": "Ridge regression",
+    "zh": "岭回归",
+    "domains": [
+      "ai-33"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "ridge-regression"
+  },
+  {
+    "en": "Lasso regression",
+    "zh": "Lasso回归",
+    "domains": [
+      "ai-33"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "lasso-regression"
+  },
+  {
+    "en": "Elastic net",
+    "zh": "弹性网络",
+    "domains": [
+      "ai-33"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "elastic-net"
+  },
+  {
+    "en": "Multinomial logistic regression",
+    "zh": "多项逻辑回归",
+    "domains": [
+      "ai-33"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "multinomial-logistic-regression"
+  },
+  {
+    "en": "Probit regression",
+    "zh": "Probit回归",
+    "domains": [
+      "ai-33"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "probit-regression"
+  },
+  {
+    "en": "Ordinal regression",
+    "zh": "有序回归",
+    "domains": [
+      "ai-33"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "ordinal-regression"
+  },
+  {
+    "en": "Poisson regression",
+    "zh": "泊松回归",
+    "domains": [
+      "ai-33"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "poisson-regression"
+  },
+  {
+    "en": "Negative binomial regression",
+    "zh": "负二项回归",
+    "domains": [
+      "ai-33"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "negative-binomial-regression"
+  },
+  {
+    "en": "Quantile regression",
+    "zh": "分位数回归",
+    "domains": [
+      "ai-33"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "quantile-regression"
+  },
+  {
+    "en": "Robust regression",
+    "zh": "稳健回归",
+    "domains": [
+      "ai-33"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "robust-regression"
+  },
+  {
+    "en": "Huber regression",
+    "zh": "Huber回归",
+    "domains": [
+      "ai-33"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "huber-regression"
+  },
+  {
+    "en": "Isotonic regression",
+    "zh": "保序回归",
+    "domains": [
+      "ai-33"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "isotonic-regression"
+  },
+  {
+    "en": "Support vector machine",
+    "zh": "支持向量机",
+    "domains": [
+      "ai-33"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "support-vector-machine"
+  },
+  {
+    "en": "Support vector regression",
+    "zh": "支持向量回归",
+    "domains": [
+      "ai-33"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "support-vector-regression"
+  },
+  {
+    "en": "Kernel ridge regression",
+    "zh": "核岭回归",
+    "domains": [
+      "ai-33"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "kernel-ridge-regression"
+  },
+  {
+    "en": "Gaussian process regression",
+    "zh": "高斯过程回归",
+    "domains": [
+      "ai-33"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gaussian-process-regression"
+  },
+  {
+    "en": "Random forest",
+    "zh": "随机森林",
+    "domains": [
+      "ai-33"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "random-forest"
+  },
+  {
+    "en": "Extra trees",
+    "zh": "极端随机树",
+    "domains": [
+      "ai-33"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "extra-trees"
+  },
+  {
+    "en": "Gradient boosting",
+    "zh": "梯度提升",
+    "domains": [
+      "ai-33"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gradient-boosting"
+  },
+  {
+    "en": "AdaBoost",
+    "zh": "自适应提升",
+    "domains": [
+      "ai-33"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "adaboost"
+  },
+  {
+    "en": "XGBoost",
+    "zh": "极端梯度提升",
+    "domains": [
+      "ai-33"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "xgboost"
+  },
+  {
+    "en": "LightGBM",
+    "zh": "轻量梯度提升机",
+    "domains": [
+      "ai-33"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "lightgbm"
+  },
+  {
+    "en": "CatBoost",
+    "zh": "类别提升",
+    "domains": [
+      "ai-33"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "catboost"
+  },
+  {
+    "en": "Nearest neighbor classifier",
+    "zh": "最近邻分类器",
+    "domains": [
+      "ai-33"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "nearest-neighbor-classifier"
+  },
+  {
+    "en": "K nearest neighbors",
+    "zh": "K近邻",
+    "domains": [
+      "ai-33"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "k-nearest-neighbors"
+  },
+  {
+    "en": "Naive Bayes classifier",
+    "zh": "朴素贝叶斯分类器",
+    "domains": [
+      "ai-33"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "naive-bayes-classifier"
+  },
+  {
+    "en": "Linear discriminant analysis",
+    "zh": "线性判别分析",
+    "domains": [
+      "ai-33"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "linear-discriminant-analysis"
+  },
+  {
+    "en": "Quadratic discriminant analysis",
+    "zh": "二次判别分析",
+    "domains": [
+      "ai-33"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "quadratic-discriminant-analysis"
+  },
+  {
+    "en": "Perceptron",
+    "zh": "感知机",
+    "domains": [
+      "ai-33"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "perceptron"
+  },
+  {
+    "en": "Passive aggressive classifier",
+    "zh": "被动攻击分类器",
+    "domains": [
+      "ai-33"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "passive-aggressive-classifier"
+  },
+  {
+    "en": "K means clustering",
+    "zh": "K均值聚类",
+    "domains": [
+      "ai-34"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "k-means-clustering"
+  },
+  {
+    "en": "K medoids",
+    "zh": "聚类中心点法",
+    "domains": [
+      "ai-34"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "k-medoids"
+  },
+  {
+    "en": "Fuzzy c means",
+    "zh": "模糊C均值",
+    "domains": [
+      "ai-34"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "fuzzy-c-means"
+  },
+  {
+    "en": "Hierarchical clustering",
+    "zh": "层次聚类",
+    "domains": [
+      "ai-34"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "hierarchical-clustering"
+  },
+  {
+    "en": "Agglomerative clustering",
+    "zh": "凝聚聚类",
+    "domains": [
+      "ai-34"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "agglomerative-clustering"
+  },
+  {
+    "en": "Divisive clustering",
+    "zh": "分裂聚类",
+    "domains": [
+      "ai-34"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "divisive-clustering"
+  },
+  {
+    "en": "Spectral clustering",
+    "zh": "谱聚类",
+    "domains": [
+      "ai-34"
+    ],
+    "technologies": [
+      "machine-learning"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "spectral-clustering"
+  }
+]

@@ -1,0 +1,1122 @@
+[
+  {
+    "en": "GLSL layout qualifier",
+    "zh": "GLSL布局限定符",
+    "domains": [
+      "graphics-opengl"
+    ],
+    "technologies": [
+      "opengl"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "glsl-layout-qualifier"
+  },
+  {
+    "en": "GLSL interpolation qualifier",
+    "zh": "GLSL插值限定符",
+    "domains": [
+      "graphics-opengl"
+    ],
+    "technologies": [
+      "opengl"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "glsl-interpolation-qualifier"
+  },
+  {
+    "en": "GLSL precision qualifier",
+    "zh": "GLSL精度限定符",
+    "domains": [
+      "graphics-opengl"
+    ],
+    "technologies": [
+      "opengl"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "glsl-precision-qualifier"
+  },
+  {
+    "en": "GLSL invariant qualifier",
+    "zh": "GLSL不变限定符",
+    "domains": [
+      "graphics-opengl"
+    ],
+    "technologies": [
+      "opengl"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "glsl-invariant-qualifier"
+  },
+  {
+    "en": "GLSL interface block",
+    "zh": "GLSL接口块",
+    "domains": [
+      "graphics-opengl"
+    ],
+    "technologies": [
+      "opengl"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "glsl-interface-block"
+  },
+  {
+    "en": "GLSL uniform block",
+    "zh": "GLSL统一块",
+    "domains": [
+      "graphics-opengl"
+    ],
+    "technologies": [
+      "opengl"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "glsl-uniform-block"
+  },
+  {
+    "en": "GLSL shader storage block",
+    "zh": "GLSL着色器存储块",
+    "domains": [
+      "graphics-opengl"
+    ],
+    "technologies": [
+      "opengl"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "glsl-shader-storage-block"
+  },
+  {
+    "en": "GLSL atomic counter",
+    "zh": "GLSL原子计数器",
+    "domains": [
+      "graphics-opengl"
+    ],
+    "technologies": [
+      "opengl"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "glsl-atomic-counter"
+  },
+  {
+    "en": "GLSL image variable",
+    "zh": "GLSL图像变量",
+    "domains": [
+      "graphics-opengl"
+    ],
+    "technologies": [
+      "opengl"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "glsl-image-variable"
+  },
+  {
+    "en": "GLSL sampler object",
+    "zh": "GLSL采样器对象",
+    "domains": [
+      "graphics-opengl"
+    ],
+    "technologies": [
+      "opengl"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "glsl-sampler-object"
+  },
+  {
+    "en": "GLSL subroutine",
+    "zh": "GLSL子程序",
+    "domains": [
+      "graphics-opengl"
+    ],
+    "technologies": [
+      "opengl"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "glsl-subroutine"
+  },
+  {
+    "en": "GLSL tessellation shader",
+    "zh": "GLSL细分着色器",
+    "domains": [
+      "graphics-opengl"
+    ],
+    "technologies": [
+      "opengl"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "glsl-tessellation-shader"
+  },
+  {
+    "en": "GLSL geometry shader",
+    "zh": "GLSL几何着色器",
+    "domains": [
+      "graphics-opengl"
+    ],
+    "technologies": [
+      "opengl"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "glsl-geometry-shader"
+  },
+  {
+    "en": "GLSL fragment output",
+    "zh": "GLSL片元输出",
+    "domains": [
+      "graphics-opengl"
+    ],
+    "technologies": [
+      "opengl"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "glsl-fragment-output"
+  },
+  {
+    "en": "GLSL vertex attribute",
+    "zh": "GLSL顶点属性",
+    "domains": [
+      "graphics-opengl"
+    ],
+    "technologies": [
+      "opengl"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "glsl-vertex-attribute"
+  },
+  {
+    "en": "GLSL transform feedback",
+    "zh": "GLSL变换反馈",
+    "domains": [
+      "graphics-opengl"
+    ],
+    "technologies": [
+      "opengl"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "glsl-transform-feedback"
+  },
+  {
+    "en": "transform feedback buffer",
+    "zh": "变换反馈缓冲区",
+    "domains": [
+      "graphics-opengl"
+    ],
+    "technologies": [
+      "opengl"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "transform-feedback-buffer"
+  },
+  {
+    "en": "vertex buffer object",
+    "zh": "顶点缓冲区对象",
+    "domains": [
+      "graphics-opengl"
+    ],
+    "technologies": [
+      "opengl"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vertex-buffer-object"
+  },
+  {
+    "en": "index buffer object",
+    "zh": "索引缓冲区对象",
+    "domains": [
+      "graphics-opengl"
+    ],
+    "technologies": [
+      "opengl"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "index-buffer-object"
+  },
+  {
+    "en": "query object",
+    "zh": "查询对象",
+    "domains": [
+      "graphics-opengl"
+    ],
+    "technologies": [
+      "opengl"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "query-object"
+  },
+  {
+    "en": "sync object",
+    "zh": "同步对象",
+    "domains": [
+      "graphics-opengl"
+    ],
+    "technologies": [
+      "opengl"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "sync-object"
+  },
+  {
+    "en": "program pipeline object",
+    "zh": "程序管线对象",
+    "domains": [
+      "graphics-opengl"
+    ],
+    "technologies": [
+      "opengl"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "program-pipeline-object"
+  },
+  {
+    "en": "vertex array binding",
+    "zh": "顶点数组绑定",
+    "domains": [
+      "graphics-opengl"
+    ],
+    "technologies": [
+      "opengl"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vertex-array-binding"
+  },
+  {
+    "en": "vertex attribute binding",
+    "zh": "顶点属性绑定",
+    "domains": [
+      "graphics-opengl"
+    ],
+    "technologies": [
+      "opengl"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vertex-attribute-binding"
+  },
+  {
+    "en": "vertex attribute divisor",
+    "zh": "顶点属性除数",
+    "domains": [
+      "graphics-opengl"
+    ],
+    "technologies": [
+      "opengl"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "vertex-attribute-divisor"
+  },
+  {
+    "en": "clip control",
+    "zh": "裁剪控制",
+    "domains": [
+      "graphics-opengl"
+    ],
+    "technologies": [
+      "opengl"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "clip-control"
+  },
+  {
+    "en": "polygon mode",
+    "zh": "多边形模式",
+    "domains": [
+      "graphics-opengl"
+    ],
+    "technologies": [
+      "opengl"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "polygon-mode"
+  },
+  {
+    "en": "polygon culling",
+    "zh": "多边形剔除",
+    "domains": [
+      "graphics-opengl"
+    ],
+    "technologies": [
+      "opengl"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "polygon-culling"
+  },
+  {
+    "en": "front-face winding",
+    "zh": "正面绕序",
+    "domains": [
+      "graphics-opengl"
+    ],
+    "technologies": [
+      "opengl"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "front-face-winding"
+  },
+  {
+    "en": "blend equation",
+    "zh": "混合方程",
+    "domains": [
+      "graphics-opengl"
+    ],
+    "technologies": [
+      "opengl"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "blend-equation"
+  },
+  {
+    "en": "blend color",
+    "zh": "混合颜色",
+    "domains": [
+      "graphics-opengl"
+    ],
+    "technologies": [
+      "opengl"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "blend-color"
+  },
+  {
+    "en": "minmax blending",
+    "zh": "最小最大混合",
+    "domains": [
+      "graphics-opengl"
+    ],
+    "technologies": [
+      "opengl"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "minmax-blending"
+  },
+  {
+    "en": "multisample texture",
+    "zh": "多重采样纹理",
+    "domains": [
+      "graphics-opengl"
+    ],
+    "technologies": [
+      "opengl"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "multisample-texture"
+  },
+  {
+    "en": "texture multisample array",
+    "zh": "多重采样纹理数组",
+    "domains": [
+      "graphics-opengl"
+    ],
+    "technologies": [
+      "opengl"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "texture-multisample-array"
+  },
+  {
+    "en": "texture rectangle",
+    "zh": "矩形纹理",
+    "domains": [
+      "graphics-opengl"
+    ],
+    "technologies": [
+      "opengl"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "texture-rectangle"
+  },
+  {
+    "en": "texture buffer",
+    "zh": "纹理缓冲区",
+    "domains": [
+      "graphics-opengl"
+    ],
+    "technologies": [
+      "opengl"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "texture-buffer"
+  },
+  {
+    "en": "texture cube map array",
+    "zh": "立方体贴图数组",
+    "domains": [
+      "graphics-opengl"
+    ],
+    "technologies": [
+      "opengl"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "texture-cube-map-array"
+  },
+  {
+    "en": "texture view",
+    "zh": "纹理视图",
+    "domains": [
+      "graphics-opengl"
+    ],
+    "technologies": [
+      "opengl"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "texture-view"
+  },
+  {
+    "en": "immutable texture storage",
+    "zh": "不可变纹理存储",
+    "domains": [
+      "graphics-opengl"
+    ],
+    "technologies": [
+      "opengl"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "immutable-texture-storage"
+  },
+  {
+    "en": "texture view compatibility",
+    "zh": "纹理视图兼容性",
+    "domains": [
+      "graphics-opengl"
+    ],
+    "technologies": [
+      "opengl"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "texture-view-compatibility"
+  },
+  {
+    "en": "bindless texture",
+    "zh": "无绑定纹理",
+    "domains": [
+      "graphics-opengl"
+    ],
+    "technologies": [
+      "opengl"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "bindless-texture"
+  },
+  {
+    "en": "resident handle",
+    "zh": "驻留句柄",
+    "domains": [
+      "graphics-opengl"
+    ],
+    "technologies": [
+      "opengl"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "resident-handle"
+  },
+  {
+    "en": "shader image load",
+    "zh": "着色器图像加载",
+    "domains": [
+      "graphics-opengl"
+    ],
+    "technologies": [
+      "opengl"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "shader-image-load"
+  },
+  {
+    "en": "shader image store",
+    "zh": "着色器图像存储",
+    "domains": [
+      "graphics-opengl"
+    ],
+    "technologies": [
+      "opengl"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "shader-image-store"
+  },
+  {
+    "en": "image atomic operation",
+    "zh": "图像原子操作",
+    "domains": [
+      "graphics-opengl"
+    ],
+    "technologies": [
+      "opengl"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "image-atomic-operation"
+  },
+  {
+    "en": "memory barrier bit",
+    "zh": "内存屏障位",
+    "domains": [
+      "graphics-opengl"
+    ],
+    "technologies": [
+      "opengl"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "memory-barrier-bit"
+  },
+  {
+    "en": "texture barrier",
+    "zh": "纹理屏障",
+    "domains": [
+      "graphics-opengl"
+    ],
+    "technologies": [
+      "opengl"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "texture-barrier"
+  },
+  {
+    "en": "shader barrier",
+    "zh": "着色器屏障",
+    "domains": [
+      "graphics-opengl"
+    ],
+    "technologies": [
+      "opengl"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "shader-barrier"
+  },
+  {
+    "en": "multi-draw arrays",
+    "zh": "多重数组绘制",
+    "domains": [
+      "graphics-opengl"
+    ],
+    "technologies": [
+      "opengl"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "multi-draw-arrays"
+  },
+  {
+    "en": "multi-draw elements",
+    "zh": "多重元素绘制",
+    "domains": [
+      "graphics-opengl"
+    ],
+    "technologies": [
+      "opengl"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "multi-draw-elements"
+  },
+  {
+    "en": "indirect draw buffer",
+    "zh": "间接绘制缓冲区",
+    "domains": [
+      "graphics-opengl"
+    ],
+    "technologies": [
+      "opengl"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "indirect-draw-buffer"
+  },
+  {
+    "en": "conditional rendering",
+    "zh": "条件渲染",
+    "domains": [
+      "graphics-opengl"
+    ],
+    "technologies": [
+      "opengl"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "conditional-rendering"
+  },
+  {
+    "en": "timer query",
+    "zh": "计时器查询",
+    "domains": [
+      "graphics-opengl"
+    ],
+    "technologies": [
+      "opengl"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "timer-query"
+  },
+  {
+    "en": "debug output",
+    "zh": "调试输出",
+    "domains": [
+      "graphics-opengl"
+    ],
+    "technologies": [
+      "opengl"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "debug-output"
+  },
+  {
+    "en": "debug group",
+    "zh": "调试组",
+    "domains": [
+      "graphics-opengl"
+    ],
+    "technologies": [
+      "opengl"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "debug-group"
+  },
+  {
+    "en": "object label",
+    "zh": "对象标签",
+    "domains": [
+      "graphics-opengl"
+    ],
+    "technologies": [
+      "opengl"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "object-label"
+  },
+  {
+    "en": "debug callback",
+    "zh": "调试回调",
+    "domains": [
+      "graphics-opengl"
+    ],
+    "technologies": [
+      "opengl"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "debug-callback"
+  },
+  {
+    "en": "program binary",
+    "zh": "程序二进制",
+    "domains": [
+      "graphics-opengl"
+    ],
+    "technologies": [
+      "opengl"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "program-binary"
+  },
+  {
+    "en": "separable program",
+    "zh": "可分离程序",
+    "domains": [
+      "graphics-opengl"
+    ],
+    "technologies": [
+      "opengl"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "separable-program"
+  },
+  {
+    "en": "program uniform",
+    "zh": "程序统一变量",
+    "domains": [
+      "graphics-opengl"
+    ],
+    "technologies": [
+      "opengl"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "program-uniform"
+  },
+  {
+    "en": "uniform location",
+    "zh": "统一变量位置",
+    "domains": [
+      "graphics-opengl"
+    ],
+    "technologies": [
+      "opengl"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "uniform-location"
+  },
+  {
+    "en": "attribute location",
+    "zh": "属性位置",
+    "domains": [
+      "graphics-opengl"
+    ],
+    "technologies": [
+      "opengl"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "attribute-location"
+  },
+  {
+    "en": "fragment data location",
+    "zh": "片元数据位置",
+    "domains": [
+      "graphics-opengl"
+    ],
+    "technologies": [
+      "opengl"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "fragment-data-location"
+  },
+  {
+    "en": "subroutine uniform",
+    "zh": "子程序统一变量",
+    "domains": [
+      "graphics-opengl"
+    ],
+    "technologies": [
+      "opengl"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "subroutine-uniform"
+  },
+  {
+    "en": "draw call batching",
+    "zh": "绘制调用批处理",
+    "domains": [
+      "graphics-73"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "draw-call-batching"
+  },
+  {
+    "en": "front-to-back sorting",
+    "zh": "前到后排序",
+    "domains": [
+      "graphics-73"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "front-to-back-sorting"
+  },
+  {
+    "en": "hierarchical culling",
+    "zh": "层级剔除",
+    "domains": [
+      "graphics-73"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "hierarchical-culling"
+  },
+  {
+    "en": "continuous LOD",
+    "zh": "连续细节层次",
+    "domains": [
+      "graphics-73"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "continuous-lod"
+  },
+  {
+    "en": "geometric morphing",
+    "zh": "几何渐变",
+    "domains": [
+      "graphics-73"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "geometric-morphing"
+  },
+  {
+    "en": "instance culling",
+    "zh": "实例剔除",
+    "domains": [
+      "graphics-73"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "instance-culling"
+  },
+  {
+    "en": "indirect rendering",
+    "zh": "间接渲染",
+    "domains": [
+      "graphics-73"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "indirect-rendering"
+  },
+  {
+    "en": "early depth test",
+    "zh": "早期深度测试",
+    "domains": [
+      "graphics-73"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "early-depth-test"
+  },
+  {
+    "en": "shader permutation cache",
+    "zh": "着色器变体缓存",
+    "domains": [
+      "graphics-73"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "shader-permutation-cache"
+  },
+  {
+    "en": "sparse texture streaming",
+    "zh": "稀疏纹理流送",
+    "domains": [
+      "graphics-73"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "sparse-texture-streaming"
+  },
+  {
+    "en": "geometry streaming",
+    "zh": "几何流送",
+    "domains": [
+      "graphics-73"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "geometry-streaming"
+  },
+  {
+    "en": "procedural material",
+    "zh": "程序化材质",
+    "domains": [
+      "graphics-20"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "procedural-material"
+  },
+  {
+    "en": "procedural pattern",
+    "zh": "程序化图案",
+    "domains": [
+      "graphics-20"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "procedural-pattern"
+  },
+  {
+    "en": "procedural mask",
+    "zh": "程序化遮罩",
+    "domains": [
+      "graphics-20"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "procedural-mask"
+  },
+  {
+    "en": "procedural grunge",
+    "zh": "程序化污渍",
+    "domains": [
+      "graphics-20"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "procedural-grunge"
+  },
+  {
+    "en": "procedural marble",
+    "zh": "程序化大理石",
+    "domains": [
+      "graphics-20"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "procedural-marble"
+  }
+]

@@ -1,0 +1,1060 @@
+[
+  {
+    "en": "Choice Node",
+    "zh": "选项节点",
+    "domains": [
+      "software-12"
+    ],
+    "technologies": [],
+    "types": [
+      "component"
+    ],
+    "id": "choice-node"
+  },
+  {
+    "en": "Dialogue Option",
+    "zh": "对话选项",
+    "domains": [
+      "software-12"
+    ],
+    "technologies": [],
+    "types": [
+      "component"
+    ],
+    "id": "dialogue-option"
+  },
+  {
+    "en": "Dialogue Tag",
+    "zh": "对话标签",
+    "domains": [
+      "software-12"
+    ],
+    "technologies": [],
+    "types": [
+      "component"
+    ],
+    "id": "dialogue-tag"
+  },
+  {
+    "en": "Speaker ID",
+    "zh": "说话者标识",
+    "domains": [
+      "software-12"
+    ],
+    "technologies": [],
+    "types": [
+      "component"
+    ],
+    "id": "speaker-id"
+  },
+  {
+    "en": "Story Variable",
+    "zh": "剧情变量",
+    "domains": [
+      "software-12"
+    ],
+    "technologies": [],
+    "types": [
+      "component"
+    ],
+    "id": "story-variable"
+  },
+  {
+    "en": "Jump Label",
+    "zh": "跳转标签",
+    "domains": [
+      "software-12"
+    ],
+    "technologies": [],
+    "types": [
+      "component"
+    ],
+    "id": "jump-label"
+  },
+  {
+    "en": "Conditional Branch",
+    "zh": "条件分支",
+    "domains": [
+      "software-12"
+    ],
+    "technologies": [],
+    "types": [
+      "component"
+    ],
+    "id": "conditional-branch"
+  },
+  {
+    "en": "Dialogue Runner",
+    "zh": "对话执行器",
+    "domains": [
+      "software-12"
+    ],
+    "technologies": [],
+    "types": [
+      "component"
+    ],
+    "id": "dialogue-runner"
+  },
+  {
+    "en": "Dialogue Database",
+    "zh": "对话数据库",
+    "domains": [
+      "software-12"
+    ],
+    "technologies": [],
+    "types": [
+      "component"
+    ],
+    "id": "dialogue-database"
+  },
+  {
+    "en": "Story Flag",
+    "zh": "剧情标记",
+    "domains": [
+      "software-12"
+    ],
+    "technologies": [],
+    "types": [
+      "component"
+    ],
+    "id": "story-flag"
+  },
+  {
+    "en": "Completion Condition",
+    "zh": "完成条件",
+    "domains": [
+      "software-13"
+    ],
+    "technologies": [],
+    "types": [
+      "component"
+    ],
+    "id": "completion-condition"
+  },
+  {
+    "en": "Quest Reward",
+    "zh": "任务奖励",
+    "domains": [
+      "software-13"
+    ],
+    "technologies": [],
+    "types": [
+      "component"
+    ],
+    "id": "quest-reward"
+  },
+  {
+    "en": "Quest Counter",
+    "zh": "任务计数器",
+    "domains": [
+      "software-13"
+    ],
+    "technologies": [],
+    "types": [
+      "component"
+    ],
+    "id": "quest-counter"
+  },
+  {
+    "en": "Timeline",
+    "zh": "时间轴",
+    "domains": [
+      "software-14",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "timeline"
+  },
+  {
+    "en": "Animation Track",
+    "zh": "动画轨道",
+    "domains": [
+      "software-14",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "animation-track"
+  },
+  {
+    "en": "Audio Track",
+    "zh": "音频轨道",
+    "domains": [
+      "software-14",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "audio-track"
+  },
+  {
+    "en": "Signal Track",
+    "zh": "信号轨道",
+    "domains": [
+      "software-14",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "signal-track"
+  },
+  {
+    "en": "Activation Track",
+    "zh": "激活轨道",
+    "domains": [
+      "software-14",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "activation-track"
+  },
+  {
+    "en": "Control Track",
+    "zh": "控制轨道",
+    "domains": [
+      "software-14",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "control-track"
+  },
+  {
+    "en": "Playable Director",
+    "zh": "可播放资源导演组件",
+    "domains": [
+      "software-14",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "playable-director"
+  },
+  {
+    "en": "Signal Receiver",
+    "zh": "信号接收器",
+    "domains": [
+      "software-14",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "signal-receiver"
+  },
+  {
+    "en": "Signal Emitter",
+    "zh": "信号发射器",
+    "domains": [
+      "software-14",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "signal-emitter"
+  },
+  {
+    "en": "Timeline Asset",
+    "zh": "时间轴资源",
+    "domains": [
+      "software-14",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "timeline-asset"
+  },
+  {
+    "en": "Level Sequence",
+    "zh": "关卡序列",
+    "domains": [
+      "software-14",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "level-sequence"
+  },
+  {
+    "en": "Camera Cut Track",
+    "zh": "摄像机切换轨道",
+    "domains": [
+      "software-14",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "camera-cut-track"
+  },
+  {
+    "en": "Event Track",
+    "zh": "事件轨道",
+    "domains": [
+      "software-14",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "event-track"
+  },
+  {
+    "en": "Subsequence",
+    "zh": "子序列",
+    "domains": [
+      "software-14",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "subsequence"
+  },
+  {
+    "en": "Spawnable",
+    "zh": "可生成对象",
+    "domains": [
+      "software-14",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "spawnable"
+  },
+  {
+    "en": "Possessable",
+    "zh": "可控制对象",
+    "domains": [
+      "software-14",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "possessable"
+  },
+  {
+    "en": "Predicate",
+    "zh": "谓词",
+    "domains": [
+      "software-15"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "predicate"
+  },
+  {
+    "en": "Boolean Expression",
+    "zh": "布尔表达式",
+    "domains": [
+      "software-15"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "boolean-expression"
+  },
+  {
+    "en": "Logical Conjunction",
+    "zh": "逻辑与",
+    "domains": [
+      "software-15"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "logical-conjunction"
+  },
+  {
+    "en": "Logical Disjunction",
+    "zh": "逻辑或",
+    "domains": [
+      "software-15"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "logical-disjunction"
+  },
+  {
+    "en": "Logical Negation",
+    "zh": "逻辑非",
+    "domains": [
+      "software-15"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "logical-negation"
+  },
+  {
+    "en": "Exclusive Or",
+    "zh": "异或",
+    "domains": [
+      "software-15"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "exclusive-or"
+  },
+  {
+    "en": "Short-circuit Evaluation",
+    "zh": "短路求值",
+    "domains": [
+      "software-15"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "short-circuit-evaluation"
+  },
+  {
+    "en": "Guard Clause",
+    "zh": "卫语句",
+    "domains": [
+      "software-15"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "guard-clause"
+  },
+  {
+    "en": "Precondition",
+    "zh": "前置条件",
+    "domains": [
+      "software-15",
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "precondition"
+  },
+  {
+    "en": "Postcondition",
+    "zh": "后置条件",
+    "domains": [
+      "software-15",
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "postcondition"
+  },
+  {
+    "en": "Invariant",
+    "zh": "不变量",
+    "domains": [
+      "software-15",
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "invariant"
+  },
+  {
+    "en": "Comparison Operator",
+    "zh": "比较运算符",
+    "domains": [
+      "software-15"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "comparison-operator"
+  },
+  {
+    "en": "Bitmask",
+    "zh": "位掩码",
+    "domains": [
+      "software-15"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bitmask"
+  },
+  {
+    "en": "Rule Engine",
+    "zh": "规则引擎",
+    "domains": [
+      "software-15"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "rule-engine"
+  },
+  {
+    "en": "Decision Table",
+    "zh": "决策表",
+    "domains": [
+      "software-15"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "decision-table"
+  },
+  {
+    "en": "Observer Pattern",
+    "zh": "观察者模式",
+    "domains": [
+      "software-16",
+      "software-28"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "observer-pattern"
+  },
+  {
+    "en": "Publish-Subscribe Pattern",
+    "zh": "发布订阅模式",
+    "domains": [
+      "software-16",
+      "software-7",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "publish-subscribe-pattern"
+  },
+  {
+    "en": "Event Queue",
+    "zh": "事件队列",
+    "domains": [
+      "software-16"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "event-queue"
+  },
+  {
+    "en": "Event Bus",
+    "zh": "事件总线",
+    "domains": [
+      "software-16",
+      "software-8",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "pattern",
+      "technology"
+    ],
+    "id": "event-bus"
+  },
+  {
+    "en": "Event Aggregator",
+    "zh": "事件聚合器",
+    "domains": [
+      "software-16"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "event-aggregator"
+  },
+  {
+    "en": "Message Broker",
+    "zh": "消息代理",
+    "domains": [
+      "software-16",
+      "software-8",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "pattern",
+      "technology"
+    ],
+    "id": "message-broker"
+  },
+  {
+    "en": "Mediator Pattern",
+    "zh": "中介者模式",
+    "domains": [
+      "software-16",
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "mediator-pattern"
+  },
+  {
+    "en": "Event Sourcing",
+    "zh": "事件溯源",
+    "domains": [
+      "software-16",
+      "software-7",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "event-sourcing"
+  },
+  {
+    "en": "Signal and Slot",
+    "zh": "信号与槽",
+    "domains": [
+      "software-16"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "signal-and-slot"
+  },
+  {
+    "en": "Event Listener",
+    "zh": "事件监听器",
+    "domains": [
+      "software-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "event-listener"
+  },
+  {
+    "en": "Event Handler",
+    "zh": "事件处理程序",
+    "domains": [
+      "software-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "event-handler"
+  },
+  {
+    "en": "Event Dispatcher",
+    "zh": "事件分发器",
+    "domains": [
+      "software-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "event-dispatcher"
+  },
+  {
+    "en": "Event Payload",
+    "zh": "事件载荷",
+    "domains": [
+      "software-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "event-payload"
+  },
+  {
+    "en": "Event Bubbling",
+    "zh": "事件冒泡",
+    "domains": [
+      "software-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "event-bubbling"
+  },
+  {
+    "en": "Event Capturing",
+    "zh": "事件捕获",
+    "domains": [
+      "software-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "event-capturing"
+  },
+  {
+    "en": "Event Propagation",
+    "zh": "事件传播",
+    "domains": [
+      "software-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "event-propagation"
+  },
+  {
+    "en": "Event Delegation",
+    "zh": "事件委托",
+    "domains": [
+      "software-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "event-delegation"
+  },
+  {
+    "en": "Subscription",
+    "zh": "订阅",
+    "domains": [
+      "software-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "subscription"
+  },
+  {
+    "en": "Unsubscription",
+    "zh": "取消订阅",
+    "domains": [
+      "software-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "unsubscription"
+  },
+  {
+    "en": "Finite State Machine",
+    "zh": "有限状态机",
+    "domains": [
+      "software-17",
+      "software-3",
+      "software-23",
+      "discrete-mathematics"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "model"
+    ],
+    "aliases": [
+      "FSM"
+    ],
+    "id": "finite-state-machine"
+  },
+  {
+    "en": "Hierarchical State Machine",
+    "zh": "分层状态机",
+    "domains": [
+      "software-17"
+    ],
+    "technologies": [],
+    "types": [
+      "model"
+    ],
+    "aliases": [
+      "HFSM"
+    ],
+    "id": "hierarchical-state-machine"
+  },
+  {
+    "en": "Pushdown Automaton",
+    "zh": "下推自动机",
+    "domains": [
+      "software-17"
+    ],
+    "technologies": [],
+    "types": [
+      "model"
+    ],
+    "id": "pushdown-automaton"
+  },
+  {
+    "en": "Mealy Machine",
+    "zh": "米利机",
+    "domains": [
+      "software-17"
+    ],
+    "technologies": [],
+    "types": [
+      "model"
+    ],
+    "id": "mealy-machine"
+  },
+  {
+    "en": "Moore Machine",
+    "zh": "摩尔机",
+    "domains": [
+      "software-17"
+    ],
+    "technologies": [],
+    "types": [
+      "model"
+    ],
+    "id": "moore-machine"
+  },
+  {
+    "en": "Statechart",
+    "zh": "状态图",
+    "domains": [
+      "software-17"
+    ],
+    "technologies": [],
+    "types": [
+      "model"
+    ],
+    "id": "statechart"
+  },
+  {
+    "en": "Deterministic Finite Automaton",
+    "zh": "确定有限自动机",
+    "domains": [
+      "software-17"
+    ],
+    "technologies": [],
+    "types": [
+      "model"
+    ],
+    "id": "deterministic-finite-automaton"
+  },
+  {
+    "en": "Nondeterministic Finite Automaton",
+    "zh": "非确定有限自动机",
+    "domains": [
+      "software-17"
+    ],
+    "technologies": [],
+    "types": [
+      "model"
+    ],
+    "id": "nondeterministic-finite-automaton"
+  },
+  {
+    "en": "State Transition",
+    "zh": "状态转换",
+    "domains": [
+      "software-17",
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "state-transition"
+  },
+  {
+    "en": "Final State",
+    "zh": "终止状态",
+    "domains": [
+      "software-17"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "final-state"
+  },
+  {
+    "en": "Entry Action",
+    "zh": "进入动作",
+    "domains": [
+      "software-17"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "entry-action"
+  },
+  {
+    "en": "Exit Action",
+    "zh": "退出动作",
+    "domains": [
+      "software-17"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "exit-action"
+  },
+  {
+    "en": "Transition Guard",
+    "zh": "转换守卫条件",
+    "domains": [
+      "software-17"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "transition-guard"
+  },
+  {
+    "en": "Composite State",
+    "zh": "复合状态",
+    "domains": [
+      "software-17"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "composite-state"
+  },
+  {
+    "en": "History State",
+    "zh": "历史状态",
+    "domains": [
+      "software-17"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "history-state"
+  },
+  {
+    "en": "Orthogonal Region",
+    "zh": "正交区域",
+    "domains": [
+      "software-17"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "orthogonal-region"
+  },
+  {
+    "en": "Self-transition",
+    "zh": "自转换",
+    "domains": [
+      "software-17"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "self-transition"
+  }
+]

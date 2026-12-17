@@ -1,0 +1,10 @@
+[
+{"id": "message-producer", "en": "Message Producer", "zh": "消息生产者", "domains": ["14游戏后端"], "types": ["concept"], "technologies": ["game-backend"]},
+{"id": "message-consumer", "en": "Message Consumer", "zh": "消息消费者", "domains": ["14游戏后端"], "types": ["concept"], "technologies": ["game-backend"]},
+{"id": "partition-assignment", "en": "Partition Assignment", "zh": "分区分配", "domains": ["14游戏后端"], "types": ["concept"], "technologies": ["game-backend"]},
+{"id": "offset-commit", "en": "Offset Commit", "zh": "偏移提交", "domains": ["14游戏后端"], "types": ["concept"], "technologies": ["game-backend"]},
+{"id": "consumer-lag", "en": "Consumer Lag", "zh": "消费者延迟", "domains": ["14游戏后端"], "types": ["concept"], "technologies": ["game-backend"]},
+{"id": "dead-letter-topic", "en": "Dead Letter Topic", "zh": "死信主题", "domains": ["14游戏后端"], "types": ["concept"], "technologies": ["game-backend"]},
+{"id": "retry-topic", "en": "Retry Topic", "zh": "重试主题", "domains": ["14游戏后端"], "types": ["concept"], "technologies": ["game-backend"]},
+{"id": "compacted-topic", "en": "Compacted Topic", "zh": "压缩主题", "domains": ["14游戏后端"], "types": ["concept"], "technologies": ["game-backend"]}
+]

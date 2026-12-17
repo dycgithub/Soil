@@ -1,0 +1,980 @@
+[
+  {
+    "en": "Landing Roll",
+    "zh": "落地翻滚",
+    "domains": [
+      "gamedesign-78"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "landing-roll"
+  },
+  {
+    "en": "Fall Damage",
+    "zh": "坠落伤害",
+    "domains": [
+      "gamedesign-78"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "fall-damage"
+  },
+  {
+    "en": "Landing Sound",
+    "zh": "落地音效",
+    "domains": [
+      "gamedesign-78",
+      "gamedesign-75"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "landing-sound"
+  },
+  {
+    "en": "Dash",
+    "zh": "冲刺",
+    "domains": [
+      "gamedesign-79"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "dash"
+  },
+  {
+    "en": "Air Dash",
+    "zh": "空中冲刺",
+    "domains": [
+      "gamedesign-79"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "air-dash"
+  },
+  {
+    "en": "Backdash",
+    "zh": "后撤步",
+    "domains": [
+      "gamedesign-79"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "backdash"
+  },
+  {
+    "en": "Dash Cancel",
+    "zh": "冲刺取消",
+    "domains": [
+      "gamedesign-79"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "dash-cancel"
+  },
+  {
+    "en": "Wave Dash",
+    "zh": "波动冲刺",
+    "domains": [
+      "gamedesign-79"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "wave-dash"
+  },
+  {
+    "en": "Dash Attack",
+    "zh": "冲刺攻击",
+    "domains": [
+      "gamedesign-79"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "dash-attack"
+  },
+  {
+    "en": "Double Tap",
+    "zh": "双击输入",
+    "domains": [
+      "gamedesign-79"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "double-tap"
+  },
+  {
+    "en": "Blink",
+    "zh": "闪现",
+    "domains": [
+      "gamedesign-79"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "blink"
+  },
+  {
+    "en": "Ledge Grab",
+    "zh": "抓边",
+    "domains": [
+      "gamedesign-80"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "ledge-grab"
+  },
+  {
+    "en": "Mantling",
+    "zh": "攀上平台",
+    "domains": [
+      "gamedesign-80"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "mantling"
+  },
+  {
+    "en": "Wall Climb",
+    "zh": "爬墙",
+    "domains": [
+      "gamedesign-80"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "wall-climb"
+  },
+  {
+    "en": "Wall Slide",
+    "zh": "贴墙滑落",
+    "domains": [
+      "gamedesign-80"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "wall-slide"
+  },
+  {
+    "en": "Ladder Climbing",
+    "zh": "爬梯",
+    "domains": [
+      "gamedesign-80"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "ladder-climbing"
+  },
+  {
+    "en": "Shimmy",
+    "zh": "悬挂横移",
+    "domains": [
+      "gamedesign-80"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "shimmy"
+  },
+  {
+    "en": "Vaulting",
+    "zh": "翻越",
+    "domains": [
+      "gamedesign-80"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "vaulting"
+  },
+  {
+    "en": "Free Climbing",
+    "zh": "自由攀爬",
+    "domains": [
+      "gamedesign-80"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "free-climbing"
+  },
+  {
+    "en": "Gliding",
+    "zh": "滑翔",
+    "domains": [
+      "gamedesign-81",
+      "descriptors-23",
+      "descriptors-24"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic",
+      "descriptor",
+      "action"
+    ],
+    "aliases": [
+      "Glide"
+    ],
+    "id": "gliding"
+  },
+  {
+    "en": "Hovering",
+    "zh": "悬停",
+    "domains": [
+      "gamedesign-81"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "hovering"
+  },
+  {
+    "en": "Diving",
+    "zh": "俯冲",
+    "domains": [
+      "gamedesign-81"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "diving"
+  },
+  {
+    "en": "Barrel Roll",
+    "zh": "桶滚",
+    "domains": [
+      "gamedesign-81"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "barrel-roll"
+  },
+  {
+    "en": "Loop-the-Loop",
+    "zh": "筋斗飞行",
+    "domains": [
+      "gamedesign-81"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "loop-the-loop"
+  },
+  {
+    "en": "Stall",
+    "zh": "失速",
+    "domains": [
+      "gamedesign-81"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "stall"
+  },
+  {
+    "en": "Updraft",
+    "zh": "上升气流",
+    "domains": [
+      "gamedesign-81"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "updraft"
+  },
+  {
+    "en": "Boost",
+    "zh": "加速推进",
+    "domains": [
+      "gamedesign-81"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "boost"
+  },
+  {
+    "en": "Free Flight",
+    "zh": "自由飞行",
+    "domains": [
+      "gamedesign-81"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "free-flight"
+  },
+  {
+    "en": "Homing Projectile",
+    "zh": "追踪弹",
+    "domains": [
+      "gamedesign-82",
+      "gamedesign-83"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "homing-projectile"
+  },
+  {
+    "en": "Piercing Projectile",
+    "zh": "穿透弹",
+    "domains": [
+      "gamedesign-82"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "piercing-projectile"
+  },
+  {
+    "en": "Bouncing Projectile",
+    "zh": "反弹弹",
+    "domains": [
+      "gamedesign-82",
+      "gamedesign-83"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "bouncing-projectile"
+  },
+  {
+    "en": "Splitting Projectile",
+    "zh": "分裂弹",
+    "domains": [
+      "gamedesign-82"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "splitting-projectile"
+  },
+  {
+    "en": "Returning Projectile",
+    "zh": "回旋弹",
+    "domains": [
+      "gamedesign-82"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "returning-projectile"
+  },
+  {
+    "en": "Projectile Lifetime",
+    "zh": "投射物存续时间",
+    "domains": [
+      "gamedesign-82"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "projectile-lifetime"
+  },
+  {
+    "en": "Projectile Speed",
+    "zh": "弹速",
+    "domains": [
+      "gamedesign-82",
+      "gamedesign-83"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "projectile-speed"
+  },
+  {
+    "en": "Projectile Size",
+    "zh": "弹体大小",
+    "domains": [
+      "gamedesign-82"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "projectile-size"
+  },
+  {
+    "en": "Projectile Pool",
+    "zh": "投射物对象池",
+    "domains": [
+      "gamedesign-82"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "projectile-pool"
+  },
+  {
+    "en": "Parabolic Trajectory",
+    "zh": "抛物线轨迹",
+    "domains": [
+      "gamedesign-83"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "parabolic-trajectory"
+  },
+  {
+    "en": "Bullet Drop",
+    "zh": "弹道下坠",
+    "domains": [
+      "gamedesign-83"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bullet-drop"
+  },
+  {
+    "en": "Bullet Spread",
+    "zh": "弹道散布",
+    "domains": [
+      "gamedesign-83"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bullet-spread"
+  },
+  {
+    "en": "Ricochet",
+    "zh": "跳弹",
+    "domains": [
+      "gamedesign-83"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ricochet"
+  },
+  {
+    "en": "Trajectory Preview",
+    "zh": "轨迹预览",
+    "domains": [
+      "gamedesign-83",
+      "gamedesign-82"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "trajectory-preview"
+  },
+  {
+    "en": "Travel Time",
+    "zh": "飞行时间",
+    "domains": [
+      "gamedesign-83"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "travel-time"
+  },
+  {
+    "en": "Curved Trajectory",
+    "zh": "曲线弹道",
+    "domains": [
+      "gamedesign-83"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "curved-trajectory"
+  },
+  {
+    "en": "Bullet Pattern",
+    "zh": "弹幕图案",
+    "domains": [
+      "gamedesign-83"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bullet-pattern"
+  },
+  {
+    "en": "Slash",
+    "zh": "斩击",
+    "domains": [
+      "gamedesign-84"
+    ],
+    "technologies": [],
+    "types": [
+      "action"
+    ],
+    "id": "slash"
+  },
+  {
+    "en": "Thrust",
+    "zh": "突刺",
+    "domains": [
+      "gamedesign-84"
+    ],
+    "technologies": [],
+    "types": [
+      "action"
+    ],
+    "id": "thrust"
+  },
+  {
+    "en": "Cleave",
+    "zh": "劈砍",
+    "domains": [
+      "gamedesign-84"
+    ],
+    "technologies": [],
+    "types": [
+      "action"
+    ],
+    "id": "cleave"
+  },
+  {
+    "en": "Sweep",
+    "zh": "横扫",
+    "domains": [
+      "gamedesign-84"
+    ],
+    "technologies": [],
+    "types": [
+      "action"
+    ],
+    "id": "sweep-2"
+  },
+  {
+    "en": "Lunge",
+    "zh": "突进刺击",
+    "domains": [
+      "gamedesign-84",
+      "descriptors-23"
+    ],
+    "technologies": [],
+    "types": [
+      "action",
+      "descriptor"
+    ],
+    "id": "lunge"
+  },
+  {
+    "en": "Riposte",
+    "zh": "还击",
+    "domains": [
+      "gamedesign-84"
+    ],
+    "technologies": [],
+    "types": [
+      "action"
+    ],
+    "id": "riposte"
+  },
+  {
+    "en": "Draw Attack",
+    "zh": "拔刀攻击",
+    "domains": [
+      "gamedesign-84"
+    ],
+    "technologies": [],
+    "types": [
+      "action"
+    ],
+    "id": "draw-attack"
+  },
+  {
+    "en": "Spin Attack",
+    "zh": "旋转攻击",
+    "domains": [
+      "gamedesign-84"
+    ],
+    "technologies": [],
+    "types": [
+      "action"
+    ],
+    "id": "spin-attack"
+  },
+  {
+    "en": "Plunging Attack",
+    "zh": "下落攻击",
+    "domains": [
+      "gamedesign-84"
+    ],
+    "technologies": [],
+    "types": [
+      "action"
+    ],
+    "id": "plunging-attack"
+  },
+  {
+    "en": "Jab",
+    "zh": "刺拳",
+    "domains": [
+      "gamedesign-85"
+    ],
+    "technologies": [],
+    "types": [
+      "action"
+    ],
+    "id": "jab"
+  },
+  {
+    "en": "Cross",
+    "zh": "后手直拳",
+    "domains": [
+      "gamedesign-85"
+    ],
+    "technologies": [],
+    "types": [
+      "action"
+    ],
+    "id": "cross"
+  },
+  {
+    "en": "Hook Punch",
+    "zh": "勾拳",
+    "domains": [
+      "gamedesign-85"
+    ],
+    "technologies": [],
+    "types": [
+      "action"
+    ],
+    "id": "hook-punch"
+  },
+  {
+    "en": "Uppercut",
+    "zh": "上勾拳",
+    "domains": [
+      "gamedesign-85"
+    ],
+    "technologies": [],
+    "types": [
+      "action"
+    ],
+    "id": "uppercut"
+  },
+  {
+    "en": "Roundhouse Kick",
+    "zh": "回旋踢",
+    "domains": [
+      "gamedesign-85"
+    ],
+    "technologies": [],
+    "types": [
+      "action"
+    ],
+    "id": "roundhouse-kick"
+  },
+  {
+    "en": "Low Kick",
+    "zh": "低踢",
+    "domains": [
+      "gamedesign-85"
+    ],
+    "technologies": [],
+    "types": [
+      "action"
+    ],
+    "id": "low-kick"
+  },
+  {
+    "en": "Throw",
+    "zh": "投技",
+    "domains": [
+      "gamedesign-85"
+    ],
+    "technologies": [],
+    "types": [
+      "action"
+    ],
+    "id": "throw"
+  },
+  {
+    "en": "Grapple",
+    "zh": "擒抱",
+    "domains": [
+      "gamedesign-85"
+    ],
+    "technologies": [],
+    "types": [
+      "action"
+    ],
+    "id": "grapple"
+  },
+  {
+    "en": "Command Grab",
+    "zh": "指令投",
+    "domains": [
+      "gamedesign-85"
+    ],
+    "technologies": [],
+    "types": [
+      "action"
+    ],
+    "id": "command-grab"
+  },
+  {
+    "en": "Dive Kick",
+    "zh": "俯冲踢",
+    "domains": [
+      "gamedesign-85"
+    ],
+    "technologies": [],
+    "types": [
+      "action"
+    ],
+    "id": "dive-kick"
+  },
+  {
+    "en": "Hitscan",
+    "zh": "即时射线判定",
+    "domains": [
+      "gamedesign-86"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "hitscan"
+  },
+  {
+    "en": "Aim Assist",
+    "zh": "辅助瞄准",
+    "domains": [
+      "gamedesign-86"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "aim-assist"
+  },
+  {
+    "en": "Hip Fire",
+    "zh": "腰射",
+    "domains": [
+      "gamedesign-86"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "hip-fire"
+  },
+  {
+    "en": "Aim Down Sights",
+    "zh": "开镜瞄准",
+    "domains": [
+      "gamedesign-86"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "aim-down-sights"
+  },
+  {
+    "en": "Reload",
+    "zh": "换弹",
+    "domains": [
+      "gamedesign-86"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "reload"
+  },
+  {
+    "en": "Burst Fire",
+    "zh": "点射",
+    "domains": [
+      "gamedesign-86"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "burst-fire"
+  },
+  {
+    "en": "Auto Fire",
+    "zh": "自动射击",
+    "domains": [
+      "gamedesign-86"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "auto-fire"
+  },
+  {
+    "en": "Cover Shooting",
+    "zh": "掩体射击",
+    "domains": [
+      "gamedesign-86"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "cover-shooting"
+  },
+  {
+    "en": "Friendly Fire",
+    "zh": "友军伤害",
+    "domains": [
+      "gamedesign-86",
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic",
+      "concept"
+    ],
+    "id": "friendly-fire"
+  },
+  {
+    "en": "Headshot",
+    "zh": "爆头",
+    "domains": [
+      "gamedesign-86"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "headshot"
+  },
+  {
+    "en": "Spellcasting",
+    "zh": "施法",
+    "domains": [
+      "gamedesign-87"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "spellcasting"
+  },
+  {
+    "en": "Channeling",
+    "zh": "引导施法",
+    "domains": [
+      "gamedesign-87"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "channeling"
+  },
+  {
+    "en": "Cast Time",
+    "zh": "施法时间",
+    "domains": [
+      "gamedesign-87",
+      "humanities-35"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic",
+      "asset"
+    ],
+    "id": "cast-time"
+  },
+  {
+    "en": "Mana Cost",
+    "zh": "法力消耗",
+    "domains": [
+      "gamedesign-87"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "mana-cost"
+  },
+  {
+    "en": "Spell Interrupt",
+    "zh": "施法打断",
+    "domains": [
+      "gamedesign-87"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "spell-interrupt"
+  },
+  {
+    "en": "Spell Reflection",
+    "zh": "法术反射",
+    "domains": [
+      "gamedesign-87"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "spell-reflection"
+  }
+]

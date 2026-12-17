@@ -1,0 +1,1125 @@
+[
+  {
+    "en": "Frame Range",
+    "zh": "帧范围",
+    "domains": [
+      "animation-28"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "frame-range"
+  },
+  {
+    "en": "Frame Rate",
+    "zh": "帧率",
+    "domains": [
+      "animation-28"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "frame-rate"
+  },
+  {
+    "en": "Timecode",
+    "zh": "时间码",
+    "domains": [
+      "animation-28"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "timecode"
+  },
+  {
+    "en": "Timeline Marker",
+    "zh": "时间轴标记",
+    "domains": [
+      "animation-28"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "timeline-marker"
+  },
+  {
+    "en": "Animation Layer",
+    "zh": "动画层",
+    "domains": [
+      "animation-28"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "animation-layer"
+  },
+  {
+    "en": "Animation Curve",
+    "zh": "动画曲线",
+    "domains": [
+      "animation-28"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "animation-curve"
+  },
+  {
+    "en": "Keyframe",
+    "zh": "关键帧",
+    "domains": [
+      "animation-28"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "keyframe"
+  },
+  {
+    "en": "Inbetween",
+    "zh": "中间帧",
+    "domains": [
+      "animation-28"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "inbetween"
+  },
+  {
+    "en": "Breakdown Key",
+    "zh": "过渡关键帧",
+    "domains": [
+      "animation-28"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "breakdown-key"
+  },
+  {
+    "en": "Motion Path",
+    "zh": "运动路径",
+    "domains": [
+      "animation-28"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "motion-path"
+  },
+  {
+    "en": "Tangent Handle",
+    "zh": "切线手柄",
+    "domains": [
+      "animation-28"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "tangent-handle"
+  },
+  {
+    "en": "Time Slider",
+    "zh": "时间滑块",
+    "domains": [
+      "animation-28"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "time-slider"
+  },
+  {
+    "en": "Playback Range",
+    "zh": "播放范围",
+    "domains": [
+      "animation-28"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "playback-range"
+  },
+  {
+    "en": "Animation Channel",
+    "zh": "动画通道",
+    "domains": [
+      "animation-28"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "animation-channel"
+  },
+  {
+    "en": "Action Strip",
+    "zh": "动作条带",
+    "domains": [
+      "animation-28"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "action-strip"
+  },
+  {
+    "en": "Dopesheet Summary",
+    "zh": "摄影表汇总通道",
+    "domains": [
+      "animation-28"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "dopesheet-summary"
+  },
+  {
+    "en": "Smootherstep",
+    "zh": "五次平滑阶跃",
+    "domains": [
+      "animation-29"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "smootherstep"
+  },
+  {
+    "en": "Hermite Interpolation",
+    "zh": "埃尔米特插值",
+    "domains": [
+      "animation-29"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "hermite-interpolation"
+  },
+  {
+    "en": "Catmull-Rom Spline",
+    "zh": "卡特穆尔罗姆样条",
+    "domains": [
+      "animation-29",
+      "graphics-6"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "catmull-rom-spline"
+  },
+  {
+    "en": "Cardinal Spline",
+    "zh": "基数样条",
+    "domains": [
+      "animation-29"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "cardinal-spline"
+  },
+  {
+    "en": "Kochanek-Bartels Spline",
+    "zh": "张力连续性偏置样条",
+    "domains": [
+      "animation-29"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "kochanek-bartels-spline"
+  },
+  {
+    "en": "Cubic Bezier",
+    "zh": "三次贝塞尔曲线",
+    "domains": [
+      "animation-29",
+      "graphics-6"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "cubic-bezier"
+  },
+  {
+    "en": "B-Spline",
+    "zh": "B样条",
+    "domains": [
+      "animation-29",
+      "graphics-6"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "b-spline"
+  },
+  {
+    "en": "Normalized Linear Interpolation",
+    "zh": "归一化线性插值",
+    "domains": [
+      "animation-29"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "normalized-linear-interpolation"
+  },
+  {
+    "en": "Spherical Cubic Interpolation",
+    "zh": "球面三次插值",
+    "domains": [
+      "animation-29"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "spherical-cubic-interpolation"
+  },
+  {
+    "en": "Spring Interpolation",
+    "zh": "弹簧插值",
+    "domains": [
+      "animation-29"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "spring-interpolation"
+  },
+  {
+    "en": "Critically Damped Spring",
+    "zh": "临界阻尼弹簧",
+    "domains": [
+      "animation-29"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "critically-damped-spring"
+  },
+  {
+    "en": "Damped Oscillation",
+    "zh": "阻尼振荡",
+    "domains": [
+      "animation-29"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "damped-oscillation"
+  },
+  {
+    "en": "Piecewise Linear Interpolation",
+    "zh": "分段线性插值",
+    "domains": [
+      "animation-29"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "piecewise-linear-interpolation"
+  },
+  {
+    "en": "Cosine Interpolation",
+    "zh": "余弦插值",
+    "domains": [
+      "animation-29"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "cosine-interpolation"
+  },
+  {
+    "en": "Monotone Cubic Interpolation",
+    "zh": "单调三次插值",
+    "domains": [
+      "animation-29"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "monotone-cubic-interpolation"
+  },
+  {
+    "en": "Frame Accumulation",
+    "zh": "帧累积",
+    "domains": [
+      "animation-15"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "frame-accumulation"
+  },
+  {
+    "en": "Temporal Feedback",
+    "zh": "时间反馈",
+    "domains": [
+      "animation-15"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "temporal-feedback"
+  },
+  {
+    "en": "Frame Delay",
+    "zh": "帧延迟",
+    "domains": [
+      "animation-15"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "frame-delay"
+  },
+  {
+    "en": "Temporal Sampling",
+    "zh": "时间采样",
+    "domains": [
+      "animation-15"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "temporal-sampling"
+  },
+  {
+    "en": "Echo Time",
+    "zh": "回声时间间隔",
+    "domains": [
+      "animation-15"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "echo-time"
+  },
+  {
+    "en": "Number of Echoes",
+    "zh": "回声数量",
+    "domains": [
+      "animation-15"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "number-of-echoes"
+  },
+  {
+    "en": "Echo Operator",
+    "zh": "回声合成运算",
+    "domains": [
+      "animation-15"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "echo-operator"
+  },
+  {
+    "en": "Frame Hold",
+    "zh": "帧保持",
+    "domains": [
+      "animation-15"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "frame-hold"
+  },
+  {
+    "en": "Stroboscopic Photography",
+    "zh": "频闪摄影",
+    "domains": [
+      "animation-15"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "stroboscopic-photography"
+  },
+  {
+    "en": "Pixel Motion Blur",
+    "zh": "像素运动模糊",
+    "domains": [
+      "animation-15"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "pixel-motion-blur"
+  },
+  {
+    "en": "Vector Blur",
+    "zh": "矢量模糊",
+    "domains": [
+      "animation-15"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "vector-blur"
+  },
+  {
+    "en": "Time Displacement",
+    "zh": "时间置换",
+    "domains": [
+      "animation-15"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "time-displacement"
+  },
+  {
+    "en": "Positive Afterimage",
+    "zh": "正后像",
+    "domains": [
+      "animation-15"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "positive-afterimage"
+  },
+  {
+    "en": "Negative Afterimage",
+    "zh": "负后像",
+    "domains": [
+      "animation-15"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "negative-afterimage"
+  },
+  {
+    "en": "Phantom Array Effect",
+    "zh": "幻影阵列效应",
+    "domains": [
+      "animation-15"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "phantom-array-effect"
+  },
+  {
+    "en": "Multiple Limbs",
+    "zh": "多肢残像",
+    "domains": [
+      "animation-15"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "multiple-limbs"
+  },
+  {
+    "en": "Shock Front",
+    "zh": "激波前缘",
+    "domains": [
+      "animation-16"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "shock-front"
+  },
+  {
+    "en": "Mach Cone",
+    "zh": "马赫锥",
+    "domains": [
+      "animation-16"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "mach-cone"
+  },
+  {
+    "en": "Vapor Cone",
+    "zh": "凝结锥",
+    "domains": [
+      "animation-16"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "vapor-cone"
+  },
+  {
+    "en": "Bow Shock",
+    "zh": "弓形激波",
+    "domains": [
+      "animation-16"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "bow-shock"
+  },
+  {
+    "en": "Standing Shock",
+    "zh": "驻激波",
+    "domains": [
+      "animation-16"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "standing-shock"
+  },
+  {
+    "en": "Normal Shock",
+    "zh": "正激波",
+    "domains": [
+      "animation-16"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "normal-shock"
+  },
+  {
+    "en": "Oblique Shock",
+    "zh": "斜激波",
+    "domains": [
+      "animation-16"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "oblique-shock"
+  },
+  {
+    "en": "Reflected Shock",
+    "zh": "反射激波",
+    "domains": [
+      "animation-16"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "reflected-shock"
+  },
+  {
+    "en": "Rarefaction Wave",
+    "zh": "稀疏波",
+    "domains": [
+      "animation-16"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "rarefaction-wave"
+  },
+  {
+    "en": "Compression Wave",
+    "zh": "压缩波",
+    "domains": [
+      "animation-16"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "compression-wave"
+  },
+  {
+    "en": "Spherical Wave",
+    "zh": "球面波",
+    "domains": [
+      "animation-16"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "spherical-wave"
+  },
+  {
+    "en": "Cylindrical Wave",
+    "zh": "柱面波",
+    "domains": [
+      "animation-16"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cylindrical-wave"
+  },
+  {
+    "en": "Plane Wave",
+    "zh": "平面波",
+    "domains": [
+      "animation-16"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "plane-wave"
+  },
+  {
+    "en": "Wave Propagation",
+    "zh": "波传播",
+    "domains": [
+      "animation-16"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "wave-propagation"
+  },
+  {
+    "en": "Wave Interference",
+    "zh": "波的干涉",
+    "domains": [
+      "animation-16"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "wave-interference"
+  },
+  {
+    "en": "Constructive Interference",
+    "zh": "相长干涉",
+    "domains": [
+      "animation-16"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "constructive-interference"
+  },
+  {
+    "en": "Destructive Interference",
+    "zh": "相消干涉",
+    "domains": [
+      "animation-16"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "destructive-interference"
+  },
+  {
+    "en": "Wave Speed",
+    "zh": "波速",
+    "domains": [
+      "animation-16"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "wave-speed"
+  },
+  {
+    "en": "Wave Attenuation",
+    "zh": "波衰减",
+    "domains": [
+      "animation-16"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "wave-attenuation"
+  },
+  {
+    "en": "Radial Falloff",
+    "zh": "径向衰减",
+    "domains": [
+      "animation-16"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "radial-falloff"
+  },
+  {
+    "en": "Radial Distortion",
+    "zh": "径向畸变",
+    "domains": [
+      "animation-16"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "radial-distortion"
+  },
+  {
+    "en": "Ripple Tank",
+    "zh": "波纹槽",
+    "domains": [
+      "animation-16"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "ripple-tank"
+  },
+  {
+    "en": "Air Distortion",
+    "zh": "空气扭曲",
+    "domains": [
+      "animation-16"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "air-distortion"
+  },
+  {
+    "en": "Seismic Wave",
+    "zh": "地震波",
+    "domains": [
+      "animation-16"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "seismic-wave"
+  },
+  {
+    "en": "Surface Wave",
+    "zh": "表面波",
+    "domains": [
+      "animation-16"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "surface-wave"
+  },
+  {
+    "en": "Dust Ring",
+    "zh": "尘环",
+    "domains": [
+      "animation-16"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "dust-ring"
+  },
+  {
+    "en": "Trail Lifetime",
+    "zh": "拖尾寿命",
+    "domains": [
+      "animation-14"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "trail-lifetime"
+  },
+  {
+    "en": "Minimum Vertex Distance",
+    "zh": "最小顶点距离",
+    "domains": [
+      "animation-14"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "minimum-vertex-distance"
+  },
+  {
+    "en": "Corner Vertices",
+    "zh": "转角顶点数",
+    "domains": [
+      "animation-14"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "corner-vertices"
+  },
+  {
+    "en": "End Cap Vertices",
+    "zh": "末端圆帽顶点数",
+    "domains": [
+      "animation-14"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "end-cap-vertices"
+  },
+  {
+    "en": "Width Curve",
+    "zh": "宽度曲线",
+    "domains": [
+      "animation-14"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "width-curve"
+  },
+  {
+    "en": "Width Multiplier",
+    "zh": "宽度乘数",
+    "domains": [
+      "animation-14"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "width-multiplier"
+  },
+  {
+    "en": "Texture Mode",
+    "zh": "纹理模式",
+    "domains": [
+      "animation-14"
+    ],
+    "technologies": [
+      "vfx"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "texture-mode"
+  }
+]

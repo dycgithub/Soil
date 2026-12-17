@@ -1,0 +1,1122 @@
+[
+  {
+    "en": "Economy Service",
+    "zh": "经济服务",
+    "domains": [
+      "software-4"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "economy-service"
+  },
+  {
+    "en": "Match Service",
+    "zh": "对局服务",
+    "domains": [
+      "software-4"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "match-service"
+  },
+  {
+    "en": "Telemetry Service",
+    "zh": "遥测服务",
+    "domains": [
+      "software-4"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "telemetry-service"
+  },
+  {
+    "en": "Authoritative Simulation",
+    "zh": "权威模拟",
+    "domains": [
+      "software-4"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "authoritative-simulation"
+  },
+  {
+    "en": "Match State",
+    "zh": "对局状态",
+    "domains": [
+      "software-4"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "match-state"
+  },
+  {
+    "en": "Server Tick",
+    "zh": "服务器帧",
+    "domains": [
+      "software-4"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "server-tick"
+  },
+  {
+    "en": "Input Command",
+    "zh": "输入指令",
+    "domains": [
+      "software-4"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "input-command"
+  },
+  {
+    "en": "Command Validation",
+    "zh": "指令验证",
+    "domains": [
+      "software-4"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "command-validation"
+  },
+  {
+    "en": "State Snapshot",
+    "zh": "状态快照",
+    "domains": [
+      "software-4"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "state-snapshot"
+  },
+  {
+    "en": "Replay Data",
+    "zh": "回放数据",
+    "domains": [
+      "software-4"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "replay-data"
+  },
+  {
+    "en": "Game Config",
+    "zh": "游戏配置",
+    "domains": [
+      "software-4"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "game-config"
+  },
+  {
+    "en": "Content Delivery",
+    "zh": "内容交付",
+    "domains": [
+      "software-4"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "content-delivery"
+  },
+  {
+    "en": "Asset Manifest",
+    "zh": "资源清单",
+    "domains": [
+      "software-4"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "asset-manifest"
+  },
+  {
+    "en": "Hot Update",
+    "zh": "热更新",
+    "domains": [
+      "software-4"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "hot-update"
+  },
+  {
+    "en": "Service Health",
+    "zh": "服务健康度",
+    "domains": [
+      "software-4"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "service-health"
+  },
+  {
+    "en": "Rate Quota",
+    "zh": "速率配额",
+    "domains": [
+      "software-4"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "rate-quota"
+  },
+  {
+    "en": "Request Budget",
+    "zh": "请求预算",
+    "domains": [
+      "software-4"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "request-budget"
+  },
+  {
+    "en": "Circuit Breaker State",
+    "zh": "断路器状态",
+    "domains": [
+      "software-4"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "circuit-breaker-state"
+  },
+  {
+    "en": "Retry Storm",
+    "zh": "重试风暴",
+    "domains": [
+      "software-4"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "retry-storm"
+  },
+  {
+    "en": "Load Shedding",
+    "zh": "负载削减",
+    "domains": [
+      "software-4"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "load-shedding"
+  },
+  {
+    "en": "Backpressure Signal",
+    "zh": "反压信号",
+    "domains": [
+      "software-4"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "backpressure-signal"
+  },
+  {
+    "en": "Referential Transparency",
+    "zh": "引用透明",
+    "domains": [
+      "software-25"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "referential-transparency"
+  },
+  {
+    "en": "Immutability",
+    "zh": "不可变性",
+    "domains": [
+      "software-25"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "immutability"
+  },
+  {
+    "en": "Eager Evaluation",
+    "zh": "急切求值",
+    "domains": [
+      "software-25"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "eager-evaluation"
+  },
+  {
+    "en": "Continuation Passing Style",
+    "zh": "延续传递风格",
+    "domains": [
+      "software-25"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "continuation-passing-style"
+  },
+  {
+    "en": "Monadic Composition",
+    "zh": "单子组合",
+    "domains": [
+      "software-25"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "monadic-composition"
+  },
+  {
+    "en": "Algebraic Effects",
+    "zh": "代数效应",
+    "domains": [
+      "software-25"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "algebraic-effects"
+  },
+  {
+    "en": "Watchdog",
+    "zh": "看门狗",
+    "domains": [
+      "software-31"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "watchdog"
+  },
+  {
+    "en": "Log Correlation",
+    "zh": "日志关联",
+    "domains": [
+      "software-31"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "log-correlation"
+  },
+  {
+    "en": "Diagnostic Context",
+    "zh": "诊断上下文",
+    "domains": [
+      "software-31"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "diagnostic-context"
+  },
+  {
+    "en": "Metrics Cardinality",
+    "zh": "指标基数",
+    "domains": [
+      "software-31"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "metrics-cardinality"
+  },
+  {
+    "en": "Trace Sampling",
+    "zh": "追踪采样",
+    "domains": [
+      "software-31"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "trace-sampling"
+  },
+  {
+    "en": "Ownership Transfer",
+    "zh": "所有权转移",
+    "domains": [
+      "software-rust"
+    ],
+    "technologies": [
+      "rust"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "ownership-transfer"
+  },
+  {
+    "en": "Borrow Checker Diagnostic",
+    "zh": "借用检查诊断",
+    "domains": [
+      "software-rust"
+    ],
+    "technologies": [
+      "rust"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "borrow-checker-diagnostic"
+  },
+  {
+    "en": "Lifetime Inference",
+    "zh": "生命周期推断",
+    "domains": [
+      "software-rust"
+    ],
+    "technologies": [
+      "rust"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "lifetime-inference"
+  },
+  {
+    "en": "Trait Resolution",
+    "zh": "特征解析",
+    "domains": [
+      "software-rust"
+    ],
+    "technologies": [
+      "rust"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "trait-resolution"
+  },
+  {
+    "en": "Coherence Rule",
+    "zh": "一致性规则",
+    "domains": [
+      "software-rust"
+    ],
+    "technologies": [
+      "rust"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "coherence-rule"
+  },
+  {
+    "en": "Orphan Rule",
+    "zh": "孤儿规则",
+    "domains": [
+      "software-rust"
+    ],
+    "technologies": [
+      "rust"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "orphan-rule"
+  },
+  {
+    "en": "Object Safety",
+    "zh": "对象安全",
+    "domains": [
+      "software-rust"
+    ],
+    "technologies": [
+      "rust"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "object-safety"
+  },
+  {
+    "en": "Auto Trait",
+    "zh": "自动特征",
+    "domains": [
+      "software-rust"
+    ],
+    "technologies": [
+      "rust"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "auto-trait"
+  },
+  {
+    "en": "Pin Projection",
+    "zh": "Pin投影",
+    "domains": [
+      "software-rust"
+    ],
+    "technologies": [
+      "rust"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pin-projection"
+  },
+  {
+    "en": "Async Runtime",
+    "zh": "异步运行时",
+    "domains": [
+      "software-rust"
+    ],
+    "technologies": [
+      "rust"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "async-runtime"
+  },
+  {
+    "en": "Import System",
+    "zh": "导入系统",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "import-system"
+  },
+  {
+    "en": "Module Search Path",
+    "zh": "模块搜索路径",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "module-search-path"
+  },
+  {
+    "en": "Coroutine Frame",
+    "zh": "协程帧",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "coroutine-frame"
+  },
+  {
+    "en": "Async Context Manager",
+    "zh": "异步上下文管理器",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "async-context-manager"
+  },
+  {
+    "en": "Structural Pattern",
+    "zh": "结构化模式",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "structural-pattern"
+  },
+  {
+    "en": "Exception Traceback",
+    "zh": "异常回溯",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "exception-traceback"
+  },
+  {
+    "en": "Buffer Protocol",
+    "zh": "缓冲区协议",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "buffer-protocol"
+  },
+  {
+    "en": "Array Interface",
+    "zh": "数组接口",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "array-interface"
+  },
+  {
+    "en": "Serialization Protocol",
+    "zh": "序列化协议",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "serialization-protocol"
+  },
+  {
+    "en": "Dependency Context",
+    "zh": "依赖上下文",
+    "domains": [
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "dependency-context"
+  },
+  {
+    "en": "Generic Math",
+    "zh": "泛型数学",
+    "domains": [
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "generic-math"
+  },
+  {
+    "en": "Interpolated String Handler",
+    "zh": "插值字符串处理器",
+    "domains": [
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "interpolated-string-handler"
+  },
+  {
+    "en": "Pattern Combinator",
+    "zh": "模式组合器",
+    "domains": [
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pattern-combinator"
+  },
+  {
+    "en": "Exception Dispatch Info",
+    "zh": "异常分发信息",
+    "domains": [
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "exception-dispatch-info"
+  },
+  {
+    "en": "Object Lifetime Analysis",
+    "zh": "对象生命周期分析",
+    "domains": [
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "object-lifetime-analysis"
+  },
+  {
+    "en": "Pointer Provenance",
+    "zh": "指针来源",
+    "domains": [
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pointer-provenance"
+  },
+  {
+    "en": "Strict Aliasing Analysis",
+    "zh": "严格别名分析",
+    "domains": [
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "strict-aliasing-analysis"
+  },
+  {
+    "en": "Constexpr Evaluation",
+    "zh": "constexpr求值",
+    "domains": [
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "constexpr-evaluation"
+  },
+  {
+    "en": "Two Phase Lookup",
+    "zh": "两阶段查找",
+    "domains": [
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "two-phase-lookup"
+  },
+  {
+    "en": "Vtable Layout",
+    "zh": "虚表布局",
+    "domains": [
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "vtable-layout"
+  },
+  {
+    "en": "Rust Prelude",
+    "zh": "Rust预导入模块",
+    "domains": [
+      "software-rust"
+    ],
+    "technologies": [
+      "rust"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "rust-prelude"
+  },
+  {
+    "en": "Option Combinator",
+    "zh": "Option组合器",
+    "domains": [
+      "software-rust"
+    ],
+    "technologies": [
+      "rust"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "option-combinator"
+  },
+  {
+    "en": "Result Combinator",
+    "zh": "Result组合器",
+    "domains": [
+      "software-rust"
+    ],
+    "technologies": [
+      "rust"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "result-combinator"
+  },
+  {
+    "en": "Iterator Folding",
+    "zh": "迭代器折叠",
+    "domains": [
+      "software-rust"
+    ],
+    "technologies": [
+      "rust"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "iterator-folding"
+  },
+  {
+    "en": "Iterator Collecting",
+    "zh": "迭代器收集",
+    "domains": [
+      "software-rust"
+    ],
+    "technologies": [
+      "rust"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "iterator-collecting"
+  },
+  {
+    "en": "Slice Pattern Matching",
+    "zh": "切片模式匹配",
+    "domains": [
+      "software-rust"
+    ],
+    "technologies": [
+      "rust"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "slice-pattern-matching"
+  },
+  {
+    "en": "HashMap Entry",
+    "zh": "哈希表入口",
+    "domains": [
+      "software-rust"
+    ],
+    "technologies": [
+      "rust"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "hashmap-entry"
+  },
+  {
+    "en": "BTreeMap Entry",
+    "zh": "B树映射入口",
+    "domains": [
+      "software-rust"
+    ],
+    "technologies": [
+      "rust"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "btreemap-entry"
+  },
+  {
+    "en": "Vec Capacity",
+    "zh": "向量容量",
+    "domains": [
+      "software-rust"
+    ],
+    "technologies": [
+      "rust"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "vec-capacity"
+  },
+  {
+    "en": "String Capacity",
+    "zh": "字符串容量",
+    "domains": [
+      "software-rust"
+    ],
+    "technologies": [
+      "rust"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "string-capacity"
+  },
+  {
+    "en": "Python Descriptor",
+    "zh": "Python描述符",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "python-descriptor"
+  },
+  {
+    "en": "Non Data Descriptor",
+    "zh": "非数据描述符",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "non-data-descriptor"
+  },
+  {
+    "en": "Import Finder",
+    "zh": "导入查找器",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "import-finder"
+  },
+  {
+    "en": "Import Loader",
+    "zh": "导入加载器",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "import-loader"
+  },
+  {
+    "en": "Task Cancellation",
+    "zh": "任务取消",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "task-cancellation"
+  },
+  {
+    "en": "Context Variable",
+    "zh": "上下文变量",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "context-variable"
+  },
+  {
+    "en": "Typing Overload",
+    "zh": "类型重载",
+    "domains": [
+      "software-python"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "typing-overload"
+  },
+  {
+    "en": "C# Span Memory",
+    "zh": "C#跨度内存",
+    "domains": [
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "c-span-memory"
+  }
+]

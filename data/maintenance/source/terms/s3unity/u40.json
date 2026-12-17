@@ -1,0 +1,19 @@
+[
+{"id": "ai-perception", "en": "AI Perception", "zh": "AI感知", "domains": ["14NPC AI"], "types": ["system"], "technologies": ["ai", "game-engine"]},
+{"id": "damage-sense", "en": "Damage Sense", "zh": "伤害感知", "domains": ["14NPC AI"], "types": ["system"], "technologies": ["ai", "game-engine"]},
+{"id": "perception-stimulus", "en": "Perception Stimulus", "zh": "感知刺激", "domains": ["14NPC AI"], "types": ["system"], "technologies": ["ai", "game-engine"]},
+{"id": "perception-aging", "en": "Perception Aging", "zh": "感知衰减", "domains": ["14NPC AI"], "types": ["system"], "technologies": ["ai", "game-engine"]},
+{"id": "behavior-tree-decorator", "en": "Behavior Tree Decorator", "zh": "行为树装饰器", "domains": ["14NPC AI"], "types": ["system"], "technologies": ["ai", "game-engine"]},
+{"id": "behavior-tree-composite", "en": "Behavior Tree Composite", "zh": "行为树复合节点", "domains": ["14NPC AI"], "types": ["system"], "technologies": ["ai", "game-engine"]},
+{"id": "selector", "en": "Selector", "zh": "选择器", "domains": ["14NPC AI"], "types": ["system"], "technologies": ["ai", "game-engine"]},
+{"id": "reactive-selector", "en": "Reactive Selector", "zh": "反应式选择器", "domains": ["14NPC AI"], "types": ["system"], "technologies": ["ai", "game-engine"]},
+{"id": "force-success-decorator", "en": "Force Success Decorator", "zh": "强制成功装饰器", "domains": ["14NPC AI"], "types": ["system"], "technologies": ["ai", "game-engine"]},
+{"id": "run-eqs-query", "en": "Run EQS Query", "zh": "运行环境查询", "domains": ["14NPC AI"], "types": ["system"], "technologies": ["ai", "game-engine"]},
+{"id": "eqs-generator", "en": "EQS Generator", "zh": "环境查询生成器", "domains": ["14NPC AI"], "types": ["system"], "technologies": ["ai", "game-engine"]},
+{"id": "eqs-test", "en": "EQS Test", "zh": "环境查询测试", "domains": ["14NPC AI"], "types": ["system"], "technologies": ["ai", "game-engine"]},
+{"id": "eqs-context", "en": "EQS Context", "zh": "环境查询上下文", "domains": ["14NPC AI"], "types": ["system"], "technologies": ["ai", "game-engine"]},
+{"id": "cover-query", "en": "Cover Query", "zh": "掩体查询", "domains": ["14NPC AI"], "types": ["system"], "technologies": ["ai", "game-engine"]},
+{"id": "group-tactics", "en": "Group Tactics", "zh": "群体战术", "domains": ["14NPC AI"], "types": ["system"], "technologies": ["ai", "game-engine"]},
+{"id": "action-schema", "en": "Action Schema", "zh": "行动模式", "domains": ["14NPC AI"], "types": ["system"], "technologies": ["ai", "game-engine"]},
+{"id": "planner", "en": "Planner", "zh": "规划器", "domains": ["14NPC AI"], "types": ["system"], "technologies": ["ai", "game-engine"]}
+]

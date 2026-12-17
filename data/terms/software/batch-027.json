@@ -1,0 +1,1232 @@
+[
+  {
+    "en": "Authority Transfer",
+    "zh": "权威转移",
+    "domains": [
+      "software-19",
+      "software-4",
+      "cs-33",
+      "engine-14"
+    ],
+    "technologies": [
+      "networking",
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "authority-transfer"
+  },
+  {
+    "en": "Late Join",
+    "zh": "中途加入",
+    "domains": [
+      "software-19",
+      "software-6",
+      "cs-33",
+      "engine-14"
+    ],
+    "technologies": [
+      "networking",
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "Join in Progress"
+    ],
+    "id": "late-join"
+  },
+  {
+    "en": "Reconnection",
+    "zh": "重新连接",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "reconnection"
+  },
+  {
+    "en": "Disconnect",
+    "zh": "断开连接",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "disconnect"
+  },
+  {
+    "en": "Connection Timeout",
+    "zh": "连接超时",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "connection-timeout"
+  },
+  {
+    "en": "Connection Approval",
+    "zh": "连接审批",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "connection-approval"
+  },
+  {
+    "en": "Connection State",
+    "zh": "连接状态",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "connection-state"
+  },
+  {
+    "en": "Heartbeat",
+    "zh": "心跳",
+    "domains": [
+      "software-19",
+      "software-4",
+      "cs-33",
+      "engine-14"
+    ],
+    "technologies": [
+      "networking",
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "heartbeat"
+  },
+  {
+    "en": "Keepalive",
+    "zh": "保活",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "keepalive"
+  },
+  {
+    "en": "Network Tick",
+    "zh": "网络逻辑帧",
+    "domains": [
+      "software-19",
+      "software-4",
+      "cs-33",
+      "engine-14"
+    ],
+    "technologies": [
+      "networking",
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "network-tick"
+  },
+  {
+    "en": "Simulation Tick",
+    "zh": "模拟逻辑帧",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "simulation-tick"
+  },
+  {
+    "en": "Server Time",
+    "zh": "服务器时间",
+    "domains": [
+      "software-19",
+      "software-4",
+      "cs-33",
+      "engine-14"
+    ],
+    "technologies": [
+      "networking",
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "server-time"
+  },
+  {
+    "en": "Client Time",
+    "zh": "客户端时间",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "client-time"
+  },
+  {
+    "en": "Network Clock",
+    "zh": "网络时钟",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "network-clock"
+  },
+  {
+    "en": "Clock Drift",
+    "zh": "时钟漂移",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "clock-drift"
+  },
+  {
+    "en": "Clock Offset",
+    "zh": "时钟偏移",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "clock-offset"
+  },
+  {
+    "en": "Time Synchronization",
+    "zh": "时间同步",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "time-synchronization"
+  },
+  {
+    "en": "State History",
+    "zh": "状态历史",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "state-history"
+  },
+  {
+    "en": "Game State Snapshot",
+    "zh": "游戏状态快照",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "game-state-snapshot"
+  },
+  {
+    "en": "Snapshot Buffer",
+    "zh": "快照缓冲区",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "snapshot-buffer"
+  },
+  {
+    "en": "Interpolation Delay",
+    "zh": "插值延迟",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "interpolation-delay"
+  },
+  {
+    "en": "Prediction Error",
+    "zh": "预测误差",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "prediction-error"
+  },
+  {
+    "en": "Prediction Window",
+    "zh": "预测窗口",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "prediction-window"
+  },
+  {
+    "en": "Rollback Window",
+    "zh": "回滚窗口",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "rollback-window"
+  },
+  {
+    "en": "Resimulation",
+    "zh": "重新模拟",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "resimulation"
+  },
+  {
+    "en": "Desynchronization",
+    "zh": "失步",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "desynchronization"
+  },
+  {
+    "en": "State Checksum",
+    "zh": "状态校验和",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "state-checksum"
+  },
+  {
+    "en": "Deterministic Simulation",
+    "zh": "确定性模拟",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "deterministic-simulation"
+  },
+  {
+    "en": "Network Smoothing",
+    "zh": "网络平滑",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "network-smoothing"
+  },
+  {
+    "en": "Hit Registration",
+    "zh": "命中判定登记",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "hit-registration"
+  },
+  {
+    "en": "Peeker's Advantage",
+    "zh": "探头优势",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "peeker-s-advantage"
+  },
+  {
+    "en": "Replication Graph",
+    "zh": "复制图",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "replication-graph"
+  },
+  {
+    "en": "Replication Frequency",
+    "zh": "复制频率",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "replication-frequency"
+  },
+  {
+    "en": "Replication Priority",
+    "zh": "复制优先级",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "replication-priority"
+  },
+  {
+    "en": "Replicated Property",
+    "zh": "复制属性",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "replicated-property"
+  },
+  {
+    "en": "Replicated Movement",
+    "zh": "移动复制",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "replicated-movement"
+  },
+  {
+    "en": "Relevancy Distance",
+    "zh": "相关性距离",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "relevancy-distance"
+  },
+  {
+    "en": "Entity Culling",
+    "zh": "实体筛选",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "entity-culling"
+  },
+  {
+    "en": "State Delta",
+    "zh": "状态增量",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "state-delta"
+  },
+  {
+    "en": "Packet Budget",
+    "zh": "数据包预算",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "packet-budget"
+  },
+  {
+    "en": "Bandwidth Budget",
+    "zh": "带宽预算",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "bandwidth-budget"
+  },
+  {
+    "en": "Network Congestion",
+    "zh": "网络拥塞",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "network-congestion"
+  },
+  {
+    "en": "Network Partition",
+    "zh": "网络分区",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "network-partition"
+  },
+  {
+    "en": "Packet Duplication",
+    "zh": "数据包重复",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "packet-duplication"
+  },
+  {
+    "en": "Packet Reordering",
+    "zh": "数据包乱序",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "packet-reordering"
+  },
+  {
+    "en": "Packet Fragmentation",
+    "zh": "数据包分片",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "packet-fragmentation"
+  },
+  {
+    "en": "Packet Reassembly",
+    "zh": "数据包重组",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "packet-reassembly"
+  },
+  {
+    "en": "Packet Header",
+    "zh": "数据包头",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "packet-header"
+  },
+  {
+    "en": "Packet Payload",
+    "zh": "数据包载荷",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "packet-payload"
+  },
+  {
+    "en": "Sequence Number",
+    "zh": "序列号",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "sequence-number"
+  },
+  {
+    "en": "Acknowledgment",
+    "zh": "确认应答",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "ACK"
+    ],
+    "id": "acknowledgment"
+  },
+  {
+    "en": "Negative Acknowledgment",
+    "zh": "否定应答",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "NACK"
+    ],
+    "id": "negative-acknowledgment"
+  },
+  {
+    "en": "Retransmission",
+    "zh": "重传",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "retransmission"
+  },
+  {
+    "en": "Sliding Window",
+    "zh": "滑动窗口",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "sliding-window"
+  },
+  {
+    "en": "Congestion Window",
+    "zh": "拥塞窗口",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "congestion-window"
+  },
+  {
+    "en": "Send Buffer",
+    "zh": "发送缓冲区",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "send-buffer"
+  },
+  {
+    "en": "Receive Buffer",
+    "zh": "接收缓冲区",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "receive-buffer"
+  },
+  {
+    "en": "Jitter Buffer",
+    "zh": "抖动缓冲区",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "jitter-buffer"
+  },
+  {
+    "en": "Message Queue",
+    "zh": "消息队列",
+    "domains": [
+      "software-19",
+      "software-4",
+      "cs-33",
+      "engine-14"
+    ],
+    "technologies": [
+      "networking",
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "message-queue"
+  },
+  {
+    "en": "Head-of-line Blocking",
+    "zh": "队头阻塞",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "head-of-line-blocking"
+  },
+  {
+    "en": "Flow Control",
+    "zh": "流量控制",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "flow-control"
+  },
+  {
+    "en": "Congestion Control",
+    "zh": "拥塞控制",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "congestion-control"
+  },
+  {
+    "en": "Reliable Delivery",
+    "zh": "可靠传输",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "reliable-delivery"
+  },
+  {
+    "en": "Unreliable Delivery",
+    "zh": "不可靠传输",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "unreliable-delivery"
+  },
+  {
+    "en": "Ordered Delivery",
+    "zh": "有序传输",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "ordered-delivery"
+  },
+  {
+    "en": "Out-of-order Delivery",
+    "zh": "乱序交付",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "out-of-order-delivery"
+  },
+  {
+    "en": "Unicast",
+    "zh": "单播",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "unicast"
+  },
+  {
+    "en": "Multicast",
+    "zh": "组播",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "multicast"
+  },
+  {
+    "en": "Broadcast",
+    "zh": "广播",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "broadcast"
+  },
+  {
+    "en": "Full Duplex",
+    "zh": "全双工",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "full-duplex"
+  },
+  {
+    "en": "Half Duplex",
+    "zh": "半双工",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "half-duplex"
+  },
+  {
+    "en": "Datagram",
+    "zh": "数据报",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "datagram"
+  },
+  {
+    "en": "Byte Stream",
+    "zh": "字节流",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "byte-stream"
+  },
+  {
+    "en": "Network Byte Order",
+    "zh": "网络字节序",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "network-byte-order"
+  },
+  {
+    "en": "Endianness",
+    "zh": "字节序",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "endianness"
+  },
+  {
+    "en": "Transport Layer",
+    "zh": "传输层",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "transport-layer"
+  },
+  {
+    "en": "Application Layer",
+    "zh": "应用层",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "application-layer"
+  },
+  {
+    "en": "Endpoint",
+    "zh": "端点",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "endpoint"
+  },
+  {
+    "en": "Port Number",
+    "zh": "端口号",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "port-number"
+  },
+  {
+    "en": "Local Area Network",
+    "zh": "局域网",
+    "domains": [
+      "software-19",
+      "cs-33"
+    ],
+    "technologies": [
+      "networking"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "LAN"
+    ],
+    "id": "local-area-network"
+  }
+]

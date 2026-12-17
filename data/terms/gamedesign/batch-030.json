@@ -1,0 +1,986 @@
+[
+  {
+    "en": "Default Option",
+    "zh": "默认选项",
+    "domains": [
+      "gamedesign-57"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "default-option"
+  },
+  {
+    "en": "Decoy Effect",
+    "zh": "诱饵效应",
+    "domains": [
+      "gamedesign-57"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "decoy-effect"
+  },
+  {
+    "en": "Framing Effect",
+    "zh": "框架效应",
+    "domains": [
+      "gamedesign-57"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "framing-effect"
+  },
+  {
+    "en": "Status Quo Bias",
+    "zh": "现状偏差",
+    "domains": [
+      "gamedesign-57"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "status-quo-bias"
+  },
+  {
+    "en": "Recency Bias",
+    "zh": "近因偏差",
+    "domains": [
+      "gamedesign-57"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "recency-bias"
+  },
+  {
+    "en": "Regret Aversion",
+    "zh": "后悔厌恶",
+    "domains": [
+      "gamedesign-57"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "regret-aversion"
+  },
+  {
+    "en": "Temporal Discounting",
+    "zh": "时间折扣",
+    "domains": [
+      "gamedesign-57"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "temporal-discounting"
+  },
+  {
+    "en": "Information Gain",
+    "zh": "信息增益",
+    "domains": [
+      "gamedesign-57"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "information-gain"
+  },
+  {
+    "en": "Decision Boundary",
+    "zh": "决策边界",
+    "domains": [
+      "gamedesign-57"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "decision-boundary"
+  },
+  {
+    "en": "Reversible Decision",
+    "zh": "可逆决策",
+    "domains": [
+      "gamedesign-57"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "reversible-decision"
+  },
+  {
+    "en": "Forced Choice",
+    "zh": "强制选择",
+    "domains": [
+      "gamedesign-57"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "forced-choice"
+  },
+  {
+    "en": "Mutually Exclusive Options",
+    "zh": "互斥选项",
+    "domains": [
+      "gamedesign-57"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "mutually-exclusive-options"
+  },
+  {
+    "en": "Outcome Uncertainty",
+    "zh": "结果不确定性",
+    "domains": [
+      "gamedesign-57"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "outcome-uncertainty"
+  },
+  {
+    "en": "Commitment",
+    "zh": "选择承诺",
+    "domains": [
+      "gamedesign-57",
+      "dynamic-games"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "commitment"
+  },
+  {
+    "en": "Agency",
+    "zh": "能动性",
+    "domains": [
+      "gamedesign-57"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "agency"
+  },
+  {
+    "en": "Autonomy",
+    "zh": "自主性",
+    "domains": [
+      "gamedesign-57"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "autonomy"
+  },
+  {
+    "en": "Player Intent",
+    "zh": "玩家意图",
+    "domains": [
+      "gamedesign-57"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "player-intent"
+  },
+  {
+    "en": "Blockout",
+    "zh": "白盒搭建",
+    "domains": [
+      "gamedesign-101"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "aliases": [
+      "Greyboxing",
+      "Grayboxing"
+    ],
+    "id": "blockout"
+  },
+  {
+    "en": "Play Space Mapping",
+    "zh": "可玩空间制图",
+    "domains": [
+      "gamedesign-101"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "play-space-mapping"
+  },
+  {
+    "en": "Level Scripting",
+    "zh": "关卡脚本编排",
+    "domains": [
+      "gamedesign-101"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "level-scripting"
+  },
+  {
+    "en": "Paper Map",
+    "zh": "纸面关卡图",
+    "domains": [
+      "gamedesign-101"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "paper-map"
+  },
+  {
+    "en": "Top-Down Layout",
+    "zh": "俯视布局图",
+    "domains": [
+      "gamedesign-101"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "top-down-layout"
+  },
+  {
+    "en": "Bubble Diagram",
+    "zh": "气泡关系图",
+    "domains": [
+      "gamedesign-101"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "bubble-diagram"
+  },
+  {
+    "en": "Adjacency Matrix",
+    "zh": "邻接矩阵",
+    "domains": [
+      "gamedesign-101",
+      "graph-theory-math"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "adjacency-matrix"
+  },
+  {
+    "en": "Spatial Analysis",
+    "zh": "空间分析",
+    "domains": [
+      "gamedesign-101"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "spatial-analysis"
+  },
+  {
+    "en": "Space Syntax",
+    "zh": "空间句法",
+    "domains": [
+      "gamedesign-101"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "space-syntax"
+  },
+  {
+    "en": "Isovist Analysis",
+    "zh": "等视域分析",
+    "domains": [
+      "gamedesign-101"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "isovist-analysis"
+  },
+  {
+    "en": "Visibility Graph Analysis",
+    "zh": "可视图分析",
+    "domains": [
+      "gamedesign-101"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "visibility-graph-analysis"
+  },
+  {
+    "en": "Modular Level Design",
+    "zh": "模块化关卡设计",
+    "domains": [
+      "gamedesign-101"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "modular-level-design"
+  },
+  {
+    "en": "Metric Testing",
+    "zh": "空间尺度测试",
+    "domains": [
+      "gamedesign-101"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "metric-testing"
+  },
+  {
+    "en": "Player Metrics",
+    "zh": "玩家角色尺度参数",
+    "domains": [
+      "gamedesign-101"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "player-metrics"
+  },
+  {
+    "en": "Block Mesh",
+    "zh": "关卡粗模",
+    "domains": [
+      "gamedesign-101"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "block-mesh"
+  },
+  {
+    "en": "Scale Reference",
+    "zh": "比例参照物",
+    "domains": [
+      "gamedesign-101"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "scale-reference"
+  },
+  {
+    "en": "Gameplay Prototype",
+    "zh": "玩法原型",
+    "domains": [
+      "gamedesign-101"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "gameplay-prototype"
+  },
+  {
+    "en": "Hub World",
+    "zh": "枢纽世界",
+    "domains": [
+      "gamedesign-102"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "hub-world"
+  },
+  {
+    "en": "Overworld Map",
+    "zh": "大地图界面",
+    "domains": [
+      "gamedesign-102"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "overworld-map"
+  },
+  {
+    "en": "Level Select",
+    "zh": "关卡选择",
+    "domains": [
+      "gamedesign-102"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "level-select"
+  },
+  {
+    "en": "Stage Select Screen",
+    "zh": "选关画面",
+    "domains": [
+      "gamedesign-102"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "stage-select-screen"
+  },
+  {
+    "en": "Checkpoint",
+    "zh": "检查点",
+    "domains": [
+      "gamedesign-102"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "checkpoint"
+  },
+  {
+    "en": "Save Point",
+    "zh": "存档点",
+    "domains": [
+      "gamedesign-102"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "save-point"
+  },
+  {
+    "en": "Section Break",
+    "zh": "段落分界",
+    "domains": [
+      "gamedesign-102"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "section-break"
+  },
+  {
+    "en": "Antechamber",
+    "zh": "前厅",
+    "domains": [
+      "gamedesign-102"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "antechamber"
+  },
+  {
+    "en": "Airlock",
+    "zh": "气闸过渡间",
+    "domains": [
+      "gamedesign-102"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "airlock"
+  },
+  {
+    "en": "Elevator Ride",
+    "zh": "乘梯过渡",
+    "domains": [
+      "gamedesign-102"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "elevator-ride"
+  },
+  {
+    "en": "Loading Corridor",
+    "zh": "加载走廊",
+    "domains": [
+      "gamedesign-102"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "loading-corridor"
+  },
+  {
+    "en": "Bonus Stage",
+    "zh": "奖励关卡",
+    "domains": [
+      "gamedesign-102"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "bonus-stage"
+  },
+  {
+    "en": "Secret Level",
+    "zh": "隐藏关卡",
+    "domains": [
+      "gamedesign-102"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "secret-level"
+  },
+  {
+    "en": "Bonus Room",
+    "zh": "奖励房间",
+    "domains": [
+      "gamedesign-102"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "bonus-room"
+  },
+  {
+    "en": "Challenge Room",
+    "zh": "挑战房间",
+    "domains": [
+      "gamedesign-102"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "challenge-room"
+  },
+  {
+    "en": "Lobby",
+    "zh": "等候大厅",
+    "domains": [
+      "gamedesign-102",
+      "software-6",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "pattern",
+      "concept"
+    ],
+    "id": "lobby"
+  },
+  {
+    "en": "Staging Area",
+    "zh": "集结区",
+    "domains": [
+      "gamedesign-102"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "staging-area"
+  },
+  {
+    "en": "Exit Portal",
+    "zh": "出口传送门",
+    "domains": [
+      "gamedesign-102"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "exit-portal"
+  },
+  {
+    "en": "Entrance Hall",
+    "zh": "入口大厅",
+    "domains": [
+      "gamedesign-102"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "entrance-hall"
+  },
+  {
+    "en": "Return Trip",
+    "zh": "返程",
+    "domains": [
+      "gamedesign-102"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "return-trip"
+  },
+  {
+    "en": "Escape Route",
+    "zh": "逃生路线",
+    "domains": [
+      "gamedesign-102"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "escape-route"
+  },
+  {
+    "en": "Final Stretch",
+    "zh": "最后冲刺段",
+    "domains": [
+      "gamedesign-102"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "final-stretch"
+  },
+  {
+    "en": "Spatial Graph",
+    "zh": "空间图",
+    "domains": [
+      "gamedesign-103"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "spatial-graph"
+  },
+  {
+    "en": "Connected Component",
+    "zh": "连通分量",
+    "domains": [
+      "gamedesign-103"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "connected-component"
+  },
+  {
+    "en": "Strongly Connected Component",
+    "zh": "强连通分量",
+    "domains": [
+      "gamedesign-103"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "strongly-connected-component"
+  },
+  {
+    "en": "Undirected Graph",
+    "zh": "无向图",
+    "domains": [
+      "gamedesign-103"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "undirected-graph"
+  },
+  {
+    "en": "Directed Acyclic Graph",
+    "zh": "有向无环图",
+    "domains": [
+      "gamedesign-103"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "DAG"
+    ],
+    "id": "directed-acyclic-graph"
+  },
+  {
+    "en": "Weighted Graph",
+    "zh": "加权图",
+    "domains": [
+      "gamedesign-103"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "weighted-graph"
+  },
+  {
+    "en": "Complete Graph",
+    "zh": "完全图",
+    "domains": [
+      "gamedesign-103",
+      "graph-theory-math"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "complete-graph"
+  },
+  {
+    "en": "Bipartite Graph",
+    "zh": "二分图",
+    "domains": [
+      "gamedesign-103",
+      "graph-theory-math"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bipartite-graph"
+  },
+  {
+    "en": "Tree Graph",
+    "zh": "树形图结构",
+    "domains": [
+      "gamedesign-103"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tree-graph"
+  },
+  {
+    "en": "Rooted Tree",
+    "zh": "有根树",
+    "domains": [
+      "gamedesign-103"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "rooted-tree"
+  },
+  {
+    "en": "Parent Node",
+    "zh": "父节点",
+    "domains": [
+      "gamedesign-103"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "parent-node"
+  },
+  {
+    "en": "Child Node",
+    "zh": "子节点",
+    "domains": [
+      "gamedesign-103"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "child-node"
+  },
+  {
+    "en": "Grid Graph",
+    "zh": "网格图",
+    "domains": [
+      "gamedesign-103"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "grid-graph"
+  },
+  {
+    "en": "Cycle Graph",
+    "zh": "环图",
+    "domains": [
+      "gamedesign-103"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cycle-graph"
+  },
+  {
+    "en": "Path Graph",
+    "zh": "链图",
+    "domains": [
+      "gamedesign-103"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "path-graph"
+  },
+  {
+    "en": "Star Graph",
+    "zh": "星图结构",
+    "domains": [
+      "gamedesign-103"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "star-graph"
+  },
+  {
+    "en": "Wheel Graph",
+    "zh": "轮图",
+    "domains": [
+      "gamedesign-103"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "wheel-graph"
+  },
+  {
+    "en": "Dual Graph",
+    "zh": "对偶图",
+    "domains": [
+      "gamedesign-103"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "dual-graph"
+  },
+  {
+    "en": "Spanning Tree",
+    "zh": "生成树",
+    "domains": [
+      "gamedesign-103",
+      "discrete-mathematics"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "spanning-tree"
+  },
+  {
+    "en": "Minimum Spanning Tree",
+    "zh": "最小生成树",
+    "domains": [
+      "gamedesign-103",
+      "gamedesign-122",
+      "graph-theory-math"
+    ],
+    "technologies": [
+      "map-generation"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "MST"
+    ],
+    "id": "minimum-spanning-tree"
+  },
+  {
+    "en": "Cut Set",
+    "zh": "割集",
+    "domains": [
+      "gamedesign-103"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cut-set"
+  },
+  {
+    "en": "Bridge Edge",
+    "zh": "桥边",
+    "domains": [
+      "gamedesign-103"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bridge-edge"
+  },
+  {
+    "en": "Edge Connectivity",
+    "zh": "边连通度",
+    "domains": [
+      "gamedesign-103"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "edge-connectivity"
+  },
+  {
+    "en": "Vertex Connectivity",
+    "zh": "点连通度",
+    "domains": [
+      "gamedesign-103"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "vertex-connectivity"
+  }
+]

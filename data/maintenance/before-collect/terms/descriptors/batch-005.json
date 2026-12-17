@@ -1,0 +1,979 @@
+[
+  {
+    "en": "Pulsating",
+    "zh": "脉动",
+    "domains": [
+      "descriptors-24",
+      "descriptors-26"
+    ],
+    "technologies": [],
+    "types": [
+      "descriptor"
+    ],
+    "id": "pulsating"
+  },
+  {
+    "en": "Collapsing",
+    "zh": "坍缩",
+    "domains": [
+      "descriptors-24",
+      "descriptors-26"
+    ],
+    "technologies": [],
+    "types": [
+      "descriptor"
+    ],
+    "id": "collapsing"
+  },
+  {
+    "en": "Spreading",
+    "zh": "扩散",
+    "domains": [
+      "descriptors-24",
+      "descriptors-26"
+    ],
+    "technologies": [],
+    "types": [
+      "descriptor"
+    ],
+    "id": "spreading"
+  },
+  {
+    "en": "Contracting",
+    "zh": "收缩",
+    "domains": [
+      "descriptors-24"
+    ],
+    "technologies": [],
+    "types": [
+      "descriptor"
+    ],
+    "id": "contracting"
+  },
+  {
+    "en": "Shattering",
+    "zh": "破碎",
+    "domains": [
+      "descriptors-24",
+      "descriptors-26"
+    ],
+    "technologies": [],
+    "types": [
+      "descriptor"
+    ],
+    "id": "shattering"
+  },
+  {
+    "en": "Twisting",
+    "zh": "扭曲",
+    "domains": [
+      "descriptors-24"
+    ],
+    "technologies": [],
+    "types": [
+      "descriptor"
+    ],
+    "id": "twisting"
+  },
+  {
+    "en": "Orbiting",
+    "zh": "环绕运行",
+    "domains": [
+      "descriptors-24"
+    ],
+    "technologies": [],
+    "types": [
+      "descriptor"
+    ],
+    "id": "orbiting"
+  },
+  {
+    "en": "Spiraling",
+    "zh": "螺旋运动",
+    "domains": [
+      "descriptors-24"
+    ],
+    "technologies": [],
+    "types": [
+      "descriptor"
+    ],
+    "id": "spiraling"
+  },
+  {
+    "en": "Oscillating",
+    "zh": "往复振荡",
+    "domains": [
+      "descriptors-24"
+    ],
+    "technologies": [],
+    "types": [
+      "descriptor"
+    ],
+    "id": "oscillating"
+  },
+  {
+    "en": "Drifting",
+    "zh": "漂移",
+    "domains": [
+      "descriptors-24"
+    ],
+    "technologies": [],
+    "types": [
+      "descriptor"
+    ],
+    "id": "drifting"
+  },
+  {
+    "en": "Bobbing",
+    "zh": "上下浮动",
+    "domains": [
+      "descriptors-24"
+    ],
+    "technologies": [],
+    "types": [
+      "descriptor"
+    ],
+    "id": "bobbing"
+  },
+  {
+    "en": "Fluttering",
+    "zh": "轻快扑动",
+    "domains": [
+      "descriptors-24"
+    ],
+    "technologies": [],
+    "types": [
+      "descriptor"
+    ],
+    "id": "fluttering"
+  },
+  {
+    "en": "Swirling",
+    "zh": "旋涡般转动",
+    "domains": [
+      "descriptors-24"
+    ],
+    "technologies": [],
+    "types": [
+      "descriptor"
+    ],
+    "id": "swirling"
+  },
+  {
+    "en": "Lurching",
+    "zh": "突然前倾",
+    "domains": [
+      "descriptors-24",
+      "animation-26"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "descriptor",
+      "action"
+    ],
+    "aliases": [
+      "Lurch"
+    ],
+    "id": "lurching"
+  },
+  {
+    "en": "Rippling",
+    "zh": "波纹起伏",
+    "domains": [
+      "descriptors-24"
+    ],
+    "technologies": [],
+    "types": [
+      "descriptor"
+    ],
+    "id": "rippling"
+  },
+  {
+    "en": "Erratic",
+    "zh": "轨迹不定",
+    "domains": [
+      "descriptors-24"
+    ],
+    "technologies": [],
+    "types": [
+      "descriptor"
+    ],
+    "id": "erratic"
+  },
+  {
+    "en": "Accelerating",
+    "zh": "加速",
+    "domains": [
+      "descriptors-24"
+    ],
+    "technologies": [],
+    "types": [
+      "descriptor"
+    ],
+    "id": "accelerating"
+  },
+  {
+    "en": "Decelerating",
+    "zh": "减速",
+    "domains": [
+      "descriptors-24"
+    ],
+    "technologies": [],
+    "types": [
+      "descriptor"
+    ],
+    "id": "decelerating"
+  },
+  {
+    "en": "Pendulous",
+    "zh": "钟摆般摆动",
+    "domains": [
+      "descriptors-24"
+    ],
+    "technologies": [],
+    "types": [
+      "descriptor"
+    ],
+    "id": "pendulous"
+  },
+  {
+    "en": "Cascading",
+    "zh": "倾泻而下",
+    "domains": [
+      "descriptors-24"
+    ],
+    "technologies": [],
+    "types": [
+      "descriptor"
+    ],
+    "id": "cascading"
+  },
+  {
+    "en": "Snappy",
+    "zh": "干脆利落",
+    "domains": [
+      "descriptors-25",
+      "descriptors-32",
+      "descriptors-33"
+    ],
+    "technologies": [],
+    "types": [
+      "descriptor"
+    ],
+    "id": "snappy"
+  },
+  {
+    "en": "Fluid",
+    "zh": "流畅连贯",
+    "domains": [
+      "descriptors-25"
+    ],
+    "technologies": [],
+    "types": [
+      "descriptor"
+    ],
+    "id": "fluid"
+  },
+  {
+    "en": "Choppy",
+    "zh": "断续卡顿",
+    "domains": [
+      "descriptors-25"
+    ],
+    "technologies": [],
+    "types": [
+      "descriptor"
+    ],
+    "id": "choppy"
+  },
+  {
+    "en": "Jerky",
+    "zh": "生硬跳动",
+    "domains": [
+      "descriptors-25"
+    ],
+    "technologies": [],
+    "types": [
+      "descriptor"
+    ],
+    "id": "jerky"
+  },
+  {
+    "en": "Bouncy",
+    "zh": "弹跳感",
+    "domains": [
+      "descriptors-25",
+      "descriptors-32"
+    ],
+    "technologies": [],
+    "types": [
+      "descriptor"
+    ],
+    "id": "bouncy"
+  },
+  {
+    "en": "Springy",
+    "zh": "回弹感",
+    "domains": [
+      "descriptors-25",
+      "descriptors-32"
+    ],
+    "technologies": [],
+    "types": [
+      "descriptor"
+    ],
+    "id": "springy"
+  },
+  {
+    "en": "Restrained",
+    "zh": "克制",
+    "domains": [
+      "descriptors-25"
+    ],
+    "technologies": [],
+    "types": [
+      "descriptor"
+    ],
+    "id": "restrained"
+  },
+  {
+    "en": "Stiff",
+    "zh": "僵硬",
+    "domains": [
+      "descriptors-25"
+    ],
+    "technologies": [],
+    "types": [
+      "descriptor"
+    ],
+    "id": "stiff"
+  },
+  {
+    "en": "Lifelike",
+    "zh": "栩栩如生",
+    "domains": [
+      "descriptors-25"
+    ],
+    "technologies": [],
+    "types": [
+      "descriptor"
+    ],
+    "id": "lifelike"
+  },
+  {
+    "en": "Rubber-limbed",
+    "zh": "四肢像橡皮般伸缩",
+    "domains": [
+      "descriptors-25"
+    ],
+    "technologies": [],
+    "types": [
+      "descriptor"
+    ],
+    "id": "rubber-limbed"
+  },
+  {
+    "en": "Staggered",
+    "zh": "错时启动",
+    "domains": [
+      "descriptors-25"
+    ],
+    "technologies": [],
+    "types": [
+      "descriptor"
+    ],
+    "id": "staggered"
+  },
+  {
+    "en": "Synchronized",
+    "zh": "同步一致",
+    "domains": [
+      "descriptors-25"
+    ],
+    "technologies": [],
+    "types": [
+      "descriptor"
+    ],
+    "id": "synchronized"
+  },
+  {
+    "en": "Stepped",
+    "zh": "阶梯式跳变",
+    "domains": [
+      "descriptors-25"
+    ],
+    "technologies": [],
+    "types": [
+      "descriptor"
+    ],
+    "id": "stepped"
+  },
+  {
+    "en": "Weightless",
+    "zh": "失重感",
+    "domains": [
+      "descriptors-25"
+    ],
+    "technologies": [],
+    "types": [
+      "descriptor"
+    ],
+    "id": "weightless"
+  },
+  {
+    "en": "Explosive",
+    "zh": "爆发式",
+    "domains": [
+      "descriptors-26"
+    ],
+    "technologies": [],
+    "types": [
+      "descriptor"
+    ],
+    "id": "explosive"
+  },
+  {
+    "en": "Billowing",
+    "zh": "翻腾鼓涌",
+    "domains": [
+      "descriptors-26"
+    ],
+    "technologies": [],
+    "types": [
+      "descriptor"
+    ],
+    "id": "billowing"
+  },
+  {
+    "en": "Smoldering",
+    "zh": "闷燃",
+    "domains": [
+      "descriptors-26"
+    ],
+    "technologies": [],
+    "types": [
+      "descriptor"
+    ],
+    "id": "smoldering"
+  },
+  {
+    "en": "Blazing",
+    "zh": "炽烈燃烧",
+    "domains": [
+      "descriptors-26"
+    ],
+    "technologies": [],
+    "types": [
+      "descriptor"
+    ],
+    "id": "blazing"
+  },
+  {
+    "en": "Crackling",
+    "zh": "噼啪迸裂",
+    "domains": [
+      "descriptors-26",
+      "descriptors-28"
+    ],
+    "technologies": [],
+    "types": [
+      "descriptor"
+    ],
+    "id": "crackling"
+  },
+  {
+    "en": "Sparkling",
+    "zh": "火花闪烁",
+    "domains": [
+      "descriptors-26"
+    ],
+    "technologies": [],
+    "types": [
+      "descriptor"
+    ],
+    "id": "sparkling"
+  },
+  {
+    "en": "Sputtering",
+    "zh": "断续喷溅",
+    "domains": [
+      "descriptors-26"
+    ],
+    "technologies": [],
+    "types": [
+      "descriptor"
+    ],
+    "id": "sputtering"
+  },
+  {
+    "en": "Fizzling",
+    "zh": "嘶嘶消散",
+    "domains": [
+      "descriptors-26"
+    ],
+    "technologies": [],
+    "types": [
+      "descriptor"
+    ],
+    "id": "fizzling"
+  },
+  {
+    "en": "Misty",
+    "zh": "薄雾状",
+    "domains": [
+      "descriptors-26"
+    ],
+    "technologies": [],
+    "types": [
+      "descriptor"
+    ],
+    "id": "misty"
+  },
+  {
+    "en": "Smoky",
+    "zh": "烟气缭绕",
+    "domains": [
+      "descriptors-26"
+    ],
+    "technologies": [],
+    "types": [
+      "descriptor"
+    ],
+    "id": "smoky"
+  },
+  {
+    "en": "Fiery",
+    "zh": "烈焰般",
+    "domains": [
+      "descriptors-26"
+    ],
+    "technologies": [],
+    "types": [
+      "descriptor"
+    ],
+    "id": "fiery"
+  },
+  {
+    "en": "Branching",
+    "zh": "树枝状分岔",
+    "domains": [
+      "descriptors-26"
+    ],
+    "technologies": [],
+    "types": [
+      "descriptor"
+    ],
+    "id": "branching"
+  },
+  {
+    "en": "Arcing",
+    "zh": "弧形划过",
+    "domains": [
+      "descriptors-26"
+    ],
+    "technologies": [],
+    "types": [
+      "descriptor"
+    ],
+    "id": "arcing"
+  },
+  {
+    "en": "Trailing",
+    "zh": "拖曳尾迹",
+    "domains": [
+      "descriptors-26"
+    ],
+    "technologies": [],
+    "types": [
+      "descriptor"
+    ],
+    "id": "trailing"
+  },
+  {
+    "en": "Fanning out",
+    "zh": "扇形展开",
+    "domains": [
+      "descriptors-26"
+    ],
+    "technologies": [],
+    "types": [
+      "descriptor"
+    ],
+    "id": "fanning-out"
+  },
+  {
+    "en": "Dissipating",
+    "zh": "逐渐消散",
+    "domains": [
+      "descriptors-26"
+    ],
+    "technologies": [],
+    "types": [
+      "descriptor"
+    ],
+    "id": "dissipating"
+  },
+  {
+    "en": "Coalescing",
+    "zh": "聚结成形",
+    "domains": [
+      "descriptors-26"
+    ],
+    "technologies": [],
+    "types": [
+      "descriptor"
+    ],
+    "id": "coalescing"
+  },
+  {
+    "en": "Disintegrating",
+    "zh": "逐步崩解",
+    "domains": [
+      "descriptors-26"
+    ],
+    "technologies": [],
+    "types": [
+      "descriptor"
+    ],
+    "id": "disintegrating"
+  },
+  {
+    "en": "Erupting",
+    "zh": "喷涌而出",
+    "domains": [
+      "descriptors-26"
+    ],
+    "technologies": [],
+    "types": [
+      "descriptor"
+    ],
+    "id": "erupting"
+  },
+  {
+    "en": "Vortex-like",
+    "zh": "涡旋状",
+    "domains": [
+      "descriptors-26"
+    ],
+    "technologies": [],
+    "types": [
+      "descriptor"
+    ],
+    "id": "vortex-like"
+  },
+  {
+    "en": "Handheld",
+    "zh": "手持感",
+    "domains": [
+      "descriptors-27"
+    ],
+    "technologies": [],
+    "types": [
+      "descriptor"
+    ],
+    "id": "handheld"
+  },
+  {
+    "en": "Locked-off",
+    "zh": "机位固定",
+    "domains": [
+      "descriptors-27"
+    ],
+    "technologies": [],
+    "types": [
+      "descriptor"
+    ],
+    "id": "locked-off"
+  },
+  {
+    "en": "Unsteady",
+    "zh": "晃动不稳",
+    "domains": [
+      "descriptors-27"
+    ],
+    "technologies": [],
+    "types": [
+      "descriptor"
+    ],
+    "id": "unsteady"
+  },
+  {
+    "en": "Sweeping",
+    "zh": "大幅扫过",
+    "domains": [
+      "descriptors-27"
+    ],
+    "technologies": [],
+    "types": [
+      "descriptor"
+    ],
+    "id": "sweeping"
+  },
+  {
+    "en": "Slow push-in",
+    "zh": "缓慢推近",
+    "domains": [
+      "descriptors-27"
+    ],
+    "technologies": [],
+    "types": [
+      "descriptor"
+    ],
+    "id": "slow-push-in"
+  },
+  {
+    "en": "Rapid pullback",
+    "zh": "快速拉远",
+    "domains": [
+      "descriptors-27"
+    ],
+    "technologies": [],
+    "types": [
+      "descriptor"
+    ],
+    "id": "rapid-pullback"
+  },
+  {
+    "en": "Canted",
+    "zh": "倾斜取景",
+    "domains": [
+      "descriptors-27"
+    ],
+    "technologies": [],
+    "types": [
+      "descriptor"
+    ],
+    "id": "canted"
+  },
+  {
+    "en": "Overhead",
+    "zh": "正上方俯拍",
+    "domains": [
+      "descriptors-27"
+    ],
+    "technologies": [],
+    "types": [
+      "descriptor"
+    ],
+    "id": "overhead"
+  },
+  {
+    "en": "Ground-level",
+    "zh": "贴地拍摄",
+    "domains": [
+      "descriptors-27"
+    ],
+    "technologies": [],
+    "types": [
+      "descriptor"
+    ],
+    "id": "ground-level"
+  },
+  {
+    "en": "Intimate close-up",
+    "zh": "亲密特写",
+    "domains": [
+      "descriptors-27"
+    ],
+    "technologies": [],
+    "types": [
+      "descriptor"
+    ],
+    "id": "intimate-close-up"
+  },
+  {
+    "en": "Muffled",
+    "zh": "沉闷不清",
+    "domains": [
+      "descriptors-28"
+    ],
+    "technologies": [],
+    "types": [
+      "descriptor"
+    ],
+    "id": "muffled"
+  },
+  {
+    "en": "Distant",
+    "zh": "遥远",
+    "domains": [
+      "descriptors-28"
+    ],
+    "technologies": [],
+    "types": [
+      "descriptor"
+    ],
+    "id": "distant"
+  },
+  {
+    "en": "Deafening",
+    "zh": "震耳欲聋",
+    "domains": [
+      "descriptors-28"
+    ],
+    "technologies": [],
+    "types": [
+      "descriptor"
+    ],
+    "id": "deafening"
+  },
+  {
+    "en": "Faint",
+    "zh": "微弱",
+    "domains": [
+      "descriptors-28"
+    ],
+    "technologies": [],
+    "types": [
+      "descriptor"
+    ],
+    "id": "faint"
+  },
+  {
+    "en": "Piercing",
+    "zh": "尖锐刺耳",
+    "domains": [
+      "descriptors-28",
+      "descriptors-29"
+    ],
+    "technologies": [],
+    "types": [
+      "descriptor"
+    ],
+    "id": "piercing"
+  },
+  {
+    "en": "Rumbling",
+    "zh": "隆隆作响",
+    "domains": [
+      "descriptors-28"
+    ],
+    "technologies": [],
+    "types": [
+      "descriptor"
+    ],
+    "id": "rumbling"
+  },
+  {
+    "en": "Booming",
+    "zh": "轰鸣",
+    "domains": [
+      "descriptors-28"
+    ],
+    "technologies": [],
+    "types": [
+      "descriptor"
+    ],
+    "id": "booming"
+  },
+  {
+    "en": "Hissing",
+    "zh": "嘶嘶作响",
+    "domains": [
+      "descriptors-28"
+    ],
+    "technologies": [],
+    "types": [
+      "descriptor"
+    ],
+    "id": "hissing"
+  },
+  {
+    "en": "Rustling",
+    "zh": "沙沙作响",
+    "domains": [
+      "descriptors-28"
+    ],
+    "technologies": [],
+    "types": [
+      "descriptor"
+    ],
+    "id": "rustling"
+  },
+  {
+    "en": "Clattering",
+    "zh": "哐当碰撞",
+    "domains": [
+      "descriptors-28"
+    ],
+    "technologies": [],
+    "types": [
+      "descriptor"
+    ],
+    "id": "clattering"
+  },
+  {
+    "en": "Dripping",
+    "zh": "滴答落水",
+    "domains": [
+      "descriptors-28"
+    ],
+    "technologies": [],
+    "types": [
+      "descriptor"
+    ],
+    "id": "dripping"
+  },
+  {
+    "en": "Ringing",
+    "zh": "清脆鸣响",
+    "domains": [
+      "descriptors-28"
+    ],
+    "technologies": [],
+    "types": [
+      "descriptor"
+    ],
+    "id": "ringing"
+  },
+  {
+    "en": "Buzzing",
+    "zh": "嗡嗡作响",
+    "domains": [
+      "descriptors-28"
+    ],
+    "technologies": [],
+    "types": [
+      "descriptor"
+    ],
+    "id": "buzzing"
+  },
+  {
+    "en": "Rattling",
+    "zh": "咔啦作响",
+    "domains": [
+      "descriptors-28"
+    ],
+    "technologies": [],
+    "types": [
+      "descriptor"
+    ],
+    "id": "rattling"
+  },
+  {
+    "en": "Thudding",
+    "zh": "沉闷撞击",
+    "domains": [
+      "descriptors-28"
+    ],
+    "technologies": [],
+    "types": [
+      "descriptor"
+    ],
+    "id": "thudding"
+  },
+  {
+    "en": "Screeching",
+    "zh": "尖厉刺响",
+    "domains": [
+      "descriptors-28"
+    ],
+    "technologies": [],
+    "types": [
+      "descriptor"
+    ],
+    "id": "screeching"
+  }
+]

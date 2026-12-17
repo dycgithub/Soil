@@ -1,0 +1,1122 @@
+[
+  {
+    "en": "Vertex Compression",
+    "zh": "顶点压缩",
+    "domains": [
+      "engine-urp"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "vertex-compression"
+  },
+  {
+    "en": "Mesh API",
+    "zh": "网格接口",
+    "domains": [
+      "engine-urp"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "mesh-api"
+  },
+  {
+    "en": "Mesh.AcquireReadOnlyMeshData",
+    "zh": "网格只读数据获取",
+    "domains": [
+      "engine-urp"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "mesh-acquirereadonlymeshdata"
+  },
+  {
+    "en": "Mesh.ApplyAndDisposeWritableMeshData",
+    "zh": "网格写入数据应用",
+    "domains": [
+      "engine-urp"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "mesh-applyanddisposewritablemeshdata"
+  },
+  {
+    "en": "Graphics.DrawMeshInstanced",
+    "zh": "网格实例绘制",
+    "domains": [
+      "engine-urp"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "graphics-drawmeshinstanced"
+  },
+  {
+    "en": "Graphics.DrawMeshInstancedIndirect",
+    "zh": "间接实例绘制",
+    "domains": [
+      "engine-urp"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "graphics-drawmeshinstancedindirect"
+  },
+  {
+    "en": "Graphics.RenderMesh",
+    "zh": "网格渲染",
+    "domains": [
+      "engine-urp"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "graphics-rendermesh"
+  },
+  {
+    "en": "Graphics.RenderMeshInstanced",
+    "zh": "实例网格渲染",
+    "domains": [
+      "engine-urp"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "graphics-rendermeshinstanced"
+  },
+  {
+    "en": "DrawMeshInstancedProcedural",
+    "zh": "程序化实例绘制",
+    "domains": [
+      "engine-urp"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "drawmeshinstancedprocedural"
+  },
+  {
+    "en": "DrawProcedural",
+    "zh": "程序化绘制",
+    "domains": [
+      "engine-urp"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "drawprocedural"
+  },
+  {
+    "en": "DrawProceduralIndirect",
+    "zh": "间接程序化绘制",
+    "domains": [
+      "engine-urp"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "drawproceduralindirect"
+  },
+  {
+    "en": "BatchRendererGroup",
+    "zh": "批处理渲染器组",
+    "domains": [
+      "engine-urp"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "batchrenderergroup"
+  },
+  {
+    "en": "BatchID",
+    "zh": "批次标识",
+    "domains": [
+      "engine-urp"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "batchid"
+  },
+  {
+    "en": "BatchCullingContext",
+    "zh": "批次剔除上下文",
+    "domains": [
+      "engine-urp"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "batchcullingcontext"
+  },
+  {
+    "en": "BatchDrawCommand",
+    "zh": "批次绘制命令",
+    "domains": [
+      "engine-urp"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "batchdrawcommand"
+  },
+  {
+    "en": "BatchFilterSettings",
+    "zh": "批次过滤设置",
+    "domains": [
+      "engine-urp"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "batchfiltersettings"
+  },
+  {
+    "en": "MaterialProperty",
+    "zh": "材质属性",
+    "domains": [
+      "engine-urp"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "materialproperty"
+  },
+  {
+    "en": "Material Keyword",
+    "zh": "材质关键字",
+    "domains": [
+      "engine-urp"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "material-keyword"
+  },
+  {
+    "en": "Material Pass",
+    "zh": "材质通道",
+    "domains": [
+      "engine-urp"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "material-pass"
+  },
+  {
+    "en": "Material Subshader",
+    "zh": "材质子着色器",
+    "domains": [
+      "engine-urp"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "material-subshader"
+  },
+  {
+    "en": "Material Render Queue",
+    "zh": "材质渲染队列",
+    "domains": [
+      "engine-urp"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "material-render-queue"
+  },
+  {
+    "en": "Opaque Queue",
+    "zh": "不透明队列",
+    "domains": [
+      "engine-urp"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "opaque-queue"
+  },
+  {
+    "en": "Transparent Queue",
+    "zh": "透明队列",
+    "domains": [
+      "engine-urp"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "transparent-queue"
+  },
+  {
+    "en": "Alpha Clipping",
+    "zh": "Alpha裁剪",
+    "domains": [
+      "engine-urp"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "alpha-clipping"
+  },
+  {
+    "en": "Surface Type",
+    "zh": "表面类型",
+    "domains": [
+      "engine-urp"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "surface-type"
+  },
+  {
+    "en": "Blend Mode",
+    "zh": "混合模式",
+    "domains": [
+      "engine-urp"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "blend-mode"
+  },
+  {
+    "en": "Stencil State",
+    "zh": "模板状态",
+    "domains": [
+      "engine-urp"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "stencil-state"
+  },
+  {
+    "en": "Color Mask",
+    "zh": "颜色掩码",
+    "domains": [
+      "engine-urp"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "color-mask"
+  },
+  {
+    "en": "Depth Priming",
+    "zh": "深度预填充",
+    "domains": [
+      "engine-urp"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "depth-priming"
+  },
+  {
+    "en": "Depth Texture",
+    "zh": "深度纹理",
+    "domains": [
+      "engine-urp"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "depth-texture"
+  },
+  {
+    "en": "Opaque Texture",
+    "zh": "不透明纹理",
+    "domains": [
+      "engine-urp"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "opaque-texture"
+  },
+  {
+    "en": "Camera Depth Texture",
+    "zh": "摄像机深度纹理",
+    "domains": [
+      "engine-urp"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "camera-depth-texture"
+  },
+  {
+    "en": "Motion Vector Pass",
+    "zh": "运动矢量通道",
+    "domains": [
+      "engine-urp"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "motion-vector-pass"
+  },
+  {
+    "en": "Normal Texture",
+    "zh": "法线纹理",
+    "domains": [
+      "engine-urp"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "normal-texture"
+  },
+  {
+    "en": "Shadow Caster",
+    "zh": "阴影投射器",
+    "domains": [
+      "engine-urp"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "shadow-caster"
+  },
+  {
+    "en": "Main Light",
+    "zh": "主光源",
+    "domains": [
+      "engine-urp"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "main-light"
+  },
+  {
+    "en": "Additional Light",
+    "zh": "附加光源",
+    "domains": [
+      "engine-urp"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "additional-light"
+  },
+  {
+    "en": "Probe Volume",
+    "zh": "探针体积",
+    "domains": [
+      "engine-urp"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "probe-volume"
+  },
+  {
+    "en": "Decal Projector",
+    "zh": "贴花投影器",
+    "domains": [
+      "engine-urp"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "decal-projector"
+  },
+  {
+    "en": "Decal Layer",
+    "zh": "贴花层",
+    "domains": [
+      "engine-urp"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "decal-layer"
+  },
+  {
+    "en": "Rendering Layer",
+    "zh": "渲染层",
+    "domains": [
+      "engine-urp"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "rendering-layer"
+  },
+  {
+    "en": "Full Screen Pass",
+    "zh": "全屏通道",
+    "domains": [
+      "engine-urp"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "full-screen-pass"
+  },
+  {
+    "en": "Blitter",
+    "zh": "图像拷贝器",
+    "domains": [
+      "engine-urp"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "blitter"
+  },
+  {
+    "en": "Core RP Library",
+    "zh": "核心渲染管线库",
+    "domains": [
+      "engine-urp"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "core-rp-library"
+  },
+  {
+    "en": "Volume System",
+    "zh": "体积系统",
+    "domains": [
+      "engine-urp"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "volume-system"
+  },
+  {
+    "en": "Volume Parameter",
+    "zh": "体积参数",
+    "domains": [
+      "engine-urp"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "volume-parameter"
+  },
+  {
+    "en": "Volume Override",
+    "zh": "体积覆盖",
+    "domains": [
+      "engine-urp"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "volume-override"
+  },
+  {
+    "en": "Color Adjustments",
+    "zh": "颜色调整",
+    "domains": [
+      "engine-urp"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "color-adjustments"
+  },
+  {
+    "en": "Panini Projection",
+    "zh": "帕尼尼投影",
+    "domains": [
+      "engine-urp"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "panini-projection"
+  },
+  {
+    "en": "Color Curves",
+    "zh": "色彩曲线",
+    "domains": [
+      "engine-urp"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "color-curves"
+  },
+  {
+    "en": "Wheel Collider",
+    "zh": "车轮碰撞体",
+    "domains": [
+      "engine-component"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "wheel-collider"
+  },
+  {
+    "en": "Physic Material",
+    "zh": "物理材质资源",
+    "domains": [
+      "engine-component"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "physic-material"
+  },
+  {
+    "en": "Physics.IgnoreCollision",
+    "zh": "忽略碰撞",
+    "domains": [
+      "engine-component"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "physics-ignorecollision"
+  },
+  {
+    "en": "Physics.IgnoreLayerCollision",
+    "zh": "忽略层碰撞",
+    "domains": [
+      "engine-component"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "physics-ignorelayercollision"
+  },
+  {
+    "en": "Physics.OverlapBox",
+    "zh": "盒重叠检测",
+    "domains": [
+      "engine-component"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "physics-overlapbox"
+  },
+  {
+    "en": "Physics.OverlapSphere",
+    "zh": "球重叠检测",
+    "domains": [
+      "engine-component"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "physics-overlapsphere"
+  },
+  {
+    "en": "Physics.OverlapCapsule",
+    "zh": "胶囊重叠检测",
+    "domains": [
+      "engine-component"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "physics-overlapcapsule"
+  },
+  {
+    "en": "Physics.SphereCast",
+    "zh": "球体投射",
+    "domains": [
+      "engine-component"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "physics-spherecast"
+  },
+  {
+    "en": "Physics.BoxCast",
+    "zh": "盒体投射",
+    "domains": [
+      "engine-component"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "physics-boxcast"
+  },
+  {
+    "en": "Physics.CapsuleCast",
+    "zh": "胶囊投射",
+    "domains": [
+      "engine-component"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "physics-capsulecast"
+  },
+  {
+    "en": "Physics.Linecast",
+    "zh": "线段检测",
+    "domains": [
+      "engine-component"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "physics-linecast"
+  },
+  {
+    "en": "Physics.RaycastNonAlloc",
+    "zh": "非分配射线检测",
+    "domains": [
+      "engine-component"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "physics-raycastnonalloc"
+  },
+  {
+    "en": "RaycastHit2D",
+    "zh": "二维射线命中",
+    "domains": [
+      "engine-component"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "raycasthit2d"
+  },
+  {
+    "en": "ContactFilter2D",
+    "zh": "二维接触过滤器",
+    "domains": [
+      "engine-component"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "contactfilter2d"
+  },
+  {
+    "en": "Collision",
+    "zh": "碰撞信息",
+    "domains": [
+      "engine-component"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "collision"
+  },
+  {
+    "en": "Collision2D",
+    "zh": "二维碰撞信息",
+    "domains": [
+      "engine-component"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "collision2d"
+  },
+  {
+    "en": "CharacterJoint",
+    "zh": "角色关节",
+    "domains": [
+      "engine-component"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "characterjoint"
+  },
+  {
+    "en": "ArticulationBody",
+    "zh": "关节刚体",
+    "domains": [
+      "engine-component"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "articulationbody"
+  },
+  {
+    "en": "ArticulationDrive",
+    "zh": "关节驱动",
+    "domains": [
+      "engine-component"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "articulationdrive"
+  },
+  {
+    "en": "ArticulationReducedSpace",
+    "zh": "关节约化空间",
+    "domains": [
+      "engine-component"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "articulationreducedspace"
+  },
+  {
+    "en": "Cloth",
+    "zh": "布料组件",
+    "domains": [
+      "engine-component"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "cloth"
+  },
+  {
+    "en": "WindZone",
+    "zh": "风区",
+    "domains": [
+      "engine-component"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "windzone"
+  },
+  {
+    "en": "Terrain",
+    "zh": "地形组件",
+    "domains": [
+      "engine-component"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "terrain"
+  },
+  {
+    "en": "TerrainData",
+    "zh": "地形数据",
+    "domains": [
+      "engine-component"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "terraindata"
+  },
+  {
+    "en": "Terrain Collider Data",
+    "zh": "地形碰撞数据",
+    "domains": [
+      "engine-component"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "terrain-collider-data"
+  },
+  {
+    "en": "NavMeshModifier",
+    "zh": "导航网格修改器",
+    "domains": [
+      "engine-component"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "navmeshmodifier"
+  },
+  {
+    "en": "NavMeshModifierVolume",
+    "zh": "导航网格修改体积",
+    "domains": [
+      "engine-component"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "navmeshmodifiervolume"
+  },
+  {
+    "en": "NavMeshLink",
+    "zh": "导航网格链接",
+    "domains": [
+      "engine-component"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "navmeshlink"
+  },
+  {
+    "en": "NavMeshQuery",
+    "zh": "导航网格查询",
+    "domains": [
+      "engine-component"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "navmeshquery"
+  },
+  {
+    "en": "NavMeshPath",
+    "zh": "导航网格路径",
+    "domains": [
+      "engine-component"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "navmeshpath"
+  }
+]

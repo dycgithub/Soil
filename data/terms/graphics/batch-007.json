@@ -1,0 +1,1249 @@
+[
+  {
+    "en": "Height Blending",
+    "zh": "高度混合",
+    "domains": [
+      "graphics-20"
+    ],
+    "technologies": [
+      "shader",
+      "procedural-generation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "height-blending"
+  },
+  {
+    "en": "Curvature Mask",
+    "zh": "曲率遮罩",
+    "domains": [
+      "graphics-20"
+    ],
+    "technologies": [
+      "shader",
+      "procedural-generation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "curvature-mask"
+  },
+  {
+    "en": "Gradient Mapping",
+    "zh": "渐变映射",
+    "domains": [
+      "graphics-20"
+    ],
+    "technologies": [
+      "shader",
+      "procedural-generation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "gradient-mapping"
+  },
+  {
+    "en": "Checkerboard Pattern",
+    "zh": "棋盘格图案",
+    "domains": [
+      "graphics-20"
+    ],
+    "technologies": [
+      "shader",
+      "procedural-generation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "checkerboard-pattern"
+  },
+  {
+    "en": "Brick Pattern",
+    "zh": "砖墙图案",
+    "domains": [
+      "graphics-20"
+    ],
+    "technologies": [
+      "shader",
+      "procedural-generation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "brick-pattern"
+  },
+  {
+    "en": "Marbling",
+    "zh": "大理石纹",
+    "domains": [
+      "graphics-20",
+      "descriptors-12"
+    ],
+    "technologies": [
+      "shader",
+      "procedural-generation"
+    ],
+    "types": [
+      "technique",
+      "descriptor"
+    ],
+    "aliases": [
+      "Marbled"
+    ],
+    "id": "marbling-2"
+  },
+  {
+    "en": "Voronoi Texture",
+    "zh": "沃罗诺伊纹理",
+    "domains": [
+      "graphics-20"
+    ],
+    "technologies": [
+      "shader",
+      "procedural-generation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "voronoi-texture"
+  },
+  {
+    "en": "Wave Texture",
+    "zh": "波纹纹理",
+    "domains": [
+      "graphics-20"
+    ],
+    "technologies": [
+      "shader",
+      "procedural-generation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "wave-texture"
+  },
+  {
+    "en": "Line Integral Convolution",
+    "zh": "线积分卷积",
+    "domains": [
+      "graphics-20"
+    ],
+    "technologies": [
+      "shader",
+      "procedural-generation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "line-integral-convolution"
+  },
+  {
+    "en": "Microfacet Model",
+    "zh": "微表面模型",
+    "domains": [
+      "graphics-21",
+      "graphics-pbr"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "microfacet-model"
+  },
+  {
+    "en": "Fresnel Equations",
+    "zh": "菲涅尔方程",
+    "domains": [
+      "graphics-21",
+      "graphics-pbr",
+      "graphics-11"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "fresnel-equations"
+  },
+  {
+    "en": "Schlick's Approximation",
+    "zh": "施利克近似",
+    "domains": [
+      "graphics-21",
+      "graphics-pbr",
+      "graphics-11"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "schlick-s-approximation"
+  },
+  {
+    "en": "GGX Distribution",
+    "zh": "GGX分布",
+    "domains": [
+      "graphics-21",
+      "graphics-pbr"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "ggx-distribution"
+  },
+  {
+    "en": "Beckmann Distribution",
+    "zh": "贝克曼分布",
+    "domains": [
+      "graphics-21"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "beckmann-distribution"
+  },
+  {
+    "en": "Normal Distribution Function",
+    "zh": "法线分布函数",
+    "domains": [
+      "graphics-21",
+      "graphics-pbr"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "normal-distribution-function"
+  },
+  {
+    "en": "Smith Masking-Shadowing Function",
+    "zh": "史密斯遮蔽阴影函数",
+    "domains": [
+      "graphics-21"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "smith-masking-shadowing-function"
+  },
+  {
+    "en": "Bidirectional Reflectance Distribution Function",
+    "zh": "双向反射分布函数",
+    "domains": [
+      "graphics-21"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "model"
+    ],
+    "aliases": [
+      "BRDF"
+    ],
+    "id": "bidirectional-reflectance-distribution-function"
+  },
+  {
+    "en": "Bidirectional Transmittance Distribution Function",
+    "zh": "双向透射分布函数",
+    "domains": [
+      "graphics-21"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "model"
+    ],
+    "aliases": [
+      "BTDF"
+    ],
+    "id": "bidirectional-transmittance-distribution-function"
+  },
+  {
+    "en": "Bidirectional Scattering Distribution Function",
+    "zh": "双向散射分布函数",
+    "domains": [
+      "graphics-21",
+      "graphics-bsdf"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "model"
+    ],
+    "aliases": [
+      "BSDF"
+    ],
+    "id": "bidirectional-scattering-distribution-function"
+  },
+  {
+    "en": "Disney Principled BRDF",
+    "zh": "迪士尼原则化双向反射分布函数",
+    "domains": [
+      "graphics-21"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "disney-principled-brdf"
+  },
+  {
+    "en": "Subsurface Scattering",
+    "zh": "次表面散射",
+    "domains": [
+      "graphics-21",
+      "graphics-shader-effects"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "model"
+    ],
+    "aliases": [
+      "SSS"
+    ],
+    "id": "subsurface-scattering"
+  },
+  {
+    "en": "Dipole Diffusion Model",
+    "zh": "偶极扩散模型",
+    "domains": [
+      "graphics-21"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "dipole-diffusion-model"
+  },
+  {
+    "en": "Random Walk Subsurface Scattering",
+    "zh": "随机游走次表面散射",
+    "domains": [
+      "graphics-21"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "random-walk-subsurface-scattering"
+  },
+  {
+    "en": "Thin-Film Interference",
+    "zh": "薄膜干涉",
+    "domains": [
+      "graphics-21"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "thin-film-interference"
+  },
+  {
+    "en": "Anisotropic Reflection",
+    "zh": "各向异性反射",
+    "domains": [
+      "graphics-21"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "anisotropic-reflection"
+  },
+  {
+    "en": "Hair Shading",
+    "zh": "毛发着色",
+    "domains": [
+      "graphics-21"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "hair-shading"
+  },
+  {
+    "en": "Cloth Shading",
+    "zh": "布料着色",
+    "domains": [
+      "graphics-21"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "cloth-shading"
+  },
+  {
+    "en": "Clear Coat",
+    "zh": "透明涂层",
+    "domains": [
+      "graphics-21"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "clear-coat"
+  },
+  {
+    "en": "Sheen",
+    "zh": "绒光",
+    "domains": [
+      "graphics-21"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "sheen"
+  },
+  {
+    "en": "Cel Shading",
+    "zh": "赛璐璐着色",
+    "domains": [
+      "graphics-22",
+      "graphics-npr",
+      "descriptors-19",
+      "gamedesign-32",
+      "graphics-69"
+    ],
+    "technologies": [
+      "rendering",
+      "shader"
+    ],
+    "types": [
+      "technique",
+      "descriptor",
+      "game-tag"
+    ],
+    "aliases": [
+      "Toon Shading",
+      "Cel-shaded"
+    ],
+    "id": "cel-shading"
+  },
+  {
+    "en": "Ramp Shading",
+    "zh": "色阶映射着色",
+    "domains": [
+      "graphics-22",
+      "graphics-npr",
+      "graphics-69"
+    ],
+    "technologies": [
+      "rendering",
+      "shader"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "ramp-shading"
+  },
+  {
+    "en": "Inverted Hull",
+    "zh": "反向外壳描边",
+    "domains": [
+      "graphics-22",
+      "graphics-npr",
+      "graphics-69"
+    ],
+    "technologies": [
+      "rendering",
+      "shader"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "inverted-hull"
+  },
+  {
+    "en": "Gooch Shading",
+    "zh": "古奇着色",
+    "domains": [
+      "graphics-22",
+      "graphics-npr",
+      "graphics-69"
+    ],
+    "technologies": [
+      "rendering",
+      "shader"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "gooch-shading"
+  },
+  {
+    "en": "Painterly Rendering",
+    "zh": "绘画式渲染",
+    "domains": [
+      "graphics-22",
+      "graphics-npr",
+      "graphics-69"
+    ],
+    "technologies": [
+      "rendering",
+      "shader"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "painterly-rendering"
+  },
+  {
+    "en": "Watercolor Rendering",
+    "zh": "水彩渲染",
+    "domains": [
+      "graphics-22",
+      "graphics-npr",
+      "graphics-69"
+    ],
+    "technologies": [
+      "rendering",
+      "shader"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "watercolor-rendering"
+  },
+  {
+    "en": "Pencil Sketch Rendering",
+    "zh": "铅笔素描渲染",
+    "domains": [
+      "graphics-22",
+      "graphics-npr",
+      "graphics-69"
+    ],
+    "technologies": [
+      "rendering",
+      "shader"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "pencil-sketch-rendering"
+  },
+  {
+    "en": "Silhouette Extraction",
+    "zh": "剪影提取",
+    "domains": [
+      "graphics-22",
+      "graphics-npr",
+      "graphics-69"
+    ],
+    "technologies": [
+      "rendering",
+      "shader"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "silhouette-extraction"
+  },
+  {
+    "en": "Suggestive Contours",
+    "zh": "暗示轮廓",
+    "domains": [
+      "graphics-22",
+      "graphics-npr",
+      "graphics-69"
+    ],
+    "technologies": [
+      "rendering",
+      "shader"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "suggestive-contours"
+  },
+  {
+    "en": "Tonal Art Maps",
+    "zh": "色调艺术贴图",
+    "domains": [
+      "graphics-22",
+      "graphics-npr",
+      "graphics-69"
+    ],
+    "technologies": [
+      "rendering",
+      "shader"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "tonal-art-maps"
+  },
+  {
+    "en": "Ordered Dithering",
+    "zh": "有序抖色",
+    "domains": [
+      "graphics-22",
+      "graphics-npr",
+      "graphics-69"
+    ],
+    "technologies": [
+      "rendering",
+      "shader"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "ordered-dithering"
+  },
+  {
+    "en": "Floyd-Steinberg Dithering",
+    "zh": "弗洛伊德–斯坦伯格抖色",
+    "domains": [
+      "graphics-22",
+      "graphics-npr",
+      "graphics-69"
+    ],
+    "technologies": [
+      "rendering",
+      "shader"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "floyd-steinberg-dithering"
+  },
+  {
+    "en": "Palette Mapping",
+    "zh": "调色板映射",
+    "domains": [
+      "graphics-22",
+      "graphics-npr",
+      "graphics-69"
+    ],
+    "technologies": [
+      "rendering",
+      "shader"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "palette-mapping"
+  },
+  {
+    "en": "Color Quantization",
+    "zh": "颜色量化",
+    "domains": [
+      "graphics-22",
+      "graphics-npr",
+      "graphics-69"
+    ],
+    "technologies": [
+      "rendering",
+      "shader"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "color-quantization"
+  },
+  {
+    "en": "Vertex Snapping",
+    "zh": "顶点吸附",
+    "domains": [
+      "graphics-22",
+      "graphics-npr",
+      "graphics-69"
+    ],
+    "technologies": [
+      "rendering",
+      "shader"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "vertex-snapping"
+  },
+  {
+    "en": "Affine Texture Mapping",
+    "zh": "仿射纹理映射",
+    "domains": [
+      "graphics-22",
+      "graphics-npr",
+      "graphics-69"
+    ],
+    "technologies": [
+      "rendering",
+      "shader"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "affine-texture-mapping"
+  },
+  {
+    "en": "Kuwahara Filter",
+    "zh": "桑原滤波",
+    "domains": [
+      "graphics-22",
+      "graphics-npr",
+      "graphics-69"
+    ],
+    "technologies": [
+      "rendering",
+      "shader"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "kuwahara-filter"
+  },
+  {
+    "en": "Edge Detection",
+    "zh": "边缘检测",
+    "domains": [
+      "graphics-22",
+      "graphics-npr",
+      "graphics-23",
+      "graphics-69"
+    ],
+    "technologies": [
+      "rendering",
+      "shader"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "edge-detection"
+  },
+  {
+    "en": "Sobel Operator",
+    "zh": "索贝尔算子",
+    "domains": [
+      "graphics-22",
+      "graphics-npr",
+      "graphics-69",
+      "graphics-67"
+    ],
+    "technologies": [
+      "rendering",
+      "shader"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "sobel-operator"
+  },
+  {
+    "en": "Canny Edge Detector",
+    "zh": "坎尼边缘检测器",
+    "domains": [
+      "graphics-22",
+      "graphics-npr",
+      "graphics-69"
+    ],
+    "technologies": [
+      "rendering",
+      "shader"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "canny-edge-detector"
+  },
+  {
+    "en": "Non-Photorealistic Rendering",
+    "zh": "非真实感渲染",
+    "domains": [
+      "graphics-npr",
+      "graphics-69"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "NPR"
+    ],
+    "id": "non-photorealistic-rendering"
+  },
+  {
+    "en": "Physically Based Rendering",
+    "zh": "基于物理的渲染",
+    "domains": [
+      "graphics-pbr"
+    ],
+    "technologies": [
+      "rendering",
+      "pbr"
+    ],
+    "types": [
+      "technique"
+    ],
+    "aliases": [
+      "PBR"
+    ],
+    "id": "physically-based-rendering"
+  },
+  {
+    "en": "Metallic-Roughness Workflow",
+    "zh": "金属度粗糙度工作流",
+    "domains": [
+      "graphics-pbr"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "metallic-roughness-workflow"
+  },
+  {
+    "en": "Specular-Glossiness Workflow",
+    "zh": "镜面反射光泽度工作流",
+    "domains": [
+      "graphics-pbr"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "specular-glossiness-workflow"
+  },
+  {
+    "en": "Image-Based Lighting",
+    "zh": "基于图像的光照",
+    "domains": [
+      "graphics-pbr"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "aliases": [
+      "IBL"
+    ],
+    "id": "image-based-lighting"
+  },
+  {
+    "en": "Split-Sum Approximation",
+    "zh": "分裂求和近似",
+    "domains": [
+      "graphics-pbr"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "split-sum-approximation"
+  },
+  {
+    "en": "Environment Map Prefiltering",
+    "zh": "环境贴图预过滤",
+    "domains": [
+      "graphics-pbr"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "environment-map-prefiltering"
+  },
+  {
+    "en": "Diffuse Irradiance Convolution",
+    "zh": "漫反射辐照度卷积",
+    "domains": [
+      "graphics-pbr"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "diffuse-irradiance-convolution"
+  },
+  {
+    "en": "Energy Compensation",
+    "zh": "能量补偿",
+    "domains": [
+      "graphics-pbr"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "energy-compensation"
+  },
+  {
+    "en": "Linear Workflow",
+    "zh": "线性工作流",
+    "domains": [
+      "graphics-pbr"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "linear-workflow"
+  },
+  {
+    "en": "Gamma Correction",
+    "zh": "伽马校正",
+    "domains": [
+      "graphics-pbr"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "gamma-correction"
+  },
+  {
+    "en": "Albedo",
+    "zh": "反照率",
+    "domains": [
+      "graphics-pbr",
+      "meteorology"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "albedo"
+  },
+  {
+    "en": "Base Color",
+    "zh": "基础色",
+    "domains": [
+      "graphics-pbr"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "base-color"
+  },
+  {
+    "en": "Metallic",
+    "zh": "金属度",
+    "domains": [
+      "graphics-pbr"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "metallic-2"
+  },
+  {
+    "en": "Roughness",
+    "zh": "粗糙度",
+    "domains": [
+      "graphics-pbr"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "roughness"
+  },
+  {
+    "en": "Glossiness",
+    "zh": "光泽度",
+    "domains": [
+      "graphics-pbr"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "glossiness"
+  },
+  {
+    "en": "Anisotropy",
+    "zh": "各向异性",
+    "domains": [
+      "graphics-pbr"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "anisotropy"
+  },
+  {
+    "en": "Opacity",
+    "zh": "不透明度",
+    "domains": [
+      "graphics-pbr"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "opacity"
+  },
+  {
+    "en": "Emissive Color",
+    "zh": "自发光颜色",
+    "domains": [
+      "graphics-pbr"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "emissive-color"
+  },
+  {
+    "en": "Normal Incidence Reflectance",
+    "zh": "法向入射反射率",
+    "domains": [
+      "graphics-pbr"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "normal-incidence-reflectance"
+  },
+  {
+    "en": "Motion Blur",
+    "zh": "运动模糊",
+    "domains": [
+      "graphics-23",
+      "graphics-shader-effects"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "motion-blur"
+  },
+  {
+    "en": "Radial Blur",
+    "zh": "径向模糊",
+    "domains": [
+      "graphics-23",
+      "graphics-shader-effects"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "radial-blur"
+  },
+  {
+    "en": "Zoom Blur",
+    "zh": "缩放模糊",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "zoom-blur"
+  },
+  {
+    "en": "Directional Blur",
+    "zh": "方向模糊",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "directional-blur"
+  },
+  {
+    "en": "Film Grain",
+    "zh": "胶片颗粒",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "film-grain"
+  },
+  {
+    "en": "Lens Distortion",
+    "zh": "镜头畸变",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "lens-distortion"
+  },
+  {
+    "en": "Posterization",
+    "zh": "色调分离",
+    "domains": [
+      "graphics-23",
+      "graphics-shader-effects",
+      "descriptors-19"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "visual-effect",
+      "descriptor"
+    ],
+    "aliases": [
+      "Posterized"
+    ],
+    "id": "posterization"
+  },
+  {
+    "en": "Solarization",
+    "zh": "中途曝光效果",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "solarization"
+  },
+  {
+    "en": "Sepia",
+    "zh": "棕褐色调",
+    "domains": [
+      "graphics-23",
+      "descriptors-10"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "visual-effect",
+      "descriptor"
+    ],
+    "id": "sepia"
+  },
+  {
+    "en": "Tilt-Shift",
+    "zh": "移轴效果",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "tilt-shift"
+  },
+  {
+    "en": "Datamoshing",
+    "zh": "数据错帧效果",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "datamoshing"
+  }
+]

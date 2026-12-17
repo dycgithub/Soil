@@ -1,0 +1,1122 @@
+[
+  {
+    "en": "Anim Node Blend Space",
+    "zh": "混合空间节点",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "anim-node-blend-space"
+  },
+  {
+    "en": "Anim Node Layered Blend Per Bone",
+    "zh": "按骨骼分层混合节点",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "anim-node-layered-blend-per-bone"
+  },
+  {
+    "en": "Anim Node Slot",
+    "zh": "插槽节点",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "anim-node-slot"
+  },
+  {
+    "en": "Anim Node Montage",
+    "zh": "蒙太奇节点",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "anim-node-montage"
+  },
+  {
+    "en": "Anim Node Blend List",
+    "zh": "混合列表节点",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "anim-node-blend-list"
+  },
+  {
+    "en": "Anim Node Aim Offset",
+    "zh": "瞄准偏移节点",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "anim-node-aim-offset"
+  },
+  {
+    "en": "Anim Node Linked Anim Graph",
+    "zh": "链接动画图节点",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "anim-node-linked-anim-graph"
+  },
+  {
+    "en": "Anim Node Save Cached Pose",
+    "zh": "保存缓存姿势节点",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "anim-node-save-cached-pose"
+  },
+  {
+    "en": "Anim Node Use Cached Pose",
+    "zh": "使用缓存姿势节点",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "anim-node-use-cached-pose"
+  },
+  {
+    "en": "Anim Notify State",
+    "zh": "动画通知状态",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "anim-notify-state"
+  },
+  {
+    "en": "Anim Composite",
+    "zh": "动画合成",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "anim-composite"
+  },
+  {
+    "en": "Blend Space 1D",
+    "zh": "一维混合空间",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "blend-space-1d"
+  },
+  {
+    "en": "Animation Blueprint Class",
+    "zh": "动画蓝图类",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "animation-blueprint-class"
+  },
+  {
+    "en": "Animation Blueprint Interface",
+    "zh": "动画蓝图接口",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "animation-blueprint-interface"
+  },
+  {
+    "en": "Animation Layer Interface",
+    "zh": "动画层接口",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "animation-layer-interface"
+  },
+  {
+    "en": "Linked Anim Layer",
+    "zh": "链接动画层",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "linked-anim-layer"
+  },
+  {
+    "en": "Slot Animation",
+    "zh": "插槽动画",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "slot-animation"
+  },
+  {
+    "en": "Montage Notify",
+    "zh": "蒙太奇通知",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "montage-notify"
+  },
+  {
+    "en": "Root Motion Modifier",
+    "zh": "根运动修改器",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "root-motion-modifier"
+  },
+  {
+    "en": "Root Motion Source",
+    "zh": "根运动源",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "root-motion-source"
+  },
+  {
+    "en": "Root Motion Constant Force",
+    "zh": "根运动恒力",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "root-motion-constant-force"
+  },
+  {
+    "en": "Root Motion Jump Force",
+    "zh": "根运动跳跃力",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "root-motion-jump-force"
+  },
+  {
+    "en": "Root Motion Move To Force",
+    "zh": "根运动移动力",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "root-motion-move-to-force"
+  },
+  {
+    "en": "Root Motion Radial Force",
+    "zh": "根运动径向力",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "root-motion-radial-force"
+  },
+  {
+    "en": "Control Rig",
+    "zh": "控制绑定",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "control-rig"
+  },
+  {
+    "en": "Control Rig Graph",
+    "zh": "控制绑定图",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "control-rig-graph"
+  },
+  {
+    "en": "Control Rig Unit",
+    "zh": "控制绑定单元",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "control-rig-unit"
+  },
+  {
+    "en": "Control Rig Hierarchy",
+    "zh": "控制绑定层级",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "control-rig-hierarchy"
+  },
+  {
+    "en": "Control Rig Element",
+    "zh": "控制绑定元素",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "control-rig-element"
+  },
+  {
+    "en": "Control Rig Control",
+    "zh": "控制绑定控制器",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "control-rig-control"
+  },
+  {
+    "en": "Control Rig Space",
+    "zh": "控制绑定空间",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "control-rig-space"
+  },
+  {
+    "en": "Control Rig Pose",
+    "zh": "控制绑定姿势",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "control-rig-pose"
+  },
+  {
+    "en": "Control Rig Solver",
+    "zh": "控制绑定求解器",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "control-rig-solver"
+  },
+  {
+    "en": "RigVM",
+    "zh": "绑定虚拟机",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "rigvm"
+  },
+  {
+    "en": "RigVM Graph",
+    "zh": "绑定虚拟机图",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "rigvm-graph"
+  },
+  {
+    "en": "RigVM Unit",
+    "zh": "绑定虚拟机单元",
+    "domains": [
+      "engine-gameplay-ability-system"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "rigvm-unit"
+  },
+  {
+    "en": "PCG Volume",
+    "zh": "PCG体积",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "pcg-volume"
+  },
+  {
+    "en": "PCG Point",
+    "zh": "PCG点",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "pcg-point"
+  },
+  {
+    "en": "PCG Param Data",
+    "zh": "PCG参数数据",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "pcg-param-data"
+  },
+  {
+    "en": "PCG Tagged Data",
+    "zh": "PCG标签数据",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "pcg-tagged-data"
+  },
+  {
+    "en": "PCG Execution State",
+    "zh": "PCG执行状态",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "pcg-execution-state"
+  },
+  {
+    "en": "PCG Bounds",
+    "zh": "PCG边界",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "pcg-bounds"
+  },
+  {
+    "en": "PCG Grid",
+    "zh": "PCG网格",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "pcg-grid"
+  },
+  {
+    "en": "PCG Landscape",
+    "zh": "PCG地形",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "pcg-landscape"
+  },
+  {
+    "en": "PCG Spline",
+    "zh": "PCG样条",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "pcg-spline"
+  },
+  {
+    "en": "PCG Volume Sampler",
+    "zh": "PCG体积采样器",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "pcg-volume-sampler"
+  },
+  {
+    "en": "PCG Surface Sampler",
+    "zh": "PCG表面采样器",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "pcg-surface-sampler"
+  },
+  {
+    "en": "PCG Spline Sampler",
+    "zh": "PCG样条采样器",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "pcg-spline-sampler"
+  },
+  {
+    "en": "PCG Landscape Sampler",
+    "zh": "PCG地形采样器",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "pcg-landscape-sampler"
+  },
+  {
+    "en": "PCG Mesh Sampler",
+    "zh": "PCG网格采样器",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "pcg-mesh-sampler"
+  },
+  {
+    "en": "PCG Texture Sampler",
+    "zh": "PCG纹理采样器",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "pcg-texture-sampler"
+  },
+  {
+    "en": "PCG World Ray Hit",
+    "zh": "PCG世界射线命中",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "pcg-world-ray-hit"
+  },
+  {
+    "en": "PCG Projection",
+    "zh": "PCG投影",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "pcg-projection"
+  },
+  {
+    "en": "PCG Projection Data",
+    "zh": "PCG投影数据",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "pcg-projection-data"
+  },
+  {
+    "en": "PCG Transform Points",
+    "zh": "PCG变换点",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "pcg-transform-points"
+  },
+  {
+    "en": "PCG Copy Points",
+    "zh": "PCG复制点",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "pcg-copy-points"
+  },
+  {
+    "en": "PCG Transform Points Node",
+    "zh": "PCG变换点节点",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "pcg-transform-points-node"
+  },
+  {
+    "en": "PCG Filter By Attribute",
+    "zh": "按属性过滤PCG",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "pcg-filter-by-attribute"
+  },
+  {
+    "en": "PCG Filter By Tag",
+    "zh": "按标签过滤PCG",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "pcg-filter-by-tag"
+  },
+  {
+    "en": "PCG Density Filter",
+    "zh": "密度过滤器",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "pcg-density-filter"
+  },
+  {
+    "en": "PCG Attribute Noise",
+    "zh": "属性噪声",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "pcg-attribute-noise"
+  },
+  {
+    "en": "PCG Noise",
+    "zh": "PCG噪声",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "pcg-noise"
+  },
+  {
+    "en": "PCG Voronoi",
+    "zh": "PCG沃罗诺伊",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "pcg-voronoi"
+  },
+  {
+    "en": "PCG Random",
+    "zh": "PCG随机",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "pcg-random"
+  },
+  {
+    "en": "PCG Random Select",
+    "zh": "PCG随机选择",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "pcg-random-select"
+  },
+  {
+    "en": "PCG Select Points",
+    "zh": "PCG选择点",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "pcg-select-points"
+  },
+  {
+    "en": "PCG Sort Points",
+    "zh": "PCG排序点",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "pcg-sort-points"
+  },
+  {
+    "en": "PCG Partition Grid",
+    "zh": "PCG分区网格",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "pcg-partition-grid"
+  },
+  {
+    "en": "PCG Intersection",
+    "zh": "PCG交集",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "pcg-intersection"
+  },
+  {
+    "en": "PCG Difference",
+    "zh": "PCG差集",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "pcg-difference"
+  },
+  {
+    "en": "PCG Union",
+    "zh": "PCG并集",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "pcg-union"
+  },
+  {
+    "en": "PCG Subtract",
+    "zh": "PCG减集",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "pcg-subtract"
+  },
+  {
+    "en": "PCG Sample Texture",
+    "zh": "PCG采样纹理",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "pcg-sample-texture"
+  },
+  {
+    "en": "PCG Sample Spline",
+    "zh": "PCG采样样条",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "pcg-sample-spline"
+  },
+  {
+    "en": "PCG Spawn Actor",
+    "zh": "PCG生成演员",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "pcg-spawn-actor"
+  },
+  {
+    "en": "PCG Spawn Static Mesh",
+    "zh": "PCG生成静态网格",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "pcg-spawn-static-mesh"
+  },
+  {
+    "en": "PCG Spawn Spline Mesh",
+    "zh": "PCG生成样条网格",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "pcg-spawn-spline-mesh"
+  },
+  {
+    "en": "PCG Spawn Blueprint",
+    "zh": "PCG生成蓝图",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "pcg-spawn-blueprint"
+  },
+  {
+    "en": "PCG Create Points",
+    "zh": "PCG创建点",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "pcg-create-points"
+  },
+  {
+    "en": "PCG Create Points Grid",
+    "zh": "PCG创建网格点",
+    "domains": [
+      "engine-pcg"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "pcg-create-points-grid"
+  }
+]

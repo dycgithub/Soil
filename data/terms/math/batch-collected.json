@@ -1,0 +1,2605 @@
+[
+  {
+    "en": "Set",
+    "zh": "集合",
+    "domains": [
+      "set-theory"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "set"
+  },
+  {
+    "en": "Equivalence Relation",
+    "zh": "等价关系",
+    "domains": [
+      "set-theory"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "equivalence-relation"
+  },
+  {
+    "en": "Countable Set",
+    "zh": "可数集",
+    "domains": [
+      "set-theory"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "countable-set"
+  },
+  {
+    "en": "Uncountable Set",
+    "zh": "不可数集",
+    "domains": [
+      "set-theory"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "uncountable-set"
+  },
+  {
+    "en": "Axiom of Choice",
+    "zh": "选择公理",
+    "domains": [
+      "set-theory"
+    ],
+    "technologies": [],
+    "types": [
+      "principle"
+    ],
+    "id": "axiom-of-choice"
+  },
+  {
+    "en": "Zorn's Lemma",
+    "zh": "佐恩引理",
+    "domains": [
+      "set-theory"
+    ],
+    "technologies": [],
+    "types": [
+      "principle"
+    ],
+    "id": "zorns-lemma"
+  },
+  {
+    "en": "Well-Ordering Theorem",
+    "zh": "良序定理",
+    "domains": [
+      "set-theory"
+    ],
+    "technologies": [],
+    "types": [
+      "theory"
+    ],
+    "id": "well-ordering-theorem"
+  },
+  {
+    "en": "Ordinal Number",
+    "zh": "序数",
+    "domains": [
+      "set-theory"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ordinal-number"
+  },
+  {
+    "en": "Empty Set",
+    "zh": "空集",
+    "domains": [
+      "set-theory"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "empty-set"
+  },
+  {
+    "en": "Bijection",
+    "zh": "双射",
+    "domains": [
+      "set-theory"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bijection"
+  },
+  {
+    "en": "Quantifier",
+    "zh": "量词",
+    "domains": [
+      "mathematical-logic",
+      "logic-foundations"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "quantifier"
+  },
+  {
+    "en": "Completeness Theorem",
+    "zh": "完备性定理",
+    "domains": [
+      "mathematical-logic"
+    ],
+    "technologies": [],
+    "types": [
+      "theory"
+    ],
+    "id": "completeness-theorem"
+  },
+  {
+    "en": "Gödel's Incompleteness Theorems",
+    "zh": "哥德尔不完备定理",
+    "domains": [
+      "mathematical-logic",
+      "logic-foundations"
+    ],
+    "technologies": [],
+    "types": [
+      "theory"
+    ],
+    "id": "godels-incompleteness-theorems"
+  },
+  {
+    "en": "Soundness",
+    "zh": "可靠性",
+    "domains": [
+      "mathematical-logic",
+      "logic-foundations"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "soundness"
+  },
+  {
+    "en": "Decidability",
+    "zh": "可判定性",
+    "domains": [
+      "mathematical-logic"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "decidability"
+  },
+  {
+    "en": "Tautology",
+    "zh": "永真式",
+    "domains": [
+      "mathematical-logic"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tautology-2"
+  },
+  {
+    "en": "Inference Rule",
+    "zh": "推理规则",
+    "domains": [
+      "mathematical-logic",
+      "logic-foundations"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "inference-rule"
+  },
+  {
+    "en": "Model Theory",
+    "zh": "模型论",
+    "domains": [
+      "mathematical-logic",
+      "logic-foundations"
+    ],
+    "technologies": [],
+    "types": [
+      "theory"
+    ],
+    "id": "model-theory"
+  },
+  {
+    "en": "Proof Theory",
+    "zh": "证明论",
+    "domains": [
+      "mathematical-logic",
+      "logic-foundations"
+    ],
+    "technologies": [],
+    "types": [
+      "theory"
+    ],
+    "id": "proof-theory"
+  },
+  {
+    "en": "Boolean Algebra",
+    "zh": "布尔代数",
+    "domains": [
+      "mathematical-logic",
+      "logic-foundations"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "boolean-algebra"
+  },
+  {
+    "en": "Prime Number",
+    "zh": "素数",
+    "domains": [
+      "number-theory"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "prime-number"
+  },
+  {
+    "en": "Composite Number",
+    "zh": "合数",
+    "domains": [
+      "number-theory"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "composite-number"
+  },
+  {
+    "en": "Modular Arithmetic",
+    "zh": "模运算",
+    "domains": [
+      "number-theory"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "modular-arithmetic"
+  },
+  {
+    "en": "Congruence",
+    "zh": "同余",
+    "domains": [
+      "number-theory"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "congruence"
+  },
+  {
+    "en": "Chinese Remainder Theorem",
+    "zh": "中国剩余定理",
+    "domains": [
+      "number-theory"
+    ],
+    "technologies": [],
+    "types": [
+      "theory"
+    ],
+    "id": "chinese-remainder-theorem"
+  },
+  {
+    "en": "Euler's Totient Function",
+    "zh": "欧拉函数",
+    "domains": [
+      "number-theory"
+    ],
+    "technologies": [],
+    "types": [
+      "function"
+    ],
+    "id": "eulers-totient-function"
+  },
+  {
+    "en": "Fermat's Little Theorem",
+    "zh": "费马小定理",
+    "domains": [
+      "number-theory"
+    ],
+    "technologies": [],
+    "types": [
+      "theory"
+    ],
+    "id": "fermats-little-theorem"
+  },
+  {
+    "en": "Wilson's Theorem",
+    "zh": "威尔逊定理",
+    "domains": [
+      "number-theory"
+    ],
+    "technologies": [],
+    "types": [
+      "theory"
+    ],
+    "id": "wilsons-theorem"
+  },
+  {
+    "en": "Diophantine Equation",
+    "zh": "丢番图方程",
+    "domains": [
+      "number-theory"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "diophantine-equation"
+  },
+  {
+    "en": "Quadratic Residue",
+    "zh": "二次剩余",
+    "domains": [
+      "number-theory"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "quadratic-residue"
+  },
+  {
+    "en": "Fundamental Theorem of Arithmetic",
+    "zh": "算术基本定理",
+    "domains": [
+      "number-theory"
+    ],
+    "technologies": [],
+    "types": [
+      "theory"
+    ],
+    "id": "fundamental-theorem-of-arithmetic"
+  },
+  {
+    "en": "Prime Number Theorem",
+    "zh": "素数定理",
+    "domains": [
+      "number-theory"
+    ],
+    "technologies": [],
+    "types": [
+      "theory"
+    ],
+    "id": "prime-number-theorem"
+  },
+  {
+    "en": "RSA Cryptosystem",
+    "zh": "RSA密码体制",
+    "domains": [
+      "number-theory"
+    ],
+    "technologies": [],
+    "types": [
+      "model"
+    ],
+    "id": "rsa-cryptosystem"
+  },
+  {
+    "en": "Discrete Logarithm",
+    "zh": "离散对数",
+    "domains": [
+      "number-theory"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "discrete-logarithm"
+  },
+  {
+    "en": "Lattice",
+    "zh": "格",
+    "domains": [
+      "discrete-mathematics"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "lattice"
+  },
+  {
+    "en": "Boolean Function",
+    "zh": "布尔函数",
+    "domains": [
+      "discrete-mathematics"
+    ],
+    "technologies": [],
+    "types": [
+      "function"
+    ],
+    "id": "boolean-function"
+  },
+  {
+    "en": "Mathematical Induction",
+    "zh": "数学归纳法",
+    "domains": [
+      "discrete-mathematics"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "mathematical-induction"
+  },
+  {
+    "en": "Tree",
+    "zh": "树",
+    "domains": [
+      "discrete-mathematics"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tree-2"
+  },
+  {
+    "en": "Matching",
+    "zh": "匹配",
+    "domains": [
+      "discrete-mathematics"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "matching-2"
+  },
+  {
+    "en": "Partition Function",
+    "zh": "分拆函数",
+    "domains": [
+      "combinatorics"
+    ],
+    "technologies": [],
+    "types": [
+      "function"
+    ],
+    "id": "partition-function-2"
+  },
+  {
+    "en": "Double Counting",
+    "zh": "双重计数",
+    "domains": [
+      "combinatorics"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "double-counting"
+  },
+  {
+    "en": "Burnside's Lemma",
+    "zh": "伯恩赛德引理",
+    "domains": [
+      "combinatorics"
+    ],
+    "technologies": [],
+    "types": [
+      "principle"
+    ],
+    "id": "burnsides-lemma"
+  },
+  {
+    "en": "Design Theory",
+    "zh": "设计理论",
+    "domains": [
+      "combinatorics"
+    ],
+    "technologies": [],
+    "types": [
+      "theory"
+    ],
+    "id": "design-theory"
+  },
+  {
+    "en": "Ramsey Theory",
+    "zh": "拉姆齐理论",
+    "domains": [
+      "combinatorics"
+    ],
+    "technologies": [],
+    "types": [
+      "theory"
+    ],
+    "id": "ramsey-theory"
+  },
+  {
+    "en": "Young Tableau",
+    "zh": "杨表",
+    "domains": [
+      "combinatorics"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "young-tableau"
+  },
+  {
+    "en": "Graph Coloring",
+    "zh": "图着色",
+    "domains": [
+      "graph-theory-math"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "graph-coloring"
+  },
+  {
+    "en": "Max-Flow Min-Cut",
+    "zh": "最大流最小割",
+    "domains": [
+      "graph-theory-math"
+    ],
+    "technologies": [],
+    "types": [
+      "theory"
+    ],
+    "id": "max-flow-min-cut"
+  },
+  {
+    "en": "Norm",
+    "zh": "范数",
+    "domains": [
+      "vector-spaces"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "norm"
+  },
+  {
+    "en": "Dual Space",
+    "zh": "对偶空间",
+    "domains": [
+      "vector-spaces"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "dual-space"
+  },
+  {
+    "en": "Kernel",
+    "zh": "核",
+    "domains": [
+      "vector-spaces"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "kernel-2"
+  },
+  {
+    "en": "Image",
+    "zh": "像",
+    "domains": [
+      "vector-spaces"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "image-2"
+  },
+  {
+    "en": "Rank-Nullity Theorem",
+    "zh": "秩零化度定理",
+    "domains": [
+      "vector-spaces"
+    ],
+    "technologies": [],
+    "types": [
+      "theory"
+    ],
+    "id": "rank-nullity-theorem"
+  },
+  {
+    "en": "Projection",
+    "zh": "投影",
+    "domains": [
+      "vector-spaces"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "projection-3"
+  },
+  {
+    "en": "Matrix Addition",
+    "zh": "矩阵加法",
+    "domains": [
+      "matrix-operations"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "matrix-addition"
+  },
+  {
+    "en": "Inverse Matrix",
+    "zh": "逆矩阵",
+    "domains": [
+      "matrix-operations"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "inverse-matrix"
+  },
+  {
+    "en": "Rank",
+    "zh": "秩",
+    "domains": [
+      "matrix-operations"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "rank-2"
+  },
+  {
+    "en": "Matrix Exponential",
+    "zh": "矩阵指数",
+    "domains": [
+      "matrix-operations"
+    ],
+    "technologies": [],
+    "types": [
+      "function"
+    ],
+    "id": "matrix-exponential"
+  },
+  {
+    "en": "Eigenvalue Decomposition",
+    "zh": "特征值分解",
+    "domains": [
+      "matrix-decompositions"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "eigenvalue-decomposition"
+  },
+  {
+    "en": "Tensor Rank",
+    "zh": "张量秩",
+    "domains": [
+      "tensors"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tensor-rank"
+  },
+  {
+    "en": "Contraction",
+    "zh": "缩并",
+    "domains": [
+      "tensors"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "contraction-2"
+  },
+  {
+    "en": "Einstein Notation",
+    "zh": "爱因斯坦求和约定",
+    "domains": [
+      "tensors"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "einstein-notation"
+  },
+  {
+    "en": "Covariant Tensor",
+    "zh": "协变张量",
+    "domains": [
+      "tensors"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "covariant-tensor"
+  },
+  {
+    "en": "Contravariant Tensor",
+    "zh": "逆变张量",
+    "domains": [
+      "tensors"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "contravariant-tensor"
+  },
+  {
+    "en": "Metric Tensor",
+    "zh": "度规张量",
+    "domains": [
+      "tensors"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "metric-tensor"
+  },
+  {
+    "en": "CP Decomposition",
+    "zh": "CP分解",
+    "domains": [
+      "tensors"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "cp-decomposition"
+  },
+  {
+    "en": "Tucker Decomposition",
+    "zh": "塔克分解",
+    "domains": [
+      "tensors"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "tucker-decomposition"
+  },
+  {
+    "en": "Multilinear Map",
+    "zh": "多重线性映射",
+    "domains": [
+      "tensors"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "multilinear-map"
+  },
+  {
+    "en": "Kronecker Tensor Product",
+    "zh": "克罗内克张量积",
+    "domains": [
+      "tensors"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "kronecker-tensor-product"
+  },
+  {
+    "en": "Definite Integral",
+    "zh": "定积分",
+    "domains": [
+      "calculus"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "definite-integral"
+  },
+  {
+    "en": "Indefinite Integral",
+    "zh": "不定积分",
+    "domains": [
+      "calculus"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "indefinite-integral"
+  },
+  {
+    "en": "Fundamental Theorem of Calculus",
+    "zh": "微积分基本定理",
+    "domains": [
+      "calculus"
+    ],
+    "technologies": [],
+    "types": [
+      "theory"
+    ],
+    "id": "fundamental-theorem-of-calculus"
+  },
+  {
+    "en": "Product Rule",
+    "zh": "乘积法则",
+    "domains": [
+      "calculus"
+    ],
+    "technologies": [],
+    "types": [
+      "principle"
+    ],
+    "id": "product-rule"
+  },
+  {
+    "en": "Limit",
+    "zh": "极限",
+    "domains": [
+      "calculus"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "limit"
+  },
+  {
+    "en": "Series",
+    "zh": "级数",
+    "domains": [
+      "calculus"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "series"
+  },
+  {
+    "en": "Power Series",
+    "zh": "幂级数",
+    "domains": [
+      "calculus"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "power-series"
+  },
+  {
+    "en": "Multiple Integral",
+    "zh": "多重积分",
+    "domains": [
+      "calculus"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "multiple-integral"
+  },
+  {
+    "en": "Line Integral",
+    "zh": "线积分",
+    "domains": [
+      "calculus"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "line-integral"
+  },
+  {
+    "en": "Surface Integral",
+    "zh": "面积分",
+    "domains": [
+      "calculus"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "surface-integral"
+  },
+  {
+    "en": "Jacobian",
+    "zh": "雅可比行列式",
+    "domains": [
+      "calculus"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "jacobian"
+  },
+  {
+    "en": "Ordinary Differential Equation",
+    "zh": "常微分方程",
+    "domains": [
+      "differential-equations"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ordinary-differential-equation"
+  },
+  {
+    "en": "Partial Differential Equation",
+    "zh": "偏微分方程",
+    "domains": [
+      "differential-equations"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "partial-differential-equation"
+  },
+  {
+    "en": "Initial Value Problem",
+    "zh": "初值问题",
+    "domains": [
+      "differential-equations"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "initial-value-problem"
+  },
+  {
+    "en": "Boundary Value Problem",
+    "zh": "边值问题",
+    "domains": [
+      "differential-equations"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "boundary-value-problem"
+  },
+  {
+    "en": "Linear Differential Equation",
+    "zh": "线性微分方程",
+    "domains": [
+      "differential-equations"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "linear-differential-equation"
+  },
+  {
+    "en": "Homogeneous Equation",
+    "zh": "齐次方程",
+    "domains": [
+      "differential-equations"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "homogeneous-equation"
+  },
+  {
+    "en": "Separable Equation",
+    "zh": "可分离变量方程",
+    "domains": [
+      "differential-equations"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "separable-equation"
+  },
+  {
+    "en": "Exact Equation",
+    "zh": "恰当方程",
+    "domains": [
+      "differential-equations"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "exact-equation"
+  },
+  {
+    "en": "Laplace Equation",
+    "zh": "拉普拉斯方程",
+    "domains": [
+      "differential-equations"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "laplace-equation"
+  },
+  {
+    "en": "Heat Equation",
+    "zh": "热方程",
+    "domains": [
+      "differential-equations"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "heat-equation"
+  },
+  {
+    "en": "Wave Equation",
+    "zh": "波动方程",
+    "domains": [
+      "differential-equations",
+      "waves"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "wave-equation"
+  },
+  {
+    "en": "Green's Function",
+    "zh": "格林函数",
+    "domains": [
+      "differential-equations"
+    ],
+    "technologies": [],
+    "types": [
+      "function"
+    ],
+    "id": "greens-function"
+  },
+  {
+    "en": "Characteristic Equation",
+    "zh": "特征方程",
+    "domains": [
+      "differential-equations"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "characteristic-equation"
+  },
+  {
+    "en": "Phase Portrait",
+    "zh": "相图",
+    "domains": [
+      "differential-equations",
+      "vibration"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "phase-portrait"
+  },
+  {
+    "en": "Existence and Uniqueness Theorem",
+    "zh": "存在唯一性定理",
+    "domains": [
+      "differential-equations"
+    ],
+    "technologies": [],
+    "types": [
+      "theory"
+    ],
+    "id": "existence-and-uniqueness-theorem"
+  },
+  {
+    "en": "Stratonovich Integral",
+    "zh": "斯特拉托诺维奇积分",
+    "domains": [
+      "stochastic-differential-equations"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "stratonovich-integral"
+  },
+  {
+    "en": "Diffusion Process",
+    "zh": "扩散过程",
+    "domains": [
+      "stochastic-differential-equations"
+    ],
+    "technologies": [],
+    "types": [
+      "model"
+    ],
+    "id": "diffusion-process"
+  },
+  {
+    "en": "Drift Term",
+    "zh": "漂移项",
+    "domains": [
+      "stochastic-differential-equations"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "drift-term"
+  },
+  {
+    "en": "Diffusion Term",
+    "zh": "扩散项",
+    "domains": [
+      "stochastic-differential-equations"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "diffusion-term"
+  },
+  {
+    "en": "Fokker-Planck Equation",
+    "zh": "福克普朗克方程",
+    "domains": [
+      "stochastic-differential-equations"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "fokker-planck-equation"
+  },
+  {
+    "en": "Euler-Maruyama Method",
+    "zh": "欧拉丸山方法",
+    "domains": [
+      "stochastic-differential-equations"
+    ],
+    "technologies": [],
+    "types": [
+      "algorithm"
+    ],
+    "id": "euler-maruyama-method"
+  },
+  {
+    "en": "Milstein Method",
+    "zh": "米尔斯坦方法",
+    "domains": [
+      "stochastic-differential-equations"
+    ],
+    "technologies": [],
+    "types": [
+      "algorithm"
+    ],
+    "id": "milstein-method"
+  },
+  {
+    "en": "Non-Euclidean Geometry",
+    "zh": "非欧几何",
+    "domains": [
+      "geometry"
+    ],
+    "technologies": [],
+    "types": [
+      "theory"
+    ],
+    "id": "non-euclidean-geometry"
+  },
+  {
+    "en": "Hyperplane",
+    "zh": "超平面",
+    "domains": [
+      "geometry"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "hyperplane"
+  },
+  {
+    "en": "Isometry",
+    "zh": "等距变换",
+    "domains": [
+      "geometry"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "isometry"
+  },
+  {
+    "en": "Similarity Transformation",
+    "zh": "相似变换",
+    "domains": [
+      "geometry"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "similarity-transformation"
+  },
+  {
+    "en": "Homothety",
+    "zh": "位似",
+    "domains": [
+      "geometry"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "homothety"
+  },
+  {
+    "en": "Metric Space",
+    "zh": "度量空间",
+    "domains": [
+      "geometry"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "metric-space"
+  },
+  {
+    "en": "Cotangent Space",
+    "zh": "余切空间",
+    "domains": [
+      "differential-geometry"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cotangent-space"
+  },
+  {
+    "en": "Differential Form",
+    "zh": "微分形式",
+    "domains": [
+      "differential-geometry"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "differential-form"
+  },
+  {
+    "en": "Riemannian Metric",
+    "zh": "黎曼度量",
+    "domains": [
+      "differential-geometry"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "riemannian-metric"
+  },
+  {
+    "en": "Riemannian Manifold",
+    "zh": "黎曼流形",
+    "domains": [
+      "differential-geometry"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "riemannian-manifold"
+  },
+  {
+    "en": "Christoffel Symbol",
+    "zh": "克里斯托费尔符号",
+    "domains": [
+      "differential-geometry"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "christoffel-symbol"
+  },
+  {
+    "en": "Levi-Civita Connection",
+    "zh": "列维奇维塔联络",
+    "domains": [
+      "differential-geometry"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "levi-civita-connection"
+  },
+  {
+    "en": "Riemann Curvature Tensor",
+    "zh": "黎曼曲率张量",
+    "domains": [
+      "differential-geometry"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "riemann-curvature-tensor"
+  },
+  {
+    "en": "Stokes' Theorem",
+    "zh": "斯托克斯定理",
+    "domains": [
+      "differential-geometry"
+    ],
+    "technologies": [],
+    "types": [
+      "theory"
+    ],
+    "id": "stokes-theorem"
+  },
+  {
+    "en": "Lie Derivative",
+    "zh": "李导数",
+    "domains": [
+      "differential-geometry"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "lie-derivative"
+  },
+  {
+    "en": "Parallel Transport",
+    "zh": "平行移动",
+    "domains": [
+      "differential-geometry"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "parallel-transport"
+  },
+  {
+    "en": "Persistent Homology",
+    "zh": "持续同调",
+    "domains": [
+      "computational-topology"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "persistent-homology"
+  },
+  {
+    "en": "Čech Complex",
+    "zh": "切赫复形",
+    "domains": [
+      "computational-topology"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cech-complex"
+  },
+  {
+    "en": "Vietoris-Rips Complex",
+    "zh": "维埃托里斯里普斯复形",
+    "domains": [
+      "computational-topology"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "vietoris-rips-complex"
+  },
+  {
+    "en": "Persistence Diagram",
+    "zh": "持续图",
+    "domains": [
+      "computational-topology"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "persistence-diagram"
+  },
+  {
+    "en": "Barcode",
+    "zh": "条形码",
+    "domains": [
+      "computational-topology"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "barcode"
+  },
+  {
+    "en": "Mapper Algorithm",
+    "zh": "Mapper算法",
+    "domains": [
+      "computational-topology"
+    ],
+    "technologies": [],
+    "types": [
+      "algorithm"
+    ],
+    "id": "mapper-algorithm"
+  },
+  {
+    "en": "Topological Data Analysis",
+    "zh": "拓扑数据分析",
+    "domains": [
+      "computational-topology"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "topological-data-analysis"
+  },
+  {
+    "en": "Homology Group",
+    "zh": "同调群",
+    "domains": [
+      "computational-topology"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "homology-group"
+  },
+  {
+    "en": "Cohomology",
+    "zh": "上同调",
+    "domains": [
+      "computational-topology"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cohomology"
+  },
+  {
+    "en": "Filtration",
+    "zh": "滤过",
+    "domains": [
+      "computational-topology"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "filtration-2"
+  },
+  {
+    "en": "Bottleneck Distance",
+    "zh": "瓶颈距离",
+    "domains": [
+      "computational-topology"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bottleneck-distance"
+  },
+  {
+    "en": "Mean",
+    "zh": "均值",
+    "domains": [
+      "descriptive-statistics"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "mean"
+  },
+  {
+    "en": "Frequency Distribution",
+    "zh": "频数分布",
+    "domains": [
+      "descriptive-statistics"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "frequency-distribution"
+  },
+  {
+    "en": "Range",
+    "zh": "极差",
+    "domains": [
+      "descriptive-statistics"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "range-2"
+  },
+  {
+    "en": "t-test",
+    "zh": "t检验",
+    "domains": [
+      "inferential-statistics"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "t-test"
+  },
+  {
+    "en": "Prior Distribution",
+    "zh": "先验分布",
+    "domains": [
+      "bayesian-statistics"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "prior-distribution"
+  },
+  {
+    "en": "Posterior Distribution",
+    "zh": "后验分布",
+    "domains": [
+      "bayesian-statistics"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "posterior-distribution"
+  },
+  {
+    "en": "Marginal Likelihood",
+    "zh": "边际似然",
+    "domains": [
+      "bayesian-statistics"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "marginal-likelihood"
+  },
+  {
+    "en": "Evidence Lower Bound",
+    "zh": "证据下界",
+    "domains": [
+      "bayesian-statistics"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "evidence-lower-bound"
+  },
+  {
+    "en": "Cointegration Test",
+    "zh": "协整检验",
+    "domains": [
+      "time-series"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "cointegration-test"
+  },
+  {
+    "en": "Unit Root Test",
+    "zh": "单位根检验",
+    "domains": [
+      "time-series"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "unit-root-test"
+  },
+  {
+    "en": "Spectral Density",
+    "zh": "谱密度",
+    "domains": [
+      "time-series"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "spectral-density"
+  },
+  {
+    "en": "Lag Operator",
+    "zh": "滞后算子",
+    "domains": [
+      "time-series"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "lag-operator"
+  },
+  {
+    "en": "Iterative Method",
+    "zh": "迭代法",
+    "domains": [
+      "numerical-analysis"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "iterative-method"
+  },
+  {
+    "en": "Ill-Conditioned Problem",
+    "zh": "病态问题",
+    "domains": [
+      "numerical-analysis"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ill-conditioned-problem"
+  },
+  {
+    "en": "Linear Operator",
+    "zh": "线性算子",
+    "domains": [
+      "operator-theory"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "linear-operator"
+  },
+  {
+    "en": "Bounded Operator",
+    "zh": "有界算子",
+    "domains": [
+      "operator-theory"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bounded-operator"
+  },
+  {
+    "en": "Compact Operator",
+    "zh": "紧算子",
+    "domains": [
+      "operator-theory"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "compact-operator"
+  },
+  {
+    "en": "Self-Adjoint Operator",
+    "zh": "自伴算子",
+    "domains": [
+      "operator-theory"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "self-adjoint-operator"
+  },
+  {
+    "en": "Spectrum",
+    "zh": "谱",
+    "domains": [
+      "operator-theory"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "spectrum"
+  },
+  {
+    "en": "Spectral Theorem",
+    "zh": "谱定理",
+    "domains": [
+      "operator-theory"
+    ],
+    "technologies": [],
+    "types": [
+      "theory"
+    ],
+    "id": "spectral-theorem"
+  },
+  {
+    "en": "Resolvent",
+    "zh": "预解式",
+    "domains": [
+      "operator-theory"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "resolvent"
+  },
+  {
+    "en": "Hilbert Space",
+    "zh": "希尔伯特空间",
+    "domains": [
+      "operator-theory"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "hilbert-space"
+  },
+  {
+    "en": "Banach Space",
+    "zh": "巴拿赫空间",
+    "domains": [
+      "operator-theory"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "banach-space"
+  },
+  {
+    "en": "Fredholm Operator",
+    "zh": "弗雷德霍姆算子",
+    "domains": [
+      "operator-theory"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "fredholm-operator"
+  },
+  {
+    "en": "Operator Norm",
+    "zh": "算子范数",
+    "domains": [
+      "operator-theory"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "operator-norm"
+  },
+  {
+    "en": "Adjoint Operator",
+    "zh": "伴随算子",
+    "domains": [
+      "operator-theory"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "adjoint-operator"
+  },
+  {
+    "en": "Projection Operator",
+    "zh": "投影算子",
+    "domains": [
+      "operator-theory"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "projection-operator"
+  },
+  {
+    "en": "Semigroup of Operators",
+    "zh": "算子半群",
+    "domains": [
+      "operator-theory"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "semigroup-of-operators"
+  },
+  {
+    "en": "Parseval's Theorem",
+    "zh": "帕塞瓦尔定理",
+    "domains": [
+      "fourier-analysis"
+    ],
+    "technologies": [],
+    "types": [
+      "theory"
+    ],
+    "id": "parsevals-theorem"
+  },
+  {
+    "en": "Plancherel Theorem",
+    "zh": "普朗歇尔定理",
+    "domains": [
+      "fourier-analysis"
+    ],
+    "technologies": [],
+    "types": [
+      "theory"
+    ],
+    "id": "plancherel-theorem"
+  },
+  {
+    "en": "Window Function",
+    "zh": "窗函数",
+    "domains": [
+      "fourier-analysis"
+    ],
+    "technologies": [],
+    "types": [
+      "function"
+    ],
+    "id": "window-function-2"
+  },
+  {
+    "en": "Harmonic Analysis",
+    "zh": "调和分析",
+    "domains": [
+      "fourier-analysis"
+    ],
+    "technologies": [],
+    "types": [
+      "theory"
+    ],
+    "id": "harmonic-analysis"
+  },
+  {
+    "en": "Digital Signal Processing",
+    "zh": "数字信号处理",
+    "domains": [
+      "signal-processing"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "digital-signal-processing"
+  },
+  {
+    "en": "Analog-to-Digital Conversion",
+    "zh": "模数转换",
+    "domains": [
+      "signal-processing"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "analog-to-digital-conversion"
+  },
+  {
+    "en": "Noise Reduction",
+    "zh": "降噪",
+    "domains": [
+      "signal-processing"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "noise-reduction"
+  },
+  {
+    "en": "Matched Filter",
+    "zh": "匹配滤波器",
+    "domains": [
+      "signal-processing"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "matched-filter"
+  },
+  {
+    "en": "Discrete-Time Signal",
+    "zh": "离散时间信号",
+    "domains": [
+      "signal-processing"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "discrete-time-signal"
+  },
+  {
+    "en": "Power Spectral Density",
+    "zh": "功率谱密度",
+    "domains": [
+      "spectral-analysis"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "power-spectral-density"
+  },
+  {
+    "en": "Periodogram",
+    "zh": "周期图",
+    "domains": [
+      "spectral-analysis"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "periodogram"
+  },
+  {
+    "en": "Spectrogram",
+    "zh": "频谱图",
+    "domains": [
+      "spectral-analysis"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "spectrogram"
+  },
+  {
+    "en": "Welch's Method",
+    "zh": "韦尔奇方法",
+    "domains": [
+      "spectral-analysis"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "welchs-method"
+  },
+  {
+    "en": "Frequency Resolution",
+    "zh": "频率分辨率",
+    "domains": [
+      "spectral-analysis"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "frequency-resolution"
+  },
+  {
+    "en": "Cross-Spectral Density",
+    "zh": "互谱密度",
+    "domains": [
+      "spectral-analysis"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cross-spectral-density"
+  },
+  {
+    "en": "Coherence",
+    "zh": "相干性",
+    "domains": [
+      "spectral-analysis",
+      "optics"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "coherence-2"
+  },
+  {
+    "en": "Eigenfrequency",
+    "zh": "固有频率",
+    "domains": [
+      "spectral-analysis"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "eigenfrequency"
+  },
+  {
+    "en": "Modal Analysis",
+    "zh": "模态分析",
+    "domains": [
+      "spectral-analysis"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "modal-analysis"
+  },
+  {
+    "en": "Cepstrum",
+    "zh": "倒谱",
+    "domains": [
+      "spectral-analysis"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cepstrum"
+  },
+  {
+    "en": "Bispectrum",
+    "zh": "双谱",
+    "domains": [
+      "spectral-analysis"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bispectrum"
+  },
+  {
+    "en": "Newton Interpolation",
+    "zh": "牛顿插值",
+    "domains": [
+      "interpolation"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "newton-interpolation"
+  },
+  {
+    "en": "Cubic Spline",
+    "zh": "三次样条",
+    "domains": [
+      "interpolation"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cubic-spline"
+  },
+  {
+    "en": "Runge Phenomenon",
+    "zh": "龙格现象",
+    "domains": [
+      "interpolation"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "runge-phenomenon"
+  },
+  {
+    "en": "Interpolation Error",
+    "zh": "插值误差",
+    "domains": [
+      "interpolation"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "interpolation-error"
+  },
+  {
+    "en": "Piecewise Interpolation",
+    "zh": "分段插值",
+    "domains": [
+      "interpolation"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "piecewise-interpolation"
+  },
+  {
+    "en": "Riemann Sum",
+    "zh": "黎曼和",
+    "domains": [
+      "numerical-integration"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "riemann-sum"
+  },
+  {
+    "en": "Adaptive Quadrature",
+    "zh": "自适应求积",
+    "domains": [
+      "numerical-integration"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "adaptive-quadrature"
+  },
+  {
+    "en": "Romberg Integration",
+    "zh": "龙贝格积分",
+    "domains": [
+      "numerical-integration"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "romberg-integration"
+  },
+  {
+    "en": "Newton-Cotes Formulas",
+    "zh": "牛顿科茨公式",
+    "domains": [
+      "numerical-integration"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "newton-cotes-formulas"
+  },
+  {
+    "en": "Clenshaw-Curtis Quadrature",
+    "zh": "克伦肖柯蒂斯求积",
+    "domains": [
+      "numerical-integration"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "clenshaw-curtis-quadrature"
+  },
+  {
+    "en": "Cubature",
+    "zh": "多重数值积分",
+    "domains": [
+      "numerical-integration"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "cubature"
+  },
+  {
+    "en": "Quadrature Node",
+    "zh": "求积节点",
+    "domains": [
+      "numerical-integration"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "quadrature-node"
+  },
+  {
+    "en": "Quadrature Weight",
+    "zh": "求积权重",
+    "domains": [
+      "numerical-integration"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "quadrature-weight"
+  },
+  {
+    "en": "Itô Calculus",
+    "zh": "伊藤演算",
+    "domains": [
+      "ito-calculus"
+    ],
+    "technologies": [],
+    "types": [
+      "theory"
+    ],
+    "id": "ito-calculus"
+  },
+  {
+    "en": "Stochastic Integral",
+    "zh": "随机积分",
+    "domains": [
+      "ito-calculus"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "stochastic-integral"
+  },
+  {
+    "en": "Local Martingale",
+    "zh": "局部鞅",
+    "domains": [
+      "ito-calculus"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "local-martingale"
+  },
+  {
+    "en": "Filtration",
+    "zh": "滤子",
+    "domains": [
+      "ito-calculus"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "filtration-3"
+  },
+  {
+    "en": "Optional Stopping Theorem",
+    "zh": "可选停时定理",
+    "domains": [
+      "ito-calculus"
+    ],
+    "technologies": [],
+    "types": [
+      "theory"
+    ],
+    "id": "optional-stopping-theorem"
+  },
+  {
+    "en": "Doob's Inequality",
+    "zh": "杜布不等式",
+    "domains": [
+      "ito-calculus"
+    ],
+    "technologies": [],
+    "types": [
+      "theory"
+    ],
+    "id": "doobs-inequality"
+  },
+  {
+    "en": "Girsanov Theorem",
+    "zh": "吉萨诺夫定理",
+    "domains": [
+      "ito-calculus"
+    ],
+    "technologies": [],
+    "types": [
+      "theory"
+    ],
+    "id": "girsanov-theorem"
+  },
+  {
+    "en": "Feynman-Kac Formula",
+    "zh": "费曼卡茨公式",
+    "domains": [
+      "ito-calculus",
+      "financial-mathematics"
+    ],
+    "technologies": [],
+    "types": [
+      "theory"
+    ],
+    "id": "feynman-kac-formula"
+  },
+  {
+    "en": "Semimartingale",
+    "zh": "半鞅",
+    "domains": [
+      "ito-calculus"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "semimartingale"
+  },
+  {
+    "en": "Predictable Process",
+    "zh": "可料过程",
+    "domains": [
+      "ito-calculus"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "predictable-process"
+  },
+  {
+    "en": "Absorbing State",
+    "zh": "吸收态",
+    "domains": [
+      "stochastic-processes"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "absorbing-state"
+  },
+  {
+    "en": "Kolmogorov Equations",
+    "zh": "科尔莫戈罗夫方程",
+    "domains": [
+      "stochastic-processes"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "kolmogorov-equations"
+  },
+  {
+    "en": "Closed Set",
+    "zh": "闭集",
+    "domains": [
+      "topology-math"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "closed-set-2"
+  },
+  {
+    "en": "Continuous Map",
+    "zh": "连续映射",
+    "domains": [
+      "topology-math"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "continuous-map"
+  },
+  {
+    "en": "Homeomorphism",
+    "zh": "同胚",
+    "domains": [
+      "topology-math"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "homeomorphism"
+  },
+  {
+    "en": "Compactness",
+    "zh": "紧致性",
+    "domains": [
+      "topology-math"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "compactness"
+  },
+  {
+    "en": "Connectedness",
+    "zh": "连通性",
+    "domains": [
+      "topology-math"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "connectedness"
+  },
+  {
+    "en": "Hausdorff Space",
+    "zh": "豪斯多夫空间",
+    "domains": [
+      "topology-math"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "hausdorff-space"
+  },
+  {
+    "en": "Covering Space",
+    "zh": "覆叠空间",
+    "domains": [
+      "topology-math"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "covering-space"
+  },
+  {
+    "en": "Fundamental Group",
+    "zh": "基本群",
+    "domains": [
+      "topology-math"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "fundamental-group"
+  },
+  {
+    "en": "Homotopy",
+    "zh": "同伦",
+    "domains": [
+      "topology-math"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "homotopy"
+  },
+  {
+    "en": "Homology",
+    "zh": "同调",
+    "domains": [
+      "topology-math"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "homology"
+  },
+  {
+    "en": "Topological Invariant",
+    "zh": "拓扑不变量",
+    "domains": [
+      "topology-math"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "topological-invariant"
+  },
+  {
+    "en": "Quotient Topology",
+    "zh": "商拓扑",
+    "domains": [
+      "topology-math"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "quotient-topology"
+  },
+  {
+    "en": "Product Topology",
+    "zh": "积拓扑",
+    "domains": [
+      "topology-math"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "product-topology"
+  },
+  {
+    "en": "Separation Axiom",
+    "zh": "分离公理",
+    "domains": [
+      "topology-math"
+    ],
+    "technologies": [],
+    "types": [
+      "principle"
+    ],
+    "id": "separation-axiom"
+  },
+  {
+    "en": "Base of Topology",
+    "zh": "拓扑基",
+    "domains": [
+      "topology-math"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "base-of-topology"
+  }
+]

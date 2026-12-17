@@ -1,0 +1,962 @@
+[
+  {
+    "en": "Movie Render Queue",
+    "zh": "影片渲染队列",
+    "domains": [
+      "audio-21"
+    ],
+    "technologies": [],
+    "types": [
+      "component"
+    ],
+    "id": "movie-render-queue"
+  },
+  {
+    "en": "Cinematic Mode",
+    "zh": "电影模式",
+    "domains": [
+      "audio-21"
+    ],
+    "technologies": [],
+    "types": [
+      "component"
+    ],
+    "id": "cinematic-mode"
+  },
+  {
+    "en": "Branching Dialogue",
+    "zh": "分支对白",
+    "domains": [
+      "audio-23"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "branching-dialogue"
+  },
+  {
+    "en": "Dialogue Skip",
+    "zh": "跳过对话",
+    "domains": [
+      "audio-23"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "dialogue-skip"
+  },
+  {
+    "en": "Auto-Advance",
+    "zh": "自动推进",
+    "domains": [
+      "audio-23"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "auto-advance"
+  },
+  {
+    "en": "Text Reveal",
+    "zh": "文字逐步显示",
+    "domains": [
+      "audio-23"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "text-reveal"
+  },
+  {
+    "en": "Typewriter Effect",
+    "zh": "打字机效果",
+    "domains": [
+      "audio-23"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "typewriter-effect"
+  },
+  {
+    "en": "Conversation Trigger",
+    "zh": "对话触发器",
+    "domains": [
+      "audio-23"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "conversation-trigger"
+  },
+  {
+    "en": "Cutscene Trigger",
+    "zh": "过场触发器",
+    "domains": [
+      "audio-23"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cutscene-trigger"
+  },
+  {
+    "en": "Control Lock",
+    "zh": "操作锁定",
+    "domains": [
+      "audio-23"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "control-lock"
+  },
+  {
+    "en": "Camera Blend",
+    "zh": "相机混合",
+    "domains": [
+      "audio-23"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "camera-blend"
+  },
+  {
+    "en": "Dialogue Portrait",
+    "zh": "对话立绘",
+    "domains": [
+      "audio-23"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "dialogue-portrait"
+  },
+  {
+    "en": "Gaze Tracking",
+    "zh": "视线追踪",
+    "domains": [
+      "audio-23"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "gaze-tracking"
+  },
+  {
+    "en": "Interactive Narrative",
+    "zh": "交互叙事",
+    "domains": [
+      "audio-23"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "interactive-narrative"
+  },
+  {
+    "en": "Branching Cutscene",
+    "zh": "分支过场",
+    "domains": [
+      "audio-23"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "branching-cutscene"
+  },
+  {
+    "en": "Scripted Camera",
+    "zh": "脚本控制相机",
+    "domains": [
+      "audio-23"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "scripted-camera"
+  },
+  {
+    "en": "Sequence Trigger",
+    "zh": "序列触发器",
+    "domains": [
+      "audio-23"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sequence-trigger"
+  },
+  {
+    "en": "Staff",
+    "zh": "五线谱",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "staff"
+  },
+  {
+    "en": "Ledger Line",
+    "zh": "加线",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ledger-line"
+  },
+  {
+    "en": "Bar Line",
+    "zh": "小节线",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bar-line"
+  },
+  {
+    "en": "Double Bar Line",
+    "zh": "双纵线",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "double-bar-line"
+  },
+  {
+    "en": "Repeat Sign",
+    "zh": "反复记号",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "repeat-sign"
+  },
+  {
+    "en": "Clef",
+    "zh": "谱号",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "clef"
+  },
+  {
+    "en": "Treble Clef",
+    "zh": "高音谱号",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "treble-clef"
+  },
+  {
+    "en": "Bass Clef",
+    "zh": "低音谱号",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bass-clef"
+  },
+  {
+    "en": "Alto Clef",
+    "zh": "中音谱号",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "alto-clef"
+  },
+  {
+    "en": "Tenor Clef",
+    "zh": "次中音谱号",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tenor-clef"
+  },
+  {
+    "en": "Grand Staff",
+    "zh": "大谱表",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "grand-staff"
+  },
+  {
+    "en": "Percussion Clef",
+    "zh": "打击乐谱号",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "percussion-clef"
+  },
+  {
+    "en": "Tablature",
+    "zh": "指法谱",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tablature"
+  },
+  {
+    "en": "Neume",
+    "zh": "纽姆记谱符号",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "neume"
+  },
+  {
+    "en": "Mensural Notation",
+    "zh": "有量记谱法",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "mensural-notation"
+  },
+  {
+    "en": "Graphic Notation",
+    "zh": "图形记谱法",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "graphic-notation"
+  },
+  {
+    "en": "Numbered Musical Notation",
+    "zh": "简谱",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "numbered-musical-notation"
+  },
+  {
+    "en": "Solfège",
+    "zh": "唱名视唱法",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "solfege"
+  },
+  {
+    "en": "Movable Do",
+    "zh": "首调唱名法",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "movable-do"
+  },
+  {
+    "en": "Fixed Do",
+    "zh": "固定唱名法",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "fixed-do"
+  },
+  {
+    "en": "Flat",
+    "zh": "降号",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "flat"
+  },
+  {
+    "en": "Double Sharp",
+    "zh": "重升号",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "double-sharp"
+  },
+  {
+    "en": "Double Flat",
+    "zh": "重降号",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "double-flat"
+  },
+  {
+    "en": "Courtesy Accidental",
+    "zh": "提示性临时变音记号",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "courtesy-accidental"
+  },
+  {
+    "en": "Transposing Instrument",
+    "zh": "移调乐器",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "transposing-instrument"
+  },
+  {
+    "en": "Concert Pitch",
+    "zh": "音乐会标准音高",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "concert-pitch"
+  },
+  {
+    "en": "Reference Pitch",
+    "zh": "基准音高",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "reference-pitch"
+  },
+  {
+    "en": "Cent",
+    "zh": "音分",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cent"
+  },
+  {
+    "en": "Quarter Tone",
+    "zh": "四分之一音",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "quarter-tone"
+  },
+  {
+    "en": "Microtone",
+    "zh": "微分音",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "microtone"
+  },
+  {
+    "en": "Diatonic Scale",
+    "zh": "自然音阶",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "diatonic-scale"
+  },
+  {
+    "en": "Scale Degree",
+    "zh": "音级",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "scale-degree"
+  },
+  {
+    "en": "Supertonic",
+    "zh": "上主音",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "supertonic"
+  },
+  {
+    "en": "Mediant",
+    "zh": "中音",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "mediant"
+  },
+  {
+    "en": "Submediant",
+    "zh": "下中音",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "submediant"
+  },
+  {
+    "en": "Leading Tone",
+    "zh": "导音",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "leading-tone"
+  },
+  {
+    "en": "Subtonic",
+    "zh": "下主音",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "subtonic"
+  },
+  {
+    "en": "Parallel Keys",
+    "zh": "同主音大小调",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "parallel-keys"
+  },
+  {
+    "en": "Relative Keys",
+    "zh": "关系大小调",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "relative-keys"
+  },
+  {
+    "en": "Closely Related Keys",
+    "zh": "近关系调",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "closely-related-keys"
+  },
+  {
+    "en": "Remote Keys",
+    "zh": "远关系调",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "remote-keys"
+  },
+  {
+    "en": "Pitch Class",
+    "zh": "音级类",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "pitch-class"
+  },
+  {
+    "en": "Pitch Class Set",
+    "zh": "音级集合",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "pitch-class-set"
+  },
+  {
+    "en": "Tone Row",
+    "zh": "十二音列",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tone-row"
+  },
+  {
+    "en": "Set Class",
+    "zh": "集合类",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "set-class"
+  },
+  {
+    "en": "Interval Class",
+    "zh": "音程类",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "interval-class"
+  },
+  {
+    "en": "Interval Vector",
+    "zh": "音程向量",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "interval-vector"
+  },
+  {
+    "en": "Interval Inversion",
+    "zh": "音程转位",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "interval-inversion"
+  },
+  {
+    "en": "Simple Interval",
+    "zh": "单音程",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "simple-interval"
+  },
+  {
+    "en": "Compound Interval",
+    "zh": "复音程",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "compound-interval"
+  },
+  {
+    "en": "Melodic Interval",
+    "zh": "旋律音程",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "melodic-interval"
+  },
+  {
+    "en": "Harmonic Interval",
+    "zh": "和声音程",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "harmonic-interval"
+  },
+  {
+    "en": "Perfect Interval",
+    "zh": "纯音程",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "perfect-interval"
+  },
+  {
+    "en": "Augmented Interval",
+    "zh": "增音程",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "augmented-interval"
+  },
+  {
+    "en": "Diminished Interval",
+    "zh": "减音程",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "diminished-interval"
+  },
+  {
+    "en": "Perfect Fourth",
+    "zh": "纯四度",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "perfect-fourth"
+  },
+  {
+    "en": "Minor Sixth",
+    "zh": "小六度",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "minor-sixth"
+  },
+  {
+    "en": "Major Sixth",
+    "zh": "大六度",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "major-sixth"
+  },
+  {
+    "en": "Minor Seventh",
+    "zh": "小七度",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "minor-seventh"
+  },
+  {
+    "en": "Major Seventh",
+    "zh": "大七度",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "major-seventh"
+  },
+  {
+    "en": "Pythagorean Tuning",
+    "zh": "五度相生律",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "pythagorean-tuning"
+  },
+  {
+    "en": "Meantone Temperament",
+    "zh": "中庸全音律",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "meantone-temperament"
+  },
+  {
+    "en": "Well Temperament",
+    "zh": "良律",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "well-temperament"
+  }
+]

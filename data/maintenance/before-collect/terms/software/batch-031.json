@@ -1,0 +1,216 @@
+[
+  {
+    "en": "Script Editor",
+    "zh": "脚本编辑器",
+    "domains": [
+      "software-21"
+    ],
+    "technologies": [],
+    "types": [
+      "tool"
+    ],
+    "id": "script-editor"
+  },
+  {
+    "en": "Build System",
+    "zh": "构建系统",
+    "domains": [
+      "software-21"
+    ],
+    "technologies": [],
+    "types": [
+      "tool"
+    ],
+    "id": "build-system"
+  },
+  {
+    "en": "Version Control System",
+    "zh": "版本控制系统",
+    "domains": [
+      "software-21"
+    ],
+    "technologies": [],
+    "types": [
+      "tool"
+    ],
+    "id": "version-control-system"
+  },
+  {
+    "en": "Static Analyzer",
+    "zh": "静态分析器",
+    "domains": [
+      "software-21"
+    ],
+    "technologies": [],
+    "types": [
+      "tool"
+    ],
+    "id": "static-analyzer"
+  },
+  {
+    "en": "Shader Compiler",
+    "zh": "着色器编译器",
+    "domains": [
+      "software-21"
+    ],
+    "technologies": [],
+    "types": [
+      "tool"
+    ],
+    "id": "shader-compiler"
+  },
+  {
+    "en": "Visual Debugger",
+    "zh": "可视化调试器",
+    "domains": [
+      "software-21"
+    ],
+    "technologies": [],
+    "types": [
+      "tool"
+    ],
+    "id": "visual-debugger"
+  },
+  {
+    "en": "Unit Testing",
+    "zh": "单元测试",
+    "domains": [
+      "software-22"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "unit-testing"
+  },
+  {
+    "en": "Integration Testing",
+    "zh": "集成测试",
+    "domains": [
+      "software-22"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "integration-testing"
+  },
+  {
+    "en": "Snapshot Testing",
+    "zh": "快照测试",
+    "domains": [
+      "software-22"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "snapshot-testing"
+  },
+  {
+    "en": "Property-based Testing",
+    "zh": "基于属性的测试",
+    "domains": [
+      "software-22"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "property-based-testing"
+  },
+  {
+    "en": "Test-driven Development",
+    "zh": "测试驱动开发",
+    "domains": [
+      "software-22"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "test-driven-development"
+  },
+  {
+    "en": "Record and Replay",
+    "zh": "录制与回放",
+    "domains": [
+      "software-22"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "record-and-replay"
+  },
+  {
+    "en": "Automated Testing",
+    "zh": "自动化测试",
+    "domains": [
+      "software-22"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "automated-testing"
+  },
+  {
+    "en": "Visual Regression Testing",
+    "zh": "视觉回归测试",
+    "domains": [
+      "software-22",
+      "gamedesign-19"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "method",
+      "concept"
+    ],
+    "aliases": [
+      "Visual Regression"
+    ],
+    "id": "visual-regression-testing"
+  },
+  {
+    "en": "Mutation Testing",
+    "zh": "变异测试",
+    "domains": [
+      "software-22"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "mutation-testing"
+  },
+  {
+    "en": "State Transition Testing",
+    "zh": "状态转换测试",
+    "domains": [
+      "software-22"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "state-transition-testing"
+  },
+  {
+    "en": "GDScript",
+    "zh": "Godot脚本语言",
+    "domains": [
+      "software-10",
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "gdscript"
+  }
+]

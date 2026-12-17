@@ -1,0 +1,998 @@
+[
+  {
+    "en": "Embodiment",
+    "zh": "身体化体验",
+    "domains": [
+      "gamedesign-40"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "embodiment"
+  },
+  {
+    "en": "Ludonarrative Dissonance",
+    "zh": "玩法与叙事失调",
+    "domains": [
+      "gamedesign-40",
+      "humanities-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ludonarrative-dissonance"
+  },
+  {
+    "en": "Magic Circle",
+    "zh": "魔法圈",
+    "domains": [
+      "gamedesign-40"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "magic-circle-2"
+  },
+  {
+    "en": "Player Expression",
+    "zh": "玩家表达",
+    "domains": [
+      "gamedesign-40"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "player-expression"
+  },
+  {
+    "en": "Loss Aversion",
+    "zh": "损失厌恶",
+    "domains": [
+      "gamedesign-41",
+      "gamedesign-151"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "loss-aversion"
+  },
+  {
+    "en": "Endowment Effect",
+    "zh": "禀赋效应",
+    "domains": [
+      "gamedesign-41"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "endowment-effect"
+  },
+  {
+    "en": "Sunk Cost Fallacy",
+    "zh": "沉没成本谬误",
+    "domains": [
+      "gamedesign-41"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sunk-cost-fallacy"
+  },
+  {
+    "en": "Gambler's Fallacy",
+    "zh": "赌徒谬误",
+    "domains": [
+      "gamedesign-41"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "gambler-s-fallacy"
+  },
+  {
+    "en": "Near Miss",
+    "zh": "近失效应",
+    "domains": [
+      "gamedesign-41"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "near-miss"
+  },
+  {
+    "en": "Illusion of Control",
+    "zh": "控制错觉",
+    "domains": [
+      "gamedesign-41"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "illusion-of-control"
+  },
+  {
+    "en": "Goal Gradient Effect",
+    "zh": "目标梯度效应",
+    "domains": [
+      "gamedesign-41"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "goal-gradient-effect"
+  },
+  {
+    "en": "Overjustification Effect",
+    "zh": "过度辩护效应",
+    "domains": [
+      "gamedesign-41"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "overjustification-effect"
+  },
+  {
+    "en": "Variable Ratio Schedule",
+    "zh": "变比强化程序",
+    "domains": [
+      "gamedesign-41",
+      "gamedesign-130"
+    ],
+    "technologies": [],
+    "types": [
+      "concept",
+      "model"
+    ],
+    "id": "variable-ratio-schedule"
+  },
+  {
+    "en": "Fear of Missing Out",
+    "zh": "错失恐惧",
+    "domains": [
+      "gamedesign-41"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "FOMO"
+    ],
+    "id": "fear-of-missing-out"
+  },
+  {
+    "en": "Bartle Taxonomy",
+    "zh": "巴特尔玩家分类",
+    "domains": [
+      "gamedesign-42"
+    ],
+    "technologies": [],
+    "types": [
+      "model"
+    ],
+    "id": "bartle-taxonomy"
+  },
+  {
+    "en": "Intrinsic Motivation",
+    "zh": "内在动机",
+    "domains": [
+      "gamedesign-42"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "intrinsic-motivation"
+  },
+  {
+    "en": "Extrinsic Motivation",
+    "zh": "外在动机",
+    "domains": [
+      "gamedesign-42"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "extrinsic-motivation"
+  },
+  {
+    "en": "Achievement Motivation",
+    "zh": "成就动机",
+    "domains": [
+      "gamedesign-42"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "achievement-motivation"
+  },
+  {
+    "en": "Social Comparison",
+    "zh": "社会比较",
+    "domains": [
+      "gamedesign-42"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "social-comparison"
+  },
+  {
+    "en": "Competence",
+    "zh": "胜任感",
+    "domains": [
+      "gamedesign-42"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "competence"
+  },
+  {
+    "en": "Relatedness",
+    "zh": "关系感",
+    "domains": [
+      "gamedesign-42"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "relatedness"
+  },
+  {
+    "en": "Completionism",
+    "zh": "全收集倾向",
+    "domains": [
+      "gamedesign-42"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "completionism"
+  },
+  {
+    "en": "Escapism",
+    "zh": "逃避现实",
+    "domains": [
+      "gamedesign-42",
+      "gamedesign-43"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "escapism"
+  },
+  {
+    "en": "Curiosity",
+    "zh": "好奇心",
+    "domains": [
+      "gamedesign-42"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "curiosity"
+  },
+  {
+    "en": "Power Fantasy",
+    "zh": "力量幻想",
+    "domains": [
+      "gamedesign-43"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "power-fantasy"
+  },
+  {
+    "en": "Hero Fantasy",
+    "zh": "英雄幻想",
+    "domains": [
+      "gamedesign-43"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "hero-fantasy"
+  },
+  {
+    "en": "Wish Fulfillment",
+    "zh": "愿望满足",
+    "domains": [
+      "gamedesign-43"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "wish-fulfillment"
+  },
+  {
+    "en": "Role-Playing",
+    "zh": "角色扮演",
+    "domains": [
+      "gamedesign-43"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "role-playing"
+  },
+  {
+    "en": "Avatar Identification",
+    "zh": "化身认同",
+    "domains": [
+      "gamedesign-43"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "avatar-identification"
+  },
+  {
+    "en": "Self-Insertion",
+    "zh": "自我代入",
+    "domains": [
+      "gamedesign-43"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "self-insertion"
+  },
+  {
+    "en": "Ideal Self",
+    "zh": "理想自我",
+    "domains": [
+      "gamedesign-43"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ideal-self"
+  },
+  {
+    "en": "Player Projection",
+    "zh": "玩家投射",
+    "domains": [
+      "gamedesign-43"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "player-projection"
+  },
+  {
+    "en": "Character Customization",
+    "zh": "角色自定义",
+    "domains": [
+      "gamedesign-43",
+      "gamedesign-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept",
+      "game-tag"
+    ],
+    "id": "character-customization"
+  },
+  {
+    "en": "Fiero",
+    "zh": "克服挑战的自豪感",
+    "domains": [
+      "gamedesign-44"
+    ],
+    "technologies": [],
+    "types": [
+      "emotion"
+    ],
+    "id": "fiero"
+  },
+  {
+    "en": "Schadenfreude",
+    "zh": "幸灾乐祸",
+    "domains": [
+      "gamedesign-44"
+    ],
+    "technologies": [],
+    "types": [
+      "emotion"
+    ],
+    "id": "schadenfreude"
+  },
+  {
+    "en": "Awe",
+    "zh": "敬畏",
+    "domains": [
+      "gamedesign-44",
+      "descriptors-34"
+    ],
+    "technologies": [],
+    "types": [
+      "emotion",
+      "descriptor"
+    ],
+    "id": "awe"
+  },
+  {
+    "en": "Frustration",
+    "zh": "挫败感",
+    "domains": [
+      "gamedesign-44",
+      "descriptors-34"
+    ],
+    "technologies": [],
+    "types": [
+      "emotion",
+      "descriptor"
+    ],
+    "id": "frustration"
+  },
+  {
+    "en": "Relief",
+    "zh": "如释重负",
+    "domains": [
+      "gamedesign-44",
+      "descriptors-34"
+    ],
+    "technologies": [],
+    "types": [
+      "emotion",
+      "descriptor"
+    ],
+    "id": "relief"
+  },
+  {
+    "en": "Anticipatory Anxiety",
+    "zh": "预期性焦虑",
+    "domains": [
+      "gamedesign-44"
+    ],
+    "technologies": [],
+    "types": [
+      "emotion"
+    ],
+    "id": "anticipatory-anxiety"
+  },
+  {
+    "en": "Triumph",
+    "zh": "胜利的喜悦",
+    "domains": [
+      "gamedesign-44"
+    ],
+    "technologies": [],
+    "types": [
+      "emotion"
+    ],
+    "id": "triumph"
+  },
+  {
+    "en": "Regret",
+    "zh": "懊悔",
+    "domains": [
+      "gamedesign-44",
+      "descriptors-34"
+    ],
+    "technologies": [],
+    "types": [
+      "emotion",
+      "descriptor"
+    ],
+    "id": "regret"
+  },
+  {
+    "en": "Dread",
+    "zh": "恐惧预感",
+    "domains": [
+      "gamedesign-44",
+      "descriptors-34"
+    ],
+    "technologies": [],
+    "types": [
+      "emotion",
+      "descriptor"
+    ],
+    "id": "dread"
+  },
+  {
+    "en": "Nostalgia",
+    "zh": "怀旧感",
+    "domains": [
+      "gamedesign-44",
+      "descriptors-34",
+      "gamedesign-35"
+    ],
+    "technologies": [],
+    "types": [
+      "emotion",
+      "descriptor",
+      "game-tag"
+    ],
+    "id": "nostalgia"
+  },
+  {
+    "en": "Speedrunning",
+    "zh": "速通",
+    "domains": [
+      "gamedesign-45",
+      "gamedesign-36"
+    ],
+    "technologies": [],
+    "types": [
+      "action",
+      "game-tag"
+    ],
+    "id": "speedrunning"
+  },
+  {
+    "en": "Grinding",
+    "zh": "重复刷取",
+    "domains": [
+      "gamedesign-45"
+    ],
+    "technologies": [],
+    "types": [
+      "action"
+    ],
+    "id": "grinding"
+  },
+  {
+    "en": "Farming",
+    "zh": "刷取资源",
+    "domains": [
+      "gamedesign-45"
+    ],
+    "technologies": [],
+    "types": [
+      "action"
+    ],
+    "id": "farming"
+  },
+  {
+    "en": "Camping",
+    "zh": "蹲守",
+    "domains": [
+      "gamedesign-45"
+    ],
+    "technologies": [],
+    "types": [
+      "action"
+    ],
+    "id": "camping"
+  },
+  {
+    "en": "Spawn Camping",
+    "zh": "守出生点",
+    "domains": [
+      "gamedesign-45"
+    ],
+    "technologies": [],
+    "types": [
+      "action"
+    ],
+    "id": "spawn-camping"
+  },
+  {
+    "en": "Griefing",
+    "zh": "恶意干扰其他玩家",
+    "domains": [
+      "gamedesign-45"
+    ],
+    "technologies": [],
+    "types": [
+      "action"
+    ],
+    "id": "griefing"
+  },
+  {
+    "en": "Save Scumming",
+    "zh": "反复读档刷结果",
+    "domains": [
+      "gamedesign-45"
+    ],
+    "technologies": [],
+    "types": [
+      "action"
+    ],
+    "id": "save-scumming"
+  },
+  {
+    "en": "Min-Maxing",
+    "zh": "极限优化配点",
+    "domains": [
+      "gamedesign-45",
+      "gamedesign-134"
+    ],
+    "technologies": [],
+    "types": [
+      "action",
+      "concept"
+    ],
+    "id": "min-maxing"
+  },
+  {
+    "en": "Theorycrafting",
+    "zh": "理论推演配装",
+    "domains": [
+      "gamedesign-45",
+      "gamedesign-134"
+    ],
+    "technologies": [],
+    "types": [
+      "action",
+      "concept"
+    ],
+    "id": "theorycrafting"
+  },
+  {
+    "en": "Metagaming",
+    "zh": "元游戏博弈",
+    "domains": [
+      "gamedesign-45"
+    ],
+    "technologies": [],
+    "types": [
+      "action"
+    ],
+    "id": "metagaming"
+  },
+  {
+    "en": "Sequence Breaking",
+    "zh": "打破流程顺序",
+    "domains": [
+      "gamedesign-45",
+      "gamedesign-60"
+    ],
+    "technologies": [],
+    "types": [
+      "action"
+    ],
+    "id": "sequence-breaking"
+  },
+  {
+    "en": "Backseating",
+    "zh": "旁观指挥",
+    "domains": [
+      "gamedesign-45"
+    ],
+    "technologies": [],
+    "types": [
+      "action"
+    ],
+    "id": "backseating"
+  },
+  {
+    "en": "Rage Quitting",
+    "zh": "愤怒退游",
+    "domains": [
+      "gamedesign-45"
+    ],
+    "technologies": [],
+    "types": [
+      "action"
+    ],
+    "id": "rage-quitting"
+  },
+  {
+    "en": "Boosting",
+    "zh": "代练提分",
+    "domains": [
+      "gamedesign-45"
+    ],
+    "technologies": [],
+    "types": [
+      "action"
+    ],
+    "id": "boosting"
+  },
+  {
+    "en": "Smurfing",
+    "zh": "开小号虐新",
+    "domains": [
+      "gamedesign-45"
+    ],
+    "technologies": [],
+    "types": [
+      "action"
+    ],
+    "id": "smurfing"
+  },
+  {
+    "en": "Kiting",
+    "zh": "风筝牵制",
+    "domains": [
+      "gamedesign-45"
+    ],
+    "technologies": [],
+    "types": [
+      "action"
+    ],
+    "id": "kiting"
+  },
+  {
+    "en": "Cheesing",
+    "zh": "取巧过关",
+    "domains": [
+      "gamedesign-45"
+    ],
+    "technologies": [],
+    "types": [
+      "action"
+    ],
+    "id": "cheesing"
+  },
+  {
+    "en": "Action Points",
+    "zh": "行动点",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "action-points"
+  },
+  {
+    "en": "Area Control",
+    "zh": "区域控制",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "aliases": [
+      "Territory Control"
+    ],
+    "id": "area-control"
+  },
+  {
+    "en": "Worker Placement",
+    "zh": "工人放置",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "worker-placement"
+  },
+  {
+    "en": "Deck Building",
+    "zh": "牌库构筑",
+    "domains": [
+      "gamedesign-46",
+      "gamedesign-30"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic",
+      "game-tag"
+    ],
+    "id": "deck-building"
+  },
+  {
+    "en": "Hand Management",
+    "zh": "手牌管理",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "hand-management"
+  },
+  {
+    "en": "Tile Placement",
+    "zh": "板块放置",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "tile-placement"
+  },
+  {
+    "en": "Set Collection",
+    "zh": "套装收集",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "set-collection"
+  },
+  {
+    "en": "Card Drafting",
+    "zh": "选牌轮抽",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "card-drafting"
+  },
+  {
+    "en": "Dice Placement",
+    "zh": "骰子放置",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "dice-placement"
+  },
+  {
+    "en": "Dice Rolling",
+    "zh": "掷骰",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "dice-rolling"
+  },
+  {
+    "en": "Push Your Luck",
+    "zh": "挑战运气",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "push-your-luck"
+  },
+  {
+    "en": "Roll and Move",
+    "zh": "掷骰移动",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "roll-and-move"
+  },
+  {
+    "en": "Pick-Up and Deliver",
+    "zh": "取货与运送",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "pick-up-and-deliver"
+  },
+  {
+    "en": "Route Building",
+    "zh": "路线建设",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "route-building"
+  },
+  {
+    "en": "Pattern Building",
+    "zh": "图案拼搭",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "pattern-building"
+  },
+  {
+    "en": "Simultaneous Action Selection",
+    "zh": "同时选择行动",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "simultaneous-action-selection"
+  },
+  {
+    "en": "Action Programming",
+    "zh": "行动预编排",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "action-programming"
+  },
+  {
+    "en": "Trick-Taking",
+    "zh": "吃墩",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "trick-taking"
+  },
+  {
+    "en": "Open Drafting",
+    "zh": "公开轮抽",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "open-drafting"
+  },
+  {
+    "en": "Bag Building",
+    "zh": "袋库构筑",
+    "domains": [
+      "gamedesign-46"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "bag-building"
+  }
+]

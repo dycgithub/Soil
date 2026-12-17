@@ -1,0 +1,980 @@
+[
+  {
+    "en": "Moving Platform",
+    "zh": "移动平台",
+    "domains": [
+      "gamedesign-96",
+      "gamedesign-118"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "moving-platform"
+  },
+  {
+    "en": "Tire Tracks",
+    "zh": "车辙",
+    "domains": [
+      "gamedesign-97"
+    ],
+    "technologies": [],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "tire-tracks"
+  },
+  {
+    "en": "Grass Bending",
+    "zh": "草木弯折",
+    "domains": [
+      "gamedesign-97",
+      "graphics-shader-effects"
+    ],
+    "technologies": [
+      "shader"
+    ],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "grass-bending"
+  },
+  {
+    "en": "Snow Deformation",
+    "zh": "积雪形变",
+    "domains": [
+      "gamedesign-97"
+    ],
+    "technologies": [],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "snow-deformation"
+  },
+  {
+    "en": "Scorch Mark",
+    "zh": "焦痕",
+    "domains": [
+      "gamedesign-97"
+    ],
+    "technologies": [],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "scorch-mark"
+  },
+  {
+    "en": "Water Displacement",
+    "zh": "水体位移",
+    "domains": [
+      "gamedesign-97"
+    ],
+    "technologies": [],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "water-displacement"
+  },
+  {
+    "en": "Dust Trail",
+    "zh": "尘土尾迹",
+    "domains": [
+      "gamedesign-97",
+      "animation-14"
+    ],
+    "technologies": [],
+    "types": [
+      "visual-effect"
+    ],
+    "id": "dust-trail"
+  },
+  {
+    "en": "Aggro",
+    "zh": "仇恨",
+    "domains": [
+      "gamedesign-98"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "aggro"
+  },
+  {
+    "en": "Leash Radius",
+    "zh": "脱战半径",
+    "domains": [
+      "gamedesign-98"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "leash-radius"
+  },
+  {
+    "en": "Detection Range",
+    "zh": "侦测范围",
+    "domains": [
+      "gamedesign-98"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "detection-range"
+  },
+  {
+    "en": "Patrol Route",
+    "zh": "巡逻路线",
+    "domains": [
+      "gamedesign-98",
+      "gamedesign-105"
+    ],
+    "technologies": [],
+    "types": [
+      "concept",
+      "pattern"
+    ],
+    "id": "patrol-route"
+  },
+  {
+    "en": "Enemy Archetype",
+    "zh": "敌人原型",
+    "domains": [
+      "gamedesign-98"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "enemy-archetype"
+  },
+  {
+    "en": "Glass Cannon",
+    "zh": "玻璃大炮",
+    "domains": [
+      "gamedesign-98",
+      "gamedesign-134"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "glass-cannon"
+  },
+  {
+    "en": "Damage Sponge",
+    "zh": "血牛",
+    "domains": [
+      "gamedesign-98"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "damage-sponge"
+  },
+  {
+    "en": "Swarm Enemy",
+    "zh": "集群敌人",
+    "domains": [
+      "gamedesign-98"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "swarm-enemy"
+  },
+  {
+    "en": "Elite Enemy",
+    "zh": "精英敌人",
+    "domains": [
+      "gamedesign-98"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "elite-enemy"
+  },
+  {
+    "en": "Boss Phase",
+    "zh": "首领阶段",
+    "domains": [
+      "gamedesign-boss"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "boss-phase"
+  },
+  {
+    "en": "Phase Transition",
+    "zh": "阶段切换",
+    "domains": [
+      "gamedesign-boss"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "phase-transition"
+  },
+  {
+    "en": "Enrage",
+    "zh": "狂暴",
+    "domains": [
+      "gamedesign-boss"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "enrage"
+  },
+  {
+    "en": "Weak Point",
+    "zh": "弱点",
+    "domains": [
+      "gamedesign-boss"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "weak-point"
+  },
+  {
+    "en": "Damage Check",
+    "zh": "伤害检定",
+    "domains": [
+      "gamedesign-boss"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "damage-check"
+  },
+  {
+    "en": "Add Spawn",
+    "zh": "召唤小怪",
+    "domains": [
+      "gamedesign-boss"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "add-spawn"
+  },
+  {
+    "en": "Boss Rush",
+    "zh": "连续首领战",
+    "domains": [
+      "gamedesign-boss",
+      "gamedesign-30"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic",
+      "game-tag"
+    ],
+    "id": "boss-rush"
+  },
+  {
+    "en": "Multi-Stage Boss",
+    "zh": "多阶段首领",
+    "domains": [
+      "gamedesign-boss"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "multi-stage-boss"
+  },
+  {
+    "en": "Boss Health Bar",
+    "zh": "首领血条",
+    "domains": [
+      "gamedesign-boss"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "boss-health-bar"
+  },
+  {
+    "en": "Time to Kill",
+    "zh": "击杀耗时",
+    "domains": [
+      "gamedesign-99",
+      "gamedesign-143"
+    ],
+    "technologies": [],
+    "types": [
+      "concept",
+      "metric"
+    ],
+    "aliases": [
+      "TTK"
+    ],
+    "id": "time-to-kill"
+  },
+  {
+    "en": "Attack Interval",
+    "zh": "攻击间隔",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "attack-interval"
+  },
+  {
+    "en": "Active Frames",
+    "zh": "有效帧",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "active-frames"
+  },
+  {
+    "en": "Startup Frames",
+    "zh": "前摇帧",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "startup-frames"
+  },
+  {
+    "en": "Recovery Frames",
+    "zh": "后摇帧",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "recovery-frames"
+  },
+  {
+    "en": "Frame Advantage",
+    "zh": "帧优势",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "frame-advantage"
+  },
+  {
+    "en": "Cancel Window",
+    "zh": "取消窗口",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cancel-window"
+  },
+  {
+    "en": "Combo",
+    "zh": "连击",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "combo"
+  },
+  {
+    "en": "Juggle",
+    "zh": "浮空连段",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "juggle"
+  },
+  {
+    "en": "Attack Speed",
+    "zh": "攻击速度",
+    "domains": [
+      "gamedesign-99",
+      "gamedesign-141"
+    ],
+    "technologies": [],
+    "types": [
+      "concept",
+      "parameter"
+    ],
+    "id": "attack-speed"
+  },
+  {
+    "en": "Turn Order",
+    "zh": "行动顺序",
+    "domains": [
+      "gamedesign-99",
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "turn-order"
+  },
+  {
+    "en": "Neutral",
+    "zh": "立回",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "neutral"
+  },
+  {
+    "en": "Footsies",
+    "zh": "地面立回",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "footsies"
+  },
+  {
+    "en": "Poke",
+    "zh": "牵制技",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "poke"
+  },
+  {
+    "en": "Whiff",
+    "zh": "招式挥空",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "whiff"
+  },
+  {
+    "en": "Punish",
+    "zh": "惩罚",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "punish"
+  },
+  {
+    "en": "Bait",
+    "zh": "诱招",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bait"
+  },
+  {
+    "en": "Conditioning",
+    "zh": "行为诱导",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "conditioning"
+  },
+  {
+    "en": "Read",
+    "zh": "预判对手",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "read"
+  },
+  {
+    "en": "Hard Read",
+    "zh": "强读",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "hard-read"
+  },
+  {
+    "en": "Mind Game",
+    "zh": "心理博弈",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "mind-game"
+  },
+  {
+    "en": "Mix-Up",
+    "zh": "择攻",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "mix-up"
+  },
+  {
+    "en": "High-Low Mix-Up",
+    "zh": "上下段择",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "high-low-mix-up"
+  },
+  {
+    "en": "Strike-Throw Mix-Up",
+    "zh": "打投择",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "strike-throw-mix-up"
+  },
+  {
+    "en": "Left-Right Mix-Up",
+    "zh": "左右择",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "left-right-mix-up"
+  },
+  {
+    "en": "Fifty-Fifty",
+    "zh": "二择",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "fifty-fifty"
+  },
+  {
+    "en": "Vortex",
+    "zh": "循环择",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "vortex"
+  },
+  {
+    "en": "Blockstring",
+    "zh": "防御连段",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "blockstring"
+  },
+  {
+    "en": "True Blockstring",
+    "zh": "无缝压制",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "true-blockstring"
+  },
+  {
+    "en": "String",
+    "zh": "招式串",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "string"
+  },
+  {
+    "en": "Stagger Pressure",
+    "zh": "延迟压制",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "stagger-pressure"
+  },
+  {
+    "en": "Reset",
+    "zh": "重置连段",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "reset"
+  },
+  {
+    "en": "Meaty",
+    "zh": "起身压活跃帧",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "meaty"
+  },
+  {
+    "en": "Okizeme",
+    "zh": "起身压制",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "okizeme"
+  },
+  {
+    "en": "Wake-Up",
+    "zh": "起身阶段",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "wake-up"
+  },
+  {
+    "en": "Knockdown Advantage",
+    "zh": "击倒优势",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "knockdown-advantage"
+  },
+  {
+    "en": "Safe Jump",
+    "zh": "安全跳",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "safe-jump"
+  },
+  {
+    "en": "Empty Jump",
+    "zh": "空跳",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "empty-jump"
+  },
+  {
+    "en": "Cross-Up",
+    "zh": "逆向攻击",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cross-up"
+  },
+  {
+    "en": "Fake Cross-Up",
+    "zh": "伪逆向",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "fake-cross-up"
+  },
+  {
+    "en": "Ambiguous Cross-Up",
+    "zh": "模糊正逆择",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ambiguous-cross-up"
+  },
+  {
+    "en": "Sandwich",
+    "zh": "夹击",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sandwich"
+  },
+  {
+    "en": "Corner Pressure",
+    "zh": "版边压制",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "corner-pressure"
+  },
+  {
+    "en": "Corner Carry",
+    "zh": "运送至版边",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "corner-carry"
+  },
+  {
+    "en": "Corner Escape",
+    "zh": "版边脱出",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "corner-escape"
+  },
+  {
+    "en": "Mid-Screen",
+    "zh": "版中",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "mid-screen"
+  },
+  {
+    "en": "Wall Break",
+    "zh": "破墙",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "wall-break"
+  },
+  {
+    "en": "Side Switch",
+    "zh": "换边",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "side-switch"
+  },
+  {
+    "en": "Space Control",
+    "zh": "空间控制",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "space-control"
+  },
+  {
+    "en": "Zoning",
+    "zh": "远程控场",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "zoning"
+  },
+  {
+    "en": "Keepaway",
+    "zh": "拉开距离战术",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "keepaway"
+  },
+  {
+    "en": "Rushdown",
+    "zh": "强攻战术",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "rushdown"
+  },
+  {
+    "en": "Hit and Run",
+    "zh": "游击打法",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "hit-and-run"
+  },
+  {
+    "en": "Momentum",
+    "zh": "优势势头",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "momentum"
+  },
+  {
+    "en": "Comeback",
+    "zh": "翻盘",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "comeback"
+  }
+]

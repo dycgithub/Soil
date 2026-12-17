@@ -1,0 +1,10 @@
+[
+{"id": "principled-bsdf", "en": "Principled BSDF", "zh": "原理化BSDF", "domains": ["19材质节点"], "types": ["component"], "technologies": ["blender"]},
+{"id": "shader-to-rgb", "en": "Shader to RGB", "zh": "着色器转RGB", "domains": ["19材质节点"], "types": ["component"], "technologies": ["blender"]},
+{"id": "mix-shader", "en": "Mix Shader", "zh": "混合着色器", "domains": ["19材质节点"], "types": ["component"], "technologies": ["blender"]},
+{"id": "add-shader", "en": "Add Shader", "zh": "相加着色器", "domains": ["19材质节点"], "types": ["component"], "technologies": ["blender"]},
+{"id": "emission-shader", "en": "Emission Shader", "zh": "自发光着色器", "domains": ["19材质节点"], "types": ["component"], "technologies": ["blender"]},
+{"id": "transparent-bsdf", "en": "Transparent BSDF", "zh": "透明BSDF", "domains": ["19材质节点"], "types": ["component"], "technologies": ["blender"]},
+{"id": "glossy-bsdf", "en": "Glossy BSDF", "zh": "光泽BSDF", "domains": ["19材质节点"], "types": ["component"], "technologies": ["blender"]},
+{"id": "refraction-bsdf", "en": "Refraction BSDF", "zh": "折射BSDF", "domains": ["19材质节点"], "types": ["component"], "technologies": ["blender"]}
+]

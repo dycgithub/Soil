@@ -1,0 +1,1202 @@
+[
+  {
+    "en": "Structured Programming",
+    "zh": "结构化编程",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "structured-programming"
+  },
+  {
+    "en": "Generic Programming",
+    "zh": "泛型编程",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "generic-programming"
+  },
+  {
+    "en": "Metaprogramming",
+    "zh": "元编程",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "metaprogramming"
+  },
+  {
+    "en": "Reflective Programming",
+    "zh": "反射式编程",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "reflective-programming"
+  },
+  {
+    "en": "Concurrent Programming",
+    "zh": "并发编程",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "concurrent-programming"
+  },
+  {
+    "en": "Parallel Programming",
+    "zh": "并行编程",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "parallel-programming"
+  },
+  {
+    "en": "Distributed Programming",
+    "zh": "分布式编程",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "distributed-programming"
+  },
+  {
+    "en": "Synchronous Programming",
+    "zh": "同步编程",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "synchronous-programming"
+  },
+  {
+    "en": "Asynchronous Programming",
+    "zh": "异步编程",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "asynchronous-programming"
+  },
+  {
+    "en": "Fiber",
+    "zh": "纤程",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "fiber"
+  },
+  {
+    "en": "Thread",
+    "zh": "执行线程",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "thread-2"
+  },
+  {
+    "en": "Process",
+    "zh": "进程",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "process"
+  },
+  {
+    "en": "Task",
+    "zh": "任务",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "task"
+  },
+  {
+    "en": "Thread Safety",
+    "zh": "线程安全",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "principle"
+    ],
+    "id": "thread-safety"
+  },
+  {
+    "en": "Reentrancy",
+    "zh": "可重入性",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "reentrancy"
+  },
+  {
+    "en": "Data Race",
+    "zh": "数据竞争",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "data-race"
+  },
+  {
+    "en": "Critical Section",
+    "zh": "临界区",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "critical-section"
+  },
+  {
+    "en": "Atomicity",
+    "zh": "原子性",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "principle"
+    ],
+    "id": "atomicity"
+  },
+  {
+    "en": "Memory Ordering",
+    "zh": "内存序",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "memory-ordering"
+  },
+  {
+    "en": "First-Class Function",
+    "zh": "一等函数",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "first-class-function"
+  },
+  {
+    "en": "Partial Application",
+    "zh": "部分应用",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "partial-application"
+  },
+  {
+    "en": "Currying",
+    "zh": "柯里化",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "currying"
+  },
+  {
+    "en": "Function Composition",
+    "zh": "函数组合",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "function-composition"
+  },
+  {
+    "en": "Tail Recursion",
+    "zh": "尾递归",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "tail-recursion"
+  },
+  {
+    "en": "Tail Call Optimization",
+    "zh": "尾调用优化",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "tail-call-optimization"
+  },
+  {
+    "en": "Functor",
+    "zh": "函子",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "functor"
+  },
+  {
+    "en": "Applicative Functor",
+    "zh": "应用函子",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "applicative-functor"
+  },
+  {
+    "en": "Monad",
+    "zh": "单子",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "monad"
+  },
+  {
+    "en": "Monoid",
+    "zh": "幺半群",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "monoid"
+  },
+  {
+    "en": "Algebraic Data Type",
+    "zh": "代数数据类型",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "algebraic-data-type"
+  },
+  {
+    "en": "Sum Type",
+    "zh": "和类型",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "sum-type"
+  },
+  {
+    "en": "Product Type",
+    "zh": "积类型",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "product-type"
+  },
+  {
+    "en": "Immutability by Default",
+    "zh": "默认不可变",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "principle"
+    ],
+    "id": "immutability-by-default"
+  },
+  {
+    "en": "Liskov Substitution Principle",
+    "zh": "里氏替换原则",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "principle"
+    ],
+    "id": "liskov-substitution-principle"
+  },
+  {
+    "en": "Interface Segregation Principle",
+    "zh": "接口隔离原则",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "principle"
+    ],
+    "id": "interface-segregation-principle"
+  },
+  {
+    "en": "Dependency Inversion Principle",
+    "zh": "依赖倒置原则",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "principle"
+    ],
+    "id": "dependency-inversion-principle"
+  },
+  {
+    "en": "SOLID",
+    "zh": "SOLID原则",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "principle"
+    ],
+    "id": "solid"
+  },
+  {
+    "en": "Law of Demeter",
+    "zh": "迪米特法则",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "principle"
+    ],
+    "id": "law-of-demeter"
+  },
+  {
+    "en": "YAGNI",
+    "zh": "YAGNI原则",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "principle"
+    ],
+    "id": "yagni"
+  },
+  {
+    "en": "DRY",
+    "zh": "DRY原则",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "principle"
+    ],
+    "id": "dry"
+  },
+  {
+    "en": "KISS",
+    "zh": "KISS原则",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "principle"
+    ],
+    "id": "kiss"
+  },
+  {
+    "en": "Design by Contract",
+    "zh": "契约式设计",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "design-by-contract"
+  },
+  {
+    "en": "Assertion",
+    "zh": "断言",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "assertion"
+  },
+  {
+    "en": "Defensive Programming",
+    "zh": "防御式编程",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "defensive-programming"
+  },
+  {
+    "en": "Fail-Fast",
+    "zh": "快速失败",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "principle"
+    ],
+    "id": "fail-fast"
+  },
+  {
+    "en": "Error Handling",
+    "zh": "错误处理",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "error-handling"
+  },
+  {
+    "en": "Exception Handling",
+    "zh": "异常处理",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "exception-handling"
+  },
+  {
+    "en": "Exception Safety",
+    "zh": "异常安全",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "exception-safety"
+  },
+  {
+    "en": "Error Propagation",
+    "zh": "错误传播",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "error-propagation"
+  },
+  {
+    "en": "Result Type",
+    "zh": "结果类型",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "result-type"
+  },
+  {
+    "en": "Option Type",
+    "zh": "可选类型",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "option-type"
+  },
+  {
+    "en": "Null Object Pattern",
+    "zh": "空对象模式",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "null-object-pattern"
+  },
+  {
+    "en": "Nullability",
+    "zh": "可空性",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "nullability"
+  },
+  {
+    "en": "Undefined Behavior",
+    "zh": "未定义行为",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "undefined-behavior"
+  },
+  {
+    "en": "Unspecified Behavior",
+    "zh": "未指定行为",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "unspecified-behavior"
+  },
+  {
+    "en": "Implementation-Defined Behavior",
+    "zh": "实现定义行为",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "implementation-defined-behavior"
+  },
+  {
+    "en": "Determinism",
+    "zh": "确定性",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "determinism"
+  },
+  {
+    "en": "Purity",
+    "zh": "纯度",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "purity"
+  },
+  {
+    "en": "Total Function",
+    "zh": "全函数",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "total-function"
+  },
+  {
+    "en": "Partial Function",
+    "zh": "偏函数",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "partial-function"
+  },
+  {
+    "en": "Type System",
+    "zh": "类型系统",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "type-system"
+  },
+  {
+    "en": "Static Typing",
+    "zh": "静态类型",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "static-typing"
+  },
+  {
+    "en": "Strong Typing",
+    "zh": "强类型",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "strong-typing"
+  },
+  {
+    "en": "Generic Type",
+    "zh": "泛型类型",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "generic-type"
+  },
+  {
+    "en": "Parametric Polymorphism",
+    "zh": "参数多态",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "parametric-polymorphism"
+  },
+  {
+    "en": "Ad-Hoc Polymorphism",
+    "zh": "特设多态",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "ad-hoc-polymorphism"
+  },
+  {
+    "en": "Variance",
+    "zh": "型变",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "variance"
+  },
+  {
+    "en": "Covariance",
+    "zh": "协变",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "covariance"
+  },
+  {
+    "en": "Just-in-Time Compilation",
+    "zh": "即时编译",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "just-in-time-compilation"
+  },
+  {
+    "en": "Ahead-of-Time Compilation",
+    "zh": "提前编译",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "ahead-of-time-compilation"
+  },
+  {
+    "en": "Interpretation",
+    "zh": "解释执行",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "interpretation"
+  },
+  {
+    "en": "Compilation",
+    "zh": "编译",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "compilation"
+  },
+  {
+    "en": "Compiler Optimization",
+    "zh": "编译器优化",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "compiler-optimization"
+  },
+  {
+    "en": "Linking",
+    "zh": "链接",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "linking"
+  },
+  {
+    "en": "Static Linking",
+    "zh": "静态链接",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "static-linking"
+  },
+  {
+    "en": "Dynamic Linking",
+    "zh": "动态链接",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "dynamic-linking"
+  },
+  {
+    "en": "Module",
+    "zh": "模块",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "module"
+  },
+  {
+    "en": "Package",
+    "zh": "包",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "package"
+  },
+  {
+    "en": "Namespace",
+    "zh": "命名空间",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "namespace"
+  },
+  {
+    "en": "Import",
+    "zh": "导入",
+    "domains": [
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "import"
+  }
+]

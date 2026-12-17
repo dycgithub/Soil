@@ -1,0 +1,969 @@
+[
+  {
+    "en": "Local Color",
+    "zh": "固有色",
+    "domains": [
+      "visual-17"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "local-color"
+  },
+  {
+    "en": "Additive Color Mixing",
+    "zh": "加色混合",
+    "domains": [
+      "visual-17"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "additive-color-mixing"
+  },
+  {
+    "en": "Subtractive Color Mixing",
+    "zh": "减色混合",
+    "domains": [
+      "visual-17"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "subtractive-color-mixing"
+  },
+  {
+    "en": "Optical Mixing",
+    "zh": "视觉混色",
+    "domains": [
+      "visual-17"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "optical-mixing"
+  },
+  {
+    "en": "Primary Color",
+    "zh": "原色",
+    "domains": [
+      "visual-17"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "primary-color"
+  },
+  {
+    "en": "Secondary Color",
+    "zh": "间色",
+    "domains": [
+      "visual-17"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "secondary-color"
+  },
+  {
+    "en": "Tertiary Color",
+    "zh": "复色",
+    "domains": [
+      "visual-17"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tertiary-color"
+  },
+  {
+    "en": "Tint",
+    "zh": "加白色",
+    "domains": [
+      "visual-17"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tint"
+  },
+  {
+    "en": "Shade (Color)",
+    "zh": "加黑色",
+    "domains": [
+      "visual-17"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "shade-color"
+  },
+  {
+    "en": "Color Gamut",
+    "zh": "色域",
+    "domains": [
+      "visual-17",
+      "graphics-3"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "color-gamut"
+  },
+  {
+    "en": "Munsell Color System",
+    "zh": "孟塞尔色彩系统",
+    "domains": [
+      "visual-17"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "munsell-color-system"
+  },
+  {
+    "en": "Complementary Colors",
+    "zh": "互补色",
+    "domains": [
+      "visual-18"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "complementary-colors"
+  },
+  {
+    "en": "Analogous Colors",
+    "zh": "类似色",
+    "domains": [
+      "visual-18"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "analogous-colors"
+  },
+  {
+    "en": "Split-Complementary Scheme",
+    "zh": "分裂互补配色",
+    "domains": [
+      "visual-18"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "split-complementary-scheme"
+  },
+  {
+    "en": "Triadic Color Scheme",
+    "zh": "三角配色",
+    "domains": [
+      "visual-18"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "triadic-color-scheme"
+  },
+  {
+    "en": "Tetradic Color Scheme",
+    "zh": "四角配色",
+    "domains": [
+      "visual-18"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "tetradic-color-scheme"
+  },
+  {
+    "en": "Monochromatic Scheme",
+    "zh": "单色配色",
+    "domains": [
+      "visual-18"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "monochromatic-scheme"
+  },
+  {
+    "en": "Achromatic Scheme",
+    "zh": "无彩色配色",
+    "domains": [
+      "visual-18"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "achromatic-scheme"
+  },
+  {
+    "en": "Limited Palette",
+    "zh": "有限色板",
+    "domains": [
+      "visual-18"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "limited-palette"
+  },
+  {
+    "en": "Zorn Palette",
+    "zh": "佐恩色板",
+    "domains": [
+      "visual-18"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "zorn-palette"
+  },
+  {
+    "en": "Gamut Masking",
+    "zh": "色域遮罩法",
+    "domains": [
+      "visual-18"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "gamut-masking"
+  },
+  {
+    "en": "Color Key",
+    "zh": "色彩关键稿",
+    "domains": [
+      "visual-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "color-key"
+  },
+  {
+    "en": "Color Progression",
+    "zh": "色彩递进",
+    "domains": [
+      "visual-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "color-progression"
+  },
+  {
+    "en": "Color Script",
+    "zh": "色彩脚本",
+    "domains": [
+      "visual-19",
+      "visual-35"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "color-script"
+  },
+  {
+    "en": "Mood Board",
+    "zh": "情绪板",
+    "domains": [
+      "visual-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "mood-board"
+  },
+  {
+    "en": "Dominant Color",
+    "zh": "主色",
+    "domains": [
+      "visual-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "dominant-color"
+  },
+  {
+    "en": "Accent Color",
+    "zh": "点缀色",
+    "domains": [
+      "visual-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "accent-color"
+  },
+  {
+    "en": "Color Harmony",
+    "zh": "色彩和谐",
+    "domains": [
+      "visual-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "color-harmony"
+  },
+  {
+    "en": "Color Rhythm",
+    "zh": "色彩节奏",
+    "domains": [
+      "visual-19"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "color-rhythm"
+  },
+  {
+    "en": "Pictogram",
+    "zh": "象形图标",
+    "domains": [
+      "visual-20"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "pictogram"
+  },
+  {
+    "en": "Ideogram",
+    "zh": "表意符号",
+    "domains": [
+      "visual-20"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ideogram"
+  },
+  {
+    "en": "Logogram",
+    "zh": "语标",
+    "domains": [
+      "visual-20"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "logogram"
+  },
+  {
+    "en": "Monogram",
+    "zh": "字母组合标志",
+    "domains": [
+      "visual-20"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "monogram"
+  },
+  {
+    "en": "Wordmark",
+    "zh": "文字标志",
+    "domains": [
+      "visual-20",
+      "industry-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "wordmark"
+  },
+  {
+    "en": "Emblem",
+    "zh": "徽章标志",
+    "domains": [
+      "visual-20"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "emblem"
+  },
+  {
+    "en": "Lettermark",
+    "zh": "字母标志",
+    "domains": [
+      "visual-20"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "lettermark"
+  },
+  {
+    "en": "Iconography",
+    "zh": "图像学",
+    "domains": [
+      "visual-20"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "iconography"
+  },
+  {
+    "en": "Rebus",
+    "zh": "图画字谜",
+    "domains": [
+      "visual-20"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "rebus"
+  },
+  {
+    "en": "Silhouette",
+    "zh": "剪影",
+    "domains": [
+      "visual-20",
+      "gamedesign-32"
+    ],
+    "technologies": [],
+    "types": [
+      "concept",
+      "game-tag"
+    ],
+    "id": "silhouette"
+  },
+  {
+    "en": "Bleed",
+    "zh": "出血",
+    "domains": [
+      "visual-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bleed"
+  },
+  {
+    "en": "Trim Mark",
+    "zh": "裁切标记",
+    "domains": [
+      "visual-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "trim-mark"
+  },
+  {
+    "en": "Registration Mark",
+    "zh": "套准标记",
+    "domains": [
+      "visual-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "registration-mark"
+  },
+  {
+    "en": "Overprint",
+    "zh": "叠印",
+    "domains": [
+      "visual-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "overprint"
+  },
+  {
+    "en": "Knockout",
+    "zh": "挖空",
+    "domains": [
+      "visual-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "knockout"
+  },
+  {
+    "en": "Spot Color",
+    "zh": "专色",
+    "domains": [
+      "visual-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "spot-color"
+  },
+  {
+    "en": "Duotone",
+    "zh": "双色调",
+    "domains": [
+      "visual-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "duotone"
+  },
+  {
+    "en": "Color Separation",
+    "zh": "分色",
+    "domains": [
+      "visual-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "color-separation"
+  },
+  {
+    "en": "Print Proof",
+    "zh": "印刷打样",
+    "domains": [
+      "visual-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "print-proof"
+  },
+  {
+    "en": "Trapping",
+    "zh": "补漏白",
+    "domains": [
+      "visual-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "trapping"
+  },
+  {
+    "en": "Dieline",
+    "zh": "刀模线",
+    "domains": [
+      "visual-21"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "dieline"
+  },
+  {
+    "en": "Point",
+    "zh": "点",
+    "domains": [
+      "visual-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "point"
+  },
+  {
+    "en": "Line",
+    "zh": "线",
+    "domains": [
+      "visual-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "line"
+  },
+  {
+    "en": "Plane",
+    "zh": "面",
+    "domains": [
+      "visual-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "plane"
+  },
+  {
+    "en": "Implied Line",
+    "zh": "隐含线",
+    "domains": [
+      "visual-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "implied-line"
+  },
+  {
+    "en": "Line Weight",
+    "zh": "线条粗细",
+    "domains": [
+      "visual-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "line-weight"
+  },
+  {
+    "en": "Line Quality",
+    "zh": "线条质感",
+    "domains": [
+      "visual-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "line-quality"
+  },
+  {
+    "en": "Contour",
+    "zh": "轮廓线",
+    "domains": [
+      "visual-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "contour"
+  },
+  {
+    "en": "Organic Line",
+    "zh": "有机线条",
+    "domains": [
+      "visual-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "organic-line"
+  },
+  {
+    "en": "Diagonal",
+    "zh": "斜线",
+    "domains": [
+      "visual-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "diagonal"
+  },
+  {
+    "en": "Shape Language",
+    "zh": "形状语言",
+    "domains": [
+      "visual-23"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "shape-language"
+  },
+  {
+    "en": "Shape Contrast",
+    "zh": "形状对比",
+    "domains": [
+      "visual-23"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "shape-contrast"
+  },
+  {
+    "en": "Shape Repetition",
+    "zh": "形状重复",
+    "domains": [
+      "visual-23"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "shape-repetition"
+  },
+  {
+    "en": "Shape Hierarchy",
+    "zh": "形状层级",
+    "domains": [
+      "visual-23"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "shape-hierarchy"
+  },
+  {
+    "en": "Organic Shape",
+    "zh": "有机形",
+    "domains": [
+      "visual-23"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "organic-shape"
+  },
+  {
+    "en": "Geometric Shape",
+    "zh": "几何形",
+    "domains": [
+      "visual-23"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "geometric-shape"
+  },
+  {
+    "en": "Primary Shape",
+    "zh": "一级形体",
+    "domains": [
+      "visual-23"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "primary-shape"
+  },
+  {
+    "en": "Secondary Shape",
+    "zh": "二级形体",
+    "domains": [
+      "visual-23"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "secondary-shape"
+  },
+  {
+    "en": "Tertiary Shape",
+    "zh": "三级形体",
+    "domains": [
+      "visual-23"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tertiary-shape"
+  },
+  {
+    "en": "Shape Rhythm",
+    "zh": "形状节奏",
+    "domains": [
+      "visual-23"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "shape-rhythm"
+  },
+  {
+    "en": "Bilateral Symmetry",
+    "zh": "双侧对称",
+    "domains": [
+      "visual-24"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bilateral-symmetry"
+  },
+  {
+    "en": "Radial Symmetry",
+    "zh": "辐射对称",
+    "domains": [
+      "visual-24"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "radial-symmetry"
+  },
+  {
+    "en": "Rotational Symmetry",
+    "zh": "旋转对称",
+    "domains": [
+      "visual-24"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "rotational-symmetry"
+  },
+  {
+    "en": "Glide Reflection",
+    "zh": "滑移反射",
+    "domains": [
+      "visual-24"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "glide-reflection"
+  },
+  {
+    "en": "Tessellation",
+    "zh": "平面镶嵌",
+    "domains": [
+      "visual-24"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tessellation"
+  },
+  {
+    "en": "Golden Rectangle",
+    "zh": "黄金矩形",
+    "domains": [
+      "visual-24"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "golden-rectangle"
+  },
+  {
+    "en": "Logarithmic Spiral",
+    "zh": "对数螺线",
+    "domains": [
+      "visual-24"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "logarithmic-spiral"
+  },
+  {
+    "en": "Concentric Circles",
+    "zh": "同心圆",
+    "domains": [
+      "visual-24"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "concentric-circles"
+  },
+  {
+    "en": "Platonic Solid",
+    "zh": "柏拉图立体",
+    "domains": [
+      "visual-24"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "platonic-solid"
+  },
+  {
+    "en": "Polyhedron",
+    "zh": "多面体",
+    "domains": [
+      "visual-24"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "polyhedron"
+  },
+  {
+    "en": "Arabesque",
+    "zh": "蔓藤纹",
+    "domains": [
+      "visual-25"
+    ],
+    "technologies": [],
+    "types": [
+      "style"
+    ],
+    "id": "arabesque"
+  }
+]

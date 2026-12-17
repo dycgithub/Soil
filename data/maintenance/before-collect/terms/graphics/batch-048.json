@@ -1,0 +1,50 @@
+[
+  {
+    "en": "Compute Pass",
+    "zh": "计算通道",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "compute-pass"
+  },
+  {
+    "en": "Render Pass Encoder",
+    "zh": "渲染通道编码器",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "render-pass-encoder"
+  },
+  {
+    "en": "WebGPU Shading Language",
+    "zh": "WebGPU着色语言",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "webgpu"
+    ],
+    "types": [
+      "technology"
+    ],
+    "aliases": [
+      "WGSL"
+    ],
+    "id": "webgpu-shading-language"
+  }
+]

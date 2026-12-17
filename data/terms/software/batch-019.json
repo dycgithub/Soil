@@ -1,0 +1,1122 @@
+[
+  {
+    "en": "Hotspot Analysis",
+    "zh": "热点分析",
+    "domains": [
+      "software-32"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "hotspot-analysis"
+  },
+  {
+    "en": "Performance Budget",
+    "zh": "性能预算",
+    "domains": [
+      "software-32"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "performance-budget"
+  },
+  {
+    "en": "Cache Blocking",
+    "zh": "缓存分块",
+    "domains": [
+      "software-32"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cache-blocking"
+  },
+  {
+    "en": "Loop Interchange",
+    "zh": "循环交换",
+    "domains": [
+      "software-32"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "loop-interchange"
+  },
+  {
+    "en": "Software Pipelining",
+    "zh": "软件流水线",
+    "domains": [
+      "software-32"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "software-pipelining"
+  },
+  {
+    "en": "Data Prefetch",
+    "zh": "数据预取",
+    "domains": [
+      "software-32"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "data-prefetch"
+  },
+  {
+    "en": "Allocation Elimination",
+    "zh": "分配消除",
+    "domains": [
+      "software-32"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "allocation-elimination"
+  },
+  {
+    "en": "CPU Pipeline Utilization",
+    "zh": "CPU流水线利用率",
+    "domains": [
+      "software-32"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cpu-pipeline-utilization"
+  },
+  {
+    "en": "Branch Predictor Accuracy",
+    "zh": "分支预测准确率",
+    "domains": [
+      "software-32"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "branch-predictor-accuracy"
+  },
+  {
+    "en": "Instruction Cache Miss",
+    "zh": "指令缓存失效",
+    "domains": [
+      "software-32"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "instruction-cache-miss"
+  },
+  {
+    "en": "Data Cache Miss",
+    "zh": "数据缓存失效",
+    "domains": [
+      "software-32"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "data-cache-miss"
+  },
+  {
+    "en": "NUMA Locality",
+    "zh": "NUMA局部性",
+    "domains": [
+      "software-32"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "numa-locality"
+  },
+  {
+    "en": "Thread Oversubscription",
+    "zh": "线程过量订阅",
+    "domains": [
+      "software-32"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "thread-oversubscription"
+  },
+  {
+    "en": "Context Switch Rate",
+    "zh": "上下文切换率",
+    "domains": [
+      "software-32"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "context-switch-rate"
+  },
+  {
+    "en": "Tail Latency Amplification",
+    "zh": "尾延迟放大",
+    "domains": [
+      "software-32"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "tail-latency-amplification"
+  },
+  {
+    "en": "Microservices Decomposition",
+    "zh": "微服务拆分",
+    "domains": [
+      "software-27"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "microservices-decomposition"
+  },
+  {
+    "en": "Strangler Fig Pattern",
+    "zh": "绞杀者树模式",
+    "domains": [
+      "software-27"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "strangler-fig-pattern"
+  },
+  {
+    "en": "Backend For Frontend",
+    "zh": "前端后端模式",
+    "domains": [
+      "software-27"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "backend-for-frontend"
+  },
+  {
+    "en": "API Composition",
+    "zh": "API组合",
+    "domains": [
+      "software-27"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "api-composition"
+  },
+  {
+    "en": "Sidecar Pattern",
+    "zh": "边车模式",
+    "domains": [
+      "software-27"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "sidecar-pattern"
+  },
+  {
+    "en": "Ambassador Pattern",
+    "zh": "大使模式",
+    "domains": [
+      "software-27"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "ambassador-pattern"
+  },
+  {
+    "en": "Circuit Breaker Pattern",
+    "zh": "断路器模式",
+    "domains": [
+      "software-27"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "circuit-breaker-pattern"
+  },
+  {
+    "en": "Retry Pattern",
+    "zh": "重试模式",
+    "domains": [
+      "software-27"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "retry-pattern"
+  },
+  {
+    "en": "Pure Dependency",
+    "zh": "纯依赖",
+    "domains": [
+      "software-23"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pure-dependency"
+  },
+  {
+    "en": "Composition Root",
+    "zh": "组合根",
+    "domains": [
+      "software-23"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "composition-root"
+  },
+  {
+    "en": "Testability",
+    "zh": "可测试性",
+    "domains": [
+      "software-23"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "testability"
+  },
+  {
+    "en": "Module Boundary",
+    "zh": "模块边界",
+    "domains": [
+      "software-23"
+    ],
+    "technologies": [
+      "algorithms"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "module-boundary"
+  },
+  {
+    "en": "RAII Idiom",
+    "zh": "资源获取即初始化惯用法",
+    "domains": [
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "raii-idiom"
+  },
+  {
+    "en": "Copy Assignment",
+    "zh": "复制赋值运算符",
+    "domains": [
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "copy-assignment"
+  },
+  {
+    "en": "Defaulted Function",
+    "zh": "默认函数",
+    "domains": [
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "defaulted-function"
+  },
+  {
+    "en": "Deleted Function",
+    "zh": "删除函数",
+    "domains": [
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "deleted-function"
+  },
+  {
+    "en": "Explicit Constructor",
+    "zh": "显式构造函数",
+    "domains": [
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "explicit-constructor"
+  },
+  {
+    "en": "Function Object",
+    "zh": "函数对象",
+    "domains": [
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "function-object"
+  },
+  {
+    "en": "Lambda Capture",
+    "zh": "Lambda捕获",
+    "domains": [
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "lambda-capture"
+  },
+  {
+    "en": "Non Type Template Parameter",
+    "zh": "非类型模板参数",
+    "domains": [
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "non-type-template-parameter"
+  },
+  {
+    "en": "Explicit Instantiation",
+    "zh": "显式实例化",
+    "domains": [
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "explicit-instantiation"
+  },
+  {
+    "en": "Concept Constraint",
+    "zh": "概念约束",
+    "domains": [
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "concept-constraint"
+  },
+  {
+    "en": "Constinit Variable",
+    "zh": "constinit变量",
+    "domains": [
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "constinit-variable"
+  },
+  {
+    "en": "Range Based For",
+    "zh": "基于范围的for循环",
+    "domains": [
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "range-based-for"
+  },
+  {
+    "en": "Optional Type",
+    "zh": "optional类型",
+    "domains": [
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "optional-type"
+  },
+  {
+    "en": "Variant Type",
+    "zh": "variant类型",
+    "domains": [
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "variant-type"
+  },
+  {
+    "en": "Any Type",
+    "zh": "any类型",
+    "domains": [
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "any-type"
+  },
+  {
+    "en": "String View",
+    "zh": "string_view视图",
+    "domains": [
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "string-view"
+  },
+  {
+    "en": "Smart Pointer",
+    "zh": "智能指针",
+    "domains": [
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "smart-pointer"
+  },
+  {
+    "en": "Unique Pointer",
+    "zh": "unique_ptr指针",
+    "domains": [
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "unique-pointer"
+  },
+  {
+    "en": "Shared Pointer",
+    "zh": "shared_ptr指针",
+    "domains": [
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "shared-pointer"
+  },
+  {
+    "en": "Weak Pointer",
+    "zh": "weak_ptr指针",
+    "domains": [
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "weak-pointer"
+  },
+  {
+    "en": "Pinned Object",
+    "zh": "固定对象",
+    "domains": [
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pinned-object"
+  },
+  {
+    "en": "Readonly Struct",
+    "zh": "只读结构",
+    "domains": [
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "readonly-struct"
+  },
+  {
+    "en": "Init Only Setter",
+    "zh": "仅初始化设置器",
+    "domains": [
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "init-only-setter"
+  },
+  {
+    "en": "Anonymous Method",
+    "zh": "匿名方法",
+    "domains": [
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "anonymous-method"
+  },
+  {
+    "en": "Iterator Block",
+    "zh": "迭代器块",
+    "domains": [
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "iterator-block"
+  },
+  {
+    "en": "Value Task",
+    "zh": "ValueTask对象",
+    "domains": [
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "value-task"
+  },
+  {
+    "en": "Thread Safe Collection",
+    "zh": "线程安全集合",
+    "domains": [
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "thread-safe-collection"
+  },
+  {
+    "en": "Source Generator",
+    "zh": "源生成器",
+    "domains": [
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "source-generator"
+  },
+  {
+    "en": "Roslyn Analyzer",
+    "zh": "Roslyn分析器",
+    "domains": [
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "roslyn-analyzer"
+  },
+  {
+    "en": "Pattern Discard",
+    "zh": "模式丢弃",
+    "domains": [
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pattern-discard"
+  },
+  {
+    "en": "__pairs Metamethod",
+    "zh": "__pairs元方法",
+    "domains": [
+      "software-lua"
+    ],
+    "technologies": [
+      "lua"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pairs-metamethod"
+  },
+  {
+    "en": "__ipairs Metamethod",
+    "zh": "__ipairs元方法",
+    "domains": [
+      "software-lua"
+    ],
+    "technologies": [
+      "lua"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "ipairs-metamethod"
+  },
+  {
+    "en": "__len Metamethod",
+    "zh": "__len元方法",
+    "domains": [
+      "software-lua"
+    ],
+    "technologies": [
+      "lua"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "len-metamethod"
+  },
+  {
+    "en": "__mode Metamethod",
+    "zh": "__mode元方法",
+    "domains": [
+      "software-lua"
+    ],
+    "technologies": [
+      "lua"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "mode-metamethod"
+  },
+  {
+    "en": "Coroutine Create",
+    "zh": "协程创建",
+    "domains": [
+      "software-lua"
+    ],
+    "technologies": [
+      "lua"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "coroutine-create"
+  },
+  {
+    "en": "Coroutine Is Yieldable",
+    "zh": "协程可让出判断",
+    "domains": [
+      "software-lua"
+    ],
+    "technologies": [
+      "lua"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "coroutine-is-yieldable"
+  },
+  {
+    "en": "Debug Upvalue",
+    "zh": "调试上值",
+    "domains": [
+      "software-lua"
+    ],
+    "technologies": [
+      "lua"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "debug-upvalue"
+  },
+  {
+    "en": "Userdata Metatable",
+    "zh": "用户数据元表",
+    "domains": [
+      "software-lua"
+    ],
+    "technologies": [
+      "lua"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "userdata-metatable"
+  },
+  {
+    "en": "Arc Weak",
+    "zh": "弱引用Arc",
+    "domains": [
+      "software-rust"
+    ],
+    "technologies": [
+      "rust"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "arc-weak"
+  },
+  {
+    "en": "Mutex Poisoning",
+    "zh": "互斥锁中毒",
+    "domains": [
+      "software-rust"
+    ],
+    "technologies": [
+      "rust"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "mutex-poisoning"
+  },
+  {
+    "en": "RwLock Poisoning",
+    "zh": "读写锁中毒",
+    "domains": [
+      "software-rust"
+    ],
+    "technologies": [
+      "rust"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "rwlock-poisoning"
+  },
+  {
+    "en": "Once",
+    "zh": "Once同步原语",
+    "domains": [
+      "software-rust"
+    ],
+    "technologies": [
+      "rust"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "once"
+  },
+  {
+    "en": "OnceLock",
+    "zh": "Once锁",
+    "domains": [
+      "software-rust"
+    ],
+    "technologies": [
+      "rust"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "oncelock"
+  },
+  {
+    "en": "AtomicBool",
+    "zh": "原子布尔",
+    "domains": [
+      "software-rust"
+    ],
+    "technologies": [
+      "rust"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "atomicbool"
+  },
+  {
+    "en": "AtomicUsize",
+    "zh": "原子无符号数",
+    "domains": [
+      "software-rust"
+    ],
+    "technologies": [
+      "rust"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "atomicusize"
+  },
+  {
+    "en": "Send Bound",
+    "zh": "Send界限",
+    "domains": [
+      "software-rust"
+    ],
+    "technologies": [
+      "rust"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "send-bound"
+  },
+  {
+    "en": "Sync Bound",
+    "zh": "Sync界限",
+    "domains": [
+      "software-rust"
+    ],
+    "technologies": [
+      "rust"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "sync-bound"
+  },
+  {
+    "en": "Scoped Threads",
+    "zh": "作用域线程",
+    "domains": [
+      "software-rust"
+    ],
+    "technologies": [
+      "rust"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "scoped-threads"
+  },
+  {
+    "en": "Thread Builder",
+    "zh": "线程构建器",
+    "domains": [
+      "software-rust"
+    ],
+    "technologies": [
+      "rust"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "thread-builder"
+  },
+  {
+    "en": "JoinHandle",
+    "zh": "加入句柄",
+    "domains": [
+      "software-rust"
+    ],
+    "technologies": [
+      "rust"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "joinhandle"
+  },
+  {
+    "en": "Thread Park",
+    "zh": "线程停放",
+    "domains": [
+      "software-rust"
+    ],
+    "technologies": [
+      "rust"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "thread-park"
+  },
+  {
+    "en": "Thread Unpark",
+    "zh": "线程唤醒",
+    "domains": [
+      "software-rust"
+    ],
+    "technologies": [
+      "rust"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "thread-unpark"
+  },
+  {
+    "en": "Channel Sender",
+    "zh": "通道发送端",
+    "domains": [
+      "software-rust"
+    ],
+    "technologies": [
+      "rust"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "channel-sender"
+  }
+]

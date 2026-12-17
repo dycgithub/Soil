@@ -1,0 +1,968 @@
+[
+  {
+    "en": "Soft Pity",
+    "zh": "软保底",
+    "domains": [
+      "math-5"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "soft-pity"
+  },
+  {
+    "en": "Hard Pity",
+    "zh": "硬保底",
+    "domains": [
+      "math-5"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "hard-pity"
+  },
+  {
+    "en": "Reroll",
+    "zh": "重掷",
+    "domains": [
+      "math-5"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "reroll"
+  },
+  {
+    "en": "Dice Pool",
+    "zh": "骰池",
+    "domains": [
+      "math-5"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "dice-pool"
+  },
+  {
+    "en": "Exploding Dice",
+    "zh": "爆骰",
+    "domains": [
+      "math-5"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "exploding-dice"
+  },
+  {
+    "en": "Advantage Roll",
+    "zh": "优势掷骰",
+    "domains": [
+      "math-5"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "advantage-roll"
+  },
+  {
+    "en": "Disadvantage Roll",
+    "zh": "劣势掷骰",
+    "domains": [
+      "math-5"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "disadvantage-roll"
+  },
+  {
+    "en": "Critical Failure",
+    "zh": "大失败",
+    "domains": [
+      "math-5"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "critical-failure"
+  },
+  {
+    "en": "Drop Rate",
+    "zh": "掉落率",
+    "domains": [
+      "math-5"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "drop-rate"
+  },
+  {
+    "en": "Finite Markov Chain",
+    "zh": "有限马尔可夫链",
+    "domains": [
+      "math-2"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "finite-markov-chain"
+  },
+  {
+    "en": "Absorbing Markov Chain",
+    "zh": "吸收马尔可夫链",
+    "domains": [
+      "math-2"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "absorbing-markov-chain"
+  },
+  {
+    "en": "Continuous-Time Markov Chain",
+    "zh": "连续时间马尔可夫链",
+    "domains": [
+      "math-2"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "continuous-time-markov-chain"
+  },
+  {
+    "en": "Partially Observable Markov Decision Process",
+    "zh": "部分可观测马尔可夫决策过程",
+    "domains": [
+      "math-2"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "aliases": [
+      "POMDP"
+    ],
+    "id": "partially-observable-markov-decision-process"
+  },
+  {
+    "en": "Semi-Markov Process",
+    "zh": "半马尔可夫过程",
+    "domains": [
+      "math-2"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "semi-markov-process"
+  },
+  {
+    "en": "Renewal Process",
+    "zh": "更新过程",
+    "domains": [
+      "math-2"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "renewal-process"
+  },
+  {
+    "en": "Branching Process",
+    "zh": "分枝过程",
+    "domains": [
+      "math-2"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "branching-process"
+  },
+  {
+    "en": "Galton–Watson Process",
+    "zh": "加尔顿–沃森过程",
+    "domains": [
+      "math-2"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "galtonwatson-process"
+  },
+  {
+    "en": "Gaussian Process",
+    "zh": "高斯过程",
+    "domains": [
+      "math-2"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "gaussian-process"
+  },
+  {
+    "en": "Wiener Process",
+    "zh": "维纳过程",
+    "domains": [
+      "math-2"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "wiener-process"
+  },
+  {
+    "en": "Geometric Brownian Motion",
+    "zh": "几何布朗运动",
+    "domains": [
+      "math-2"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "geometric-brownian-motion"
+  },
+  {
+    "en": "Ornstein–Uhlenbeck Process",
+    "zh": "奥恩斯坦–乌伦贝克过程",
+    "domains": [
+      "math-2"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "ornsteinuhlenbeck-process"
+  },
+  {
+    "en": "Nonhomogeneous Poisson Process",
+    "zh": "非齐次泊松过程",
+    "domains": [
+      "math-2"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "nonhomogeneous-poisson-process"
+  },
+  {
+    "en": "Compound Poisson Process",
+    "zh": "复合泊松过程",
+    "domains": [
+      "math-2"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "compound-poisson-process"
+  },
+  {
+    "en": "Bernoulli Process",
+    "zh": "伯努利过程",
+    "domains": [
+      "math-2"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "bernoulli-process"
+  },
+  {
+    "en": "Random Walk with Drift",
+    "zh": "带漂移随机游走",
+    "domains": [
+      "math-2"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "random-walk-with-drift"
+  },
+  {
+    "en": "Martingale",
+    "zh": "鞅",
+    "domains": [
+      "math-2"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "martingale"
+  },
+  {
+    "en": "Stationary Process",
+    "zh": "平稳过程",
+    "domains": [
+      "math-2"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "stationary-process"
+  },
+  {
+    "en": "Autoregressive Model",
+    "zh": "自回归模型",
+    "domains": [
+      "math-2"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "autoregressive-model"
+  },
+  {
+    "en": "Moving Average Model",
+    "zh": "移动平均模型",
+    "domains": [
+      "math-2"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "moving-average-model"
+  },
+  {
+    "en": "Autoregressive Integrated Moving Average Model",
+    "zh": "差分整合移动平均自回归模型",
+    "domains": [
+      "math-2"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "aliases": [
+      "ARIMA"
+    ],
+    "id": "autoregressive-integrated-moving-average-model"
+  },
+  {
+    "en": "Time Series",
+    "zh": "时间序列",
+    "domains": [
+      "math-2"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "time-series"
+  },
+  {
+    "en": "Monte Carlo Simulation",
+    "zh": "蒙特卡洛模拟",
+    "domains": [
+      "math-2"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "monte-carlo-simulation"
+  },
+  {
+    "en": "Euler Method",
+    "zh": "欧拉法",
+    "domains": [
+      "math-2"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "euler-method"
+  },
+  {
+    "en": "Lotka–Volterra Equations",
+    "zh": "洛特卡–沃尔泰拉方程组",
+    "domains": [
+      "math-2"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "lotkavolterra-equations"
+  },
+  {
+    "en": "Logistic Map",
+    "zh": "逻辑斯蒂映射",
+    "domains": [
+      "math-2"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "logistic-map"
+  },
+  {
+    "en": "Lanchester's Linear Law",
+    "zh": "兰彻斯特线性律",
+    "domains": [
+      "math-2"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "lanchester-s-linear-law"
+  },
+  {
+    "en": "Lanchester's Square Law",
+    "zh": "兰彻斯特平方律",
+    "domains": [
+      "math-2"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "lanchester-s-square-law"
+  },
+  {
+    "en": "Cobb–Douglas Production Function",
+    "zh": "柯布–道格拉斯生产函数",
+    "domains": [
+      "math-2"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "cobbdouglas-production-function"
+  },
+  {
+    "en": "Leontief Production Function",
+    "zh": "里昂惕夫生产函数",
+    "domains": [
+      "math-2"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "leontief-production-function"
+  },
+  {
+    "en": "Production Possibility Frontier",
+    "zh": "生产可能性边界",
+    "domains": [
+      "math-2"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "production-possibility-frontier"
+  },
+  {
+    "en": "Solow Growth Model",
+    "zh": "索洛增长模型",
+    "domains": [
+      "math-2"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "solow-growth-model"
+  },
+  {
+    "en": "Gravity Model of Trade",
+    "zh": "贸易引力模型",
+    "domains": [
+      "math-2"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "gravity-model-of-trade"
+  },
+  {
+    "en": "Random Graph",
+    "zh": "随机图",
+    "domains": [
+      "math-2"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "random-graph"
+  },
+  {
+    "en": "Small-World Network",
+    "zh": "小世界网络",
+    "domains": [
+      "math-2"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "small-world-network"
+  },
+  {
+    "en": "Scale-Free Network",
+    "zh": "无标度网络",
+    "domains": [
+      "math-2"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "scale-free-network"
+  },
+  {
+    "en": "Erdős–Rényi Model",
+    "zh": "埃尔德什–雷尼模型",
+    "domains": [
+      "math-2"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "erdosrenyi-model"
+  },
+  {
+    "en": "Preferential Attachment",
+    "zh": "优先连接",
+    "domains": [
+      "math-2"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "preferential-attachment"
+  },
+  {
+    "en": "Petri Net",
+    "zh": "佩特里网",
+    "domains": [
+      "math-2"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "petri-net"
+  },
+  {
+    "en": "Timed Automaton",
+    "zh": "时间自动机",
+    "domains": [
+      "math-2"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "timed-automaton"
+  },
+  {
+    "en": "Queueing Network",
+    "zh": "排队网络",
+    "domains": [
+      "math-2"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "queueing-network"
+  },
+  {
+    "en": "Single-Server Queue",
+    "zh": "单服务台队列",
+    "domains": [
+      "math-2"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "single-server-queue"
+  },
+  {
+    "en": "Multi-Server Queue",
+    "zh": "多服务台队列",
+    "domains": [
+      "math-2"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "multi-server-queue"
+  },
+  {
+    "en": "Little's Law",
+    "zh": "利特尔法则",
+    "domains": [
+      "math-2"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "little-s-law"
+  },
+  {
+    "en": "Transient State",
+    "zh": "暂态",
+    "domains": [
+      "math-2"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "transient-state"
+  },
+  {
+    "en": "Recurrent State",
+    "zh": "常返状态",
+    "domains": [
+      "math-2"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "recurrent-state"
+  },
+  {
+    "en": "Stationary Distribution",
+    "zh": "平稳分布",
+    "domains": [
+      "math-2"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "stationary-distribution"
+  },
+  {
+    "en": "Detailed Balance",
+    "zh": "细致平衡",
+    "domains": [
+      "math-2"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "detailed-balance"
+  },
+  {
+    "en": "First Passage Time",
+    "zh": "首次到达时间",
+    "domains": [
+      "math-2"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "first-passage-time"
+  },
+  {
+    "en": "Return Time",
+    "zh": "回返时间",
+    "domains": [
+      "math-2"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "return-time"
+  },
+  {
+    "en": "Absorption Probability",
+    "zh": "吸收概率",
+    "domains": [
+      "math-2"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "absorption-probability"
+  },
+  {
+    "en": "Transition Probability",
+    "zh": "转移概率",
+    "domains": [
+      "math-2"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "transition-probability"
+  },
+  {
+    "en": "Mixing Time",
+    "zh": "混合时间",
+    "domains": [
+      "math-2"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "mixing-time"
+  },
+  {
+    "en": "Markov Property",
+    "zh": "马尔可夫性质",
+    "domains": [
+      "math-2"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "markov-property"
+  },
+  {
+    "en": "Memorylessness",
+    "zh": "无记忆性",
+    "domains": [
+      "math-2"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "memorylessness"
+  },
+  {
+    "en": "Ergodicity",
+    "zh": "遍历性",
+    "domains": [
+      "math-2"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "ergodicity"
+  },
+  {
+    "en": "Discount Factor",
+    "zh": "折扣因子",
+    "domains": [
+      "math-2"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "discount-factor"
+  },
+  {
+    "en": "Reward Function",
+    "zh": "奖励函数",
+    "domains": [
+      "math-2"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "reward-function"
+  },
+  {
+    "en": "Value Function",
+    "zh": "价值函数",
+    "domains": [
+      "math-2"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "value-function"
+  },
+  {
+    "en": "Action Value Function",
+    "zh": "动作价值函数",
+    "domains": [
+      "math-2"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "action-value-function"
+  },
+  {
+    "en": "Optimal Policy",
+    "zh": "最优策略",
+    "domains": [
+      "math-2"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "optimal-policy"
+  },
+  {
+    "en": "Bellman Equation",
+    "zh": "贝尔曼方程",
+    "domains": [
+      "math-2"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "bellman-equation"
+  },
+  {
+    "en": "State Transition Model",
+    "zh": "状态转移模型",
+    "domains": [
+      "math-2"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "state-transition-model"
+  },
+  {
+    "en": "Finite Horizon",
+    "zh": "有限时域",
+    "domains": [
+      "math-2"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "finite-horizon"
+  },
+  {
+    "en": "Infinite Horizon",
+    "zh": "无限时域",
+    "domains": [
+      "math-2"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "infinite-horizon"
+  },
+  {
+    "en": "Objective Function",
+    "zh": "目标函数",
+    "domains": [
+      "math-2"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "objective-function"
+  },
+  {
+    "en": "Linear Constraint",
+    "zh": "线性约束",
+    "domains": [
+      "math-2"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "linear-constraint"
+  },
+  {
+    "en": "Optimal Solution",
+    "zh": "最优解",
+    "domains": [
+      "math-2"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "optimal-solution"
+  },
+  {
+    "en": "Local Optimum",
+    "zh": "局部最优",
+    "domains": [
+      "math-2"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "local-optimum"
+  },
+  {
+    "en": "Global Optimum",
+    "zh": "全局最优",
+    "domains": [
+      "math-2"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "global-optimum"
+  },
+  {
+    "en": "Pareto Frontier",
+    "zh": "帕累托前沿",
+    "domains": [
+      "math-2"
+    ],
+    "technologies": [],
+    "types": [
+      "mathematical-model"
+    ],
+    "id": "pareto-frontier"
+  }
+]

@@ -1,0 +1,966 @@
+[
+  {
+    "en": "Dependency Map",
+    "zh": "依赖关系图",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "dependency-map"
+  },
+  {
+    "en": "Work Package",
+    "zh": "工作包",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "work-package"
+  },
+  {
+    "en": "Activity List",
+    "zh": "活动清单",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "activity-list"
+  },
+  {
+    "en": "Schedule Baseline",
+    "zh": "进度基准",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "schedule-baseline"
+  },
+  {
+    "en": "Cost Baseline",
+    "zh": "成本基准",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cost-baseline"
+  },
+  {
+    "en": "Control Account",
+    "zh": "控制账户",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "control-account"
+  },
+  {
+    "en": "Management Reserve",
+    "zh": "管理储备",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "management-reserve"
+  },
+  {
+    "en": "Total Float",
+    "zh": "总浮动时间",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "total-float"
+  },
+  {
+    "en": "Free Float",
+    "zh": "自由浮动时间",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "free-float"
+  },
+  {
+    "en": "Lag",
+    "zh": "延迟量",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "lag"
+  },
+  {
+    "en": "Resource Calendar",
+    "zh": "资源日历",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "resource-calendar"
+  },
+  {
+    "en": "Resource Constraint",
+    "zh": "资源约束",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "resource-constraint"
+  },
+  {
+    "en": "Parallel Work",
+    "zh": "并行工作",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "parallel-work"
+  },
+  {
+    "en": "Sprint Goal",
+    "zh": "冲刺目标",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sprint-goal"
+  },
+  {
+    "en": "Sprint Capacity",
+    "zh": "冲刺容量",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sprint-capacity"
+  },
+  {
+    "en": "Team Velocity",
+    "zh": "团队迭代速率",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "team-velocity"
+  },
+  {
+    "en": "Swimlane",
+    "zh": "泳道",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "swimlane"
+  },
+  {
+    "en": "WIP Limit",
+    "zh": "在制品上限",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "wip-limit"
+  },
+  {
+    "en": "Definition of Ready",
+    "zh": "就绪标准",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "definition-of-ready"
+  },
+  {
+    "en": "Product Goal",
+    "zh": "产品目标",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "product-goal"
+  },
+  {
+    "en": "Release Plan",
+    "zh": "发布计划",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "release-plan"
+  },
+  {
+    "en": "Release Burndown",
+    "zh": "发布燃尽图",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "release-burndown"
+  },
+  {
+    "en": "Cumulative Flow Diagram",
+    "zh": "累积流图",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cumulative-flow-diagram"
+  },
+  {
+    "en": "Blocked Time",
+    "zh": "阻塞时间",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "blocked-time"
+  },
+  {
+    "en": "Project Health",
+    "zh": "项目健康度",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "project-health"
+  },
+  {
+    "en": "Bus Factor",
+    "zh": "巴士系数",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bus-factor"
+  },
+  {
+    "en": "Rolling Wave Planning",
+    "zh": "滚动式规划",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "rolling-wave-planning"
+  },
+  {
+    "en": "Bottom-up Estimating",
+    "zh": "自下而上估算",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "bottom-up-estimating"
+  },
+  {
+    "en": "Analogous Estimating",
+    "zh": "类比估算",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "analogous-estimating"
+  },
+  {
+    "en": "Parametric Estimating",
+    "zh": "参数估算",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "parametric-estimating"
+  },
+  {
+    "en": "Relative Estimation",
+    "zh": "相对估算",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "relative-estimation"
+  },
+  {
+    "en": "T-shirt Sizing",
+    "zh": "衣码估算法",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "t-shirt-sizing"
+  },
+  {
+    "en": "Wideband Delphi",
+    "zh": "宽带德尔菲法",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "wideband-delphi"
+  },
+  {
+    "en": "Affinity Estimation",
+    "zh": "亲和估算",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "affinity-estimation"
+  },
+  {
+    "en": "Task Decomposition",
+    "zh": "任务分解",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "task-decomposition"
+  },
+  {
+    "en": "User Story Mapping",
+    "zh": "用户故事地图法",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "user-story-mapping"
+  },
+  {
+    "en": "Story Splitting",
+    "zh": "故事拆分",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "story-splitting"
+  },
+  {
+    "en": "Release Planning",
+    "zh": "发布规划",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "release-planning"
+  },
+  {
+    "en": "Dependency Management",
+    "zh": "依赖管理",
+    "domains": [
+      "industry-34",
+      "software-3",
+      "software-23"
+    ],
+    "technologies": [
+      "programming"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "dependency-management"
+  },
+  {
+    "en": "Milestone Tracking",
+    "zh": "里程碑跟踪",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "milestone-tracking"
+  },
+  {
+    "en": "Schedule Network Analysis",
+    "zh": "进度网络分析",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "schedule-network-analysis"
+  },
+  {
+    "en": "Precedence Diagramming Method",
+    "zh": "紧前关系绘图法",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "precedence-diagramming-method"
+  },
+  {
+    "en": "Stakeholder Analysis",
+    "zh": "利益相关者分析",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "stakeholder-analysis"
+  },
+  {
+    "en": "Pareto Analysis",
+    "zh": "帕累托分析",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "pareto-analysis"
+  },
+  {
+    "en": "Pre-mortem",
+    "zh": "事前验尸法",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "pre-mortem"
+  },
+  {
+    "en": "Risk Audit",
+    "zh": "风险审计",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "risk-audit"
+  },
+  {
+    "en": "Variance Analysis",
+    "zh": "偏差分析",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "variance-analysis"
+  },
+  {
+    "en": "Trend Projection",
+    "zh": "趋势外推",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "trend-projection"
+  },
+  {
+    "en": "Time Tracking",
+    "zh": "工时跟踪",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "time-tracking"
+  },
+  {
+    "en": "Planned Value",
+    "zh": "计划价值",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "planned-value"
+  },
+  {
+    "en": "Earned Value",
+    "zh": "挣值",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "earned-value"
+  },
+  {
+    "en": "Actual Cost",
+    "zh": "实际成本",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "actual-cost"
+  },
+  {
+    "en": "Cost Variance",
+    "zh": "成本偏差",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "cost-variance"
+  },
+  {
+    "en": "Schedule Variance",
+    "zh": "进度偏差",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "schedule-variance"
+  },
+  {
+    "en": "Cost Performance Index",
+    "zh": "成本绩效指数",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "cost-performance-index"
+  },
+  {
+    "en": "Schedule Performance Index",
+    "zh": "进度绩效指数",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "schedule-performance-index"
+  },
+  {
+    "en": "Budget at Completion",
+    "zh": "完工预算",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "budget-at-completion"
+  },
+  {
+    "en": "Estimate at Completion",
+    "zh": "完工估算",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "estimate-at-completion"
+  },
+  {
+    "en": "Estimate to Complete",
+    "zh": "完工尚需估算",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "estimate-to-complete"
+  },
+  {
+    "en": "Variance at Completion",
+    "zh": "完工偏差",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "variance-at-completion"
+  },
+  {
+    "en": "To-complete Performance Index",
+    "zh": "完工尚需绩效指数",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "to-complete-performance-index"
+  },
+  {
+    "en": "Flow Efficiency",
+    "zh": "流动效率",
+    "domains": [
+      "industry-34"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "flow-efficiency"
+  },
+  {
+    "en": "Build Number",
+    "zh": "构建编号",
+    "domains": [
+      "industry-35"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "build-number"
+  },
+  {
+    "en": "Version Number",
+    "zh": "版本号",
+    "domains": [
+      "industry-35"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "version-number"
+  },
+  {
+    "en": "Major Version",
+    "zh": "主版本",
+    "domains": [
+      "industry-35"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "major-version"
+  },
+  {
+    "en": "Minor Version",
+    "zh": "次版本",
+    "domains": [
+      "industry-35"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "minor-version"
+  },
+  {
+    "en": "Patch Version",
+    "zh": "修订版本",
+    "domains": [
+      "industry-35"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "patch-version"
+  },
+  {
+    "en": "Source Control Repository",
+    "zh": "版本库",
+    "domains": [
+      "industry-35"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "source-control-repository"
+  },
+  {
+    "en": "Mainline",
+    "zh": "主线",
+    "domains": [
+      "industry-35"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "mainline"
+  },
+  {
+    "en": "Development Branch",
+    "zh": "开发分支",
+    "domains": [
+      "industry-35"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "development-branch"
+  },
+  {
+    "en": "Feature Branch",
+    "zh": "功能分支",
+    "domains": [
+      "industry-35"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "feature-branch"
+  },
+  {
+    "en": "Merge Conflict",
+    "zh": "合并冲突",
+    "domains": [
+      "industry-35"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "merge-conflict"
+  },
+  {
+    "en": "Pull Request",
+    "zh": "拉取请求",
+    "domains": [
+      "industry-35"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "pull-request"
+  },
+  {
+    "en": "Changeset",
+    "zh": "变更集",
+    "domains": [
+      "industry-35"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "changeset"
+  },
+  {
+    "en": "Working Copy",
+    "zh": "工作副本",
+    "domains": [
+      "industry-35"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "working-copy"
+  },
+  {
+    "en": "Commit",
+    "zh": "提交",
+    "domains": [
+      "industry-35"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "commit"
+  },
+  {
+    "en": "Build Artifact",
+    "zh": "构建产物",
+    "domains": [
+      "industry-35"
+    ],
+    "technologies": [],
+    "types": [
+      "asset"
+    ],
+    "id": "build-artifact"
+  },
+  {
+    "en": "Build Target",
+    "zh": "构建目标",
+    "domains": [
+      "industry-35"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "build-target"
+  },
+  {
+    "en": "Build Farm",
+    "zh": "构建集群",
+    "domains": [
+      "industry-35"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "build-farm"
+  },
+  {
+    "en": "Build Agent",
+    "zh": "构建代理",
+    "domains": [
+      "industry-35"
+    ],
+    "technologies": [],
+    "types": [
+      "tool"
+    ],
+    "id": "build-agent"
+  }
+]

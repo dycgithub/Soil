@@ -1,0 +1,12 @@
+[
+{"id": "pairwise-registration", "en": "Pairwise Registration", "zh": "成对配准", "domains": ["26点云分析"], "types": ["algorithm"], "technologies": ["computer-vision"]},
+{"id": "global-registration", "en": "Global Registration", "zh": "全局配准", "domains": ["26点云分析"], "types": ["algorithm"], "technologies": ["computer-vision"]},
+{"id": "local-registration", "en": "Local Registration", "zh": "局部配准", "domains": ["26点云分析"], "types": ["algorithm"], "technologies": ["computer-vision"]},
+{"id": "rigid-registration", "en": "Rigid Registration", "zh": "刚性配准", "domains": ["26点云分析"], "types": ["algorithm"], "technologies": ["computer-vision"]},
+{"id": "nonrigid-registration", "en": "Nonrigid Registration", "zh": "非刚性配准", "domains": ["26点云分析"], "types": ["algorithm"], "technologies": ["computer-vision"]},
+{"id": "coarse-registration", "en": "Coarse Registration", "zh": "粗配准", "domains": ["26点云分析"], "types": ["algorithm"], "technologies": ["computer-vision"]},
+{"id": "fine-registration", "en": "Fine Registration", "zh": "精配准", "domains": ["26点云分析"], "types": ["algorithm"], "technologies": ["computer-vision"]},
+{"id": "point-cloud-alignment", "en": "Point Cloud Alignment", "zh": "点云对齐", "domains": ["26点云分析"], "types": ["algorithm"], "technologies": ["computer-vision"]},
+{"id": "point-cloud-correspondence", "en": "Point Cloud Correspondence", "zh": "点云对应", "domains": ["26点云分析"], "types": ["algorithm"], "technologies": ["computer-vision"]},
+{"id": "colored-icp", "en": "Colored ICP", "zh": "彩色迭代最近点", "domains": ["26点云分析"], "types": ["algorithm"], "technologies": ["computer-vision"]}
+]

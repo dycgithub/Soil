@@ -1,0 +1,1128 @@
+[
+  {
+    "en": "VisualShaderNodeExpression",
+    "zh": "着色器表达式节点",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "visualshadernodeexpression"
+  },
+  {
+    "en": "VisualShaderNodeCustom",
+    "zh": "自定义可视化着色器节点",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "visualshadernodecustom"
+  },
+  {
+    "en": "VisualShaderNodeIf",
+    "zh": "条件着色器节点",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "visualshadernodeif"
+  },
+  {
+    "en": "VisualShaderNodeSwitch",
+    "zh": "切换着色器节点",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "visualshadernodeswitch"
+  },
+  {
+    "en": "VisualShaderNodeSDFToScreenUV",
+    "zh": "有符号距离场转屏幕 UV 节点",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "visualshadernodesdftoscreenuv"
+  },
+  {
+    "en": "VisualShaderNodeParticleEmitter",
+    "zh": "粒子发射器着色器节点",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "visualshadernodeparticleemitter"
+  },
+  {
+    "en": "World2D",
+    "zh": "二维世界",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "world2d"
+  },
+  {
+    "en": "World3D",
+    "zh": "三维世界",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "world3d"
+  },
+  {
+    "en": "Environment",
+    "zh": "环境资源",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "environment"
+  },
+  {
+    "en": "Compositor",
+    "zh": "合成器资源",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "compositor"
+  },
+  {
+    "en": "CompositorEffect",
+    "zh": "合成效果基类",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "compositoreffect"
+  },
+  {
+    "en": "Sprite2D",
+    "zh": "二维精灵",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "sprite2d"
+  },
+  {
+    "en": "AnimatedSprite2D",
+    "zh": "二维动画精灵",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "animatedsprite2d"
+  },
+  {
+    "en": "Sprite3D",
+    "zh": "三维精灵",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "sprite3d"
+  },
+  {
+    "en": "Label",
+    "zh": "文本标签",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "label"
+  },
+  {
+    "en": "Range",
+    "zh": "范围控件基类",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "range"
+  },
+  {
+    "en": "HSlider",
+    "zh": "水平滑块",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "hslider"
+  },
+  {
+    "en": "VSlider",
+    "zh": "垂直滑块",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "vslider"
+  },
+  {
+    "en": "ScrollContainer",
+    "zh": "滚动容器",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "scrollcontainer"
+  },
+  {
+    "en": "Tree",
+    "zh": "树形控件",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "tree"
+  },
+  {
+    "en": "Control._gui_input",
+    "zh": "GUI 输入回调",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "control-gui-input"
+  },
+  {
+    "en": "Node._process",
+    "zh": "逐帧处理回调",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "node-process"
+  },
+  {
+    "en": "Node._input",
+    "zh": "输入处理回调",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "node-input"
+  },
+  {
+    "en": "Node._exit_tree",
+    "zh": "离开场景树回调",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "node-exit-tree"
+  },
+  {
+    "en": "Node._notification",
+    "zh": "通知回调",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "node-notification"
+  },
+  {
+    "en": "ResourceUID",
+    "zh": "资源唯一标识管理器",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "resourceuid"
+  },
+  {
+    "en": "EditorScript",
+    "zh": "编辑器脚本",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "editorscript"
+  },
+  {
+    "en": "EditorInterface",
+    "zh": "编辑器接口",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "editorinterface"
+  },
+  {
+    "en": "EditorFileSystem",
+    "zh": "编辑器文件系统",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "editorfilesystem"
+  },
+  {
+    "en": "EditorImportPlugin",
+    "zh": "编辑器导入插件",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "editorimportplugin"
+  },
+  {
+    "en": "EditorExportPlugin",
+    "zh": "编辑器导出插件",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "editorexportplugin"
+  },
+  {
+    "en": "EditorInspectorPlugin",
+    "zh": "检查器扩展插件",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "editorinspectorplugin"
+  },
+  {
+    "en": "EditorNode3DGizmoPlugin",
+    "zh": "三维节点操纵器插件",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "editornode3dgizmoplugin"
+  },
+  {
+    "en": "EditorUndoRedoManager",
+    "zh": "编辑器撤销重做管理器",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "editorundoredomanager"
+  },
+  {
+    "en": "GDExtension",
+    "zh": "Godot 原生扩展",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "gdextension"
+  },
+  {
+    "en": "CSharpScript",
+    "zh": "C# 脚本资源",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "csharpscript"
+  },
+  {
+    "en": "Callable",
+    "zh": "可调用对象",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "callable"
+  },
+  {
+    "en": "Signal.connect",
+    "zh": "连接信号方法",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "signal-connect"
+  },
+  {
+    "en": "Signal.emit",
+    "zh": "发射信号方法",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "signal-emit"
+  },
+  {
+    "en": "NodePath",
+    "zh": "节点路径",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "nodepath"
+  },
+  {
+    "en": "StringName",
+    "zh": "字符串名称类型",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "stringname"
+  },
+  {
+    "en": "RID",
+    "zh": "资源标识符",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "rid"
+  },
+  {
+    "en": "PackedByteArray",
+    "zh": "打包字节数组",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "packedbytearray"
+  },
+  {
+    "en": "ArrayMesh",
+    "zh": "数组网格资源",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "arraymesh"
+  },
+  {
+    "en": "SurfaceTool",
+    "zh": "表面网格构建工具",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "surfacetool"
+  },
+  {
+    "en": "MeshDataTool",
+    "zh": "网格数据编辑工具",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "meshdatatool"
+  },
+  {
+    "en": "ImmediateMesh",
+    "zh": "即时网格资源",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "immediatemesh"
+  },
+  {
+    "en": "NavigationRegion3D",
+    "zh": "三维导航区域",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "navigationregion3d"
+  },
+  {
+    "en": "NavigationAgent3D",
+    "zh": "三维导航代理",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "navigationagent3d"
+  },
+  {
+    "en": "NavigationObstacle3D",
+    "zh": "三维导航障碍物",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "navigationobstacle3d"
+  },
+  {
+    "en": "NavigationLink3D",
+    "zh": "三维导航连接",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "navigationlink3d"
+  },
+  {
+    "en": "NavigationServer3D",
+    "zh": "三维导航服务器",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "navigationserver3d"
+  },
+  {
+    "en": "AStar3D",
+    "zh": "三维 A* 寻路图",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "astar3d"
+  },
+  {
+    "en": "AStarGrid2D",
+    "zh": "二维 A* 网格寻路",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "astargrid2d"
+  },
+  {
+    "en": "NavigationPathQueryParameters3D",
+    "zh": "三维路径查询参数",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "navigationpathqueryparameters3d"
+  },
+  {
+    "en": "NavigationPathQueryResult3D",
+    "zh": "三维路径查询结果",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "navigationpathqueryresult3d"
+  },
+  {
+    "en": "CharacterBody3D",
+    "zh": "三维角色刚体",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "characterbody3d"
+  },
+  {
+    "en": "RigidBody3D",
+    "zh": "三维刚体",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "rigidbody3d"
+  },
+  {
+    "en": "StaticBody3D",
+    "zh": "三维静态刚体",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "staticbody3d"
+  },
+  {
+    "en": "Area3D",
+    "zh": "三维区域检测体",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "area3d"
+  },
+  {
+    "en": "CollisionShape3D",
+    "zh": "三维碰撞形状",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "collisionshape3d"
+  },
+  {
+    "en": "CollisionPolygon3D",
+    "zh": "三维碰撞多边形",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "collisionpolygon3d"
+  },
+  {
+    "en": "RayCast3D",
+    "zh": "三维射线检测节点",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "raycast3d"
+  },
+  {
+    "en": "ShapeCast3D",
+    "zh": "三维形状检测节点",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "shapecast3d"
+  },
+  {
+    "en": "SpringArm3D",
+    "zh": "三维弹簧臂",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "springarm3d"
+  },
+  {
+    "en": "VehicleBody3D",
+    "zh": "三维车辆刚体",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "vehiclebody3d"
+  },
+  {
+    "en": "VehicleWheel3D",
+    "zh": "三维车轮节点",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "vehiclewheel3d"
+  },
+  {
+    "en": "Joint3D",
+    "zh": "三维关节基类",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "joint3d"
+  },
+  {
+    "en": "PinJoint3D",
+    "zh": "三维销关节",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "pinjoint3d"
+  },
+  {
+    "en": "HingeJoint3D",
+    "zh": "三维铰链关节",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "hingejoint3d"
+  },
+  {
+    "en": "SliderJoint3D",
+    "zh": "三维滑动关节",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "sliderjoint3d"
+  },
+  {
+    "en": "ConeTwistJoint3D",
+    "zh": "三维锥形扭转关节",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "conetwistjoint3d"
+  },
+  {
+    "en": "Generic6DOFJoint3D",
+    "zh": "三维六自由度关节",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "generic6dofjoint3d"
+  },
+  {
+    "en": "PhysicalBoneSimulator3D",
+    "zh": "物理骨骼模拟器",
+    "domains": [
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "physicalbonesimulator3d"
+  },
+  {
+    "en": "Base Color Map",
+    "zh": "基础颜色贴图",
+    "domains": [
+      "engine-18"
+    ],
+    "technologies": [
+      "3d",
+      "rendering"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "base-color-map"
+  },
+  {
+    "en": "Diffuse Map",
+    "zh": "漫反射贴图",
+    "domains": [
+      "engine-18"
+    ],
+    "technologies": [
+      "3d",
+      "rendering"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "diffuse-map"
+  },
+  {
+    "en": "Specular Color Map",
+    "zh": "高光颜色贴图",
+    "domains": [
+      "engine-18"
+    ],
+    "technologies": [
+      "3d",
+      "rendering"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "specular-color-map"
+  },
+  {
+    "en": "Parallax Map",
+    "zh": "视差贴图",
+    "domains": [
+      "engine-18"
+    ],
+    "technologies": [
+      "3d",
+      "rendering"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "parallax-map"
+  },
+  {
+    "en": "Opacity Mask",
+    "zh": "不透明度遮罩",
+    "domains": [
+      "engine-18"
+    ],
+    "technologies": [
+      "3d",
+      "rendering"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "opacity-mask"
+  },
+  {
+    "en": "Alpha Map",
+    "zh": "透明度贴图",
+    "domains": [
+      "engine-18"
+    ],
+    "technologies": [
+      "3d",
+      "rendering"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "alpha-map"
+  }
+]

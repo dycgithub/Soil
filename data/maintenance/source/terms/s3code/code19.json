@@ -1,0 +1,22 @@
+[
+{"id": "raii-idiom", "en": "RAII Idiom", "zh": "资源获取即初始化惯用法", "domains": ["18C++"], "types": ["concept"], "technologies": ["cpp"]},
+{"id": "copy-assignment", "en": "Copy Assignment", "zh": "复制赋值运算符", "domains": ["18C++"], "types": ["concept"], "technologies": ["cpp"]},
+{"id": "defaulted-function", "en": "Defaulted Function", "zh": "默认函数", "domains": ["18C++"], "types": ["concept"], "technologies": ["cpp"]},
+{"id": "deleted-function", "en": "Deleted Function", "zh": "删除函数", "domains": ["18C++"], "types": ["concept"], "technologies": ["cpp"]},
+{"id": "explicit-constructor", "en": "Explicit Constructor", "zh": "显式构造函数", "domains": ["18C++"], "types": ["concept"], "technologies": ["cpp"]},
+{"id": "function-object", "en": "Function Object", "zh": "函数对象", "domains": ["18C++"], "types": ["concept"], "technologies": ["cpp"]},
+{"id": "lambda-capture", "en": "Lambda Capture", "zh": "Lambda捕获", "domains": ["18C++"], "types": ["concept"], "technologies": ["cpp"]},
+{"id": "non-type-template-parameter", "en": "Non Type Template Parameter", "zh": "非类型模板参数", "domains": ["18C++"], "types": ["concept"], "technologies": ["cpp"]},
+{"id": "explicit-instantiation", "en": "Explicit Instantiation", "zh": "显式实例化", "domains": ["18C++"], "types": ["concept"], "technologies": ["cpp"]},
+{"id": "concept-constraint", "en": "Concept Constraint", "zh": "概念约束", "domains": ["18C++"], "types": ["concept"], "technologies": ["cpp"]},
+{"id": "constinit-variable", "en": "Constinit Variable", "zh": "constinit变量", "domains": ["18C++"], "types": ["concept"], "technologies": ["cpp"]},
+{"id": "range-based-for", "en": "Range Based For", "zh": "基于范围的for循环", "domains": ["18C++"], "types": ["concept"], "technologies": ["cpp"]},
+{"id": "optional-type", "en": "Optional Type", "zh": "optional类型", "domains": ["18C++"], "types": ["concept"], "technologies": ["cpp"]},
+{"id": "variant-type", "en": "Variant Type", "zh": "variant类型", "domains": ["18C++"], "types": ["concept"], "technologies": ["cpp"]},
+{"id": "any-type", "en": "Any Type", "zh": "any类型", "domains": ["18C++"], "types": ["concept"], "technologies": ["cpp"]},
+{"id": "string-view", "en": "String View", "zh": "string_view视图", "domains": ["18C++"], "types": ["concept"], "technologies": ["cpp"]},
+{"id": "smart-pointer", "en": "Smart Pointer", "zh": "智能指针", "domains": ["18C++"], "types": ["concept"], "technologies": ["cpp"]},
+{"id": "unique-pointer", "en": "Unique Pointer", "zh": "unique_ptr指针", "domains": ["18C++"], "types": ["concept"], "technologies": ["cpp"]},
+{"id": "shared-pointer", "en": "Shared Pointer", "zh": "shared_ptr指针", "domains": ["18C++"], "types": ["concept"], "technologies": ["cpp"]},
+{"id": "weak-pointer", "en": "Weak Pointer", "zh": "weak_ptr指针", "domains": ["18C++"], "types": ["concept"], "technologies": ["cpp"]}
+]

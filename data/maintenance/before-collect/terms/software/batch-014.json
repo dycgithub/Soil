@@ -1,0 +1,1122 @@
+[
+  {
+    "en": "Storage Class",
+    "zh": "存储类",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "storage-class"
+  },
+  {
+    "en": "Automatic Storage",
+    "zh": "自动存储",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "automatic-storage"
+  },
+  {
+    "en": "Static Storage",
+    "zh": "静态存储",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "static-storage"
+  },
+  {
+    "en": "Thread Storage",
+    "zh": "线程存储",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "thread-storage"
+  },
+  {
+    "en": "Register Storage",
+    "zh": "寄存器存储",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "register-storage"
+  },
+  {
+    "en": "Internal Linkage",
+    "zh": "内部链接",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "internal-linkage"
+  },
+  {
+    "en": "External Linkage",
+    "zh": "外部链接",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "external-linkage"
+  },
+  {
+    "en": "No Linkage",
+    "zh": "无链接属性",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "no-linkage"
+  },
+  {
+    "en": "Tentative Definition",
+    "zh": "暂定定义",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "tentative-definition"
+  },
+  {
+    "en": "Declaration Specifier",
+    "zh": "声明说明符",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "declaration-specifier"
+  },
+  {
+    "en": "Type Specifier",
+    "zh": "类型说明符",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "type-specifier"
+  },
+  {
+    "en": "Type Qualifier",
+    "zh": "类型限定符",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "type-qualifier"
+  },
+  {
+    "en": "Declarator",
+    "zh": "声明器",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "declarator"
+  },
+  {
+    "en": "Abstract Declarator",
+    "zh": "抽象声明器",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "abstract-declarator"
+  },
+  {
+    "en": "Pointer Declarator",
+    "zh": "指针声明器",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pointer-declarator"
+  },
+  {
+    "en": "Array Declarator",
+    "zh": "数组声明器",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "array-declarator"
+  },
+  {
+    "en": "Function Declarator",
+    "zh": "函数声明器",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "function-declarator"
+  },
+  {
+    "en": "Parameter Declaration",
+    "zh": "参数声明",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "parameter-declaration"
+  },
+  {
+    "en": "Old Style Definition",
+    "zh": "旧式定义",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "old-style-definition"
+  },
+  {
+    "en": "Prototype Declaration",
+    "zh": "原型声明",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "prototype-declaration"
+  },
+  {
+    "en": "Variadic Function",
+    "zh": "可变参数函数",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "variadic-function"
+  },
+  {
+    "en": "Compound Literal",
+    "zh": "复合字面量",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "compound-literal"
+  },
+  {
+    "en": "Flexible Array Member",
+    "zh": "柔性数组成员",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "flexible-array-member"
+  },
+  {
+    "en": "Anonymous Structure",
+    "zh": "匿名结构体",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "anonymous-structure"
+  },
+  {
+    "en": "Anonymous Union",
+    "zh": "匿名联合体",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "anonymous-union"
+  },
+  {
+    "en": "Bit Field",
+    "zh": "位字段",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "bit-field"
+  },
+  {
+    "en": "Bit Field Width",
+    "zh": "位字段宽度",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "bit-field-width"
+  },
+  {
+    "en": "Enumeration Constant",
+    "zh": "枚举常量",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "enumeration-constant"
+  },
+  {
+    "en": "Enumerator",
+    "zh": "枚举器",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "enumerator"
+  },
+  {
+    "en": "Tag Name",
+    "zh": "标签名",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "tag-name"
+  },
+  {
+    "en": "Typedef Name",
+    "zh": "typedef名称",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "typedef-name"
+  },
+  {
+    "en": "Opaque Pointer",
+    "zh": "不透明指针",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "opaque-pointer"
+  },
+  {
+    "en": "Pointer To Array",
+    "zh": "数组指针",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pointer-to-array"
+  },
+  {
+    "en": "Array Of Pointers",
+    "zh": "指针数组",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "array-of-pointers"
+  },
+  {
+    "en": "Pointer Qualifier",
+    "zh": "指针限定符",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pointer-qualifier"
+  },
+  {
+    "en": "Pointer Conversion",
+    "zh": "指针转换",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pointer-conversion"
+  },
+  {
+    "en": "Null Pointer Constant",
+    "zh": "空指针常量",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "null-pointer-constant"
+  },
+  {
+    "en": "Integer Promotion",
+    "zh": "整数提升",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "integer-promotion"
+  },
+  {
+    "en": "Integer Conversion",
+    "zh": "整数转换",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "integer-conversion"
+  },
+  {
+    "en": "Usual Arithmetic Conversion",
+    "zh": "通常算术转换",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "usual-arithmetic-conversion"
+  },
+  {
+    "en": "Integral Conversion",
+    "zh": "整型转换",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "integral-conversion"
+  },
+  {
+    "en": "Floating Conversion",
+    "zh": "浮点转换",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "floating-conversion"
+  },
+  {
+    "en": "Lvalue Conversion",
+    "zh": "左值转换",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "lvalue-conversion"
+  },
+  {
+    "en": "Array To Pointer Conversion",
+    "zh": "数组到指针转换",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "array-to-pointer-conversion"
+  },
+  {
+    "en": "Function To Pointer Conversion",
+    "zh": "函数到指针转换",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "function-to-pointer-conversion"
+  },
+  {
+    "en": "Compound Assignment",
+    "zh": "复合赋值",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "compound-assignment"
+  },
+  {
+    "en": "Comma Operator",
+    "zh": "逗号运算符",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "comma-operator"
+  },
+  {
+    "en": "Conditional Operator",
+    "zh": "条件运算符",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "conditional-operator"
+  },
+  {
+    "en": "Typeof Operator",
+    "zh": "typeof运算符",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "typeof-operator"
+  },
+  {
+    "en": "Address Of Operator",
+    "zh": "取址运算符",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "address-of-operator"
+  },
+  {
+    "en": "Indirection Operator",
+    "zh": "间接寻址运算符",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "indirection-operator"
+  },
+  {
+    "en": "Sequence Point",
+    "zh": "序列点",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "sequence-point"
+  },
+  {
+    "en": "Implementation Defined",
+    "zh": "实现定义",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "implementation-defined"
+  },
+  {
+    "en": "Effective Type",
+    "zh": "有效类型",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "effective-type"
+  },
+  {
+    "en": "Trap Representation",
+    "zh": "陷阱表示",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "trap-representation"
+  },
+  {
+    "en": "Effective Scope",
+    "zh": "有效作用域",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "effective-scope"
+  },
+  {
+    "en": "Block Scope",
+    "zh": "块作用域",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "block-scope"
+  },
+  {
+    "en": "File Scope",
+    "zh": "文件作用域",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "file-scope"
+  },
+  {
+    "en": "Function Scope",
+    "zh": "函数作用域",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "function-scope"
+  },
+  {
+    "en": "Prototype Scope",
+    "zh": "原型作用域",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "prototype-scope"
+  },
+  {
+    "en": "Label Namespace",
+    "zh": "标签名称空间",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "label-namespace"
+  },
+  {
+    "en": "Generic Selection",
+    "zh": "泛型选择",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "generic-selection"
+  },
+  {
+    "en": "_Static Assert",
+    "zh": "静态断言",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "static-assert"
+  },
+  {
+    "en": "Noreturn Function",
+    "zh": "不返回函数",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "noreturn-function"
+  },
+  {
+    "en": "Inline Function",
+    "zh": "内联函数",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "inline-function"
+  },
+  {
+    "en": "External Definition",
+    "zh": "外部定义",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "external-definition"
+  },
+  {
+    "en": "Tentative Declaration",
+    "zh": "暂定声明",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "tentative-declaration"
+  },
+  {
+    "en": "Flexible Member",
+    "zh": "柔性成员",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "flexible-member"
+  },
+  {
+    "en": "Designated Designator",
+    "zh": "指定设计ator",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "designated-designator"
+  },
+  {
+    "en": "Atomic Flag",
+    "zh": "原子标志",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "atomic-flag"
+  },
+  {
+    "en": "Atomic Fence",
+    "zh": "原子栅栏",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "atomic-fence"
+  },
+  {
+    "en": "Thread Local",
+    "zh": "线程局部",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "thread-local"
+  },
+  {
+    "en": "C Standard Library",
+    "zh": "C标准库",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "c-standard-library-2"
+  },
+  {
+    "en": "Standard I O",
+    "zh": "标准输入输出",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "standard-i-o"
+  },
+  {
+    "en": "Formatted Input",
+    "zh": "格式化输入",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "formatted-input"
+  },
+  {
+    "en": "Formatted Output",
+    "zh": "格式化输出",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "formatted-output"
+  },
+  {
+    "en": "Stream Buffer",
+    "zh": "流缓冲区",
+    "domains": [
+      "software-c-3"
+    ],
+    "technologies": [
+      "c"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "stream-buffer"
+  },
+  {
+    "en": "Lua Chunk",
+    "zh": "Lua代码块",
+    "domains": [
+      "software-lua"
+    ],
+    "technologies": [
+      "lua"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "lua-chunk"
+  },
+  {
+    "en": "Lua State",
+    "zh": "Lua状态机",
+    "domains": [
+      "software-lua"
+    ],
+    "technologies": [
+      "lua"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "lua-state"
+  },
+  {
+    "en": "Lua VM",
+    "zh": "Lua虚拟机",
+    "domains": [
+      "software-lua"
+    ],
+    "technologies": [
+      "lua"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "lua-vm"
+  }
+]

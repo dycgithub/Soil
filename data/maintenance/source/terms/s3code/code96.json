@@ -1,0 +1,9 @@
+[
+{"id": "work-queue-worker", "en": "Work Queue Worker", "zh": "工作队列工作者", "domains": ["14游戏后端"], "types": ["concept"], "technologies": ["game-backend"]},
+{"id": "job-dispatch", "en": "Job Dispatch", "zh": "任务分发", "domains": ["14游戏后端"], "types": ["concept"], "technologies": ["game-backend"]},
+{"id": "job-lease", "en": "Job Lease", "zh": "任务租约", "domains": ["14游戏后端"], "types": ["concept"], "technologies": ["game-backend"]},
+{"id": "job-timeout", "en": "Job Timeout", "zh": "任务超时", "domains": ["14游戏后端"], "types": ["concept"], "technologies": ["game-backend"]},
+{"id": "job-deduplication", "en": "Job Deduplication", "zh": "任务去重", "domains": ["14游戏后端"], "types": ["concept"], "technologies": ["game-backend"]},
+{"id": "priority-job", "en": "Priority Job", "zh": "优先级任务", "domains": ["14游戏后端"], "types": ["concept"], "technologies": ["game-backend"]},
+{"id": "delayed-job", "en": "Delayed Job", "zh": "延迟任务", "domains": ["14游戏后端"], "types": ["concept"], "technologies": ["game-backend"]}
+]

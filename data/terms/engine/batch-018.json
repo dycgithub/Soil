@@ -1,0 +1,1282 @@
+[
+  {
+    "en": "Get Data from World State",
+    "zh": "获取世界状态数据节点",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "get-data-from-world-state"
+  },
+  {
+    "en": "Get Data from PCG Component",
+    "zh": "获取 PCG 组件数据节点",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "get-data-from-pcg-component"
+  },
+  {
+    "en": "Surface Sampler",
+    "zh": "表面采样器节点",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "surface-sampler"
+  },
+  {
+    "en": "Spline Sampler",
+    "zh": "样条采样器节点",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "spline-sampler"
+  },
+  {
+    "en": "Volume Sampler",
+    "zh": "体积采样器节点",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "volume-sampler"
+  },
+  {
+    "en": "Mesh Sampler",
+    "zh": "网格采样器节点",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "mesh-sampler"
+  },
+  {
+    "en": "Texture Sampler (PCG)",
+    "zh": "纹理采样器节点",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "texture-sampler-pcg"
+  },
+  {
+    "en": "Point Sampler",
+    "zh": "点采样器节点",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "point-sampler"
+  },
+  {
+    "en": "Create Points",
+    "zh": "创建点节点",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "create-points"
+  },
+  {
+    "en": "Create Points Grid",
+    "zh": "创建网格点节点",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "create-points-grid"
+  },
+  {
+    "en": "Create Points on Landscape",
+    "zh": "在地貌上创建点节点",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "create-points-on-landscape"
+  },
+  {
+    "en": "Create Points on Spline",
+    "zh": "在样条上创建点节点",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "create-points-on-spline"
+  },
+  {
+    "en": "Transform Points",
+    "zh": "变换点节点",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "transform-points"
+  },
+  {
+    "en": "Transform Points (Set)",
+    "zh": "设置点变换节点",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "transform-points-set"
+  },
+  {
+    "en": "Transform Points (Offset)",
+    "zh": "偏移点变换节点",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "transform-points-offset"
+  },
+  {
+    "en": "Transform Points (Rotate)",
+    "zh": "旋转点变换节点",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "transform-points-rotate"
+  },
+  {
+    "en": "Transform Points (Scale)",
+    "zh": "缩放点变换节点",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "transform-points-scale"
+  },
+  {
+    "en": "Transform Points (Look At)",
+    "zh": "朝向目标变换点节点",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "transform-points-look-at"
+  },
+  {
+    "en": "Transform Points (Align)",
+    "zh": "对齐变换点节点",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "transform-points-align"
+  },
+  {
+    "en": "Copy Points",
+    "zh": "复制点节点",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "copy-points"
+  },
+  {
+    "en": "Copy Points to Points",
+    "zh": "点到点复制节点",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "copy-points-to-points"
+  },
+  {
+    "en": "Copy Points to Mesh",
+    "zh": "点到网格复制节点",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "copy-points-to-mesh"
+  },
+  {
+    "en": "Copy Points to Actor",
+    "zh": "点到演员复制节点",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "copy-points-to-actor"
+  },
+  {
+    "en": "Copy Points to Landscape",
+    "zh": "点到地貌复制节点",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "copy-points-to-landscape"
+  },
+  {
+    "en": "Static Mesh Spawner",
+    "zh": "静态网格生成器节点",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "static-mesh-spawner"
+  },
+  {
+    "en": "Actor Spawner",
+    "zh": "演员生成器节点",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "actor-spawner"
+  },
+  {
+    "en": "Landscape Spawner",
+    "zh": "地貌生成器节点",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "landscape-spawner"
+  },
+  {
+    "en": "Spline Spawner",
+    "zh": "样条生成器节点",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "spline-spawner"
+  },
+  {
+    "en": "ISM Spawner",
+    "zh": "实例化静态网格生成器节点",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "ism-spawner"
+  },
+  {
+    "en": "HISM Spawner",
+    "zh": "层级实例化静态网格生成器节点",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "hism-spawner"
+  },
+  {
+    "en": "Mesh Selector",
+    "zh": "网格选择器节点",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "mesh-selector"
+  },
+  {
+    "en": "Mesh Selector By Attribute",
+    "zh": "按属性选择网格节点",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "mesh-selector-by-attribute"
+  },
+  {
+    "en": "Actor Selector",
+    "zh": "演员选择器节点",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "actor-selector"
+  },
+  {
+    "en": "Filter Elements by Attribute",
+    "zh": "按属性筛选元素节点",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "filter-elements-by-attribute"
+  },
+  {
+    "en": "Filter Elements by Index",
+    "zh": "按索引筛选元素节点",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "filter-elements-by-index"
+  },
+  {
+    "en": "Filter Elements by Tag",
+    "zh": "按标签筛选元素节点",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "filter-elements-by-tag"
+  },
+  {
+    "en": "Filter Data by Attribute",
+    "zh": "按属性筛选数据节点",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "filter-data-by-attribute"
+  },
+  {
+    "en": "Filter Data by Type",
+    "zh": "按类型筛选数据节点",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "filter-data-by-type"
+  },
+  {
+    "en": "Filter Data by Tag",
+    "zh": "按标签筛选数据节点",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "filter-data-by-tag"
+  },
+  {
+    "en": "Filter Data by Density",
+    "zh": "按密度筛选数据节点",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "filter-data-by-density"
+  },
+  {
+    "en": "Filter Data by Range",
+    "zh": "按范围筛选数据节点",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "filter-data-by-range"
+  },
+  {
+    "en": "Filter Data by Index",
+    "zh": "按索引筛选数据节点",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "filter-data-by-index"
+  },
+  {
+    "en": "Filter Data by Expression",
+    "zh": "按表达式筛选数据节点",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "filter-data-by-expression"
+  },
+  {
+    "en": "Difference",
+    "zh": "差集运算节点",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "difference"
+  },
+  {
+    "en": "Density Filter",
+    "zh": "密度筛选节点",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "density-filter"
+  },
+  {
+    "en": "Density Remap",
+    "zh": "密度重映射节点",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "density-remap"
+  },
+  {
+    "en": "Density Noise",
+    "zh": "密度噪声节点",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "density-noise"
+  },
+  {
+    "en": "Density Remap (Curve)",
+    "zh": "曲线密度重映射节点",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "density-remap-curve"
+  },
+  {
+    "en": "Attribute Noise",
+    "zh": "属性噪声节点",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "attribute-noise"
+  },
+  {
+    "en": "Attribute Remap",
+    "zh": "属性重映射节点",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "attribute-remap"
+  },
+  {
+    "en": "Attribute Transfer",
+    "zh": "属性转移节点",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "attribute-transfer"
+  },
+  {
+    "en": "Attribute Reduce",
+    "zh": "属性归约节点",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "attribute-reduce"
+  },
+  {
+    "en": "Attribute Partition",
+    "zh": "属性分区节点",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "attribute-partition"
+  },
+  {
+    "en": "Attribute Math",
+    "zh": "属性数学运算节点",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "attribute-math"
+  },
+  {
+    "en": "Attribute Get",
+    "zh": "获取属性节点",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "attribute-get"
+  },
+  {
+    "en": "Attribute Rename",
+    "zh": "重命名属性节点",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "attribute-rename"
+  },
+  {
+    "en": "Attribute Extract",
+    "zh": "提取属性节点",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "attribute-extract"
+  },
+  {
+    "en": "Attribute Create",
+    "zh": "创建属性节点",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "attribute-create"
+  },
+  {
+    "en": "Attribute Select",
+    "zh": "选择属性节点",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "attribute-select"
+  },
+  {
+    "en": "Attribute Has Tag",
+    "zh": "检查属性标签节点",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "attribute-has-tag"
+  },
+  {
+    "en": "Add Tag",
+    "zh": "添加标签节点",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "add-tag"
+  },
+  {
+    "en": "Remove Tag",
+    "zh": "移除标签节点",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "remove-tag"
+  },
+  {
+    "en": "Get Density",
+    "zh": "获取密度节点",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "get-density"
+  },
+  {
+    "en": "Set Density",
+    "zh": "设置密度节点",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "set-density"
+  },
+  {
+    "en": "Set Point Color",
+    "zh": "设置点颜色节点",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "set-point-color"
+  },
+  {
+    "en": "Set Point Bounds",
+    "zh": "设置点边界节点",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "set-point-bounds"
+  },
+  {
+    "en": "Set Point Seed",
+    "zh": "设置点随机种子节点",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "set-point-seed"
+  },
+  {
+    "en": "Set Point Metadata",
+    "zh": "设置点元数据节点",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "set-point-metadata"
+  },
+  {
+    "en": "Get Point Property",
+    "zh": "获取点属性节点",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "get-point-property"
+  },
+  {
+    "en": "Get Point Index",
+    "zh": "获取点索引节点",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "get-point-index"
+  },
+  {
+    "en": "Get Point Transform",
+    "zh": "获取点变换节点",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "get-point-transform"
+  },
+  {
+    "en": "Get Point Position",
+    "zh": "获取点位置节点",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "get-point-position"
+  },
+  {
+    "en": "Get Point Rotation",
+    "zh": "获取点旋转节点",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "get-point-rotation"
+  },
+  {
+    "en": "Get Point Scale",
+    "zh": "获取点缩放节点",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "get-point-scale"
+  },
+  {
+    "en": "Get Point Density",
+    "zh": "获取点密度节点",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "get-point-density"
+  },
+  {
+    "en": "Get Point Bounds",
+    "zh": "获取点边界节点",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "get-point-bounds"
+  },
+  {
+    "en": "Get Point Color",
+    "zh": "获取点颜色节点",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "get-point-color"
+  },
+  {
+    "en": "Get Point Steepness",
+    "zh": "获取点陡峭度节点",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "get-point-steepness"
+  },
+  {
+    "en": "Get Point Seed",
+    "zh": "获取点随机种子节点",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "get-point-seed"
+  },
+  {
+    "en": "PCG Partition",
+    "zh": "PCG 分区",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pcg-partition"
+  }
+]

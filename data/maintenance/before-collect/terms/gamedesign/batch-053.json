@@ -1,0 +1,962 @@
+[
+  {
+    "en": "Rhythm Break",
+    "zh": "节奏破坏",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "rhythm-break"
+  },
+  {
+    "en": "Timing Window",
+    "zh": "时机窗口",
+    "domains": [
+      "gamedesign-99"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "timing-window"
+  },
+  {
+    "en": "Haptic Threshold",
+    "zh": "触觉阈值",
+    "domains": [
+      "gamedesign-74"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "haptic-threshold"
+  },
+  {
+    "en": "Haptic Discrimination",
+    "zh": "触觉辨别",
+    "domains": [
+      "gamedesign-74"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "haptic-discrimination"
+  },
+  {
+    "en": "Haptic Congruence",
+    "zh": "触觉一致性",
+    "domains": [
+      "gamedesign-74"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "haptic-congruence"
+  },
+  {
+    "en": "Visuotactile Congruence",
+    "zh": "视觉触觉一致性",
+    "domains": [
+      "gamedesign-74"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "visuotactile-congruence"
+  },
+  {
+    "en": "Audio-Tactile Congruence",
+    "zh": "音频触觉一致性",
+    "domains": [
+      "gamedesign-74"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "audio-tactile-congruence"
+  },
+  {
+    "en": "Haptic Timing",
+    "zh": "触觉时序",
+    "domains": [
+      "gamedesign-74"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "haptic-timing"
+  },
+  {
+    "en": "Input Acknowledgement",
+    "zh": "输入确认",
+    "domains": [
+      "gamedesign-68"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "input-acknowledgement"
+  },
+  {
+    "en": "Input Interpolation",
+    "zh": "输入插值",
+    "domains": [
+      "gamedesign-68"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "input-interpolation"
+  },
+  {
+    "en": "Input Extrapolation",
+    "zh": "输入外推",
+    "domains": [
+      "gamedesign-68"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "input-extrapolation"
+  },
+  {
+    "en": "Input Quantization",
+    "zh": "输入量化",
+    "domains": [
+      "gamedesign-68"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "input-quantization"
+  },
+  {
+    "en": "Input Handoff",
+    "zh": "输入交接",
+    "domains": [
+      "gamedesign-68"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "input-handoff"
+  },
+  {
+    "en": "Input Arbitration",
+    "zh": "输入仲裁",
+    "domains": [
+      "gamedesign-68"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "input-arbitration"
+  },
+  {
+    "en": "Input Chord Window",
+    "zh": "输入和弦窗口",
+    "domains": [
+      "gamedesign-68"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "input-chord-window"
+  },
+  {
+    "en": "Input Repeat",
+    "zh": "输入重复",
+    "domains": [
+      "gamedesign-68"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "input-repeat"
+  },
+  {
+    "en": "Repeat Rate",
+    "zh": "重复速率",
+    "domains": [
+      "gamedesign-68"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "repeat-rate"
+  },
+  {
+    "en": "Long Press",
+    "zh": "长按",
+    "domains": [
+      "gamedesign-68"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "long-press"
+  },
+  {
+    "en": "Short Press",
+    "zh": "短按",
+    "domains": [
+      "gamedesign-68"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "short-press"
+  },
+  {
+    "en": "Tap Gesture",
+    "zh": "轻触手势",
+    "domains": [
+      "gamedesign-68"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tap-gesture"
+  },
+  {
+    "en": "Hold Gesture",
+    "zh": "按住手势",
+    "domains": [
+      "gamedesign-68"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "hold-gesture"
+  },
+  {
+    "en": "Release Event",
+    "zh": "释放事件",
+    "domains": [
+      "gamedesign-68"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "release-event"
+  },
+  {
+    "en": "Press Event",
+    "zh": "按下事件",
+    "domains": [
+      "gamedesign-68"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "press-event"
+  },
+  {
+    "en": "Block Startup",
+    "zh": "格挡启动",
+    "domains": [
+      "gamedesign-88"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "block-startup"
+  },
+  {
+    "en": "Block Advantage",
+    "zh": "格挡优势",
+    "domains": [
+      "gamedesign-88"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "block-advantage"
+  },
+  {
+    "en": "Armor Point",
+    "zh": "护甲判定点",
+    "domains": [
+      "gamedesign-88"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "armor-point"
+  },
+  {
+    "en": "Just Guard",
+    "zh": "精准防御",
+    "domains": [
+      "gamedesign-88"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "just-guard"
+  },
+  {
+    "en": "Dodge Invulnerability",
+    "zh": "闪避无敌",
+    "domains": [
+      "gamedesign-88"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "dodge-invulnerability"
+  },
+  {
+    "en": "Braking",
+    "zh": "制动",
+    "domains": [
+      "gamedesign-76"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "braking"
+  },
+  {
+    "en": "Turn Deceleration",
+    "zh": "转向减速度",
+    "domains": [
+      "gamedesign-76"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "turn-deceleration"
+  },
+  {
+    "en": "Strafe Speed",
+    "zh": "横移速度",
+    "domains": [
+      "gamedesign-76"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "strafe-speed"
+  },
+  {
+    "en": "Grounded State",
+    "zh": "着地状态",
+    "domains": [
+      "gamedesign-76"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "grounded-state"
+  },
+  {
+    "en": "Airborne State",
+    "zh": "腾空状态",
+    "domains": [
+      "gamedesign-76"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "airborne-state"
+  },
+  {
+    "en": "Locomotion State",
+    "zh": "移动状态",
+    "domains": [
+      "gamedesign-76"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "locomotion-state"
+  },
+  {
+    "en": "Movement Priority",
+    "zh": "移动优先级",
+    "domains": [
+      "gamedesign-76"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "movement-priority"
+  },
+  {
+    "en": "Movement Lock",
+    "zh": "移动锁定",
+    "domains": [
+      "gamedesign-76"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "movement-lock"
+  },
+  {
+    "en": "Movement Cancel",
+    "zh": "移动取消",
+    "domains": [
+      "gamedesign-76"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "movement-cancel"
+  },
+  {
+    "en": "Movement Blend",
+    "zh": "移动混合",
+    "domains": [
+      "gamedesign-76"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "movement-blend"
+  },
+  {
+    "en": "Movement Responsiveness",
+    "zh": "移动响应性",
+    "domains": [
+      "gamedesign-76"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "movement-responsiveness"
+  },
+  {
+    "en": "Action Sound",
+    "zh": "动作音效",
+    "domains": [
+      "gamedesign-75"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "action-sound"
+  },
+  {
+    "en": "Whoosh Sound",
+    "zh": "呼啸音",
+    "domains": [
+      "gamedesign-75"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "whoosh-sound"
+  },
+  {
+    "en": "Swoosh Sound",
+    "zh": "挥动音",
+    "domains": [
+      "gamedesign-75"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "swoosh-sound"
+  },
+  {
+    "en": "Impact Transient",
+    "zh": "撞击瞬态",
+    "domains": [
+      "gamedesign-75"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "impact-transient"
+  },
+  {
+    "en": "Attack Transient",
+    "zh": "起音瞬态",
+    "domains": [
+      "gamedesign-75"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "attack-transient"
+  },
+  {
+    "en": "Footstep Transient",
+    "zh": "脚步瞬态",
+    "domains": [
+      "gamedesign-75"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "footstep-transient"
+  },
+  {
+    "en": "Weapon Swing",
+    "zh": "武器挥动声",
+    "domains": [
+      "gamedesign-75"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "weapon-swing"
+  },
+  {
+    "en": "Weapon Impact",
+    "zh": "武器撞击声",
+    "domains": [
+      "gamedesign-75"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "weapon-impact"
+  },
+  {
+    "en": "Armor Impact",
+    "zh": "护甲撞击声",
+    "domains": [
+      "gamedesign-75"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "armor-impact"
+  },
+  {
+    "en": "Shield Impact",
+    "zh": "护盾撞击声",
+    "domains": [
+      "gamedesign-75"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "shield-impact"
+  },
+  {
+    "en": "Block Sound",
+    "zh": "格挡音",
+    "domains": [
+      "gamedesign-75"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "block-sound"
+  },
+  {
+    "en": "Dodge Sound",
+    "zh": "闪避音",
+    "domains": [
+      "gamedesign-75"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "dodge-sound"
+  },
+  {
+    "en": "Land Sound",
+    "zh": "落地音",
+    "domains": [
+      "gamedesign-75"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "land-sound"
+  },
+  {
+    "en": "Charge Sound",
+    "zh": "蓄力音",
+    "domains": [
+      "gamedesign-75"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "charge-sound"
+  },
+  {
+    "en": "Cooldown Sound",
+    "zh": "冷却音",
+    "domains": [
+      "gamedesign-75"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cooldown-sound"
+  },
+  {
+    "en": "Ability Ready Sound",
+    "zh": "技能就绪音",
+    "domains": [
+      "gamedesign-75"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ability-ready-sound"
+  },
+  {
+    "en": "Combo Confirm Sound",
+    "zh": "连击确认音",
+    "domains": [
+      "gamedesign-75"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "combo-confirm-sound"
+  },
+  {
+    "en": "Crispness",
+    "zh": "利落感",
+    "domains": [
+      "gamedesign-66"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "crispness"
+  },
+  {
+    "en": "Punchiness",
+    "zh": "冲击感",
+    "domains": [
+      "gamedesign-66"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "punchiness"
+  },
+  {
+    "en": "Control Feel",
+    "zh": "控制手感",
+    "domains": [
+      "gamedesign-66"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "control-feel"
+  },
+  {
+    "en": "Movement Feel",
+    "zh": "移动手感",
+    "domains": [
+      "gamedesign-66"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "movement-feel"
+  },
+  {
+    "en": "Combat Feel",
+    "zh": "战斗手感",
+    "domains": [
+      "gamedesign-66"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "combat-feel"
+  },
+  {
+    "en": "Weapon Feel",
+    "zh": "武器手感",
+    "domains": [
+      "gamedesign-66"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "weapon-feel"
+  },
+  {
+    "en": "Hit Feel",
+    "zh": "命中手感",
+    "domains": [
+      "gamedesign-66"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "hit-feel"
+  },
+  {
+    "en": "Jump Feel",
+    "zh": "跳跃手感",
+    "domains": [
+      "gamedesign-66"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "jump-feel"
+  },
+  {
+    "en": "Landing Feel",
+    "zh": "落地手感",
+    "domains": [
+      "gamedesign-66"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "landing-feel"
+  },
+  {
+    "en": "Aim Feel",
+    "zh": "瞄准手感",
+    "domains": [
+      "gamedesign-66"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "aim-feel"
+  },
+  {
+    "en": "Recoil Feel",
+    "zh": "后坐手感",
+    "domains": [
+      "gamedesign-66"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "recoil-feel"
+  },
+  {
+    "en": "Camera Feel",
+    "zh": "镜头手感",
+    "domains": [
+      "gamedesign-66"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "camera-feel"
+  },
+  {
+    "en": "Input Feel",
+    "zh": "输入手感",
+    "domains": [
+      "gamedesign-66"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "input-feel"
+  },
+  {
+    "en": "Feedback Density",
+    "zh": "反馈密度",
+    "domains": [
+      "gamedesign-66"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "feedback-density"
+  },
+  {
+    "en": "Feedback Layering",
+    "zh": "反馈分层",
+    "domains": [
+      "gamedesign-66"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "feedback-layering"
+  },
+  {
+    "en": "Destructible Feedback",
+    "zh": "可破坏反馈",
+    "domains": [
+      "gamedesign-97"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "destructible-feedback"
+  },
+  {
+    "en": "Breakage Feedback",
+    "zh": "破碎反馈",
+    "domains": [
+      "gamedesign-97"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "breakage-feedback"
+  },
+  {
+    "en": "Debris Feedback",
+    "zh": "碎屑反馈",
+    "domains": [
+      "gamedesign-97"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "debris-feedback"
+  },
+  {
+    "en": "Environmental Vibration",
+    "zh": "环境震动",
+    "domains": [
+      "gamedesign-97"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "environmental-vibration"
+  },
+  {
+    "en": "Ground Pound Feedback",
+    "zh": "震地反馈",
+    "domains": [
+      "gamedesign-97"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ground-pound-feedback"
+  },
+  {
+    "en": "Explosion Feedback",
+    "zh": "爆炸反馈",
+    "domains": [
+      "gamedesign-97"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "explosion-feedback"
+  },
+  {
+    "en": "Shockwave Feedback",
+    "zh": "冲击波反馈",
+    "domains": [
+      "gamedesign-97"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "shockwave-feedback"
+  },
+  {
+    "en": "Weather Feedback",
+    "zh": "天气反馈",
+    "domains": [
+      "gamedesign-97"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "weather-feedback"
+  },
+  {
+    "en": "Rain Impact Feedback",
+    "zh": "雨滴反馈",
+    "domains": [
+      "gamedesign-97"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "rain-impact-feedback"
+  }
+]

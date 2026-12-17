@@ -1,0 +1,1122 @@
+[
+  {
+    "en": "HDUtils",
+    "zh": "HDRP工具类",
+    "domains": [
+      "engine-hdrp"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "hdutils"
+  },
+  {
+    "en": "CinemachineFollow",
+    "zh": "Cinemachine跟随",
+    "domains": [
+      "engine-cinemachine"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "cinemachinefollow"
+  },
+  {
+    "en": "CinemachineLookAt",
+    "zh": "Cinemachine注视",
+    "domains": [
+      "engine-cinemachine"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "cinemachinelookat"
+  },
+  {
+    "en": "CinemachineClearShot",
+    "zh": "Cinemachine清晰镜头",
+    "domains": [
+      "engine-cinemachine"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "cinemachineclearshot"
+  },
+  {
+    "en": "CinemachineMixingCamera",
+    "zh": "Cinemachine混合摄像机",
+    "domains": [
+      "engine-cinemachine"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "cinemachinemixingcamera"
+  },
+  {
+    "en": "CinemachineSplineDolly",
+    "zh": "Cinemachine样条轨道",
+    "domains": [
+      "engine-cinemachine"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "cinemachinesplinedolly"
+  },
+  {
+    "en": "CinemachineSmoothPath",
+    "zh": "Cinemachine平滑路径",
+    "domains": [
+      "engine-cinemachine"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "cinemachinesmoothpath"
+  },
+  {
+    "en": "CinemachinePathBase",
+    "zh": "Cinemachine路径基类",
+    "domains": [
+      "engine-cinemachine"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "cinemachinepathbase"
+  },
+  {
+    "en": "CinemachineImpulseDefinition",
+    "zh": "Cinemachine冲击定义",
+    "domains": [
+      "engine-cinemachine"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "cinemachineimpulsedefinition"
+  },
+  {
+    "en": "CinemachineImpulseManager",
+    "zh": "Cinemachine冲击管理器",
+    "domains": [
+      "engine-cinemachine"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "cinemachineimpulsemanager"
+  },
+  {
+    "en": "CinemachineBasicMultiChannelPerlin",
+    "zh": "Cinemachine多通道噪声",
+    "domains": [
+      "engine-cinemachine"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "cinemachinebasicmultichannelperlin"
+  },
+  {
+    "en": "Cinemachine3rdPersonFollow",
+    "zh": "Cinemachine第三人称跟随",
+    "domains": [
+      "engine-cinemachine"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "cinemachine3rdpersonfollow"
+  },
+  {
+    "en": "CinemachineOrbitalFollow",
+    "zh": "Cinemachine轨道跟随",
+    "domains": [
+      "engine-cinemachine"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "cinemachineorbitalfollow"
+  },
+  {
+    "en": "CinemachineTrackedDolly",
+    "zh": "Cinemachine跟踪轨道",
+    "domains": [
+      "engine-cinemachine"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "cinemachinetrackeddolly"
+  },
+  {
+    "en": "CinemachineHardLockToTarget",
+    "zh": "Cinemachine硬锁定目标",
+    "domains": [
+      "engine-cinemachine"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "cinemachinehardlocktotarget"
+  },
+  {
+    "en": "CinemachineGroupComposer",
+    "zh": "Cinemachine组构图",
+    "domains": [
+      "engine-cinemachine"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "cinemachinegroupcomposer"
+  },
+  {
+    "en": "CinemachinePixelPerfect",
+    "zh": "Cinemachine像素完美",
+    "domains": [
+      "engine-cinemachine"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "cinemachinepixelperfect"
+  },
+  {
+    "en": "CinemachineStoryboard",
+    "zh": "Cinemachine故事板",
+    "domains": [
+      "engine-cinemachine"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "cinemachinestoryboard"
+  },
+  {
+    "en": "CinemachineShot",
+    "zh": "Cinemachine镜头片段",
+    "domains": [
+      "engine-cinemachine"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "cinemachineshot"
+  },
+  {
+    "en": "CinemachineBlendDefinition",
+    "zh": "Cinemachine混合定义",
+    "domains": [
+      "engine-cinemachine"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "cinemachineblenddefinition"
+  },
+  {
+    "en": "CinemachineBlendListCamera",
+    "zh": "Cinemachine混合列表摄像机",
+    "domains": [
+      "engine-cinemachine"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "cinemachineblendlistcamera"
+  },
+  {
+    "en": "CinemachineBrainUpdateMethod",
+    "zh": "Cinemachine大脑更新方式",
+    "domains": [
+      "engine-cinemachine"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "cinemachinebrainupdatemethod"
+  },
+  {
+    "en": "CinemachineCore",
+    "zh": "Cinemachine核心",
+    "domains": [
+      "engine-cinemachine"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "cinemachinecore"
+  },
+  {
+    "en": "CinemachineExtension",
+    "zh": "Cinemachine扩展",
+    "domains": [
+      "engine-cinemachine"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "cinemachineextension"
+  },
+  {
+    "en": "CinemachineVirtualCameraBase",
+    "zh": "Cinemachine虚拟摄像机基类",
+    "domains": [
+      "engine-cinemachine"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "cinemachinevirtualcamerabase"
+  },
+  {
+    "en": "CinemachineCameraOffset",
+    "zh": "Cinemachine摄像机偏移",
+    "domains": [
+      "engine-cinemachine"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "cinemachinecameraoffset"
+  },
+  {
+    "en": "CinemachineRecomposer",
+    "zh": "Cinemachine重新构图器",
+    "domains": [
+      "engine-cinemachine"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "cinemachinerecomposer"
+  },
+  {
+    "en": "CinemachineAutoDolly",
+    "zh": "Cinemachine自动轨道",
+    "domains": [
+      "engine-cinemachine"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "cinemachineautodolly"
+  },
+  {
+    "en": "CinemachineSplineCart",
+    "zh": "Cinemachine样条轨道车",
+    "domains": [
+      "engine-cinemachine"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "cinemachinesplinecart"
+  },
+  {
+    "en": "CinemachineLensSettings",
+    "zh": "Cinemachine镜头设置",
+    "domains": [
+      "engine-cinemachine"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "cinemachinelenssettings"
+  },
+  {
+    "en": "CinemachineTargetObjectOffset",
+    "zh": "Cinemachine目标对象偏移",
+    "domains": [
+      "engine-cinemachine"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "cinemachinetargetobjectoffset"
+  },
+  {
+    "en": "CinemachineDutch",
+    "zh": "Dutch倾斜",
+    "domains": [
+      "engine-cinemachine"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "cinemachinedutch"
+  },
+  {
+    "en": "CinemachineAim",
+    "zh": "Cinemachine瞄准",
+    "domains": [
+      "engine-cinemachine"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "cinemachineaim"
+  },
+  {
+    "en": "CinemachineFollowOffset",
+    "zh": "Cinemachine跟随偏移",
+    "domains": [
+      "engine-cinemachine"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "cinemachinefollowoffset"
+  },
+  {
+    "en": "CinemachineNoiseSettings",
+    "zh": "Cinemachine噪声设置",
+    "domains": [
+      "engine-cinemachine"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "cinemachinenoisesettings"
+  },
+  {
+    "en": "CinemachineImpulseChannel",
+    "zh": "Cinemachine冲击通道",
+    "domains": [
+      "engine-cinemachine"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "cinemachineimpulsechannel"
+  },
+  {
+    "en": "CinemachineImpulseEnvelope",
+    "zh": "Cinemachine冲击包络",
+    "domains": [
+      "engine-cinemachine"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "cinemachineimpulseenvelope"
+  },
+  {
+    "en": "CinemachineImpulseSignal",
+    "zh": "Cinemachine冲击信号",
+    "domains": [
+      "engine-cinemachine"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "cinemachineimpulsesignal"
+  },
+  {
+    "en": "CinemachineConfinerCache",
+    "zh": "Cinemachine边界缓存",
+    "domains": [
+      "engine-cinemachine"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "cinemachineconfinercache"
+  },
+  {
+    "en": "CinemachineCameraShake",
+    "zh": "Cinemachine摄像机震动",
+    "domains": [
+      "engine-cinemachine"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "cinemachinecamerashake"
+  },
+  {
+    "en": "Shader Graph Asset",
+    "zh": "着色器图资源",
+    "domains": [
+      "engine-shader-graph"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "shader-graph-asset"
+  },
+  {
+    "en": "Shader Graph Blackboard",
+    "zh": "着色器图黑板",
+    "domains": [
+      "engine-shader-graph"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "shader-graph-blackboard"
+  },
+  {
+    "en": "Shader Graph Property",
+    "zh": "着色器图属性",
+    "domains": [
+      "engine-shader-graph"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "shader-graph-property"
+  },
+  {
+    "en": "Shader Graph Keyword",
+    "zh": "着色器图关键字",
+    "domains": [
+      "engine-shader-graph"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "shader-graph-keyword"
+  },
+  {
+    "en": "Shader Graph Master Stack",
+    "zh": "着色器主堆栈",
+    "domains": [
+      "engine-shader-graph"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "shader-graph-master-stack"
+  },
+  {
+    "en": "Shader Graph Vertex Context",
+    "zh": "着色器顶点上下文",
+    "domains": [
+      "engine-shader-graph"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "shader-graph-vertex-context"
+  },
+  {
+    "en": "Shader Graph Fragment Context",
+    "zh": "着色器片元上下文",
+    "domains": [
+      "engine-shader-graph"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "shader-graph-fragment-context"
+  },
+  {
+    "en": "Shader Graph Sample Texture",
+    "zh": "纹理采样节点",
+    "domains": [
+      "engine-shader-graph"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "shader-graph-sample-texture"
+  },
+  {
+    "en": "Shader Graph Blackboard Category",
+    "zh": "黑板分类",
+    "domains": [
+      "engine-shader-graph"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "shader-graph-blackboard-category"
+  },
+  {
+    "en": "Shader Graph Boolean Node",
+    "zh": "布尔节点",
+    "domains": [
+      "engine-shader-graph"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "shader-graph-boolean-node"
+  },
+  {
+    "en": "Shader Graph Split Node",
+    "zh": "拆分节点",
+    "domains": [
+      "engine-shader-graph"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "shader-graph-split-node"
+  },
+  {
+    "en": "Shader Graph Combine Node",
+    "zh": "合并节点",
+    "domains": [
+      "engine-shader-graph"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "shader-graph-combine-node"
+  },
+  {
+    "en": "Shader Graph Texture2D Asset",
+    "zh": "纹理二维资产节点",
+    "domains": [
+      "engine-shader-graph"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "shader-graph-texture2d-asset"
+  },
+  {
+    "en": "Shader Graph Gradient Node",
+    "zh": "梯度节点",
+    "domains": [
+      "engine-shader-graph"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "shader-graph-gradient-node"
+  },
+  {
+    "en": "Shader Graph Normal Vector Node",
+    "zh": "法线向量节点",
+    "domains": [
+      "engine-shader-graph"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "shader-graph-normal-vector-node"
+  },
+  {
+    "en": "Shader Graph Position Node",
+    "zh": "位置节点",
+    "domains": [
+      "engine-shader-graph"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "shader-graph-position-node"
+  },
+  {
+    "en": "Visual Effect Asset",
+    "zh": "视觉效果资产",
+    "domains": [
+      "engine-vfx-graph"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "visual-effect-asset"
+  },
+  {
+    "en": "Visual Effect Component",
+    "zh": "视觉效果组件",
+    "domains": [
+      "engine-vfx-graph"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "visual-effect-component"
+  },
+  {
+    "en": "VFX Graph Blackboard",
+    "zh": "VFX图黑板",
+    "domains": [
+      "engine-vfx-graph"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "vfx-graph-blackboard"
+  },
+  {
+    "en": "VFX Graph Context",
+    "zh": "VFX图上下文",
+    "domains": [
+      "engine-vfx-graph"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "vfx-graph-context"
+  },
+  {
+    "en": "VFX Graph Spawn Context",
+    "zh": "VFX生成上下文",
+    "domains": [
+      "engine-vfx-graph"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "vfx-graph-spawn-context"
+  },
+  {
+    "en": "VFX Graph Initialize Context",
+    "zh": "VFX初始化上下文",
+    "domains": [
+      "engine-vfx-graph"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "vfx-graph-initialize-context"
+  },
+  {
+    "en": "VFX Graph Update Context",
+    "zh": "VFX更新上下文",
+    "domains": [
+      "engine-vfx-graph"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "vfx-graph-update-context"
+  },
+  {
+    "en": "VFX Graph Output Context",
+    "zh": "VFX输出上下文",
+    "domains": [
+      "engine-vfx-graph"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "vfx-graph-output-context"
+  },
+  {
+    "en": "VFX Graph Operator",
+    "zh": "VFX运算节点",
+    "domains": [
+      "engine-vfx-graph"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "vfx-graph-operator"
+  },
+  {
+    "en": "VFX Spawn Rate",
+    "zh": "VFX生成速率",
+    "domains": [
+      "engine-vfx-graph"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "vfx-spawn-rate"
+  },
+  {
+    "en": "VFX Spawn Burst",
+    "zh": "VFX爆发生成",
+    "domains": [
+      "engine-vfx-graph"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "vfx-spawn-burst"
+  },
+  {
+    "en": "VFX Particle State",
+    "zh": "VFX粒子状态",
+    "domains": [
+      "engine-vfx-graph"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "vfx-particle-state"
+  },
+  {
+    "en": "VFX Set Attribute",
+    "zh": "VFX设置属性",
+    "domains": [
+      "engine-vfx-graph"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "vfx-set-attribute"
+  },
+  {
+    "en": "VFX Get Attribute",
+    "zh": "VFX获取属性",
+    "domains": [
+      "engine-vfx-graph"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "vfx-get-attribute"
+  },
+  {
+    "en": "VFX Block",
+    "zh": "VFX模块块",
+    "domains": [
+      "engine-vfx-graph"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "vfx-block"
+  },
+  {
+    "en": "VFX Operator",
+    "zh": "VFX运算器",
+    "domains": [
+      "engine-vfx-graph"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "vfx-operator"
+  },
+  {
+    "en": "VFX Output Particle",
+    "zh": "VFX粒子输出",
+    "domains": [
+      "engine-vfx-graph"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "vfx-output-particle"
+  },
+  {
+    "en": "VFX Output Mesh",
+    "zh": "VFX网格输出",
+    "domains": [
+      "engine-vfx-graph"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "vfx-output-mesh"
+  },
+  {
+    "en": "VFX Output Particle Strip",
+    "zh": "VFX粒子带输出",
+    "domains": [
+      "engine-vfx-graph"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "vfx-output-particle-strip"
+  },
+  {
+    "en": "Nanite Cluster Page",
+    "zh": "Nanite簇页面",
+    "domains": [
+      "engine-nanite"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "nanite-cluster-page"
+  },
+  {
+    "en": "Nanite Hierarchy",
+    "zh": "Nanite层级",
+    "domains": [
+      "engine-nanite"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "nanite-hierarchy"
+  },
+  {
+    "en": "Nanite Page Streaming",
+    "zh": "Nanite页面流式加载",
+    "domains": [
+      "engine-nanite"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "nanite-page-streaming"
+  },
+  {
+    "en": "Nanite Visibility Buffer",
+    "zh": "Nanite可见性缓冲",
+    "domains": [
+      "engine-nanite"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "nanite-visibility-buffer"
+  },
+  {
+    "en": "World Partition Runtime Hash",
+    "zh": "世界分区运行时哈希",
+    "domains": [
+      "engine-world-partition"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "world-partition-runtime-hash"
+  }
+]

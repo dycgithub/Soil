@@ -1,0 +1,1122 @@
+[
+  {
+    "en": "Geometric Consistency",
+    "zh": "几何一致性",
+    "domains": [
+      "ai-83"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "geometric-consistency"
+  },
+  {
+    "en": "Epipolar Constraint",
+    "zh": "极线约束",
+    "domains": [
+      "ai-83"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "epipolar-constraint"
+  },
+  {
+    "en": "Descriptor Distance",
+    "zh": "描述子距离",
+    "domains": [
+      "ai-83"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "descriptor-distance"
+  },
+  {
+    "en": "Match Confidence",
+    "zh": "匹配置信度",
+    "domains": [
+      "ai-83"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "match-confidence"
+  },
+  {
+    "en": "Match Filtering",
+    "zh": "匹配过滤",
+    "domains": [
+      "ai-83"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "match-filtering"
+  },
+  {
+    "en": "Match Clustering",
+    "zh": "匹配聚类",
+    "domains": [
+      "ai-83"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "match-clustering"
+  },
+  {
+    "en": "Correspondence Outlier",
+    "zh": "对应外点",
+    "domains": [
+      "ai-83"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "correspondence-outlier"
+  },
+  {
+    "en": "Feature Match Graph",
+    "zh": "特征匹配图",
+    "domains": [
+      "ai-83"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "feature-match-graph"
+  },
+  {
+    "en": "Graph Matching",
+    "zh": "图匹配",
+    "domains": [
+      "ai-83"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "graph-matching"
+  },
+  {
+    "en": "Spectral Matching",
+    "zh": "谱匹配",
+    "domains": [
+      "ai-83"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "spectral-matching"
+  },
+  {
+    "en": "Graduated Assignment",
+    "zh": "递进分配",
+    "domains": [
+      "ai-83"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "graduated-assignment"
+  },
+  {
+    "en": "Hungarian Matching",
+    "zh": "匈牙利匹配",
+    "domains": [
+      "ai-83"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "hungarian-matching"
+  },
+  {
+    "en": "Optimal Transport Matching",
+    "zh": "最优传输匹配",
+    "domains": [
+      "ai-83"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "optimal-transport-matching"
+  },
+  {
+    "en": "Differentiable Matching",
+    "zh": "可微匹配",
+    "domains": [
+      "ai-83"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "differentiable-matching"
+  },
+  {
+    "en": "Sinkhorn Matching",
+    "zh": "Sinkhorn匹配",
+    "domains": [
+      "ai-83"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "sinkhorn-matching"
+  },
+  {
+    "en": "Dense Correspondence",
+    "zh": "稠密对应",
+    "domains": [
+      "ai-83"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "dense-correspondence"
+  },
+  {
+    "en": "Semantic Correspondence",
+    "zh": "语义对应",
+    "domains": [
+      "ai-83"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "semantic-correspondence"
+  },
+  {
+    "en": "DeepLabV3Plus",
+    "zh": "DeepLabV3Plus模型",
+    "domains": [
+      "ai-89"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "deeplabv3plus"
+  },
+  {
+    "en": "UNetPlusPlus",
+    "zh": "UNet++模型",
+    "domains": [
+      "ai-89"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "unetplusplus"
+  },
+  {
+    "en": "FCN",
+    "zh": "FCN模型",
+    "domains": [
+      "ai-89"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "fcn"
+  },
+  {
+    "en": "HRNet Segmentation",
+    "zh": "HRNet分割模型",
+    "domains": [
+      "ai-89"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "hrnet-segmentation"
+  },
+  {
+    "en": "CondInst",
+    "zh": "CondInst模型",
+    "domains": [
+      "ai-89"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "condinst"
+  },
+  {
+    "en": "YOLACT",
+    "zh": "YOLACT模型",
+    "domains": [
+      "ai-89"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "yolact"
+  },
+  {
+    "en": "SOLOv2",
+    "zh": "SOLOv2模型",
+    "domains": [
+      "ai-89"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "solov2"
+  },
+  {
+    "en": "QueryInst",
+    "zh": "QueryInst模型",
+    "domains": [
+      "ai-89"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "queryinst"
+  },
+  {
+    "en": "K-Net",
+    "zh": "K-Net模型",
+    "domains": [
+      "ai-89"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "k-net"
+  },
+  {
+    "en": "HTC Segmentation",
+    "zh": "HTC分割模型",
+    "domains": [
+      "ai-89"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "htc-segmentation"
+  },
+  {
+    "en": "Panoptic FPN",
+    "zh": "全景FPN模型",
+    "domains": [
+      "ai-89"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "panoptic-fpn"
+  },
+  {
+    "en": "Visual Odometry Initialization",
+    "zh": "视觉里程计初始化",
+    "domains": [
+      "ai-107"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "visual-odometry-initialization"
+  },
+  {
+    "en": "Map Initialization",
+    "zh": "地图初始化",
+    "domains": [
+      "ai-107"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "map-initialization"
+  },
+  {
+    "en": "Two-View Initialization",
+    "zh": "双视图初始化",
+    "domains": [
+      "ai-107"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "two-view-initialization"
+  },
+  {
+    "en": "Three-View Initialization",
+    "zh": "三视图初始化",
+    "domains": [
+      "ai-107"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "three-view-initialization"
+  },
+  {
+    "en": "Keyframe Mapping",
+    "zh": "关键帧建图",
+    "domains": [
+      "ai-107"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "keyframe-mapping"
+  },
+  {
+    "en": "Local Mapping",
+    "zh": "局部建图",
+    "domains": [
+      "ai-107"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "local-mapping"
+  },
+  {
+    "en": "Global Mapping",
+    "zh": "全局建图",
+    "domains": [
+      "ai-107"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "global-mapping"
+  },
+  {
+    "en": "Map Point",
+    "zh": "地图点",
+    "domains": [
+      "ai-107"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "map-point"
+  },
+  {
+    "en": "Map Point Culling",
+    "zh": "地图点剔除",
+    "domains": [
+      "ai-107"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "map-point-culling"
+  },
+  {
+    "en": "Keyframe Culling",
+    "zh": "关键帧剔除",
+    "domains": [
+      "ai-107"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "keyframe-culling"
+  },
+  {
+    "en": "Loop Closure Detection",
+    "zh": "回环检测",
+    "domains": [
+      "ai-107"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "loop-closure-detection"
+  },
+  {
+    "en": "Loop Closure Constraint",
+    "zh": "回环约束",
+    "domains": [
+      "ai-107"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "loop-closure-constraint"
+  },
+  {
+    "en": "Pose Graph Optimization",
+    "zh": "位姿图优化",
+    "domains": [
+      "ai-107"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "pose-graph-optimization"
+  },
+  {
+    "en": "Map Optimization",
+    "zh": "地图优化",
+    "domains": [
+      "ai-107"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "map-optimization"
+  },
+  {
+    "en": "Relocalization",
+    "zh": "重定位",
+    "domains": [
+      "ai-107"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "relocalization"
+  },
+  {
+    "en": "MediaPipe Hands",
+    "zh": "MediaPipe手部模型",
+    "domains": [
+      "ai-95"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "mediapipe-hands"
+  },
+  {
+    "en": "HandTrack.js",
+    "zh": "HandTrack.js模型",
+    "domains": [
+      "ai-95"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "handtrack-js"
+  },
+  {
+    "en": "OpenPose Hand",
+    "zh": "OpenPose手部模型",
+    "domains": [
+      "ai-95"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "openpose-hand"
+  },
+  {
+    "en": "MANO Hand Model",
+    "zh": "MANO手部模型",
+    "domains": [
+      "ai-95"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "mano-hand-model"
+  },
+  {
+    "en": "FrankMocap",
+    "zh": "FrankMocap模型",
+    "domains": [
+      "ai-95"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "frankmocap"
+  },
+  {
+    "en": "InterHand2.6M",
+    "zh": "InterHand2.6M模型",
+    "domains": [
+      "ai-95"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "interhand2-6m"
+  },
+  {
+    "en": "Hand4Whole",
+    "zh": "Hand4Whole模型",
+    "domains": [
+      "ai-95"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "hand4whole"
+  },
+  {
+    "en": "Hamer Hand",
+    "zh": "Hamer手部模型",
+    "domains": [
+      "ai-95"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "hamer-hand"
+  },
+  {
+    "en": "MeshGraphormer",
+    "zh": "MeshGraphormer模型",
+    "domains": [
+      "ai-95"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "meshgraphormer"
+  },
+  {
+    "en": "HaMeR",
+    "zh": "HaMeR模型",
+    "domains": [
+      "ai-95"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "hamer"
+  },
+  {
+    "en": "OpenPose",
+    "zh": "OpenPose姿态模型",
+    "domains": [
+      "ai-94"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "openpose"
+  },
+  {
+    "en": "PoseNet",
+    "zh": "PoseNet模型",
+    "domains": [
+      "ai-94"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "posenet"
+  },
+  {
+    "en": "AlphaPose",
+    "zh": "AlphaPose模型",
+    "domains": [
+      "ai-94"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "alphapose"
+  },
+  {
+    "en": "SimpleBaseline Pose",
+    "zh": "SimpleBaseline姿态模型",
+    "domains": [
+      "ai-94"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "simplebaseline-pose"
+  },
+  {
+    "en": "Integral Human Pose",
+    "zh": "积分人体姿态模型",
+    "domains": [
+      "ai-94"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "integral-human-pose"
+  },
+  {
+    "en": "UDP Pose",
+    "zh": "UDP姿态模型",
+    "domains": [
+      "ai-94"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "udp-pose"
+  },
+  {
+    "en": "HigherHRNet",
+    "zh": "HigherHRNet模型",
+    "domains": [
+      "ai-94"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "higherhrnet"
+  },
+  {
+    "en": "Lite-HRNet",
+    "zh": "Lite-HRNet模型",
+    "domains": [
+      "ai-94"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "lite-hrnet"
+  },
+  {
+    "en": "ViTPose",
+    "zh": "ViTPose模型",
+    "domains": [
+      "ai-94"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "vitpose"
+  },
+  {
+    "en": "TokenPose",
+    "zh": "TokenPose模型",
+    "domains": [
+      "ai-94"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "tokenpose"
+  },
+  {
+    "en": "Zhang Camera Calibration",
+    "zh": "Zhang相机标定",
+    "domains": [
+      "ai-106"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "zhang-camera-calibration"
+  },
+  {
+    "en": "Tsai Camera Calibration",
+    "zh": "Tsai相机标定",
+    "domains": [
+      "ai-106"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "tsai-camera-calibration"
+  },
+  {
+    "en": "Heikkila Calibration",
+    "zh": "Heikkila标定",
+    "domains": [
+      "ai-106"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "heikkila-calibration"
+  },
+  {
+    "en": "Bouguet Calibration",
+    "zh": "Bouguet标定",
+    "domains": [
+      "ai-106"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "bouguet-calibration"
+  },
+  {
+    "en": "Efficient PnP",
+    "zh": "高效PnP",
+    "domains": [
+      "ai-106"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "efficient-pnp"
+  },
+  {
+    "en": "EPnP",
+    "zh": "EPnP算法",
+    "domains": [
+      "ai-106"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "epnp"
+  },
+  {
+    "en": "P3P",
+    "zh": "P3P算法",
+    "domains": [
+      "ai-106"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "p3p"
+  },
+  {
+    "en": "AP3P",
+    "zh": "AP3P算法",
+    "domains": [
+      "ai-106"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "ap3p"
+  },
+  {
+    "en": "COLMAP",
+    "zh": "COLMAP重建系统",
+    "domains": [
+      "ai-107"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "colmap"
+  },
+  {
+    "en": "OpenMVG",
+    "zh": "OpenMVG重建库",
+    "domains": [
+      "ai-107"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "openmvg"
+  },
+  {
+    "en": "OpenMVS",
+    "zh": "OpenMVS密集重建库",
+    "domains": [
+      "ai-107"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "openmvs"
+  },
+  {
+    "en": "VisualSFM",
+    "zh": "VisualSFM重建系统",
+    "domains": [
+      "ai-107"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "visualsfm"
+  },
+  {
+    "en": "MVE Multi-View Environment",
+    "zh": "MVE多视图环境",
+    "domains": [
+      "ai-107"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "mve-multi-view-environment"
+  },
+  {
+    "en": "PMVS Patch-Based Multi-View Stereo",
+    "zh": "PMVS多视图立体",
+    "domains": [
+      "ai-107"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "pmvs-patch-based-multi-view-stereo"
+  },
+  {
+    "en": "CMVS Clustered Multi-View Stereo",
+    "zh": "CMVS多视图立体",
+    "domains": [
+      "ai-107"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "cmvs-clustered-multi-view-stereo"
+  },
+  {
+    "en": "AliceVision",
+    "zh": "AliceVision重建框架",
+    "domains": [
+      "ai-107"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "alicevision"
+  },
+  {
+    "en": "Meshroom",
+    "zh": "Meshroom重建工具",
+    "domains": [
+      "ai-107"
+    ],
+    "technologies": [
+      "computer-vision"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "meshroom"
+  }
+]

@@ -1,0 +1,980 @@
+[
+  {
+    "en": "Login Bonus",
+    "zh": "登录奖励",
+    "domains": [
+      "industry-3"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "login-bonus"
+  },
+  {
+    "en": "Daily Check-in",
+    "zh": "每日签到",
+    "domains": [
+      "industry-3"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "daily-check-in"
+  },
+  {
+    "en": "Consecutive Login Bonus",
+    "zh": "连续登录奖励",
+    "domains": [
+      "industry-3"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "consecutive-login-bonus"
+  },
+  {
+    "en": "Catch-up Mechanic",
+    "zh": "追赶机制",
+    "domains": [
+      "industry-3",
+      "gamedesign-129"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "catch-up-mechanic"
+  },
+  {
+    "en": "Double XP Weekend",
+    "zh": "双倍经验周末",
+    "domains": [
+      "industry-3"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "double-xp-weekend"
+  },
+  {
+    "en": "Community Challenge",
+    "zh": "社区挑战",
+    "domains": [
+      "industry-3"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "community-challenge"
+  },
+  {
+    "en": "World Boss",
+    "zh": "世界首领",
+    "domains": [
+      "industry-3"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "world-boss"
+  },
+  {
+    "en": "Collection Event",
+    "zh": "收集活动",
+    "domains": [
+      "industry-3"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "collection-event"
+  },
+  {
+    "en": "Returnee Event",
+    "zh": "回归活动",
+    "domains": [
+      "industry-3"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "returnee-event"
+  },
+  {
+    "en": "Event Pass",
+    "zh": "活动通行证",
+    "domains": [
+      "industry-3"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "event-pass"
+  },
+  {
+    "en": "Event Shop",
+    "zh": "活动商店",
+    "domains": [
+      "industry-3"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "event-shop"
+  },
+  {
+    "en": "Event Currency",
+    "zh": "活动货币",
+    "domains": [
+      "industry-3",
+      "gamedesign-147"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic",
+      "concept"
+    ],
+    "id": "event-currency"
+  },
+  {
+    "en": "Entry Requirement",
+    "zh": "参与条件",
+    "domains": [
+      "industry-4"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "entry-requirement"
+  },
+  {
+    "en": "Level Requirement",
+    "zh": "等级要求",
+    "domains": [
+      "industry-4"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "level-requirement"
+  },
+  {
+    "en": "Daily Reset",
+    "zh": "每日重置",
+    "domains": [
+      "industry-4",
+      "software-5",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "daily-reset"
+  },
+  {
+    "en": "Weekly Reset",
+    "zh": "每周重置",
+    "domains": [
+      "industry-4"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "weekly-reset"
+  },
+  {
+    "en": "Entry Fee",
+    "zh": "入场费",
+    "domains": [
+      "industry-4"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "entry-fee"
+  },
+  {
+    "en": "Attempt Limit",
+    "zh": "尝试次数上限",
+    "domains": [
+      "industry-4"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "attempt-limit"
+  },
+  {
+    "en": "Eligibility Criteria",
+    "zh": "资格标准",
+    "domains": [
+      "industry-4"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "eligibility-criteria"
+  },
+  {
+    "en": "Tiebreaker",
+    "zh": "同分决胜规则",
+    "domains": [
+      "industry-4",
+      "gamedesign-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tiebreaker"
+  },
+  {
+    "en": "Scoring Rule",
+    "zh": "计分规则",
+    "domains": [
+      "industry-4"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "scoring-rule"
+  },
+  {
+    "en": "Roster Lock",
+    "zh": "阵容锁定",
+    "domains": [
+      "industry-4"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "roster-lock"
+  },
+  {
+    "en": "Halloween Event",
+    "zh": "万圣节活动",
+    "domains": [
+      "industry-5"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "halloween-event"
+  },
+  {
+    "en": "Lunar New Year Event",
+    "zh": "春节活动",
+    "domains": [
+      "industry-5"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "lunar-new-year-event"
+  },
+  {
+    "en": "Winter Festival",
+    "zh": "冬日庆典",
+    "domains": [
+      "industry-5"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "winter-festival"
+  },
+  {
+    "en": "Anniversary Event",
+    "zh": "周年庆活动",
+    "domains": [
+      "industry-5"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "anniversary-event"
+  },
+  {
+    "en": "April Fools' Event",
+    "zh": "愚人节活动",
+    "domains": [
+      "industry-5"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "april-fools-event"
+  },
+  {
+    "en": "Easter Egg Hunt",
+    "zh": "复活节彩蛋寻宝",
+    "domains": [
+      "industry-5"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "easter-egg-hunt"
+  },
+  {
+    "en": "Summer Festival",
+    "zh": "夏日祭",
+    "domains": [
+      "industry-5"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "summer-festival"
+  },
+  {
+    "en": "Holiday Sale",
+    "zh": "节日促销",
+    "domains": [
+      "industry-5"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "holiday-sale"
+  },
+  {
+    "en": "Limited-Time Mode",
+    "zh": "限时模式",
+    "domains": [
+      "industry-6"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "limited-time-mode"
+  },
+  {
+    "en": "Flash Sale",
+    "zh": "闪购",
+    "domains": [
+      "industry-6"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "flash-sale"
+  },
+  {
+    "en": "Free Weekend",
+    "zh": "免费周末",
+    "domains": [
+      "industry-6"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "free-weekend"
+  },
+  {
+    "en": "Time Trial",
+    "zh": "计时挑战",
+    "domains": [
+      "industry-6",
+      "gamedesign-111"
+    ],
+    "technologies": [],
+    "types": [
+      "concept",
+      "mechanic"
+    ],
+    "id": "time-trial"
+  },
+  {
+    "en": "Countdown Timer",
+    "zh": "倒计时器",
+    "domains": [
+      "industry-6"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "countdown-timer"
+  },
+  {
+    "en": "Early Bird Bonus",
+    "zh": "早鸟奖励",
+    "domains": [
+      "industry-6"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "early-bird-bonus"
+  },
+  {
+    "en": "Event Rerun",
+    "zh": "活动复刻",
+    "domains": [
+      "industry-6"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "event-rerun"
+  },
+  {
+    "en": "Limited-Time Offer",
+    "zh": "限时优惠",
+    "domains": [
+      "industry-6"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "limited-time-offer"
+  },
+  {
+    "en": "Happy Hour",
+    "zh": "限时加成时段",
+    "domains": [
+      "industry-6"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "happy-hour"
+  },
+  {
+    "en": "Single Elimination",
+    "zh": "单败淘汰制",
+    "domains": [
+      "industry-7"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "single-elimination"
+  },
+  {
+    "en": "Double Elimination",
+    "zh": "双败淘汰制",
+    "domains": [
+      "industry-7"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "double-elimination"
+  },
+  {
+    "en": "Round Robin",
+    "zh": "循环赛制",
+    "domains": [
+      "industry-7"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "round-robin"
+  },
+  {
+    "en": "Swiss System",
+    "zh": "瑞士轮赛制",
+    "domains": [
+      "industry-7"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "swiss-system"
+  },
+  {
+    "en": "Best of Three",
+    "zh": "三局两胜制",
+    "domains": [
+      "industry-7"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "best-of-three"
+  },
+  {
+    "en": "Best of Five",
+    "zh": "五局三胜制",
+    "domains": [
+      "industry-7"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "best-of-five"
+  },
+  {
+    "en": "Group Stage",
+    "zh": "小组赛",
+    "domains": [
+      "industry-7"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "group-stage"
+  },
+  {
+    "en": "Knockout Stage",
+    "zh": "淘汰赛阶段",
+    "domains": [
+      "industry-7"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "knockout-stage"
+  },
+  {
+    "en": "Open Qualifier",
+    "zh": "公开预选赛",
+    "domains": [
+      "industry-7"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "open-qualifier"
+  },
+  {
+    "en": "Seeding",
+    "zh": "种子排位",
+    "domains": [
+      "industry-7"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "seeding"
+  },
+  {
+    "en": "Bye",
+    "zh": "轮空",
+    "domains": [
+      "industry-7"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "bye"
+  },
+  {
+    "en": "Playoffs",
+    "zh": "季后赛",
+    "domains": [
+      "industry-7"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "playoffs"
+  },
+  {
+    "en": "Show Match",
+    "zh": "表演赛",
+    "domains": [
+      "industry-7"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "show-match"
+  },
+  {
+    "en": "Invitational",
+    "zh": "邀请赛",
+    "domains": [
+      "industry-7"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "invitational"
+  },
+  {
+    "en": "Grand Final",
+    "zh": "总决赛",
+    "domains": [
+      "industry-7"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "grand-final"
+  },
+  {
+    "en": "Lower Bracket",
+    "zh": "败者组",
+    "domains": [
+      "industry-7"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "lower-bracket"
+  },
+  {
+    "en": "Upper Bracket",
+    "zh": "胜者组",
+    "domains": [
+      "industry-7"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "upper-bracket"
+  },
+  {
+    "en": "Season Reset",
+    "zh": "赛季重置",
+    "domains": [
+      "industry-8"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "season-reset"
+  },
+  {
+    "en": "Rank Decay",
+    "zh": "段位衰减",
+    "domains": [
+      "industry-8"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "rank-decay"
+  },
+  {
+    "en": "Placement Match",
+    "zh": "定级赛",
+    "domains": [
+      "industry-8"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "placement-match"
+  },
+  {
+    "en": "Seasonal Ladder",
+    "zh": "赛季天梯",
+    "domains": [
+      "industry-8"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "seasonal-ladder"
+  },
+  {
+    "en": "Seasonal Reward",
+    "zh": "赛季奖励",
+    "domains": [
+      "industry-8"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "seasonal-reward"
+  },
+  {
+    "en": "Preseason",
+    "zh": "季前赛",
+    "domains": [
+      "industry-8"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "preseason"
+  },
+  {
+    "en": "Off-season",
+    "zh": "休赛期",
+    "domains": [
+      "industry-8"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "off-season"
+  },
+  {
+    "en": "Rank Promotion",
+    "zh": "段位晋升",
+    "domains": [
+      "industry-8"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "rank-promotion"
+  },
+  {
+    "en": "Demotion Protection",
+    "zh": "掉段保护",
+    "domains": [
+      "industry-8"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "demotion-protection"
+  },
+  {
+    "en": "Soft Reset",
+    "zh": "软重置",
+    "domains": [
+      "industry-8"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "soft-reset"
+  },
+  {
+    "en": "Milestone Reward",
+    "zh": "里程碑奖励",
+    "domains": [
+      "industry-9",
+      "gamedesign-130"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "milestone-reward"
+  },
+  {
+    "en": "Participation Reward",
+    "zh": "参与奖励",
+    "domains": [
+      "industry-9",
+      "gamedesign-130"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "participation-reward"
+  },
+  {
+    "en": "Leaderboard Reward",
+    "zh": "排行榜奖励",
+    "domains": [
+      "industry-9"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "leaderboard-reward"
+  },
+  {
+    "en": "Referral Reward",
+    "zh": "邀请奖励",
+    "domains": [
+      "industry-9"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "referral-reward"
+  },
+  {
+    "en": "First Purchase Bonus",
+    "zh": "首购奖励",
+    "domains": [
+      "industry-9"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "first-purchase-bonus"
+  },
+  {
+    "en": "Redemption Code",
+    "zh": "兑换码",
+    "domains": [
+      "industry-9",
+      "software-5",
+      "engine-14"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "mechanic",
+      "concept"
+    ],
+    "id": "redemption-code"
+  },
+  {
+    "en": "Prize Pool",
+    "zh": "奖池",
+    "domains": [
+      "industry-9"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "prize-pool"
+  },
+  {
+    "en": "Lucky Draw",
+    "zh": "幸运抽奖",
+    "domains": [
+      "industry-9"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "lucky-draw"
+  },
+  {
+    "en": "Consolation Prize",
+    "zh": "安慰奖",
+    "domains": [
+      "industry-9",
+      "gamedesign-130"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "consolation-prize"
+  },
+  {
+    "en": "Stretch Goal",
+    "zh": "追加目标",
+    "domains": [
+      "industry-9"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "stretch-goal"
+  },
+  {
+    "en": "Content Roadmap",
+    "zh": "内容路线图",
+    "domains": [
+      "industry-10"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "content-roadmap"
+  },
+  {
+    "en": "Update Cadence",
+    "zh": "更新频率",
+    "domains": [
+      "industry-10"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "update-cadence"
+  },
+  {
+    "en": "Content Drought",
+    "zh": "内容空窗期",
+    "domains": [
+      "industry-10"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "content-drought"
+  },
+  {
+    "en": "Content Expansion",
+    "zh": "内容扩展",
+    "domains": [
+      "industry-10"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "content-expansion"
+  }
+]

@@ -1,0 +1,10 @@
+[
+{"id": "entitymanager-entitymanager", "en": "EntityManager.EntityManager", "zh": "实体管理器类型", "domains": ["19ECS"], "types": ["component"], "technologies": ["unity"]},
+{"id": "entityquerymask", "en": "EntityQueryMask", "zh": "实体查询掩码", "domains": ["19ECS"], "types": ["component"], "technologies": ["unity"]},
+{"id": "entityqueryoptions", "en": "EntityQueryOptions", "zh": "实体查询选项", "domains": ["19ECS"], "types": ["component"], "technologies": ["unity"]},
+{"id": "archetypechunkiterator", "en": "ArchetypeChunkIterator", "zh": "原型块迭代器", "domains": ["19ECS"], "types": ["component"], "technologies": ["unity"]},
+{"id": "buffertypehandle", "en": "BufferTypeHandle", "zh": "缓冲类型句柄", "domains": ["19ECS"], "types": ["component"], "technologies": ["unity"]},
+{"id": "entitytypehandle", "en": "EntityTypeHandle", "zh": "实体类型句柄", "domains": ["19ECS"], "types": ["component"], "technologies": ["unity"]},
+{"id": "sharedcomponenttypehandle", "en": "SharedComponentTypeHandle", "zh": "共享组件类型句柄", "domains": ["19ECS"], "types": ["component"], "technologies": ["unity"]},
+{"id": "dynamiccomponenttypehandle", "en": "DynamicComponentTypeHandle", "zh": "动态组件类型句柄", "domains": ["19ECS"], "types": ["component"], "technologies": ["unity"]}
+]

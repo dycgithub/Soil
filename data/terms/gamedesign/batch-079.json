@@ -1,0 +1,979 @@
+[
+  {
+    "en": "Binomial Coefficient",
+    "zh": "二项式系数",
+    "domains": [
+      "gamedesign-128",
+      "combinatorics"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "binomial-coefficient"
+  },
+  {
+    "en": "Multinomial Coefficient",
+    "zh": "多项式系数",
+    "domains": [
+      "gamedesign-128",
+      "combinatorics"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "multinomial-coefficient"
+  },
+  {
+    "en": "Factorial",
+    "zh": "阶乘",
+    "domains": [
+      "gamedesign-128"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "factorial"
+  },
+  {
+    "en": "Inclusion–Exclusion Principle",
+    "zh": "容斥原理",
+    "domains": [
+      "gamedesign-128",
+      "discrete-mathematics"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "inclusionexclusion-principle"
+  },
+  {
+    "en": "Pigeonhole Principle",
+    "zh": "鸽巢原理",
+    "domains": [
+      "gamedesign-128",
+      "discrete-mathematics"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "pigeonhole-principle"
+  },
+  {
+    "en": "Feedback Control",
+    "zh": "反馈控制",
+    "domains": [
+      "gamedesign-152",
+      "cybernetics"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "feedback-control"
+  },
+  {
+    "en": "Feedforward Control",
+    "zh": "前馈控制",
+    "domains": [
+      "gamedesign-152"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "feedforward-control"
+  },
+  {
+    "en": "Open-Loop Control",
+    "zh": "开环控制",
+    "domains": [
+      "gamedesign-152",
+      "cybernetics"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "open-loop-control"
+  },
+  {
+    "en": "Closed-Loop Control",
+    "zh": "闭环控制",
+    "domains": [
+      "gamedesign-152",
+      "cybernetics"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "closed-loop-control"
+  },
+  {
+    "en": "Control Loop",
+    "zh": "控制回路",
+    "domains": [
+      "gamedesign-152"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "control-loop"
+  },
+  {
+    "en": "Set Point",
+    "zh": "设定值",
+    "domains": [
+      "gamedesign-152"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "set-point"
+  },
+  {
+    "en": "Error Signal",
+    "zh": "误差信号",
+    "domains": [
+      "gamedesign-152"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "error-signal"
+  },
+  {
+    "en": "Transfer Function",
+    "zh": "传递函数",
+    "domains": [
+      "gamedesign-152",
+      "signal-processing",
+      "cybernetics"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "transfer-function"
+  },
+  {
+    "en": "Step Response",
+    "zh": "阶跃响应",
+    "domains": [
+      "gamedesign-152"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "step-response"
+  },
+  {
+    "en": "Impulse Response",
+    "zh": "冲激响应",
+    "domains": [
+      "gamedesign-152",
+      "signal-processing"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "impulse-response"
+  },
+  {
+    "en": "Settling Time",
+    "zh": "调节时间",
+    "domains": [
+      "gamedesign-152"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "settling-time"
+  },
+  {
+    "en": "Rise Time",
+    "zh": "上升时间",
+    "domains": [
+      "gamedesign-152"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "rise-time"
+  },
+  {
+    "en": "Steady-State Error",
+    "zh": "稳态误差",
+    "domains": [
+      "gamedesign-152"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "steady-state-error"
+  },
+  {
+    "en": "Deadband",
+    "zh": "死区",
+    "domains": [
+      "gamedesign-152"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "deadband"
+  },
+  {
+    "en": "Time Constant",
+    "zh": "时间常数",
+    "domains": [
+      "gamedesign-152"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "time-constant"
+  },
+  {
+    "en": "Damping Ratio",
+    "zh": "阻尼比",
+    "domains": [
+      "gamedesign-152",
+      "vibration"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "damping-ratio"
+  },
+  {
+    "en": "Underdamping",
+    "zh": "欠阻尼",
+    "domains": [
+      "gamedesign-152",
+      "vibration"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "underdamping"
+  },
+  {
+    "en": "Overdamping",
+    "zh": "过阻尼",
+    "domains": [
+      "gamedesign-152",
+      "vibration"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "overdamping"
+  },
+  {
+    "en": "Critical Damping",
+    "zh": "临界阻尼",
+    "domains": [
+      "gamedesign-152",
+      "vibration"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "critical-damping"
+  },
+  {
+    "en": "Undershoot",
+    "zh": "下冲",
+    "domains": [
+      "gamedesign-152"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "undershoot"
+  },
+  {
+    "en": "Limit Cycle",
+    "zh": "极限环",
+    "domains": [
+      "gamedesign-152",
+      "chaos-theory"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "limit-cycle"
+  },
+  {
+    "en": "Attractor",
+    "zh": "吸引子",
+    "domains": [
+      "gamedesign-152"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "attractor"
+  },
+  {
+    "en": "Basin of Attraction",
+    "zh": "吸引域",
+    "domains": [
+      "gamedesign-152",
+      "chaos-theory"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "basin-of-attraction"
+  },
+  {
+    "en": "Fixed Point",
+    "zh": "不动点",
+    "domains": [
+      "gamedesign-152"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "fixed-point"
+  },
+  {
+    "en": "Bifurcation",
+    "zh": "分岔",
+    "domains": [
+      "gamedesign-152",
+      "chaos-theory"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bifurcation"
+  },
+  {
+    "en": "Stable Equilibrium",
+    "zh": "稳定平衡",
+    "domains": [
+      "gamedesign-152"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "stable-equilibrium"
+  },
+  {
+    "en": "Unstable Equilibrium",
+    "zh": "不稳定平衡",
+    "domains": [
+      "gamedesign-152"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "unstable-equilibrium"
+  },
+  {
+    "en": "Dynamic Equilibrium",
+    "zh": "动态平衡",
+    "domains": [
+      "gamedesign-152"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "dynamic-equilibrium"
+  },
+  {
+    "en": "Loop Polarity",
+    "zh": "回路极性",
+    "domains": [
+      "gamedesign-152"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "loop-polarity"
+  },
+  {
+    "en": "Loop Dominance",
+    "zh": "回路主导性",
+    "domains": [
+      "gamedesign-152"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "loop-dominance"
+  },
+  {
+    "en": "Self-Excited Oscillation",
+    "zh": "自激振荡",
+    "domains": [
+      "gamedesign-152"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "self-excited-oscillation"
+  },
+  {
+    "en": "Phase Lag",
+    "zh": "相位滞后",
+    "domains": [
+      "gamedesign-152"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "phase-lag"
+  },
+  {
+    "en": "Gain Margin",
+    "zh": "增益裕度",
+    "domains": [
+      "gamedesign-152"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "gain-margin"
+  },
+  {
+    "en": "Phase Margin",
+    "zh": "相位裕度",
+    "domains": [
+      "gamedesign-152"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "phase-margin"
+  },
+  {
+    "en": "Fixes That Fail",
+    "zh": "饮鸩止渴",
+    "domains": [
+      "gamedesign-152"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "fixes-that-fail"
+  },
+  {
+    "en": "Success to the Successful",
+    "zh": "富者愈富",
+    "domains": [
+      "gamedesign-152"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "success-to-the-successful"
+  },
+  {
+    "en": "Escalation",
+    "zh": "升级对抗",
+    "domains": [
+      "gamedesign-152"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "escalation"
+  },
+  {
+    "en": "Drifting Goals",
+    "zh": "目标侵蚀",
+    "domains": [
+      "gamedesign-152"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "drifting-goals"
+  },
+  {
+    "en": "Growth and Underinvestment",
+    "zh": "增长与投资不足",
+    "domains": [
+      "gamedesign-152"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "growth-and-underinvestment"
+  },
+  {
+    "en": "Accidental Adversaries",
+    "zh": "意外对手",
+    "domains": [
+      "gamedesign-152"
+    ],
+    "technologies": [],
+    "types": [
+      "pattern"
+    ],
+    "id": "accidental-adversaries"
+  },
+  {
+    "en": "Inflow",
+    "zh": "流入量",
+    "domains": [
+      "gamedesign-149"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "inflow"
+  },
+  {
+    "en": "Outflow",
+    "zh": "流出量",
+    "domains": [
+      "gamedesign-149"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "outflow"
+  },
+  {
+    "en": "Throughput Time",
+    "zh": "流转时间",
+    "domains": [
+      "gamedesign-149"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "throughput-time"
+  },
+  {
+    "en": "Accumulation",
+    "zh": "累积",
+    "domains": [
+      "gamedesign-149"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "accumulation"
+  },
+  {
+    "en": "Residence Time",
+    "zh": "滞留时间",
+    "domains": [
+      "gamedesign-149"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "residence-time"
+  },
+  {
+    "en": "Mass Balance",
+    "zh": "物料平衡",
+    "domains": [
+      "gamedesign-149"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "mass-balance"
+  },
+  {
+    "en": "Flow Conservation",
+    "zh": "流量守恒",
+    "domains": [
+      "gamedesign-149"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "flow-conservation"
+  },
+  {
+    "en": "Flow Network",
+    "zh": "流网络",
+    "domains": [
+      "gamedesign-149"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "flow-network"
+  },
+  {
+    "en": "Maximum Flow",
+    "zh": "最大流",
+    "domains": [
+      "gamedesign-149"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "maximum-flow"
+  },
+  {
+    "en": "Minimum Cut",
+    "zh": "最小割",
+    "domains": [
+      "gamedesign-149"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "minimum-cut"
+  },
+  {
+    "en": "Minimum-Cost Flow",
+    "zh": "最小费用流",
+    "domains": [
+      "gamedesign-149"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "minimum-cost-flow"
+  },
+  {
+    "en": "Residual Capacity",
+    "zh": "剩余容量",
+    "domains": [
+      "gamedesign-149"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "residual-capacity"
+  },
+  {
+    "en": "Augmenting Path",
+    "zh": "增广路径",
+    "domains": [
+      "gamedesign-149"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "augmenting-path"
+  },
+  {
+    "en": "Material Flow",
+    "zh": "物料流",
+    "domains": [
+      "gamedesign-149"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "material-flow"
+  },
+  {
+    "en": "Closed-Loop Supply Chain",
+    "zh": "闭环供应链",
+    "domains": [
+      "gamedesign-149"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "closed-loop-supply-chain"
+  },
+  {
+    "en": "Reverse Logistics",
+    "zh": "逆向物流",
+    "domains": [
+      "gamedesign-149"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "reverse-logistics"
+  },
+  {
+    "en": "Yield Rate",
+    "zh": "产出率",
+    "domains": [
+      "gamedesign-149"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "yield-rate"
+  },
+  {
+    "en": "Scrap Rate",
+    "zh": "废品率",
+    "domains": [
+      "gamedesign-149"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "scrap-rate"
+  },
+  {
+    "en": "Waste Heat",
+    "zh": "废热",
+    "domains": [
+      "gamedesign-149"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "waste-heat"
+  },
+  {
+    "en": "Return Flow",
+    "zh": "回流",
+    "domains": [
+      "gamedesign-149"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "return-flow"
+  },
+  {
+    "en": "Reinvestment",
+    "zh": "再投资",
+    "domains": [
+      "gamedesign-149"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "reinvestment"
+  },
+  {
+    "en": "Depreciation",
+    "zh": "折旧",
+    "domains": [
+      "gamedesign-149"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "depreciation"
+  },
+  {
+    "en": "Disinvestment",
+    "zh": "撤资",
+    "domains": [
+      "gamedesign-149"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "disinvestment"
+  },
+  {
+    "en": "Replenishment",
+    "zh": "补货",
+    "domains": [
+      "gamedesign-149"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "replenishment"
+  },
+  {
+    "en": "Stockout",
+    "zh": "缺货",
+    "domains": [
+      "gamedesign-149"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "stockout"
+  },
+  {
+    "en": "Backorder",
+    "zh": "延期交货订单",
+    "domains": [
+      "gamedesign-149"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "backorder"
+  },
+  {
+    "en": "Surplus",
+    "zh": "剩余资源",
+    "domains": [
+      "gamedesign-149"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "surplus"
+  },
+  {
+    "en": "Deficit",
+    "zh": "赤字",
+    "domains": [
+      "gamedesign-149"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "deficit"
+  },
+  {
+    "en": "Self-Sufficiency",
+    "zh": "自给自足",
+    "domains": [
+      "gamedesign-149"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "self-sufficiency"
+  },
+  {
+    "en": "Reorder Point",
+    "zh": "再订货点",
+    "domains": [
+      "gamedesign-146"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "reorder-point"
+  },
+  {
+    "en": "Economic Order Quantity",
+    "zh": "经济订货量",
+    "domains": [
+      "gamedesign-146"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "economic-order-quantity"
+  },
+  {
+    "en": "Order Cycle",
+    "zh": "订货周期",
+    "domains": [
+      "gamedesign-146"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "order-cycle"
+  },
+  {
+    "en": "Holding Cost",
+    "zh": "库存持有成本",
+    "domains": [
+      "gamedesign-146"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "holding-cost"
+  },
+  {
+    "en": "Ordering Cost",
+    "zh": "订货成本",
+    "domains": [
+      "gamedesign-146"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ordering-cost"
+  },
+  {
+    "en": "Stockout Cost",
+    "zh": "缺货成本",
+    "domains": [
+      "gamedesign-146"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "stockout-cost"
+  }
+]

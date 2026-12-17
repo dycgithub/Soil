@@ -1,0 +1,1338 @@
+[
+  {
+    "en": "Fence",
+    "zh": "同步栅栏",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "fence"
+  },
+  {
+    "en": "Multiple Render Targets",
+    "zh": "多重渲染目标",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "multiple-render-targets"
+  },
+  {
+    "en": "Ear Clipping",
+    "zh": "耳切法",
+    "domains": [
+      "graphics-6",
+      "graphics-25",
+      "cs-27",
+      "cs-16"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "ear-clipping"
+  },
+  {
+    "en": "Marching Cubes",
+    "zh": "移动立方体算法",
+    "domains": [
+      "graphics-6",
+      "engine-10",
+      "gamedesign-122",
+      "graphics-25",
+      "ai-31",
+      "cs-27",
+      "cs-16",
+      "graphics-42"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics",
+      "procedural-generation",
+      "map-generation",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "marching-cubes"
+  },
+  {
+    "en": "Dual Contouring",
+    "zh": "对偶轮廓法",
+    "domains": [
+      "graphics-6",
+      "graphics-25",
+      "cs-27",
+      "cs-16"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "dual-contouring"
+  },
+  {
+    "en": "Loop Subdivision",
+    "zh": "Loop细分",
+    "domains": [
+      "graphics-6",
+      "graphics-25",
+      "cs-27",
+      "cs-16",
+      "graphics-41"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "loop-subdivision"
+  },
+  {
+    "en": "Catmull-Clark Subdivision",
+    "zh": "卡特穆尔–克拉克细分",
+    "domains": [
+      "graphics-6",
+      "graphics-25",
+      "cs-27",
+      "cs-16",
+      "graphics-41"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "catmull-clark-subdivision"
+  },
+  {
+    "en": "Laplacian Smoothing",
+    "zh": "拉普拉斯平滑",
+    "domains": [
+      "graphics-6",
+      "graphics-25",
+      "cs-27",
+      "cs-16"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "laplacian-smoothing"
+  },
+  {
+    "en": "Poisson Surface Reconstruction",
+    "zh": "泊松曲面重建",
+    "domains": [
+      "graphics-6",
+      "graphics-25",
+      "cs-27",
+      "cs-16",
+      "graphics-42"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "poisson-surface-reconstruction"
+  },
+  {
+    "en": "Quadric Error Metrics",
+    "zh": "二次误差度量法",
+    "domains": [
+      "graphics-6",
+      "graphics-25",
+      "cs-27",
+      "cs-16"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "quadric-error-metrics"
+  },
+  {
+    "en": "Quickhull",
+    "zh": "快速凸包算法",
+    "domains": [
+      "graphics-6",
+      "graphics-25",
+      "cs-27",
+      "cs-16"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "quickhull"
+  },
+  {
+    "en": "Bowyer-Watson Algorithm",
+    "zh": "鲍耶–沃森算法",
+    "domains": [
+      "graphics-6",
+      "graphics-25",
+      "cs-27",
+      "cs-16"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "bowyer-watson-algorithm"
+  },
+  {
+    "en": "Sutherland-Hodgman Clipping",
+    "zh": "萨瑟兰–霍奇曼裁剪",
+    "domains": [
+      "graphics-6",
+      "graphics-25",
+      "cs-27",
+      "cs-16"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "sutherland-hodgman-clipping"
+  },
+  {
+    "en": "Cohen-Sutherland Clipping",
+    "zh": "科恩–萨瑟兰裁剪",
+    "domains": [
+      "graphics-6",
+      "graphics-25",
+      "cs-27",
+      "cs-16"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "cohen-sutherland-clipping"
+  },
+  {
+    "en": "Liang-Barsky Clipping",
+    "zh": "梁友栋–巴斯基裁剪",
+    "domains": [
+      "graphics-6",
+      "graphics-25",
+      "cs-27",
+      "cs-16"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "liang-barsky-clipping"
+  },
+  {
+    "en": "Mesh Simplification",
+    "zh": "网格简化",
+    "domains": [
+      "graphics-6",
+      "graphics-40"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "mesh-simplification"
+  },
+  {
+    "en": "Remeshing",
+    "zh": "重新网格化",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "remeshing"
+  },
+  {
+    "en": "Vertex Welding",
+    "zh": "顶点焊接",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "vertex-welding"
+  },
+  {
+    "en": "Edge Collapse",
+    "zh": "边折叠",
+    "domains": [
+      "graphics-6",
+      "graphics-40"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "edge-collapse"
+  },
+  {
+    "en": "Edge Split",
+    "zh": "边分裂",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "edge-split"
+  },
+  {
+    "en": "Edge Flip",
+    "zh": "边翻转",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "edge-flip"
+  },
+  {
+    "en": "Voxelization",
+    "zh": "体素化",
+    "domains": [
+      "graphics-6",
+      "graphics-44"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "voxelization"
+  },
+  {
+    "en": "Surface Parameterization",
+    "zh": "曲面参数化",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "surface-parameterization"
+  },
+  {
+    "en": "Constructive Solid Geometry",
+    "zh": "构造实体几何",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "constructive-solid-geometry"
+  },
+  {
+    "en": "Tessellation",
+    "zh": "曲面细分",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "tessellation-2"
+  },
+  {
+    "en": "Scanline Rasterization",
+    "zh": "扫描线光栅化",
+    "domains": [
+      "graphics-7",
+      "graphics-48"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "scanline-rasterization"
+  },
+  {
+    "en": "Conservative Rasterization",
+    "zh": "保守光栅化",
+    "domains": [
+      "graphics-7",
+      "graphics-48"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "conservative-rasterization"
+  },
+  {
+    "en": "Perspective-Correct Interpolation",
+    "zh": "透视校正插值",
+    "domains": [
+      "graphics-7",
+      "graphics-48"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "perspective-correct-interpolation"
+  },
+  {
+    "en": "Centroid Sampling",
+    "zh": "质心采样",
+    "domains": [
+      "graphics-7",
+      "graphics-48"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "centroid-sampling"
+  },
+  {
+    "en": "Flat Shading",
+    "zh": "平面着色",
+    "domains": [
+      "graphics-7",
+      "descriptors-19",
+      "graphics-48"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique",
+      "descriptor"
+    ],
+    "aliases": [
+      "Flat-shaded"
+    ],
+    "id": "flat-shading"
+  },
+  {
+    "en": "Gouraud Shading",
+    "zh": "高洛德着色",
+    "domains": [
+      "graphics-7",
+      "graphics-48"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "gouraud-shading"
+  },
+  {
+    "en": "Phong Shading",
+    "zh": "冯氏着色",
+    "domains": [
+      "graphics-7",
+      "graphics-48"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "phong-shading"
+  },
+  {
+    "en": "Depth Test",
+    "zh": "深度测试",
+    "domains": [
+      "graphics-7",
+      "graphics-48"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "depth-test"
+  },
+  {
+    "en": "Stencil Test",
+    "zh": "模板测试",
+    "domains": [
+      "graphics-7",
+      "graphics-48"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "stencil-test"
+  },
+  {
+    "en": "Alpha Test",
+    "zh": "透明度测试",
+    "domains": [
+      "graphics-7",
+      "graphics-48"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "alpha-test"
+  },
+  {
+    "en": "Scissor Test",
+    "zh": "裁切测试",
+    "domains": [
+      "graphics-7",
+      "graphics-48"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "scissor-test"
+  },
+  {
+    "en": "Depth Write",
+    "zh": "深度写入",
+    "domains": [
+      "graphics-7",
+      "graphics-48"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "depth-write"
+  },
+  {
+    "en": "Depth Bias",
+    "zh": "深度偏移",
+    "domains": [
+      "graphics-7",
+      "graphics-48"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "depth-bias"
+  },
+  {
+    "en": "Reversed Z",
+    "zh": "反向深度",
+    "domains": [
+      "graphics-7",
+      "graphics-48"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "reversed-z"
+  },
+  {
+    "en": "Logarithmic Depth Buffer",
+    "zh": "对数深度缓冲",
+    "domains": [
+      "graphics-7",
+      "graphics-48"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "logarithmic-depth-buffer"
+  },
+  {
+    "en": "Face Culling",
+    "zh": "面剔除",
+    "domains": [
+      "graphics-7",
+      "graphics-48"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "face-culling"
+  },
+  {
+    "en": "Backface Culling",
+    "zh": "背面剔除",
+    "domains": [
+      "graphics-7",
+      "graphics-48",
+      "graphics-50"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "backface-culling"
+  },
+  {
+    "en": "Frontface Culling",
+    "zh": "正面剔除",
+    "domains": [
+      "graphics-7",
+      "graphics-48"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "frontface-culling"
+  },
+  {
+    "en": "Bresenham's Line Algorithm",
+    "zh": "布雷森汉姆直线算法",
+    "domains": [
+      "graphics-7",
+      "graphics-48"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "bresenham-s-line-algorithm"
+  },
+  {
+    "en": "Midpoint Circle Algorithm",
+    "zh": "中点画圆算法",
+    "domains": [
+      "graphics-7",
+      "graphics-48"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "midpoint-circle-algorithm"
+  },
+  {
+    "en": "Primitive",
+    "zh": "图元",
+    "domains": [
+      "graphics-7",
+      "graphics-48"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "primitive"
+  },
+  {
+    "en": "Triangle Strip",
+    "zh": "三角形带",
+    "domains": [
+      "graphics-7",
+      "graphics-48"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "triangle-strip"
+  },
+  {
+    "en": "Triangle Fan",
+    "zh": "三角形扇",
+    "domains": [
+      "graphics-7",
+      "graphics-48"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "triangle-fan"
+  },
+  {
+    "en": "Winding Order",
+    "zh": "顶点绕序",
+    "domains": [
+      "graphics-7",
+      "graphics-48"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "winding-order"
+  },
+  {
+    "en": "Fragment",
+    "zh": "片元",
+    "domains": [
+      "graphics-7",
+      "graphics-48"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "fragment"
+  },
+  {
+    "en": "Top-Left Rule",
+    "zh": "左上填充规则",
+    "domains": [
+      "graphics-7",
+      "graphics-48"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "top-left-rule"
+  },
+  {
+    "en": "Sample Mask",
+    "zh": "采样掩码",
+    "domains": [
+      "graphics-7",
+      "graphics-48"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "sample-mask"
+  },
+  {
+    "en": "Z-Fighting",
+    "zh": "深度冲突",
+    "domains": [
+      "graphics-7",
+      "graphics-48"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "z-fighting"
+  },
+  {
+    "en": "Ray Casting",
+    "zh": "光线投射",
+    "domains": [
+      "graphics-8",
+      "graphics-26",
+      "graphics-52",
+      "cs-16"
+    ],
+    "technologies": [
+      "rendering",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "ray-casting"
+  },
+  {
+    "en": "Ray Marching",
+    "zh": "光线步进",
+    "domains": [
+      "graphics-8",
+      "graphics-26",
+      "graphics-52",
+      "cs-16",
+      "graphics-68"
+    ],
+    "technologies": [
+      "rendering",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "ray-marching"
+  },
+  {
+    "en": "Sphere Tracing",
+    "zh": "球体追踪",
+    "domains": [
+      "graphics-8",
+      "graphics-19",
+      "graphics-26",
+      "graphics-52",
+      "cs-16"
+    ],
+    "technologies": [
+      "rendering",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "sphere-tracing"
+  },
+  {
+    "en": "Path Tracing",
+    "zh": "路径追踪",
+    "domains": [
+      "graphics-8",
+      "graphics-26",
+      "graphics-52",
+      "cs-16",
+      "graphics-53"
+    ],
+    "technologies": [
+      "rendering",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "path-tracing"
+  },
+  {
+    "en": "Bidirectional Path Tracing",
+    "zh": "双向路径追踪",
+    "domains": [
+      "graphics-8",
+      "graphics-26",
+      "graphics-52",
+      "cs-16",
+      "graphics-53"
+    ],
+    "technologies": [
+      "rendering",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "bidirectional-path-tracing"
+  },
+  {
+    "en": "Metropolis Light Transport",
+    "zh": "梅特罗波利斯光传输",
+    "domains": [
+      "graphics-8",
+      "graphics-26",
+      "graphics-52",
+      "cs-16"
+    ],
+    "technologies": [
+      "rendering",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "metropolis-light-transport"
+  },
+  {
+    "en": "Whitted Ray Tracing",
+    "zh": "惠特德式光线追踪",
+    "domains": [
+      "graphics-8",
+      "graphics-26",
+      "graphics-52",
+      "cs-16"
+    ],
+    "technologies": [
+      "rendering",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "whitted-ray-tracing"
+  },
+  {
+    "en": "Distributed Ray Tracing",
+    "zh": "分布式光线追踪",
+    "domains": [
+      "graphics-8",
+      "graphics-26",
+      "graphics-52",
+      "cs-16"
+    ],
+    "technologies": [
+      "rendering",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "distributed-ray-tracing"
+  },
+  {
+    "en": "Light Tracing",
+    "zh": "光源追踪",
+    "domains": [
+      "graphics-8",
+      "graphics-26",
+      "graphics-52",
+      "cs-16"
+    ],
+    "technologies": [
+      "rendering",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "light-tracing"
+  },
+  {
+    "en": "Volumetric Path Tracing",
+    "zh": "体积路径追踪",
+    "domains": [
+      "graphics-8",
+      "graphics-26",
+      "graphics-52",
+      "cs-16"
+    ],
+    "technologies": [
+      "rendering",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "volumetric-path-tracing"
+  },
+  {
+    "en": "Beam Tracing",
+    "zh": "光束追踪",
+    "domains": [
+      "graphics-8",
+      "graphics-26",
+      "graphics-52",
+      "cs-16"
+    ],
+    "technologies": [
+      "rendering",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "beam-tracing"
+  },
+  {
+    "en": "Cone Tracing",
+    "zh": "锥体追踪",
+    "domains": [
+      "graphics-8",
+      "graphics-26",
+      "graphics-52",
+      "cs-16"
+    ],
+    "technologies": [
+      "rendering",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "cone-tracing"
+  },
+  {
+    "en": "Ray-Triangle Intersection",
+    "zh": "射线与三角形求交",
+    "domains": [
+      "graphics-8",
+      "graphics-26",
+      "graphics-52",
+      "cs-16"
+    ],
+    "technologies": [
+      "rendering",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "ray-triangle-intersection"
+  },
+  {
+    "en": "Möller-Trumbore Algorithm",
+    "zh": "穆勒–特伦博尔算法",
+    "domains": [
+      "graphics-8",
+      "graphics-26",
+      "graphics-52",
+      "cs-16"
+    ],
+    "technologies": [
+      "rendering",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "moller-trumbore-algorithm"
+  },
+  {
+    "en": "Next Event Estimation",
+    "zh": "下一事件估计",
+    "domains": [
+      "graphics-8",
+      "graphics-26",
+      "graphics-52",
+      "cs-16"
+    ],
+    "technologies": [
+      "rendering",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "next-event-estimation"
+  },
+  {
+    "en": "Russian Roulette",
+    "zh": "俄罗斯轮盘赌终止法",
+    "domains": [
+      "graphics-8",
+      "graphics-26",
+      "graphics-52",
+      "cs-16"
+    ],
+    "technologies": [
+      "rendering",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "russian-roulette"
+  },
+  {
+    "en": "Importance Sampling",
+    "zh": "重要性采样",
+    "domains": [
+      "graphics-8",
+      "graphics-26",
+      "graphics-52",
+      "cs-16",
+      "graphics-60",
+      "numerical-integration"
+    ],
+    "technologies": [
+      "rendering",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "importance-sampling"
+  },
+  {
+    "en": "Multiple Importance Sampling",
+    "zh": "多重重要性采样",
+    "domains": [
+      "graphics-8",
+      "graphics-26",
+      "graphics-52",
+      "cs-16",
+      "graphics-60"
+    ],
+    "technologies": [
+      "rendering",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "multiple-importance-sampling"
+  },
+  {
+    "en": "Reservoir Sampling",
+    "zh": "蓄水池采样",
+    "domains": [
+      "graphics-8",
+      "math-5",
+      "graphics-26",
+      "graphics-52",
+      "cs-16"
+    ],
+    "technologies": [
+      "rendering",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "reservoir-sampling"
+  },
+  {
+    "en": "Adaptive Sampling",
+    "zh": "自适应采样",
+    "domains": [
+      "graphics-8",
+      "graphics-26",
+      "graphics-52",
+      "cs-16"
+    ],
+    "technologies": [
+      "rendering",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "adaptive-sampling"
+  },
+  {
+    "en": "Delta Tracking",
+    "zh": "德尔塔追踪",
+    "domains": [
+      "graphics-8",
+      "graphics-26",
+      "graphics-52",
+      "cs-16"
+    ],
+    "technologies": [
+      "rendering",
+      "algorithms"
+    ],
+    "types": [
+      "algorithm"
+    ],
+    "id": "delta-tracking"
+  },
+  {
+    "en": "Primary Ray",
+    "zh": "初级射线",
+    "domains": [
+      "graphics-8",
+      "graphics-52"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "primary-ray"
+  },
+  {
+    "en": "Secondary Ray",
+    "zh": "次级射线",
+    "domains": [
+      "graphics-8",
+      "graphics-52"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "secondary-ray"
+  },
+  {
+    "en": "Shadow Ray",
+    "zh": "阴影射线",
+    "domains": [
+      "graphics-8",
+      "graphics-52"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "shadow-ray"
+  },
+  {
+    "en": "Ray Differential",
+    "zh": "射线微分",
+    "domains": [
+      "graphics-8",
+      "graphics-52"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "ray-differential"
+  },
+  {
+    "en": "Bounding Volume Hierarchy",
+    "zh": "包围体层次结构",
+    "domains": [
+      "graphics-8",
+      "graphics-52",
+      "cs-29",
+      "graphics-47"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "BVH"
+    ],
+    "id": "bounding-volume-hierarchy"
+  },
+  {
+    "en": "Surface Area Heuristic",
+    "zh": "表面积启发式",
+    "domains": [
+      "graphics-8",
+      "graphics-52"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "surface-area-heuristic"
+  }
+]

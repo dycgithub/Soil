@@ -1,0 +1,1122 @@
+[
+  {
+    "en": "workgroup count",
+    "zh": "工作组数量",
+    "domains": [
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "workgroup-count"
+  },
+  {
+    "en": "local invocation ID",
+    "zh": "本地调用ID",
+    "domains": [
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "local-invocation-id"
+  },
+  {
+    "en": "global invocation ID",
+    "zh": "全局调用ID",
+    "domains": [
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "global-invocation-id"
+  },
+  {
+    "en": "workgroup ID",
+    "zh": "工作组ID",
+    "domains": [
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "workgroup-id"
+  },
+  {
+    "en": "num workgroups",
+    "zh": "工作组数量内建量",
+    "domains": [
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "num-workgroups"
+  },
+  {
+    "en": "subgroup size",
+    "zh": "子组大小",
+    "domains": [
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "subgroup-size"
+  },
+  {
+    "en": "subgroup ballot",
+    "zh": "子组投票",
+    "domains": [
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "subgroup-ballot"
+  },
+  {
+    "en": "subgroup shuffle",
+    "zh": "子组洗牌",
+    "domains": [
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "subgroup-shuffle"
+  },
+  {
+    "en": "subgroup broadcast",
+    "zh": "子组广播",
+    "domains": [
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "subgroup-broadcast"
+  },
+  {
+    "en": "subgroup reduction",
+    "zh": "子组归约",
+    "domains": [
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "subgroup-reduction"
+  },
+  {
+    "en": "subgroup scan",
+    "zh": "子组扫描",
+    "domains": [
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "subgroup-scan"
+  },
+  {
+    "en": "subgroup arithmetic",
+    "zh": "子组算术",
+    "domains": [
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "subgroup-arithmetic"
+  },
+  {
+    "en": "subgroup cluster",
+    "zh": "子组簇",
+    "domains": [
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "subgroup-cluster"
+  },
+  {
+    "en": "quad broadcast",
+    "zh": "四元广播",
+    "domains": [
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "quad-broadcast"
+  },
+  {
+    "en": "quad swap horizontal",
+    "zh": "四元水平交换",
+    "domains": [
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "quad-swap-horizontal"
+  },
+  {
+    "en": "quad swap vertical",
+    "zh": "四元垂直交换",
+    "domains": [
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "quad-swap-vertical"
+  },
+  {
+    "en": "quad swap diagonal",
+    "zh": "四元对角交换",
+    "domains": [
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "quad-swap-diagonal"
+  },
+  {
+    "en": "workgroup barrier",
+    "zh": "工作组屏障",
+    "domains": [
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "workgroup-barrier"
+  },
+  {
+    "en": "subgroup barrier",
+    "zh": "子组屏障",
+    "domains": [
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "subgroup-barrier"
+  },
+  {
+    "en": "control barrier",
+    "zh": "控制屏障",
+    "domains": [
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "control-barrier"
+  },
+  {
+    "en": "acquire operation",
+    "zh": "获取操作",
+    "domains": [
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "acquire-operation"
+  },
+  {
+    "en": "release operation",
+    "zh": "释放操作",
+    "domains": [
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "release-operation"
+  },
+  {
+    "en": "acquire-release operation",
+    "zh": "获取释放操作",
+    "domains": [
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "acquire-release-operation"
+  },
+  {
+    "en": "relaxed memory order",
+    "zh": "宽松内存序",
+    "domains": [
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "relaxed-memory-order"
+  },
+  {
+    "en": "sequentially consistent",
+    "zh": "顺序一致",
+    "domains": [
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "sequentially-consistent"
+  },
+  {
+    "en": "invocation scope",
+    "zh": "调用作用域",
+    "domains": [
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "invocation-scope"
+  },
+  {
+    "en": "subgroup scope",
+    "zh": "子组作用域",
+    "domains": [
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "subgroup-scope"
+  },
+  {
+    "en": "workgroup scope",
+    "zh": "工作组作用域",
+    "domains": [
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "workgroup-scope"
+  },
+  {
+    "en": "device scope",
+    "zh": "设备作用域",
+    "domains": [
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "device-scope"
+  },
+  {
+    "en": "queue ownership",
+    "zh": "队列所有权",
+    "domains": [
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "queue-ownership"
+  },
+  {
+    "en": "faceforward function",
+    "zh": "朝向函数",
+    "domains": [
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "faceforward-function"
+  },
+  {
+    "en": "smoothstep function",
+    "zh": "平滑阶梯函数",
+    "domains": [
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "smoothstep-function"
+  },
+  {
+    "en": "mix function",
+    "zh": "混合函数",
+    "domains": [
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "mix-function"
+  },
+  {
+    "en": "clamp function",
+    "zh": "钳制函数",
+    "domains": [
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "clamp-function"
+  },
+  {
+    "en": "saturate function",
+    "zh": "饱和函数",
+    "domains": [
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "saturate-function"
+  },
+  {
+    "en": "frac function",
+    "zh": "小数部分函数",
+    "domains": [
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "frac-function"
+  },
+  {
+    "en": "mod function",
+    "zh": "取模函数",
+    "domains": [
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "mod-function"
+  },
+  {
+    "en": "fma function",
+    "zh": "融合乘加函数",
+    "domains": [
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "fma-function"
+  },
+  {
+    "en": "rsqrt function",
+    "zh": "倒平方根函数",
+    "domains": [
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "rsqrt-function"
+  },
+  {
+    "en": "lerp function",
+    "zh": "线性插值函数",
+    "domains": [
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "lerp-function"
+  },
+  {
+    "en": "slerp function",
+    "zh": "球面线性插值函数",
+    "domains": [
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "slerp-function"
+  },
+  {
+    "en": "transpose function",
+    "zh": "转置函数",
+    "domains": [
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "transpose-function"
+  },
+  {
+    "en": "determinant function",
+    "zh": "行列式函数",
+    "domains": [
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "determinant-function"
+  },
+  {
+    "en": "inverse matrix function",
+    "zh": "矩阵逆函数",
+    "domains": [
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "inverse-matrix-function"
+  },
+  {
+    "en": "mul function",
+    "zh": "矩阵乘法函数",
+    "domains": [
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "mul-function"
+  },
+  {
+    "en": "cross product function",
+    "zh": "叉积函数",
+    "domains": [
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "cross-product-function"
+  },
+  {
+    "en": "dot product function",
+    "zh": "点积函数",
+    "domains": [
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "dot-product-function"
+  },
+  {
+    "en": "length function",
+    "zh": "长度函数",
+    "domains": [
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "length-function"
+  },
+  {
+    "en": "distance function",
+    "zh": "距离函数",
+    "domains": [
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "distance-function"
+  },
+  {
+    "en": "normalize function",
+    "zh": "归一化函数",
+    "domains": [
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "normalize-function"
+  },
+  {
+    "en": "any function",
+    "zh": "任意判断函数",
+    "domains": [
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "any-function"
+  },
+  {
+    "en": "all function",
+    "zh": "全部判断函数",
+    "domains": [
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "all-function"
+  },
+  {
+    "en": "isfinite function",
+    "zh": "有限判断函数",
+    "domains": [
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "isfinite-function"
+  },
+  {
+    "en": "isnan function",
+    "zh": "NaN判断函数",
+    "domains": [
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "isnan-function"
+  },
+  {
+    "en": "isinf function",
+    "zh": "无穷判断函数",
+    "domains": [
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "isinf-function"
+  },
+  {
+    "en": "bit count function",
+    "zh": "位计数函数",
+    "domains": [
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "bit-count-function"
+  },
+  {
+    "en": "firstbit low function",
+    "zh": "最低位函数",
+    "domains": [
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "firstbit-low-function"
+  },
+  {
+    "en": "firstbit high function",
+    "zh": "最高位函数",
+    "domains": [
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "firstbit-high-function"
+  },
+  {
+    "en": "reversebits function",
+    "zh": "位反转函数",
+    "domains": [
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "reversebits-function"
+  },
+  {
+    "en": "count leading zeros function",
+    "zh": "前导零计数函数",
+    "domains": [
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "count-leading-zeros-function"
+  },
+  {
+    "en": "count trailing zeros function",
+    "zh": "尾随零计数函数",
+    "domains": [
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "count-trailing-zeros-function"
+  },
+  {
+    "en": "bitfield extract function",
+    "zh": "位域提取函数",
+    "domains": [
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "bitfield-extract-function"
+  },
+  {
+    "en": "bitfield insert function",
+    "zh": "位域插入函数",
+    "domains": [
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "bitfield-insert-function"
+  },
+  {
+    "en": "pack unpack function",
+    "zh": "打包解包函数",
+    "domains": [
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "pack-unpack-function"
+  },
+  {
+    "en": "atomic add function",
+    "zh": "原子加法函数",
+    "domains": [
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "atomic-add-function"
+  },
+  {
+    "en": "atomic min function",
+    "zh": "原子最小函数",
+    "domains": [
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "atomic-min-function"
+  },
+  {
+    "en": "atomic max function",
+    "zh": "原子最大函数",
+    "domains": [
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "atomic-max-function"
+  },
+  {
+    "en": "atomic and function",
+    "zh": "原子与函数",
+    "domains": [
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "atomic-and-function"
+  },
+  {
+    "en": "atomic or function",
+    "zh": "原子或函数",
+    "domains": [
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "atomic-or-function"
+  },
+  {
+    "en": "atomic xor function",
+    "zh": "原子异或函数",
+    "domains": [
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "atomic-xor-function"
+  },
+  {
+    "en": "memory barrier function",
+    "zh": "内存屏障函数",
+    "domains": [
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "memory-barrier-function"
+  },
+  {
+    "en": "BSP tree",
+    "zh": "BSP树",
+    "domains": [
+      "graphics-46"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "bsp-tree"
+  },
+  {
+    "en": "range tree",
+    "zh": "范围树",
+    "domains": [
+      "graphics-46"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "range-tree"
+  },
+  {
+    "en": "cell list",
+    "zh": "单元列表",
+    "domains": [
+      "graphics-46"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cell-list"
+  },
+  {
+    "en": "cell-and-portal structure",
+    "zh": "单元门结构",
+    "domains": [
+      "graphics-46"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cell-and-portal-structure"
+  },
+  {
+    "en": "scene partitioning",
+    "zh": "场景划分",
+    "domains": [
+      "graphics-46"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "scene-partitioning"
+  },
+  {
+    "en": "texture mapping",
+    "zh": "纹理映射",
+    "domains": [
+      "graphics-62"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "texture-mapping"
+  },
+  {
+    "en": "projective texture mapping",
+    "zh": "投影纹理映射",
+    "domains": [
+      "graphics-62"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "projective-texture-mapping"
+  },
+  {
+    "en": "reflection mapping",
+    "zh": "反射映射",
+    "domains": [
+      "graphics-62"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "reflection-mapping"
+  },
+  {
+    "en": "refraction mapping",
+    "zh": "折射映射",
+    "domains": [
+      "graphics-62"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "refraction-mapping"
+  }
+]

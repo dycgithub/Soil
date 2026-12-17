@@ -1,0 +1,1122 @@
+[
+  {
+    "en": "Allocator Handle",
+    "zh": "分配器句柄",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "allocator-handle"
+  },
+  {
+    "en": "Atomic Safety Handle",
+    "zh": "原子安全句柄",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "atomic-safety-handle"
+  },
+  {
+    "en": "Dispose Job",
+    "zh": "释放作业",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "dispose-job"
+  },
+  {
+    "en": "Read Only",
+    "zh": "只读标记",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "read-only"
+  },
+  {
+    "en": "Write Only",
+    "zh": "只写标记",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "write-only"
+  },
+  {
+    "en": "Native Disable Parallel For Restriction",
+    "zh": "禁用并行限制",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "native-disable-parallel-for-restriction"
+  },
+  {
+    "en": "Burst AOT Settings",
+    "zh": "Burst AOT设置",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "burst-aot-settings-burst"
+  },
+  {
+    "en": "Burst Inspector",
+    "zh": "Burst检视器",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "burst-inspector"
+  },
+  {
+    "en": "Burst Function Pointer",
+    "zh": "Burst函数指针",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "burst-function-pointer"
+  },
+  {
+    "en": "Burst Intrinsics",
+    "zh": "Burst内在函数",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "burst-intrinsics"
+  },
+  {
+    "en": "Burst Float Mode",
+    "zh": "Burst浮点模式",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "burst-float-mode"
+  },
+  {
+    "en": "Burst Float Precision",
+    "zh": "Burst浮点精度",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "burst-float-precision"
+  },
+  {
+    "en": "Burst Optimization",
+    "zh": "Burst优化",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "burst-optimization"
+  },
+  {
+    "en": "Burst Safety Check",
+    "zh": "Burst安全检查",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "burst-safety-check"
+  },
+  {
+    "en": "Burst Debug Information",
+    "zh": "Burst调试信息",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "burst-debug-information"
+  },
+  {
+    "en": "Addressable Asset",
+    "zh": "可寻址资源",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "addressable-asset"
+  },
+  {
+    "en": "Addressable Asset Group",
+    "zh": "可寻址资源组",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "addressable-asset-group"
+  },
+  {
+    "en": "Addressable Asset Entry",
+    "zh": "可寻址资源条目",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "addressable-asset-entry"
+  },
+  {
+    "en": "Addressable Asset Settings",
+    "zh": "可寻址资源设置",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "addressable-asset-settings"
+  },
+  {
+    "en": "Addressable Asset Profile",
+    "zh": "可寻址资源配置",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "addressable-asset-profile"
+  },
+  {
+    "en": "Addressable Asset Label",
+    "zh": "可寻址资源标签",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "addressable-asset-label"
+  },
+  {
+    "en": "Addressable Name",
+    "zh": "可寻址名称",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "addressable-name"
+  },
+  {
+    "en": "Addressable Key",
+    "zh": "可寻址键",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "addressable-key"
+  },
+  {
+    "en": "Addressables Catalog",
+    "zh": "可寻址目录",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "addressables-catalog"
+  },
+  {
+    "en": "Catalog Provider",
+    "zh": "目录提供器",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "catalog-provider"
+  },
+  {
+    "en": "Resource Locator",
+    "zh": "资源定位器",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "resource-locator"
+  },
+  {
+    "en": "Resource Location",
+    "zh": "资源位置",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "resource-location"
+  },
+  {
+    "en": "Resource Provider",
+    "zh": "资源提供器",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "resource-provider"
+  },
+  {
+    "en": "Asset Bundle Provider",
+    "zh": "资源包提供器",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "asset-bundle-provider"
+  },
+  {
+    "en": "Instance Provider",
+    "zh": "实例提供器",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "instance-provider"
+  },
+  {
+    "en": "Scene Provider",
+    "zh": "场景提供器",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "scene-provider"
+  },
+  {
+    "en": "Content State",
+    "zh": "内容状态",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "content-state"
+  },
+  {
+    "en": "Content State Build Writer",
+    "zh": "内容状态构建写入器",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "content-state-build-writer"
+  },
+  {
+    "en": "Build Layout",
+    "zh": "构建布局",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "build-layout"
+  },
+  {
+    "en": "Build Script",
+    "zh": "构建脚本",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "build-script"
+  },
+  {
+    "en": "Build Pipeline Hook",
+    "zh": "构建管线钩子",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "build-pipeline-hook"
+  },
+  {
+    "en": "Packed Assets",
+    "zh": "打包资源",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "packed-assets"
+  },
+  {
+    "en": "Packed Asset Bundle",
+    "zh": "打包资源包",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "packed-asset-bundle"
+  },
+  {
+    "en": "Bundle Naming",
+    "zh": "资源包命名",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "bundle-naming"
+  },
+  {
+    "en": "Bundle Dependencies",
+    "zh": "资源包依赖",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "bundle-dependencies"
+  },
+  {
+    "en": "Bundle Packing",
+    "zh": "资源包打包",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "bundle-packing"
+  },
+  {
+    "en": "Bundle Compression",
+    "zh": "资源包压缩",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "bundle-compression"
+  },
+  {
+    "en": "LZ4 Compression",
+    "zh": "LZ4压缩",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "lz4-compression"
+  },
+  {
+    "en": "LZMA Compression",
+    "zh": "LZMA压缩",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "lzma-compression"
+  },
+  {
+    "en": "Uncompressed Bundle",
+    "zh": "未压缩资源包",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "uncompressed-bundle"
+  },
+  {
+    "en": "Remote Load Path",
+    "zh": "远程加载路径",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "remote-load-path"
+  },
+  {
+    "en": "Local Load Path",
+    "zh": "本地加载路径",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "local-load-path"
+  },
+  {
+    "en": "Internal Id Transform",
+    "zh": "内部ID变换",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "internal-id-transform"
+  },
+  {
+    "en": "Web Request Override",
+    "zh": "网络请求覆盖",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "web-request-override"
+  },
+  {
+    "en": "Download Dependencies",
+    "zh": "下载依赖",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "download-dependencies"
+  },
+  {
+    "en": "Download Status",
+    "zh": "下载状态",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "download-status"
+  },
+  {
+    "en": "Download Error",
+    "zh": "下载错误",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "download-error"
+  },
+  {
+    "en": "Download Timeout",
+    "zh": "下载超时",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "download-timeout"
+  },
+  {
+    "en": "Download Cache",
+    "zh": "下载缓存",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "download-cache"
+  },
+  {
+    "en": "Cache Initialization",
+    "zh": "缓存初始化",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "cache-initialization"
+  },
+  {
+    "en": "Clear Dependency Cache",
+    "zh": "清理依赖缓存",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "clear-dependency-cache"
+  },
+  {
+    "en": "Clean Bundle Cache",
+    "zh": "清理资源包缓存",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "clean-bundle-cache"
+  },
+  {
+    "en": "Resource Download",
+    "zh": "下载资源",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "resource-download"
+  },
+  {
+    "en": "AsyncOperationHandle",
+    "zh": "异步操作句柄",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "asyncoperationhandle"
+  },
+  {
+    "en": "AsyncOperationBase",
+    "zh": "异步操作基类",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "asyncoperationbase"
+  },
+  {
+    "en": "AsyncOperationStatus",
+    "zh": "异步操作状态",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "asyncoperationstatus"
+  },
+  {
+    "en": "Chain Operation",
+    "zh": "链式操作",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "chain-operation"
+  },
+  {
+    "en": "Group Operation",
+    "zh": "组操作",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "group-operation"
+  },
+  {
+    "en": "Generic Provider",
+    "zh": "通用提供器",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "generic-provider"
+  },
+  {
+    "en": "Instantiate Async",
+    "zh": "异步实例化",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "instantiate-async"
+  },
+  {
+    "en": "Release Instance",
+    "zh": "释放实例",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "release-instance"
+  },
+  {
+    "en": "Release Asset",
+    "zh": "释放资源",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "release-asset"
+  },
+  {
+    "en": "Load Asset Async",
+    "zh": "异步加载资源",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "load-asset-async"
+  },
+  {
+    "en": "Load Assets Async",
+    "zh": "异步加载多个资源",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "load-assets-async"
+  },
+  {
+    "en": "Load Resource Locations",
+    "zh": "加载资源位置",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "load-resource-locations"
+  },
+  {
+    "en": "Scene Instance",
+    "zh": "场景实例",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "scene-instance"
+  },
+  {
+    "en": "Scene Release",
+    "zh": "场景释放",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "scene-release"
+  },
+  {
+    "en": "Asset Reference GameObject",
+    "zh": "游戏对象资源引用",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "asset-reference-gameobject"
+  },
+  {
+    "en": "Asset Reference Texture",
+    "zh": "纹理资源引用",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "asset-reference-texture"
+  },
+  {
+    "en": "Asset Reference Sprite",
+    "zh": "精灵资源引用",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "asset-reference-sprite"
+  },
+  {
+    "en": "Asset Reference AudioClip",
+    "zh": "音频剪辑资源引用",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "asset-reference-audioclip"
+  },
+  {
+    "en": "Asset Reference Scene",
+    "zh": "场景资源引用",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "asset-reference-scene"
+  },
+  {
+    "en": "Asset Reference Component",
+    "zh": "组件资源引用",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "asset-reference-component"
+  },
+  {
+    "en": "Asset Reference T",
+    "zh": "资源泛型引用",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "asset-reference-t"
+  },
+  {
+    "en": "AssetReferenceUILabelRestriction",
+    "zh": "标签限制引用",
+    "domains": [
+      "engine-addressables"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "assetreferenceuilabelrestriction"
+  }
+]

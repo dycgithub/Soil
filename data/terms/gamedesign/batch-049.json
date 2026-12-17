@@ -1,0 +1,962 @@
+[
+  {
+    "en": "Boss Intro",
+    "zh": "Boss登场",
+    "domains": [
+      "gamedesign-98"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "boss-intro"
+  },
+  {
+    "en": "Boss Outro",
+    "zh": "Boss退场",
+    "domains": [
+      "gamedesign-98"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "boss-outro"
+  },
+  {
+    "en": "Enemy Spawn Point",
+    "zh": "敌人出生点",
+    "domains": [
+      "gamedesign-98"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "enemy-spawn-point"
+  },
+  {
+    "en": "Enemy Reinforcement",
+    "zh": "敌人增援",
+    "domains": [
+      "gamedesign-98"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "enemy-reinforcement"
+  },
+  {
+    "en": "Enemy Grouping",
+    "zh": "敌人分组",
+    "domains": [
+      "gamedesign-98"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "enemy-grouping"
+  },
+  {
+    "en": "Enemy Leash",
+    "zh": "敌人追击范围",
+    "domains": [
+      "gamedesign-98"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "enemy-leash"
+  },
+  {
+    "en": "Enemy Perception",
+    "zh": "敌人感知",
+    "domains": [
+      "gamedesign-98"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "enemy-perception"
+  },
+  {
+    "en": "Enemy Alert State",
+    "zh": "敌人警戒状态",
+    "domains": [
+      "gamedesign-98"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "enemy-alert-state"
+  },
+  {
+    "en": "Enemy Search State",
+    "zh": "敌人搜索状态",
+    "domains": [
+      "gamedesign-98"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "enemy-search-state"
+  },
+  {
+    "en": "Hit Pause",
+    "zh": "命中暂停",
+    "domains": [
+      "gamedesign-69"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "hit-pause"
+  },
+  {
+    "en": "Screen Shake",
+    "zh": "屏幕震动",
+    "domains": [
+      "gamedesign-69"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "screen-shake"
+  },
+  {
+    "en": "Attack Trail",
+    "zh": "攻击拖尾",
+    "domains": [
+      "gamedesign-69"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "attack-trail"
+  },
+  {
+    "en": "Weapon Trail",
+    "zh": "武器拖尾",
+    "domains": [
+      "gamedesign-69"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "weapon-trail"
+  },
+  {
+    "en": "Recoil Kick",
+    "zh": "后坐力反馈",
+    "domains": [
+      "gamedesign-69"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "recoil-kick"
+  },
+  {
+    "en": "Camera Recoil",
+    "zh": "镜头后坐",
+    "domains": [
+      "gamedesign-69"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "camera-recoil"
+  },
+  {
+    "en": "Bloodless Impact",
+    "zh": "无血冲击效果",
+    "domains": [
+      "gamedesign-69"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bloodless-impact"
+  },
+  {
+    "en": "Invulnerability Window",
+    "zh": "无敌窗口",
+    "domains": [
+      "gamedesign-69"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "invulnerability-window"
+  },
+  {
+    "en": "Hitbox",
+    "zh": "命中框",
+    "domains": [
+      "gamedesign-69"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "hitbox"
+  },
+  {
+    "en": "Proximity Hit",
+    "zh": "近距离命中",
+    "domains": [
+      "gamedesign-69"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "proximity-hit"
+  },
+  {
+    "en": "Critical Hit Feedback",
+    "zh": "暴击反馈",
+    "domains": [
+      "gamedesign-69"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "critical-hit-feedback"
+  },
+  {
+    "en": "Armor Break Feedback",
+    "zh": "破甲反馈",
+    "domains": [
+      "gamedesign-69"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "armor-break-feedback"
+  },
+  {
+    "en": "Shield Break Feedback",
+    "zh": "破盾反馈",
+    "domains": [
+      "gamedesign-69"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "shield-break-feedback"
+  },
+  {
+    "en": "Stagger Feedback",
+    "zh": "硬直反馈",
+    "domains": [
+      "gamedesign-69"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "stagger-feedback"
+  },
+  {
+    "en": "Knockback Feedback",
+    "zh": "击退反馈",
+    "domains": [
+      "gamedesign-69"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "knockback-feedback"
+  },
+  {
+    "en": "Guard Break Feedback",
+    "zh": "防御崩解反馈",
+    "domains": [
+      "gamedesign-69"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "guard-break-feedback"
+  },
+  {
+    "en": "Damage Direction Indicator",
+    "zh": "伤害方向指示",
+    "domains": [
+      "gamedesign-69"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "damage-direction-indicator"
+  },
+  {
+    "en": "Threat Indicator",
+    "zh": "威胁指示",
+    "domains": [
+      "gamedesign-69"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "threat-indicator"
+  },
+  {
+    "en": "Low Health Feedback",
+    "zh": "低生命反馈",
+    "domains": [
+      "gamedesign-69"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "low-health-feedback"
+  },
+  {
+    "en": "Death Feedback",
+    "zh": "死亡反馈",
+    "domains": [
+      "gamedesign-69"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "death-feedback"
+  },
+  {
+    "en": "Respawn Feedback",
+    "zh": "重生反馈",
+    "domains": [
+      "gamedesign-69"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "respawn-feedback"
+  },
+  {
+    "en": "Combo Break",
+    "zh": "连击中断",
+    "domains": [
+      "gamedesign-69"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "combo-break"
+  },
+  {
+    "en": "Combo Extension",
+    "zh": "连击延长",
+    "domains": [
+      "gamedesign-69"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "combo-extension"
+  },
+  {
+    "en": "Acceleration Curve",
+    "zh": "加速度曲线",
+    "domains": [
+      "gamedesign-69"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "acceleration-curve"
+  },
+  {
+    "en": "Deceleration Curve",
+    "zh": "减速度曲线",
+    "domains": [
+      "gamedesign-69"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "deceleration-curve"
+  },
+  {
+    "en": "Ground Control",
+    "zh": "地面控制",
+    "domains": [
+      "gamedesign-69"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ground-control"
+  },
+  {
+    "en": "Movement Inertia",
+    "zh": "移动惯性",
+    "domains": [
+      "gamedesign-69"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "movement-inertia"
+  },
+  {
+    "en": "Target Magnetism",
+    "zh": "目标吸附",
+    "domains": [
+      "gamedesign-69"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "target-magnetism"
+  },
+  {
+    "en": "Reticle Feedback",
+    "zh": "准星反馈",
+    "domains": [
+      "gamedesign-69"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "reticle-feedback"
+  },
+  {
+    "en": "Looping Path",
+    "zh": "环回路径",
+    "domains": [
+      "gamedesign-102"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "looping-path"
+  },
+  {
+    "en": "Hub-and-Spoke Layout",
+    "zh": "中心辐射布局",
+    "domains": [
+      "gamedesign-102"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "hub-and-spoke-layout"
+  },
+  {
+    "en": "Gated Progression",
+    "zh": "门控式推进",
+    "domains": [
+      "gamedesign-102"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "gated-progression"
+  },
+  {
+    "en": "Key-and-Lock Structure",
+    "zh": "钥匙锁结构",
+    "domains": [
+      "gamedesign-102"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "key-and-lock-structure"
+  },
+  {
+    "en": "Ability Gate",
+    "zh": "能力门",
+    "domains": [
+      "gamedesign-102"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ability-gate"
+  },
+  {
+    "en": "Sequence Break",
+    "zh": "顺序突破",
+    "domains": [
+      "gamedesign-102"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sequence-break"
+  },
+  {
+    "en": "Combat Arena",
+    "zh": "战斗竞技场",
+    "domains": [
+      "gamedesign-102"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "combat-arena"
+  },
+  {
+    "en": "Transition Space",
+    "zh": "过渡空间",
+    "domains": [
+      "gamedesign-102"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "transition-space"
+  },
+  {
+    "en": "Breather Space",
+    "zh": "缓冲空间",
+    "domains": [
+      "gamedesign-102"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "breather-space"
+  },
+  {
+    "en": "Set Piece Space",
+    "zh": "大场面空间",
+    "domains": [
+      "gamedesign-102"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "set-piece-space"
+  },
+  {
+    "en": "Encounter Space",
+    "zh": "遭遇空间",
+    "domains": [
+      "gamedesign-102"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "encounter-space"
+  },
+  {
+    "en": "Arrival Space",
+    "zh": "抵达空间",
+    "domains": [
+      "gamedesign-102"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "arrival-space"
+  },
+  {
+    "en": "Departure Space",
+    "zh": "离开空间",
+    "domains": [
+      "gamedesign-102"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "departure-space"
+  },
+  {
+    "en": "Vista Point",
+    "zh": "观景点",
+    "domains": [
+      "gamedesign-102"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "vista-point"
+  },
+  {
+    "en": "Landmark Room",
+    "zh": "地标房间",
+    "domains": [
+      "gamedesign-102"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "landmark-room"
+  },
+  {
+    "en": "Graybox Level",
+    "zh": "灰盒关卡",
+    "domains": [
+      "gamedesign-102"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "graybox-level"
+  },
+  {
+    "en": "Whitebox Level",
+    "zh": "白盒关卡",
+    "domains": [
+      "gamedesign-102"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "whitebox-level"
+  },
+  {
+    "en": "Blockout Level",
+    "zh": "堵块关卡",
+    "domains": [
+      "gamedesign-102"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "blockout-level"
+  },
+  {
+    "en": "Level Beat",
+    "zh": "关卡节拍",
+    "domains": [
+      "gamedesign-102"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "level-beat"
+  },
+  {
+    "en": "Pacing Beat",
+    "zh": "节奏节拍",
+    "domains": [
+      "gamedesign-102"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "pacing-beat"
+  },
+  {
+    "en": "Power Curve",
+    "zh": "能力曲线",
+    "domains": [
+      "gamedesign-102"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "power-curve"
+  },
+  {
+    "en": "Escalation Ladder",
+    "zh": "升级阶梯",
+    "domains": [
+      "gamedesign-102"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "escalation-ladder"
+  },
+  {
+    "en": "Tutorialization",
+    "zh": "教学化",
+    "domains": [
+      "gamedesign-102"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tutorialization"
+  },
+  {
+    "en": "Onboarding Level",
+    "zh": "入门关卡",
+    "domains": [
+      "gamedesign-102"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "onboarding-level"
+  },
+  {
+    "en": "Remix Level",
+    "zh": "重混关卡",
+    "domains": [
+      "gamedesign-102"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "remix-level"
+  },
+  {
+    "en": "Challenge Variant",
+    "zh": "挑战变体",
+    "domains": [
+      "gamedesign-102"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "challenge-variant"
+  },
+  {
+    "en": "Level Theme",
+    "zh": "关卡主题",
+    "domains": [
+      "gamedesign-102"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "level-theme"
+  },
+  {
+    "en": "Level Gimmick",
+    "zh": "关卡机制",
+    "domains": [
+      "gamedesign-102"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "level-gimmick"
+  },
+  {
+    "en": "Environmental Puzzle",
+    "zh": "环境谜题",
+    "domains": [
+      "gamedesign-102"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "environmental-puzzle"
+  },
+  {
+    "en": "Traversal Puzzle",
+    "zh": "移动谜题",
+    "domains": [
+      "gamedesign-102"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "traversal-puzzle"
+  },
+  {
+    "en": "Logic Puzzle",
+    "zh": "逻辑谜题",
+    "domains": [
+      "gamedesign-102"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "logic-puzzle"
+  },
+  {
+    "en": "Timing Puzzle",
+    "zh": "时机谜题",
+    "domains": [
+      "gamedesign-102"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "timing-puzzle"
+  },
+  {
+    "en": "Spatial Puzzle",
+    "zh": "空间谜题",
+    "domains": [
+      "gamedesign-102"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "spatial-puzzle"
+  },
+  {
+    "en": "Region Map",
+    "zh": "区域地图",
+    "domains": [
+      "gamedesign-106"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "region-map"
+  },
+  {
+    "en": "Local Map",
+    "zh": "局部地图",
+    "domains": [
+      "gamedesign-106"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "local-map"
+  },
+  {
+    "en": "Tactical Map",
+    "zh": "战术地图",
+    "domains": [
+      "gamedesign-106"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tactical-map"
+  },
+  {
+    "en": "Map Icon",
+    "zh": "地图图标",
+    "domains": [
+      "gamedesign-106"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "map-icon"
+  },
+  {
+    "en": "Map Fog",
+    "zh": "地图迷雾",
+    "domains": [
+      "gamedesign-106"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "map-fog"
+  },
+  {
+    "en": "Fog Reveal",
+    "zh": "迷雾揭示",
+    "domains": [
+      "gamedesign-106"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "fog-reveal"
+  },
+  {
+    "en": "Playable Boundary",
+    "zh": "可玩边界",
+    "domains": [
+      "gamedesign-106"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "playable-boundary"
+  },
+  {
+    "en": "Soft Boundary",
+    "zh": "软边界",
+    "domains": [
+      "gamedesign-106"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "soft-boundary"
+  },
+  {
+    "en": "Hard Boundary",
+    "zh": "硬边界",
+    "domains": [
+      "gamedesign-106"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "hard-boundary"
+  }
+]

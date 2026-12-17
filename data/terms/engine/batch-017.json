@@ -1,0 +1,1284 @@
+[
+  {
+    "en": "Sprite Renderer Properties",
+    "zh": "精灵渲染器属性",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "sprite-renderer-properties"
+  },
+  {
+    "en": "Mesh Renderer Properties",
+    "zh": "网格渲染器属性",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "mesh-renderer-properties"
+  },
+  {
+    "en": "Ribbon Renderer Properties",
+    "zh": "带状体渲染器属性",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "ribbon-renderer-properties"
+  },
+  {
+    "en": "Skeletal Mesh Location",
+    "zh": "骨骼网格位置模块",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "skeletal-mesh-location"
+  },
+  {
+    "en": "Static Mesh Location",
+    "zh": "静态网格位置模块",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "static-mesh-location"
+  },
+  {
+    "en": "Skeletal Mesh Surface Location",
+    "zh": "骨骼网格表面位置模块",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "skeletal-mesh-surface-location"
+  },
+  {
+    "en": "Sample Skeletal Mesh Surface",
+    "zh": "采样骨骼网格表面模块",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "sample-skeletal-mesh-surface"
+  },
+  {
+    "en": "Sample Static Mesh",
+    "zh": "采样静态网格模块",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "sample-static-mesh"
+  },
+  {
+    "en": "Shape Location",
+    "zh": "形状位置模块",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "shape-location"
+  },
+  {
+    "en": "Sphere Location",
+    "zh": "球体位置模块",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "sphere-location"
+  },
+  {
+    "en": "Box Location",
+    "zh": "盒体位置模块",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "box-location"
+  },
+  {
+    "en": "Cylinder Location",
+    "zh": "圆柱体位置模块",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "cylinder-location"
+  },
+  {
+    "en": "Cone Location",
+    "zh": "锥体位置模块",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "cone-location"
+  },
+  {
+    "en": "Ring Location",
+    "zh": "环形位置模块",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "ring-location"
+  },
+  {
+    "en": "Grid Location",
+    "zh": "网格位置模块",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "grid-location"
+  },
+  {
+    "en": "Torus Location",
+    "zh": "圆环位置模块",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "torus-location"
+  },
+  {
+    "en": "Direct Location",
+    "zh": "直接位置模块",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "direct-location"
+  },
+  {
+    "en": "Mesh Reproduction Sprite",
+    "zh": "网格复现精灵模块",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "mesh-reproduction-sprite"
+  },
+  {
+    "en": "Sample Texture",
+    "zh": "纹理采样模块",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "sample-texture"
+  },
+  {
+    "en": "Sample Static Mesh Surface",
+    "zh": "采样静态网格表面模块",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "sample-static-mesh-surface"
+  },
+  {
+    "en": "Set Niagara Variable",
+    "zh": "设置 Niagara 变量",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "set-niagara-variable"
+  },
+  {
+    "en": "Get Niagara Variable",
+    "zh": "获取 Niagara 变量",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "get-niagara-variable"
+  },
+  {
+    "en": "Export Particle Data to Blueprint",
+    "zh": "向蓝图导出粒子数据",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "export-particle-data-to-blueprint"
+  },
+  {
+    "en": "Export Particle Data to Render Target",
+    "zh": "向渲染目标导出粒子数据",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "export-particle-data-to-render-target"
+  },
+  {
+    "en": "Receive Particle Data",
+    "zh": "接收粒子数据模块",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "receive-particle-data"
+  },
+  {
+    "en": "Generate Location Event",
+    "zh": "生成位置事件模块",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "generate-location-event"
+  },
+  {
+    "en": "Generate Collision Event",
+    "zh": "生成碰撞事件模块",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "generate-collision-event"
+  },
+  {
+    "en": "Generate Death Event",
+    "zh": "生成死亡事件模块",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "generate-death-event"
+  },
+  {
+    "en": "Particle Attribute Reader",
+    "zh": "粒子属性读取器",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "particle-attribute-reader"
+  },
+  {
+    "en": "Niagara Fluids",
+    "zh": "Niagara Fluids 流体特效",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "niagara-fluids"
+  },
+  {
+    "en": "Niagara Light Renderer",
+    "zh": "Niagara 光源渲染器",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-light-renderer"
+  },
+  {
+    "en": "Niagara Ribbon",
+    "zh": "Niagara 带状体",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "niagara-ribbon"
+  },
+  {
+    "en": "Niagara Mesh Particle",
+    "zh": "Niagara 网格粒子",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "niagara-mesh-particle"
+  },
+  {
+    "en": "Niagara Sprite Particle",
+    "zh": "Niagara 精灵粒子",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "niagara-sprite-particle"
+  },
+  {
+    "en": "Niagara GPU Simulation",
+    "zh": "Niagara GPU 模拟",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "technology",
+      "component"
+    ],
+    "id": "niagara-gpu-simulation"
+  },
+  {
+    "en": "Niagara CPU Simulation",
+    "zh": "Niagara CPU 模拟",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "technology",
+      "component"
+    ],
+    "id": "niagara-cpu-simulation"
+  },
+  {
+    "en": "Niagara Fixed Bounds",
+    "zh": "Niagara 固定边界",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "niagara-fixed-bounds"
+  },
+  {
+    "en": "Niagara Scalability",
+    "zh": "Niagara 可扩展性设置",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "niagara-scalability"
+  },
+  {
+    "en": "Niagara Effect Type",
+    "zh": "Niagara 效果类型",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "niagara-effect-type"
+  },
+  {
+    "en": "Niagara Sim Cache",
+    "zh": "Niagara 模拟缓存",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "niagara-sim-cache"
+  },
+  {
+    "en": "Niagara Preview Grid",
+    "zh": "Niagara 预览网格",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "niagara-preview-grid"
+  },
+  {
+    "en": "Niagara Debugger",
+    "zh": "Niagara 调试器",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "niagara-debugger"
+  },
+  {
+    "en": "Niagara Data Channel",
+    "zh": "Niagara 数据通道",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "niagara-data-channel"
+  },
+  {
+    "en": "Niagara Fluids Gas",
+    "zh": "Niagara 气体流体",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "niagara-fluids-gas"
+  },
+  {
+    "en": "Niagara Fluids Water",
+    "zh": "Niagara 水体流体",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "technology"
+    ],
+    "id": "niagara-fluids-water"
+  },
+  {
+    "en": "Niagara Mesh Distance Field",
+    "zh": "Niagara 网格距离场",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "niagara-mesh-distance-field"
+  },
+  {
+    "en": "Niagara Parameter Definitions",
+    "zh": "Niagara 参数定义",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "niagara-parameter-definitions"
+  },
+  {
+    "en": "Niagara Parameter Panel",
+    "zh": "Niagara 参数面板",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "niagara-parameter-panel"
+  },
+  {
+    "en": "Niagara System Overview",
+    "zh": "Niagara 系统概览面板",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "niagara-system-overview"
+  },
+  {
+    "en": "Niagara Emitter Overview",
+    "zh": "Niagara 发射器概览面板",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "niagara-emitter-overview"
+  },
+  {
+    "en": "Niagara Module Overview",
+    "zh": "Niagara 模块概览面板",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "niagara-module-overview"
+  },
+  {
+    "en": "Niagara Stack",
+    "zh": "Niagara 堆栈视图",
+    "domains": [
+      "engine-niagara",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "vfx"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "niagara-stack"
+  },
+  {
+    "en": "PCG Graph",
+    "zh": "PCG 图",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "pcg-graph"
+  },
+  {
+    "en": "PCG Component",
+    "zh": "PCG 组件",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "pcg-component"
+  },
+  {
+    "en": "PCG World Actor",
+    "zh": "PCG 世界演员",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "pcg-world-actor"
+  },
+  {
+    "en": "PCG Graph Instance",
+    "zh": "PCG 图实例",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pcg-graph-instance"
+  },
+  {
+    "en": "PCG Data",
+    "zh": "PCG 数据",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pcg-data"
+  },
+  {
+    "en": "PCG Spatial Data",
+    "zh": "PCG 空间数据",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pcg-spatial-data"
+  },
+  {
+    "en": "PCG Point Data",
+    "zh": "PCG 点数据",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pcg-point-data"
+  },
+  {
+    "en": "PCG Spline Data",
+    "zh": "PCG 样条数据",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pcg-spline-data"
+  },
+  {
+    "en": "PCG Volume Data",
+    "zh": "PCG 体积数据",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pcg-volume-data"
+  },
+  {
+    "en": "PCG Metadata",
+    "zh": "PCG 元数据",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pcg-metadata"
+  },
+  {
+    "en": "PCG Metadata Attribute",
+    "zh": "PCG 元数据属性",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "pcg-metadata-attribute"
+  },
+  {
+    "en": "PCG Metadata Operation",
+    "zh": "PCG 元数据运算",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pcg-metadata-operation"
+  },
+  {
+    "en": "PCG Context",
+    "zh": "PCG 上下文",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pcg-context"
+  },
+  {
+    "en": "PCG Settings",
+    "zh": "PCG 设置基类",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pcg-settings"
+  },
+  {
+    "en": "PCG Node",
+    "zh": "PCG 节点基类",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pcg-node"
+  },
+  {
+    "en": "PCG Subgraph",
+    "zh": "PCG 子图",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "pcg-subgraph"
+  },
+  {
+    "en": "PCG Loop",
+    "zh": "PCG 循环节点",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "pcg-loop"
+  },
+  {
+    "en": "PCG Branch",
+    "zh": "PCG 分支节点",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "pcg-branch"
+  },
+  {
+    "en": "PCG Reroute",
+    "zh": "PCG 重路由节点",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "pcg-reroute"
+  },
+  {
+    "en": "Get Actor Data",
+    "zh": "获取演员数据节点",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "get-actor-data"
+  },
+  {
+    "en": "Get Landscape Data",
+    "zh": "获取地貌数据节点",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "get-landscape-data"
+  },
+  {
+    "en": "Get Spline Data",
+    "zh": "获取样条数据节点",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "get-spline-data"
+  },
+  {
+    "en": "Get Surface Data",
+    "zh": "获取表面数据节点",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "get-surface-data"
+  },
+  {
+    "en": "Get Volume Data",
+    "zh": "获取体积数据节点",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "get-volume-data"
+  },
+  {
+    "en": "Get Primitive Data",
+    "zh": "获取图元数据节点",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "get-primitive-data"
+  },
+  {
+    "en": "Get Landscape Spline Data",
+    "zh": "获取地貌样条数据节点",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "get-landscape-spline-data"
+  },
+  {
+    "en": "Get Data From Actor Tag",
+    "zh": "按演员标签获取数据节点",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "get-data-from-actor-tag"
+  },
+  {
+    "en": "Get Data From Actor Tag Query",
+    "zh": "按演员标签查询获取数据节点",
+    "domains": [
+      "engine-pcg",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "get-data-from-actor-tag-query"
+  }
+]

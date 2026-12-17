@@ -1,0 +1,1122 @@
+[
+  {
+    "en": "Channel Receiver",
+    "zh": "通道接收端",
+    "domains": [
+      "software-rust"
+    ],
+    "technologies": [
+      "rust"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "channel-receiver"
+  },
+  {
+    "en": "TryRecv",
+    "zh": "非阻塞接收",
+    "domains": [
+      "software-rust"
+    ],
+    "technologies": [
+      "rust"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "tryrecv"
+  },
+  {
+    "en": "Immutable Array",
+    "zh": "不可变数组",
+    "domains": [
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "immutable-array"
+  },
+  {
+    "en": "Concurrent Dictionary",
+    "zh": "并发字典",
+    "domains": [
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "concurrent-dictionary"
+  },
+  {
+    "en": "Concurrent Queue",
+    "zh": "并发队列",
+    "domains": [
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "concurrent-queue"
+  },
+  {
+    "en": "Immutable HashSet",
+    "zh": "不可变哈希集",
+    "domains": [
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "immutable-hashset"
+  },
+  {
+    "en": "Immutable Stack",
+    "zh": "不可变栈",
+    "domains": [
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "immutable-stack"
+  },
+  {
+    "en": "ReadOnly Collection",
+    "zh": "只读集合",
+    "domains": [
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "readonly-collection"
+  },
+  {
+    "en": "Collection Expression",
+    "zh": "集合表达式",
+    "domains": [
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "collection-expression"
+  },
+  {
+    "en": "Frozen Set",
+    "zh": "冻结集合",
+    "domains": [
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "frozen-set"
+  },
+  {
+    "en": "Lookup Collection",
+    "zh": "查找集合",
+    "domains": [
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "lookup-collection"
+  },
+  {
+    "en": "Async Enumerable",
+    "zh": "异步可枚举",
+    "domains": [
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "async-enumerable"
+  },
+  {
+    "en": "Async Enumerator",
+    "zh": "异步枚举器",
+    "domains": [
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "async-enumerator"
+  },
+  {
+    "en": "ValueTask Source",
+    "zh": "ValueTask源",
+    "domains": [
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "valuetask-source"
+  },
+  {
+    "en": "IAsync Disposable",
+    "zh": "异步可释放",
+    "domains": [
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "iasync-disposable"
+  },
+  {
+    "en": "Configure Awaitable",
+    "zh": "可配置等待对象",
+    "domains": [
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "configure-awaitable"
+  },
+  {
+    "en": "Periodic Timer",
+    "zh": "周期定时器",
+    "domains": [
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "periodic-timer"
+  },
+  {
+    "en": "Channel Unbounded",
+    "zh": "无界通道",
+    "domains": [
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "channel-unbounded"
+  },
+  {
+    "en": "Channel Bounded",
+    "zh": "有界通道",
+    "domains": [
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "channel-bounded"
+  },
+  {
+    "en": "Parallel ForEachAsync",
+    "zh": "并行异步遍历",
+    "domains": [
+      "software-c-5"
+    ],
+    "technologies": [
+      "csharp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "parallel-foreachasync"
+  },
+  {
+    "en": "Unordered Map",
+    "zh": "无序映射",
+    "domains": [
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "unordered-map"
+  },
+  {
+    "en": "Unordered Set",
+    "zh": "无序集合",
+    "domains": [
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "unordered-set"
+  },
+  {
+    "en": "Multimap",
+    "zh": "多重映射",
+    "domains": [
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "multimap"
+  },
+  {
+    "en": "Multiset",
+    "zh": "多重集合",
+    "domains": [
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "multiset"
+  },
+  {
+    "en": "Priority Queue Adapter",
+    "zh": "优先队列适配器",
+    "domains": [
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "priority-queue-adapter"
+  },
+  {
+    "en": "Stack Adapter",
+    "zh": "栈适配器",
+    "domains": [
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "stack-adapter"
+  },
+  {
+    "en": "Queue Adapter",
+    "zh": "队列适配器",
+    "domains": [
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "queue-adapter"
+  },
+  {
+    "en": "String Allocator",
+    "zh": "字符串分配器",
+    "domains": [
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "string-allocator"
+  },
+  {
+    "en": "Polymorphic Allocator",
+    "zh": "多态分配器",
+    "domains": [
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "polymorphic-allocator"
+  },
+  {
+    "en": "Memory Resource",
+    "zh": "内存资源",
+    "domains": [
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "memory-resource"
+  },
+  {
+    "en": "Basic String View",
+    "zh": "基础字符串视图",
+    "domains": [
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "basic-string-view"
+  },
+  {
+    "en": "Filesystem Path",
+    "zh": "文件系统路径",
+    "domains": [
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "filesystem-path"
+  },
+  {
+    "en": "Regex Iterator",
+    "zh": "正则迭代器",
+    "domains": [
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "regex-iterator"
+  },
+  {
+    "en": "Format Context",
+    "zh": "格式化上下文",
+    "domains": [
+      "software-c-4"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "format-context"
+  },
+  {
+    "en": "FFI Boundary",
+    "zh": "FFI边界",
+    "domains": [
+      "software-23"
+    ],
+    "technologies": [
+      "lua"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "ffi-boundary"
+  },
+  {
+    "en": "Foreign Function Interface",
+    "zh": "外部函数接口",
+    "domains": [
+      "software-23"
+    ],
+    "technologies": [
+      "lua"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "foreign-function-interface"
+  },
+  {
+    "en": "C ABI",
+    "zh": "C应用二进制接口",
+    "domains": [
+      "software-23"
+    ],
+    "technologies": [
+      "lua"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "c-abi"
+  },
+  {
+    "en": "Embedding",
+    "zh": "嵌入",
+    "domains": [
+      "software-23"
+    ],
+    "technologies": [
+      "lua"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "embedding"
+  },
+  {
+    "en": "Extension Module",
+    "zh": "扩展模块",
+    "domains": [
+      "software-23"
+    ],
+    "technologies": [
+      "lua"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "extension-module"
+  },
+  {
+    "en": "Native Module",
+    "zh": "原生模块",
+    "domains": [
+      "software-23"
+    ],
+    "technologies": [
+      "lua"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "native-module"
+  },
+  {
+    "en": "Marshalling",
+    "zh": "编组",
+    "domains": [
+      "software-23"
+    ],
+    "technologies": [
+      "lua"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "marshalling"
+  },
+  {
+    "en": "Unmarshalling",
+    "zh": "解组",
+    "domains": [
+      "software-23"
+    ],
+    "technologies": [
+      "lua"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "unmarshalling"
+  },
+  {
+    "en": "Script Host",
+    "zh": "脚本宿主",
+    "domains": [
+      "software-23"
+    ],
+    "technologies": [
+      "rust"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "script-host"
+  },
+  {
+    "en": "Script Sandbox",
+    "zh": "脚本沙箱",
+    "domains": [
+      "software-23"
+    ],
+    "technologies": [
+      "rust"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "script-sandbox"
+  },
+  {
+    "en": "Native Binding",
+    "zh": "原生绑定",
+    "domains": [
+      "software-23"
+    ],
+    "technologies": [
+      "rust"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "native-binding"
+  },
+  {
+    "en": "Reflection Binding",
+    "zh": "反射绑定",
+    "domains": [
+      "software-23"
+    ],
+    "technologies": [
+      "rust"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "reflection-binding"
+  },
+  {
+    "en": "Callback Bridge",
+    "zh": "回调桥",
+    "domains": [
+      "software-23"
+    ],
+    "technologies": [
+      "rust"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "callback-bridge"
+  },
+  {
+    "en": "Variant Value",
+    "zh": "变体值",
+    "domains": [
+      "software-23"
+    ],
+    "technologies": [
+      "rust"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "variant-value"
+  },
+  {
+    "en": "Dynamic Invocation",
+    "zh": "动态调用",
+    "domains": [
+      "software-23"
+    ],
+    "technologies": [
+      "rust"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "dynamic-invocation"
+  },
+  {
+    "en": "Script Error",
+    "zh": "脚本错误",
+    "domains": [
+      "software-23"
+    ],
+    "technologies": [
+      "rust"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "script-error"
+  },
+  {
+    "en": "NAT Traversal",
+    "zh": "NAT穿透",
+    "domains": [
+      "software-4"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "nat-traversal"
+  },
+  {
+    "en": "Session Ticket",
+    "zh": "会话票据",
+    "domains": [
+      "software-4"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "session-ticket"
+  },
+  {
+    "en": "Region Ping",
+    "zh": "区域延迟",
+    "domains": [
+      "software-4"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "region-ping"
+  },
+  {
+    "en": "Reconnect Attempt",
+    "zh": "重连尝试",
+    "domains": [
+      "software-4"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "reconnect-attempt"
+  },
+  {
+    "en": "Player Authentication",
+    "zh": "玩家认证",
+    "domains": [
+      "software-4"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "player-authentication"
+  },
+  {
+    "en": "Token Refresh",
+    "zh": "令牌刷新",
+    "domains": [
+      "software-4"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "token-refresh"
+  },
+  {
+    "en": "Inventory Persistence",
+    "zh": "背包持久化",
+    "domains": [
+      "software-4"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "inventory-persistence"
+  },
+  {
+    "en": "Economy Transaction",
+    "zh": "经济事务",
+    "domains": [
+      "software-4"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "economy-transaction"
+  },
+  {
+    "en": "Leaderboard Snapshot",
+    "zh": "排行榜快照",
+    "domains": [
+      "software-4"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "leaderboard-snapshot"
+  },
+  {
+    "en": "Player Ban",
+    "zh": "玩家封禁",
+    "domains": [
+      "software-4"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "player-ban"
+  },
+  {
+    "en": "Rate Limit Bucket",
+    "zh": "限流桶",
+    "domains": [
+      "software-4"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "rate-limit-bucket"
+  },
+  {
+    "en": "Audit Event",
+    "zh": "审计事件",
+    "domains": [
+      "software-4"
+    ],
+    "technologies": [
+      "game-backend"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "audit-event"
+  },
+  {
+    "en": "Artifact Promotion",
+    "zh": "构件晋级",
+    "domains": [
+      "software-30"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "artifact-promotion"
+  },
+  {
+    "en": "Build Matrix",
+    "zh": "构建矩阵",
+    "domains": [
+      "software-30"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "build-matrix"
+  },
+  {
+    "en": "Cache Key",
+    "zh": "缓存键",
+    "domains": [
+      "software-30"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cache-key"
+  },
+  {
+    "en": "Artifact Retention",
+    "zh": "构件保留",
+    "domains": [
+      "software-30"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "artifact-retention"
+  },
+  {
+    "en": "Release Gate",
+    "zh": "发布门禁",
+    "domains": [
+      "software-30"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "release-gate"
+  },
+  {
+    "en": "Deployment Manifest",
+    "zh": "部署清单",
+    "domains": [
+      "software-30"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "deployment-manifest"
+  },
+  {
+    "en": "Semantic Release",
+    "zh": "语义化发布",
+    "domains": [
+      "software-30"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "semantic-release"
+  },
+  {
+    "en": "Changelog Generation",
+    "zh": "变更日志生成",
+    "domains": [
+      "software-30"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "changelog-generation"
+  },
+  {
+    "en": "Version Bump",
+    "zh": "版本递增",
+    "domains": [
+      "software-30"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "version-bump"
+  },
+  {
+    "en": "Hotfix Release",
+    "zh": "热修复发布",
+    "domains": [
+      "software-30"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "hotfix-release"
+  },
+  {
+    "en": "Rollback Release",
+    "zh": "回滚发布",
+    "domains": [
+      "software-30"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "rollback-release"
+  },
+  {
+    "en": "Canary Deployment",
+    "zh": "金丝雀部署",
+    "domains": [
+      "software-30"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "canary-deployment"
+  },
+  {
+    "en": "Smoke Gate",
+    "zh": "冒烟门禁",
+    "domains": [
+      "software-30"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "smoke-gate"
+  },
+  {
+    "en": "Release Notes",
+    "zh": "发布说明",
+    "domains": [
+      "software-30"
+    ],
+    "technologies": [
+      "cpp"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "release-notes"
+  },
+  {
+    "en": "Python C Extension",
+    "zh": "Python C扩展",
+    "domains": [
+      "software-23"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "python-c-extension-python"
+  },
+  {
+    "en": "Python Buffer Protocol",
+    "zh": "Python缓冲协议",
+    "domains": [
+      "software-23"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "python-buffer-protocol"
+  },
+  {
+    "en": "Python Capsule",
+    "zh": "Python胶囊",
+    "domains": [
+      "software-23"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "python-capsule"
+  },
+  {
+    "en": "Python GIL",
+    "zh": "Python全局解释器锁",
+    "domains": [
+      "software-23"
+    ],
+    "technologies": [
+      "python"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "python-gil"
+  }
+]

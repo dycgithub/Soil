@@ -1,0 +1,962 @@
+[
+  {
+    "en": "Binary Choice",
+    "zh": "二元选择",
+    "domains": [
+      "humanities-31"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "binary-choice"
+  },
+  {
+    "en": "Multiple Choice",
+    "zh": "多项选择",
+    "domains": [
+      "humanities-31"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "multiple-choice"
+  },
+  {
+    "en": "Hidden Choice",
+    "zh": "隐藏选择",
+    "domains": [
+      "humanities-31"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "hidden-choice"
+  },
+  {
+    "en": "Delayed Choice",
+    "zh": "延迟选择",
+    "domains": [
+      "humanities-31"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "delayed-choice"
+  },
+  {
+    "en": "Reversible Choice",
+    "zh": "可逆选择",
+    "domains": [
+      "humanities-31"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "reversible-choice"
+  },
+  {
+    "en": "Moral Choice",
+    "zh": "道德选择",
+    "domains": [
+      "humanities-31"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "moral-choice"
+  },
+  {
+    "en": "Narrative Gate",
+    "zh": "叙事门控",
+    "domains": [
+      "humanities-31"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "narrative-gate"
+  },
+  {
+    "en": "Narrative Flag",
+    "zh": "叙事标记",
+    "domains": [
+      "humanities-31"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "narrative-flag"
+  },
+  {
+    "en": "Narrative State",
+    "zh": "叙事状态",
+    "domains": [
+      "humanities-31"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "narrative-state"
+  },
+  {
+    "en": "Narrative Variable",
+    "zh": "叙事变量",
+    "domains": [
+      "humanities-31"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "narrative-variable"
+  },
+  {
+    "en": "Storylet System",
+    "zh": "故事单元系统",
+    "domains": [
+      "humanities-31"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "storylet-system"
+  },
+  {
+    "en": "Narrative Callback",
+    "zh": "叙事回调",
+    "domains": [
+      "humanities-31"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "narrative-callback"
+  },
+  {
+    "en": "Narrative Recombination",
+    "zh": "叙事重组",
+    "domains": [
+      "humanities-31"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "narrative-recombination"
+  },
+  {
+    "en": "Branching Structure",
+    "zh": "分支结构",
+    "domains": [
+      "humanities-31"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "branching-structure"
+  },
+  {
+    "en": "Convergent Branching",
+    "zh": "汇聚式分支",
+    "domains": [
+      "humanities-31"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "convergent-branching"
+  },
+  {
+    "en": "Divergent Branching",
+    "zh": "发散式分支",
+    "domains": [
+      "humanities-31"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "divergent-branching"
+  },
+  {
+    "en": "Side Light",
+    "zh": "侧光",
+    "domains": [
+      "humanities-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "side-light"
+  },
+  {
+    "en": "Silhouette Backlight",
+    "zh": "剪影逆光",
+    "domains": [
+      "humanities-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "silhouette-backlight"
+  },
+  {
+    "en": "Color Wash",
+    "zh": "色彩洗墙",
+    "domains": [
+      "humanities-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "color-wash"
+  },
+  {
+    "en": "Gelled Light",
+    "zh": "色片灯光",
+    "domains": [
+      "humanities-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "gelled-light"
+  },
+  {
+    "en": "Lighting Plot",
+    "zh": "灯光图",
+    "domains": [
+      "humanities-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "lighting-plot"
+  },
+  {
+    "en": "Light Preset",
+    "zh": "灯光预设",
+    "domains": [
+      "humanities-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "light-preset"
+  },
+  {
+    "en": "Followspot Cue",
+    "zh": "追光提示",
+    "domains": [
+      "humanities-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "followspot-cue"
+  },
+  {
+    "en": "Blackout Cue",
+    "zh": "全黑提示",
+    "domains": [
+      "humanities-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "blackout-cue"
+  },
+  {
+    "en": "Reader-response Theory",
+    "zh": "读者反应理论",
+    "domains": [
+      "humanities-10"
+    ],
+    "technologies": [],
+    "types": [
+      "theory"
+    ],
+    "id": "reader-response-theory"
+  },
+  {
+    "en": "Reception Theory",
+    "zh": "接受理论",
+    "domains": [
+      "humanities-10"
+    ],
+    "technologies": [],
+    "types": [
+      "theory"
+    ],
+    "id": "reception-theory"
+  },
+  {
+    "en": "Analepsis",
+    "zh": "追叙",
+    "domains": [
+      "humanities-10"
+    ],
+    "technologies": [],
+    "types": [
+      "theory"
+    ],
+    "id": "analepsis"
+  },
+  {
+    "en": "Iterative Narration",
+    "zh": "反复叙述",
+    "domains": [
+      "humanities-10"
+    ],
+    "technologies": [],
+    "types": [
+      "theory"
+    ],
+    "id": "iterative-narration"
+  },
+  {
+    "en": "Narrative Reliability",
+    "zh": "叙事可靠性",
+    "domains": [
+      "humanities-10"
+    ],
+    "technologies": [],
+    "types": [
+      "theory"
+    ],
+    "id": "narrative-reliability"
+  },
+  {
+    "en": "Historiographic Metafiction",
+    "zh": "历史编纂元小说",
+    "domains": [
+      "humanities-10"
+    ],
+    "technologies": [],
+    "types": [
+      "theory"
+    ],
+    "id": "historiographic-metafiction"
+  },
+  {
+    "en": "Narrative Causality",
+    "zh": "叙事因果性",
+    "domains": [
+      "humanities-10"
+    ],
+    "technologies": [],
+    "types": [
+      "theory"
+    ],
+    "id": "narrative-causality"
+  },
+  {
+    "en": "Dadaism",
+    "zh": "达达主义文学",
+    "domains": [
+      "humanities-11"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "dadaism"
+  },
+  {
+    "en": "Modernism",
+    "zh": "现代主义文学",
+    "domains": [
+      "humanities-11"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "modernism"
+  },
+  {
+    "en": "Postmodernism",
+    "zh": "后现代主义文学",
+    "domains": [
+      "humanities-11"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "postmodernism"
+  },
+  {
+    "en": "Postcolonial Literature",
+    "zh": "后殖民文学",
+    "domains": [
+      "humanities-11"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "postcolonial-literature"
+  },
+  {
+    "en": "Diaspora Literature",
+    "zh": "离散文学",
+    "domains": [
+      "humanities-11"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "diaspora-literature"
+  },
+  {
+    "en": "Transnational Literature",
+    "zh": "跨国文学",
+    "domains": [
+      "humanities-11"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "transnational-literature"
+  },
+  {
+    "en": "Minority Literature",
+    "zh": "少数群体文学",
+    "domains": [
+      "humanities-11"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "minority-literature"
+  },
+  {
+    "en": "Working-class Literature",
+    "zh": "工人阶级文学",
+    "domains": [
+      "humanities-11"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "working-class-literature"
+  },
+  {
+    "en": "Feminist Literature",
+    "zh": "女性主义文学",
+    "domains": [
+      "humanities-11"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "feminist-literature"
+  },
+  {
+    "en": "Queer Literature",
+    "zh": "酷儿文学",
+    "domains": [
+      "humanities-11"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "queer-literature"
+  },
+  {
+    "en": "Speculative Realism",
+    "zh": "推想现实主义",
+    "domains": [
+      "humanities-11"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "speculative-realism"
+  },
+  {
+    "en": "Roman à clef",
+    "zh": "影射小说",
+    "domains": [
+      "humanities-11"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "roman-a-clef"
+  },
+  {
+    "en": "Condition-of-England Novel",
+    "zh": "英国社会问题小说",
+    "domains": [
+      "humanities-11"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "condition-of-england-novel"
+  },
+  {
+    "en": "Industrial Novel",
+    "zh": "工业小说",
+    "domains": [
+      "humanities-11"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "industrial-novel"
+  },
+  {
+    "en": "Regional Novel",
+    "zh": "地域小说",
+    "domains": [
+      "humanities-11"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "regional-novel"
+  },
+  {
+    "en": "Saga Novel",
+    "zh": "家族史诗小说",
+    "domains": [
+      "humanities-11"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "saga-novel"
+  },
+  {
+    "en": "Gothic Romance",
+    "zh": "哥特传奇小说",
+    "domains": [
+      "humanities-11"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "gothic-romance"
+  },
+  {
+    "en": "Domestic Realism",
+    "zh": "家庭现实主义",
+    "domains": [
+      "humanities-11"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "domestic-realism"
+  },
+  {
+    "en": "Dhoti",
+    "zh": "多提",
+    "domains": [
+      "humanities-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "dhoti"
+  },
+  {
+    "en": "Keffiyeh",
+    "zh": "头巾",
+    "domains": [
+      "humanities-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "keffiyeh"
+  },
+  {
+    "en": "Burnous",
+    "zh": "柏柏尔斗篷",
+    "domains": [
+      "humanities-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "burnous"
+  },
+  {
+    "en": "Hauberk",
+    "zh": "锁子甲",
+    "domains": [
+      "humanities-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "hauberk"
+  },
+  {
+    "en": "Brigandine",
+    "zh": "布面铁甲",
+    "domains": [
+      "humanities-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "brigandine"
+  },
+  {
+    "en": "Lamellar Armor",
+    "zh": "扎甲",
+    "domains": [
+      "humanities-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "lamellar-armor"
+  },
+  {
+    "en": "Scale Armor",
+    "zh": "鳞甲",
+    "domains": [
+      "humanities-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "scale-armor"
+  },
+  {
+    "en": "Plate Armor",
+    "zh": "板甲",
+    "domains": [
+      "humanities-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "plate-armor"
+  },
+  {
+    "en": "Maille",
+    "zh": "链甲",
+    "domains": [
+      "humanities-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "maille"
+  },
+  {
+    "en": "Pavise",
+    "zh": "大盾",
+    "domains": [
+      "humanities-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "pavise"
+  },
+  {
+    "en": "Buckler",
+    "zh": "小圆盾",
+    "domains": [
+      "humanities-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "buckler"
+  },
+  {
+    "en": "Kite Shield",
+    "zh": "鸢盾",
+    "domains": [
+      "humanities-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "kite-shield"
+  },
+  {
+    "en": "Heater Shield",
+    "zh": "加热器盾",
+    "domains": [
+      "humanities-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "heater-shield"
+  },
+  {
+    "en": "Heraldic Device",
+    "zh": "纹章图案",
+    "domains": [
+      "humanities-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "heraldic-device"
+  },
+  {
+    "en": "Coat of Arms",
+    "zh": "纹章",
+    "domains": [
+      "humanities-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "coat-of-arms"
+  },
+  {
+    "en": "Totemic Emblem",
+    "zh": "图腾徽记",
+    "domains": [
+      "humanities-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "totemic-emblem"
+  },
+  {
+    "en": "Royal Regalia",
+    "zh": "王室仪仗",
+    "domains": [
+      "humanities-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "royal-regalia"
+  },
+  {
+    "en": "Crown Regalia",
+    "zh": "王冠仪仗",
+    "domains": [
+      "humanities-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "crown-regalia"
+  },
+  {
+    "en": "Funerary Mask",
+    "zh": "葬礼面具",
+    "domains": [
+      "humanities-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "funerary-mask"
+  },
+  {
+    "en": "Death Mask",
+    "zh": "死者面具",
+    "domains": [
+      "humanities-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "death-mask"
+  },
+  {
+    "en": "Ritual Headdress",
+    "zh": "仪式头饰",
+    "domains": [
+      "humanities-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ritual-headdress"
+  },
+  {
+    "en": "Cheat Out",
+    "zh": "面向观众偏转",
+    "domains": [
+      "humanities-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cheat-out"
+  },
+  {
+    "en": "Downstaging",
+    "zh": "退向前台",
+    "domains": [
+      "humanities-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "downstaging"
+  },
+  {
+    "en": "Composition",
+    "zh": "构图",
+    "domains": [
+      "humanities-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "composition"
+  },
+  {
+    "en": "Point of Focus",
+    "zh": "注意力点",
+    "domains": [
+      "humanities-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "point-of-focus"
+  },
+  {
+    "en": "Levels",
+    "zh": "舞台层次",
+    "domains": [
+      "humanities-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "levels"
+  },
+  {
+    "en": "Planes",
+    "zh": "舞台平面",
+    "domains": [
+      "humanities-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "planes"
+  },
+  {
+    "en": "Full Mask",
+    "zh": "全面具",
+    "domains": [
+      "humanities-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "full-mask"
+  },
+  {
+    "en": "Commedia Mask",
+    "zh": "即兴喜剧面具",
+    "domains": [
+      "humanities-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "commedia-mask"
+  },
+  {
+    "en": "Mask Work",
+    "zh": "面具表演",
+    "domains": [
+      "humanities-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "mask-work"
+  },
+  {
+    "en": "Gesture Language",
+    "zh": "手势语言",
+    "domains": [
+      "humanities-22"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "gesture-language"
+  }
+]

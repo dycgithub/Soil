@@ -1,0 +1,1122 @@
+[
+  {
+    "en": "HDRP Decal Projector",
+    "zh": "HDRP贴花投影器",
+    "domains": [
+      "engine-hdrp"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "hdrp-decal-projector"
+  },
+  {
+    "en": "HDRP Density Volume",
+    "zh": "HDRP密度体积",
+    "domains": [
+      "engine-hdrp"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "hdrp-density-volume"
+  },
+  {
+    "en": "HDRP Local Volumetric Fog",
+    "zh": "HDRP局部体积雾",
+    "domains": [
+      "engine-hdrp"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "hdrp-local-volumetric-fog"
+  },
+  {
+    "en": "HDRP Ray Tracing",
+    "zh": "HDRP光线追踪",
+    "domains": [
+      "engine-hdrp"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "hdrp-ray-tracing"
+  },
+  {
+    "en": "HDRP Path Tracing",
+    "zh": "HDRP路径追踪",
+    "domains": [
+      "engine-hdrp"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "hdrp-path-tracing"
+  },
+  {
+    "en": "HDRP Water System",
+    "zh": "HDRP水体系统",
+    "domains": [
+      "engine-hdrp"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "hdrp-water-system"
+  },
+  {
+    "en": "HDRP Lens Flare",
+    "zh": "HDRP镜头光晕",
+    "domains": [
+      "engine-hdrp"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "hdrp-lens-flare"
+  },
+  {
+    "en": "Add Float",
+    "zh": "浮点加法",
+    "domains": [
+      "engine-blueprint-nodes"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "add-float"
+  },
+  {
+    "en": "Subtract Float",
+    "zh": "浮点减法",
+    "domains": [
+      "engine-blueprint-nodes"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "subtract-float"
+  },
+  {
+    "en": "Multiply Float",
+    "zh": "浮点乘法",
+    "domains": [
+      "engine-blueprint-nodes"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "multiply-float"
+  },
+  {
+    "en": "Divide Float",
+    "zh": "浮点除法",
+    "domains": [
+      "engine-blueprint-nodes"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "divide-float"
+  },
+  {
+    "en": "Map Range Unclamped",
+    "zh": "非夹取范围映射",
+    "domains": [
+      "engine-blueprint-nodes"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "map-range-unclamped"
+  },
+  {
+    "en": "Random Float",
+    "zh": "随机浮点",
+    "domains": [
+      "engine-blueprint-nodes"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "random-float"
+  },
+  {
+    "en": "Random Integer",
+    "zh": "随机整数",
+    "domains": [
+      "engine-blueprint-nodes"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "random-integer"
+  },
+  {
+    "en": "Random Bool",
+    "zh": "随机布尔",
+    "domains": [
+      "engine-blueprint-nodes"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "random-bool"
+  },
+  {
+    "en": "Random Unit Vector",
+    "zh": "随机单位向量",
+    "domains": [
+      "engine-blueprint-nodes"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "random-unit-vector"
+  },
+  {
+    "en": "Random Point in Bounding Box",
+    "zh": "包围盒随机点",
+    "domains": [
+      "engine-blueprint-nodes"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "random-point-in-bounding-box"
+  },
+  {
+    "en": "Seeded Random Stream",
+    "zh": "种子随机流",
+    "domains": [
+      "engine-blueprint-nodes"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "seeded-random-stream"
+  },
+  {
+    "en": "Random Stream",
+    "zh": "随机流",
+    "domains": [
+      "engine-blueprint-nodes"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "random-stream"
+  },
+  {
+    "en": "Nearly Equal",
+    "zh": "几乎相等",
+    "domains": [
+      "engine-blueprint-nodes"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "nearly-equal"
+  },
+  {
+    "en": "Is Nearly Zero",
+    "zh": "几乎为零",
+    "domains": [
+      "engine-blueprint-nodes"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "is-nearly-zero"
+  },
+  {
+    "en": "Array Add",
+    "zh": "数组添加",
+    "domains": [
+      "engine-blueprint-nodes"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "array-add"
+  },
+  {
+    "en": "Array Remove",
+    "zh": "数组移除",
+    "domains": [
+      "engine-blueprint-nodes"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "array-remove"
+  },
+  {
+    "en": "Array Find",
+    "zh": "数组查找",
+    "domains": [
+      "engine-blueprint-nodes"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "array-find"
+  },
+  {
+    "en": "Array Contains",
+    "zh": "数组包含",
+    "domains": [
+      "engine-blueprint-nodes"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "array-contains"
+  },
+  {
+    "en": "Array Length",
+    "zh": "数组长度",
+    "domains": [
+      "engine-blueprint-nodes"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "array-length"
+  },
+  {
+    "en": "Array Get",
+    "zh": "数组获取",
+    "domains": [
+      "engine-blueprint-nodes"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "array-get"
+  },
+  {
+    "en": "Array Set",
+    "zh": "数组设置",
+    "domains": [
+      "engine-blueprint-nodes"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "array-set"
+  },
+  {
+    "en": "Array Clear",
+    "zh": "数组清空",
+    "domains": [
+      "engine-blueprint-nodes"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "array-clear"
+  },
+  {
+    "en": "Array Shuffle",
+    "zh": "数组洗牌",
+    "domains": [
+      "engine-blueprint-nodes"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "array-shuffle"
+  },
+  {
+    "en": "Array Sort",
+    "zh": "数组排序",
+    "domains": [
+      "engine-blueprint-nodes"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "array-sort"
+  },
+  {
+    "en": "Map Add",
+    "zh": "映射添加",
+    "domains": [
+      "engine-blueprint-nodes"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "map-add"
+  },
+  {
+    "en": "Map Find",
+    "zh": "映射查找",
+    "domains": [
+      "engine-blueprint-nodes"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "map-find"
+  },
+  {
+    "en": "Map Remove",
+    "zh": "映射移除",
+    "domains": [
+      "engine-blueprint-nodes"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "map-remove"
+  },
+  {
+    "en": "Map Contains",
+    "zh": "映射包含",
+    "domains": [
+      "engine-blueprint-nodes"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "map-contains"
+  },
+  {
+    "en": "Map Length",
+    "zh": "映射长度",
+    "domains": [
+      "engine-blueprint-nodes"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "map-length"
+  },
+  {
+    "en": "Map Get",
+    "zh": "映射获取",
+    "domains": [
+      "engine-blueprint-nodes"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "map-get"
+  },
+  {
+    "en": "Map Set",
+    "zh": "映射设置",
+    "domains": [
+      "engine-blueprint-nodes"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "map-set"
+  },
+  {
+    "en": "Map Clear",
+    "zh": "映射清空",
+    "domains": [
+      "engine-blueprint-nodes"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "map-clear"
+  },
+  {
+    "en": "Set Add",
+    "zh": "集合添加",
+    "domains": [
+      "engine-blueprint-nodes"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "set-add"
+  },
+  {
+    "en": "Set Contains",
+    "zh": "集合包含",
+    "domains": [
+      "engine-blueprint-nodes"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "set-contains"
+  },
+  {
+    "en": "Append",
+    "zh": "Append字符串",
+    "domains": [
+      "engine-blueprint-nodes"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "append"
+  },
+  {
+    "en": "Format Text",
+    "zh": "格式化文本",
+    "domains": [
+      "engine-blueprint-nodes"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "format-text"
+  },
+  {
+    "en": "Conv String To Text",
+    "zh": "字符串转文本",
+    "domains": [
+      "engine-blueprint-nodes"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "conv-string-to-text"
+  },
+  {
+    "en": "Conv Text To String",
+    "zh": "文本转字符串",
+    "domains": [
+      "engine-blueprint-nodes"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "conv-text-to-string"
+  },
+  {
+    "en": "To Upper",
+    "zh": "大写转换",
+    "domains": [
+      "engine-blueprint-nodes"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "to-upper"
+  },
+  {
+    "en": "To Lower",
+    "zh": "小写转换",
+    "domains": [
+      "engine-blueprint-nodes"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "to-lower"
+  },
+  {
+    "en": "Replace",
+    "zh": "字符串替换",
+    "domains": [
+      "engine-blueprint-nodes"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "replace"
+  },
+  {
+    "en": "Parse Into Array",
+    "zh": "字符串解析数组",
+    "domains": [
+      "engine-blueprint-nodes"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "parse-into-array"
+  },
+  {
+    "en": "Get Substring",
+    "zh": "获取子字符串",
+    "domains": [
+      "engine-blueprint-nodes"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "get-substring"
+  },
+  {
+    "en": "Event BeginOverlap",
+    "zh": "开始重叠事件",
+    "domains": [
+      "engine-blueprint-nodes"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "action"
+    ],
+    "id": "event-beginoverlap"
+  },
+  {
+    "en": "Event EndOverlap",
+    "zh": "结束重叠事件",
+    "domains": [
+      "engine-blueprint-nodes"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "action"
+    ],
+    "id": "event-endoverlap"
+  },
+  {
+    "en": "Event Possess",
+    "zh": "受控事件",
+    "domains": [
+      "engine-blueprint-nodes"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "action"
+    ],
+    "id": "event-possess"
+  },
+  {
+    "en": "Event Unpossess",
+    "zh": "解除受控事件",
+    "domains": [
+      "engine-blueprint-nodes"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "action"
+    ],
+    "id": "event-unpossess"
+  },
+  {
+    "en": "Event ActorBeginCursorOver",
+    "zh": "鼠标悬停事件",
+    "domains": [
+      "engine-blueprint-nodes"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "action"
+    ],
+    "id": "event-actorbegincursorover"
+  },
+  {
+    "en": "Input Axis",
+    "zh": "输入轴",
+    "domains": [
+      "engine-blueprint-nodes"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "action"
+    ],
+    "id": "input-axis"
+  },
+  {
+    "en": "Enhanced Input Action",
+    "zh": "增强输入动作",
+    "domains": [
+      "engine-blueprint-nodes"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "action"
+    ],
+    "id": "enhanced-input-action"
+  },
+  {
+    "en": "Enhanced Input Mapping Context",
+    "zh": "增强输入映射上下文",
+    "domains": [
+      "engine-blueprint-nodes"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "action"
+    ],
+    "id": "enhanced-input-mapping-context"
+  },
+  {
+    "en": "Is Input Key Down",
+    "zh": "输入键按下",
+    "domains": [
+      "engine-blueprint-nodes"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "action"
+    ],
+    "id": "is-input-key-down"
+  },
+  {
+    "en": "Was Input Key Just Pressed",
+    "zh": "输入键刚按下",
+    "domains": [
+      "engine-blueprint-nodes"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "action"
+    ],
+    "id": "was-input-key-just-pressed"
+  },
+  {
+    "en": "Set Is Enabled",
+    "zh": "设置启用状态",
+    "domains": [
+      "engine-blueprint-nodes"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "set-is-enabled"
+  },
+  {
+    "en": "Set Focus",
+    "zh": "设置焦点",
+    "domains": [
+      "engine-blueprint-nodes"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "set-focus"
+  },
+  {
+    "en": "Set Keyboard Focus",
+    "zh": "设置键盘焦点",
+    "domains": [
+      "engine-blueprint-nodes"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "set-keyboard-focus"
+  },
+  {
+    "en": "AudioMixerSnapshot",
+    "zh": "音频混音快照",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "audiomixersnapshot"
+  },
+  {
+    "en": "AudioMixerTransition",
+    "zh": "音频混音过渡",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "audiomixertransition"
+  },
+  {
+    "en": "AudioMixerPlayable",
+    "zh": "音频混音可播放对象",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "audiomixerplayable"
+  },
+  {
+    "en": "AudioReverbZone",
+    "zh": "音频混响区",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "audioreverbzone"
+  },
+  {
+    "en": "AudioSpatializer",
+    "zh": "音频空间化器",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "audiospatializer"
+  },
+  {
+    "en": "AudioConfiguration",
+    "zh": "音频配置",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "audioconfiguration"
+  },
+  {
+    "en": "AudioVelocityUpdateMode",
+    "zh": "音频速度更新模式",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "audiovelocityupdatemode"
+  },
+  {
+    "en": "AudioRolloffMode",
+    "zh": "音频衰减模式",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "audiorolloffmode"
+  },
+  {
+    "en": "AudioClipLoadType",
+    "zh": "音频剪辑加载类型",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "audiocliploadtype"
+  },
+  {
+    "en": "AudioClipCompressionFormat",
+    "zh": "音频剪辑压缩格式",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "audioclipcompressionformat"
+  },
+  {
+    "en": "AudioClipLoadState",
+    "zh": "音频剪辑加载状态",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "audiocliploadstate"
+  },
+  {
+    "en": "MicrophoneDevice",
+    "zh": "麦克风设备",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "microphonedevice"
+  },
+  {
+    "en": "DSP Buffer Size",
+    "zh": "DSP缓冲区大小",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "dsp-buffer-size"
+  },
+  {
+    "en": "Audio Thread",
+    "zh": "音频线程",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "audio-thread"
+  },
+  {
+    "en": "Audio DSP Graph",
+    "zh": "音频DSP图",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "audio-dsp-graph"
+  },
+  {
+    "en": "Native Audio Plugin",
+    "zh": "原生音频插件",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "native-audio-plugin"
+  },
+  {
+    "en": "OnAudioFilterRead",
+    "zh": "音频过滤回调",
+    "domains": [
+      "engine-20"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "tool"
+    ],
+    "id": "onaudiofilterread"
+  }
+]

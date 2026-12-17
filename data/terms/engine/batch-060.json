@@ -1,0 +1,1295 @@
+[
+  {
+    "en": "Asset Label",
+    "zh": "资源标签",
+    "domains": [
+      "engine-7",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity",
+      "game-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "asset-label"
+  },
+  {
+    "en": "Streaming Assets",
+    "zh": "流式资源目录",
+    "domains": [
+      "engine-7",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity",
+      "game-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "streaming-assets"
+  },
+  {
+    "en": "Persistent Data Path",
+    "zh": "持久化数据路径",
+    "domains": [
+      "engine-7",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity",
+      "game-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "persistent-data-path"
+  },
+  {
+    "en": "PlayerPrefs",
+    "zh": "玩家偏好存储",
+    "domains": [
+      "engine-7",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity",
+      "game-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "playerprefs"
+  },
+  {
+    "en": "Delta Time",
+    "zh": "帧间隔",
+    "domains": [
+      "engine-7",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity",
+      "game-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "delta-time"
+  },
+  {
+    "en": "Fixed Timestep",
+    "zh": "固定时间步长",
+    "domains": [
+      "engine-7",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity",
+      "game-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "fixed-timestep"
+  },
+  {
+    "en": "Unscaled Time",
+    "zh": "未缩放时间",
+    "domains": [
+      "engine-7",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity",
+      "game-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "unscaled-time"
+  },
+  {
+    "en": "Realtime Since Startup",
+    "zh": "启动后真实时间",
+    "domains": [
+      "engine-7",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity",
+      "game-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "realtime-since-startup"
+  },
+  {
+    "en": "Player Loop",
+    "zh": "播放器循环",
+    "domains": [
+      "engine-7",
+      "engine-unity"
+    ],
+    "technologies": [
+      "unity",
+      "game-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "player-loop"
+  },
+  {
+    "en": "Pawn",
+    "zh": "受控实体",
+    "domains": [
+      "engine-7",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "pawn"
+  },
+  {
+    "en": "Character",
+    "zh": "角色类",
+    "domains": [
+      "engine-7",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "character"
+  },
+  {
+    "en": "Player Controller",
+    "zh": "玩家控制器",
+    "domains": [
+      "engine-7",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "player-controller"
+  },
+  {
+    "en": "AI Controller",
+    "zh": "人工智能控制器",
+    "domains": [
+      "engine-7",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "ai-controller"
+  },
+  {
+    "en": "Game Mode",
+    "zh": "游戏模式类",
+    "domains": [
+      "engine-7",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "game-mode"
+  },
+  {
+    "en": "Game State",
+    "zh": "游戏状态类",
+    "domains": [
+      "engine-7",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "game-state"
+  },
+  {
+    "en": "Player State",
+    "zh": "玩家状态类",
+    "domains": [
+      "engine-7",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "player-state"
+  },
+  {
+    "en": "Game Instance",
+    "zh": "游戏实例",
+    "domains": [
+      "engine-7",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "game-instance"
+  },
+  {
+    "en": "Game Session",
+    "zh": "游戏会话",
+    "domains": [
+      "engine-7",
+      "software-6",
+      "engine-unreal-engine",
+      "engine-14"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "game-backend",
+      "game-engine"
+    ],
+    "types": [
+      "component",
+      "concept"
+    ],
+    "id": "game-session"
+  },
+  {
+    "en": "Local Player",
+    "zh": "本地玩家",
+    "domains": [
+      "engine-7",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "local-player"
+  },
+  {
+    "en": "Player Camera Manager",
+    "zh": "玩家摄像机管理器",
+    "domains": [
+      "engine-7",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "player-camera-manager"
+  },
+  {
+    "en": "Player Start",
+    "zh": "玩家起点",
+    "domains": [
+      "engine-7",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "player-start"
+  },
+  {
+    "en": "Level Script Actor",
+    "zh": "关卡脚本参与者",
+    "domains": [
+      "engine-7",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "level-script-actor"
+  },
+  {
+    "en": "Actor Component",
+    "zh": "参与者组件",
+    "domains": [
+      "engine-7",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "actor-component"
+  },
+  {
+    "en": "Scene Component",
+    "zh": "场景组件",
+    "domains": [
+      "engine-7",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "scene-component"
+  },
+  {
+    "en": "Primitive Component",
+    "zh": "图元组件",
+    "domains": [
+      "engine-7",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "primitive-component"
+  },
+  {
+    "en": "Root Component",
+    "zh": "根组件",
+    "domains": [
+      "engine-7",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "root-component"
+  },
+  {
+    "en": "Child Actor Component",
+    "zh": "子参与者组件",
+    "domains": [
+      "engine-7",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "child-actor-component"
+  },
+  {
+    "en": "Movement Component",
+    "zh": "移动组件",
+    "domains": [
+      "engine-7",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "movement-component"
+  },
+  {
+    "en": "Character Movement Component",
+    "zh": "角色移动组件",
+    "domains": [
+      "engine-7",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "character-movement-component"
+  },
+  {
+    "en": "Projectile Movement Component",
+    "zh": "抛射物移动组件",
+    "domains": [
+      "engine-7",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "projectile-movement-component"
+  },
+  {
+    "en": "Spring Arm Component",
+    "zh": "弹簧臂组件",
+    "domains": [
+      "engine-7",
+      "gamedesign-4",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "spring-arm-component"
+  },
+  {
+    "en": "Widget Component",
+    "zh": "控件组件",
+    "domains": [
+      "engine-7",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "widget-component"
+  },
+  {
+    "en": "Widget Interaction Component",
+    "zh": "控件交互组件",
+    "domains": [
+      "engine-7",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "widget-interaction-component"
+  },
+  {
+    "en": "Audio Component",
+    "zh": "音频组件",
+    "domains": [
+      "engine-7",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "audio-component"
+  },
+  {
+    "en": "Timeline Component",
+    "zh": "时间轴组件",
+    "domains": [
+      "engine-7",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "timeline-component"
+  },
+  {
+    "en": "Box Component",
+    "zh": "盒体组件",
+    "domains": [
+      "engine-7",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "box-component"
+  },
+  {
+    "en": "Sphere Component",
+    "zh": "球体组件",
+    "domains": [
+      "engine-7",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "sphere-component"
+  },
+  {
+    "en": "Capsule Component",
+    "zh": "胶囊体组件",
+    "domains": [
+      "engine-7",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "capsule-component"
+  },
+  {
+    "en": "Static Mesh Component",
+    "zh": "静态网格体组件",
+    "domains": [
+      "engine-7",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "static-mesh-component"
+  },
+  {
+    "en": "Skeletal Mesh Component",
+    "zh": "骨骼网格体组件",
+    "domains": [
+      "engine-7",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "skeletal-mesh-component"
+  },
+  {
+    "en": "Hierarchical Instanced Static Mesh Component",
+    "zh": "分层实例化静态网格体组件",
+    "domains": [
+      "engine-7",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "hierarchical-instanced-static-mesh-component"
+  },
+  {
+    "en": "Class Default Object",
+    "zh": "类默认对象",
+    "domains": [
+      "engine-7",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "aliases": [
+      "CDO"
+    ],
+    "id": "class-default-object"
+  },
+  {
+    "en": "World Subsystem",
+    "zh": "世界子系统",
+    "domains": [
+      "engine-7",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "world-subsystem"
+  },
+  {
+    "en": "Engine Subsystem",
+    "zh": "引擎子系统",
+    "domains": [
+      "engine-7",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "engine-subsystem"
+  },
+  {
+    "en": "Game Instance Subsystem",
+    "zh": "游戏实例子系统",
+    "domains": [
+      "engine-7",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "game-instance-subsystem"
+  },
+  {
+    "en": "Local Player Subsystem",
+    "zh": "本地玩家子系统",
+    "domains": [
+      "engine-7",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "local-player-subsystem"
+  },
+  {
+    "en": "Editor Subsystem",
+    "zh": "编辑器子系统",
+    "domains": [
+      "engine-7",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "editor-subsystem"
+  },
+  {
+    "en": "Primary Data Asset",
+    "zh": "主数据资产",
+    "domains": [
+      "engine-7",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "primary-data-asset"
+  },
+  {
+    "en": "Data Table",
+    "zh": "数据表",
+    "domains": [
+      "engine-7",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "data-table"
+  },
+  {
+    "en": "Curve Table",
+    "zh": "曲线表",
+    "domains": [
+      "engine-7",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "curve-table"
+  },
+  {
+    "en": "Data Registry",
+    "zh": "数据注册表",
+    "domains": [
+      "engine-7",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "data-registry"
+  },
+  {
+    "en": "Data Layer",
+    "zh": "数据层",
+    "domains": [
+      "engine-7",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "data-layer"
+  },
+  {
+    "en": "World Partition",
+    "zh": "世界分区",
+    "domains": [
+      "engine-7",
+      "engine-unreal-engine",
+      "engine-world-partition"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "game-engine",
+      "procedural-generation"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "world-partition"
+  },
+  {
+    "en": "Level Instance",
+    "zh": "关卡实例",
+    "domains": [
+      "engine-7",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "level-instance"
+  },
+  {
+    "en": "Level Blueprint Editor",
+    "zh": "关卡蓝图编辑器",
+    "domains": [
+      "engine-7",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "level-blueprint-editor"
+  },
+  {
+    "en": "World Outliner",
+    "zh": "世界大纲视图",
+    "domains": [
+      "engine-7",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "world-outliner"
+  },
+  {
+    "en": "Details Panel",
+    "zh": "详情面板",
+    "domains": [
+      "engine-7",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "details-panel"
+  },
+  {
+    "en": "Content Browser",
+    "zh": "内容浏览器",
+    "domains": [
+      "engine-7",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "content-browser"
+  },
+  {
+    "en": "World Settings",
+    "zh": "世界设置",
+    "domains": [
+      "engine-7",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "world-settings"
+  },
+  {
+    "en": "Gameplay Framework",
+    "zh": "游戏玩法框架",
+    "domains": [
+      "engine-7",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "game-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gameplay-framework"
+  },
+  {
+    "en": "Gameplay Ability System",
+    "zh": "游戏技能系统",
+    "domains": [
+      "engine-7",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "game-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "GAS"
+    ],
+    "id": "gameplay-ability-system"
+  },
+  {
+    "en": "Gameplay Ability",
+    "zh": "游戏技能",
+    "domains": [
+      "engine-7",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "game-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gameplay-ability"
+  },
+  {
+    "en": "Ability System Component",
+    "zh": "技能系统组件",
+    "domains": [
+      "engine-7",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "game-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "ability-system-component"
+  },
+  {
+    "en": "Gameplay Effect",
+    "zh": "游戏效果",
+    "domains": [
+      "engine-7",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "game-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gameplay-effect"
+  },
+  {
+    "en": "Gameplay Cue",
+    "zh": "游戏提示",
+    "domains": [
+      "engine-7",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "game-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gameplay-cue"
+  },
+  {
+    "en": "Gameplay Tag",
+    "zh": "游戏标签",
+    "domains": [
+      "engine-7",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "game-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gameplay-tag"
+  },
+  {
+    "en": "Gameplay Attribute",
+    "zh": "游戏属性",
+    "domains": [
+      "engine-7",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "game-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gameplay-attribute"
+  },
+  {
+    "en": "Attribute Set",
+    "zh": "属性集",
+    "domains": [
+      "engine-7",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "game-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "attribute-set"
+  },
+  {
+    "en": "Ability Task",
+    "zh": "技能任务",
+    "domains": [
+      "engine-7",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "game-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "ability-task"
+  },
+  {
+    "en": "Gameplay Event",
+    "zh": "游戏玩法事件",
+    "domains": [
+      "engine-7",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "game-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gameplay-event"
+  },
+  {
+    "en": "Ability Spec",
+    "zh": "技能规格",
+    "domains": [
+      "engine-7",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "game-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "ability-spec"
+  },
+  {
+    "en": "Gameplay Effect Context",
+    "zh": "游戏效果上下文",
+    "domains": [
+      "engine-7",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "game-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gameplay-effect-context"
+  },
+  {
+    "en": "Gameplay Tag Container",
+    "zh": "游戏标签容器",
+    "domains": [
+      "engine-7",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "game-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gameplay-tag-container"
+  },
+  {
+    "en": "Gameplay Tag Query",
+    "zh": "游戏标签查询",
+    "domains": [
+      "engine-7",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "game-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gameplay-tag-query"
+  },
+  {
+    "en": "Enhanced Input",
+    "zh": "增强输入",
+    "domains": [
+      "engine-7",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "game-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "enhanced-input"
+  },
+  {
+    "en": "Input Action",
+    "zh": "输入动作",
+    "domains": [
+      "engine-7",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "game-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "input-action"
+  },
+  {
+    "en": "Input Mapping Context",
+    "zh": "输入映射上下文",
+    "domains": [
+      "engine-7",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "game-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "input-mapping-context"
+  },
+  {
+    "en": "Input Modifier",
+    "zh": "输入修饰器",
+    "domains": [
+      "engine-7",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "game-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "input-modifier"
+  },
+  {
+    "en": "Input Trigger",
+    "zh": "输入触发器",
+    "domains": [
+      "engine-7",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "game-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "input-trigger"
+  },
+  {
+    "en": "Input Binding",
+    "zh": "输入绑定",
+    "domains": [
+      "engine-7",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "game-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "input-binding"
+  }
+]

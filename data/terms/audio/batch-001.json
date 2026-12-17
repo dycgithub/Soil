@@ -1,0 +1,987 @@
+[
+  {
+    "en": "Pitch",
+    "zh": "音高",
+    "domains": [
+      "audio-25",
+      "acoustics"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "pitch"
+  },
+  {
+    "en": "Interval",
+    "zh": "音程",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "interval"
+  },
+  {
+    "en": "Octave",
+    "zh": "八度",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "octave"
+  },
+  {
+    "en": "Semitone",
+    "zh": "半音",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "semitone"
+  },
+  {
+    "en": "Whole Tone",
+    "zh": "全音",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "whole-tone"
+  },
+  {
+    "en": "Tritone",
+    "zh": "三全音",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tritone"
+  },
+  {
+    "en": "Perfect Fifth",
+    "zh": "纯五度",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "perfect-fifth"
+  },
+  {
+    "en": "Major Third",
+    "zh": "大三度",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "major-third"
+  },
+  {
+    "en": "Minor Third",
+    "zh": "小三度",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "minor-third"
+  },
+  {
+    "en": "Key Signature",
+    "zh": "调号",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "key-signature"
+  },
+  {
+    "en": "Accidental",
+    "zh": "临时变音记号",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "accidental"
+  },
+  {
+    "en": "Enharmonic Equivalence",
+    "zh": "等音关系",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "enharmonic-equivalence"
+  },
+  {
+    "en": "Equal Temperament",
+    "zh": "平均律",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "equal-temperament"
+  },
+  {
+    "en": "Just Intonation",
+    "zh": "纯律",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "just-intonation"
+  },
+  {
+    "en": "Circle of Fifths",
+    "zh": "五度圈",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "circle-of-fifths"
+  },
+  {
+    "en": "Tonality",
+    "zh": "调性",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tonality"
+  },
+  {
+    "en": "Atonality",
+    "zh": "无调性",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "atonality"
+  },
+  {
+    "en": "Polytonality",
+    "zh": "多调性",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "polytonality"
+  },
+  {
+    "en": "Chromaticism",
+    "zh": "半音化",
+    "domains": [
+      "audio-25"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "chromaticism"
+  },
+  {
+    "en": "Consonance",
+    "zh": "协和",
+    "domains": [
+      "audio-25",
+      "descriptors-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept",
+      "descriptor"
+    ],
+    "aliases": [
+      "Consonant"
+    ],
+    "id": "consonance"
+  },
+  {
+    "en": "Dissonance",
+    "zh": "不协和",
+    "domains": [
+      "audio-25",
+      "descriptors-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept",
+      "descriptor"
+    ],
+    "aliases": [
+      "Dissonant"
+    ],
+    "id": "dissonance"
+  },
+  {
+    "en": "Baroque Music",
+    "zh": "巴洛克音乐",
+    "domains": [
+      "audio-26"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "baroque-music"
+  },
+  {
+    "en": "Chamber Music",
+    "zh": "室内乐",
+    "domains": [
+      "audio-26"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "chamber-music"
+  },
+  {
+    "en": "Opera",
+    "zh": "歌剧",
+    "domains": [
+      "audio-26"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "opera"
+  },
+  {
+    "en": "Jazz",
+    "zh": "爵士乐",
+    "domains": [
+      "audio-26",
+      "gamedesign-38"
+    ],
+    "technologies": [],
+    "types": [
+      "genre",
+      "game-tag"
+    ],
+    "id": "jazz"
+  },
+  {
+    "en": "Blues",
+    "zh": "布鲁斯",
+    "domains": [
+      "audio-26"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "blues"
+  },
+  {
+    "en": "Bebop",
+    "zh": "比博普爵士",
+    "domains": [
+      "audio-26"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "bebop"
+  },
+  {
+    "en": "Swing Music",
+    "zh": "摇摆乐",
+    "domains": [
+      "audio-26"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "swing-music"
+  },
+  {
+    "en": "Bossa Nova",
+    "zh": "波萨诺瓦",
+    "domains": [
+      "audio-26"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "bossa-nova"
+  },
+  {
+    "en": "Reggae",
+    "zh": "雷鬼乐",
+    "domains": [
+      "audio-26"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "reggae"
+  },
+  {
+    "en": "Funk",
+    "zh": "放克乐",
+    "domains": [
+      "audio-26"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "funk"
+  },
+  {
+    "en": "Disco",
+    "zh": "迪斯科",
+    "domains": [
+      "audio-26"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "disco"
+  },
+  {
+    "en": "Hip Hop",
+    "zh": "嘻哈音乐",
+    "domains": [
+      "audio-26"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "hip-hop"
+  },
+  {
+    "en": "Punk Rock",
+    "zh": "朋克摇滚",
+    "domains": [
+      "audio-26"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "punk-rock"
+  },
+  {
+    "en": "Progressive Rock",
+    "zh": "前卫摇滚",
+    "domains": [
+      "audio-26"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "progressive-rock"
+  },
+  {
+    "en": "Heavy Metal",
+    "zh": "重金属",
+    "domains": [
+      "audio-26",
+      "gamedesign-38"
+    ],
+    "technologies": [],
+    "types": [
+      "genre",
+      "game-tag"
+    ],
+    "id": "heavy-metal"
+  },
+  {
+    "en": "Post-Rock",
+    "zh": "后摇滚",
+    "domains": [
+      "audio-26"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "post-rock"
+  },
+  {
+    "en": "House Music",
+    "zh": "浩室音乐",
+    "domains": [
+      "audio-26"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "house-music"
+  },
+  {
+    "en": "Techno",
+    "zh": "科技舞曲",
+    "domains": [
+      "audio-26"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "techno"
+  },
+  {
+    "en": "Trance Music",
+    "zh": "迷幻舞曲",
+    "domains": [
+      "audio-26"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "trance-music"
+  },
+  {
+    "en": "Drum and Bass",
+    "zh": "鼓打贝斯",
+    "domains": [
+      "audio-26"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "drum-and-bass"
+  },
+  {
+    "en": "Dubstep",
+    "zh": "回响贝斯",
+    "domains": [
+      "audio-26"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "dubstep"
+  },
+  {
+    "en": "Ambient Music",
+    "zh": "氛围音乐",
+    "domains": [
+      "audio-26",
+      "gamedesign-38"
+    ],
+    "technologies": [],
+    "types": [
+      "genre",
+      "game-tag"
+    ],
+    "id": "ambient-music"
+  },
+  {
+    "en": "Chiptune",
+    "zh": "芯片音乐",
+    "domains": [
+      "audio-26",
+      "gamedesign-38"
+    ],
+    "technologies": [],
+    "types": [
+      "genre",
+      "game-tag"
+    ],
+    "id": "chiptune"
+  },
+  {
+    "en": "Synthwave",
+    "zh": "合成器浪潮",
+    "domains": [
+      "audio-26",
+      "gamedesign-38"
+    ],
+    "technologies": [],
+    "types": [
+      "genre",
+      "game-tag"
+    ],
+    "id": "synthwave"
+  },
+  {
+    "en": "Vaporwave",
+    "zh": "蒸汽波",
+    "domains": [
+      "audio-26"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "vaporwave"
+  },
+  {
+    "en": "Breakbeat",
+    "zh": "碎拍",
+    "domains": [
+      "audio-26"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "breakbeat"
+  },
+  {
+    "en": "Glitch Music",
+    "zh": "故障音乐",
+    "domains": [
+      "audio-26"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "glitch-music"
+  },
+  {
+    "en": "Shoegaze",
+    "zh": "盯鞋摇滚",
+    "domains": [
+      "audio-26"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "shoegaze"
+  },
+  {
+    "en": "Trip Hop",
+    "zh": "神游舞曲",
+    "domains": [
+      "audio-26"
+    ],
+    "technologies": [],
+    "types": [
+      "genre"
+    ],
+    "id": "trip-hop"
+  },
+  {
+    "en": "Minimal Music",
+    "zh": "极简音乐",
+    "domains": [
+      "audio-27"
+    ],
+    "technologies": [],
+    "types": [
+      "style"
+    ],
+    "id": "minimal-music"
+  },
+  {
+    "en": "Musique Concrète",
+    "zh": "具体音乐",
+    "domains": [
+      "audio-27"
+    ],
+    "technologies": [],
+    "types": [
+      "style"
+    ],
+    "id": "musique-concrete"
+  },
+  {
+    "en": "Aleatoric Music",
+    "zh": "偶然音乐",
+    "domains": [
+      "audio-27"
+    ],
+    "technologies": [],
+    "types": [
+      "style"
+    ],
+    "id": "aleatoric-music"
+  },
+  {
+    "en": "Serialism",
+    "zh": "序列主义",
+    "domains": [
+      "audio-27"
+    ],
+    "technologies": [],
+    "types": [
+      "style"
+    ],
+    "id": "serialism"
+  },
+  {
+    "en": "Impressionist Music",
+    "zh": "印象主义音乐",
+    "domains": [
+      "audio-27"
+    ],
+    "technologies": [],
+    "types": [
+      "style"
+    ],
+    "id": "impressionist-music"
+  },
+  {
+    "en": "Neoclassical Music",
+    "zh": "新古典主义音乐",
+    "domains": [
+      "audio-27"
+    ],
+    "technologies": [],
+    "types": [
+      "style"
+    ],
+    "id": "neoclassical-music"
+  },
+  {
+    "en": "Drone Music",
+    "zh": "持续音音乐",
+    "domains": [
+      "audio-27"
+    ],
+    "technologies": [],
+    "types": [
+      "style"
+    ],
+    "id": "drone-music"
+  },
+  {
+    "en": "Industrial Music",
+    "zh": "工业音乐",
+    "domains": [
+      "audio-27"
+    ],
+    "technologies": [],
+    "types": [
+      "style"
+    ],
+    "id": "industrial-music"
+  },
+  {
+    "en": "Dark Ambient",
+    "zh": "暗黑氛围音乐",
+    "domains": [
+      "audio-27"
+    ],
+    "technologies": [],
+    "types": [
+      "style"
+    ],
+    "id": "dark-ambient"
+  },
+  {
+    "en": "Lo-Fi",
+    "zh": "低保真风格",
+    "domains": [
+      "audio-27",
+      "descriptors-20",
+      "gamedesign-38"
+    ],
+    "technologies": [],
+    "types": [
+      "style",
+      "descriptor",
+      "game-tag"
+    ],
+    "id": "lo-fi"
+  },
+  {
+    "en": "Psychedelic Rock",
+    "zh": "迷幻摇滚",
+    "domains": [
+      "audio-27"
+    ],
+    "technologies": [],
+    "types": [
+      "style"
+    ],
+    "id": "psychedelic-rock"
+  },
+  {
+    "en": "Electroacoustic Music",
+    "zh": "电声音乐",
+    "domains": [
+      "audio-27"
+    ],
+    "technologies": [],
+    "types": [
+      "style"
+    ],
+    "id": "electroacoustic-music"
+  },
+  {
+    "en": "Tempo",
+    "zh": "速度",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tempo"
+  },
+  {
+    "en": "Beat",
+    "zh": "拍",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "beat"
+  },
+  {
+    "en": "Meter",
+    "zh": "节拍",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "meter"
+  },
+  {
+    "en": "Time Signature",
+    "zh": "拍号",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "time-signature"
+  },
+  {
+    "en": "Downbeat",
+    "zh": "强拍",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "downbeat"
+  },
+  {
+    "en": "Upbeat",
+    "zh": "弱起拍",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "upbeat-2"
+  },
+  {
+    "en": "Syncopation",
+    "zh": "切分音",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "syncopation"
+  },
+  {
+    "en": "Polyrhythm",
+    "zh": "复节奏",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "polyrhythm"
+  },
+  {
+    "en": "Cross-Rhythm",
+    "zh": "交错节奏",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cross-rhythm"
+  },
+  {
+    "en": "Hemiola",
+    "zh": "赫米奥拉节奏",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "hemiola"
+  },
+  {
+    "en": "Tuplet",
+    "zh": "连音组",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tuplet"
+  },
+  {
+    "en": "Triplet",
+    "zh": "三连音",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "triplet"
+  },
+  {
+    "en": "Backbeat",
+    "zh": "反拍重音",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "backbeat"
+  },
+  {
+    "en": "Rubato",
+    "zh": "自由速度",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "rubato"
+  },
+  {
+    "en": "Accelerando",
+    "zh": "渐快",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "accelerando"
+  },
+  {
+    "en": "Ritardando",
+    "zh": "渐慢",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ritardando"
+  },
+  {
+    "en": "Fermata",
+    "zh": "延长记号",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "fermata"
+  },
+  {
+    "en": "Anacrusis",
+    "zh": "弱起",
+    "domains": [
+      "audio-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "anacrusis"
+  }
+]

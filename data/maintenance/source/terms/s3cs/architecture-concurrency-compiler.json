@@ -1,0 +1,16 @@
+[
+{"id": "ieee-754", "en": "IEEE 754", "zh": "IEEE 754 浮点数标准", "domains": ["18计算机体系结构"], "technologies": ["programming"], "types": ["technology"]},
+{"id": "mapreduce", "en": "MapReduce", "zh": "映射归约", "domains": ["18分布式系统"], "technologies": ["programming"], "types": ["framework"]},
+{"id": "simd-lane", "en": "SIMD lane", "zh": "SIMD 通道", "domains": ["18计算机体系结构"], "technologies": ["programming"], "types": ["concept"]},
+{"id": "never-type", "en": "never type", "zh": "Never 类型", "domains": ["18类型系统"], "technologies": ["programming"], "types": ["concept"]},
+{"id": "dwarf", "en": "DWARF", "zh": "DWARF 调试信息格式", "domains": ["18调试与诊断"], "technologies": ["programming"], "types": ["technology"]},
+{"id": "elf", "en": "ELF", "zh": "ELF 可执行与可链接格式", "domains": ["18操作系统"], "technologies": ["operating-system"], "types": ["technology"]},
+{"id": "mach-o", "en": "Mach-O", "zh": "Mach-O 文件格式", "domains": ["18操作系统"], "technologies": ["operating-system"], "types": ["technology"]},
+{"id": "portable-executable", "en": "Portable Executable", "zh": "PE 可移植可执行文件格式", "domains": ["18操作系统"], "technologies": ["operating-system"], "types": ["technology"]},
+{"id": "webassembly", "en": "WebAssembly", "zh": "网页汇编", "domains": ["18编译原理"], "technologies": ["programming"], "types": ["technology"]},
+{"id": "pratt-parser", "en": "Pratt parser", "zh": "Pratt 分析器", "domains": ["18编译原理"], "technologies": ["programming"], "types": ["component"]},
+{"id": "ll-parser", "en": "LL parser", "zh": "LL 分析器", "domains": ["18编译原理"], "technologies": ["programming"], "types": ["component"]},
+{"id": "lr-parser", "en": "LR parser", "zh": "LR 分析器", "domains": ["18编译原理"], "technologies": ["programming"], "types": ["component"]},
+{"id": "lalr-parser", "en": "LALR parser", "zh": "LALR 分析器", "domains": ["18编译原理"], "technologies": ["programming"], "types": ["component"]},
+{"id": "packrat-parser", "en": "packrat parser", "zh": "Packrat 分析器", "domains": ["18编译原理"], "technologies": ["programming"], "types": ["component"]}
+]

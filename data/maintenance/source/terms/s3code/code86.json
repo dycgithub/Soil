@@ -1,0 +1,11 @@
+[
+{"id": "c-sanitizer", "en": "C++ Sanitizer", "zh": "消毒器", "domains": ["18C++"], "types": ["concept"], "technologies": ["cpp"]},
+{"id": "undefinedbehaviorsanitizer", "en": "UndefinedBehaviorSanitizer", "zh": "未定义行为消毒器", "domains": ["18C++"], "types": ["concept"], "technologies": ["cpp"]},
+{"id": "threadsanitizer", "en": "ThreadSanitizer", "zh": "线程消毒器", "domains": ["18C++"], "types": ["concept"], "technologies": ["cpp"]},
+{"id": "leaksanitizer", "en": "LeakSanitizer", "zh": "泄漏消毒器", "domains": ["18C++"], "types": ["concept"], "technologies": ["cpp"]},
+{"id": "gdb-pretty-printer", "en": "GDB Pretty Printer", "zh": "GDB美化打印器", "domains": ["18C++"], "types": ["concept"], "technologies": ["cpp"]},
+{"id": "cmake-preset", "en": "CMake Preset", "zh": "CMake预设", "domains": ["18C++"], "types": ["concept"], "technologies": ["cpp"]},
+{"id": "ninja-build", "en": "Ninja Build", "zh": "Ninja构建", "domains": ["18C++"], "types": ["concept"], "technologies": ["cpp"]},
+{"id": "linker-script", "en": "Linker Script", "zh": "链接器脚本", "domains": ["18C++"], "types": ["concept"], "technologies": ["cpp"]},
+{"id": "compile-commands", "en": "Compile Commands", "zh": "编译命令", "domains": ["18C++"], "types": ["concept"], "technologies": ["cpp"]}
+]

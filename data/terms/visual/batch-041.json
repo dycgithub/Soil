@@ -1,0 +1,962 @@
+[
+  {
+    "en": "Decal Material",
+    "zh": "贴花材质",
+    "domains": [
+      "visual-62"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "decal-material"
+  },
+  {
+    "en": "Foliage Material",
+    "zh": "植被材质",
+    "domains": [
+      "visual-62"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "foliage-material"
+  },
+  {
+    "en": "Terrain Material",
+    "zh": "地形材质",
+    "domains": [
+      "visual-62"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "terrain-material"
+  },
+  {
+    "en": "Water Material",
+    "zh": "水体材质",
+    "domains": [
+      "visual-62"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "water-material"
+  },
+  {
+    "en": "Snow Material",
+    "zh": "积雪材质",
+    "domains": [
+      "visual-62"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "snow-material"
+  },
+  {
+    "en": "Wetness Mask",
+    "zh": "湿润遮罩",
+    "domains": [
+      "visual-62"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "wetness-mask"
+  },
+  {
+    "en": "Dirt Mask",
+    "zh": "污垢遮罩",
+    "domains": [
+      "visual-62"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "dirt-mask"
+  },
+  {
+    "en": "Edge Wear Mask",
+    "zh": "边缘磨损遮罩",
+    "domains": [
+      "visual-62"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "edge-wear-mask"
+  },
+  {
+    "en": "Tangent Normal",
+    "zh": "切线法线",
+    "domains": [
+      "visual-61"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tangent-normal"
+  },
+  {
+    "en": "Object Normal",
+    "zh": "对象法线",
+    "domains": [
+      "visual-61"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "object-normal"
+  },
+  {
+    "en": "Detail Normal",
+    "zh": "细节法线",
+    "domains": [
+      "visual-61"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "detail-normal"
+  },
+  {
+    "en": "Macro Normal",
+    "zh": "宏观法线",
+    "domains": [
+      "visual-61"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "macro-normal"
+  },
+  {
+    "en": "Micro Normal",
+    "zh": "微观法线",
+    "domains": [
+      "visual-61"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "micro-normal"
+  },
+  {
+    "en": "Detail Albedo",
+    "zh": "细节反照率",
+    "domains": [
+      "visual-61"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "detail-albedo"
+  },
+  {
+    "en": "Dirt Map",
+    "zh": "污垢贴图",
+    "domains": [
+      "visual-61"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "dirt-map"
+  },
+  {
+    "en": "Edge Wear Map",
+    "zh": "边缘磨损贴图",
+    "domains": [
+      "visual-61"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "edge-wear-map"
+  },
+  {
+    "en": "Rain Mask",
+    "zh": "雨水遮罩",
+    "domains": [
+      "visual-61"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "rain-mask"
+  },
+  {
+    "en": "Snow Mask",
+    "zh": "积雪遮罩",
+    "domains": [
+      "visual-61"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "snow-mask"
+  },
+  {
+    "en": "Moss Mask",
+    "zh": "苔藓遮罩",
+    "domains": [
+      "visual-61"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "moss-mask"
+  },
+  {
+    "en": "Crack Mask",
+    "zh": "裂纹遮罩",
+    "domains": [
+      "visual-61"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "crack-mask"
+  },
+  {
+    "en": "Leak Mask",
+    "zh": "渗漏遮罩",
+    "domains": [
+      "visual-61"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "leak-mask"
+  },
+  {
+    "en": "Decal Atlas",
+    "zh": "贴花图集",
+    "domains": [
+      "visual-61"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "decal-atlas"
+  },
+  {
+    "en": "Trim Atlas",
+    "zh": "条带图集",
+    "domains": [
+      "visual-61"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "trim-atlas"
+  },
+  {
+    "en": "UDIM Layout",
+    "zh": "UDIM布局",
+    "domains": [
+      "visual-61"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "udim-layout"
+  },
+  {
+    "en": "Mipmap Chain",
+    "zh": "纹理渐进链",
+    "domains": [
+      "visual-61"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "mipmap-chain"
+  },
+  {
+    "en": "Sun Light",
+    "zh": "太阳光",
+    "domains": [
+      "visual-63"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sun-light"
+  },
+  {
+    "en": "Moon Light",
+    "zh": "月光",
+    "domains": [
+      "visual-63"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "moon-light"
+  },
+  {
+    "en": "Rectangular Area Light",
+    "zh": "矩形面光",
+    "domains": [
+      "visual-63"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "rectangular-area-light"
+  },
+  {
+    "en": "Emissive Lighting",
+    "zh": "自发光照明",
+    "domains": [
+      "visual-63"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "emissive-lighting"
+  },
+  {
+    "en": "Fog Light",
+    "zh": "雾中光",
+    "domains": [
+      "visual-63"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "fog-light"
+  },
+  {
+    "en": "Light Cone",
+    "zh": "光锥",
+    "domains": [
+      "visual-63"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "light-cone"
+  },
+  {
+    "en": "Light Pool",
+    "zh": "光池",
+    "domains": [
+      "visual-63"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "light-pool"
+  },
+  {
+    "en": "Gobo Light",
+    "zh": "遮光图案灯",
+    "domains": [
+      "visual-63"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "gobo-light"
+  },
+  {
+    "en": "Photometric Light",
+    "zh": "光度灯",
+    "domains": [
+      "visual-63"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "photometric-light"
+  },
+  {
+    "en": "Light Intensity",
+    "zh": "光强",
+    "domains": [
+      "visual-63"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "light-intensity"
+  },
+  {
+    "en": "Light Attenuation",
+    "zh": "光衰减",
+    "domains": [
+      "visual-63"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "light-attenuation"
+  },
+  {
+    "en": "Inverse Square Falloff",
+    "zh": "反平方衰减",
+    "domains": [
+      "visual-63"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "inverse-square-falloff"
+  },
+  {
+    "en": "Soft Shadow",
+    "zh": "软阴影",
+    "domains": [
+      "visual-63"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "soft-shadow"
+  },
+  {
+    "en": "Hard Shadow",
+    "zh": "硬阴影",
+    "domains": [
+      "visual-63"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "hard-shadow"
+  },
+  {
+    "en": "Cascaded Shadow Map",
+    "zh": "级联阴影",
+    "domains": [
+      "visual-63"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cascaded-shadow-map"
+  },
+  {
+    "en": "Distance Field Shadow",
+    "zh": "距离场阴影",
+    "domains": [
+      "visual-63"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "distance-field-shadow"
+  },
+  {
+    "en": "Terrain Blockout",
+    "zh": "地形灰盒",
+    "domains": [
+      "visual-51"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "terrain-blockout"
+  },
+  {
+    "en": "Terrain Sculpt",
+    "zh": "地形雕刻",
+    "domains": [
+      "visual-51"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "terrain-sculpt"
+  },
+  {
+    "en": "Heightmap Terrain",
+    "zh": "高度图地形",
+    "domains": [
+      "visual-51"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "heightmap-terrain"
+  },
+  {
+    "en": "Landscape Layer",
+    "zh": "地景层",
+    "domains": [
+      "visual-51"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "landscape-layer"
+  },
+  {
+    "en": "Terrain Stamp",
+    "zh": "地形印章",
+    "domains": [
+      "visual-51"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "terrain-stamp"
+  },
+  {
+    "en": "Erosion Filter",
+    "zh": "侵蚀滤镜",
+    "domains": [
+      "visual-51"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "erosion-filter"
+  },
+  {
+    "en": "River Carving",
+    "zh": "河流雕刻",
+    "domains": [
+      "visual-51"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "river-carving"
+  },
+  {
+    "en": "Cliff Carving",
+    "zh": "峭壁雕刻",
+    "domains": [
+      "visual-51"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cliff-carving"
+  },
+  {
+    "en": "Rock Scatter",
+    "zh": "岩石散布",
+    "domains": [
+      "visual-51"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "rock-scatter"
+  },
+  {
+    "en": "Foliage Scatter",
+    "zh": "植被散布",
+    "domains": [
+      "visual-51"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "foliage-scatter"
+  },
+  {
+    "en": "Procedural Foliage",
+    "zh": "程序化植被",
+    "domains": [
+      "visual-51"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "procedural-foliage"
+  },
+  {
+    "en": "Biome Layer",
+    "zh": "生物群系层",
+    "domains": [
+      "visual-51"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "biome-layer"
+  },
+  {
+    "en": "Biome Mask",
+    "zh": "生物群系遮罩",
+    "domains": [
+      "visual-51"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "biome-mask"
+  },
+  {
+    "en": "Height Mask",
+    "zh": "高度遮罩",
+    "domains": [
+      "visual-51"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "height-mask"
+  },
+  {
+    "en": "Flow Mask",
+    "zh": "流向遮罩",
+    "domains": [
+      "visual-51"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "flow-mask"
+  },
+  {
+    "en": "Distance Mask",
+    "zh": "距离遮罩",
+    "domains": [
+      "visual-51"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "distance-mask"
+  },
+  {
+    "en": "Landscape Material",
+    "zh": "地景材质",
+    "domains": [
+      "visual-51"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "landscape-material"
+  },
+  {
+    "en": "Terrain Hole",
+    "zh": "地形洞",
+    "domains": [
+      "visual-51"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "terrain-hole"
+  },
+  {
+    "en": "Landscape Proxy",
+    "zh": "地景代理",
+    "domains": [
+      "visual-51"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "landscape-proxy"
+  },
+  {
+    "en": "Visibility Volume",
+    "zh": "可见性体积",
+    "domains": [
+      "visual-51"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "visibility-volume"
+  },
+  {
+    "en": "Wind Animation",
+    "zh": "风动动画",
+    "domains": [
+      "visual-51"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "wind-animation"
+  },
+  {
+    "en": "Interactive Foliage",
+    "zh": "交互植被",
+    "domains": [
+      "visual-51"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "interactive-foliage"
+  },
+  {
+    "en": "Footprint Decal",
+    "zh": "脚印贴花",
+    "domains": [
+      "visual-51"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "footprint-decal"
+  },
+  {
+    "en": "Wetness Interaction",
+    "zh": "湿润交互",
+    "domains": [
+      "visual-51"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "wetness-interaction"
+  },
+  {
+    "en": "Karst Window",
+    "zh": "喀斯特天窗",
+    "domains": [
+      "visual-53"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "karst-window"
+  },
+  {
+    "en": "Wave-Cut Notch",
+    "zh": "海蚀凹槽",
+    "domains": [
+      "visual-53"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "wave-cut-notch"
+  },
+  {
+    "en": "Wave-Cut Bench",
+    "zh": "海蚀台阶",
+    "domains": [
+      "visual-53"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "wave-cut-bench"
+  },
+  {
+    "en": "Dune Corridor",
+    "zh": "沙丘通道",
+    "domains": [
+      "visual-53"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "dune-corridor"
+  },
+  {
+    "en": "Dune Crest",
+    "zh": "沙丘脊",
+    "domains": [
+      "visual-53"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "dune-crest"
+  },
+  {
+    "en": "Dune Toe",
+    "zh": "沙丘趾",
+    "domains": [
+      "visual-53"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "dune-toe"
+  },
+  {
+    "en": "Hanging Glacier",
+    "zh": "悬冰川",
+    "domains": [
+      "visual-53"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "hanging-glacier"
+  },
+  {
+    "en": "Ice Moraine",
+    "zh": "冰碛",
+    "domains": [
+      "visual-53"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ice-moraine"
+  },
+  {
+    "en": "Proglacial Lake",
+    "zh": "冰前湖",
+    "domains": [
+      "visual-53"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "proglacial-lake"
+  },
+  {
+    "en": "Kettle Moraine",
+    "zh": "锅穴冰碛",
+    "domains": [
+      "visual-53"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "kettle-moraine"
+  },
+  {
+    "en": "Drumlin Field",
+    "zh": "鼓丘群",
+    "domains": [
+      "visual-53"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "drumlin-field"
+  },
+  {
+    "en": "Outwash Fan",
+    "zh": "冰水冲积扇",
+    "domains": [
+      "visual-53"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "outwash-fan"
+  },
+  {
+    "en": "Braided Outwash",
+    "zh": "辫状冰水流",
+    "domains": [
+      "visual-53"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "braided-outwash"
+  },
+  {
+    "en": "Permafrost Wedge",
+    "zh": "永冻土楔",
+    "domains": [
+      "visual-53"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "permafrost-wedge"
+  },
+  {
+    "en": "Thermokarst Lake",
+    "zh": "热融湖",
+    "domains": [
+      "visual-53"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "thermokarst-lake"
+  }
+]

@@ -1,0 +1,7 @@
+[
+{"id": "true-positive", "en": "True Positive", "zh": "真阳性", "domains": ["26视觉评价指标"], "types": ["metric"], "technologies": ["computer-vision"]},
+{"id": "true-negative", "en": "True Negative", "zh": "真阴性", "domains": ["26视觉评价指标"], "types": ["metric"], "technologies": ["computer-vision"]},
+{"id": "false-positive", "en": "False Positive", "zh": "假阳性", "domains": ["26视觉评价指标"], "types": ["metric"], "technologies": ["computer-vision"]},
+{"id": "false-negative", "en": "False Negative", "zh": "假阴性", "domains": ["26视觉评价指标"], "types": ["metric"], "technologies": ["computer-vision"]},
+{"id": "balanced-accuracy", "en": "Balanced Accuracy", "zh": "平衡准确率", "domains": ["26视觉评价指标"], "types": ["metric"], "technologies": ["computer-vision"]}
+]

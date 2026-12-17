@@ -1,0 +1,1131 @@
+[
+  {
+    "en": "Enemy Telegraph",
+    "zh": "敌人攻击预告",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "enemy-telegraph"
+  },
+  {
+    "en": "Boss Behavior",
+    "zh": "首领行为",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "boss-behavior"
+  },
+  {
+    "en": "Boss Pattern",
+    "zh": "首领攻击模式",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "pattern"
+    ],
+    "id": "boss-pattern"
+  },
+  {
+    "en": "Combat Rhythm",
+    "zh": "战斗节奏",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "combat-rhythm"
+  },
+  {
+    "en": "Encounter Difficulty",
+    "zh": "遭遇难度",
+    "domains": [
+      "ai-ai-director"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "encounter-difficulty"
+  },
+  {
+    "en": "Pacing Budget",
+    "zh": "节奏预算",
+    "domains": [
+      "ai-ai-director"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "pacing-budget"
+  },
+  {
+    "en": "Director Trigger",
+    "zh": "导演触发条件",
+    "domains": [
+      "ai-ai-director"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "director-trigger"
+  },
+  {
+    "en": "Player State Estimation",
+    "zh": "玩家状态估计",
+    "domains": [
+      "ai-ai-director"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "player-state-estimation"
+  },
+  {
+    "en": "Player Skill Estimation",
+    "zh": "玩家技能估计",
+    "domains": [
+      "ai-ai-director"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "player-skill-estimation"
+  },
+  {
+    "en": "Player Performance Model",
+    "zh": "玩家表现模型",
+    "domains": [
+      "ai-ai-director"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "player-performance-model"
+  },
+  {
+    "en": "Dynamic Spawn Control",
+    "zh": "动态生成控制",
+    "domains": [
+      "ai-ai-director"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "dynamic-spawn-control"
+  },
+  {
+    "en": "Adaptive Spawn System",
+    "zh": "自适应生成系统",
+    "domains": [
+      "ai-ai-director"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "adaptive-spawn-system"
+  },
+  {
+    "en": "Spawn Composition",
+    "zh": "生成构成",
+    "domains": [
+      "ai-ai-director"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "spawn-composition"
+  },
+  {
+    "en": "Spawn Timing",
+    "zh": "生成时机",
+    "domains": [
+      "ai-ai-director"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "spawn-timing"
+  },
+  {
+    "en": "Safe Spawn Point",
+    "zh": "安全生成点",
+    "domains": [
+      "ai-ai-director"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "safe-spawn-point"
+  },
+  {
+    "en": "Director Cooldown",
+    "zh": "导演冷却时间",
+    "domains": [
+      "ai-ai-director"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "director-cooldown"
+  },
+  {
+    "en": "Tension Management",
+    "zh": "张力管理",
+    "domains": [
+      "ai-ai-director"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "tension-management"
+  },
+  {
+    "en": "Intensity Management",
+    "zh": "强度管理",
+    "domains": [
+      "ai-ai-director"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "intensity-management"
+  },
+  {
+    "en": "Adaptive Pacing",
+    "zh": "自适应节奏控制",
+    "domains": [
+      "ai-ai-director"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "adaptive-pacing"
+  },
+  {
+    "en": "Player Stress Estimation",
+    "zh": "玩家压力估计",
+    "domains": [
+      "ai-ai-director"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "player-stress-estimation"
+  },
+  {
+    "en": "Player Engagement Model",
+    "zh": "玩家投入度模型",
+    "domains": [
+      "ai-ai-director"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "player-engagement-model"
+  },
+  {
+    "en": "Player Frustration Model",
+    "zh": "玩家挫败感模型",
+    "domains": [
+      "ai-ai-director"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "player-frustration-model"
+  },
+  {
+    "en": "Difficulty Adaptation",
+    "zh": "难度自适应",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "difficulty-adaptation"
+  },
+  {
+    "en": "Performance-Based Difficulty",
+    "zh": "基于表现的难度调整",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "performance-based-difficulty"
+  },
+  {
+    "en": "Rubber-Band AI",
+    "zh": "追赶式AI",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "rubber-band-ai"
+  },
+  {
+    "en": "Opponent Strategy Model",
+    "zh": "对手策略模型",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "opponent-strategy-model"
+  },
+  {
+    "en": "Opponent Action Prediction",
+    "zh": "对手行动预测",
+    "domains": [
+      "ai-ai",
+      "ai-ai-2"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "opponent-action-prediction"
+  },
+  {
+    "en": "NPC Awareness",
+    "zh": "NPC警觉度",
+    "domains": [
+      "ai-npc"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "npc-awareness"
+  },
+  {
+    "en": "NPC Alert State",
+    "zh": "NPC警戒状态",
+    "domains": [
+      "ai-npc"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "npc-alert-state"
+  },
+  {
+    "en": "NPC Suspicion State",
+    "zh": "NPC怀疑状态",
+    "domains": [
+      "ai-npc"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "npc-suspicion-state"
+  },
+  {
+    "en": "NPC Search Pattern",
+    "zh": "NPC搜索模式",
+    "domains": [
+      "ai-npc"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "npc-search-pattern"
+  },
+  {
+    "en": "NPC Patrol Route",
+    "zh": "NPC巡逻路线",
+    "domains": [
+      "ai-npc"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "npc-patrol-route"
+  },
+  {
+    "en": "Patrol Route Node",
+    "zh": "巡逻路线节点",
+    "domains": [
+      "ai-npc"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "patrol-route-node"
+  },
+  {
+    "en": "Guard Route",
+    "zh": "守卫路线",
+    "domains": [
+      "ai-npc"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "guard-route"
+  },
+  {
+    "en": "Investigation Point",
+    "zh": "调查点",
+    "domains": [
+      "ai-npc"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "investigation-point"
+  },
+  {
+    "en": "Last Seen Time",
+    "zh": "最后目击时间",
+    "domains": [
+      "ai-npc"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "last-seen-time"
+  },
+  {
+    "en": "Investigate Last Known Position",
+    "zh": "调查最后已知位置",
+    "domains": [
+      "ai-npc"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "action"
+    ],
+    "id": "investigate-last-known-position"
+  },
+  {
+    "en": "Alert Propagation",
+    "zh": "警报传播",
+    "domains": [
+      "ai-npc"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "alert-propagation"
+  },
+  {
+    "en": "Alarm Network",
+    "zh": "警报网络",
+    "domains": [
+      "ai-npc"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "alarm-network"
+  },
+  {
+    "en": "NPC Communication Network",
+    "zh": "NPC通信网络",
+    "domains": [
+      "ai-npc"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "npc-communication-network"
+  },
+  {
+    "en": "Squad Alert",
+    "zh": "小队警报",
+    "domains": [
+      "ai-npc"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "squad-alert"
+  },
+  {
+    "en": "Stealth Awareness",
+    "zh": "潜行感知",
+    "domains": [
+      "ai-npc"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "stealth-awareness"
+  },
+  {
+    "en": "Stealth Detection",
+    "zh": "潜行侦测",
+    "domains": [
+      "ai-npc"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "stealth-detection"
+  },
+  {
+    "en": "Suspicion Decay",
+    "zh": "怀疑度衰减",
+    "domains": [
+      "ai-npc"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "suspicion-decay"
+  },
+  {
+    "en": "Alert Decay",
+    "zh": "警戒度衰减",
+    "domains": [
+      "ai-npc"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "alert-decay"
+  },
+  {
+    "en": "Search Escalation",
+    "zh": "搜索升级",
+    "domains": [
+      "ai-npc"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "search-escalation"
+  },
+  {
+    "en": "NPC Schedule State",
+    "zh": "NPC日程状态",
+    "domains": [
+      "ai-npc"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "npc-schedule-state"
+  },
+  {
+    "en": "Routine Interruption",
+    "zh": "日常活动中断",
+    "domains": [
+      "ai-npc"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "routine-interruption"
+  },
+  {
+    "en": "NPC Needs Scheduling",
+    "zh": "NPC需求调度",
+    "domains": [
+      "ai-npc"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "npc-needs-scheduling"
+  },
+  {
+    "en": "Social Proximity",
+    "zh": "社交距离",
+    "domains": [
+      "ai-npc"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "social-proximity"
+  },
+  {
+    "en": "Bark System",
+    "zh": "短对白系统",
+    "domains": [
+      "ai-npc"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "bark-system"
+  },
+  {
+    "en": "Dialogue Bark",
+    "zh": "情境短对白",
+    "domains": [
+      "ai-npc"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "asset"
+    ],
+    "id": "dialogue-bark"
+  },
+  {
+    "en": "NPC Gesture Selection",
+    "zh": "NPC手势选择",
+    "domains": [
+      "ai-npc"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "npc-gesture-selection"
+  },
+  {
+    "en": "NPC Emote Selection",
+    "zh": "NPC表情选择",
+    "domains": [
+      "ai-npc"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "npc-emote-selection"
+  },
+  {
+    "en": "Emotion-Driven Behavior",
+    "zh": "情绪驱动行为",
+    "domains": [
+      "ai-npc"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "emotion-driven-behavior"
+  },
+  {
+    "en": "Personality-Driven Dialogue",
+    "zh": "人格驱动对白",
+    "domains": [
+      "ai-npc"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "personality-driven-dialogue"
+  },
+  {
+    "en": "NPC Memory Decay",
+    "zh": "NPC记忆衰减",
+    "domains": [
+      "ai-npc"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "npc-memory-decay"
+  },
+  {
+    "en": "NPC Knowledge State",
+    "zh": "NPC知识状态",
+    "domains": [
+      "ai-npc"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "npc-knowledge-state"
+  },
+  {
+    "en": "NPC Belief State",
+    "zh": "NPC信念状态",
+    "domains": [
+      "ai-npc"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "npc-belief-state"
+  },
+  {
+    "en": "NPC Goal Stack",
+    "zh": "NPC目标栈",
+    "domains": [
+      "ai-npc"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "npc-goal-stack"
+  },
+  {
+    "en": "NPC Relationship Graph",
+    "zh": "NPC关系图",
+    "domains": [
+      "ai-npc"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "npc-relationship-graph"
+  },
+  {
+    "en": "NPC Faction Loyalty",
+    "zh": "NPC派系忠诚度",
+    "domains": [
+      "ai-npc"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "parameter"
+    ],
+    "id": "npc-faction-loyalty"
+  },
+  {
+    "en": "NPC Social Role",
+    "zh": "NPC社会角色",
+    "domains": [
+      "ai-npc"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "npc-social-role"
+  },
+  {
+    "en": "Background Simulation",
+    "zh": "后台模拟",
+    "domains": [
+      "ai-npc"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "background-simulation"
+  },
+  {
+    "en": "Offscreen NPC Simulation",
+    "zh": "屏幕外NPC模拟",
+    "domains": [
+      "ai-npc"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "offscreen-npc-simulation"
+  },
+  {
+    "en": "NPC Simulation LOD",
+    "zh": "NPC模拟细节层级",
+    "domains": [
+      "ai-npc"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "npc-simulation-lod"
+  },
+  {
+    "en": "NPC Update Throttling",
+    "zh": "NPC更新节流",
+    "domains": [
+      "ai-npc"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "npc-update-throttling"
+  },
+  {
+    "en": "NPC Population Manager",
+    "zh": "NPC群体管理器",
+    "domains": [
+      "ai-npc"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "system"
+    ],
+    "id": "npc-population-manager"
+  },
+  {
+    "en": "Crowd Spawner",
+    "zh": "人群生成器",
+    "domains": [
+      "ai-30"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "crowd-spawner"
+  },
+  {
+    "en": "Crowd Behavior Model",
+    "zh": "人群行为模型",
+    "domains": [
+      "ai-30"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "model"
+    ],
+    "id": "crowd-behavior-model"
+  },
+  {
+    "en": "Crowd Interaction",
+    "zh": "人群交互",
+    "domains": [
+      "ai-30"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "crowd-interaction"
+  },
+  {
+    "en": "Pedestrian Simulation",
+    "zh": "行人模拟",
+    "domains": [
+      "ai-30"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "pedestrian-simulation"
+  },
+  {
+    "en": "Queue Formation",
+    "zh": "队列形成",
+    "domains": [
+      "ai-30"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "queue-formation"
+  },
+  {
+    "en": "Crowd Evacuation",
+    "zh": "人群疏散",
+    "domains": [
+      "ai-30"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "crowd-evacuation"
+  },
+  {
+    "en": "Panic Propagation",
+    "zh": "恐慌传播",
+    "domains": [
+      "ai-30"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "panic-propagation"
+  },
+  {
+    "en": "Crowd Avoidance",
+    "zh": "人群避让",
+    "domains": [
+      "ai-30"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "crowd-avoidance"
+  },
+  {
+    "en": "Multi-Agent Navigation",
+    "zh": "多智能体导航",
+    "domains": [
+      "ai-29"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "multi-agent-navigation"
+  },
+  {
+    "en": "Navigation Query Filter",
+    "zh": "导航查询过滤器",
+    "domains": [
+      "ai-29"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "navigation-query-filter"
+  },
+  {
+    "en": "Path Corridor Optimization",
+    "zh": "路径走廊优化",
+    "domains": [
+      "ai-29"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "path-corridor-optimization"
+  },
+  {
+    "en": "Navigation Link Traversal",
+    "zh": "导航连接通行",
+    "domains": [
+      "ai-29"
+    ],
+    "technologies": [
+      "game-ai"
+    ],
+    "types": [
+      "method"
+    ],
+    "id": "navigation-link-traversal"
+  }
+]

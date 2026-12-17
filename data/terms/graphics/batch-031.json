@@ -1,0 +1,1122 @@
+[
+  {
+    "en": "vertex shader core",
+    "zh": "顶点着色器核心",
+    "domains": [
+      "graphics-gpu"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "vertex-shader-core"
+  },
+  {
+    "en": "fragment shader core",
+    "zh": "片元着色器核心",
+    "domains": [
+      "graphics-gpu"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "fragment-shader-core"
+  },
+  {
+    "en": "mesh shader core",
+    "zh": "网格着色器核心",
+    "domains": [
+      "graphics-gpu"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "mesh-shader-core"
+  },
+  {
+    "en": "ray tracing core",
+    "zh": "光线追踪核心",
+    "domains": [
+      "graphics-gpu"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "ray-tracing-core"
+  },
+  {
+    "en": "tensor core",
+    "zh": "张量核心",
+    "domains": [
+      "graphics-gpu"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "tensor-core"
+  },
+  {
+    "en": "matrix core",
+    "zh": "矩阵核心",
+    "domains": [
+      "graphics-gpu"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "matrix-core"
+  },
+  {
+    "en": "warp scheduler",
+    "zh": "Warp调度器",
+    "domains": [
+      "graphics-gpu"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "warp-scheduler"
+  },
+  {
+    "en": "wavefront scheduler",
+    "zh": "Wavefront调度器",
+    "domains": [
+      "graphics-gpu"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "wavefront-scheduler"
+  },
+  {
+    "en": "warp execution",
+    "zh": "Warp执行",
+    "domains": [
+      "graphics-gpu"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "warp-execution"
+  },
+  {
+    "en": "wavefront execution",
+    "zh": "Wavefront执行",
+    "domains": [
+      "graphics-gpu"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "wavefront-execution"
+  },
+  {
+    "en": "subgroup execution",
+    "zh": "子组执行",
+    "domains": [
+      "graphics-gpu"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "subgroup-execution"
+  },
+  {
+    "en": "SIMT execution",
+    "zh": "SIMT执行",
+    "domains": [
+      "graphics-gpu"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "simt-execution"
+  },
+  {
+    "en": "register file",
+    "zh": "寄存器文件",
+    "domains": [
+      "graphics-gpu"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "register-file"
+  },
+  {
+    "en": "vector register file",
+    "zh": "向量寄存器文件",
+    "domains": [
+      "graphics-gpu"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "vector-register-file"
+  },
+  {
+    "en": "scalar register file",
+    "zh": "标量寄存器文件",
+    "domains": [
+      "graphics-gpu"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "scalar-register-file"
+  },
+  {
+    "en": "register allocation",
+    "zh": "寄存器分配",
+    "domains": [
+      "graphics-gpu"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "register-allocation"
+  },
+  {
+    "en": "local register",
+    "zh": "本地寄存器",
+    "domains": [
+      "graphics-gpu"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "local-register"
+  },
+  {
+    "en": "uniform register",
+    "zh": "统一寄存器",
+    "domains": [
+      "graphics-gpu"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "uniform-register"
+  },
+  {
+    "en": "constant register",
+    "zh": "常量寄存器",
+    "domains": [
+      "graphics-gpu"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "constant-register"
+  },
+  {
+    "en": "special register",
+    "zh": "特殊寄存器",
+    "domains": [
+      "graphics-gpu"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "special-register"
+  },
+  {
+    "en": "instruction cache",
+    "zh": "指令缓存",
+    "domains": [
+      "graphics-gpu"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "instruction-cache"
+  },
+  {
+    "en": "data cache",
+    "zh": "数据缓存",
+    "domains": [
+      "graphics-gpu"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "data-cache"
+  },
+  {
+    "en": "L0 cache",
+    "zh": "L0缓存",
+    "domains": [
+      "graphics-gpu"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "l0-cache"
+  },
+  {
+    "en": "L1 cache",
+    "zh": "L1缓存",
+    "domains": [
+      "graphics-gpu"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "l1-cache"
+  },
+  {
+    "en": "L2 cache",
+    "zh": "L2缓存",
+    "domains": [
+      "graphics-gpu"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "l2-cache"
+  },
+  {
+    "en": "constant cache",
+    "zh": "常量缓存",
+    "domains": [
+      "graphics-gpu"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "constant-cache"
+  },
+  {
+    "en": "read-only cache",
+    "zh": "只读缓存",
+    "domains": [
+      "graphics-gpu"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "read-only-cache"
+  },
+  {
+    "en": "cache line",
+    "zh": "缓存行",
+    "domains": [
+      "graphics-gpu"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cache-line"
+  },
+  {
+    "en": "cache residency",
+    "zh": "缓存驻留",
+    "domains": [
+      "graphics-gpu"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cache-residency"
+  },
+  {
+    "en": "cache miss",
+    "zh": "缓存未命中",
+    "domains": [
+      "graphics-gpu"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cache-miss"
+  },
+  {
+    "en": "cache hit",
+    "zh": "缓存命中",
+    "domains": [
+      "graphics-gpu"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cache-hit"
+  },
+  {
+    "en": "memory hierarchy",
+    "zh": "内存层次结构",
+    "domains": [
+      "graphics-gpu"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "memory-hierarchy"
+  },
+  {
+    "en": "device memory",
+    "zh": "设备内存",
+    "domains": [
+      "graphics-gpu"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "device-memory"
+  },
+  {
+    "en": "host memory",
+    "zh": "主机内存",
+    "domains": [
+      "graphics-gpu"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "host-memory"
+  },
+  {
+    "en": "local memory",
+    "zh": "本地内存",
+    "domains": [
+      "graphics-gpu"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "local-memory"
+  },
+  {
+    "en": "constant memory",
+    "zh": "常量内存",
+    "domains": [
+      "graphics-gpu"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "constant-memory"
+  },
+  {
+    "en": "unified memory",
+    "zh": "统一内存",
+    "domains": [
+      "graphics-gpu"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "unified-memory"
+  },
+  {
+    "en": "global memory",
+    "zh": "全局内存",
+    "domains": [
+      "graphics-gpu"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "global-memory"
+  },
+  {
+    "en": "memory controller",
+    "zh": "内存控制器",
+    "domains": [
+      "graphics-gpu"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "memory-controller"
+  },
+  {
+    "en": "memory channel",
+    "zh": "内存通道",
+    "domains": [
+      "graphics-gpu"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "memory-channel"
+  },
+  {
+    "en": "memory bank",
+    "zh": "内存组",
+    "domains": [
+      "graphics-gpu"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "memory-bank"
+  },
+  {
+    "en": "memory transaction",
+    "zh": "内存事务",
+    "domains": [
+      "graphics-gpu"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "memory-transaction"
+  },
+  {
+    "en": "memory latency",
+    "zh": "内存延迟",
+    "domains": [
+      "graphics-gpu"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "memory-latency"
+  },
+  {
+    "en": "memory throughput",
+    "zh": "内存吞吐量",
+    "domains": [
+      "graphics-gpu"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "memory-throughput"
+  },
+  {
+    "en": "memory access pattern",
+    "zh": "内存访问模式",
+    "domains": [
+      "graphics-gpu"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "memory-access-pattern"
+  },
+  {
+    "en": "load-store unit",
+    "zh": "加载存储单元",
+    "domains": [
+      "graphics-gpu"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "load-store-unit"
+  },
+  {
+    "en": "atomic unit",
+    "zh": "原子操作单元",
+    "domains": [
+      "graphics-gpu"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "atomic-unit"
+  },
+  {
+    "en": "interconnect",
+    "zh": "互连网络",
+    "domains": [
+      "graphics-gpu"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "interconnect"
+  },
+  {
+    "en": "chiplet",
+    "zh": "芯粒",
+    "domains": [
+      "graphics-gpu"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "chiplet"
+  },
+  {
+    "en": "die-to-die interconnect",
+    "zh": "芯粒间互连",
+    "domains": [
+      "graphics-gpu"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "die-to-die-interconnect"
+  },
+  {
+    "en": "PCIe bus",
+    "zh": "PCIe总线",
+    "domains": [
+      "graphics-gpu"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pcie-bus"
+  },
+  {
+    "en": "DMA engine",
+    "zh": "DMA引擎",
+    "domains": [
+      "graphics-gpu"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "dma-engine"
+  },
+  {
+    "en": "copy engine",
+    "zh": "复制引擎",
+    "domains": [
+      "graphics-gpu"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "copy-engine"
+  },
+  {
+    "en": "display engine",
+    "zh": "显示引擎",
+    "domains": [
+      "graphics-gpu"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "display-engine"
+  },
+  {
+    "en": "video engine",
+    "zh": "视频引擎",
+    "domains": [
+      "graphics-gpu"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "video-engine"
+  },
+  {
+    "en": "power gating",
+    "zh": "电源门控",
+    "domains": [
+      "graphics-gpu"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "power-gating"
+  },
+  {
+    "en": "clock gating",
+    "zh": "时钟门控",
+    "domains": [
+      "graphics-gpu"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "clock-gating"
+  },
+  {
+    "en": "dynamic frequency scaling",
+    "zh": "动态频率缩放",
+    "domains": [
+      "graphics-gpu"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "dynamic-frequency-scaling"
+  },
+  {
+    "en": "thermal throttling",
+    "zh": "热节流",
+    "domains": [
+      "graphics-gpu"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "thermal-throttling"
+  },
+  {
+    "en": "fence signal",
+    "zh": "栅栏信号",
+    "domains": [
+      "graphics-gpu"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "fence-signal"
+  },
+  {
+    "en": "semaphore signal",
+    "zh": "信号量信号",
+    "domains": [
+      "graphics-gpu"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "semaphore-signal"
+  },
+  {
+    "en": "resource binding",
+    "zh": "资源绑定",
+    "domains": [
+      "graphics-gpu"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "resource-binding"
+  },
+  {
+    "en": "GPU virtualization",
+    "zh": "GPU虚拟化",
+    "domains": [
+      "graphics-gpu"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gpu-virtualization"
+  },
+  {
+    "en": "multi-GPU rendering",
+    "zh": "多GPU渲染",
+    "domains": [
+      "graphics-gpu"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "multi-gpu-rendering"
+  },
+  {
+    "en": "parallel reduction",
+    "zh": "并行归约",
+    "domains": [
+      "graphics-gpu"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "parallel-reduction"
+  },
+  {
+    "en": "GPU preemption",
+    "zh": "GPU抢占",
+    "domains": [
+      "graphics-gpu"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gpu-preemption"
+  },
+  {
+    "en": "GPU context",
+    "zh": "GPU上下文",
+    "domains": [
+      "graphics-gpu"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gpu-context"
+  },
+  {
+    "en": "GPU watchdog",
+    "zh": "GPU看门狗",
+    "domains": [
+      "graphics-gpu"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "gpu-watchdog"
+  },
+  {
+    "en": "homogeneous point",
+    "zh": "齐次点",
+    "domains": [
+      "graphics-31"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "homogeneous-point"
+  },
+  {
+    "en": "homogeneous vector",
+    "zh": "齐次向量",
+    "domains": [
+      "graphics-31"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "homogeneous-vector"
+  },
+  {
+    "en": "projective coordinate",
+    "zh": "射影坐标",
+    "domains": [
+      "graphics-31"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "projective-coordinate"
+  },
+  {
+    "en": "point at infinity",
+    "zh": "无穷远点",
+    "domains": [
+      "graphics-31"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "point-at-infinity"
+  },
+  {
+    "en": "homogeneous transformation",
+    "zh": "齐次变换",
+    "domains": [
+      "graphics-31"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "homogeneous-transformation"
+  },
+  {
+    "en": "w coordinate",
+    "zh": "W坐标",
+    "domains": [
+      "graphics-31"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "w-coordinate"
+  },
+  {
+    "en": "canonical view volume",
+    "zh": "规范视景体",
+    "domains": [
+      "graphics-31"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "canonical-view-volume"
+  },
+  {
+    "en": "coordinate normalization",
+    "zh": "坐标归一化",
+    "domains": [
+      "graphics-31"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "coordinate-normalization"
+  },
+  {
+    "en": "projective interpolation",
+    "zh": "射影插值",
+    "domains": [
+      "graphics-31"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "projective-interpolation"
+  },
+  {
+    "en": "Nyquist rate",
+    "zh": "奈奎斯特速率",
+    "domains": [
+      "graphics-67"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "nyquist-rate"
+  },
+  {
+    "en": "Lanczos filter",
+    "zh": "Lanczos滤波器",
+    "domains": [
+      "graphics-67"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "lanczos-filter"
+  },
+  {
+    "en": "Bicubic filter",
+    "zh": "双三次滤波器",
+    "domains": [
+      "graphics-67"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "bicubic-filter"
+  }
+]

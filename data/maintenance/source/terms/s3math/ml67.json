@@ -1,0 +1,16 @@
+[
+{"id": "random-resized-crop", "en": "Random resized crop", "zh": "随机缩放裁剪", "domains": ["24数据增强"], "types": ["concept"], "technologies": ["machine-learning"]},
+{"id": "center-crop", "en": "Center crop", "zh": "中心裁剪", "domains": ["24数据增强"], "types": ["concept"], "technologies": ["machine-learning"]},
+{"id": "horizontal-flip", "en": "Horizontal flip", "zh": "水平翻转", "domains": ["24数据增强"], "types": ["concept"], "technologies": ["machine-learning"]},
+{"id": "vertical-flip", "en": "Vertical flip", "zh": "垂直翻转", "domains": ["24数据增强"], "types": ["concept"], "technologies": ["machine-learning"]},
+{"id": "random-affine-transform", "en": "Random affine transform", "zh": "随机仿射变换", "domains": ["24数据增强"], "types": ["concept"], "technologies": ["machine-learning"]},
+{"id": "random-perspective", "en": "Random perspective", "zh": "随机透视变换", "domains": ["24数据增强"], "types": ["concept"], "technologies": ["machine-learning"]},
+{"id": "gaussian-blur-augmentation", "en": "Gaussian blur augmentation", "zh": "高斯模糊增强", "domains": ["24数据增强"], "types": ["concept"], "technologies": ["machine-learning"]},
+{"id": "gaussian-noise-augmentation", "en": "Gaussian noise augmentation", "zh": "高斯噪声增强", "domains": ["24数据增强"], "types": ["concept"], "technologies": ["machine-learning"]},
+{"id": "random-grayscale", "en": "Random grayscale", "zh": "随机灰度化", "domains": ["24数据增强"], "types": ["concept"], "technologies": ["machine-learning"]},
+{"id": "random-solarize", "en": "Random solarize", "zh": "随机太阳化", "domains": ["24数据增强"], "types": ["concept"], "technologies": ["machine-learning"]},
+{"id": "random-posterize", "en": "Random posterize", "zh": "随机色调分离", "domains": ["24数据增强"], "types": ["concept"], "technologies": ["machine-learning"]},
+{"id": "random-channel-shuffle", "en": "Random channel shuffle", "zh": "随机通道洗牌", "domains": ["24数据增强"], "types": ["concept"], "technologies": ["machine-learning"]},
+{"id": "cutout-regularization", "en": "Cutout regularization", "zh": "Cutout正则化", "domains": ["24数据增强"], "types": ["concept"], "technologies": ["machine-learning"]},
+{"id": "mixup-regularization", "en": "Mixup regularization", "zh": "Mixup正则化", "domains": ["24数据增强"], "types": ["concept"], "technologies": ["machine-learning"]}
+]

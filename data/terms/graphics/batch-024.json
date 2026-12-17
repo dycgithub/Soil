@@ -1,0 +1,1282 @@
+[
+  {
+    "en": "floatBitsToInt",
+    "zh": "浮点位模式转有符号整数",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "glsl"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "floatbitstoint"
+  },
+  {
+    "en": "floatBitsToUint",
+    "zh": "浮点位模式转无符号整数",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "glsl"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "floatbitstouint"
+  },
+  {
+    "en": "intBitsToFloat",
+    "zh": "有符号整数位模式转浮点",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "glsl"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "intbitstofloat"
+  },
+  {
+    "en": "uintBitsToFloat",
+    "zh": "无符号整数位模式转浮点",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "glsl"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "uintbitstofloat"
+  },
+  {
+    "en": "packUnorm2x16",
+    "zh": "双分量无符号归一化打包",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "glsl"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "packunorm2x16"
+  },
+  {
+    "en": "packSnorm2x16",
+    "zh": "双分量有符号归一化打包",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "glsl"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "packsnorm2x16"
+  },
+  {
+    "en": "packHalf2x16",
+    "zh": "双半精度浮点打包",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "glsl"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "packhalf2x16"
+  },
+  {
+    "en": "unpackHalf2x16",
+    "zh": "双半精度浮点解包",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "glsl"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "unpackhalf2x16"
+  },
+  {
+    "en": "bitfieldExtract",
+    "zh": "位域提取",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "glsl"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "bitfieldextract"
+  },
+  {
+    "en": "bitfieldInsert",
+    "zh": "位域插入",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "glsl"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "bitfieldinsert"
+  },
+  {
+    "en": "bitfieldReverse",
+    "zh": "位序反转",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "glsl"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "bitfieldreverse"
+  },
+  {
+    "en": "bitCount",
+    "zh": "置位计数",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "glsl"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "bitcount"
+  },
+  {
+    "en": "findLSB",
+    "zh": "最低有效位查找",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "glsl"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "findlsb"
+  },
+  {
+    "en": "findMSB",
+    "zh": "最高有效位查找",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "glsl"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "findmsb"
+  },
+  {
+    "en": "uaddCarry",
+    "zh": "带进位无符号加法",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "glsl"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "uaddcarry"
+  },
+  {
+    "en": "usubBorrow",
+    "zh": "带借位无符号减法",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "glsl"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "usubborrow"
+  },
+  {
+    "en": "umulExtended",
+    "zh": "无符号扩展乘法",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "glsl"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "umulextended"
+  },
+  {
+    "en": "imulExtended",
+    "zh": "有符号扩展乘法",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "glsl"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "imulextended"
+  },
+  {
+    "en": "Any",
+    "zh": "任一分量为真",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "glsl"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "any"
+  },
+  {
+    "en": "All",
+    "zh": "全部分量为真",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "glsl"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "all"
+  },
+  {
+    "en": "LessThan",
+    "zh": "逐分量小于比较",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "glsl"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "lessthan"
+  },
+  {
+    "en": "GreaterThan",
+    "zh": "逐分量大于比较",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "glsl"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "greaterthan"
+  },
+  {
+    "en": "Equal",
+    "zh": "逐分量相等比较",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "glsl"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "equal"
+  },
+  {
+    "en": "textureSize",
+    "zh": "纹理尺寸查询",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "glsl"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "texturesize"
+  },
+  {
+    "en": "textureQueryLod",
+    "zh": "纹理细节级别查询",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "glsl"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "texturequerylod"
+  },
+  {
+    "en": "textureQueryLevels",
+    "zh": "纹理层级数查询",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "glsl"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "texturequerylevels"
+  },
+  {
+    "en": "textureSamples",
+    "zh": "纹理样本数查询",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "glsl"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "texturesamples"
+  },
+  {
+    "en": "texelFetch",
+    "zh": "纹素直接读取",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "glsl"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "texelfetch"
+  },
+  {
+    "en": "textureProj",
+    "zh": "投影纹理采样",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "glsl"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "textureproj"
+  },
+  {
+    "en": "textureOffset",
+    "zh": "偏移纹理采样",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "glsl"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "textureoffset"
+  },
+  {
+    "en": "imageLoad",
+    "zh": "图像读取",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "glsl"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "imageload"
+  },
+  {
+    "en": "imageStore",
+    "zh": "图像写入",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "glsl"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "imagestore"
+  },
+  {
+    "en": "imageSize",
+    "zh": "图像尺寸查询",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "glsl"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "imagesize"
+  },
+  {
+    "en": "atomicAdd",
+    "zh": "原子加法",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "glsl"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "atomicadd"
+  },
+  {
+    "en": "atomicMin",
+    "zh": "原子取最小值",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "glsl"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "atomicmin"
+  },
+  {
+    "en": "atomicMax",
+    "zh": "原子取最大值",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "glsl"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "atomicmax"
+  },
+  {
+    "en": "atomicAnd",
+    "zh": "原子按位与",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "glsl"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "atomicand"
+  },
+  {
+    "en": "atomicOr",
+    "zh": "原子按位或",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "glsl"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "atomicor"
+  },
+  {
+    "en": "atomicXor",
+    "zh": "原子按位异或",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "glsl"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "atomicxor"
+  },
+  {
+    "en": "atomicExchange",
+    "zh": "原子交换",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "glsl"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "atomicexchange"
+  },
+  {
+    "en": "atomicCompSwap",
+    "zh": "原子比较交换",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "glsl"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "atomiccompswap"
+  },
+  {
+    "en": "memoryBarrier",
+    "zh": "内存屏障",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "glsl"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "memorybarrier"
+  },
+  {
+    "en": "groupMemoryBarrier",
+    "zh": "工作组内存屏障",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "glsl"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "groupmemorybarrier"
+  },
+  {
+    "en": "dFdx",
+    "zh": "屏幕横向偏导",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "glsl"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "dfdx"
+  },
+  {
+    "en": "dFdy",
+    "zh": "屏幕纵向偏导",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "glsl"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "dfdy"
+  },
+  {
+    "en": "interpolateAtCentroid",
+    "zh": "质心插值求值",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "glsl"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "interpolateatcentroid"
+  },
+  {
+    "en": "interpolateAtSample",
+    "zh": "指定样本插值",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "glsl"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "interpolateatsample"
+  },
+  {
+    "en": "interpolateAtOffset",
+    "zh": "偏移位置插值",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "glsl"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "interpolateatoffset"
+  },
+  {
+    "en": "EmitVertex",
+    "zh": "输出顶点",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "glsl"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "emitvertex"
+  },
+  {
+    "en": "EndPrimitive",
+    "zh": "结束图元",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "glsl"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "endprimitive"
+  },
+  {
+    "en": "sincos",
+    "zh": "同步计算正弦与余弦",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "hlsl"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "sincos"
+  },
+  {
+    "en": "asdouble",
+    "zh": "位重解释为双精度",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "hlsl"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "asdouble"
+  },
+  {
+    "en": "clip",
+    "zh": "条件丢弃像素",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "hlsl"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "clip"
+  },
+  {
+    "en": "EvaluateAttributeSnapped",
+    "zh": "子像素网格属性求值",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "hlsl"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "evaluateattributesnapped"
+  },
+  {
+    "en": "CheckAccessFullyMapped",
+    "zh": "资源访问映射完整性检测",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "hlsl"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "checkaccessfullymapped"
+  },
+  {
+    "en": "GetRenderTargetSamplePosition",
+    "zh": "渲染目标采样位置查询",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "hlsl"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "getrendertargetsampleposition"
+  },
+  {
+    "en": "WaveIsFirstLane",
+    "zh": "波内首活动通道判定",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "hlsl"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "waveisfirstlane"
+  },
+  {
+    "en": "WaveGetLaneCount",
+    "zh": "波通道数查询",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "hlsl"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "wavegetlanecount"
+  },
+  {
+    "en": "WaveGetLaneIndex",
+    "zh": "波内通道索引查询",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "hlsl"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "wavegetlaneindex"
+  },
+  {
+    "en": "WaveActiveAnyTrue",
+    "zh": "波内任真判定",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "hlsl"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "waveactiveanytrue"
+  },
+  {
+    "en": "WaveActiveAllTrue",
+    "zh": "波内全真判定",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "hlsl"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "waveactivealltrue"
+  },
+  {
+    "en": "WaveActiveAllEqual",
+    "zh": "波内全等判定",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "hlsl"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "waveactiveallequal"
+  },
+  {
+    "en": "WaveActiveBallot",
+    "zh": "波内投票掩码",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "hlsl"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "waveactiveballot"
+  },
+  {
+    "en": "WaveReadLaneAt",
+    "zh": "波内指定通道读取",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "hlsl"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "wavereadlaneat"
+  },
+  {
+    "en": "WaveReadLaneFirst",
+    "zh": "波内首活动通道读取",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "hlsl"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "wavereadlanefirst"
+  },
+  {
+    "en": "WaveActiveSum",
+    "zh": "波内求和",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "hlsl"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "waveactivesum"
+  },
+  {
+    "en": "WaveActiveProduct",
+    "zh": "波内求积",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "hlsl"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "waveactiveproduct"
+  },
+  {
+    "en": "WaveActiveCountBits",
+    "zh": "波内真值计数",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "hlsl"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "waveactivecountbits"
+  },
+  {
+    "en": "WavePrefixSum",
+    "zh": "波内前缀和",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "hlsl"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "waveprefixsum"
+  },
+  {
+    "en": "WavePrefixProduct",
+    "zh": "波内前缀积",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "hlsl"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "waveprefixproduct"
+  },
+  {
+    "en": "QuadReadAcrossX",
+    "zh": "四元组横向邻道读取",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "hlsl"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "quadreadacrossx"
+  },
+  {
+    "en": "QuadReadAcrossY",
+    "zh": "四元组纵向邻道读取",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "hlsl"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "quadreadacrossy"
+  },
+  {
+    "en": "QuadReadAcrossDiagonal",
+    "zh": "四元组对角邻道读取",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "hlsl"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "quadreadacrossdiagonal"
+  },
+  {
+    "en": "GroupMemoryBarrierWithGroupSync",
+    "zh": "组共享内存屏障与组同步",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "hlsl"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "groupmemorybarrierwithgroupsync"
+  },
+  {
+    "en": "DeviceMemoryBarrier",
+    "zh": "设备内存屏障",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "hlsl"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "devicememorybarrier"
+  },
+  {
+    "en": "AllMemoryBarrier",
+    "zh": "全内存屏障",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "hlsl"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "allmemorybarrier"
+  },
+  {
+    "en": "SampleCmp",
+    "zh": "比较采样",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "hlsl"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "samplecmp"
+  },
+  {
+    "en": "SampleBias",
+    "zh": "带层级偏移采样",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "hlsl"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "samplebias"
+  },
+  {
+    "en": "GatherRed",
+    "zh": "红通道聚集采样",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "hlsl"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "gatherred"
+  },
+  {
+    "en": "GetDimensions",
+    "zh": "资源维度查询",
+    "domains": [
+      "graphics-shader-programming",
+      "graphics-gpu-2"
+    ],
+    "technologies": [
+      "shader",
+      "hlsl"
+    ],
+    "types": [
+      "function"
+    ],
+    "id": "getdimensions"
+  }
+]

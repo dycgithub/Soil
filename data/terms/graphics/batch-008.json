@@ -1,0 +1,1203 @@
+[
+  {
+    "en": "Tone Mapping",
+    "zh": "色调映射",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "tone-mapping"
+  },
+  {
+    "en": "Reinhard Tone Mapping",
+    "zh": "莱因哈德色调映射",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "reinhard-tone-mapping"
+  },
+  {
+    "en": "Filmic Tone Mapping",
+    "zh": "电影式色调映射",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "filmic-tone-mapping"
+  },
+  {
+    "en": "Local Tone Mapping",
+    "zh": "局部色调映射",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "local-tone-mapping"
+  },
+  {
+    "en": "Auto Exposure",
+    "zh": "自动曝光",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "auto-exposure"
+  },
+  {
+    "en": "Color Grading",
+    "zh": "调色",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "color-grading"
+  },
+  {
+    "en": "White Balance",
+    "zh": "白平衡",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "white-balance"
+  },
+  {
+    "en": "Channel Mixer",
+    "zh": "通道混合器",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "channel-mixer"
+  },
+  {
+    "en": "Color Lookup Table",
+    "zh": "颜色查找表",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "color-lookup-table"
+  },
+  {
+    "en": "Split Toning",
+    "zh": "分离色调",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "split-toning"
+  },
+  {
+    "en": "Gaussian Blur",
+    "zh": "高斯模糊",
+    "domains": [
+      "graphics-23",
+      "graphics-67"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "gaussian-blur"
+  },
+  {
+    "en": "Box Blur",
+    "zh": "方框模糊",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "box-blur"
+  },
+  {
+    "en": "Kawase Blur",
+    "zh": "川濑模糊",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "kawase-blur"
+  },
+  {
+    "en": "Dual Kawase Blur",
+    "zh": "双重川濑模糊",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "dual-kawase-blur"
+  },
+  {
+    "en": "Median Filter",
+    "zh": "中值滤波",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "median-filter"
+  },
+  {
+    "en": "Bilateral Filter",
+    "zh": "双边滤波",
+    "domains": [
+      "graphics-23",
+      "graphics-67"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "bilateral-filter"
+  },
+  {
+    "en": "Unsharp Masking",
+    "zh": "反锐化掩模",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "unsharp-masking"
+  },
+  {
+    "en": "Separable Convolution",
+    "zh": "可分离卷积",
+    "domains": [
+      "graphics-23"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "separable-convolution"
+  },
+  {
+    "en": "Frustum Culling",
+    "zh": "视锥剔除",
+    "domains": [
+      "graphics-24",
+      "graphics-73",
+      "graphics-50"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "frustum-culling"
+  },
+  {
+    "en": "Occlusion Culling",
+    "zh": "遮挡剔除",
+    "domains": [
+      "graphics-24",
+      "graphics-73",
+      "graphics-50",
+      "graphics-51"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "occlusion-culling"
+  },
+  {
+    "en": "Distance Culling",
+    "zh": "距离剔除",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "distance-culling"
+  },
+  {
+    "en": "Portal Culling",
+    "zh": "门户剔除",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "portal-culling"
+  },
+  {
+    "en": "Hierarchical Z",
+    "zh": "分层深度",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "hierarchical-z"
+  },
+  {
+    "en": "Early Z",
+    "zh": "提前深度测试",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "early-z"
+  },
+  {
+    "en": "Occlusion Query",
+    "zh": "遮挡查询",
+    "domains": [
+      "graphics-24",
+      "graphics-73",
+      "graphics-51"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "occlusion-query"
+  },
+  {
+    "en": "Hierarchical Level of Detail",
+    "zh": "分层细节层次",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "hierarchical-level-of-detail"
+  },
+  {
+    "en": "GPU Instancing",
+    "zh": "GPU实例化",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "gpu-instancing"
+  },
+  {
+    "en": "Static Batching",
+    "zh": "静态合批",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "static-batching"
+  },
+  {
+    "en": "Dynamic Batching",
+    "zh": "动态合批",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "dynamic-batching"
+  },
+  {
+    "en": "Indirect Drawing",
+    "zh": "间接绘制",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "indirect-drawing"
+  },
+  {
+    "en": "GPU-Driven Rendering",
+    "zh": "GPU驱动渲染",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "gpu-driven-rendering"
+  },
+  {
+    "en": "Variable Rate Shading",
+    "zh": "可变速率着色",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "variable-rate-shading"
+  },
+  {
+    "en": "Dynamic Resolution Scaling",
+    "zh": "动态分辨率缩放",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "dynamic-resolution-scaling"
+  },
+  {
+    "en": "Mipmapping",
+    "zh": "多级渐远纹理映射",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "mipmapping"
+  },
+  {
+    "en": "Trilinear Filtering",
+    "zh": "三线性过滤",
+    "domains": [
+      "graphics-24",
+      "graphics-73",
+      "graphics-63"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "trilinear-filtering"
+  },
+  {
+    "en": "Anisotropic Filtering",
+    "zh": "各向异性过滤",
+    "domains": [
+      "graphics-24",
+      "graphics-73",
+      "graphics-63"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "anisotropic-filtering"
+  },
+  {
+    "en": "Texture Streaming",
+    "zh": "纹理流送",
+    "domains": [
+      "graphics-24",
+      "engine-9",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "texture-streaming"
+  },
+  {
+    "en": "Virtual Texturing",
+    "zh": "虚拟纹理",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "virtual-texturing"
+  },
+  {
+    "en": "Texture Compression",
+    "zh": "纹理压缩",
+    "domains": [
+      "graphics-24",
+      "graphics-73",
+      "graphics-64"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "texture-compression"
+  },
+  {
+    "en": "Asynchronous Compute",
+    "zh": "异步计算",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "asynchronous-compute"
+  },
+  {
+    "en": "Meshlet Culling",
+    "zh": "微网格剔除",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "meshlet-culling"
+  },
+  {
+    "en": "Pipeline State Caching",
+    "zh": "管线状态缓存",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "pipeline-state-caching"
+  },
+  {
+    "en": "Overdraw",
+    "zh": "过度绘制",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "overdraw"
+  },
+  {
+    "en": "Fill Rate",
+    "zh": "填充率",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "fill-rate-2"
+  },
+  {
+    "en": "Draw Call Count",
+    "zh": "绘制调用次数",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "draw-call-count"
+  },
+  {
+    "en": "Triangle Count",
+    "zh": "三角形数量",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "triangle-count"
+  },
+  {
+    "en": "Vertex Count",
+    "zh": "顶点数量",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "vertex-count"
+  },
+  {
+    "en": "GPU Frame Time",
+    "zh": "GPU帧耗时",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "gpu-frame-time"
+  },
+  {
+    "en": "Memory Bandwidth",
+    "zh": "内存带宽",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "memory-bandwidth"
+  },
+  {
+    "en": "Occupancy",
+    "zh": "占用率",
+    "domains": [
+      "graphics-24",
+      "graphics-73"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "occupancy"
+  },
+  {
+    "en": "Cache Hit Rate",
+    "zh": "缓存命中率",
+    "domains": [
+      "graphics-24",
+      "software-20",
+      "graphics-73",
+      "software-32"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "metric"
+    ],
+    "id": "cache-hit-rate"
+  },
+  {
+    "en": "Discrete Differential Geometry",
+    "zh": "离散微分几何",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "discrete-differential-geometry"
+  },
+  {
+    "en": "Computational Geometry",
+    "zh": "计算几何",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "computational-geometry"
+  },
+  {
+    "en": "Algebraic Geometry",
+    "zh": "代数几何",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "algebraic-geometry"
+  },
+  {
+    "en": "Solid Modeling",
+    "zh": "实体建模",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "solid-modeling"
+  },
+  {
+    "en": "Geometric Primitive",
+    "zh": "几何基元",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "geometric-primitive"
+  },
+  {
+    "en": "Boundary Representation",
+    "zh": "边界表示",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "B-rep"
+    ],
+    "id": "boundary-representation"
+  },
+  {
+    "en": "Cell Complex",
+    "zh": "胞腔复形",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "cell-complex"
+  },
+  {
+    "en": "Simplicial Complex",
+    "zh": "单纯复形",
+    "domains": [
+      "graphics-6",
+      "computational-topology"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "simplicial-complex"
+  },
+  {
+    "en": "Simplex",
+    "zh": "单纯形",
+    "domains": [
+      "graphics-6",
+      "geometry"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "simplex"
+  },
+  {
+    "en": "Convex Polytope",
+    "zh": "凸多面体",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "convex-polytope"
+  },
+  {
+    "en": "Polyhedral Surface",
+    "zh": "多面体曲面",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "polyhedral-surface"
+  },
+  {
+    "en": "Planar Straight-Line Graph",
+    "zh": "平面直线图",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "planar-straight-line-graph"
+  },
+  {
+    "en": "Line Arrangement",
+    "zh": "直线排列",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "line-arrangement"
+  },
+  {
+    "en": "Subdivision Surface",
+    "zh": "细分曲面",
+    "domains": [
+      "graphics-6",
+      "graphics-41"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "subdivision-surface"
+  },
+  {
+    "en": "Control Cage",
+    "zh": "控制笼",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "control-cage"
+  },
+  {
+    "en": "Control Polygon",
+    "zh": "控制多边形",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "control-polygon"
+  },
+  {
+    "en": "Control Net",
+    "zh": "控制网",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "control-net"
+  },
+  {
+    "en": "Knot Vector",
+    "zh": "节点向量",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "knot-vector"
+  },
+  {
+    "en": "Knot Multiplicity",
+    "zh": "节点重数",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "knot-multiplicity"
+  },
+  {
+    "en": "Rational Curve",
+    "zh": "有理曲线",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "rational-curve"
+  },
+  {
+    "en": "Parametric Curve",
+    "zh": "参数曲线",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "parametric-curve"
+  },
+  {
+    "en": "Space Curve",
+    "zh": "空间曲线",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "space-curve"
+  },
+  {
+    "en": "Composite Curve",
+    "zh": "组合曲线",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "composite-curve"
+  },
+  {
+    "en": "Closed Curve",
+    "zh": "闭合曲线",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "closed-curve"
+  },
+  {
+    "en": "Geodesic Curve",
+    "zh": "测地线",
+    "domains": [
+      "graphics-6",
+      "geometry"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "geodesic-curve"
+  },
+  {
+    "en": "Isoparametric Curve",
+    "zh": "等参数曲线",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "isoparametric-curve"
+  },
+  {
+    "en": "Curve Offset",
+    "zh": "曲线偏移",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "curve-offset"
+  },
+  {
+    "en": "Arc Length Parameterization",
+    "zh": "弧长参数化",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "arc-length-parameterization"
+  },
+  {
+    "en": "Chord Length Parameterization",
+    "zh": "弦长参数化",
+    "domains": [
+      "graphics-6"
+    ],
+    "technologies": [
+      "3d",
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "chord-length-parameterization"
+  }
+]

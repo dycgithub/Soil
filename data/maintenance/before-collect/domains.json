@@ -1,0 +1,4026 @@
+[
+  {
+    "id": "math",
+    "name": "数学与统计",
+    "children": [
+      {
+        "id": "math-2",
+        "name": "数学模型"
+      },
+      {
+        "id": "math-3",
+        "name": "概率设计"
+      },
+      {
+        "id": "math-4",
+        "name": "概率分布"
+      },
+      {
+        "id": "math-5",
+        "name": "随机机制"
+      },
+      {
+        "id": "math-6",
+        "name": "数值算法"
+      },
+      {
+        "id": "math-7",
+        "name": "数学基础",
+        "children": [
+          {
+            "id": "math-8",
+            "name": "线性代数"
+          },
+          {
+            "id": "math-9",
+            "name": "概率论"
+          },
+          {
+            "id": "math-10",
+            "name": "数理统计"
+          },
+          {
+            "id": "math-11",
+            "name": "最优化理论"
+          }
+        ]
+      },
+      {
+        "id": "ito-calculus",
+        "name": "随机分析"
+      },
+      {
+        "id": "stochastic-processes",
+        "name": "随机过程"
+      },
+      {
+        "id": "topology-math",
+        "name": "拓扑学"
+      },
+      {
+        "id": "set-theory",
+        "name": "集合论"
+      },
+      {
+        "id": "mathematical-logic",
+        "name": "数理逻辑"
+      },
+      {
+        "id": "number-theory",
+        "name": "数论"
+      },
+      {
+        "id": "discrete-mathematics",
+        "name": "离散数学"
+      },
+      {
+        "id": "combinatorics",
+        "name": "组合数学"
+      },
+      {
+        "id": "graph-theory-math",
+        "name": "图论"
+      },
+      {
+        "id": "vector-spaces",
+        "name": "向量空间"
+      },
+      {
+        "id": "matrix-operations",
+        "name": "矩阵运算"
+      },
+      {
+        "id": "matrix-decompositions",
+        "name": "矩阵分解"
+      },
+      {
+        "id": "tensors",
+        "name": "张量"
+      },
+      {
+        "id": "calculus",
+        "name": "微积分"
+      },
+      {
+        "id": "differential-equations",
+        "name": "微分方程"
+      },
+      {
+        "id": "stochastic-differential-equations",
+        "name": "随机微分方程"
+      },
+      {
+        "id": "geometry",
+        "name": "几何学"
+      },
+      {
+        "id": "differential-geometry",
+        "name": "微分几何"
+      },
+      {
+        "id": "computational-topology",
+        "name": "计算拓扑"
+      },
+      {
+        "id": "descriptive-statistics",
+        "name": "描述统计"
+      },
+      {
+        "id": "inferential-statistics",
+        "name": "推断统计"
+      },
+      {
+        "id": "bayesian-statistics",
+        "name": "贝叶斯统计"
+      },
+      {
+        "id": "time-series",
+        "name": "时间序列"
+      },
+      {
+        "id": "numerical-analysis",
+        "name": "数值分析"
+      },
+      {
+        "id": "operator-theory",
+        "name": "算子理论"
+      },
+      {
+        "id": "fourier-analysis",
+        "name": "傅里叶分析"
+      },
+      {
+        "id": "signal-processing",
+        "name": "信号处理"
+      },
+      {
+        "id": "spectral-analysis",
+        "name": "频谱分析"
+      },
+      {
+        "id": "interpolation",
+        "name": "插值"
+      },
+      {
+        "id": "numerical-integration",
+        "name": "数值积分"
+      }
+    ]
+  },
+  {
+    "id": "science",
+    "name": "基础科学与交叉学科",
+    "children": [
+      {
+        "id": "cybernetics",
+        "name": "控制论"
+      },
+      {
+        "id": "information-theory",
+        "name": "信息论"
+      },
+      {
+        "id": "neuroscience",
+        "name": "神经科学"
+      },
+      {
+        "id": "logic-foundations",
+        "name": "逻辑学"
+      },
+      {
+        "id": "classical-mechanics",
+        "name": "经典力学"
+      },
+      {
+        "id": "rigid-body-mechanics",
+        "name": "刚体力学"
+      },
+      {
+        "id": "fluid-mechanics",
+        "name": "流体力学"
+      },
+      {
+        "id": "elasticity-mechanics",
+        "name": "弹性力学"
+      },
+      {
+        "id": "thermodynamics",
+        "name": "热力学"
+      },
+      {
+        "id": "optics",
+        "name": "光学"
+      },
+      {
+        "id": "acoustics",
+        "name": "声学"
+      },
+      {
+        "id": "electromagnetism",
+        "name": "电磁学"
+      },
+      {
+        "id": "waves",
+        "name": "波动"
+      },
+      {
+        "id": "vibration",
+        "name": "振动"
+      },
+      {
+        "id": "systems-science",
+        "name": "系统科学"
+      },
+      {
+        "id": "complex-systems",
+        "name": "复杂系统"
+      },
+      {
+        "id": "chaos-theory",
+        "name": "混沌理论"
+      },
+      {
+        "id": "self-organization",
+        "name": "自组织"
+      },
+      {
+        "id": "emergence",
+        "name": "涌现"
+      },
+      {
+        "id": "fractals",
+        "name": "分形"
+      },
+      {
+        "id": "cognitive-neuroscience",
+        "name": "认知神经科学"
+      },
+      {
+        "id": "biology",
+        "name": "生物学"
+      },
+      {
+        "id": "ecology",
+        "name": "生态学"
+      },
+      {
+        "id": "materials-science",
+        "name": "材料科学"
+      },
+      {
+        "id": "astronomy",
+        "name": "天文学"
+      },
+      {
+        "id": "meteorology",
+        "name": "气象学"
+      },
+      {
+        "id": "geography-geology",
+        "name": "地理与地质学"
+      }
+    ]
+  },
+  {
+    "id": "econ",
+    "name": "经济、金融与决策",
+    "children": [
+      {
+        "id": "econ-2",
+        "name": "经济学与商业体系",
+        "children": [
+          {
+            "id": "econ-3",
+            "name": "微观经济学"
+          },
+          {
+            "id": "econ-4",
+            "name": "宏观经济学"
+          },
+          {
+            "id": "econ-5",
+            "name": "行为经济学"
+          },
+          {
+            "id": "econ-6",
+            "name": "发展经济学"
+          },
+          {
+            "id": "econ-7",
+            "name": "制度经济学"
+          },
+          {
+            "id": "econ-8",
+            "name": "产业经济学"
+          },
+          {
+            "id": "econ-9",
+            "name": "经济周期"
+          },
+          {
+            "id": "econ-10",
+            "name": "供需关系"
+          },
+          {
+            "id": "econ-11",
+            "name": "市场结构"
+          },
+          {
+            "id": "econ-12",
+            "name": "价格机制"
+          },
+          {
+            "id": "econ-13",
+            "name": "货币体系"
+          },
+          {
+            "id": "econ-14",
+            "name": "通货膨胀与通货紧缩"
+          },
+          {
+            "id": "econ-15",
+            "name": "金融体系"
+          },
+          {
+            "id": "econ-16",
+            "name": "银行与信贷"
+          },
+          {
+            "id": "econ-17",
+            "name": "证券与投资"
+          },
+          {
+            "id": "econ-18",
+            "name": "期货与衍生品"
+          },
+          {
+            "id": "econ-19",
+            "name": "国际贸易"
+          },
+          {
+            "id": "econ-20",
+            "name": "税收与财政"
+          },
+          {
+            "id": "econ-21",
+            "name": "拍卖理论"
+          },
+          {
+            "id": "econ-22",
+            "name": "博弈论",
+            "children": [
+              {
+                "id": "cooperative-games",
+                "name": "合作博弈"
+              },
+              {
+                "id": "noncooperative-games",
+                "name": "非合作博弈"
+              },
+              {
+                "id": "zero-sum-games",
+                "name": "零和博弈"
+              },
+              {
+                "id": "dynamic-games",
+                "name": "动态博弈"
+              },
+              {
+                "id": "repeated-games",
+                "name": "重复博弈"
+              },
+              {
+                "id": "evolutionary-games",
+                "name": "演化博弈"
+              },
+              {
+                "id": "bayesian-games",
+                "name": "贝叶斯博弈"
+              },
+              {
+                "id": "classic-game-models",
+                "name": "经典博弈模型"
+              }
+            ]
+          },
+          {
+            "id": "econ-23",
+            "name": "机制设计"
+          },
+          {
+            "id": "econ-24",
+            "name": "企业经营"
+          },
+          {
+            "id": "econ-25",
+            "name": "商业模式"
+          },
+          {
+            "id": "econ-26",
+            "name": "生产与制造"
+          },
+          {
+            "id": "econ-27",
+            "name": "供应链"
+          },
+          {
+            "id": "econ-28",
+            "name": "物流与运输"
+          },
+          {
+            "id": "econ-29",
+            "name": "库存管理"
+          },
+          {
+            "id": "econ-30",
+            "name": "劳动力市场"
+          },
+          {
+            "id": "econ-31",
+            "name": "资源分配"
+          },
+          {
+            "id": "econ-32",
+            "name": "虚拟经济"
+          },
+          {
+            "id": "econ-33",
+            "name": "游戏经济模型"
+          }
+        ]
+      },
+      {
+        "id": "financial-mathematics",
+        "name": "金融数学",
+        "children": [
+          {
+            "id": "quantitative-finance",
+            "name": "量化金融"
+          },
+          {
+            "id": "quantitative-trading",
+            "name": "量化交易"
+          },
+          {
+            "id": "multifactor-models",
+            "name": "多因子模型"
+          },
+          {
+            "id": "asset-pricing",
+            "name": "资产定价"
+          },
+          {
+            "id": "derivatives-math",
+            "name": "衍生品"
+          },
+          {
+            "id": "risk-management",
+            "name": "风险管理"
+          }
+        ]
+      },
+      {
+        "id": "econometrics",
+        "name": "计量经济学"
+      },
+      {
+        "id": "decision-theory",
+        "name": "决策理论"
+      },
+      {
+        "id": "operations-research",
+        "name": "运筹学"
+      },
+      {
+        "id": "queueing-theory",
+        "name": "排队论"
+      }
+    ]
+  },
+  {
+    "id": "cs",
+    "name": "计算机科学",
+    "children": [
+      {
+        "id": "cs-2",
+        "name": "数据结构与算法",
+        "children": [
+          {
+            "id": "cs-3",
+            "name": "数据结构"
+          },
+          {
+            "id": "cs-4",
+            "name": "算法设计"
+          },
+          {
+            "id": "cs-5",
+            "name": "排序与查找"
+          },
+          {
+            "id": "cs-6",
+            "name": "图算法"
+          },
+          {
+            "id": "cs-7",
+            "name": "字符串算法"
+          },
+          {
+            "id": "cs-8",
+            "name": "随机算法"
+          }
+        ]
+      },
+      {
+        "id": "cs-9",
+        "name": "操作系统"
+      },
+      {
+        "id": "cs-10",
+        "name": "数据库",
+        "children": [
+          {
+            "id": "cs-11",
+            "name": "数据建模"
+          },
+          {
+            "id": "cs-sql",
+            "name": "SQL 与查询"
+          },
+          {
+            "id": "cs-12",
+            "name": "索引与存储"
+          },
+          {
+            "id": "cs-13",
+            "name": "事务与并发控制"
+          },
+          {
+            "id": "cs-14",
+            "name": "分布式数据库"
+          }
+        ]
+      },
+      {
+        "id": "cs-15",
+        "name": "计算机科学与软件工程",
+        "children": [
+          {
+            "id": "cs-16",
+            "name": "数据结构与算法",
+            "children": [
+              {
+                "id": "cs-17",
+                "name": "线性结构"
+              },
+              {
+                "id": "cs-18",
+                "name": "树与图"
+              },
+              {
+                "id": "cs-19",
+                "name": "哈希结构"
+              },
+              {
+                "id": "cs-20",
+                "name": "排序算法"
+              },
+              {
+                "id": "cs-21",
+                "name": "搜索算法"
+              },
+              {
+                "id": "cs-22",
+                "name": "图算法"
+              },
+              {
+                "id": "cs-23",
+                "name": "字符串算法"
+              },
+              {
+                "id": "cs-24",
+                "name": "动态规划"
+              },
+              {
+                "id": "cs-25",
+                "name": "贪心算法"
+              },
+              {
+                "id": "cs-26",
+                "name": "随机算法"
+              },
+              {
+                "id": "cs-27",
+                "name": "计算几何"
+              },
+              {
+                "id": "cs-28",
+                "name": "优化算法"
+              },
+              {
+                "id": "cs-29",
+                "name": "空间数据结构"
+              }
+            ]
+          },
+          {
+            "id": "cs-30",
+            "name": "操作系统"
+          },
+          {
+            "id": "cs-31",
+            "name": "计算机体系结构"
+          },
+          {
+            "id": "cs-32",
+            "name": "编译原理"
+          },
+          {
+            "id": "cs-33",
+            "name": "计算机网络"
+          },
+          {
+            "id": "cs-34",
+            "name": "数据库"
+          },
+          {
+            "id": "cs-35",
+            "name": "分布式系统"
+          },
+          {
+            "id": "cs-36",
+            "name": "并发与并行计算"
+          }
+        ]
+      },
+      {
+        "id": "cryptography",
+        "name": "密码学"
+      }
+    ]
+  },
+  {
+    "id": "software",
+    "name": "程序设计与软件工程",
+    "children": [
+      {
+        "id": "software-2",
+        "name": "游戏脚本与技术",
+        "children": [
+          {
+            "id": "software-3",
+            "name": "程序设计",
+            "children": [
+              {
+                "id": "software-c",
+                "name": "C++"
+              },
+              {
+                "id": "software-c-2",
+                "name": "C#"
+              }
+            ]
+          },
+          {
+            "id": "software-4",
+            "name": "游戏后端",
+            "children": [
+              {
+                "id": "software-5",
+                "name": "玩家与存档服务"
+              },
+              {
+                "id": "software-6",
+                "name": "匹配与会话"
+              },
+              {
+                "id": "software-7",
+                "name": "服务器架构"
+              },
+              {
+                "id": "software-8",
+                "name": "消息与服务通信"
+              },
+              {
+                "id": "software-9",
+                "name": "部署与可观测性"
+              }
+            ]
+          },
+          {
+            "id": "software-10",
+            "name": "游戏脚本"
+          },
+          {
+            "id": "software-11",
+            "name": "事件脚本"
+          },
+          {
+            "id": "software-12",
+            "name": "剧情脚本"
+          },
+          {
+            "id": "software-13",
+            "name": "任务脚本"
+          },
+          {
+            "id": "software-14",
+            "name": "演出脚本"
+          },
+          {
+            "id": "software-15",
+            "name": "条件系统"
+          },
+          {
+            "id": "software-16",
+            "name": "事件系统"
+          },
+          {
+            "id": "software-17",
+            "name": "状态机"
+          },
+          {
+            "id": "software-18",
+            "name": "游戏架构"
+          },
+          {
+            "id": "software-19",
+            "name": "游戏网络"
+          },
+          {
+            "id": "software-20",
+            "name": "性能优化"
+          },
+          {
+            "id": "software-21",
+            "name": "开发工具"
+          },
+          {
+            "id": "software-22",
+            "name": "游戏测试技术"
+          }
+        ]
+      },
+      {
+        "id": "software-23",
+        "name": "程序设计",
+        "children": [
+          {
+            "id": "software-c-3",
+            "name": "C"
+          },
+          {
+            "id": "software-c-4",
+            "name": "C++"
+          },
+          {
+            "id": "software-c-5",
+            "name": "C#"
+          },
+          {
+            "id": "software-rust",
+            "name": "Rust"
+          },
+          {
+            "id": "software-lua",
+            "name": "Lua"
+          },
+          {
+            "id": "software-python",
+            "name": "Python"
+          },
+          {
+            "id": "software-javascript",
+            "name": "JavaScript"
+          },
+          {
+            "id": "software-24",
+            "name": "类型系统"
+          },
+          {
+            "id": "software-25",
+            "name": "编程范式"
+          },
+          {
+            "id": "software-26",
+            "name": "内存管理"
+          }
+        ]
+      },
+      {
+        "id": "software-27",
+        "name": "软件架构"
+      },
+      {
+        "id": "software-28",
+        "name": "设计模式"
+      },
+      {
+        "id": "software-29",
+        "name": "反模式"
+      },
+      {
+        "id": "software-30",
+        "name": "软件工程"
+      },
+      {
+        "id": "software-31",
+        "name": "调试与诊断"
+      },
+      {
+        "id": "software-32",
+        "name": "性能优化"
+      }
+    ]
+  },
+  {
+    "id": "ai",
+    "name": "人工智能与数据科学",
+    "children": [
+      {
+        "id": "ai-ai",
+        "name": "游戏 AI",
+        "children": [
+          {
+            "id": "ai-npc-ai",
+            "name": "NPC AI"
+          },
+          {
+            "id": "ai-2",
+            "name": "行为树"
+          },
+          {
+            "id": "ai-goap",
+            "name": "GOAP"
+          }
+        ]
+      },
+      {
+        "id": "ai-3",
+        "name": "人工智能",
+        "children": [
+          {
+            "id": "ai-4",
+            "name": "人工智能基础"
+          },
+          {
+            "id": "ai-5",
+            "name": "知识表示"
+          },
+          {
+            "id": "ai-6",
+            "name": "专家系统"
+          },
+          {
+            "id": "ai-7",
+            "name": "搜索与规划"
+          },
+          {
+            "id": "ai-8",
+            "name": "推理"
+          },
+          {
+            "id": "ai-9",
+            "name": "机器学习"
+          },
+          {
+            "id": "ai-10",
+            "name": "深度学习"
+          },
+          {
+            "id": "ai-11",
+            "name": "神经网络"
+          },
+          {
+            "id": "ai-12",
+            "name": "强化学习"
+          },
+          {
+            "id": "ai-13",
+            "name": "多智能体系统"
+          },
+          {
+            "id": "ai-14",
+            "name": "进化算法"
+          },
+          {
+            "id": "ai-15",
+            "name": "群体智能"
+          },
+          {
+            "id": "ai-16",
+            "name": "模糊逻辑"
+          },
+          {
+            "id": "ai-17",
+            "name": "自然语言处理"
+          },
+          {
+            "id": "ai-18",
+            "name": "计算机视觉"
+          },
+          {
+            "id": "ai-19",
+            "name": "生成式人工智能"
+          },
+          {
+            "id": "ai-20",
+            "name": "大语言模型"
+          },
+          {
+            "id": "ai-transformer",
+            "name": "Transformer"
+          },
+          {
+            "id": "ai-21",
+            "name": "扩散模型"
+          },
+          {
+            "id": "ai-ai-agent",
+            "name": "AI Agent"
+          },
+          {
+            "id": "ai-22",
+            "name": "提示词工程"
+          },
+          {
+            "id": "ai-rag",
+            "name": "RAG"
+          },
+          {
+            "id": "ai-23",
+            "name": "向量数据库"
+          },
+          {
+            "id": "ai-24",
+            "name": "模型训练"
+          },
+          {
+            "id": "ai-25",
+            "name": "模型推理"
+          },
+          {
+            "id": "ai-26",
+            "name": "模型压缩"
+          },
+          {
+            "id": "ai-ai-2",
+            "name": "游戏 AI"
+          },
+          {
+            "id": "ai-npc",
+            "name": "NPC 行为"
+          },
+          {
+            "id": "ai-27",
+            "name": "感知与记忆"
+          },
+          {
+            "id": "ai-28",
+            "name": "决策与规划"
+          },
+          {
+            "id": "ai-29",
+            "name": "寻路与导航"
+          },
+          {
+            "id": "ai-30",
+            "name": "群体行为"
+          },
+          {
+            "id": "ai-ai-director",
+            "name": "AI Director"
+          },
+          {
+            "id": "ai-31",
+            "name": "程序化内容生成"
+          }
+        ]
+      },
+      {
+        "id": "ai-32",
+        "name": "机器学习",
+        "children": [
+          {
+            "id": "ai-33",
+            "name": "监督学习"
+          },
+          {
+            "id": "ai-34",
+            "name": "无监督学习"
+          },
+          {
+            "id": "ai-35",
+            "name": "半监督学习"
+          },
+          {
+            "id": "ai-36",
+            "name": "自监督学习"
+          },
+          {
+            "id": "ai-37",
+            "name": "强化学习"
+          },
+          {
+            "id": "ai-38",
+            "name": "迁移学习"
+          },
+          {
+            "id": "ai-39",
+            "name": "在线学习"
+          },
+          {
+            "id": "ai-40",
+            "name": "联邦学习"
+          },
+          {
+            "id": "ai-41",
+            "name": "集成学习"
+          },
+          {
+            "id": "ai-42",
+            "name": "特征工程"
+          },
+          {
+            "id": "ai-43",
+            "name": "数据预处理"
+          },
+          {
+            "id": "ai-44",
+            "name": "数据增强"
+          },
+          {
+            "id": "ai-45",
+            "name": "分类算法"
+          },
+          {
+            "id": "ai-46",
+            "name": "回归算法"
+          },
+          {
+            "id": "ai-47",
+            "name": "聚类算法"
+          },
+          {
+            "id": "ai-48",
+            "name": "降维算法"
+          },
+          {
+            "id": "ai-49",
+            "name": "异常检测"
+          },
+          {
+            "id": "ai-50",
+            "name": "推荐系统"
+          },
+          {
+            "id": "ai-51",
+            "name": "时间序列预测"
+          },
+          {
+            "id": "ai-52",
+            "name": "深度学习",
+            "children": [
+              {
+                "id": "ai-53",
+                "name": "神经网络架构"
+              },
+              {
+                "id": "ai-54",
+                "name": "卷积神经网络"
+              },
+              {
+                "id": "ai-55",
+                "name": "循环神经网络"
+              },
+              {
+                "id": "ai-transformer-2",
+                "name": "Transformer"
+              },
+              {
+                "id": "ai-56",
+                "name": "注意力机制"
+              },
+              {
+                "id": "ai-57",
+                "name": "生成对抗网络"
+              },
+              {
+                "id": "ai-58",
+                "name": "扩散模型"
+              }
+            ]
+          },
+          {
+            "id": "ai-59",
+            "name": "损失函数"
+          },
+          {
+            "id": "ai-60",
+            "name": "激活函数"
+          },
+          {
+            "id": "ai-61",
+            "name": "优化器"
+          },
+          {
+            "id": "ai-62",
+            "name": "正则化"
+          },
+          {
+            "id": "ai-63",
+            "name": "超参数"
+          },
+          {
+            "id": "ai-64",
+            "name": "模型训练"
+          },
+          {
+            "id": "ai-65",
+            "name": "模型评估"
+          },
+          {
+            "id": "ai-66",
+            "name": "模型压缩",
+            "children": [
+              {
+                "id": "ai-67",
+                "name": "模型量化"
+              },
+              {
+                "id": "ai-68",
+                "name": "知识蒸馏"
+              }
+            ]
+          },
+          {
+            "id": "ai-69",
+            "name": "模型推理"
+          }
+        ]
+      },
+      {
+        "id": "ai-70",
+        "name": "计算机视觉",
+        "children": [
+          {
+            "id": "ai-71",
+            "name": "数字图像基础"
+          },
+          {
+            "id": "ai-72",
+            "name": "图像表示"
+          },
+          {
+            "id": "ai-73",
+            "name": "图像变换"
+          },
+          {
+            "id": "ai-74",
+            "name": "图像滤波"
+          },
+          {
+            "id": "ai-75",
+            "name": "图像增强"
+          },
+          {
+            "id": "ai-76",
+            "name": "图像去噪"
+          },
+          {
+            "id": "ai-77",
+            "name": "图像复原"
+          },
+          {
+            "id": "ai-78",
+            "name": "图像形态学"
+          },
+          {
+            "id": "ai-79",
+            "name": "边缘检测"
+          },
+          {
+            "id": "ai-80",
+            "name": "角点检测"
+          },
+          {
+            "id": "ai-81",
+            "name": "特征提取"
+          },
+          {
+            "id": "ai-82",
+            "name": "特征描述子"
+          },
+          {
+            "id": "ai-83",
+            "name": "特征匹配"
+          },
+          {
+            "id": "ai-84",
+            "name": "图像分类"
+          },
+          {
+            "id": "ai-85",
+            "name": "图像识别"
+          },
+          {
+            "id": "ai-86",
+            "name": "目标检测"
+          },
+          {
+            "id": "ai-87",
+            "name": "目标跟踪"
+          },
+          {
+            "id": "ai-88",
+            "name": "多目标跟踪"
+          },
+          {
+            "id": "ai-89",
+            "name": "图像分割"
+          },
+          {
+            "id": "ai-90",
+            "name": "语义分割"
+          },
+          {
+            "id": "ai-91",
+            "name": "实例分割"
+          },
+          {
+            "id": "ai-92",
+            "name": "全景分割"
+          },
+          {
+            "id": "ai-93",
+            "name": "关键点检测"
+          },
+          {
+            "id": "ai-94",
+            "name": "人体姿态估计"
+          },
+          {
+            "id": "ai-95",
+            "name": "手势识别"
+          },
+          {
+            "id": "ai-96",
+            "name": "表情识别"
+          },
+          {
+            "id": "ai-97",
+            "name": "动作识别"
+          },
+          {
+            "id": "ai-98",
+            "name": "光学字符识别"
+          },
+          {
+            "id": "ai-99",
+            "name": "光流估计"
+          },
+          {
+            "id": "ai-100",
+            "name": "运动估计"
+          },
+          {
+            "id": "ai-101",
+            "name": "深度估计"
+          },
+          {
+            "id": "ai-102",
+            "name": "单目视觉"
+          },
+          {
+            "id": "ai-103",
+            "name": "双目视觉"
+          },
+          {
+            "id": "ai-104",
+            "name": "多视图几何"
+          },
+          {
+            "id": "ai-105",
+            "name": "相机模型"
+          },
+          {
+            "id": "ai-106",
+            "name": "相机标定"
+          },
+          {
+            "id": "ai-107",
+            "name": "三维重建"
+          },
+          {
+            "id": "ai-108",
+            "name": "摄影测量"
+          },
+          {
+            "id": "ai-109",
+            "name": "视觉里程计"
+          },
+          {
+            "id": "ai-slam",
+            "name": "SLAM"
+          },
+          {
+            "id": "ai-110",
+            "name": "点云分析"
+          },
+          {
+            "id": "ai-111",
+            "name": "场景理解"
+          },
+          {
+            "id": "ai-112",
+            "name": "视频理解"
+          },
+          {
+            "id": "ai-113",
+            "name": "图像生成"
+          },
+          {
+            "id": "ai-114",
+            "name": "图像修复"
+          },
+          {
+            "id": "ai-115",
+            "name": "超分辨率"
+          },
+          {
+            "id": "ai-116",
+            "name": "风格迁移"
+          },
+          {
+            "id": "ai-117",
+            "name": "神经辐射场"
+          },
+          {
+            "id": "ai-3d-gaussian-splatting",
+            "name": "3D Gaussian Splatting"
+          },
+          {
+            "id": "ai-transformer-3",
+            "name": "视觉 Transformer"
+          },
+          {
+            "id": "ai-118",
+            "name": "多模态视觉"
+          },
+          {
+            "id": "ai-opencv",
+            "name": "OpenCV"
+          },
+          {
+            "id": "ai-119",
+            "name": "视觉评价指标"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "engine",
+    "name": "游戏引擎与实时技术",
+    "children": [
+      {
+        "id": "engine-2",
+        "name": "技术美术"
+      },
+      {
+        "id": "engine-3",
+        "name": "物理引擎",
+        "children": [
+          {
+            "id": "engine-4",
+            "name": "物理系统"
+          },
+          {
+            "id": "engine-5",
+            "name": "碰撞检测"
+          }
+        ]
+      },
+      {
+        "id": "engine-6",
+        "name": "可视化脚本"
+      },
+      {
+        "id": "engine-7",
+        "name": "游戏引擎"
+      },
+      {
+        "id": "engine-8",
+        "name": "资源管理"
+      },
+      {
+        "id": "engine-9",
+        "name": "资源加载"
+      },
+      {
+        "id": "engine-10",
+        "name": "程序化生成"
+      },
+      {
+        "id": "engine-11",
+        "name": "游戏引擎与技术美术",
+        "children": [
+          {
+            "id": "engine-unity",
+            "name": "Unity",
+            "children": [
+              {
+                "id": "engine-gameobject",
+                "name": "GameObject"
+              },
+              {
+                "id": "engine-component",
+                "name": "Component"
+              },
+              {
+                "id": "engine-monobehaviour",
+                "name": "MonoBehaviour"
+              },
+              {
+                "id": "engine-scriptableobject",
+                "name": "ScriptableObject"
+              },
+              {
+                "id": "engine-dots",
+                "name": "DOTS"
+              },
+              {
+                "id": "engine-ecs",
+                "name": "ECS"
+              },
+              {
+                "id": "engine-job-system",
+                "name": "Job System"
+              },
+              {
+                "id": "engine-burst",
+                "name": "Burst"
+              },
+              {
+                "id": "engine-addressables",
+                "name": "Addressables"
+              },
+              {
+                "id": "engine-urp",
+                "name": "URP"
+              },
+              {
+                "id": "engine-hdrp",
+                "name": "HDRP"
+              },
+              {
+                "id": "engine-shader-graph",
+                "name": "Shader Graph"
+              },
+              {
+                "id": "engine-vfx-graph",
+                "name": "VFX Graph"
+              },
+              {
+                "id": "engine-animator",
+                "name": "Animator"
+              },
+              {
+                "id": "engine-cinemachine",
+                "name": "Cinemachine"
+              },
+              {
+                "id": "engine-timeline",
+                "name": "Timeline"
+              }
+            ]
+          },
+          {
+            "id": "engine-unreal-engine",
+            "name": "Unreal Engine",
+            "children": [
+              {
+                "id": "engine-blueprint",
+                "name": "Blueprint"
+              },
+              {
+                "id": "engine-blueprint-nodes",
+                "name": "Blueprint Nodes"
+              },
+              {
+                "id": "engine-material-editor",
+                "name": "Material Editor"
+              },
+              {
+                "id": "engine-material-expressions",
+                "name": "Material Expressions"
+              },
+              {
+                "id": "engine-niagara",
+                "name": "Niagara"
+              },
+              {
+                "id": "engine-gameplay-ability-system",
+                "name": "Gameplay Ability System"
+              },
+              {
+                "id": "engine-animation-blueprint",
+                "name": "Animation Blueprint"
+              },
+              {
+                "id": "engine-control-rig",
+                "name": "Control Rig"
+              },
+              {
+                "id": "engine-pcg",
+                "name": "PCG"
+              },
+              {
+                "id": "engine-nanite",
+                "name": "Nanite"
+              },
+              {
+                "id": "engine-lumen",
+                "name": "Lumen"
+              },
+              {
+                "id": "engine-world-partition",
+                "name": "World Partition"
+              }
+            ]
+          },
+          {
+            "id": "engine-godot",
+            "name": "Godot"
+          },
+          {
+            "id": "engine-12",
+            "name": "其他游戏引擎"
+          },
+          {
+            "id": "engine-13",
+            "name": "物理引擎"
+          },
+          {
+            "id": "engine-14",
+            "name": "游戏后端"
+          },
+          {
+            "id": "engine-15",
+            "name": "节点式编程"
+          },
+          {
+            "id": "engine-16",
+            "name": "材质节点"
+          },
+          {
+            "id": "engine-17",
+            "name": "几何节点"
+          },
+          {
+            "id": "engine-18",
+            "name": "贴图与纹理"
+          },
+          {
+            "id": "engine-19",
+            "name": "程序化建模"
+          },
+          {
+            "id": "engine-20",
+            "name": "技术美术工作流"
+          }
+        ]
+      },
+      {
+        "id": "engine-21",
+        "name": "虚拟现实与空间计算",
+        "children": [
+          {
+            "id": "engine-vr",
+            "name": "VR"
+          },
+          {
+            "id": "engine-ar",
+            "name": "AR"
+          },
+          {
+            "id": "engine-mr",
+            "name": "MR"
+          },
+          {
+            "id": "engine-xr",
+            "name": "XR"
+          },
+          {
+            "id": "engine-22",
+            "name": "空间计算"
+          },
+          {
+            "id": "engine-23",
+            "name": "沉浸感"
+          },
+          {
+            "id": "engine-24",
+            "name": "临场感"
+          },
+          {
+            "id": "engine-25",
+            "name": "身体所有权"
+          },
+          {
+            "id": "engine-26",
+            "name": "虚拟化身"
+          },
+          {
+            "id": "engine-27",
+            "name": "头部追踪"
+          },
+          {
+            "id": "engine-28",
+            "name": "眼动追踪"
+          },
+          {
+            "id": "engine-29",
+            "name": "手部追踪"
+          },
+          {
+            "id": "engine-30",
+            "name": "全身追踪"
+          },
+          {
+            "id": "engine-31",
+            "name": "空间定位"
+          },
+          {
+            "id": "engine-32",
+            "name": "空间映射"
+          },
+          {
+            "id": "engine-33",
+            "name": "手势交互"
+          },
+          {
+            "id": "engine-34",
+            "name": "空间交互"
+          },
+          {
+            "id": "engine-ui",
+            "name": "空间 UI"
+          },
+          {
+            "id": "engine-35",
+            "name": "虚拟移动"
+          },
+          {
+            "id": "engine-36",
+            "name": "传送移动"
+          },
+          {
+            "id": "engine-37",
+            "name": "晕动症"
+          },
+          {
+            "id": "engine-38",
+            "name": "舒适性设计"
+          },
+          {
+            "id": "engine-39",
+            "name": "立体视觉"
+          },
+          {
+            "id": "engine-40",
+            "name": "双目渲染"
+          },
+          {
+            "id": "engine-41",
+            "name": "注视点渲染"
+          },
+          {
+            "id": "engine-42",
+            "name": "空间音频"
+          },
+          {
+            "id": "engine-43",
+            "name": "触觉反馈"
+          },
+          {
+            "id": "engine-vr-2",
+            "name": "VR 游戏机制"
+          },
+          {
+            "id": "engine-44",
+            "name": "头戴式设备"
+          },
+          {
+            "id": "engine-xr-2",
+            "name": "XR 开发技术"
+          }
+        ]
+      },
+      {
+        "id": "asset-pipeline",
+        "name": "资源管线"
+      }
+    ]
+  },
+  {
+    "id": "graphics",
+    "name": "计算机图形学与渲染",
+    "children": [
+      {
+        "id": "graphics-2",
+        "name": "图形学与渲染表现",
+        "children": [
+          {
+            "id": "graphics-3",
+            "name": "计算机图形学"
+          },
+          {
+            "id": "graphics-4",
+            "name": "实时渲染"
+          },
+          {
+            "id": "graphics-5",
+            "name": "渲染管线"
+          },
+          {
+            "id": "graphics-6",
+            "name": "几何处理"
+          },
+          {
+            "id": "graphics-7",
+            "name": "光栅化"
+          },
+          {
+            "id": "graphics-8",
+            "name": "光线追踪"
+          },
+          {
+            "id": "graphics-9",
+            "name": "光照模型"
+          },
+          {
+            "id": "graphics-10",
+            "name": "阴影"
+          },
+          {
+            "id": "graphics-11",
+            "name": "反射"
+          },
+          {
+            "id": "graphics-12",
+            "name": "折射"
+          },
+          {
+            "id": "graphics-13",
+            "name": "全局光照"
+          },
+          {
+            "id": "graphics-14",
+            "name": "环境光遮蔽"
+          },
+          {
+            "id": "graphics-15",
+            "name": "抗锯齿"
+          },
+          {
+            "id": "graphics-16",
+            "name": "图像重建"
+          },
+          {
+            "id": "graphics-17",
+            "name": "程序化图形"
+          },
+          {
+            "id": "graphics-shader-programming",
+            "name": "Shader Programming"
+          },
+          {
+            "id": "graphics-shader-effects",
+            "name": "Shader Effects"
+          },
+          {
+            "id": "graphics-shader-mathematics",
+            "name": "Shader Mathematics"
+          },
+          {
+            "id": "graphics-18",
+            "name": "噪声函数"
+          },
+          {
+            "id": "graphics-19",
+            "name": "距离场"
+          },
+          {
+            "id": "graphics-20",
+            "name": "程序化纹理"
+          },
+          {
+            "id": "graphics-21",
+            "name": "材质模型"
+          },
+          {
+            "id": "graphics-22",
+            "name": "风格化渲染"
+          },
+          {
+            "id": "graphics-npr",
+            "name": "NPR"
+          },
+          {
+            "id": "graphics-pbr",
+            "name": "PBR"
+          },
+          {
+            "id": "graphics-23",
+            "name": "后处理"
+          },
+          {
+            "id": "graphics-24",
+            "name": "渲染优化"
+          }
+        ]
+      },
+      {
+        "id": "graphics-25",
+        "name": "计算几何"
+      },
+      {
+        "id": "graphics-26",
+        "name": "图像与渲染算法"
+      },
+      {
+        "id": "graphics-27",
+        "name": "计算机图形学",
+        "children": [
+          {
+            "id": "graphics-28",
+            "name": "图形学数学"
+          },
+          {
+            "id": "graphics-29",
+            "name": "向量与矩阵"
+          },
+          {
+            "id": "graphics-30",
+            "name": "四元数"
+          },
+          {
+            "id": "graphics-31",
+            "name": "齐次坐标"
+          },
+          {
+            "id": "graphics-32",
+            "name": "坐标空间"
+          },
+          {
+            "id": "graphics-33",
+            "name": "几何变换"
+          },
+          {
+            "id": "graphics-34",
+            "name": "投影变换"
+          },
+          {
+            "id": "graphics-35",
+            "name": "计算几何"
+          },
+          {
+            "id": "graphics-36",
+            "name": "曲线与曲面"
+          },
+          {
+            "id": "graphics-37",
+            "name": "几何建模"
+          },
+          {
+            "id": "graphics-38",
+            "name": "网格处理"
+          },
+          {
+            "id": "graphics-39",
+            "name": "拓扑结构"
+          },
+          {
+            "id": "graphics-40",
+            "name": "几何简化"
+          },
+          {
+            "id": "graphics-41",
+            "name": "几何细分"
+          },
+          {
+            "id": "graphics-42",
+            "name": "几何重建"
+          },
+          {
+            "id": "graphics-43",
+            "name": "隐式曲面"
+          },
+          {
+            "id": "graphics-44",
+            "name": "体素技术"
+          },
+          {
+            "id": "graphics-45",
+            "name": "点云处理"
+          },
+          {
+            "id": "graphics-46",
+            "name": "空间划分"
+          },
+          {
+            "id": "graphics-47",
+            "name": "空间加速结构"
+          },
+          {
+            "id": "graphics-48",
+            "name": "光栅化算法"
+          },
+          {
+            "id": "graphics-49",
+            "name": "图形渲染管线"
+          },
+          {
+            "id": "graphics-50",
+            "name": "可见性计算"
+          },
+          {
+            "id": "graphics-51",
+            "name": "遮挡剔除"
+          },
+          {
+            "id": "graphics-52",
+            "name": "光线追踪"
+          },
+          {
+            "id": "graphics-53",
+            "name": "路径追踪"
+          },
+          {
+            "id": "graphics-54",
+            "name": "辐射度学"
+          },
+          {
+            "id": "graphics-55",
+            "name": "光度学"
+          },
+          {
+            "id": "graphics-56",
+            "name": "渲染方程"
+          },
+          {
+            "id": "graphics-57",
+            "name": "光传输理论"
+          },
+          {
+            "id": "graphics-58",
+            "name": "光照模型"
+          },
+          {
+            "id": "graphics-brdf",
+            "name": "BRDF"
+          },
+          {
+            "id": "graphics-bsdf",
+            "name": "BSDF"
+          },
+          {
+            "id": "graphics-59",
+            "name": "全局光照"
+          },
+          {
+            "id": "graphics-60",
+            "name": "蒙特卡洛积分"
+          },
+          {
+            "id": "graphics-61",
+            "name": "采样与重采样"
+          },
+          {
+            "id": "graphics-62",
+            "name": "纹理映射"
+          },
+          {
+            "id": "graphics-63",
+            "name": "纹理过滤"
+          },
+          {
+            "id": "graphics-64",
+            "name": "纹理压缩"
+          },
+          {
+            "id": "graphics-65",
+            "name": "颜色科学"
+          },
+          {
+            "id": "graphics-66",
+            "name": "色彩空间"
+          },
+          {
+            "id": "graphics-67",
+            "name": "数字图像处理"
+          },
+          {
+            "id": "graphics-68",
+            "name": "体积渲染"
+          },
+          {
+            "id": "graphics-69",
+            "name": "非真实感渲染"
+          },
+          {
+            "id": "graphics-70",
+            "name": "实时渲染"
+          },
+          {
+            "id": "graphics-71",
+            "name": "离线渲染"
+          },
+          {
+            "id": "graphics-72",
+            "name": "神经渲染"
+          },
+          {
+            "id": "graphics-gpu",
+            "name": "GPU 架构"
+          },
+          {
+            "id": "graphics-gpu-2",
+            "name": "GPU 编程"
+          },
+          {
+            "id": "graphics-compute-shader",
+            "name": "Compute Shader"
+          },
+          {
+            "id": "graphics-directx",
+            "name": "DirectX"
+          },
+          {
+            "id": "graphics-opengl",
+            "name": "OpenGL"
+          },
+          {
+            "id": "graphics-vulkan",
+            "name": "Vulkan"
+          },
+          {
+            "id": "graphics-metal",
+            "name": "Metal"
+          },
+          {
+            "id": "graphics-webgl",
+            "name": "WebGL"
+          },
+          {
+            "id": "graphics-webgpu",
+            "name": "WebGPU"
+          },
+          {
+            "id": "graphics-73",
+            "name": "图形性能优化"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gamedesign",
+    "name": "游戏设计",
+    "children": [
+      {
+        "id": "gamedesign-2",
+        "name": "游戏摄影机"
+      },
+      {
+        "id": "gamedesign-3",
+        "name": "摄影机控制"
+      },
+      {
+        "id": "gamedesign-4",
+        "name": "摄影机跟随"
+      },
+      {
+        "id": "gamedesign-5",
+        "name": "摄影机约束"
+      },
+      {
+        "id": "gamedesign-6",
+        "name": "自动构图"
+      },
+      {
+        "id": "gamedesign-uiux",
+        "name": "UI、UX 与交互",
+        "children": [
+          {
+            "id": "gamedesign-ui",
+            "name": "UI 设计"
+          },
+          {
+            "id": "gamedesign-ui-2",
+            "name": "UI 控件"
+          },
+          {
+            "id": "gamedesign-ui-3",
+            "name": "UI 组件"
+          },
+          {
+            "id": "gamedesign-ui-4",
+            "name": "UI 容器"
+          },
+          {
+            "id": "gamedesign-ui-5",
+            "name": "UI 布局"
+          },
+          {
+            "id": "gamedesign-ui-6",
+            "name": "UI 风格"
+          },
+          {
+            "id": "gamedesign-ui-7",
+            "name": "UI 动效"
+          },
+          {
+            "id": "gamedesign-7",
+            "name": "界面状态"
+          },
+          {
+            "id": "gamedesign-8",
+            "name": "游戏界面"
+          },
+          {
+            "id": "gamedesign-hud",
+            "name": "HUD"
+          },
+          {
+            "id": "gamedesign-9",
+            "name": "菜单"
+          },
+          {
+            "id": "gamedesign-10",
+            "name": "背包界面"
+          },
+          {
+            "id": "gamedesign-11",
+            "name": "地图界面"
+          },
+          {
+            "id": "gamedesign-12",
+            "name": "信息展示"
+          },
+          {
+            "id": "gamedesign-13",
+            "name": "导航模式"
+          },
+          {
+            "id": "gamedesign-ux",
+            "name": "UX 设计"
+          },
+          {
+            "id": "gamedesign-ux-2",
+            "name": "UX 研究"
+          },
+          {
+            "id": "gamedesign-ux-3",
+            "name": "UX 文案"
+          },
+          {
+            "id": "gamedesign-14",
+            "name": "用户行为"
+          },
+          {
+            "id": "gamedesign-15",
+            "name": "交互设计"
+          },
+          {
+            "id": "gamedesign-16",
+            "name": "交互模式"
+          },
+          {
+            "id": "gamedesign-17",
+            "name": "输入方式"
+          },
+          {
+            "id": "gamedesign-18",
+            "name": "信息架构"
+          },
+          {
+            "id": "gamedesign-19",
+            "name": "设计系统"
+          },
+          {
+            "id": "gamedesign-20",
+            "name": "设计令牌"
+          },
+          {
+            "id": "gamedesign-21",
+            "name": "可用性"
+          },
+          {
+            "id": "gamedesign-22",
+            "name": "无障碍设计"
+          }
+        ]
+      },
+      {
+        "id": "gamedesign-23",
+        "name": "游戏体验、机制与玩法",
+        "children": [
+          {
+            "id": "gamedesign-24",
+            "name": "游戏类型",
+            "children": [
+              {
+                "id": "gamedesign-25",
+                "name": "子类型"
+              },
+              {
+                "id": "gamedesign-26",
+                "name": "混合玩法"
+              }
+            ]
+          },
+          {
+            "id": "gamedesign-27",
+            "name": "游戏标签",
+            "children": [
+              {
+                "id": "gamedesign-28",
+                "name": "游戏类型标签"
+              },
+              {
+                "id": "gamedesign-29",
+                "name": "玩家人数与联机"
+              },
+              {
+                "id": "gamedesign-30",
+                "name": "玩法与机制"
+              },
+              {
+                "id": "gamedesign-31",
+                "name": "视角与空间"
+              },
+              {
+                "id": "gamedesign-32",
+                "name": "美术与画面"
+              },
+              {
+                "id": "gamedesign-33",
+                "name": "题材与世界"
+              },
+              {
+                "id": "gamedesign-34",
+                "name": "角色与生物"
+              },
+              {
+                "id": "gamedesign-35",
+                "name": "叙事与情绪"
+              },
+              {
+                "id": "gamedesign-36",
+                "name": "节奏与难度"
+              },
+              {
+                "id": "gamedesign-37",
+                "name": "输入与设备"
+              },
+              {
+                "id": "gamedesign-38",
+                "name": "音乐与声音"
+              },
+              {
+                "id": "gamedesign-39",
+                "name": "发行与内容"
+              }
+            ]
+          },
+          {
+            "id": "gamedesign-40",
+            "name": "游戏体验"
+          },
+          {
+            "id": "gamedesign-41",
+            "name": "玩家心理"
+          },
+          {
+            "id": "gamedesign-42",
+            "name": "玩家动机"
+          },
+          {
+            "id": "gamedesign-43",
+            "name": "玩家幻想"
+          },
+          {
+            "id": "gamedesign-44",
+            "name": "情绪体验"
+          },
+          {
+            "id": "gamedesign-45",
+            "name": "玩家行为"
+          },
+          {
+            "id": "gamedesign-46",
+            "name": "游戏机制"
+          },
+          {
+            "id": "gamedesign-47",
+            "name": "玩家动词"
+          },
+          {
+            "id": "gamedesign-48",
+            "name": "游戏规则"
+          },
+          {
+            "id": "gamedesign-49",
+            "name": "游戏状态"
+          },
+          {
+            "id": "gamedesign-50",
+            "name": "核心循环"
+          },
+          {
+            "id": "gamedesign-51",
+            "name": "元循环"
+          },
+          {
+            "id": "gamedesign-52",
+            "name": "游戏动态"
+          },
+          {
+            "id": "gamedesign-53",
+            "name": "玩法设计"
+          },
+          {
+            "id": "gamedesign-54",
+            "name": "策略设计"
+          },
+          {
+            "id": "gamedesign-55",
+            "name": "战术设计"
+          },
+          {
+            "id": "gamedesign-56",
+            "name": "谜题设计"
+          },
+          {
+            "id": "gamedesign-57",
+            "name": "决策设计"
+          },
+          {
+            "id": "gamedesign-58",
+            "name": "竞争机制"
+          },
+          {
+            "id": "gamedesign-59",
+            "name": "合作机制"
+          },
+          {
+            "id": "gamedesign-60",
+            "name": "涌现式玩法"
+          },
+          {
+            "id": "gamedesign-61",
+            "name": "系统驱动玩法"
+          },
+          {
+            "id": "gamedesign-62",
+            "name": "玩法深度"
+          },
+          {
+            "id": "gamedesign-63",
+            "name": "玩法广度"
+          },
+          {
+            "id": "gamedesign-64",
+            "name": "重玩性"
+          }
+        ]
+      },
+      {
+        "id": "gamedesign-65",
+        "name": "游戏手感、战斗与反馈",
+        "children": [
+          {
+            "id": "gamedesign-66",
+            "name": "游戏手感"
+          },
+          {
+            "id": "gamedesign-67",
+            "name": "操作响应"
+          },
+          {
+            "id": "gamedesign-68",
+            "name": "输入反馈"
+          },
+          {
+            "id": "gamedesign-69",
+            "name": "攻击反馈"
+          },
+          {
+            "id": "gamedesign-70",
+            "name": "命中反馈"
+          },
+          {
+            "id": "gamedesign-71",
+            "name": "受击反馈"
+          },
+          {
+            "id": "gamedesign-72",
+            "name": "镜头反馈"
+          },
+          {
+            "id": "gamedesign-73",
+            "name": "时间反馈"
+          },
+          {
+            "id": "gamedesign-74",
+            "name": "触觉反馈"
+          },
+          {
+            "id": "gamedesign-75",
+            "name": "音频反馈"
+          },
+          {
+            "id": "gamedesign-76",
+            "name": "移动设计"
+          },
+          {
+            "id": "gamedesign-77",
+            "name": "跳跃设计"
+          },
+          {
+            "id": "gamedesign-78",
+            "name": "落地反馈"
+          },
+          {
+            "id": "gamedesign-79",
+            "name": "冲刺"
+          },
+          {
+            "id": "gamedesign-80",
+            "name": "攀爬"
+          },
+          {
+            "id": "gamedesign-81",
+            "name": "飞行"
+          },
+          {
+            "id": "gamedesign-82",
+            "name": "投射物设计"
+          },
+          {
+            "id": "gamedesign-83",
+            "name": "弹道"
+          },
+          {
+            "id": "gamedesign-84",
+            "name": "刀剑战斗"
+          },
+          {
+            "id": "gamedesign-85",
+            "name": "拳脚战斗"
+          },
+          {
+            "id": "gamedesign-86",
+            "name": "射击战斗"
+          },
+          {
+            "id": "gamedesign-87",
+            "name": "魔法战斗"
+          },
+          {
+            "id": "gamedesign-88",
+            "name": "防御机制"
+          },
+          {
+            "id": "gamedesign-89",
+            "name": "格挡"
+          },
+          {
+            "id": "gamedesign-90",
+            "name": "弹反"
+          },
+          {
+            "id": "gamedesign-91",
+            "name": "闪避"
+          },
+          {
+            "id": "gamedesign-92",
+            "name": "反制"
+          },
+          {
+            "id": "gamedesign-93",
+            "name": "技能设计"
+          },
+          {
+            "id": "gamedesign-94",
+            "name": "蓄力"
+          },
+          {
+            "id": "gamedesign-95",
+            "name": "状态效果"
+          },
+          {
+            "id": "gamedesign-96",
+            "name": "环境交互"
+          },
+          {
+            "id": "gamedesign-97",
+            "name": "环境反馈"
+          },
+          {
+            "id": "gamedesign-98",
+            "name": "敌人设计"
+          },
+          {
+            "id": "gamedesign-boss",
+            "name": "Boss 设计"
+          },
+          {
+            "id": "gamedesign-99",
+            "name": "战斗节奏"
+          }
+        ]
+      },
+      {
+        "id": "gamedesign-100",
+        "name": "关卡、地图与任务",
+        "children": [
+          {
+            "id": "gamedesign-101",
+            "name": "关卡设计"
+          },
+          {
+            "id": "gamedesign-102",
+            "name": "关卡结构"
+          },
+          {
+            "id": "gamedesign-103",
+            "name": "关卡拓扑"
+          },
+          {
+            "id": "gamedesign-104",
+            "name": "空间布局"
+          },
+          {
+            "id": "gamedesign-105",
+            "name": "路径设计"
+          },
+          {
+            "id": "gamedesign-106",
+            "name": "地图设计"
+          },
+          {
+            "id": "gamedesign-107",
+            "name": "世界设计"
+          },
+          {
+            "id": "gamedesign-108",
+            "name": "开放世界"
+          },
+          {
+            "id": "gamedesign-109",
+            "name": "地牢设计"
+          },
+          {
+            "id": "gamedesign-110",
+            "name": "遭遇设计"
+          },
+          {
+            "id": "gamedesign-111",
+            "name": "挑战设计"
+          },
+          {
+            "id": "gamedesign-112",
+            "name": "教学设计"
+          },
+          {
+            "id": "gamedesign-113",
+            "name": "新手引导"
+          },
+          {
+            "id": "gamedesign-114",
+            "name": "路径引导"
+          },
+          {
+            "id": "gamedesign-115",
+            "name": "地标"
+          },
+          {
+            "id": "gamedesign-116",
+            "name": "资源布置"
+          },
+          {
+            "id": "gamedesign-117",
+            "name": "敌人布置"
+          },
+          {
+            "id": "gamedesign-118",
+            "name": "机关设计"
+          },
+          {
+            "id": "gamedesign-119",
+            "name": "任务设计"
+          },
+          {
+            "id": "gamedesign-120",
+            "name": "任务结构"
+          },
+          {
+            "id": "gamedesign-121",
+            "name": "程序化内容生成",
+            "children": [
+              {
+                "id": "gamedesign-122",
+                "name": "地图生成"
+              }
+            ]
+          },
+          {
+            "id": "gamedesign-123",
+            "name": "关卡节奏"
+          },
+          {
+            "id": "gamedesign-124",
+            "name": "难度递进"
+          }
+        ]
+      },
+      {
+        "id": "gamedesign-125",
+        "name": "系统、数值与经济",
+        "children": [
+          {
+            "id": "gamedesign-126",
+            "name": "系统设计"
+          },
+          {
+            "id": "gamedesign-127",
+            "name": "系统交互"
+          },
+          {
+            "id": "gamedesign-128",
+            "name": "系统组合"
+          },
+          {
+            "id": "gamedesign-129",
+            "name": "成长设计"
+          },
+          {
+            "id": "gamedesign-130",
+            "name": "奖励设计"
+          },
+          {
+            "id": "gamedesign-131",
+            "name": "装备设计"
+          },
+          {
+            "id": "gamedesign-132",
+            "name": "技能树"
+          },
+          {
+            "id": "gamedesign-133",
+            "name": "科技树"
+          },
+          {
+            "id": "gamedesign-134",
+            "name": "构筑设计"
+          },
+          {
+            "id": "gamedesign-135",
+            "name": "收集系统"
+          },
+          {
+            "id": "gamedesign-136",
+            "name": "背包系统"
+          },
+          {
+            "id": "gamedesign-137",
+            "name": "制作系统"
+          },
+          {
+            "id": "gamedesign-138",
+            "name": "任务系统"
+          },
+          {
+            "id": "gamedesign-139",
+            "name": "社交系统"
+          },
+          {
+            "id": "gamedesign-140",
+            "name": "数值设计"
+          },
+          {
+            "id": "gamedesign-141",
+            "name": "属性"
+          },
+          {
+            "id": "gamedesign-142",
+            "name": "数值公式类型"
+          },
+          {
+            "id": "gamedesign-143",
+            "name": "平衡设计"
+          },
+          {
+            "id": "gamedesign-144",
+            "name": "难度设计"
+          },
+          {
+            "id": "gamedesign-145",
+            "name": "经济设计"
+          },
+          {
+            "id": "gamedesign-146",
+            "name": "资源管理"
+          },
+          {
+            "id": "gamedesign-147",
+            "name": "货币"
+          },
+          {
+            "id": "gamedesign-148",
+            "name": "交易"
+          },
+          {
+            "id": "gamedesign-149",
+            "name": "资源循环"
+          },
+          {
+            "id": "gamedesign-150",
+            "name": "数值曲线"
+          },
+          {
+            "id": "gamedesign-151",
+            "name": "收益模型"
+          },
+          {
+            "id": "gamedesign-152",
+            "name": "正负反馈循环"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "visual",
+    "name": "视觉艺术与美术设计",
+    "children": [
+      {
+        "id": "visual-2",
+        "name": "设计学"
+      },
+      {
+        "id": "visual-3",
+        "name": "设计理论"
+      },
+      {
+        "id": "visual-4",
+        "name": "设计原则"
+      },
+      {
+        "id": "visual-5",
+        "name": "设计方法"
+      },
+      {
+        "id": "visual-6",
+        "name": "绘画、图形与视觉艺术",
+        "children": [
+          {
+            "id": "visual-7",
+            "name": "绘画基础"
+          },
+          {
+            "id": "visual-8",
+            "name": "素描"
+          },
+          {
+            "id": "visual-9",
+            "name": "造型"
+          },
+          {
+            "id": "visual-10",
+            "name": "人体结构"
+          },
+          {
+            "id": "visual-11",
+            "name": "人体动态"
+          },
+          {
+            "id": "visual-12",
+            "name": "透视"
+          },
+          {
+            "id": "visual-13",
+            "name": "空间"
+          },
+          {
+            "id": "visual-14",
+            "name": "明暗"
+          },
+          {
+            "id": "visual-15",
+            "name": "边缘控制"
+          },
+          {
+            "id": "visual-16",
+            "name": "笔触"
+          },
+          {
+            "id": "visual-17",
+            "name": "色彩理论"
+          },
+          {
+            "id": "visual-18",
+            "name": "配色"
+          },
+          {
+            "id": "visual-19",
+            "name": "色彩脚本"
+          },
+          {
+            "id": "visual-20",
+            "name": "图形设计"
+          },
+          {
+            "id": "visual-21",
+            "name": "平面设计"
+          },
+          {
+            "id": "visual-22",
+            "name": "点线面"
+          },
+          {
+            "id": "visual-23",
+            "name": "形状语言"
+          },
+          {
+            "id": "visual-24",
+            "name": "几何构成"
+          },
+          {
+            "id": "visual-25",
+            "name": "图案"
+          },
+          {
+            "id": "visual-26",
+            "name": "纹理"
+          },
+          {
+            "id": "visual-27",
+            "name": "构图"
+          },
+          {
+            "id": "visual-28",
+            "name": "排版"
+          },
+          {
+            "id": "visual-29",
+            "name": "字体设计"
+          },
+          {
+            "id": "visual-30",
+            "name": "视觉传达"
+          },
+          {
+            "id": "visual-31",
+            "name": "插画"
+          },
+          {
+            "id": "visual-32",
+            "name": "艺术流派"
+          },
+          {
+            "id": "visual-33",
+            "name": "艺术风格"
+          },
+          {
+            "id": "visual-34",
+            "name": "艺术指导"
+          },
+          {
+            "id": "visual-35",
+            "name": "视觉开发"
+          },
+          {
+            "id": "visual-36",
+            "name": "视觉统一性"
+          },
+          {
+            "id": "visual-37",
+            "name": "视觉可读性"
+          }
+        ]
+      },
+      {
+        "id": "visual-38",
+        "name": "游戏美术与资产设计",
+        "children": [
+          {
+            "id": "visual-39",
+            "name": "原画"
+          },
+          {
+            "id": "visual-40",
+            "name": "角色设计"
+          },
+          {
+            "id": "visual-41",
+            "name": "生物设计"
+          },
+          {
+            "id": "visual-42",
+            "name": "怪物设计"
+          },
+          {
+            "id": "visual-43",
+            "name": "道具设计"
+          },
+          {
+            "id": "visual-44",
+            "name": "武器设计"
+          },
+          {
+            "id": "visual-45",
+            "name": "载具设计"
+          },
+          {
+            "id": "visual-46",
+            "name": "机械设计"
+          },
+          {
+            "id": "visual-47",
+            "name": "服装设计"
+          },
+          {
+            "id": "visual-48",
+            "name": "工业设计"
+          },
+          {
+            "id": "visual-49",
+            "name": "建筑设计"
+          },
+          {
+            "id": "visual-50",
+            "name": "场景设计"
+          },
+          {
+            "id": "visual-51",
+            "name": "环境设计"
+          },
+          {
+            "id": "visual-52",
+            "name": "地形"
+          },
+          {
+            "id": "visual-53",
+            "name": "地貌"
+          },
+          {
+            "id": "visual-54",
+            "name": "植被"
+          },
+          {
+            "id": "visual-55",
+            "name": "生态"
+          },
+          {
+            "id": "visual-56",
+            "name": "环境叙事"
+          },
+          {
+            "id": "visual-57",
+            "name": "三维建模"
+          },
+          {
+            "id": "visual-58",
+            "name": "数字雕刻"
+          },
+          {
+            "id": "visual-59",
+            "name": "拓扑"
+          },
+          {
+            "id": "visual-uv",
+            "name": "UV"
+          },
+          {
+            "id": "visual-60",
+            "name": "纹理"
+          },
+          {
+            "id": "visual-61",
+            "name": "贴图"
+          },
+          {
+            "id": "visual-62",
+            "name": "材质"
+          },
+          {
+            "id": "visual-63",
+            "name": "灯光"
+          },
+          {
+            "id": "visual-64",
+            "name": "骨骼"
+          },
+          {
+            "id": "visual-65",
+            "name": "蒙皮"
+          },
+          {
+            "id": "visual-66",
+            "name": "资产制作"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "animation",
+    "name": "动画、运动与视觉特效",
+    "children": [
+      {
+        "id": "animation-vfx",
+        "name": "VFX 与动画",
+        "children": [
+          {
+            "id": "animation-2",
+            "name": "视觉特效"
+          },
+          {
+            "id": "animation-3",
+            "name": "粒子特效"
+          },
+          {
+            "id": "animation-4",
+            "name": "能量特效"
+          },
+          {
+            "id": "animation-5",
+            "name": "魔法特效"
+          },
+          {
+            "id": "animation-6",
+            "name": "火焰特效"
+          },
+          {
+            "id": "animation-7",
+            "name": "液体特效"
+          },
+          {
+            "id": "animation-8",
+            "name": "烟雾特效"
+          },
+          {
+            "id": "animation-9",
+            "name": "环境特效"
+          },
+          {
+            "id": "animation-10",
+            "name": "破坏特效"
+          },
+          {
+            "id": "animation-11",
+            "name": "战斗特效"
+          },
+          {
+            "id": "animation-12",
+            "name": "命中特效"
+          },
+          {
+            "id": "animation-13",
+            "name": "屏幕空间特效"
+          },
+          {
+            "id": "animation-14",
+            "name": "拖尾"
+          },
+          {
+            "id": "animation-15",
+            "name": "残影"
+          },
+          {
+            "id": "animation-16",
+            "name": "冲击波"
+          },
+          {
+            "id": "animation-17",
+            "name": "光效"
+          },
+          {
+            "id": "animation-18",
+            "name": "特效形态"
+          },
+          {
+            "id": "animation-19",
+            "name": "特效运动"
+          },
+          {
+            "id": "animation-20",
+            "name": "特效生命周期"
+          },
+          {
+            "id": "animation-21",
+            "name": "动画原理"
+          },
+          {
+            "id": "animation-22",
+            "name": "角色动画"
+          },
+          {
+            "id": "animation-23",
+            "name": "骨骼动画"
+          },
+          {
+            "id": "animation-24",
+            "name": "程序化动画"
+          },
+          {
+            "id": "animation-25",
+            "name": "形变动画"
+          },
+          {
+            "id": "animation-26",
+            "name": "动作设计"
+          },
+          {
+            "id": "animation-27",
+            "name": "运动表现"
+          },
+          {
+            "id": "animation-28",
+            "name": "时间控制"
+          },
+          {
+            "id": "animation-29",
+            "name": "缓动函数"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "audio",
+    "name": "音乐、声音与影视",
+    "children": [
+      {
+        "id": "audio-2",
+        "name": "摄影、电影与演出",
+        "children": [
+          {
+            "id": "audio-3",
+            "name": "摄影"
+          },
+          {
+            "id": "audio-4",
+            "name": "摄影构图"
+          },
+          {
+            "id": "audio-5",
+            "name": "曝光"
+          },
+          {
+            "id": "audio-6",
+            "name": "焦距"
+          },
+          {
+            "id": "audio-7",
+            "name": "镜头光学"
+          },
+          {
+            "id": "audio-8",
+            "name": "电影摄影"
+          },
+          {
+            "id": "audio-9",
+            "name": "镜头语言"
+          },
+          {
+            "id": "audio-10",
+            "name": "镜头角度"
+          },
+          {
+            "id": "audio-11",
+            "name": "镜头运动"
+          },
+          {
+            "id": "audio-12",
+            "name": "镜头构图"
+          },
+          {
+            "id": "audio-13",
+            "name": "景别"
+          },
+          {
+            "id": "audio-14",
+            "name": "分镜"
+          },
+          {
+            "id": "audio-15",
+            "name": "导演"
+          },
+          {
+            "id": "audio-16",
+            "name": "场面调度"
+          },
+          {
+            "id": "audio-17",
+            "name": "表演"
+          },
+          {
+            "id": "audio-18",
+            "name": "剪辑"
+          },
+          {
+            "id": "audio-19",
+            "name": "转场"
+          },
+          {
+            "id": "audio-20",
+            "name": "蒙太奇"
+          },
+          {
+            "id": "audio-21",
+            "name": "过场动画"
+          },
+          {
+            "id": "audio-22",
+            "name": "剧情演出"
+          },
+          {
+            "id": "audio-23",
+            "name": "交互演出"
+          }
+        ]
+      },
+      {
+        "id": "audio-24",
+        "name": "音乐与音频",
+        "children": [
+          {
+            "id": "audio-25",
+            "name": "音乐理论"
+          },
+          {
+            "id": "audio-26",
+            "name": "音乐流派"
+          },
+          {
+            "id": "audio-27",
+            "name": "音乐风格"
+          },
+          {
+            "id": "audio-28",
+            "name": "节奏"
+          },
+          {
+            "id": "audio-29",
+            "name": "旋律"
+          },
+          {
+            "id": "audio-30",
+            "name": "和声"
+          },
+          {
+            "id": "audio-31",
+            "name": "调式"
+          },
+          {
+            "id": "audio-32",
+            "name": "作曲"
+          },
+          {
+            "id": "audio-33",
+            "name": "编曲"
+          },
+          {
+            "id": "audio-34",
+            "name": "配器"
+          },
+          {
+            "id": "audio-35",
+            "name": "乐器"
+          },
+          {
+            "id": "audio-36",
+            "name": "声音设计"
+          },
+          {
+            "id": "audio-37",
+            "name": "音色"
+          },
+          {
+            "id": "audio-38",
+            "name": "拟音"
+          },
+          {
+            "id": "audio-39",
+            "name": "声音合成"
+          },
+          {
+            "id": "audio-40",
+            "name": "游戏音效"
+          },
+          {
+            "id": "audio-41",
+            "name": "战斗音效"
+          },
+          {
+            "id": "audio-42",
+            "name": "环境音"
+          },
+          {
+            "id": "audio-43",
+            "name": "空间音频"
+          },
+          {
+            "id": "audio-44",
+            "name": "交互音乐"
+          },
+          {
+            "id": "audio-45",
+            "name": "自适应音乐"
+          },
+          {
+            "id": "audio-46",
+            "name": "动态音乐"
+          },
+          {
+            "id": "audio-47",
+            "name": "音频处理"
+          },
+          {
+            "id": "audio-48",
+            "name": "混音"
+          },
+          {
+            "id": "audio-49",
+            "name": "听觉感知"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "psych",
+    "name": "心理、认知与人类行为",
+    "children": [
+      {
+        "id": "psych-2",
+        "name": "心理学"
+      },
+      {
+        "id": "psych-3",
+        "name": "认知科学"
+      },
+      {
+        "id": "psych-4",
+        "name": "视觉感知"
+      },
+      {
+        "id": "psych-5",
+        "name": "成人向内容与亲密关系",
+        "children": [
+          {
+            "id": "psych-6",
+            "name": "成人游戏类型"
+          },
+          {
+            "id": "psych-7",
+            "name": "成人内容标签"
+          },
+          {
+            "id": "psych-8",
+            "name": "恋爱模拟"
+          },
+          {
+            "id": "psych-9",
+            "name": "约会模拟"
+          },
+          {
+            "id": "psych-10",
+            "name": "成人视觉小说"
+          },
+          {
+            "id": "psych-11",
+            "name": "浪漫叙事"
+          },
+          {
+            "id": "psych-12",
+            "name": "情色文学"
+          },
+          {
+            "id": "psych-13",
+            "name": "亲密关系"
+          },
+          {
+            "id": "psych-14",
+            "name": "情感关系"
+          },
+          {
+            "id": "psych-15",
+            "name": "关系动态"
+          },
+          {
+            "id": "psych-16",
+            "name": "吸引力"
+          },
+          {
+            "id": "psych-17",
+            "name": "性心理学"
+          },
+          {
+            "id": "psych-18",
+            "name": "性别与性取向"
+          },
+          {
+            "id": "psych-19",
+            "name": "身体意象"
+          },
+          {
+            "id": "psych-20",
+            "name": "成人人体解剖"
+          },
+          {
+            "id": "psych-21",
+            "name": "成年角色设计"
+          },
+          {
+            "id": "psych-22",
+            "name": "服饰与造型"
+          },
+          {
+            "id": "psych-23",
+            "name": "表情与姿态"
+          },
+          {
+            "id": "psych-24",
+            "name": "肢体语言"
+          },
+          {
+            "id": "psych-25",
+            "name": "暧昧与调情"
+          },
+          {
+            "id": "psych-26",
+            "name": "情欲氛围"
+          },
+          {
+            "id": "psych-27",
+            "name": "亲密互动机制"
+          },
+          {
+            "id": "psych-28",
+            "name": "好感度系统"
+          },
+          {
+            "id": "psych-29",
+            "name": "同意与边界"
+          },
+          {
+            "id": "psych-30",
+            "name": "成人内容分级"
+          },
+          {
+            "id": "psych-31",
+            "name": "内容警告"
+          },
+          {
+            "id": "psych-32",
+            "name": "年龄限制与平台规范"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "humanities",
+    "name": "人文、社会与内容创作",
+    "children": [
+      {
+        "id": "humanities-2",
+        "name": "基础理论与创作方法",
+        "children": [
+          {
+            "id": "humanities-3",
+            "name": "美学"
+          },
+          {
+            "id": "humanities-4",
+            "name": "艺术哲学"
+          },
+          {
+            "id": "humanities-5",
+            "name": "符号学"
+          },
+          {
+            "id": "humanities-6",
+            "name": "系统思维"
+          },
+          {
+            "id": "humanities-7",
+            "name": "研究方法"
+          }
+        ]
+      },
+      {
+        "id": "humanities-8",
+        "name": "写作、文学与内容创作",
+        "children": [
+          {
+            "id": "humanities-9",
+            "name": "创意写作"
+          },
+          {
+            "id": "humanities-10",
+            "name": "文学理论"
+          },
+          {
+            "id": "humanities-11",
+            "name": "文学流派"
+          },
+          {
+            "id": "humanities-12",
+            "name": "文体"
+          },
+          {
+            "id": "humanities-13",
+            "name": "修辞手法"
+          },
+          {
+            "id": "humanities-14",
+            "name": "描写手法"
+          },
+          {
+            "id": "humanities-15",
+            "name": "语言风格"
+          },
+          {
+            "id": "humanities-16",
+            "name": "写作技巧"
+          },
+          {
+            "id": "humanities-17",
+            "name": "故事创作"
+          },
+          {
+            "id": "humanities-18",
+            "name": "剧情结构"
+          },
+          {
+            "id": "humanities-19",
+            "name": "情节设计"
+          },
+          {
+            "id": "humanities-20",
+            "name": "悬念设计"
+          },
+          {
+            "id": "humanities-21",
+            "name": "冲突设计"
+          },
+          {
+            "id": "humanities-22",
+            "name": "剧本创作"
+          },
+          {
+            "id": "humanities-23",
+            "name": "角色塑造"
+          },
+          {
+            "id": "humanities-24",
+            "name": "人物原型"
+          },
+          {
+            "id": "humanities-25",
+            "name": "人物关系"
+          },
+          {
+            "id": "humanities-26",
+            "name": "对白设计"
+          },
+          {
+            "id": "humanities-27",
+            "name": "世界观构建"
+          },
+          {
+            "id": "humanities-28",
+            "name": "神话与传说"
+          },
+          {
+            "id": "humanities-29",
+            "name": "社会文化"
+          },
+          {
+            "id": "humanities-30",
+            "name": "幻想设定"
+          },
+          {
+            "id": "humanities-31",
+            "name": "互动叙事"
+          },
+          {
+            "id": "humanities-32",
+            "name": "游戏叙事"
+          },
+          {
+            "id": "humanities-33",
+            "name": "游戏文案"
+          },
+          {
+            "id": "humanities-34",
+            "name": "道具文案"
+          },
+          {
+            "id": "humanities-35",
+            "name": "技能文案"
+          },
+          {
+            "id": "humanities-36",
+            "name": "营销文案"
+          },
+          {
+            "id": "humanities-37",
+            "name": "本地化"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "industry",
+    "name": "游戏产业与制作体系",
+    "children": [
+      {
+        "id": "industry-2",
+        "name": "游戏活动、发行与商业化",
+        "children": [
+          {
+            "id": "industry-3",
+            "name": "活动设计"
+          },
+          {
+            "id": "industry-4",
+            "name": "活动规则"
+          },
+          {
+            "id": "industry-5",
+            "name": "节日活动"
+          },
+          {
+            "id": "industry-6",
+            "name": "限时活动"
+          },
+          {
+            "id": "industry-7",
+            "name": "赛事"
+          },
+          {
+            "id": "industry-8",
+            "name": "赛季"
+          },
+          {
+            "id": "industry-9",
+            "name": "奖励活动"
+          },
+          {
+            "id": "industry-10",
+            "name": "长期运营"
+          },
+          {
+            "id": "industry-11",
+            "name": "游戏运营"
+          },
+          {
+            "id": "industry-liveops",
+            "name": "LiveOps"
+          },
+          {
+            "id": "industry-12",
+            "name": "游戏发行"
+          },
+          {
+            "id": "industry-13",
+            "name": "游戏平台"
+          },
+          {
+            "id": "industry-14",
+            "name": "商店页面"
+          },
+          {
+            "id": "industry-15",
+            "name": "发行策略"
+          },
+          {
+            "id": "industry-16",
+            "name": "市场研究"
+          },
+          {
+            "id": "industry-17",
+            "name": "产品定位"
+          },
+          {
+            "id": "industry-18",
+            "name": "商业模式"
+          },
+          {
+            "id": "industry-19",
+            "name": "商业化"
+          },
+          {
+            "id": "industry-20",
+            "name": "定价"
+          },
+          {
+            "id": "industry-21",
+            "name": "内购"
+          },
+          {
+            "id": "industry-22",
+            "name": "广告"
+          },
+          {
+            "id": "industry-23",
+            "name": "用户获取"
+          },
+          {
+            "id": "industry-24",
+            "name": "广告创意"
+          },
+          {
+            "id": "industry-25",
+            "name": "市场营销"
+          },
+          {
+            "id": "industry-26",
+            "name": "品牌设计"
+          },
+          {
+            "id": "industry-27",
+            "name": "社区运营"
+          },
+          {
+            "id": "industry-28",
+            "name": "数据分析"
+          },
+          {
+            "id": "industry-29",
+            "name": "留存"
+          },
+          {
+            "id": "industry-30",
+            "name": "转化"
+          },
+          {
+            "id": "industry-31",
+            "name": "商店优化"
+          }
+        ]
+      },
+      {
+        "id": "industry-32",
+        "name": "游戏制作与设计验证",
+        "children": [
+          {
+            "id": "industry-33",
+            "name": "游戏制作"
+          },
+          {
+            "id": "industry-34",
+            "name": "项目管理"
+          },
+          {
+            "id": "industry-35",
+            "name": "制作流程"
+          },
+          {
+            "id": "industry-36",
+            "name": "内容管线"
+          },
+          {
+            "id": "industry-37",
+            "name": "资产管线"
+          },
+          {
+            "id": "industry-38",
+            "name": "概念验证"
+          },
+          {
+            "id": "industry-39",
+            "name": "原型设计"
+          },
+          {
+            "id": "industry-40",
+            "name": "垂直切片"
+          },
+          {
+            "id": "industry-41",
+            "name": "设计研究"
+          },
+          {
+            "id": "industry-42",
+            "name": "游戏测试"
+          },
+          {
+            "id": "industry-43",
+            "name": "玩家测试"
+          },
+          {
+            "id": "industry-playtesting",
+            "name": "Playtesting"
+          },
+          {
+            "id": "industry-44",
+            "name": "竞品分析"
+          },
+          {
+            "id": "industry-45",
+            "name": "游戏拆解"
+          },
+          {
+            "id": "industry-46",
+            "name": "设计评价"
+          },
+          {
+            "id": "industry-47",
+            "name": "设计假设"
+          },
+          {
+            "id": "industry-48",
+            "name": "实验方法"
+          },
+          {
+            "id": "industry-49",
+            "name": "数据验证"
+          },
+          {
+            "id": "industry-50",
+            "name": "迭代设计"
+          },
+          {
+            "id": "industry-51",
+            "name": "范围控制"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "descriptors",
+    "name": "创作描述与灵感词库",
+    "children": [
+      {
+        "id": "descriptors-2",
+        "name": "创意思维"
+      },
+      {
+        "id": "descriptors-3",
+        "name": "创作方法"
+      },
+      {
+        "id": "descriptors-4",
+        "name": "联想"
+      },
+      {
+        "id": "descriptors-5",
+        "name": "想象力"
+      },
+      {
+        "id": "descriptors-6",
+        "name": "抽象"
+      },
+      {
+        "id": "descriptors-7",
+        "name": "创作描述词库",
+        "children": [
+          {
+            "id": "descriptors-8",
+            "name": "形状"
+          },
+          {
+            "id": "descriptors-9",
+            "name": "轮廓"
+          },
+          {
+            "id": "descriptors-10",
+            "name": "色彩"
+          },
+          {
+            "id": "descriptors-11",
+            "name": "材质"
+          },
+          {
+            "id": "descriptors-12",
+            "name": "肌理"
+          },
+          {
+            "id": "descriptors-13",
+            "name": "表面特征"
+          },
+          {
+            "id": "descriptors-14",
+            "name": "光照"
+          },
+          {
+            "id": "descriptors-15",
+            "name": "阴影"
+          },
+          {
+            "id": "descriptors-16",
+            "name": "构图"
+          },
+          {
+            "id": "descriptors-17",
+            "name": "空间"
+          },
+          {
+            "id": "descriptors-18",
+            "name": "游戏画面"
+          },
+          {
+            "id": "descriptors-19",
+            "name": "渲染效果"
+          },
+          {
+            "id": "descriptors-20",
+            "name": "视觉风格"
+          },
+          {
+            "id": "descriptors-21",
+            "name": "艺术风格"
+          },
+          {
+            "id": "descriptors-22",
+            "name": "环境氛围"
+          },
+          {
+            "id": "descriptors-23",
+            "name": "动作"
+          },
+          {
+            "id": "descriptors-24",
+            "name": "运动"
+          },
+          {
+            "id": "descriptors-25",
+            "name": "动画"
+          },
+          {
+            "id": "descriptors-26",
+            "name": "特效"
+          },
+          {
+            "id": "descriptors-27",
+            "name": "镜头"
+          },
+          {
+            "id": "descriptors-28",
+            "name": "声音"
+          },
+          {
+            "id": "descriptors-29",
+            "name": "音色"
+          },
+          {
+            "id": "descriptors-30",
+            "name": "音乐"
+          },
+          {
+            "id": "descriptors-31",
+            "name": "触觉"
+          },
+          {
+            "id": "descriptors-32",
+            "name": "游戏手感"
+          },
+          {
+            "id": "descriptors-33",
+            "name": "战斗感受"
+          },
+          {
+            "id": "descriptors-34",
+            "name": "情绪"
+          },
+          {
+            "id": "descriptors-35",
+            "name": "人物性格"
+          },
+          {
+            "id": "descriptors-36",
+            "name": "玩家体验"
+          },
+          {
+            "id": "descriptors-37",
+            "name": "叙事风格"
+          },
+          {
+            "id": "descriptors-38",
+            "name": "语言风格"
+          }
+        ]
+      }
+    ]
+  }
+]

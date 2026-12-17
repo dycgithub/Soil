@@ -1,0 +1,962 @@
+[
+  {
+    "en": "Mastering EQ",
+    "zh": "母带均衡",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "mastering-eq"
+  },
+  {
+    "en": "Mastering Compression",
+    "zh": "母带压缩",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "mastering-compression"
+  },
+  {
+    "en": "Multiband Limiting",
+    "zh": "多段限幅",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "multiband-limiting"
+  },
+  {
+    "en": "Short-Term Loudness",
+    "zh": "短时响度",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "short-term-loudness"
+  },
+  {
+    "en": "Momentary Loudness",
+    "zh": "瞬时响度",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "momentary-loudness"
+  },
+  {
+    "en": "Sample Peak",
+    "zh": "采样峰值",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sample-peak"
+  },
+  {
+    "en": "Inter-Sample Peak",
+    "zh": "样本间峰值",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "inter-sample-peak"
+  },
+  {
+    "en": "Loudness Unit",
+    "zh": "响度单位",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "loudness-unit"
+  },
+  {
+    "en": "LUFS",
+    "zh": "LUFS响度",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "lufs"
+  },
+  {
+    "en": "LRA",
+    "zh": "响度范围指标",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "lra"
+  },
+  {
+    "en": "Peak-to-Loudness Ratio",
+    "zh": "峰值响度比",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "peak-to-loudness-ratio"
+  },
+  {
+    "en": "Noise Shaping",
+    "zh": "噪声整形",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "noise-shaping"
+  },
+  {
+    "en": "Sample Rate",
+    "zh": "采样率",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sample-rate"
+  },
+  {
+    "en": "Oversampling",
+    "zh": "过采样",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "oversampling"
+  },
+  {
+    "en": "Undersampling",
+    "zh": "欠采样",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "undersampling"
+  },
+  {
+    "en": "True Peak Limiter",
+    "zh": "真峰值限幅器",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "true-peak-limiter"
+  },
+  {
+    "en": "Maximizer",
+    "zh": "响度最大化器",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "maximizer"
+  },
+  {
+    "en": "Stereo Imager",
+    "zh": "立体声成像器",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "stereo-imager"
+  },
+  {
+    "en": "Mid-Side EQ",
+    "zh": "中侧均衡",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "mid-side-eq"
+  },
+  {
+    "en": "Stereo Widener",
+    "zh": "立体声扩展器",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "stereo-widener"
+  },
+  {
+    "en": "Mono Maker",
+    "zh": "单声道化器",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "mono-maker"
+  },
+  {
+    "en": "Correlation Meter",
+    "zh": "相关性表",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "correlation-meter"
+  },
+  {
+    "en": "Phase Scope",
+    "zh": "相位示波器",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "phase-scope"
+  },
+  {
+    "en": "Spectrum Analyzer",
+    "zh": "频谱分析仪",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "spectrum-analyzer"
+  },
+  {
+    "en": "Loudness Meter",
+    "zh": "响度表",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "loudness-meter"
+  },
+  {
+    "en": "VU Meter",
+    "zh": "VU表",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "vu-meter"
+  },
+  {
+    "en": "Peak Meter",
+    "zh": "峰值表",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "peak-meter"
+  },
+  {
+    "en": "Level Meter",
+    "zh": "电平表",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "level-meter"
+  },
+  {
+    "en": "Reference Track",
+    "zh": "参考曲目",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "reference-track"
+  },
+  {
+    "en": "A-B Comparison",
+    "zh": "A-B对比",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "a-b-comparison"
+  },
+  {
+    "en": "Mastering Reference",
+    "zh": "母带参考",
+    "domains": [
+      "audio-48"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "mastering-reference"
+  },
+  {
+    "en": "String Family",
+    "zh": "弦乐器族",
+    "domains": [
+      "audio-35"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "string-family"
+  },
+  {
+    "en": "Woodwind Family",
+    "zh": "木管乐器族",
+    "domains": [
+      "audio-35"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "woodwind-family"
+  },
+  {
+    "en": "Brass Family",
+    "zh": "铜管乐器族",
+    "domains": [
+      "audio-35"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "brass-family"
+  },
+  {
+    "en": "Percussion Family",
+    "zh": "打击乐器族",
+    "domains": [
+      "audio-35"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "percussion-family"
+  },
+  {
+    "en": "Keyboard Family",
+    "zh": "键盘乐器族",
+    "domains": [
+      "audio-35"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "keyboard-family"
+  },
+  {
+    "en": "Plucked Strings",
+    "zh": "弹拨弦乐器",
+    "domains": [
+      "audio-35"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "plucked-strings"
+  },
+  {
+    "en": "Bowed Strings",
+    "zh": "弓弦乐器",
+    "domains": [
+      "audio-35"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bowed-strings"
+  },
+  {
+    "en": "Double-Reed Instrument",
+    "zh": "双簧片乐器",
+    "domains": [
+      "audio-35"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "double-reed-instrument"
+  },
+  {
+    "en": "Single-Reed Instrument",
+    "zh": "单簧片乐器",
+    "domains": [
+      "audio-35"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "single-reed-instrument"
+  },
+  {
+    "en": "Free-Reed Instrument",
+    "zh": "自由簧乐器",
+    "domains": [
+      "audio-35"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "free-reed-instrument"
+  },
+  {
+    "en": "Valve Brass",
+    "zh": "活塞铜管",
+    "domains": [
+      "audio-35"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "valve-brass"
+  },
+  {
+    "en": "Slide Brass",
+    "zh": "拉管铜管",
+    "domains": [
+      "audio-35"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "slide-brass"
+  },
+  {
+    "en": "Membranophone",
+    "zh": "膜鸣乐器",
+    "domains": [
+      "audio-35"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "membranophone"
+  },
+  {
+    "en": "Idiophone",
+    "zh": "体鸣乐器",
+    "domains": [
+      "audio-35"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "idiophone"
+  },
+  {
+    "en": "Chordophone",
+    "zh": "弦鸣乐器",
+    "domains": [
+      "audio-35"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "chordophone"
+  },
+  {
+    "en": "Aerophone",
+    "zh": "气鸣乐器",
+    "domains": [
+      "audio-35"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "aerophone"
+  },
+  {
+    "en": "Electrophone",
+    "zh": "电鸣乐器",
+    "domains": [
+      "audio-35"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "electrophone"
+  },
+  {
+    "en": "Orchestral Strings",
+    "zh": "管弦弦乐组",
+    "domains": [
+      "audio-35"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "orchestral-strings"
+  },
+  {
+    "en": "Orchestral Woodwinds",
+    "zh": "管弦木管组",
+    "domains": [
+      "audio-35"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "orchestral-woodwinds"
+  },
+  {
+    "en": "Orchestral Brass",
+    "zh": "管弦铜管组",
+    "domains": [
+      "audio-35"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "orchestral-brass"
+  },
+  {
+    "en": "E-flat Clarinet",
+    "zh": "降E调单簧管",
+    "domains": [
+      "audio-35"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "e-flat-clarinet"
+  },
+  {
+    "en": "Contrabass Clarinet",
+    "zh": "倍低音单簧管",
+    "domains": [
+      "audio-35"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "contrabass-clarinet"
+  },
+  {
+    "en": "Bass Saxophone",
+    "zh": "低音萨克斯",
+    "domains": [
+      "audio-35"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bass-saxophone"
+  },
+  {
+    "en": "Natural Horn",
+    "zh": "自然圆号",
+    "domains": [
+      "audio-35"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "natural-horn"
+  },
+  {
+    "en": "Baroque Trumpet",
+    "zh": "巴洛克小号",
+    "domains": [
+      "audio-35"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "baroque-trumpet"
+  },
+  {
+    "en": "Bass Trumpet",
+    "zh": "低音小号",
+    "domains": [
+      "audio-35"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bass-trumpet"
+  },
+  {
+    "en": "Baritone Horn",
+    "zh": "次中音号",
+    "domains": [
+      "audio-35"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "baritone-horn"
+  },
+  {
+    "en": "Contrabass Trombone",
+    "zh": "倍低音长号",
+    "domains": [
+      "audio-35"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "contrabass-trombone"
+  },
+  {
+    "en": "Serpent",
+    "zh": "蛇形管",
+    "domains": [
+      "audio-35"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "serpent"
+  },
+  {
+    "en": "Ophicleide",
+    "zh": "奥菲克莱德号",
+    "domains": [
+      "audio-35"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ophicleide"
+  },
+  {
+    "en": "Cimbasso",
+    "zh": "钦巴索",
+    "domains": [
+      "audio-35"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cimbasso"
+  },
+  {
+    "en": "Sarrusophone",
+    "zh": "萨鲁索管",
+    "domains": [
+      "audio-35"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sarrusophone"
+  },
+  {
+    "en": "Heckelphone",
+    "zh": "赫克尔管",
+    "domains": [
+      "audio-35"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "heckelphone"
+  },
+  {
+    "en": "Racketoon",
+    "zh": "拉克顿管",
+    "domains": [
+      "audio-35"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "racketoon"
+  },
+  {
+    "en": "Dulcian",
+    "zh": "古低音管",
+    "domains": [
+      "audio-35"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "dulcian"
+  },
+  {
+    "en": "Rankett",
+    "zh": "兰克特管",
+    "domains": [
+      "audio-35"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "rankett"
+  },
+  {
+    "en": "Rauschpfeife",
+    "zh": "噪笛",
+    "domains": [
+      "audio-35"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "rauschpfeife"
+  },
+  {
+    "en": "World Music",
+    "zh": "世界音乐",
+    "domains": [
+      "audio-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "world-music"
+  },
+  {
+    "en": "Ethnomusicology",
+    "zh": "民族音乐学",
+    "domains": [
+      "audio-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ethnomusicology"
+  },
+  {
+    "en": "Traditional Music",
+    "zh": "传统音乐",
+    "domains": [
+      "audio-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "traditional-music"
+  },
+  {
+    "en": "Musical Enculturation",
+    "zh": "音乐文化习得",
+    "domains": [
+      "audio-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "musical-enculturation"
+  },
+  {
+    "en": "Cultural Transmission",
+    "zh": "文化传承",
+    "domains": [
+      "audio-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cultural-transmission"
+  },
+  {
+    "en": "Traditional Ensemble",
+    "zh": "传统合奏",
+    "domains": [
+      "audio-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "traditional-ensemble"
+  },
+  {
+    "en": "Ritual Music",
+    "zh": "仪式音乐",
+    "domains": [
+      "audio-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ritual-music"
+  },
+  {
+    "en": "Ceremonial Music",
+    "zh": "礼仪音乐",
+    "domains": [
+      "audio-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ceremonial-music"
+  },
+  {
+    "en": "Court Music",
+    "zh": "宫廷音乐",
+    "domains": [
+      "audio-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "court-music"
+  },
+  {
+    "en": "Religious Music",
+    "zh": "宗教音乐",
+    "domains": [
+      "audio-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "religious-music"
+  },
+  {
+    "en": "Secular Music",
+    "zh": "世俗音乐",
+    "domains": [
+      "audio-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "secular-music"
+  },
+  {
+    "en": "Antiphony",
+    "zh": "对唱",
+    "domains": [
+      "audio-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "antiphony"
+  }
+]

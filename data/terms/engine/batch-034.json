@@ -1,0 +1,1122 @@
+[
+  {
+    "en": "Niagara Preview",
+    "zh": "Niagara预览",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-preview"
+  },
+  {
+    "en": "Niagara Quality Level",
+    "zh": "Niagara质量级别",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-quality-level"
+  },
+  {
+    "en": "Niagara Significance Handler",
+    "zh": "Niagara重要性处理器",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-significance-handler"
+  },
+  {
+    "en": "Niagara Bounds",
+    "zh": "Niagara边界",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-bounds"
+  },
+  {
+    "en": "Niagara Dynamic Bounds",
+    "zh": "Niagara动态边界",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-dynamic-bounds"
+  },
+  {
+    "en": "Niagara Local Space",
+    "zh": "本地空间模拟",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-local-space"
+  },
+  {
+    "en": "Niagara World Space",
+    "zh": "世界空间模拟",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-world-space"
+  },
+  {
+    "en": "Niagara Determinism",
+    "zh": "Niagara确定性",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-determinism"
+  },
+  {
+    "en": "Niagara Warmup",
+    "zh": "Niagara预热",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-warmup"
+  },
+  {
+    "en": "Niagara Loop Behavior",
+    "zh": "Niagara循环行为",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-loop-behavior"
+  },
+  {
+    "en": "Niagara Loop Duration",
+    "zh": "Niagara循环时长",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-loop-duration"
+  },
+  {
+    "en": "Niagara Burst Instantaneous",
+    "zh": "Niagara瞬时爆发",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-burst-instantaneous"
+  },
+  {
+    "en": "Niagara Spawn Rate",
+    "zh": "Niagara生成速率",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-spawn-rate"
+  },
+  {
+    "en": "Niagara Spawn Burst",
+    "zh": "Niagara生成爆发",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-spawn-burst"
+  },
+  {
+    "en": "Niagara Spawn Group",
+    "zh": "Niagara生成组",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-spawn-group"
+  },
+  {
+    "en": "Niagara Particle Attribute",
+    "zh": "Niagara粒子属性",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-particle-attribute"
+  },
+  {
+    "en": "Niagara Particle State",
+    "zh": "Niagara粒子状态",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-particle-state"
+  },
+  {
+    "en": "Niagara Particle Lifetime",
+    "zh": "Niagara粒子生命周期",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-particle-lifetime"
+  },
+  {
+    "en": "Niagara Particle Age",
+    "zh": "Niagara粒子年龄",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-particle-age"
+  },
+  {
+    "en": "Niagara Particle ID",
+    "zh": "Niagara粒子ID",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-particle-id"
+  },
+  {
+    "en": "Niagara Particle Mesh",
+    "zh": "Niagara粒子网格",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-particle-mesh"
+  },
+  {
+    "en": "Niagara Particle Sprite",
+    "zh": "Niagara粒子精灵",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-particle-sprite"
+  },
+  {
+    "en": "Niagara Ribbon Width",
+    "zh": "Niagara带宽",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-ribbon-width"
+  },
+  {
+    "en": "Niagara Ribbon Link Order",
+    "zh": "Niagara带连接顺序",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-ribbon-link-order"
+  },
+  {
+    "en": "Niagara Ribbon Facing",
+    "zh": "Niagara带朝向",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-ribbon-facing"
+  },
+  {
+    "en": "Niagara Ribbon Renderer",
+    "zh": "Niagara带渲染器",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-ribbon-renderer"
+  },
+  {
+    "en": "Niagara Mesh Renderer",
+    "zh": "Niagara网格渲染器",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-mesh-renderer"
+  },
+  {
+    "en": "Niagara Sprite Renderer",
+    "zh": "Niagara精灵渲染器",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-sprite-renderer"
+  },
+  {
+    "en": "Niagara Skeletal Mesh Renderer",
+    "zh": "Niagara骨骼网格渲染器",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-skeletal-mesh-renderer"
+  },
+  {
+    "en": "Niagara Decal Renderer",
+    "zh": "Niagara贴花渲染器",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-decal-renderer"
+  },
+  {
+    "en": "Niagara Component Renderer",
+    "zh": "Niagara组件渲染器",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-component-renderer"
+  },
+  {
+    "en": "Niagara Renderer Visibility",
+    "zh": "Niagara渲染器可见性",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-renderer-visibility"
+  },
+  {
+    "en": "Niagara Renderer Sort Mode",
+    "zh": "Niagara渲染器排序模式",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-renderer-sort-mode"
+  },
+  {
+    "en": "Niagara Material Override",
+    "zh": "Niagara材质覆盖",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-material-override"
+  },
+  {
+    "en": "Niagara Material Parameter",
+    "zh": "Niagara材质参数",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-material-parameter"
+  },
+  {
+    "en": "Niagara Mesh Orientation",
+    "zh": "Niagara网格朝向",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-mesh-orientation"
+  },
+  {
+    "en": "Niagara Mesh Scale",
+    "zh": "Niagara网格缩放",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-mesh-scale"
+  },
+  {
+    "en": "Niagara Sprite Facing Mode",
+    "zh": "Niagara精灵朝向模式",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-sprite-facing-mode"
+  },
+  {
+    "en": "Niagara Sprite Alignment",
+    "zh": "Niagara精灵对齐",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-sprite-alignment"
+  },
+  {
+    "en": "Niagara SubUV",
+    "zh": "Niagara子UV",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-subuv"
+  },
+  {
+    "en": "Niagara SubUV Animation",
+    "zh": "Niagara子UV动画",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-subuv-animation"
+  },
+  {
+    "en": "Niagara SubUV Blending",
+    "zh": "Niagara子UV混合",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-subuv-blending"
+  },
+  {
+    "en": "Niagara Scale Color",
+    "zh": "缩放颜色",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-scale-color"
+  },
+  {
+    "en": "Niagara Scale Mesh Size",
+    "zh": "缩放网格尺寸",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-scale-mesh-size"
+  },
+  {
+    "en": "Niagara Scale Sprite Size",
+    "zh": "缩放精灵尺寸",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-scale-sprite-size"
+  },
+  {
+    "en": "Niagara Add Velocity",
+    "zh": "添加速度",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-add-velocity"
+  },
+  {
+    "en": "Niagara Update Position",
+    "zh": "更新位置",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-update-position"
+  },
+  {
+    "en": "Niagara Solve Forces and Velocity",
+    "zh": "求解力与速度",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-solve-forces-and-velocity"
+  },
+  {
+    "en": "Niagara Solve Rotational Forces",
+    "zh": "求解旋转力",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-solve-rotational-forces"
+  },
+  {
+    "en": "Niagara Gravity Force",
+    "zh": "重力力",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-gravity-force"
+  },
+  {
+    "en": "Niagara Curl Noise Force",
+    "zh": "卷积噪声力",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-curl-noise-force"
+  },
+  {
+    "en": "Niagara Vortex Velocity",
+    "zh": "涡旋速度",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-vortex-velocity"
+  },
+  {
+    "en": "Niagara Point Attraction",
+    "zh": "点吸引",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-point-attraction"
+  },
+  {
+    "en": "Niagara Point Force",
+    "zh": "点力",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-point-force"
+  },
+  {
+    "en": "Niagara Radial Force",
+    "zh": "径向力",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-radial-force"
+  },
+  {
+    "en": "Niagara Brownian Noise",
+    "zh": "布朗噪声",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-brownian-noise"
+  },
+  {
+    "en": "Niagara Wind",
+    "zh": "风力",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-wind"
+  },
+  {
+    "en": "Niagara Collision Query",
+    "zh": "碰撞查询",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-collision-query"
+  },
+  {
+    "en": "Niagara Generate Collision Event",
+    "zh": "生成碰撞事件",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-generate-collision-event"
+  },
+  {
+    "en": "Niagara Kill Particles",
+    "zh": "杀死粒子",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-kill-particles"
+  },
+  {
+    "en": "Niagara Kill Particles in Volume",
+    "zh": "体积内杀死粒子",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-kill-particles-in-volume"
+  },
+  {
+    "en": "Niagara Kill Particles by Density",
+    "zh": "按密度杀死粒子",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-kill-particles-by-density"
+  },
+  {
+    "en": "Niagara Age Particles",
+    "zh": "粒子年龄更新",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-age-particles"
+  },
+  {
+    "en": "Niagara Initialize Particle",
+    "zh": "初始化粒子",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-initialize-particle"
+  },
+  {
+    "en": "Niagara Initialize Ribbon",
+    "zh": "初始化带状体",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-initialize-ribbon"
+  },
+  {
+    "en": "Niagara Initialize Mesh Reproduction",
+    "zh": "初始化网格复制",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-initialize-mesh-reproduction"
+  },
+  {
+    "en": "Niagara Set Variables",
+    "zh": "设置变量",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-set-variables"
+  },
+  {
+    "en": "Niagara Map Get",
+    "zh": "获取映射变量",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-map-get"
+  },
+  {
+    "en": "Niagara Map Set",
+    "zh": "设置映射变量",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-map-set"
+  },
+  {
+    "en": "Niagara Dynamic Material",
+    "zh": "Niagara动态材质",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-dynamic-material"
+  },
+  {
+    "en": "Niagara User Parameter",
+    "zh": "Niagara用户参数",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-user-parameter"
+  },
+  {
+    "en": "Niagara System User Parameter",
+    "zh": "Niagara系统用户参数",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-system-user-parameter"
+  },
+  {
+    "en": "Niagara Engine Owner",
+    "zh": "Niagara引擎所有者",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-engine-owner"
+  },
+  {
+    "en": "Niagara Emitter State",
+    "zh": "Niagara发射器状态",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-emitter-state"
+  },
+  {
+    "en": "Niagara Emitter Lifecycle",
+    "zh": "Niagara发射器生命周期",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-emitter-lifecycle"
+  },
+  {
+    "en": "Niagara System Lifecycle",
+    "zh": "Niagara系统生命周期",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-system-lifecycle"
+  },
+  {
+    "en": "Niagara Scalability Manager",
+    "zh": "Niagara可扩展性管理器",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-scalability-manager"
+  },
+  {
+    "en": "Niagara Effect Type Asset",
+    "zh": "Niagara效果类型资源",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-effect-type-asset"
+  },
+  {
+    "en": "Niagara Stack Module",
+    "zh": "Niagara堆栈模块",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-stack-module"
+  },
+  {
+    "en": "Niagara Stack Context",
+    "zh": "Niagara堆栈上下文",
+    "domains": [
+      "engine-niagara"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "niagara-stack-context"
+  }
+]

@@ -1,0 +1,1204 @@
+[
+  {
+    "en": "World Space",
+    "zh": "世界空间",
+    "domains": [
+      "graphics-3",
+      "graphics-32"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "world-space"
+  },
+  {
+    "en": "Object Space",
+    "zh": "对象空间",
+    "domains": [
+      "graphics-3",
+      "graphics-32"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "object-space"
+  },
+  {
+    "en": "View Space",
+    "zh": "观察空间",
+    "domains": [
+      "graphics-3",
+      "graphics-32"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "view-space"
+  },
+  {
+    "en": "Clip Space",
+    "zh": "裁剪空间",
+    "domains": [
+      "graphics-3",
+      "graphics-32"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "clip-space"
+  },
+  {
+    "en": "Screen Space",
+    "zh": "屏幕空间",
+    "domains": [
+      "graphics-3",
+      "graphics-32"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "screen-space"
+  },
+  {
+    "en": "Tangent Space",
+    "zh": "切线空间",
+    "domains": [
+      "graphics-3",
+      "graphics-32"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "tangent-space"
+  },
+  {
+    "en": "Texture Space",
+    "zh": "纹理空间",
+    "domains": [
+      "graphics-3"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "texture-space"
+  },
+  {
+    "en": "Normalized Device Coordinates",
+    "zh": "归一化设备坐标",
+    "domains": [
+      "graphics-3"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "normalized-device-coordinates"
+  },
+  {
+    "en": "Homogeneous Coordinates",
+    "zh": "齐次坐标",
+    "domains": [
+      "graphics-3",
+      "graphics-31"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "homogeneous-coordinates"
+  },
+  {
+    "en": "Barycentric Coordinates",
+    "zh": "重心坐标",
+    "domains": [
+      "graphics-3"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "barycentric-coordinates"
+  },
+  {
+    "en": "Coordinate System",
+    "zh": "坐标系",
+    "domains": [
+      "graphics-3"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "coordinate-system"
+  },
+  {
+    "en": "Handedness",
+    "zh": "坐标系手性",
+    "domains": [
+      "graphics-3"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "handedness"
+  },
+  {
+    "en": "Affine Transformation",
+    "zh": "仿射变换",
+    "domains": [
+      "graphics-3"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "affine-transformation"
+  },
+  {
+    "en": "Rigid Transformation",
+    "zh": "刚体变换",
+    "domains": [
+      "graphics-3"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "rigid-transformation"
+  },
+  {
+    "en": "Perspective Projection",
+    "zh": "透视投影",
+    "domains": [
+      "graphics-3",
+      "graphics-34"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "perspective-projection"
+  },
+  {
+    "en": "Orthographic Projection",
+    "zh": "正交投影",
+    "domains": [
+      "graphics-3",
+      "gamedesign-31",
+      "graphics-34"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept",
+      "game-tag"
+    ],
+    "id": "orthographic-projection"
+  },
+  {
+    "en": "View Frustum",
+    "zh": "视锥体",
+    "domains": [
+      "graphics-3"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "view-frustum"
+  },
+  {
+    "en": "Near Clipping Plane",
+    "zh": "近裁剪面",
+    "domains": [
+      "graphics-3"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "near-clipping-plane"
+  },
+  {
+    "en": "Far Clipping Plane",
+    "zh": "远裁剪面",
+    "domains": [
+      "graphics-3"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "far-clipping-plane"
+  },
+  {
+    "en": "Perspective Divide",
+    "zh": "透视除法",
+    "domains": [
+      "graphics-3",
+      "graphics-31"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "perspective-divide"
+  },
+  {
+    "en": "Pixel",
+    "zh": "像素",
+    "domains": [
+      "graphics-3"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "pixel"
+  },
+  {
+    "en": "Texel",
+    "zh": "纹素",
+    "domains": [
+      "graphics-3"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "texel"
+  },
+  {
+    "en": "Voxel",
+    "zh": "体素",
+    "domains": [
+      "graphics-3",
+      "graphics-44"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "voxel"
+  },
+  {
+    "en": "Color Space",
+    "zh": "色彩空间",
+    "domains": [
+      "graphics-3"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "color-space"
+  },
+  {
+    "en": "Linear RGB",
+    "zh": "线性RGB",
+    "domains": [
+      "graphics-3",
+      "graphics-66"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "linear-rgb"
+  },
+  {
+    "en": "Alpha Channel",
+    "zh": "透明度通道",
+    "domains": [
+      "graphics-3"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "alpha-channel"
+  },
+  {
+    "en": "Premultiplied Alpha",
+    "zh": "预乘透明度",
+    "domains": [
+      "graphics-3"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "premultiplied-alpha"
+  },
+  {
+    "en": "Dynamic Range",
+    "zh": "动态范围",
+    "domains": [
+      "graphics-3"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "dynamic-range"
+  },
+  {
+    "en": "Banding",
+    "zh": "色带",
+    "domains": [
+      "graphics-3"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "banding"
+  },
+  {
+    "en": "Aliasing",
+    "zh": "走样",
+    "domains": [
+      "graphics-3"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "aliasing"
+  },
+  {
+    "en": "Moiré Pattern",
+    "zh": "摩尔纹",
+    "domains": [
+      "graphics-3"
+    ],
+    "technologies": [
+      "computer-graphics"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "moire-pattern"
+  },
+  {
+    "en": "Forward Rendering",
+    "zh": "前向渲染",
+    "domains": [
+      "graphics-4",
+      "graphics-5",
+      "graphics-70",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "forward-rendering"
+  },
+  {
+    "en": "Deferred Shading",
+    "zh": "延迟着色",
+    "domains": [
+      "graphics-4",
+      "graphics-5",
+      "graphics-70",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "deferred-shading"
+  },
+  {
+    "en": "Deferred Lighting",
+    "zh": "延迟光照",
+    "domains": [
+      "graphics-4",
+      "graphics-70"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "deferred-lighting"
+  },
+  {
+    "en": "Forward+ Rendering",
+    "zh": "增强型前向渲染",
+    "domains": [
+      "graphics-4",
+      "graphics-70"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "forward-rendering-2"
+  },
+  {
+    "en": "Clustered Shading",
+    "zh": "分簇着色",
+    "domains": [
+      "graphics-4",
+      "graphics-70"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "clustered-shading"
+  },
+  {
+    "en": "Tile-Based Rendering",
+    "zh": "分块渲染",
+    "domains": [
+      "graphics-4",
+      "graphics-70"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "tile-based-rendering"
+  },
+  {
+    "en": "Visibility Buffer Rendering",
+    "zh": "可见性缓冲渲染",
+    "domains": [
+      "graphics-4",
+      "graphics-70"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "visibility-buffer-rendering"
+  },
+  {
+    "en": "Foveated Rendering",
+    "zh": "注视点渲染",
+    "domains": [
+      "graphics-4",
+      "graphics-70"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "foveated-rendering"
+  },
+  {
+    "en": "Single-Pass Stereo",
+    "zh": "单通道立体渲染",
+    "domains": [
+      "graphics-4",
+      "graphics-70"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "single-pass-stereo"
+  },
+  {
+    "en": "Multiview Rendering",
+    "zh": "多视图渲染",
+    "domains": [
+      "graphics-4",
+      "graphics-70"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "multiview-rendering"
+  },
+  {
+    "en": "Offscreen Rendering",
+    "zh": "离屏渲染",
+    "domains": [
+      "graphics-4",
+      "graphics-70"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "offscreen-rendering"
+  },
+  {
+    "en": "Render to Texture",
+    "zh": "渲染到纹理",
+    "domains": [
+      "graphics-4",
+      "graphics-70"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "render-to-texture"
+  },
+  {
+    "en": "Order-Independent Transparency",
+    "zh": "顺序无关透明",
+    "domains": [
+      "graphics-4",
+      "graphics-70"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "order-independent-transparency"
+  },
+  {
+    "en": "Depth Peeling",
+    "zh": "深度剥离",
+    "domains": [
+      "graphics-4",
+      "graphics-70"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "depth-peeling"
+  },
+  {
+    "en": "Weighted Blended Order-Independent Transparency",
+    "zh": "加权混合顺序无关透明",
+    "domains": [
+      "graphics-4",
+      "graphics-70"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "weighted-blended-order-independent-transparency"
+  },
+  {
+    "en": "Alpha Blending",
+    "zh": "透明度混合",
+    "domains": [
+      "graphics-4",
+      "graphics-70"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "alpha-blending"
+  },
+  {
+    "en": "Additive Blending",
+    "zh": "加法混合",
+    "domains": [
+      "graphics-4",
+      "graphics-70"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "additive-blending"
+  },
+  {
+    "en": "Multiplicative Blending",
+    "zh": "乘法混合",
+    "domains": [
+      "graphics-4",
+      "graphics-70"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "multiplicative-blending"
+  },
+  {
+    "en": "Billboarding",
+    "zh": "广告牌技术",
+    "domains": [
+      "graphics-4",
+      "graphics-70"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "billboarding"
+  },
+  {
+    "en": "Double Buffering",
+    "zh": "双缓冲",
+    "domains": [
+      "graphics-4",
+      "software-18",
+      "graphics-70",
+      "software-27"
+    ],
+    "technologies": [
+      "rendering",
+      "game-engine"
+    ],
+    "types": [
+      "technique",
+      "pattern"
+    ],
+    "aliases": [
+      "Double Buffer"
+    ],
+    "id": "double-buffering"
+  },
+  {
+    "en": "Triple Buffering",
+    "zh": "三重缓冲",
+    "domains": [
+      "graphics-4",
+      "graphics-70"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "triple-buffering"
+  },
+  {
+    "en": "Vertical Synchronization",
+    "zh": "垂直同步",
+    "domains": [
+      "graphics-4",
+      "graphics-70"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "vertical-synchronization"
+  },
+  {
+    "en": "Late Latching",
+    "zh": "延迟锁存",
+    "domains": [
+      "graphics-4",
+      "graphics-70"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "late-latching"
+  },
+  {
+    "en": "Input Assembler",
+    "zh": "输入装配器",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "input-assembler"
+  },
+  {
+    "en": "Tessellator",
+    "zh": "曲面细分器",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "tessellator"
+  },
+  {
+    "en": "Rasterizer",
+    "zh": "光栅器",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "rasterizer"
+  },
+  {
+    "en": "Output Merger",
+    "zh": "输出合并器",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "output-merger"
+  },
+  {
+    "en": "Vertex Buffer",
+    "zh": "顶点缓冲",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "vertex-buffer"
+  },
+  {
+    "en": "Index Buffer",
+    "zh": "索引缓冲",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "index-buffer"
+  },
+  {
+    "en": "Constant Buffer",
+    "zh": "常量缓冲",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "constant-buffer"
+  },
+  {
+    "en": "Frame Buffer",
+    "zh": "帧缓冲",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "frame-buffer"
+  },
+  {
+    "en": "Depth Buffer",
+    "zh": "深度缓冲",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "depth-buffer"
+  },
+  {
+    "en": "Stencil Buffer",
+    "zh": "模板缓冲",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "stencil-buffer"
+  },
+  {
+    "en": "Geometry Buffer",
+    "zh": "几何缓冲",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "component"
+    ],
+    "aliases": [
+      "G-Buffer"
+    ],
+    "id": "geometry-buffer"
+  },
+  {
+    "en": "Render Target",
+    "zh": "渲染目标",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "render-target"
+  },
+  {
+    "en": "Swap Chain",
+    "zh": "交换链",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "swap-chain"
+  },
+  {
+    "en": "Command Buffer",
+    "zh": "命令缓冲",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "command-buffer"
+  },
+  {
+    "en": "Command Queue",
+    "zh": "命令队列",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "command-queue"
+  },
+  {
+    "en": "Pipeline State Object",
+    "zh": "管线状态对象",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "pipeline-state-object"
+  },
+  {
+    "en": "Descriptor Set",
+    "zh": "描述符集",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "descriptor-set"
+  },
+  {
+    "en": "Sampler State",
+    "zh": "采样器状态",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "sampler-state"
+  },
+  {
+    "en": "Render Pass",
+    "zh": "渲染通道",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering",
+      "webgpu"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "render-pass"
+  },
+  {
+    "en": "Subpass",
+    "zh": "子通道",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "subpass"
+  },
+  {
+    "en": "Render Graph",
+    "zh": "渲染图",
+    "domains": [
+      "graphics-5",
+      "graphics-4",
+      "graphics-49",
+      "graphics-70"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "render-graph"
+  },
+  {
+    "en": "Depth Prepass",
+    "zh": "深度预通道",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "depth-prepass"
+  },
+  {
+    "en": "Shadow Caster Pass",
+    "zh": "阴影投射通道",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "shadow-caster-pass"
+  },
+  {
+    "en": "Viewport",
+    "zh": "视口",
+    "domains": [
+      "graphics-5",
+      "gamedesign-ui-4",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering",
+      "ui"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "viewport"
+  },
+  {
+    "en": "Scissor Rectangle",
+    "zh": "裁切矩形",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "scissor-rectangle"
+  },
+  {
+    "en": "Resource Barrier",
+    "zh": "资源屏障",
+    "domains": [
+      "graphics-5",
+      "graphics-49"
+    ],
+    "technologies": [
+      "rendering"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "resource-barrier"
+  }
+]

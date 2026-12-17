@@ -1,0 +1,997 @@
+[
+  {
+    "en": "Meander",
+    "zh": "回纹",
+    "domains": [
+      "visual-25"
+    ],
+    "technologies": [],
+    "types": [
+      "style"
+    ],
+    "id": "meander"
+  },
+  {
+    "en": "Chevron",
+    "zh": "人字纹",
+    "domains": [
+      "visual-25"
+    ],
+    "technologies": [],
+    "types": [
+      "style"
+    ],
+    "id": "chevron"
+  },
+  {
+    "en": "Herringbone",
+    "zh": "鱼骨纹",
+    "domains": [
+      "visual-25"
+    ],
+    "technologies": [],
+    "types": [
+      "style"
+    ],
+    "id": "herringbone"
+  },
+  {
+    "en": "Houndstooth",
+    "zh": "千鸟格",
+    "domains": [
+      "visual-25"
+    ],
+    "technologies": [],
+    "types": [
+      "style"
+    ],
+    "id": "houndstooth"
+  },
+  {
+    "en": "Paisley",
+    "zh": "佩斯利纹",
+    "domains": [
+      "visual-25"
+    ],
+    "technologies": [],
+    "types": [
+      "style"
+    ],
+    "id": "paisley"
+  },
+  {
+    "en": "Damask",
+    "zh": "大马士革纹",
+    "domains": [
+      "visual-25"
+    ],
+    "technologies": [],
+    "types": [
+      "style"
+    ],
+    "id": "damask"
+  },
+  {
+    "en": "Tartan",
+    "zh": "苏格兰格纹",
+    "domains": [
+      "visual-25"
+    ],
+    "technologies": [],
+    "types": [
+      "style"
+    ],
+    "id": "tartan"
+  },
+  {
+    "en": "Gingham",
+    "zh": "方格花布纹",
+    "domains": [
+      "visual-25"
+    ],
+    "technologies": [],
+    "types": [
+      "style"
+    ],
+    "id": "gingham"
+  },
+  {
+    "en": "Polka Dot",
+    "zh": "波点",
+    "domains": [
+      "visual-25"
+    ],
+    "technologies": [],
+    "types": [
+      "style"
+    ],
+    "id": "polka-dot"
+  },
+  {
+    "en": "Guilloche",
+    "zh": "扭索纹",
+    "domains": [
+      "visual-25"
+    ],
+    "technologies": [],
+    "types": [
+      "style"
+    ],
+    "id": "guilloche"
+  },
+  {
+    "en": "Fleur-de-lis",
+    "zh": "百合花饰",
+    "domains": [
+      "visual-25"
+    ],
+    "technologies": [],
+    "types": [
+      "style"
+    ],
+    "id": "fleur-de-lis"
+  },
+  {
+    "en": "Quatrefoil",
+    "zh": "四叶饰",
+    "domains": [
+      "visual-25"
+    ],
+    "technologies": [],
+    "types": [
+      "style"
+    ],
+    "id": "quatrefoil"
+  },
+  {
+    "en": "Palmette",
+    "zh": "棕榈叶饰",
+    "domains": [
+      "visual-25"
+    ],
+    "technologies": [],
+    "types": [
+      "style"
+    ],
+    "id": "palmette"
+  },
+  {
+    "en": "Trellis",
+    "zh": "格架纹",
+    "domains": [
+      "visual-25"
+    ],
+    "technologies": [],
+    "types": [
+      "style"
+    ],
+    "id": "trellis"
+  },
+  {
+    "en": "Ogee",
+    "zh": "尖拱曲线纹",
+    "domains": [
+      "visual-25"
+    ],
+    "technologies": [],
+    "types": [
+      "style"
+    ],
+    "id": "ogee"
+  },
+  {
+    "en": "Frottage",
+    "zh": "拓印法",
+    "domains": [
+      "visual-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "frottage"
+  },
+  {
+    "en": "Grattage",
+    "zh": "刮擦法",
+    "domains": [
+      "visual-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "grattage"
+  },
+  {
+    "en": "Craquelure",
+    "zh": "龟裂纹",
+    "domains": [
+      "visual-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "craquelure"
+  },
+  {
+    "en": "Paper Grain",
+    "zh": "纸张纹理",
+    "domains": [
+      "visual-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "paper-grain"
+  },
+  {
+    "en": "Canvas Weave",
+    "zh": "画布织纹",
+    "domains": [
+      "visual-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "canvas-weave"
+  },
+  {
+    "en": "Visual Texture",
+    "zh": "视觉肌理",
+    "domains": [
+      "visual-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "visual-texture"
+  },
+  {
+    "en": "Tactile Texture",
+    "zh": "触觉肌理",
+    "domains": [
+      "visual-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tactile-texture"
+  },
+  {
+    "en": "Wood Grain",
+    "zh": "木纹",
+    "domains": [
+      "visual-26",
+      "graphics-20"
+    ],
+    "technologies": [
+      "shader",
+      "procedural-generation"
+    ],
+    "types": [
+      "concept",
+      "technique"
+    ],
+    "id": "wood-grain"
+  },
+  {
+    "en": "Marbling",
+    "zh": "大理石纹染",
+    "domains": [
+      "visual-26"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "marbling"
+  },
+  {
+    "en": "Rule of Thirds",
+    "zh": "三分法",
+    "domains": [
+      "visual-27",
+      "audio-4"
+    ],
+    "technologies": [],
+    "types": [
+      "concept",
+      "technique"
+    ],
+    "id": "rule-of-thirds"
+  },
+  {
+    "en": "Golden Ratio",
+    "zh": "黄金比例",
+    "domains": [
+      "visual-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "golden-ratio"
+  },
+  {
+    "en": "Dynamic Symmetry",
+    "zh": "动态对称",
+    "domains": [
+      "visual-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "dynamic-symmetry"
+  },
+  {
+    "en": "Leading Lines",
+    "zh": "引导线",
+    "domains": [
+      "visual-27",
+      "audio-4",
+      "gamedesign-114"
+    ],
+    "technologies": [],
+    "types": [
+      "concept",
+      "technique"
+    ],
+    "id": "leading-lines"
+  },
+  {
+    "en": "Visual Weight",
+    "zh": "视觉重量",
+    "domains": [
+      "visual-27",
+      "gamedesign-ui"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "visual-weight"
+  },
+  {
+    "en": "Focal Point",
+    "zh": "视觉焦点",
+    "domains": [
+      "visual-27",
+      "gamedesign-115"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "focal-point"
+  },
+  {
+    "en": "Asymmetrical Balance",
+    "zh": "非对称平衡",
+    "domains": [
+      "visual-27",
+      "gamedesign-143"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "Asymmetric Balance"
+    ],
+    "id": "asymmetrical-balance"
+  },
+  {
+    "en": "Radial Composition",
+    "zh": "放射式构图",
+    "domains": [
+      "visual-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "radial-composition"
+  },
+  {
+    "en": "Triangular Composition",
+    "zh": "三角构图",
+    "domains": [
+      "visual-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "triangular-composition"
+  },
+  {
+    "en": "S-Curve Composition",
+    "zh": "蛇形构图",
+    "domains": [
+      "visual-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "s-curve-composition"
+  },
+  {
+    "en": "Frame Within a Frame",
+    "zh": "框中框",
+    "domains": [
+      "visual-27",
+      "audio-4"
+    ],
+    "technologies": [],
+    "types": [
+      "concept",
+      "technique"
+    ],
+    "id": "frame-within-a-frame"
+  },
+  {
+    "en": "Visual Path",
+    "zh": "视线路径",
+    "domains": [
+      "visual-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "visual-path"
+  },
+  {
+    "en": "Tangent",
+    "zh": "切线相接",
+    "domains": [
+      "visual-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tangent"
+  },
+  {
+    "en": "Repoussoir",
+    "zh": "前景衬托法",
+    "domains": [
+      "visual-27"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "repoussoir"
+  },
+  {
+    "en": "Kerning",
+    "zh": "字偶距调整",
+    "domains": [
+      "visual-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "kerning"
+  },
+  {
+    "en": "Tracking",
+    "zh": "字距调整",
+    "domains": [
+      "visual-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tracking"
+  },
+  {
+    "en": "Leading",
+    "zh": "行距",
+    "domains": [
+      "visual-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "leading"
+  },
+  {
+    "en": "Baseline Grid",
+    "zh": "基线网格",
+    "domains": [
+      "visual-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "baseline-grid"
+  },
+  {
+    "en": "Modular Grid",
+    "zh": "模块网格",
+    "domains": [
+      "visual-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "modular-grid"
+  },
+  {
+    "en": "Gutter",
+    "zh": "栏间距",
+    "domains": [
+      "visual-28",
+      "gamedesign-ui-5"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept",
+      "parameter"
+    ],
+    "id": "gutter"
+  },
+  {
+    "en": "Orphan",
+    "zh": "段首孤行",
+    "domains": [
+      "visual-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "orphan"
+  },
+  {
+    "en": "Widow",
+    "zh": "段尾孤行",
+    "domains": [
+      "visual-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "widow"
+  },
+  {
+    "en": "Rag",
+    "zh": "不齐行边缘",
+    "domains": [
+      "visual-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "rag"
+  },
+  {
+    "en": "Justification",
+    "zh": "两端对齐",
+    "domains": [
+      "visual-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "justification"
+  },
+  {
+    "en": "Drop Cap",
+    "zh": "首字下沉",
+    "domains": [
+      "visual-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "drop-cap"
+  },
+  {
+    "en": "Hanging Punctuation",
+    "zh": "标点悬挂",
+    "domains": [
+      "visual-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "hanging-punctuation"
+  },
+  {
+    "en": "Optical Alignment",
+    "zh": "视觉对齐",
+    "domains": [
+      "visual-28",
+      "gamedesign-ui"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "optical-alignment"
+  },
+  {
+    "en": "Measure",
+    "zh": "行长",
+    "domains": [
+      "visual-28"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "measure"
+  },
+  {
+    "en": "Serif",
+    "zh": "衬线",
+    "domains": [
+      "visual-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "serif"
+  },
+  {
+    "en": "Sans Serif",
+    "zh": "无衬线体",
+    "domains": [
+      "visual-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "sans-serif"
+  },
+  {
+    "en": "Slab Serif",
+    "zh": "粗衬线体",
+    "domains": [
+      "visual-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "slab-serif"
+  },
+  {
+    "en": "Ligature",
+    "zh": "连字",
+    "domains": [
+      "visual-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ligature"
+  },
+  {
+    "en": "Counter",
+    "zh": "字腔",
+    "domains": [
+      "visual-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "counter"
+  },
+  {
+    "en": "Aperture",
+    "zh": "字腔开口",
+    "domains": [
+      "visual-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "aperture"
+  },
+  {
+    "en": "Ascender",
+    "zh": "升部",
+    "domains": [
+      "visual-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ascender"
+  },
+  {
+    "en": "Descender",
+    "zh": "降部",
+    "domains": [
+      "visual-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "descender"
+  },
+  {
+    "en": "Cap Height",
+    "zh": "大写字高",
+    "domains": [
+      "visual-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cap-height"
+  },
+  {
+    "en": "X-Height",
+    "zh": "小写字高",
+    "domains": [
+      "visual-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "x-height"
+  },
+  {
+    "en": "Stem",
+    "zh": "主干",
+    "domains": [
+      "visual-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "stem"
+  },
+  {
+    "en": "Crossbar",
+    "zh": "横杠",
+    "domains": [
+      "visual-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "crossbar"
+  },
+  {
+    "en": "Spine",
+    "zh": "曲形主笔",
+    "domains": [
+      "visual-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "spine"
+  },
+  {
+    "en": "Swash",
+    "zh": "花饰笔画",
+    "domains": [
+      "visual-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "swash"
+  },
+  {
+    "en": "Terminal",
+    "zh": "笔端",
+    "domains": [
+      "visual-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "terminal"
+  },
+  {
+    "en": "Finial",
+    "zh": "收笔饰",
+    "domains": [
+      "visual-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "finial"
+  },
+  {
+    "en": "Shoulder",
+    "zh": "肩部笔画",
+    "domains": [
+      "visual-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "shoulder"
+  },
+  {
+    "en": "Overshoot",
+    "zh": "视觉超出量",
+    "domains": [
+      "visual-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "overshoot"
+  },
+  {
+    "en": "Ink Trap",
+    "zh": "墨陷",
+    "domains": [
+      "visual-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "ink-trap"
+  },
+  {
+    "en": "Glyph",
+    "zh": "字形",
+    "domains": [
+      "visual-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "glyph"
+  },
+  {
+    "en": "Variable Font",
+    "zh": "可变字体",
+    "domains": [
+      "visual-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "variable-font"
+  },
+  {
+    "en": "Small Caps",
+    "zh": "小型大写字母",
+    "domains": [
+      "visual-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "small-caps"
+  },
+  {
+    "en": "Oldstyle Figures",
+    "zh": "旧式数字",
+    "domains": [
+      "visual-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "oldstyle-figures"
+  },
+  {
+    "en": "Tabular Figures",
+    "zh": "等宽数字",
+    "domains": [
+      "visual-29"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tabular-figures"
+  },
+  {
+    "en": "Visual Hierarchy",
+    "zh": "视觉层级",
+    "domains": [
+      "visual-30",
+      "gamedesign-ui"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "visual-hierarchy"
+  },
+  {
+    "en": "Figure-Ground Relationship",
+    "zh": "图底关系",
+    "domains": [
+      "visual-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "figure-ground-relationship"
+  },
+  {
+    "en": "Wayfinding",
+    "zh": "导向设计",
+    "domains": [
+      "visual-30",
+      "gamedesign-114",
+      "gamedesign-18"
+    ],
+    "technologies": [
+      "ui"
+    ],
+    "types": [
+      "concept",
+      "technique"
+    ],
+    "id": "wayfinding"
+  },
+  {
+    "en": "Visual Metaphor",
+    "zh": "视觉隐喻",
+    "domains": [
+      "visual-30"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "visual-metaphor"
+  }
+]

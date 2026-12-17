@@ -1,0 +1,1122 @@
+[
+  {
+    "en": "ISharedComponentData",
+    "zh": "共享组件数据接口",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "isharedcomponentdata"
+  },
+  {
+    "en": "IEnableableComponent",
+    "zh": "可启用组件接口",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "ienableablecomponent"
+  },
+  {
+    "en": "IAspect",
+    "zh": "方面接口",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "iaspect"
+  },
+  {
+    "en": "Aspect Lookup",
+    "zh": "方面查找",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "aspect-lookup"
+  },
+  {
+    "en": "System API",
+    "zh": "系统接口",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "system-api"
+  },
+  {
+    "en": "System Handle",
+    "zh": "系统句柄",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "system-handle"
+  },
+  {
+    "en": "System Entity",
+    "zh": "系统实体",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "system-entity"
+  },
+  {
+    "en": "System Group",
+    "zh": "系统组",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "system-group"
+  },
+  {
+    "en": "Component System",
+    "zh": "组件系统",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "component-system"
+  },
+  {
+    "en": "SystemBase",
+    "zh": "系统基类",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "systembase"
+  },
+  {
+    "en": "Simulation System",
+    "zh": "模拟系统",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "simulation-system"
+  },
+  {
+    "en": "Presentation System",
+    "zh": "呈现系统",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "presentation-system"
+  },
+  {
+    "en": "Late Simulation System",
+    "zh": "延迟模拟系统",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "late-simulation-system"
+  },
+  {
+    "en": "System Ordering",
+    "zh": "系统排序",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "system-ordering"
+  },
+  {
+    "en": "Update In Group",
+    "zh": "组内更新",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "update-in-group"
+  },
+  {
+    "en": "Create Before",
+    "zh": "在之前创建",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "create-before"
+  },
+  {
+    "en": "Create After",
+    "zh": "在之后创建",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "create-after"
+  },
+  {
+    "en": "Update Before",
+    "zh": "在之前更新",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "update-before"
+  },
+  {
+    "en": "Update After",
+    "zh": "在之后更新",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "update-after"
+  },
+  {
+    "en": "World",
+    "zh": "世界",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "world"
+  },
+  {
+    "en": "WorldUnmanaged",
+    "zh": "非托管世界",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "worldunmanaged"
+  },
+  {
+    "en": "World Update",
+    "zh": "世界更新",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "world-update"
+  },
+  {
+    "en": "World System",
+    "zh": "样本",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "world-system"
+  },
+  {
+    "en": "World Time",
+    "zh": "世界时间",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "world-time"
+  },
+  {
+    "en": "World Filter",
+    "zh": "世界过滤器",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "world-filter"
+  },
+  {
+    "en": "World Initialization",
+    "zh": "世界初始化",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "world-initialization"
+  },
+  {
+    "en": "Default World",
+    "zh": "默认世界",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "default-world"
+  },
+  {
+    "en": "Default World Initialization",
+    "zh": "默认世界初始化",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "default-world-initialization"
+  },
+  {
+    "en": "World Destroy",
+    "zh": "世界销毁",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "world-destroy"
+  },
+  {
+    "en": "Entity Guid",
+    "zh": "实体GUID",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "entity-guid"
+  },
+  {
+    "en": "Entity Name",
+    "zh": "实体名称",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "entity-name"
+  },
+  {
+    "en": "Entity Prefab",
+    "zh": "实体预制体",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "entity-prefab"
+  },
+  {
+    "en": "Entity Scene Reference",
+    "zh": "实体场景引用",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "entity-scene-reference"
+  },
+  {
+    "en": "Entity Scene Section",
+    "zh": "实体场景分区",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "entity-scene-section"
+  },
+  {
+    "en": "Scene Section",
+    "zh": "场景分区",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "scene-section"
+  },
+  {
+    "en": "Scene Section Streaming",
+    "zh": "场景分区流式加载",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "scene-section-streaming"
+  },
+  {
+    "en": "SubScene Streaming",
+    "zh": "子场景流式加载",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "subscene-streaming"
+  },
+  {
+    "en": "Baking",
+    "zh": "烘焙",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "baking"
+  },
+  {
+    "en": "Baker",
+    "zh": "烘焙器",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "baker"
+  },
+  {
+    "en": "Baker Type",
+    "zh": "烘焙器类型",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "baker-type"
+  },
+  {
+    "en": "Baking World",
+    "zh": "烘焙世界",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "baking-world"
+  },
+  {
+    "en": "Baking Context",
+    "zh": "烘焙上下文",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "baking-context"
+  },
+  {
+    "en": "Baking Version",
+    "zh": "烘焙版本",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "baking-version"
+  },
+  {
+    "en": "Baking Dependency",
+    "zh": "烘焙依赖",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "baking-dependency"
+  },
+  {
+    "en": "Baking Only",
+    "zh": "仅烘焙",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "baking-only"
+  },
+  {
+    "en": "Transform Usage Flags",
+    "zh": "变换使用标志",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "transform-usage-flags"
+  },
+  {
+    "en": "Transform Authoring",
+    "zh": "变换创作组件",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "transform-authoring"
+  },
+  {
+    "en": "Local Transform",
+    "zh": "本地变换",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "local-transform"
+  },
+  {
+    "en": "Local To World",
+    "zh": "本地到世界变换",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "local-to-world"
+  },
+  {
+    "en": "Post Transform Matrix",
+    "zh": "后变换矩阵",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "post-transform-matrix"
+  },
+  {
+    "en": "Parent",
+    "zh": "父实体",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "parent"
+  },
+  {
+    "en": "Child",
+    "zh": "实体子项",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "child"
+  },
+  {
+    "en": "Child Buffer",
+    "zh": "子实体缓冲",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "child-buffer"
+  },
+  {
+    "en": "Linked Entity Group",
+    "zh": "链接实体组",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "linked-entity-group"
+  },
+  {
+    "en": "Prefab Tag",
+    "zh": "预制体标签",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "prefab-tag"
+  },
+  {
+    "en": "Disabled Tag",
+    "zh": "禁用标签",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "disabled-tag"
+  },
+  {
+    "en": "Destroy Entity",
+    "zh": "销毁实体",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "destroy-entity"
+  },
+  {
+    "en": "Instantiate Entity",
+    "zh": "实例化实体",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "instantiate-entity"
+  },
+  {
+    "en": "Remove Component",
+    "zh": "移除组件",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "remove-component"
+  },
+  {
+    "en": "Set Component",
+    "zh": "设置组件",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "set-component"
+  },
+  {
+    "en": "Enable Component",
+    "zh": "启用组件",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "enable-component"
+  },
+  {
+    "en": "Disable Component",
+    "zh": "禁用组件",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "disable-component"
+  },
+  {
+    "en": "Add Buffer",
+    "zh": "添加缓冲",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "add-buffer"
+  },
+  {
+    "en": "Set Name",
+    "zh": "设置名称",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "set-name"
+  },
+  {
+    "en": "Entity Command",
+    "zh": "实体命令",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "entity-command"
+  },
+  {
+    "en": "Parallel Writer",
+    "zh": "并行写入器",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "parallel-writer"
+  },
+  {
+    "en": "Playback",
+    "zh": "回放",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "playback"
+  },
+  {
+    "en": "Allocator",
+    "zh": "分配器",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "allocator"
+  },
+  {
+    "en": "World Update Allocator",
+    "zh": "世界更新分配器",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "world-update-allocator"
+  },
+  {
+    "en": "Temp Allocator",
+    "zh": "临时分配器",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "temp-allocator"
+  },
+  {
+    "en": "Persistent Allocator",
+    "zh": "持久分配器",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "persistent-allocator"
+  },
+  {
+    "en": "Native Parallel HashMap",
+    "zh": "原生并行哈希表",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "native-parallel-hashmap"
+  },
+  {
+    "en": "Native MultiHashMap",
+    "zh": "原生多重哈希表",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "native-multihashmap"
+  },
+  {
+    "en": "Native Queue",
+    "zh": "原生队列",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "native-queue"
+  },
+  {
+    "en": "Native Stream",
+    "zh": "原生流",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "native-stream"
+  },
+  {
+    "en": "Native Reference",
+    "zh": "原生引用",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "native-reference"
+  },
+  {
+    "en": "Native Counter",
+    "zh": "原生计数器",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "native-counter"
+  },
+  {
+    "en": "Native Text",
+    "zh": "原生文本",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "native-text"
+  },
+  {
+    "en": "Unsafe List",
+    "zh": "非安全列表",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "unsafe-list"
+  },
+  {
+    "en": "Unsafe HashMap",
+    "zh": "非安全哈希表",
+    "domains": [
+      "engine-dots"
+    ],
+    "technologies": [
+      "unity"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "unsafe-hashmap"
+  }
+]

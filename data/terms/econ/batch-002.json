@@ -1,0 +1,965 @@
+[
+  {
+    "en": "Indifference map",
+    "zh": "无差异曲线图",
+    "domains": [
+      "econ-3"
+    ],
+    "technologies": [],
+    "types": [
+      "model"
+    ],
+    "id": "indifference-map"
+  },
+  {
+    "en": "Inferior input",
+    "zh": "劣等投入品",
+    "domains": [
+      "econ-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "inferior-input"
+  },
+  {
+    "en": "Isoquant",
+    "zh": "等产量曲线",
+    "domains": [
+      "econ-3"
+    ],
+    "technologies": [],
+    "types": [
+      "model"
+    ],
+    "id": "isoquant"
+  },
+  {
+    "en": "Isocost line",
+    "zh": "等成本线",
+    "domains": [
+      "econ-3"
+    ],
+    "technologies": [],
+    "types": [
+      "model"
+    ],
+    "id": "isocost-line"
+  },
+  {
+    "en": "Law of diminishing returns",
+    "zh": "边际报酬递减规律",
+    "domains": [
+      "econ-3"
+    ],
+    "technologies": [],
+    "types": [
+      "law"
+    ],
+    "id": "law-of-diminishing-returns"
+  },
+  {
+    "en": "Marginal cost curve",
+    "zh": "边际成本曲线",
+    "domains": [
+      "econ-3"
+    ],
+    "technologies": [],
+    "types": [
+      "model"
+    ],
+    "id": "marginal-cost-curve"
+  },
+  {
+    "en": "Marginal revenue product",
+    "zh": "边际收益产品",
+    "domains": [
+      "econ-3"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "marginal-revenue-product"
+  },
+  {
+    "en": "Marginal rate of technical substitution",
+    "zh": "边际技术替代率",
+    "domains": [
+      "econ-3"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "marginal-rate-of-technical-substitution"
+  },
+  {
+    "en": "Producer choice",
+    "zh": "生产者选择",
+    "domains": [
+      "econ-3"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "producer-choice"
+  },
+  {
+    "en": "Production function",
+    "zh": "生产函数",
+    "domains": [
+      "econ-3"
+    ],
+    "technologies": [],
+    "types": [
+      "model"
+    ],
+    "id": "production-function"
+  },
+  {
+    "en": "Welfare economics",
+    "zh": "福利经济学",
+    "domains": [
+      "econ-3"
+    ],
+    "technologies": [],
+    "types": [
+      "theory"
+    ],
+    "id": "welfare-economics"
+  },
+  {
+    "en": "Zero-profit condition",
+    "zh": "零利润条件",
+    "domains": [
+      "econ-3"
+    ],
+    "technologies": [],
+    "types": [
+      "principle"
+    ],
+    "id": "zero-profit-condition"
+  },
+  {
+    "en": "Contestable market",
+    "zh": "可竞争市场",
+    "domains": [
+      "econ-11"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "contestable-market"
+  },
+  {
+    "en": "Dominant firm",
+    "zh": "支配企业",
+    "domains": [
+      "econ-11"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "dominant-firm"
+  },
+  {
+    "en": "Exit barrier",
+    "zh": "退出壁垒",
+    "domains": [
+      "econ-11"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "exit-barrier"
+  },
+  {
+    "en": "Herfindahl-Hirschman Index",
+    "zh": "赫芬达尔-赫希曼指数",
+    "domains": [
+      "econ-11"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "herfindahl-hirschman-index"
+  },
+  {
+    "en": "Limit pricing",
+    "zh": "限制性定价",
+    "domains": [
+      "econ-11"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "limit-pricing"
+  },
+  {
+    "en": "Natural monopoly",
+    "zh": "自然垄断",
+    "domains": [
+      "econ-11"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "natural-monopoly"
+  },
+  {
+    "en": "Predatory pricing",
+    "zh": "掠夺性定价",
+    "domains": [
+      "econ-11"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "predatory-pricing"
+  },
+  {
+    "en": "Price discrimination",
+    "zh": "价格歧视",
+    "domains": [
+      "econ-11"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "price-discrimination"
+  },
+  {
+    "en": "Price leadership",
+    "zh": "价格领导",
+    "domains": [
+      "econ-11"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "price-leadership"
+  },
+  {
+    "en": "Resale price maintenance",
+    "zh": "转售价格维持",
+    "domains": [
+      "econ-11"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "resale-price-maintenance"
+  },
+  {
+    "en": "Bertrand paradox",
+    "zh": "伯特兰悖论",
+    "domains": [
+      "econ-11"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bertrand-paradox"
+  },
+  {
+    "en": "Concentration ratio",
+    "zh": "行业集中率",
+    "domains": [
+      "econ-11"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "concentration-ratio"
+  },
+  {
+    "en": "Contestable markets theory",
+    "zh": "可竞争市场理论",
+    "domains": [
+      "econ-11"
+    ],
+    "technologies": [],
+    "types": [
+      "theory"
+    ],
+    "id": "contestable-markets-theory"
+  },
+  {
+    "en": "Monopoly rent",
+    "zh": "垄断租金",
+    "domains": [
+      "econ-11"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "monopoly-rent"
+  },
+  {
+    "en": "Oligopsony",
+    "zh": "寡头买方垄断",
+    "domains": [
+      "econ-11"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "oligopsony"
+  },
+  {
+    "en": "Price competition",
+    "zh": "价格竞争",
+    "domains": [
+      "econ-11"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "price-competition"
+  },
+  {
+    "en": "Quantity competition",
+    "zh": "产量竞争",
+    "domains": [
+      "econ-11"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "quantity-competition"
+  },
+  {
+    "en": "Tacit collusion",
+    "zh": "默契合谋",
+    "domains": [
+      "econ-11"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "tacit-collusion"
+  },
+  {
+    "en": "Vertical restraint",
+    "zh": "纵向限制",
+    "domains": [
+      "econ-11"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "vertical-restraint"
+  },
+  {
+    "en": "Welfare loss from monopoly",
+    "zh": "垄断福利损失",
+    "domains": [
+      "econ-11"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "welfare-loss-from-monopoly"
+  },
+  {
+    "en": "Auction theory",
+    "zh": "拍卖理论",
+    "domains": [
+      "econ-3"
+    ],
+    "technologies": [],
+    "types": [
+      "theory"
+    ],
+    "id": "auction-theory"
+  },
+  {
+    "en": "Asset allocation",
+    "zh": "资产配置",
+    "domains": [
+      "econ-17"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "asset-allocation"
+  },
+  {
+    "en": "Asset-backed security",
+    "zh": "资产支持证券",
+    "domains": [
+      "econ-17"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "asset-backed-security"
+  },
+  {
+    "en": "Bear market",
+    "zh": "熊市",
+    "domains": [
+      "econ-17"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bear-market"
+  },
+  {
+    "en": "Beta coefficient",
+    "zh": "贝塔系数",
+    "domains": [
+      "econ-17",
+      "quantitative-finance"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "beta-coefficient"
+  },
+  {
+    "en": "Bond duration",
+    "zh": "债券久期",
+    "domains": [
+      "econ-17"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "bond-duration"
+  },
+  {
+    "en": "Bond convexity",
+    "zh": "债券凸性",
+    "domains": [
+      "econ-17"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "bond-convexity"
+  },
+  {
+    "en": "Bond yield",
+    "zh": "债券收益率",
+    "domains": [
+      "econ-17"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "bond-yield"
+  },
+  {
+    "en": "Book value",
+    "zh": "账面价值",
+    "domains": [
+      "econ-17"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "book-value"
+  },
+  {
+    "en": "Capital gain",
+    "zh": "资本利得",
+    "domains": [
+      "econ-17"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "capital-gain"
+  },
+  {
+    "en": "Capital market line",
+    "zh": "资本市场线",
+    "domains": [
+      "econ-17"
+    ],
+    "technologies": [],
+    "types": [
+      "model"
+    ],
+    "id": "capital-market-line"
+  },
+  {
+    "en": "Capitalization rate",
+    "zh": "资本化率",
+    "domains": [
+      "econ-17"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "capitalization-rate"
+  },
+  {
+    "en": "Cash dividend",
+    "zh": "现金股利",
+    "domains": [
+      "econ-17"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "cash-dividend"
+  },
+  {
+    "en": "Common stock",
+    "zh": "普通股",
+    "domains": [
+      "econ-17"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "common-stock"
+  },
+  {
+    "en": "Convertible bond",
+    "zh": "可转换债券",
+    "domains": [
+      "econ-17"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "convertible-bond"
+  },
+  {
+    "en": "Corporate bond",
+    "zh": "公司债券",
+    "domains": [
+      "econ-17"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "corporate-bond"
+  },
+  {
+    "en": "Coupon rate",
+    "zh": "票面利率",
+    "domains": [
+      "econ-17"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "coupon-rate"
+  },
+  {
+    "en": "Credit rating",
+    "zh": "信用评级",
+    "domains": [
+      "econ-17"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "credit-rating"
+  },
+  {
+    "en": "Debt security",
+    "zh": "债务证券",
+    "domains": [
+      "econ-17"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "debt-security"
+  },
+  {
+    "en": "Dividend yield",
+    "zh": "股息率",
+    "domains": [
+      "econ-17"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "dividend-yield"
+  },
+  {
+    "en": "Earnings per share",
+    "zh": "每股收益",
+    "domains": [
+      "econ-17"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "earnings-per-share"
+  },
+  {
+    "en": "Efficient market hypothesis",
+    "zh": "有效市场假说",
+    "domains": [
+      "econ-17"
+    ],
+    "technologies": [],
+    "types": [
+      "theory"
+    ],
+    "id": "efficient-market-hypothesis"
+  },
+  {
+    "en": "Equity risk premium",
+    "zh": "股权风险溢价",
+    "domains": [
+      "econ-17",
+      "asset-pricing"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "equity-risk-premium"
+  },
+  {
+    "en": "Exchange-traded fund",
+    "zh": "交易型开放式指数基金",
+    "domains": [
+      "econ-17"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "exchange-traded-fund"
+  },
+  {
+    "en": "Fundamental analysis",
+    "zh": "基本面分析",
+    "domains": [
+      "econ-17"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "fundamental-analysis"
+  },
+  {
+    "en": "Growth investing",
+    "zh": "成长型投资",
+    "domains": [
+      "econ-17"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "growth-investing"
+  },
+  {
+    "en": "Initial public offering",
+    "zh": "首次公开募股",
+    "domains": [
+      "econ-17"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "initial-public-offering"
+  },
+  {
+    "en": "Intrinsic value",
+    "zh": "内在价值",
+    "domains": [
+      "econ-17"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "intrinsic-value"
+  },
+  {
+    "en": "Investment horizon",
+    "zh": "投资期限",
+    "domains": [
+      "econ-17"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "investment-horizon"
+  },
+  {
+    "en": "Market capitalization",
+    "zh": "市值",
+    "domains": [
+      "econ-17"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "market-capitalization"
+  },
+  {
+    "en": "Market portfolio",
+    "zh": "市场组合",
+    "domains": [
+      "econ-17"
+    ],
+    "technologies": [],
+    "types": [
+      "model"
+    ],
+    "id": "market-portfolio"
+  },
+  {
+    "en": "Mutual fund",
+    "zh": "共同基金",
+    "domains": [
+      "econ-17"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "mutual-fund"
+  },
+  {
+    "en": "Net asset value",
+    "zh": "资产净值",
+    "domains": [
+      "econ-17"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "net-asset-value"
+  },
+  {
+    "en": "Preferred stock",
+    "zh": "优先股",
+    "domains": [
+      "econ-17"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "preferred-stock"
+  },
+  {
+    "en": "Price-to-earnings ratio",
+    "zh": "市盈率",
+    "domains": [
+      "econ-17"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "price-to-earnings-ratio"
+  },
+  {
+    "en": "Realized return",
+    "zh": "已实现收益率",
+    "domains": [
+      "econ-17"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "realized-return"
+  },
+  {
+    "en": "Risk-adjusted return",
+    "zh": "风险调整后收益",
+    "domains": [
+      "econ-17"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "risk-adjusted-return"
+  },
+  {
+    "en": "Security market line",
+    "zh": "证券市场线",
+    "domains": [
+      "econ-17"
+    ],
+    "technologies": [],
+    "types": [
+      "model"
+    ],
+    "id": "security-market-line"
+  },
+  {
+    "en": "Sharpe ratio",
+    "zh": "夏普比率",
+    "domains": [
+      "econ-17",
+      "quantitative-finance"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "sharpe-ratio"
+  },
+  {
+    "en": "Short selling",
+    "zh": "卖空",
+    "domains": [
+      "econ-17"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "short-selling"
+  },
+  {
+    "en": "Stock split",
+    "zh": "股票拆分",
+    "domains": [
+      "econ-17"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "stock-split"
+  },
+  {
+    "en": "Systematic risk",
+    "zh": "系统性风险",
+    "domains": [
+      "econ-17"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "systematic-risk"
+  },
+  {
+    "en": "Unsystematic risk",
+    "zh": "非系统性风险",
+    "domains": [
+      "econ-17"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "unsystematic-risk"
+  },
+  {
+    "en": "Value investing",
+    "zh": "价值投资",
+    "domains": [
+      "econ-17"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "value-investing"
+  },
+  {
+    "en": "Yield to maturity",
+    "zh": "到期收益率",
+    "domains": [
+      "econ-17"
+    ],
+    "technologies": [],
+    "types": [
+      "metric"
+    ],
+    "id": "yield-to-maturity"
+  },
+  {
+    "en": "Asset-liability management",
+    "zh": "资产负债管理",
+    "domains": [
+      "econ-16"
+    ],
+    "technologies": [],
+    "types": [
+      "method"
+    ],
+    "id": "asset-liability-management"
+  },
+  {
+    "en": "Bank capital",
+    "zh": "银行资本",
+    "domains": [
+      "econ-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bank-capital"
+  },
+  {
+    "en": "Bank run",
+    "zh": "银行挤兑",
+    "domains": [
+      "econ-16"
+    ],
+    "technologies": [],
+    "types": [
+      "concept"
+    ],
+    "id": "bank-run"
+  }
+]

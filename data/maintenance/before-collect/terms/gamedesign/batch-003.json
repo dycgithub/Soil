@@ -1,0 +1,1048 @@
+[
+  {
+    "en": "Hold Indicator",
+    "zh": "长按指示器",
+    "domains": [
+      "gamedesign-68"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "hold-indicator"
+  },
+  {
+    "en": "Touch Ripple",
+    "zh": "触摸波纹",
+    "domains": [
+      "gamedesign-68"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "touch-ripple"
+  },
+  {
+    "en": "Attack Windup",
+    "zh": "攻击前摇",
+    "domains": [
+      "gamedesign-69"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "attack-windup"
+  },
+  {
+    "en": "Attack Recovery",
+    "zh": "攻击后摇",
+    "domains": [
+      "gamedesign-69"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "attack-recovery"
+  },
+  {
+    "en": "Recoil",
+    "zh": "后坐反馈",
+    "domains": [
+      "gamedesign-69"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "recoil"
+  },
+  {
+    "en": "Weapon Sway",
+    "zh": "武器摆动",
+    "domains": [
+      "gamedesign-69"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "weapon-sway"
+  },
+  {
+    "en": "Swing Sound",
+    "zh": "挥动音效",
+    "domains": [
+      "gamedesign-69"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "swing-sound"
+  },
+  {
+    "en": "Charge Indicator",
+    "zh": "蓄力指示器",
+    "domains": [
+      "gamedesign-69",
+      "gamedesign-94"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "charge-indicator"
+  },
+  {
+    "en": "Attack Telegraph",
+    "zh": "攻击预警",
+    "domains": [
+      "gamedesign-69"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "attack-telegraph"
+  },
+  {
+    "en": "Hit Stop",
+    "zh": "命中停顿",
+    "domains": [
+      "gamedesign-70",
+      "gamedesign-73",
+      "animation-28",
+      "gamedesign-66"
+    ],
+    "technologies": [
+      "time-control",
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "aliases": [
+      "Hit Freeze"
+    ],
+    "id": "hit-stop"
+  },
+  {
+    "en": "Damage Numbers",
+    "zh": "伤害数字",
+    "domains": [
+      "gamedesign-70"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "damage-numbers"
+  },
+  {
+    "en": "Hit Confirm",
+    "zh": "命中确认",
+    "domains": [
+      "gamedesign-70"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "hit-confirm"
+  },
+  {
+    "en": "Critical Hit",
+    "zh": "暴击",
+    "domains": [
+      "gamedesign-70"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "critical-hit"
+  },
+  {
+    "en": "Combo Counter",
+    "zh": "连击计数器",
+    "domains": [
+      "gamedesign-70"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "combo-counter"
+  },
+  {
+    "en": "Hit Reaction",
+    "zh": "命中反应",
+    "domains": [
+      "gamedesign-70"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "hit-reaction"
+  },
+  {
+    "en": "Damage Popup",
+    "zh": "伤害弹窗",
+    "domains": [
+      "gamedesign-70"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "damage-popup"
+  },
+  {
+    "en": "Hit Stun",
+    "zh": "受击硬直",
+    "domains": [
+      "gamedesign-71"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "hit-stun"
+  },
+  {
+    "en": "Knockback",
+    "zh": "击退",
+    "domains": [
+      "gamedesign-71"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "knockback"
+  },
+  {
+    "en": "Knockdown",
+    "zh": "击倒",
+    "domains": [
+      "gamedesign-71"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "knockdown"
+  },
+  {
+    "en": "Launch",
+    "zh": "击飞",
+    "domains": [
+      "gamedesign-71"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "launch"
+  },
+  {
+    "en": "Flinch",
+    "zh": "畏缩",
+    "domains": [
+      "gamedesign-71",
+      "descriptors-23"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic",
+      "descriptor",
+      "action"
+    ],
+    "id": "flinch"
+  },
+  {
+    "en": "Stagger",
+    "zh": "踉跄",
+    "domains": [
+      "gamedesign-71",
+      "descriptors-23"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic",
+      "descriptor",
+      "action"
+    ],
+    "id": "stagger"
+  },
+  {
+    "en": "Wall Splat",
+    "zh": "撞墙硬直",
+    "domains": [
+      "gamedesign-71"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "wall-splat"
+  },
+  {
+    "en": "Ground Bounce",
+    "zh": "地面反弹",
+    "domains": [
+      "gamedesign-71",
+      "gamedesign-78"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "ground-bounce"
+  },
+  {
+    "en": "Crumple",
+    "zh": "崩倒",
+    "domains": [
+      "gamedesign-71"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "crumple"
+  },
+  {
+    "en": "Airborne",
+    "zh": "空中状态",
+    "domains": [
+      "gamedesign-71"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "airborne"
+  },
+  {
+    "en": "Camera Impulse",
+    "zh": "镜头冲量",
+    "domains": [
+      "gamedesign-72"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "camera-impulse"
+  },
+  {
+    "en": "Camera Shake",
+    "zh": "镜头震动",
+    "domains": [
+      "gamedesign-72",
+      "gamedesign-69"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "camera-shake"
+  },
+  {
+    "en": "Zoom Punch",
+    "zh": "瞬时变焦冲击",
+    "domains": [
+      "gamedesign-72"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "zoom-punch"
+  },
+  {
+    "en": "Camera Kick",
+    "zh": "镜头反冲",
+    "domains": [
+      "gamedesign-72"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "camera-kick"
+  },
+  {
+    "en": "Head Bob",
+    "zh": "头部起伏",
+    "domains": [
+      "gamedesign-72"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "head-bob"
+  },
+  {
+    "en": "Camera Roll",
+    "zh": "镜头横滚",
+    "domains": [
+      "gamedesign-72",
+      "audio-11"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "camera-roll"
+  },
+  {
+    "en": "Camera Tilt",
+    "zh": "镜头俯仰",
+    "domains": [
+      "gamedesign-72"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "camera-tilt"
+  },
+  {
+    "en": "Dolly Zoom",
+    "zh": "滑动变焦",
+    "domains": [
+      "gamedesign-72",
+      "audio-11"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "dolly-zoom"
+  },
+  {
+    "en": "Camera Lag",
+    "zh": "镜头滞后",
+    "domains": [
+      "gamedesign-72",
+      "gamedesign-4"
+    ],
+    "technologies": [
+      "camera"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "camera-lag"
+  },
+  {
+    "en": "Bullet Time",
+    "zh": "子弹时间",
+    "domains": [
+      "gamedesign-73",
+      "gamedesign-30"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique",
+      "game-tag"
+    ],
+    "id": "bullet-time"
+  },
+  {
+    "en": "Time Dilation",
+    "zh": "时间膨胀",
+    "domains": [
+      "gamedesign-73"
+    ],
+    "technologies": [
+      "animation",
+      "time-control"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "time-dilation"
+  },
+  {
+    "en": "Time Scale",
+    "zh": "时间缩放系数",
+    "domains": [
+      "gamedesign-73"
+    ],
+    "technologies": [
+      "animation",
+      "time-control"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "time-scale"
+  },
+  {
+    "en": "Time Freeze",
+    "zh": "时间冻结",
+    "domains": [
+      "gamedesign-73"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "time-freeze"
+  },
+  {
+    "en": "Time Rewind",
+    "zh": "时间倒流",
+    "domains": [
+      "gamedesign-73"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "time-rewind"
+  },
+  {
+    "en": "Time Warp",
+    "zh": "时间扭曲",
+    "domains": [
+      "gamedesign-73"
+    ],
+    "technologies": [
+      "animation"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "time-warp"
+  },
+  {
+    "en": "Haptic Feedback",
+    "zh": "触觉反馈",
+    "domains": [
+      "gamedesign-74",
+      "gamedesign-66",
+      "engine-43"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "haptic-feedback"
+  },
+  {
+    "en": "Force Feedback",
+    "zh": "力反馈",
+    "domains": [
+      "gamedesign-74"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "force-feedback"
+  },
+  {
+    "en": "Controller Rumble",
+    "zh": "手柄振动",
+    "domains": [
+      "gamedesign-74"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "controller-rumble"
+  },
+  {
+    "en": "Adaptive Triggers",
+    "zh": "自适应扳机",
+    "domains": [
+      "gamedesign-74"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "adaptive-triggers"
+  },
+  {
+    "en": "Impulse Triggers",
+    "zh": "脉冲扳机",
+    "domains": [
+      "gamedesign-74"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "impulse-triggers"
+  },
+  {
+    "en": "Vibration Intensity",
+    "zh": "振动强度",
+    "domains": [
+      "gamedesign-74"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "vibration-intensity"
+  },
+  {
+    "en": "Vibration Frequency",
+    "zh": "振动频率",
+    "domains": [
+      "gamedesign-74"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "vibration-frequency"
+  },
+  {
+    "en": "Audio Cue",
+    "zh": "声音提示",
+    "domains": [
+      "gamedesign-75"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "audio-cue"
+  },
+  {
+    "en": "Hit Sound",
+    "zh": "命中音效",
+    "domains": [
+      "gamedesign-75",
+      "gamedesign-70"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "hit-sound"
+  },
+  {
+    "en": "Low Health Warning",
+    "zh": "低生命值警报",
+    "domains": [
+      "gamedesign-75"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "low-health-warning"
+  },
+  {
+    "en": "Kill Sound",
+    "zh": "击杀音效",
+    "domains": [
+      "gamedesign-75"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "kill-sound"
+  },
+  {
+    "en": "Pitch Randomization",
+    "zh": "音高随机化",
+    "domains": [
+      "gamedesign-75"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "pitch-randomization"
+  },
+  {
+    "en": "Audio Ducking",
+    "zh": "音频闪避",
+    "domains": [
+      "gamedesign-75",
+      "audio-48"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "technique"
+    ],
+    "aliases": [
+      "Ducking"
+    ],
+    "id": "audio-ducking"
+  },
+  {
+    "en": "Heartbeat Effect",
+    "zh": "心跳效果",
+    "domains": [
+      "gamedesign-75"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "technique"
+    ],
+    "id": "heartbeat-effect"
+  },
+  {
+    "en": "Confirmation Sound",
+    "zh": "确认音效",
+    "domains": [
+      "gamedesign-75",
+      "audio-40"
+    ],
+    "technologies": [
+      "audio"
+    ],
+    "types": [
+      "technique",
+      "asset"
+    ],
+    "id": "confirmation-sound"
+  },
+  {
+    "en": "Acceleration",
+    "zh": "加速度",
+    "domains": [
+      "gamedesign-76"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "acceleration"
+  },
+  {
+    "en": "Deceleration",
+    "zh": "减速度",
+    "domains": [
+      "gamedesign-76"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "deceleration"
+  },
+  {
+    "en": "Turning Radius",
+    "zh": "转弯半径",
+    "domains": [
+      "gamedesign-76"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "turning-radius"
+  },
+  {
+    "en": "Air Control",
+    "zh": "空中控制",
+    "domains": [
+      "gamedesign-76",
+      "gamedesign-81"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "air-control"
+  },
+  {
+    "en": "Strafing",
+    "zh": "横移",
+    "domains": [
+      "gamedesign-76"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "strafing"
+  },
+  {
+    "en": "Bunny Hopping",
+    "zh": "连跳加速",
+    "domains": [
+      "gamedesign-76"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "bunny-hopping"
+  },
+  {
+    "en": "Wall Running",
+    "zh": "蹬墙跑",
+    "domains": [
+      "gamedesign-76",
+      "gamedesign-30"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic",
+      "game-tag"
+    ],
+    "id": "wall-running"
+  },
+  {
+    "en": "Sliding",
+    "zh": "滑行",
+    "domains": [
+      "gamedesign-76"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "sliding"
+  },
+  {
+    "en": "Sprinting",
+    "zh": "疾跑",
+    "domains": [
+      "gamedesign-76"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "sprinting"
+  },
+  {
+    "en": "Momentum Conservation",
+    "zh": "动量守恒",
+    "domains": [
+      "gamedesign-76"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "momentum-conservation"
+  },
+  {
+    "en": "Coyote Time",
+    "zh": "土狼时间",
+    "domains": [
+      "gamedesign-77",
+      "gamedesign-66"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "coyote-time"
+  },
+  {
+    "en": "Jump Buffer",
+    "zh": "跳跃缓冲",
+    "domains": [
+      "gamedesign-77"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "jump-buffer"
+  },
+  {
+    "en": "Double Jump",
+    "zh": "二段跳",
+    "domains": [
+      "gamedesign-77",
+      "gamedesign-30"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic",
+      "game-tag"
+    ],
+    "id": "double-jump"
+  },
+  {
+    "en": "Wall Jump",
+    "zh": "蹬墙跳",
+    "domains": [
+      "gamedesign-77"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "wall-jump"
+  },
+  {
+    "en": "Variable Jump Height",
+    "zh": "可变跳跃高度",
+    "domains": [
+      "gamedesign-77"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "variable-jump-height"
+  },
+  {
+    "en": "Short Hop",
+    "zh": "小跳",
+    "domains": [
+      "gamedesign-77"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "short-hop"
+  },
+  {
+    "en": "Super Jump",
+    "zh": "超级跳",
+    "domains": [
+      "gamedesign-77"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "super-jump"
+  },
+  {
+    "en": "Jump Cancel",
+    "zh": "跳跃取消",
+    "domains": [
+      "gamedesign-77"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "jump-cancel"
+  },
+  {
+    "en": "Jump Apex",
+    "zh": "跳跃顶点",
+    "domains": [
+      "gamedesign-77"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "jump-apex"
+  },
+  {
+    "en": "Fast Fall",
+    "zh": "快速下落",
+    "domains": [
+      "gamedesign-77"
+    ],
+    "technologies": [],
+    "types": [
+      "mechanic"
+    ],
+    "id": "fast-fall"
+  },
+  {
+    "en": "Landing Dust",
+    "zh": "落地扬尘",
+    "domains": [
+      "gamedesign-78"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "landing-dust"
+  },
+  {
+    "en": "Landing Lag",
+    "zh": "落地硬直",
+    "domains": [
+      "gamedesign-78"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "landing-lag"
+  },
+  {
+    "en": "Hard Landing",
+    "zh": "重落地",
+    "domains": [
+      "gamedesign-78"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "hard-landing"
+  },
+  {
+    "en": "Soft Landing",
+    "zh": "轻落地",
+    "domains": [
+      "gamedesign-78"
+    ],
+    "technologies": [],
+    "types": [
+      "technique"
+    ],
+    "id": "soft-landing"
+  }
+]

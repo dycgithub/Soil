@@ -1,0 +1,1288 @@
+[
+  {
+    "en": "Tick Group",
+    "zh": "更新组",
+    "domains": [
+      "engine-7",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "game-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "tick-group"
+  },
+  {
+    "en": "Tick Interval",
+    "zh": "更新间隔",
+    "domains": [
+      "engine-7",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "game-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "tick-interval"
+  },
+  {
+    "en": "Tick Prerequisite",
+    "zh": "更新依赖",
+    "domains": [
+      "engine-7",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "game-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "tick-prerequisite"
+  },
+  {
+    "en": "Actor Lifecycle",
+    "zh": "参与者生命周期",
+    "domains": [
+      "engine-7",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "game-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "actor-lifecycle"
+  },
+  {
+    "en": "Actor Spawning",
+    "zh": "参与者生成",
+    "domains": [
+      "engine-7",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "game-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "actor-spawning"
+  },
+  {
+    "en": "Actor Replication",
+    "zh": "参与者复制",
+    "domains": [
+      "engine-7",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "game-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "actor-replication"
+  },
+  {
+    "en": "Actor Ownership",
+    "zh": "参与者所有权",
+    "domains": [
+      "engine-7",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "game-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "actor-ownership"
+  },
+  {
+    "en": "Actor Relevancy",
+    "zh": "参与者相关性",
+    "domains": [
+      "engine-7",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "game-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "actor-relevancy"
+  },
+  {
+    "en": "Network Dormancy",
+    "zh": "网络休眠",
+    "domains": [
+      "engine-7",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "game-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "network-dormancy"
+  },
+  {
+    "en": "Network Role",
+    "zh": "网络角色",
+    "domains": [
+      "engine-7",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "game-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "network-role"
+  },
+  {
+    "en": "Seamless Travel",
+    "zh": "无缝场景切换",
+    "domains": [
+      "engine-7",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "game-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "seamless-travel"
+  },
+  {
+    "en": "Play In Editor",
+    "zh": "编辑器内运行",
+    "domains": [
+      "engine-7",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "game-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "PIE"
+    ],
+    "id": "play-in-editor"
+  },
+  {
+    "en": "Simulate In Editor",
+    "zh": "编辑器内模拟",
+    "domains": [
+      "engine-7",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "game-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "aliases": [
+      "SIE"
+    ],
+    "id": "simulate-in-editor"
+  },
+  {
+    "en": "Live Coding",
+    "zh": "实时编码",
+    "domains": [
+      "engine-7",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "game-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "live-coding"
+  },
+  {
+    "en": "Blueprint Nativization",
+    "zh": "蓝图原生化",
+    "domains": [
+      "engine-7",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "game-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "blueprint-nativization"
+  },
+  {
+    "en": "Redirector",
+    "zh": "重定向器",
+    "domains": [
+      "engine-7",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "game-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "redirector"
+  },
+  {
+    "en": "Soft Object Reference",
+    "zh": "软对象引用",
+    "domains": [
+      "engine-7",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "game-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "soft-object-reference"
+  },
+  {
+    "en": "Hard Object Reference",
+    "zh": "硬对象引用",
+    "domains": [
+      "engine-7",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "game-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "hard-object-reference"
+  },
+  {
+    "en": "Garbage Collection Cluster",
+    "zh": "垃圾回收簇",
+    "domains": [
+      "engine-7",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "game-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "garbage-collection-cluster"
+  },
+  {
+    "en": "Object Path",
+    "zh": "对象路径",
+    "domains": [
+      "engine-7",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "game-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "object-path"
+  },
+  {
+    "en": "Module Descriptor",
+    "zh": "模块描述符",
+    "domains": [
+      "engine-7",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine",
+      "game-engine"
+    ],
+    "types": [
+      "concept"
+    ],
+    "id": "module-descriptor"
+  },
+  {
+    "en": "Construction Script",
+    "zh": "构造脚本",
+    "domains": [
+      "engine-6",
+      "engine-15",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "construction-script"
+  },
+  {
+    "en": "Event Graph",
+    "zh": "事件图表",
+    "domains": [
+      "engine-6",
+      "engine-15",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "event-graph"
+  },
+  {
+    "en": "Function Graph",
+    "zh": "函数图表",
+    "domains": [
+      "engine-6",
+      "engine-15",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "function-graph"
+  },
+  {
+    "en": "Macro Library",
+    "zh": "宏库",
+    "domains": [
+      "engine-6",
+      "engine-15",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "macro-library"
+  },
+  {
+    "en": "Pure Function",
+    "zh": "纯函数",
+    "domains": [
+      "engine-6",
+      "engine-15",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "pure-function"
+  },
+  {
+    "en": "Impure Function",
+    "zh": "非纯函数",
+    "domains": [
+      "engine-6",
+      "engine-15",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "impure-function"
+  },
+  {
+    "en": "Latent Action",
+    "zh": "潜伏操作",
+    "domains": [
+      "engine-6",
+      "engine-15",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "latent-action"
+  },
+  {
+    "en": "Collapsed Graph",
+    "zh": "折叠图表",
+    "domains": [
+      "engine-6",
+      "engine-15",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "collapsed-graph"
+  },
+  {
+    "en": "Wildcard Pin",
+    "zh": "通配引脚",
+    "domains": [
+      "engine-6",
+      "engine-15",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "wildcard-pin"
+  },
+  {
+    "en": "Execution Wire",
+    "zh": "执行连线",
+    "domains": [
+      "engine-6",
+      "engine-15",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "execution-wire"
+  },
+  {
+    "en": "Data Wire",
+    "zh": "数据连线",
+    "domains": [
+      "engine-6",
+      "engine-15",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "data-wire"
+  },
+  {
+    "en": "Input Pin",
+    "zh": "输入引脚",
+    "domains": [
+      "engine-6",
+      "engine-15",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "input-pin"
+  },
+  {
+    "en": "Output Pin",
+    "zh": "输出引脚",
+    "domains": [
+      "engine-6",
+      "engine-15",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "output-pin"
+  },
+  {
+    "en": "Select Node",
+    "zh": "选择值节点",
+    "domains": [
+      "engine-6",
+      "engine-15",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "select-node"
+  },
+  {
+    "en": "Switch Node",
+    "zh": "开关分支节点",
+    "domains": [
+      "engine-6",
+      "engine-15",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "switch-node"
+  },
+  {
+    "en": "Cast Node",
+    "zh": "类型转换节点",
+    "domains": [
+      "engine-6",
+      "engine-15",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "cast-node"
+  },
+  {
+    "en": "Delay Node",
+    "zh": "延迟节点",
+    "domains": [
+      "engine-6",
+      "engine-15",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "delay-node"
+  },
+  {
+    "en": "Retriggerable Delay",
+    "zh": "可重触发延迟",
+    "domains": [
+      "engine-6",
+      "engine-15",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "retriggerable-delay"
+  },
+  {
+    "en": "Do Once Node",
+    "zh": "单次执行节点",
+    "domains": [
+      "engine-6",
+      "engine-15",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "do-once-node"
+  },
+  {
+    "en": "Do N Node",
+    "zh": "限次执行节点",
+    "domains": [
+      "engine-6",
+      "engine-15",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "do-n-node"
+  },
+  {
+    "en": "Flip Flop Node",
+    "zh": "交替执行节点",
+    "domains": [
+      "engine-6",
+      "engine-15",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "flip-flop-node"
+  },
+  {
+    "en": "MultiGate Node",
+    "zh": "多门节点",
+    "domains": [
+      "engine-6",
+      "engine-15",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "multigate-node"
+  },
+  {
+    "en": "For Loop Node",
+    "zh": "计数循环节点",
+    "domains": [
+      "engine-6",
+      "engine-15",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "for-loop-node"
+  },
+  {
+    "en": "While Loop Node",
+    "zh": "条件循环节点",
+    "domains": [
+      "engine-6",
+      "engine-15",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "while-loop-node"
+  },
+  {
+    "en": "For Loop With Break",
+    "zh": "可中断计数循环",
+    "domains": [
+      "engine-6",
+      "engine-15",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "for-loop-with-break"
+  },
+  {
+    "en": "Make Array Node",
+    "zh": "创建数组节点",
+    "domains": [
+      "engine-6",
+      "engine-15",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "make-array-node"
+  },
+  {
+    "en": "Make Struct Node",
+    "zh": "构造结构体节点",
+    "domains": [
+      "engine-6",
+      "engine-15",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "make-struct-node"
+  },
+  {
+    "en": "Break Struct Node",
+    "zh": "拆分结构体节点",
+    "domains": [
+      "engine-6",
+      "engine-15",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "break-struct-node"
+  },
+  {
+    "en": "Spawn Actor From Class",
+    "zh": "按类生成参与者",
+    "domains": [
+      "engine-6",
+      "engine-15",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "spawn-actor-from-class"
+  },
+  {
+    "en": "Event BeginPlay",
+    "zh": "开始运行事件",
+    "domains": [
+      "engine-6",
+      "engine-15",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "event-beginplay"
+  },
+  {
+    "en": "Event EndPlay",
+    "zh": "结束运行事件",
+    "domains": [
+      "engine-6",
+      "engine-15",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "event-endplay"
+  },
+  {
+    "en": "Event Tick",
+    "zh": "逐帧事件",
+    "domains": [
+      "engine-6",
+      "engine-15",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "event-tick"
+  },
+  {
+    "en": "Event ActorBeginOverlap",
+    "zh": "参与者开始重叠事件",
+    "domains": [
+      "engine-6",
+      "engine-15",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "event-actorbeginoverlap"
+  },
+  {
+    "en": "Event ActorEndOverlap",
+    "zh": "参与者结束重叠事件",
+    "domains": [
+      "engine-6",
+      "engine-15",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "event-actorendoverlap"
+  },
+  {
+    "en": "Event Hit",
+    "zh": "碰撞命中事件",
+    "domains": [
+      "engine-6",
+      "engine-15",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "event-hit"
+  },
+  {
+    "en": "Event AnyDamage",
+    "zh": "任意伤害事件",
+    "domains": [
+      "engine-6",
+      "engine-15",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "event-anydamage"
+  },
+  {
+    "en": "Event Possessed",
+    "zh": "被控制事件",
+    "domains": [
+      "engine-6",
+      "engine-15",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "event-possessed"
+  },
+  {
+    "en": "Event Unpossessed",
+    "zh": "解除控制事件",
+    "domains": [
+      "engine-6",
+      "engine-15",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "event-unpossessed"
+  },
+  {
+    "en": "Bind Event",
+    "zh": "绑定事件",
+    "domains": [
+      "engine-6",
+      "engine-15",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "bind-event"
+  },
+  {
+    "en": "Call Function",
+    "zh": "调用函数",
+    "domains": [
+      "engine-6",
+      "engine-15",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "call-function"
+  },
+  {
+    "en": "Set Timer by Event",
+    "zh": "按事件设置计时器",
+    "domains": [
+      "engine-6",
+      "engine-15",
+      "engine-unreal-engine"
+    ],
+    "technologies": [
+      "unreal-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "set-timer-by-event"
+  },
+  {
+    "en": "CanvasLayer",
+    "zh": "画布层",
+    "domains": [
+      "engine-7",
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "canvaslayer"
+  },
+  {
+    "en": "Control",
+    "zh": "控件基类",
+    "domains": [
+      "engine-7",
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "control"
+  },
+  {
+    "en": "Container",
+    "zh": "容器基类",
+    "domains": [
+      "engine-7",
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "container"
+  },
+  {
+    "en": "SubViewport",
+    "zh": "子视口",
+    "domains": [
+      "engine-7",
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "subviewport"
+  },
+  {
+    "en": "MarginContainer",
+    "zh": "边距容器",
+    "domains": [
+      "engine-7",
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "margincontainer"
+  },
+  {
+    "en": "CenterContainer",
+    "zh": "居中容器",
+    "domains": [
+      "engine-7",
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "centercontainer"
+  },
+  {
+    "en": "GridContainer",
+    "zh": "网格容器",
+    "domains": [
+      "engine-7",
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "gridcontainer"
+  },
+  {
+    "en": "HBoxContainer",
+    "zh": "横向盒容器",
+    "domains": [
+      "engine-7",
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "hboxcontainer"
+  },
+  {
+    "en": "VBoxContainer",
+    "zh": "纵向盒容器",
+    "domains": [
+      "engine-7",
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "vboxcontainer"
+  },
+  {
+    "en": "FlowContainer",
+    "zh": "流式容器",
+    "domains": [
+      "engine-7",
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "flowcontainer"
+  },
+  {
+    "en": "AspectRatioContainer",
+    "zh": "宽高比容器",
+    "domains": [
+      "engine-7",
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "aspectratiocontainer"
+  },
+  {
+    "en": "TabContainer",
+    "zh": "选项卡容器",
+    "domains": [
+      "engine-7",
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "tabcontainer"
+  },
+  {
+    "en": "PanelContainer",
+    "zh": "面板容器",
+    "domains": [
+      "engine-7",
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "panelcontainer"
+  },
+  {
+    "en": "SubViewportContainer",
+    "zh": "子视口容器",
+    "domains": [
+      "engine-7",
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "subviewportcontainer"
+  },
+  {
+    "en": "TextureRect",
+    "zh": "纹理矩形",
+    "domains": [
+      "engine-7",
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "texturerect"
+  },
+  {
+    "en": "ColorRect",
+    "zh": "颜色矩形",
+    "domains": [
+      "engine-7",
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "colorrect"
+  },
+  {
+    "en": "NinePatchRect",
+    "zh": "九宫格矩形",
+    "domains": [
+      "engine-7",
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "ninepatchrect"
+  },
+  {
+    "en": "RichTextLabel",
+    "zh": "富文本标签",
+    "domains": [
+      "engine-7",
+      "engine-godot"
+    ],
+    "technologies": [
+      "godot",
+      "game-engine"
+    ],
+    "types": [
+      "component"
+    ],
+    "id": "richtextlabel"
+  }
+]
